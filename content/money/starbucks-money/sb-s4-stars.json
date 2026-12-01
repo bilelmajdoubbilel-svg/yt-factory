@@ -48,11 +48,11 @@
   {
    "type": "statement",
    "world": "studio",
-   "narration": "When you earn Stars, Starbucks sets aside part of what you paid, as a drink it owes you.",
+   "narration": "Every time you earn Stars, Starbucks sets aside a slice of what you paid, as a drink it owes you later.",
    "data": {
     "lines": [
      {
-      "text": "Part of each order",
+      "text": "A slice of each order",
       "cue": "earn"
      },
      {
@@ -77,9 +77,50 @@
    }
   },
   {
+   "type": "counter",
+   "world": "stage",
+   "narration": "And at the end of that year, Starbucks still owed customers {$1.75 billion|one point seven five billion dollars} in unused card money and rewards.",
+   "data": {
+    "value": 1.75,
+    "decimals": 2,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "still owed to customers, end FY2025",
+    "cue": "$1.75",
+    "source": "Starbucks FY2025 10-K"
+   }
+  },
+  {
+   "type": "statement",
+   "world": "street:COFFEE",
+   "narration": "Until you spend it, that money sits with Starbucks. Not with you.",
+   "data": {
+    "lines": [
+     {
+      "text": "Sits with",
+      "cue": "until"
+     },
+     {
+      "text": "*Starbucks*",
+      "cue": "starbucks"
+     }
+    ]
+   },
+   "host": {
+    "prop": "cup",
+    "pose": "hold",
+    "acts": [
+     {
+      "cue": "not",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
    "type": "end",
    "world": "street:COFFEE",
-   "narration": "Nothing's free. It's just paid early.",
+   "narration": "Nothing's free. It's just paid early. So, your free drink?",
    "data": {
     "lines": [
      {
@@ -104,5 +145,9 @@
     ]
    }
   }
+ ],
+ "sources": [
+  "Starbucks FY2025 Form 10-K (fiscal year ended Sept 28, 2025), deferred revenue details (XBRL R76): stored value cards and loyalty program deferred revenue $1,751.7M at year end; additions $15,245.8M during FY2025; Nestlé up-front prepaid royalty $7,000.0M received Aug 26, 2018, recognized over an economic life of 40 years, $176.5M recognized per year; Nestlé balance $177.0M current + $5,600.0M noncurrent: https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/R76.htm",
+  "Starbucks FY2025 10-K: \"revenues from Starbucks Cards are recognized upon redemption and not when cash is loaded\"; Starbucks Rewards defers revenue for Stars earned toward free product: https://www.sec.gov/Archives/edgar/data/829224/000082922425000114/sbux-20250928.htm"
  ]
 }

@@ -50,9 +50,11 @@ label on the first spoken word so the payoff is on screen in the first second.
    = inbox id, `contentMimeType` `application/zip`, `disableConversionToGoogleType` true, and `base64Content` set
    to a file reference `sha256:<64 hex>:<absolute path>` (never typed base64: a typed copy of
    2026-11-10-hidden-launch.zip arrived corrupt). Test the zip first with `python pipeline/inbox.py --local <zip>`.
-4. The robot applies it at the next daily run (12:17 UTC) after checks (JSON parses, Python compiles, every queued
+4. Never put `<` or `>` in a title, summary, tag or source line: YouTube rejects the upload (the tap-water long failed
+   28-29 Nov 2026 and blocked the channel). upload.py now replaces them, but write "under"/"over".
+5. The robot applies it at the next daily run (12:17 UTC) after checks (JSON parses, Python compiles, every queued
    script exists, `publish.py --check` runs). A rejected bundle is listed in `state/inbox.json` with the reason.
-5. Changes to `.github/workflows/` need the owner: put the zip in previews and add a calendar task (below).
+6. Changes to `.github/workflows/` need the owner: put the zip in previews and add a calendar task (below).
 
 Before sending code that Price Logic also uses (compose.py, cine.py, cinema.py, voice.py, thumbnail.py,
 upload.py, publish.py), render one queued Price Logic Short end to end in your session and check its frames.
@@ -217,20 +219,22 @@ better way, change this file in the bundle, but never weaken "Rules that protect
 
 All three channels start together on **Mon 16 Nov 2026** (owner's decision, 9 Nov): Shorts every day from 16 Nov.
 - **Price Logic** (long every 2 days from 19 Nov, 3 pm ET), scripted: Delta 19 Nov, Starbucks 21, McDonald's 23, Black Friday 25,
-  printer ink 27, casinos 29, car washes 1 Dec, popcorn 3 Dec, Amazon free shipping 5 Dec (seller fees angle). Planned:
-  hotels 7 Dec, ticket fees 9 Dec, Toys "R" Us 11 Dec, Uber 13 Dec, gyms 2 Jan (New Year). Shorts queued daily to 16 Dec.
-  Angles that work here (23 Nov numbers): who paid whom, a person in conflict, one big number.
+  printer ink 27, casinos 29, car washes 1 Dec, popcorn 3 Dec, Amazon free shipping 5 Dec (seller fees angle), hotels 7 Dec
+  (Marriott/Hilton points: content/money/hotel-points), ticket fees 9 Dec (Ticketmaster verdict: content/money/ticket-fees). Planned:
+  Toys "R" Us 11 Dec, Uber 13 Dec, gyms 2 Jan (New Year). Shorts queued daily to 18 Dec.
+  Angles that work here (30 Nov numbers): loyalty money (miles, points, cards) with a payer nobody expects, a person in
+  conflict, one big number. Seasonal shopping-advice titles flop (Black Friday Shorts: 5 views).
 - **Map Minutes** (long every 2 days from 20 Nov, 3 pm ET; Shorts 10 am ET): published Canada empty 18 Nov, Northwest Angle 20 Nov,
   Toledo War 24 Nov; scripted D.C. statehood 26 Nov, Alaska 28 Nov, the (not quite) straight border 30 Nov, Ottawa as capital 2 Dec,
   Newfoundland's split 1948 vote 4 Dec; Shorts queued daily to 14 Dec. Planned: why part of Canada is south of Detroit (check
   demand first), Rupert's Land (when a fur company owned a third of Canada), the Aroostook War (Maine vs New Brunswick).
   When a long date is empty, slide the next written long forward before writing a new one.
 - **Hidden Systems** (long every other day from 21 Nov, 3 pm ET; owner's OK 17 Nov): published 21 Nov power grid, 23 Nov sewer,
-  25 Nov recycling; scripted 27 Nov 911, 29 Nov tap water, 1 Dec the letter (South Dakota mail through up to 7 states,
+  25 Nov recycling, 27 Nov 911; tap water moved to 7 Dec (its upload failed 28-29 Nov); scripted 1 Dec the letter (South Dakota mail through up to 7 states,
   USPS OIG Sept 2026), 3 Dec septic ("the dirt is the treatment plant"), 5 Dec traffic light (wire loop, dead red laws);
-  Shorts queued daily to 19 Dec. Planned: 7 Dec where garbage goes, 9 Dec how a dead grid restarts (black start, power
-  world), 11 Dec how gas reaches your stove, 13 Dec snowplows and road salt, 15 Dec how the internet reaches your home,
-  17 Dec where your package goes. Check demand and saturation before writing each. Short ideas: what one flush costs
+  Shorts queued daily to 21 Dec (10:00 ET from 1 Dec, a TEST). Planned (calendar wins): 9 Dec how a dead grid restarts
+  (black start, power world), 11 Dec how gas reaches your stove, 13 Dec cell towers, 15 Dec how the internet reaches your
+  home, 17 Dec where your package goes, 19 Dec where garbage goes. Check demand and saturation before writing each. Short ideas: what one flush costs
   the city, why power lines hum. A Short's `long_video` is the long's script `id` (`hs-sewer`), not its folder: upload.py
   looks it up in published.json to add "Full video" (26 Nov: every Hidden Systems Short had the folder name, so none linked).
 

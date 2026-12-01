@@ -23,7 +23,7 @@
   {
    "type": "statement",
    "world": "aisle",
-   "narration": "HP sells more than twice as much in computers as in printing.",
+   "narration": "HP sells more than twice as much in computers as it does in printing. So which one makes more money?",
    "data": {
     "lines": [
      {
@@ -77,16 +77,60 @@
   {
    "type": "statement",
    "world": "studio",
-   "narration": "Most of printing's money comes from ink and toner.",
+   "narration": "Out of every dollar, printing kept about nineteen cents as operating profit. Computers kept about five.",
    "data": {
     "lines": [
      {
-      "text": "The money is",
-      "cue": "most"
+      "text": "Printing: *19¢*",
+      "cue": "nineteen"
      },
      {
-      "text": "in the *ink*",
-      "cue": "ink"
+      "text": "computers: 5¢",
+      "cue": "five"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "studio",
+   "narration": "Most of printing's money comes from ink and toner: {65%|sixty-five percent} of its sales.",
+   "data": {
+    "lines": [
+     {
+      "text": "*65%* of printing",
+      "cue": "65%"
+     },
+     {
+      "text": "is ink and toner",
+      "cue": "toner"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "aisle",
+   "narration": "That's how the printer can stay cheap. The refills pay.",
+   "data": {
+    "lines": [
+     {
+      "text": "Cheap printer",
+      "cue": "printer"
+     },
+     {
+      "text": "the *refills* pay",
+      "cue": "refills"
+     }
+    ]
+   },
+   "host": {
+    "prop": "ink",
+    "pose": "hold",
+    "acts": [
+     {
+      "cue": "refills",
+      "expr": "happy"
      }
     ]
    }

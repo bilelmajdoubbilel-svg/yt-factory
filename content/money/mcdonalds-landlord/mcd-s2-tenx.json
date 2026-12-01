@@ -78,6 +78,23 @@
   },
   {
    "type": "statement",
+   "world": "aisle",
+   "narration": "Why? Its own restaurants pay for the food, the crew and the kitchen. Franchised ones just send rent and royalties.",
+   "data": {
+    "lines": [
+     {
+      "text": "Food, crew, kitchen",
+      "cue": "food"
+     },
+     {
+      "text": "vs. *rent + royalties*",
+      "cue": "rent"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
    "world": "studio",
    "narration": "Rent and royalties barely need a kitchen.",
    "data": {
@@ -94,9 +111,26 @@
    }
   },
   {
+   "type": "statement",
+   "world": "studio",
+   "narration": "No wonder about {95%|ninety-five percent} of its restaurants are franchised.",
+   "data": {
+    "lines": [
+     {
+      "text": "*95%*",
+      "cue": "95%"
+     },
+     {
+      "text": "franchised",
+      "cue": "franchised"
+     }
+    ]
+   }
+  },
+  {
    "type": "end",
    "world": "street:BURGERS",
-   "narration": "The burgers are the franchisee's problem.",
+   "narration": "The burgers are the franchisee's problem. The money is McDonald's.",
    "data": {
     "lines": [
      {

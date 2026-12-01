@@ -48,7 +48,7 @@
   {
    "type": "counter",
    "world": "stage",
-   "narration": "Ink and toner: {$10.9 billion.|ten point nine billion.}",
+   "narration": "Ink and toner, the refills? {$10.9 billion.|ten point nine billion.}",
    "data": {
     "value": 10.9,
     "decimals": 1,
@@ -77,9 +77,53 @@
    }
   },
   {
+   "type": "statement",
+   "world": "studio",
+   "narration": "In fact, ink and toner were about {65%|sixty-five percent} of everything HP's printing business sold.",
+   "data": {
+    "lines": [
+     {
+      "text": "*65%*",
+      "cue": "65%"
+     },
+     {
+      "text": "of printing sales",
+      "cue": "printing"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "aisle",
+   "narration": "HP's own annual report calls those cartridges high margin. So the cheap printer isn't really the product. It's the way in.",
+   "data": {
+    "lines": [
+     {
+      "text": "*High margin*",
+      "cue": "high"
+     },
+     {
+      "text": "the printer: the way in",
+      "cue": "way"
+     }
+    ]
+   },
+   "host": {
+    "prop": "ink",
+    "pose": "hold",
+    "acts": [
+     {
+      "cue": "high",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
    "type": "end",
    "world": "aisle",
-   "narration": "The printer is the bait.",
+   "narration": "The printer is just the bait.",
    "data": {
     "lines": [
      {

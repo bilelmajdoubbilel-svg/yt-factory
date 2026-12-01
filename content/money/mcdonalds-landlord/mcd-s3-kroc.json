@@ -48,6 +48,31 @@
    }
   },
   {
+   "type": "statement",
+   "world": "studio",
+   "narration": "But the big idea came from his finance man, Harry Sonneborn: own the land under every restaurant, and rent it to the franchisee.",
+   "data": {
+    "lines": [
+     {
+      "text": "Own the *land*",
+      "cue": "own"
+     },
+     {
+      "text": "rent it out",
+      "cue": "rent"
+     }
+    ]
+   },
+   "host": {
+    "acts": [
+     {
+      "cue": "land",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
    "type": "counter",
    "world": "stage",
    "narration": "Last year, McDonald's restaurants sold {$139 billion|one hundred thirty-nine billion dollars} of food.",
@@ -63,13 +88,34 @@
   },
   {
    "type": "statement",
+   "world": "street:BURGERS",
+   "narration": "And today McDonald's still owns about {56%|fifty-six percent} of the land under its restaurants.",
+   "data": {
+    "lines": [
+     {
+      "text": "*56%*",
+      "cue": "56%"
+     },
+     {
+      "text": "of the land",
+      "cue": "land"
+     }
+    ]
+   },
+   "host": {
+    "prop": "burger",
+    "pose": "hold"
+   }
+  },
+  {
+   "type": "statement",
    "world": "studio",
-   "narration": "But the secret wasn't the burger. It was owning the land under it.",
+   "narration": "The secret wasn't the burger. It was the land under it.",
    "data": {
     "lines": [
      {
       "text": "Not the burger.",
-      "cue": "but"
+      "cue": "secret"
      },
      {
       "text": "The *land*.",

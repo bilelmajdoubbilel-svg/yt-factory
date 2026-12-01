@@ -38,6 +38,12 @@ def fmt_ts(sec):
     return f"{sec // 60}:{sec % 60:02d}" if sec < 3600 else f"{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}"
 
 
+def no_angle(text):
+    """YouTube rejects a title, description or tag containing < or > (400 invalidDescription/invalidTitle):
+    on 28-29 Nov 2026 the tap-water long (\"<0.1 to 13%\" in a source line) failed two runs and blocked the channel."""
+    return text.replace("<", "‹").replace(">", "›")
+
+
 def description(script, timeline=None):
     lines = [script.get("summary", script["title"]), ""]
     if timeline and script.get("format") != "short":
@@ -61,19 +67,19 @@ def description(script, timeline=None):
             if vid:
                 lines += ["", f"Full video: https://youtu.be/{vid}"]
         lines += ["", "#shorts"]
-    return "\n".join(lines)[:4900]
+    return no_angle("\n".join(lines))[:4900]
 
 
 def upload(args):
     channel = json.loads((ROOT / "channels" / f"{args.channel}.json").read_text())
     script = json.loads(Path(args.script).read_text())
     timeline = json.loads(Path(args.timeline).read_text()) if args.timeline else None
-    title = (("[TEST] " if getattr(args, "test", False) else "") + script["title"])[:100]
+    title = no_angle(("[TEST] " if getattr(args, "test", False) else "") + script["title"])[:100]
     body = {
         "snippet": {
             "title": title,
             "description": description(script, timeline),
-            "tags": (script.get("tags") or []) + channel.get("default_tags", []),
+            "tags": [no_angle(x) for x in (script.get("tags") or []) + channel.get("default_tags", [])],
             "categoryId": channel.get("category_id", "27"),
             "defaultLanguage": "en",
             "defaultAudioLanguage": channel.get("audio_language", "en-US"),

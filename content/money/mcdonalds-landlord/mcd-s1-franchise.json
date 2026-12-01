@@ -48,6 +48,23 @@
    }
   },
   {
+   "type": "statement",
+   "world": "studio",
+   "narration": "Of {45,356|forty-five thousand three hundred fifty-six} restaurants at the end of {2025,|twenty twenty-five,} about {95|ninety-five} in every {100|hundred} belong to independent owners.",
+   "data": {
+    "lines": [
+     {
+      "text": "45,356 restaurants",
+      "cue": "45,356"
+     },
+     {
+      "text": "*95* in 100 franchised",
+      "cue": "95"
+     }
+    ]
+   }
+  },
+  {
    "type": "flow",
    "world": "studio",
    "narration": "The franchisees pay rent and a royalty, both a percent of every sale.",
@@ -71,16 +88,16 @@
   {
    "type": "statement",
    "world": "street:BURGERS",
-   "narration": "And McDonald's often owns the land they cook on.",
+   "narration": "And McDonald's often owns the ground they cook on: about {56%|fifty-six percent} of the land, and {80%|eighty percent} of the buildings.",
    "data": {
     "lines": [
      {
-      "text": "It owns",
-      "cue": "and"
+      "text": "*56%* of the land",
+      "cue": "56%"
      },
      {
-      "text": "the *land*",
-      "cue": "land"
+      "text": "80% of buildings",
+      "cue": "80%"
      }
     ]
    },
@@ -90,9 +107,36 @@
    }
   },
   {
+   "type": "statement",
+   "world": "street:BURGERS",
+   "narration": "So every sale pays McDonald's twice. Once as a royalty. Once as rent.",
+   "data": {
+    "lines": [
+     {
+      "text": "Paid *twice*",
+      "cue": "twice"
+     },
+     {
+      "text": "royalty + rent",
+      "cue": "royalty"
+     }
+    ]
+   },
+   "host": {
+    "prop": "burger",
+    "pose": "hold",
+    "acts": [
+     {
+      "cue": "twice",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
    "type": "end",
    "world": "street:BURGERS",
-   "narration": "It's a landlord that sells burgers.",
+   "narration": "It's a landlord that sells burgers. Because...",
    "data": {
     "lines": [
      {
