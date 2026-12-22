@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-gaetjens-s1",
+ "title": "A Dishwasher Beat England at the World Cup #shorts",
+ "summary": "29 June 1950, Belo Horizonte: the United States beat England 1-0 with a goal by Joe Gaetjens, a student who washed dishes in a New York restaurant.",
+ "tags": ["usa 1-0 england", "1950 world cup", "joe gaetjens", "usmnt history", "world cup upset", "weird football facts", "soccer stories"],
+ "sources": [
+  "29 June 1950, the diving header and the job washing dishes in New York (Wikipedia, Joe Gaetjens): https://en.wikipedia.org/wiki/Joe_Gaetjens",
+  "The match, the odds and the jobs of the US players (FIFA): https://inside.fifa.com/news/the-miracle-belo-horizonte-1165849"
+ ],
+ "cast": {
+  "joe": {"base": "sc-white", "num": "18", "skin": 4, "hairc": 1},
+  "dish": {"base": "worker", "apron": 1, "skin": 4, "hairc": 1, "hat": ""},
+  "keeper": {"base": "keeper", "num": "1", "skin": 0, "hairc": 1},
+  "eng": {"base": "sc-blue", "num": "3", "skin": 0, "hairc": 2},
+  "teach": {"base": "suit-brown", "hat": "", "hairc": 2},
+  "hearse": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A dishwasher beat England, at the World Cup.", "shots": [
+    {"bg": "pitch", "cam": [0, -600, 1.03], "hit": "england", "snd": [["crowd", "beat", 0.35]], "items": [
+     ["dish", {"x": -190, "s": 1, "pose": [[0, "hold"], ["england", "cheer"]], "face": [[0, "smug"], ["england", "happy"]], "hold": ["plates", {"n": 5, "s": 0.6}, "both"]}],
+     ["eng", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "hips"], ["beat", "cover"]], "face": [[0, "flat"], ["beat", "shock"]]}],
+     ["text", {"s": "USA 1 - 0", "y": -1080, "px": 190, "col": "cap", "at": "beat", "pop": 1}]]}]},
+  {"type": "toon", "narration": "{1950|Nineteen fifty}. England are the kings of soccer. The Americans? They have day jobs.", "shots": [
+    {"bg": "pitch", "hit": "kings", "items": [
+     ["eng", {"x": -170, "s": 1, "pose": "hips", "face": "smug"}],
+     ["eng", {"num": "9", "x": 170, "y": 20, "s": 1, "pose": "arms", "face": "smug"}],
+     ["text", {"s": "THE KINGS", "y": -1080, "px": 180, "col": "cap", "at": "kings", "pop": 1}]]}]},
+  {"type": "toon", "narration": "The goalie drives a hearse. One player is a teacher. And Joe Gaetjens, washes dishes, in New York.", "shots": [
+    {"bg": "street", "hit": "hearse", "items": [
+     ["car", {"x": 130, "y": 20, "s": 1.05, "col": "#1C1A26"}],
+     ["hearse", {"x": -290, "y": 20, "s": 0.92, "pose": "wave", "face": "flat"}],
+     ["text", {"s": "GOALIE", "y": -1080, "px": 180, "col": "cap", "at": "goalie", "pop": 1}]]},
+    {"at": "one", "bg": {"place": "room", "wall": "#2F5F4A", "floor": "#6B4E36"}, "items": [
+     ["board", {"x": 160, "y": -760, "w": 600, "h": 380, "label": "MATH", "v": "2 + 2", "hang": 0}],
+     ["teach", {"x": -210, "s": 0.95, "pose": "point", "face": "happy"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#C9D8DE", "floor": "#6A7A88"}, "hit": "washes", "items": [
+     ["dish", {"x": -110, "s": 1, "pose": "scrub", "face": [["start", "tired"], ["new", "smug"]], "hold": ["plates", {"n": 1, "s": 0.55}, "both"]}],
+     ["table", {"x": 240, "y": 10, "w": 380}],
+     ["plates", {"x": 240, "y": -190, "n": 12}],
+     ["text", {"s": "JOE", "y": -1100, "px": 210, "col": "cap", "at": "joe", "pop": 1}]]}]},
+  {"type": "toon", "narration": "The odds are five hundred to one. And England attacks. Again, and again. The hearse driver stops everything.", "shots": [
+    {"bg": "pitch", "cam": [40, -560, 1.03], "hit": "stops", "snd": [["kick", "attacks", 0.5], ["kick", "again#2", 0.5], ["kick", "driver", 0.5]], "items": [
+     ["goal", {"x": 170, "y": -120, "w": 720, "h": 440}],
+     ["keeper", {"x": 170, "s": 0.95, "flip": 1, "pose": [[0, "goalie"], ["again", "keeper"], ["again#2", "goalie"], ["stops", "keeper"]], "face": [[0, "worry"], ["again", "yell"], ["stops", "happy"]]}],
+     ["ball", {"kind": "soccer", "size": 42, "spin": 9, "at": "attacks", "fly": [["attacks", "again", [-620, -100], [90, -520], 120], ["again#2", "again#2+.4", [-620, -200], [80, -600], 120], ["driver", "stops", [-620, -100], [90, -520], 80]], "trail": 1}],
+     ["text", {"s": "500 TO 1", "y": -1070, "px": 190, "col": "bad", "at": "five", "to": "again", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Then a shot comes in. Joe dives, head first. The ball touches his head. And, it's in!", "shots": [
+    {"bg": "pitch", "cam": [40, -540, 1.05], "hit": "in#2", "snd": [["kick", "shot", 0.6], ["crowd", "in#2", 0.6]], "items": [
+     ["goal", {"x": 220, "y": -120, "w": 680, "h": 440}],
+     ["eng", {"num": "1", "c1": "#FFD23A", "x": 330, "y": -40, "s": 0.85, "flip": 1, "pose": [[0, "goalie"], ["in#2", "cover"]], "face": [[0, "focus"], ["in#2", "shock"]]}],
+     ["joe", {"x": [[0, -420], ["dives", -300], ["head", -120]], "s": 1, "pose": [[0, "run"], ["dives", "dive"]], "face": "yell"}],
+     ["ball", {"kind": "soccer", "size": 44, "spin": 9, "at": "shot", "fly": [["shot", "touches", [-620, -900], [60, -420], 60], ["touches", "in#2", [60, -420], [260, -330], 40]], "trail": 1}],
+     ["text", {"s": "GOAL!", "y": -1070, "px": 230, "col": "good", "at": "in#2", "pop": 1}],
+     ["confetti", {"at": "in#2"}]]}]},
+  {"type": "toon", "narration": "USA one. England zero. Final. It's one of the biggest shocks in World Cup history.", "shots": [
+    {"bg": "pitch", "hit": "final", "items": [
+     ["board", {"y": -900, "w": 920, "h": 400, "label": "USA|ENGLAND", "v": "1 - 0", "col": "good"}],
+     ["joe", {"x": -210, "s": 0.92, "pose": "cheer", "face": "happy"}],
+     ["eng", {"x": 210, "s": 0.92, "flip": 1, "pose": "sad", "face": "sad"}]]}]},
+  {"type": "toon", "narration": "So be nice to the guy washing dishes. You never know. Because once...", "shots": [
+    {"bg": {"place": "room", "wall": "#C9D8DE", "floor": "#6A7A88"}, "cam": [0, -600, 1.03], "items": [
+     ["table", {"x": 240, "y": 10, "w": 380}],
+     ["plates", {"x": 240, "y": -190, "n": 10}],
+     ["dish", {"x": -170, "s": 1, "pose": [[0, "scrub"], ["know", "hips"]], "face": [[0, "flat"], ["know", "smug"]]}]]}]}
+ ]
+}

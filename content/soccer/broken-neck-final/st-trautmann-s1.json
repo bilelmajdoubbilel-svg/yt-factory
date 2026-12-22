@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-trautmann-s1",
+ "title": "He Won the FA Cup With a Broken Neck #shorts",
+ "summary": "1956 FA Cup Final: Manchester City goalkeeper Bert Trautmann broke his neck with about a quarter of an hour left, kept playing and won 3-1. The X-ray came three days later.",
+ "tags": ["bert trautmann", "broken neck", "1956 fa cup final", "manchester city", "goalkeeper", "weird football facts", "soccer stories"],
+ "sources": [
+  "The 1956 final, no substitutes, 3-1, the X-ray three days later with five dislocated vertebrae and one cracked in two, and the years as a prisoner of war (Wikipedia, Bert Trautmann): https://en.wikipedia.org/wiki/Bert_Trautmann"
+ ],
+ "cast": {
+  "bert": {"base": "keeper", "num": "1", "skin": 0, "hairc": 3},
+  "blue": {"base": "sc-blue", "num": "9", "skin": 0},
+  "city": {"base": "sc-red", "num": "7", "skin": 0},
+  "doc": "doctor",
+  "prince": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "hairc": 3}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He won the final, with a broken neck.", "shots": [
+    {"bg": "pitch", "cam": [0, -620, 1.05], "hit": "broken", "snd": [["crack", "broken", 0.5]], "items": [
+     ["rays", {"y": -500}],
+     ["bert", {"x": 0, "s": 1.05, "r": 0, "pose": [[0, "cheer"], ["broken", "eyes"]], "face": [[0, "happy"], ["broken", "hurt"]]}],
+     ["trophy", {"x": 260, "s": 0.8}],
+     ["text", {"s": "BROKEN NECK", "y": -1130, "px": 150, "col": "bad", "at": "broken", "pop": 1}]]}]},
+  {"type": "toon", "narration": "England, {1956|nineteen fifty-six}. The cup final. Manchester City is winning, three to one. The goalie is Bert Trautmann. He used to be a German prisoner of war.", "shots": [
+    {"bg": "pitch", "hit": "winning", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "MAN CITY|BIRMINGHAM", "v": "3 - 1", "to": "goalie"}],
+     ["bert", {"x": 0, "s": 0.95, "pose": [[0, "goalie"], ["bert", "hips"]], "face": [[0, "focus"], ["bert", "smug"]]}],
+     ["text", {"s": "BERT", "y": -1080, "px": 220, "col": "cap", "at": "bert", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Fifteen minutes left. He dives at a player's feet. And a knee, hits his neck.", "shots": [
+    {"bg": "pitch", "cam": [0, -520, 1.08], "hit": "hits", "snd": [["crack", "hits", 0.7]], "items": [
+     ["blue", {"x": [[0, 460], ["feet", 230]], "s": 1, "flip": 1, "pose": [[0, "run"], ["feet", "kickback"], ["hits", "stand"]], "face": [[0, "focus"], ["hits", "shock"]]}],
+     ["bert", {"x": [[0, -380], ["dives", -300], ["feet", -120]], "s": 1, "pose": [[0, "goalie"], ["dives", "dive"], ["hits+.2", "lie"]], "face": [[0, "focus"], ["dives", "yell"], ["hits", "hurt"]]}],
+     ["ball", {"kind": "soccer", "x": [[0, 330], ["feet", 120]], "y": -40, "size": 42, "spin": -6}],
+     ["flash", {"at": "hits"}],
+     ["text", {"s": "CRACK", "y": -960, "px": 230, "col": "bad", "at": "hits", "pop": 1, "r": -8}]]}]},
+  {"type": "toon", "narration": "He can barely stand. He can barely see. But there are no substitutes. If he goes off, they play with ten. So, he stays.", "shots": [
+    {"bg": "pitch", "cam": [0, -640, 1.03], "hit": "stays", "items": [
+     ["goal", {"x": 0, "y": -100, "w": 800, "h": 500}],
+     ["bert", {"x": 0, "s": 1, "sway": 3, "pose": [[0, "sad"], ["see", "eyes"], ["stays", "goalie"]], "face": [[0, "hurt"], ["stays", "focus"]]}],
+     ["text", {"s": "SUBS: 0", "y": -1110, "px": 190, "col": "bad", "at": "no", "to": "so", "pop": 1}],
+     ["fog", {"v": [[0, 0.15], ["see", 0.45], ["but", 0.1]]}]]}]},
+  {"type": "toon", "narration": "And he keeps saving. Holding his neck, with one hand. City wins!", "shots": [
+    {"bg": "pitch", "cam": [0, -580, 1.05], "hit": ["saving", "wins"], "snd": [["kick", 0.05, 0.5], ["crowd", "wins", 0.6]], "items": [
+     ["goal", {"x": 60, "y": -110, "w": 760, "h": 470}],
+     ["bert", {"x": 40, "s": 1, "flip": 1, "pose": [[0, "goalie"], ["saving", "keeper"], ["holding", "eyes"], ["wins", "cheer"]], "face": [[0, "focus"], ["saving", "yell"], ["holding", "hurt"], ["wins", "happy"]]}],
+     ["ball", {"kind": "soccer", "size": 44, "spin": 9, "at": 0, "fly": [0, "saving", [-620, -200], [-40, -700], 100], "trail": 1, "to": "holding"}],
+     ["text", {"s": "CHAMPIONS", "y": -1090, "px": 170, "col": "cap", "at": "wins", "pop": 1}],
+     ["confetti", {"at": "wins"}]]}]},
+  {"type": "toon", "narration": "He gets his medal. Prince Philip says, your neck looks crooked. Three days later, he finally gets an X-ray. It's broken.", "shots": [
+    {"bg": "pitch", "cam": [0, -720, 1.02], "hit": "crooked", "items": [
+     ["prince", {"x": -230, "s": 1, "pose": [[0, "stand"], ["your", "point"]], "face": [[0, "happy"], ["your", "worry"]]}],
+     ["bert", {"x": 220, "s": 1, "flip": 1, "pose": [[0, "hips"], ["neck", "eyes"]], "face": [[0, "happy"], ["neck", "hurt"]]}],
+     ["bubble", {"s": "YOUR NECK|LOOKS CROOKED", "x": -10, "y": -1130, "px": 84, "at": "your", "pop": 1}]]},
+    {"at": "three", "bg": {"place": "room", "wall": "#9FB8C8", "floor": "#6A7A88"}, "cam": [0, -680, 1.0], "hit": "broken", "snd": [["cc0:error-buzz-soft", "broken", 0.4]], "items": [
+     ["calendar", {"x": 0, "y": -1010, "top": "WAIT", "big": "+3", "to": "x-ray", "drop": 1}],
+     ["doc", {"x": -240, "s": 0.98, "pose": [["start", "think"], ["broken", "cover"]], "face": [["start", "flat"], ["broken", "shock"]]}],
+     ["bert", {"x": 230, "s": 0.98, "flip": 1, "pose": [["start", "stand"], ["broken", "shrug"]], "face": [["start", "flat"], ["broken", "shock"]]}],
+     ["text", {"s": "BROKEN", "y": -1110, "px": 220, "col": "bad", "at": "broken", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Next time you stay home with a sore throat, remember Bert. Because...", "shots": [
+    {"bg": "pitch", "cam": [0, -620, 1.05], "items": [
+     ["rays", {"y": -500}],
+     ["bert", {"x": 0, "s": 1.05, "pose": [[0, "wave"], ["because", "cheer"]], "face": "smug"}],
+     ["trophy", {"x": 260, "s": 0.8}]]}]}
+ ]
+}

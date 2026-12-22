@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-barbados-s1",
+ "title": "Why This Team Scored an Own Goal to Win #shorts",
+ "summary": "27 January 1994, Barbados against Grenada: a strange rule made a golden goal count double, so Barbados scored in its own net to force extra time, then defended both goals.",
+ "tags": ["barbados grenada 1994", "own goal to win", "golden goal", "caribbean cup", "soccer history", "weird football facts", "soccer stories"],
+ "sources": [
+  "27 January 1994, the two-goal requirement, the golden goal worth two, Sealey's own goal at 87 minutes, both goals defended, 4-2 and James Clarkson's quote (Wikipedia, Barbados v Grenada, 1994 Caribbean Cup qualification): https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada_(1994_Caribbean_Cup_qualification)"
+ ],
+ "cast": {
+  "bar": {"base": "sc-yellow", "num": "5"},
+  "bar2": {"base": "sc-yellow", "num": "9"},
+  "gre": {"base": "sc-green", "num": "10"},
+  "gre2": {"base": "sc-green", "num": "6", "skin": 4},
+  "gk": {"base": "keeper", "skin": 5, "num": "1"},
+  "coach": {"base": "coach", "c1": "#2F9A54", "hatc": "#2F9A54", "skin": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This team scored in its own goal. On purpose. To win.", "shots": [
+    {"bg": "pitch", "cam": [20, -560, 1.05], "hit": ["own", "win"], "snd": [["kick", "scored", 0.7]], "items": [
+     ["goal", {"x": 170, "y": -120, "w": 720, "h": 440}],
+     ["gk", {"x": 330, "s": 0.9, "flip": 1, "pose": [[0, "stand"], ["win", "cheer"]], "face": "happy"}],
+     ["bar", {"x": -190, "s": 1, "pose": [[0, "kickback"], ["scored", "kick", 0.1], ["purpose", "hips"], ["win", "cheer"]], "face": [[0, "yell"], ["purpose", "smug"]]}],
+     ["ball", {"kind": "soccer", "size": 46, "spin": 9, "fly": ["scored", "own", [60, -190], [240, -430], 60], "trail": 1}],
+     ["text", {"s": "OWN GOAL", "y": -1060, "px": 180, "col": "bad", "at": "own", "to": "win", "pop": 1}],
+     ["text", {"s": "TO WIN?!", "y": -1060, "px": 200, "col": "good", "at": "win", "pop": 1}]]}]},
+  {"type": "toon", "narration": "{1994|Nineteen ninety-four}. Barbados against Grenada. Barbados must win by two goals, or they're out.", "shots": [
+    {"bg": "pitch", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "BARBADOS|GRENADA", "v": [[0, "0 - 0"], ["win", "2 - 0"]], "col": [[0, "led"], ["win", "good"]]}],
+     ["bar", {"x": -200, "s": 0.92, "pose": "hips", "face": [[0, "focus"], ["must", "worry"]]}],
+     ["gre", {"x": 210, "s": 0.92, "flip": 1, "pose": "hips", "face": "smug"}]]}]},
+  {"type": "toon", "narration": "But there's a weird rule. If it goes to extra time, the winning goal, counts, as, two.", "shots": [
+    {"bg": "plain", "hit": "two", "items": [
+     ["paper", {"y": -760, "w": 820, "h": 660, "top": "THE RULES", "head": "EXTRA TIME:", "px": 96, "rows": 0}],
+     ["text", {"s": "1 GOAL = 2 GOALS", "y": -680, "px": 66, "col": "#B0202A", "sw": 0, "at": "winning", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": -120, "y": -540, "size": 60, "spin": 2, "at": "winning", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": 120, "y": -540, "size": 60, "spin": 2, "at": "two", "pop": 1}],
+     ["bar", {"x": 0, "y": 50, "s": 0.58, "pose": [[0, "think"], ["two", "point"]], "face": [[0, "flat"], ["two", "shock"]]}]]}]},
+  {"type": "toon", "narration": "Barbados leads, two nothing. Then Grenada scores. Two, one. Seven minutes left. But then, somebody does the math.", "shots": [
+    {"bg": "pitch", "hit": "scores", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": [[0, "BARBADOS|GRENADA"], ["seven", "TIME LEFT"]], "v": [[0, "2 - 0"], ["scores", "2 - 1"], ["seven", "7:00"]], "col": [[0, "good"], ["scores", "bad"]]}],
+     ["bar", {"x": -200, "s": 0.92, "pose": [[0, "cheer"], ["scores", "cover"]], "face": [[0, "happy"], ["scores", "shock"]]}],
+     ["gre", {"x": 210, "s": 0.92, "flip": 1, "pose": [[0, "sad"], ["scores", "cheer"]], "face": [[0, "sad"], ["scores", "happy"]]}]]},
+    {"at": "but", "bg": {"place": "dark", "col": "#FFD23A"}, "cam": [0, -720, 1.08], "hit": "math", "snd": [["cc0:success-chime", "math", 0.4]], "items": [
+     ["bar", {"x": 0, "s": 1.06, "pose": [["start", "think"], ["math", "point"]], "face": [["start", "worry"], ["math", "smug"]]}],
+     ["text", {"s": "2 - 2 = EXTRA TIME", "y": -1130, "px": 100, "col": "cap", "at": "does", "pop": 1}]]}]},
+  {"type": "toon", "narration": "So he turns around, and smashes it into his own net. Two, two. Extra time!", "shots": [
+    {"bg": "pitch", "cam": [20, -560, 1.05], "hit": "own", "snd": [["kick", "smashes", 0.8]], "items": [
+     ["goal", {"x": 170, "y": -120, "w": 720, "h": 440}],
+     ["gk", {"x": 350, "s": 0.9, "flip": 1, "pose": [[0, "stand"], ["own", "wave"]], "face": "smug"}],
+     ["bar", {"x": -190, "s": 1, "flip": [[0, 1], ["around", 0]], "pose": [[0, "hips"], ["around", "kickback"], ["smashes", "kick", 0.1], ["two", "cheer"]], "face": [[0, "smug"], ["smashes", "yell"], ["two", "happy"]]}],
+     ["ball", {"kind": "soccer", "x": 50, "y": -40, "size": 46, "to": "smashes"}],
+     ["ball", {"kind": "soccer", "size": 46, "spin": 9, "at": "smashes", "fly": ["smashes", "own", [60, -190], [240, -430], 60], "trail": 1}],
+     ["text", {"s": "2 - 2", "y": -1060, "px": 230, "col": "cap", "at": "two", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Now Grenada gets it. One goal, in either net, saves them. So for three minutes, Barbados defends, both, goals.", "shots": [
+    {"bg": "plain", "hit": "both", "items": [
+     ["split", {"a": {"bg": "pitch", "items": [["goal", {"x": 0, "y": -120, "w": 560, "h": 420}], ["bar", {"s": 0.95, "pose": "keeper", "face": "yell"}], ["text", {"s": "OUR GOAL", "y": -1060, "px": 72}]]}, "b": {"bg": "pitch", "items": [["goal", {"x": 0, "y": -120, "w": 560, "h": 420}], ["bar2", {"s": 0.95, "pose": "keeper", "face": "yell"}], ["text", {"s": "THEIR GOAL", "y": -1060, "px": 66, "col": "cap"}]]}}]]}]},
+  {"type": "toon", "narration": "It works. Extra time. Barbados scores. It counts as two. They're through!", "shots": [
+    {"bg": "pitch", "hit": "scores", "snd": [["crowd", "scores", 0.55]], "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "BARBADOS|GRENADA", "v": [[0, "2 - 2"], ["scores", "3 - 2"], ["two", "4 - 2"]], "col": [[0, "led"], ["scores", "good"]]}],
+     ["bar2", {"x": -200, "s": 0.92, "pose": [[0, "run"], ["scores", "cheer"]], "face": "happy"}],
+     ["gre", {"x": 210, "s": 0.92, "flip": 1, "pose": [[0, "run"], ["scores", "cover"]], "face": "shock"}],
+     ["confetti", {"at": "scores"}]]}]},
+  {"type": "toon", "narration": "Grenada's coach says, \"I feel cheated.\" And he has a point. Because...", "shots": [
+    {"bg": "pitch", "cam": [0, -720, 1.05], "items": [
+     ["coach", {"x": 0, "s": 1.02, "pose": [[0, "shrug"], ["point", "point"]], "face": [[0, "angry"], ["point", "sad"]]}],
+     ["bubble", {"s": "I FEEL|CHEATED.", "x": 60, "y": -1130, "px": 110, "at": "feel", "pop": 1}]]}]}
+ ]
+}
