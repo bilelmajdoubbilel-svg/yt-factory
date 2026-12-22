@@ -1,0 +1,106 @@
+# The five sports channels: how a week gets made
+
+Read this first in every planning run, then `content/HOOKS.md` and each channel's `content/<id>/LESSONS.md` if it exists.
+RUNBOOK.md describes the three old channels (money, history, hidden). They are closed: never post to them again.
+
+## The channels
+
+| id | Channel | Short, US Eastern | Owner's time (UTC+1) | id prefix | mood | Calendar colour |
+|---|---|---|---|---|---|---|
+| soccer | Stoppage Time Tales | 8:00 am | 2 pm | `st-` | bright | 5 |
+| baseball | Ninth Inning Files | 10:00 am | 4 pm | `ni-` | vintage | 11 |
+| football | Fourth and Strange | 7:00 pm | 1 am next day | `fs-` | drive | 10 |
+| basketball | Airball Archives | 8:00 pm | 2 am next day | `hb-` | tension | 6 |
+| hockey | Thin Ice Stories | 9:00 pm | 3 am next day | `ti-` | cold | 7 |
+
+Long videos go out at 3:00 pm Eastern. In summer the owner's times are one hour earlier.
+The slots are a test: two channels in the morning, three in the evening, because the studies disagree. Compare after
+four weeks of posts and move a channel only on its own numbers.
+
+## What the owner asked for
+
+- One Short a day on each channel from 28 December 2026, and one long video every 2 days in total from 4 January 2027,
+  rotating: basketball, football, soccer, baseball, hockey. That was the approval; do not ask again.
+- Crazy hooks, funny animation, Voice 1 (`narrator`). They liked this look and voice: keep both.
+- Free only. Nothing that costs money, runs on credits or expires. Never copy a real person's voice.
+- Never publish what they have said no to. Secrets stay in GitHub secrets, and private stats stay out of this public repo.
+
+## The week, step by step
+
+1. **Health.** `python3 pipeline/story.py week <last Monday>` and `state/published.json`: did everything go out? Read failed
+   `publish` and `record` runs (`gh api repos/bilelmajdoubbilel-svg/yt-factory/actions/runs`) and fix the cause first.
+2. **Learn.** `python3 pipeline/learn.py`. Write one dated line per channel in `content/<id>/LESSONS.md`: what beat that
+   channel's own median and why. Under 5 posts, say it is too early and change nothing.
+3. **Choose stories.** Seven per channel. The test: can you say the craziest true thing in under 10 words, and would a
+   person who does not follow the sport still want to know why? Tie one or two to that week's real events (playoffs, drafts,
+   anniversaries). Never repeat a story: look in `content/<id>/` first.
+4. **Check facts.** Open at least one solid page per story (Wikipedia page, league site, newspaper, SABR, Hall of Fame) and
+   copy the exact address into `sources` with what it proves. Never write an address from memory. If two sources
+   disagree, say "about" or leave it out. No rumours, nothing about private life, no quote you did not read.
+5. **Write** `content/<id>/<slug>/<prefix><name>-s1.json` (format below), 90 to 115 spoken words, 35 to 48 seconds.
+6. **Look.** `python3 pipeline/story.py check <files>`, two scripts at a time, then open `build/sheets/<id>.png`. Fix faces hidden by bubbles,
+   words running off paper, anything behind the captions, empty frames, a first frame that does not show the hook.
+7. **Queue** `python3 pipeline/story.py queue <id> <name>=<date> ...`, commit, push to main. The `record` workflow adds the
+   voice within the hour (one job per channel, about 7 minutes per Short) and pushes "Record new scripts".
+   Once a script is recorded, changing its words needs a new recording: delete its `recording` key.
+8. **Calendar.** One event per video at its posting time (time zone America/New_York), title `<Channel>: <title>` without #shorts,
+   10 minutes, free, no reminders, colour above. Update the planned events instead of adding second ones.
+9. **Tell the owner** in one short message: next week's titles by channel, what worked, anything only they can do.
+
+Uploads happen 2 days ahead (`publish.yml`, daily 12:17 UTC, private until the slot), so Monday's videos must be on main,
+recorded, before Saturday 12:17 UTC. Aim to stay 14 days ahead. A channel posts only while `channels/<id>.json` says `"ready": true`.
+
+## Long videos (16:9, 6 to 8 minutes)
+
+Why they matter: from 1 February 2027 a new channel needs 8,000 watch hours in a year, or 20 million Shorts views in
+90 days, to earn. Turn the Short that did best into the long one: the same story with the before, the after and two
+related stories. The storyteller draws portrait only today; widen `view()` in `assets/hoops/toon.js` before the first
+long video, and send that first one to the owner before it goes out.
+
+## Script format
+
+```json
+{"format": "short", "channel": "hockey", "mood": "cold", "id": "ti-x-s1", "title": "... #shorts", "summary": "...",
+ "tags": [], "sources": ["what it proves (site): https://..."],
+ "cast": {"mark": {"base": "prisoner", "num": "9", "skin": 1}},
+ "scenes": [{"type": "toon", "narration": "In {1982|nineteen eighty-two}, ...", "shots": [
+   {"bg": "gridiron snow grey", "cam": [0, -640, 1.0], "hit": "tractor", "items": [
+     ["mark", {"x": -200, "s": 1, "pose": [[0, "stand"], ["tractor", "shrug"]], "face": "smug"}],
+     ["text", {"s": "4:45 LEFT", "y": -1100, "px": 170, "col": "cap", "at": "tractor", "pop": 1}]]},
+   {"at": "and", "bg": "plain", "items": []}]}]}
+```
+
+- `{shown|spoken}`: the caption shows the left side, the voice reads the right side. Always do this for numbers.
+- **Times** are seconds after the shot starts, or a cue: `"word"`, `"word+.2"`, `"word#2"` (second time it is said), `"end"`, `"start"`. A cue is
+  a word as SHOWN in that scene, lower case, no punctuation. Every shot after the first needs `at`, in spoken order.
+- **Any number can move**: `"x": [[0, -400], ["runs", 200]]`. Poses, faces and words step the same way.
+- **Shot**: `bg`, `cam` [x, y, zoom] (default [0, -640, .9]; close talk [0, -720, 1.05]), `hit` (camera punch on a cue), `snd` [[name, time, volume]], `items`.
+- **Common to every item**: x, y (0 is the ground, up is negative, a man at s 1 is 880 tall), s, r, flip, at, to, pop, drop, slide "l"/"r",
+  shake, sway, bob, trail, spin, sil. `fly`: [t0, t1, [x, y], [x, y], height] or a list of them.
+- **Words** use `z` for size, `px` for letters, `col` cap / good / bad / ink / hex. At most 3 words on screen.
+- **Places**: arena gridiron diamond pitch rink room factory street road river plain dark, plus the words snow window panels lockers outdoor empty flash
+  day dusk night grey morning. Or an object: `{"place": "room", "wall": "#5A4630", "lockers": "#7A1319"}`.
+- **Things**: ball (kind football / baseball / puck / soccer / hoops) bat posts goal cup wcup trophy coin clock calendar paper sign phone bill jar bucket tractor car plane
+  octopus dog parcel firework light card bubble thought arrow map gear pins plates table bars whistle cross check board tally text num stamp tv split rays glow
+  house tree bed crowd mitt door patch stage hoop group. Weather and effects: snow rain fog confetti dark flash tint static.
+- **Poses**: stand hips cheer arms point up down sad think shrug wave run walk crouch sit kneel hold lift read windup cock throw bat swing follow kickback kick dive lie phone
+  yell cover eyes cross skate slap shoot goalie keeper push shiver scrub grab. **Faces**: flat happy smug sad shock angry yell worry shy tired sleep focus hurt.
+- **Wardrobe** (`assets/hoops/cast.json`, use directly or as a `base`): fb- old- bb- hk- goalie- sc- bk- colours, keeper, umpire, ref, sc-ref, bk-ref, suit, suit-brown,
+  coach, worker, prisoner, guard, cop, doctor, man, man2, woman, kid. Skin 0 to 5, hairc 0 to 5, or a colour.
+- **Sounds**: crack kick puck whistle ring skate boom crowd, and `cc0:<file name>` from `assets/sfx-cc0`.
+- Copy the layout of a finished one: `content/hockey/six-overtimes`, `content/football/heidi-game`, `content/soccer/149-own-goals`.
+
+## Layout rules learned the hard way
+
+- Shorts hide things at the top 220 px, the right 150 px and the bottom 420 px. Captions sit at about y 1450, so nothing
+  important below y -100 in the middle of the picture.
+- Big words go at y -1100. A scoreboard goes at y -920 with people at s .92. A bubble goes at y -1110 with cam y -720.
+- The first frame shows the impossible picture, not a man standing still. The last shot is the first shot again, and the last
+  line runs into the first line.
+- Logos, team names on shirts and real faces are never drawn. Colours and numbers are enough.
+
+## Story bank (facts not all checked yet)
+
+David Ayres the emergency goalie; Jacques Plante's mask; Muggsy Bogues blocks Patrick Ewing; the college dunk ban; the erased Super Bowl I
+tapes; the Ice Bowl; the Euro 1968 coin toss; the World Cup hidden in a shoebox; the fastest red card; the referee who sent himself
+off; the Stanley Cup used as a flower pot; Zaire's free kick in 1974.

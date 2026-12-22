@@ -23,6 +23,19 @@ Openings of the first three Shorts:
 | Money | This man won and lost the same NBA game. | Impossible Claim |
 | 19-18 | An NBA team once scored 18 points. In the whole game. | The Statistic |
 
+Openings that worked on paper for the other sports (week of 28 December 2026). Reuse the shape, never the story:
+
+| Shape | Example |
+|---|---|
+| A nobody decides something huge | A prisoner on a tractor decided an NFL game. / A dishwasher beat England, at the World Cup. |
+| The opposite of what should happen | He threw 12 perfect innings. And lost. / This team scored in its own goal. On purpose. To win. |
+| A number nobody believes | He scored three goals, in 21 seconds. / This team lost a football game, 222 to nothing. |
+| The wrong place | This NHL team played a game inside a prison. / In Detroit, hockey fans throw real octopuses on the ice. |
+| Everyday thing, strange cause | Red cards exist, because of a traffic light. / Every major league baseball is rubbed with secret mud. |
+| It makes no sense until the end | This baseball player was traded, for himself. |
+
+Do not open two channels with the same shape on the same day, and do not use one shape on a channel twice in a row.
+
 ## Voice
 
 The owner wants nothing that can expire, run out or cost money (22 Dec 2026). So no credit-based voices: Adam
