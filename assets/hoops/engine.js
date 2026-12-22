@@ -1,6 +1,6 @@
 /* Airball Archives look: a canvas cartoon engine. draw(t) is a pure function of time, so every render is identical.
    Script scene types (all numbers and labels come from the script JSON "data"):
-   hook, tall, under, rise, fall, quote, choice. World units: ground y = 0, a 7'1" player is 760 tall, rim at 1073. */
+   hook, tall, under, rise, fall, quote, choice, or the story's own (assets/hoops/stories/). World units: ground y = 0, a 7'1" player is 760 tall, rim at 1073. */
 (function () {
 'use strict';
 const W = 1080, H = 1920, INK = '#120A24';
@@ -61,7 +61,7 @@ function ball(x, y, r, a = 0) {
 }
 
 // ---------- LED board: 5x7 dots
-const F57 = { '0': '01110100011000110001100011000101110', '1': '00100011000010000100001000010001110', '2': '01110100010000100010001000100011111', '3': '11111000100010000010000011000101110', '4': '00010001100101010010111110001000010', '5': '11111100001111000001000011000101110', '6': '00110010001000011110100011000101110', '7': '11111000010001000100010000100001000', '8': '01110100011000101110100011000101110', '9': '01110100011000101111000010001001100', '%': '11000110010001000100010001001100011', '/': '00000000010001000100010001000000000', ' ': '0'.repeat(35) };
+const F57 = { '0': '01110100011000110001100011000101110', '1': '00100011000010000100001000010001110', '2': '01110100010000100010001000100011111', '3': '11111000100010000010000011000101110', '4': '00010001100101010010111110001000010', '5': '11111100001111000001000011000101110', '6': '00110010001000011110100011000101110', '7': '11111000010001000100010000100001000', '8': '01110100011000101110100011000101110', '9': '01110100011000101111000010001001100', '%': '11000110010001000100010001001100011', '/': '00000000010001000100010001000000000', '-': '00000000000000011111000000000000000', ':': '00000001000010000000001000010000000', ' ': '0'.repeat(35) };
 function led(s, cx, cy, dot, col, glow = 1) {
   const n = s.length * 6 - 1, x0 = cx - n * dot / 2, y0 = cy - 3.5 * dot;
   for (const pass of [0, 1]) for (let i = 0; i < s.length; i++) for (let k = 0; k < 35; k++) {
@@ -136,11 +136,13 @@ function rimFront(hit = -9, t = 0) { const s = Math.max(0, t - hit), sh = hit > 
 function face(o, t) {                       // local units: head about 150 tall, centre 0,0, 3/4 view facing right
   const sk = o.skin || C.skin, sd = o.skin2 || C.skin2, lk = o.look || [0, 0], bl = o.blush || 0;
   const blink = (t * .37 + .3 + (o.seed || 0) * .31) % 1 < .045 ? 1 : 0, lid = Math.max(o.lid ?? .12, blink);
+  if (o.hair === 'afro') path('M-66,18 C-104,-6 -104,-60 -76,-88 C-66,-126 -18,-142 14,-134 C54,-138 88,-108 90,-72 C104,-48 92,-20 72,-10Z', o.hairc || '#1B1018', INK, 15);
   path('M-54,-14 C-60,-66 -30,-86 8,-86 C48,-86 66,-58 64,-22 C70,-6 66,10 62,22 C60,58 38,80 8,80 C-26,80 -48,52 -52,18Z', sk, INK, 15);
   ctx.save(); ctx.clip(new Path2D('M-54,-14 C-60,-66 -30,-86 8,-86 C48,-86 66,-58 64,-22 C70,-6 66,10 62,22 C60,58 38,80 8,80 C-26,80 -48,52 -52,18Z'));
   path('M-70,-90 L-22,-90 C-40,-20 -34,50 4,90 L-70,90Z', sd); if (bl) for (const x of [-14, 50]) { const g = ctx.createRadialGradient(x, 26, 0, x, 26, 30); g.addColorStop(0, `rgba(255,70,60,${.75 * bl})`); g.addColorStop(1, 'rgba(255,70,60,0)'); ctx.fillStyle = g; ctx.fillRect(x - 30, -4, 60, 60); }
   ctx.restore();
-  path(o.hair === 'kid' ? 'M-62,-6 C-78,-84 -34,-112 14,-106 C62,-104 78,-70 66,-34 C40,-54 10,-58 -20,-50 C-30,-36 -34,-20 -36,-2Z' : 'M-58,2 C-70,-66 -46,-104 8,-104 C56,-104 74,-70 66,-38 C44,-60 -4,-62 -30,-50 C-36,-34 -36,-16 -38,2Z', o.hairc || '#1B1018', INK, 9);
+  if (o.hair === 'afro') path('M-60,8 C-72,-52 -44,-96 8,-96 C54,-96 74,-66 67,-36 C44,-58 -2,-62 -30,-50 C-40,-34 -38,-14 -42,6Z', o.hairc || '#1B1018');
+  else path(o.hair === 'kid' ? 'M-62,-6 C-78,-84 -34,-112 14,-106 C62,-104 78,-70 66,-34 C40,-54 10,-58 -20,-50 C-30,-36 -34,-20 -36,-2Z' : 'M-58,2 C-70,-66 -46,-104 8,-104 C56,-104 74,-70 66,-38 C44,-60 -4,-62 -30,-50 C-36,-34 -36,-16 -38,2Z', o.hairc || '#1B1018', INK, 9);
   path('M-52,6 C-72,-4 -74,34 -50,34Z', sk, INK, 9);
   const eyes = [[4, -10, 17, 20], [44, -10, 14, 19]];
   eyes.forEach(([x, y, rx, ry], i) => {
@@ -150,6 +152,7 @@ function face(o, t) {                       // local units: head about 150 tall,
   });
   const b = o.brow || 0, bi = o.browIn || 0; ctx.strokeStyle = '#1B1018'; ctx.lineWidth = 10; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-14, -38 - b * 10); ctx.quadraticCurveTo(4, -46 - b * 12, 20, -38 - b * 10 - bi * 9); ctx.moveTo(35, -38 - b * 10 - bi * 9); ctx.quadraticCurveTo(48, -46 - b * 12, 60, -37 - b * 10); ctx.stroke();
   path('M30,0 C40,14 42,22 30,24 C22,26 16,24 16,18', null, sd, 7);
+  if (o.glasses) { ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.fillStyle = 'rgba(190,230,255,.28)'; ctx.beginPath(); ctx.roundRect(-22, -36, 48, 50, 18); ctx.moveTo(30, -18); ctx.roundRect(28, -36, 42, 50, 18); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-22, -14); ctx.lineTo(-52, -4); ctx.stroke(); }
   const m = o.mouth || 'flat', mx = 26, my = 48;
   if (o.stache !== false && o.hair !== 'kid') path(`M${mx - 26},${my - 11} C${mx - 10},${my - 19} ${mx + 12},${my - 19} ${mx + 26},${my - 11}`, null, '#1B1018', 7);
   if (m === 'smile') path(`M${mx - 28},${my} C${mx - 10},${my + 6} ${mx + 12},${my + 5} ${mx + 28},${my - 3} C${mx + 22},${my + 25} ${mx - 14},${my + 29} ${mx - 28},${my}Z`, '#FFFDF7', INK, 8);
@@ -175,7 +178,8 @@ function player(p, t) {
   // torso
   ctx.save(); ctx.translate(...sh); ctx.rotate(a);
   const T = 'M-62,-8 C-70,60 -56,130 -60,226 L62,226 C66,130 72,60 64,-6 L40,-14 C34,20 -2,22 -12,-16Z';
-  path('M-16,-60 L38,-60 L42,0 C24,16 0,14 -18,-2Z', sd, INK, 14); path(T, c1, INK, 17); ctx.save(); ctx.clip(new Path2D(T)); path('M30,-20 L80,-20 L80,230 L34,230 C52,140 52,60 30,-20Z', c2); path('M-14,-20 C-4,28 38,26 44,-16', null, tr, 15); path('M-64,216 L66,216', null, tr, 18); ctx.restore();
+  path('M-16,-60 L38,-60 L42,0 C24,16 0,14 -18,-2Z', sd, INK, 14); path(T, c1, INK, 17); ctx.save(); ctx.clip(new Path2D(T)); path('M30,-20 L80,-20 L80,230 L34,230 C52,140 52,60 30,-20Z', c2); if (p.stripes) for (let x = -58; x < 70; x += 30) { ctx.fillStyle = p.stripes; ctx.fillRect(x, -30, 14, 270); } path('M-14,-20 C-4,28 38,26 44,-16', null, tr, 15); path('M-64,216 L66,216', null, tr, 18); ctx.restore();
+  if (p.chest) { ctx.save(); ctx.translate(4, 112); if (p.flip) ctx.scale(-1, 1); text(p.chest, 0, 0, p.chest.length > 6 ? 35 : p.chest.length > 4 ? 42 : 56, tr, { sw: 11, stroke: INK }); ctx.restore(); }
   if (p.num) { ctx.save(); ctx.translate(2, 146); if (p.flip) ctx.scale(-1, 1); text(p.num, 0, 0, 96, tr, { sw: 12, stroke: INK }); ctx.restore(); }
   ctx.translate(12, -96); ctx.rotate((p.hr || 0) * Math.PI / 180 - a * .6); ctx.scale(p.hs || 1, p.hs || 1); face(Object.assign({ skin: sk, skin2: sd, seed: p.seed }, p.f || {}), t); ctx.restore();
   if (p.ball) ball(...p.ball, 58, p.ba || 0);
@@ -301,6 +305,20 @@ const S = {
   }
 };
 
+// ---------- story scenes live in assets/hoops/stories/<story>.js: HOOPS.story(kit => ({ scenes, noVig }))
+const NOVIG = ['choice'];
+// ---------- drawing shared by the stories, in screen space
+function panel(x0, x1, col, k) {                    // a flat colour field with slow rays, in screen space
+  const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.beginPath(); c.rect(x0, 0, x1 - x0, H); c.clip();
+  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, col[0]); g.addColorStop(1, col[1]); c.fillStyle = g; c.fillRect(x0, 0, x1 - x0, H);
+  c.translate(540, 860); c.fillStyle = 'rgba(255,255,255,.055)';
+  for (let i = 0; i < 14; i++) { const a = i / 14 * 6.283 + k * .14; c.beginPath(); c.moveTo(0, 0); c.lineTo(Math.cos(a) * 1700, Math.sin(a) * 1700); c.lineTo(Math.cos(a + .22) * 1700, Math.sin(a + .22) * 1700); c.fill(); }
+  c.restore();
+}
+function label(s, x, y, px, col, p = 1, a = 0) { if (p <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(p, p); text(s, 0, 0, px, col, { sw: px * .22 }); c.restore(); }
+function stamp(s, x, y, px, col, u, a = -.1) { const p = pr(u, 0, .16, 'out'); if (u <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(mix(2.3, 1, p), mix(2.3, 1, p)); c.globalAlpha = p; c.font = `${px}px HoopsDisplay`; const w = c.measureText(s).width / 2 + px * .35; rr(-w, -px * .74, w * 2, px * 1.42, 18); c.fillStyle = 'rgba(18,10,36,.82)'; c.fill(); c.lineWidth = 14; c.strokeStyle = col; c.stroke(); text(s, 0, px * .37, px, col, { sw: 0 }); c.restore(); }
+const KIT = { get ctx() { return ctx; }, get host() { return HOST; }, W, H, INK, C, G, E, clamp, mix, pr, kf, rnd, wob, path, text, rr, ball, board, led, cam, arena, shadow, hoop, rimFront, RIM, player, hands, flight, burst, under, over, panel, label, stamp };
+
 // ---------- captions
 function captions(t) {
   const g = TL.captions.find(c => t >= c.start - .03 && t < c.end); if (!g) return;
@@ -315,9 +333,9 @@ function draw(t) {
   const n = w => w.toLowerCase().replace(/[^a-z0-9%]/g, ''), cue = w => { const m = s.words.find(x => n(x.text) === n(w)); if (!m) throw new Error('cue not found: ' + w + ' in scene ' + s.id); return m.start; };
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.lineCap = 'round'; ctx.clearRect(0, 0, W, H);
   S[s.type](k, d, cue, s.data || {});
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (s.type !== 'choice') ctx.drawImage(G.vig, 0, 0, W, H);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) ctx.drawImage(G.vig, 0, 0, W, H);
   const cut = i > 0 ? k : 9; if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, W, H); }   // a flash on the cut
   captions(t);
 }
-window.HOOPS = { init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; build(); }, draw };
+window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; build(); }, draw };
 })();

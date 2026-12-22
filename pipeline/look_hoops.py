@@ -67,6 +67,8 @@ def make_sfx(out):
 def plan(sc):
     d = sc.get("data") or {}
     pct = lambda k: f"{d.get(k)}%"
+    if "sfx" in sc:      # a story with its own scenes lists its own effects in the script
+        return [tuple(x) for x in sc["sfx"]]
     return {
         "hook": [("crowd", None, 0, .20), ("cc0:impact-soft-1", None, .02, .5), ("cc0:whoosh-short", "secret", -.2, .3), ("cc0:stamp-thud", "secret", .24, .6), ("cc0:whoosh-soft", "And", -.12, .3)],
         "tall": [("cc0:whoosh-soft", None, 0, .22), ("cc0:pop-1", "over", .25, .35), ("clank", "awful", .87, .34), ("bounce", "awful", 1.75, .3), ("cc0:error-buzz-soft", "One", .55, .28)],
@@ -90,6 +92,9 @@ def main(script_path, build_dir, channel_path):
         shutil.copy(A / f, assets / f)
     for f in ("hoops-display.woff2", "hoops-text.woff2"):
         shutil.copy(A / "fonts" / f, assets / "fonts" / f)
+    story = script.get("story")
+    if story:
+        shutil.copy(A / "stories" / f"{story}.js", assets / "story.js")
     make_sfx(assets / "sfx")
     total = round(tl["total"] + .15, 3)
     for spec, sc in zip(script["scenes"], tl["scenes"]):
@@ -123,7 +128,7 @@ def main(script_path, build_dir, channel_path):
     <meta charset="UTF-8" />
     <meta name="viewport" content="width={W}, height={H}" />
     <script src="assets/gsap.min.js"></script>
-    <script src="assets/engine.js"></script>
+    <script src="assets/engine.js"></script>{chr(10) + '    <script src="assets/story.js"></script>' if story else ""}
     <style>
       @font-face {{ font-family:'HoopsDisplay'; src:url('assets/fonts/hoops-display.woff2') format('woff2'); }}
       @font-face {{ font-family:'HoopsText'; src:url('assets/fonts/hoops-text.woff2') format('woff2'); }}

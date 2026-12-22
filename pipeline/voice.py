@@ -7,9 +7,16 @@ Example: "It costs {$1.50|a dollar fifty} since {1985|nineteen eighty-five}."
 Each sentence is synthesised separately (natural prosody, exact sentence
 boundaries). Word times inside a sentence are estimated from spoken length,
 with extra weight for commas and full stops.
+
+A script can bring its own recording instead (a voice made outside the robot, such as Adam):
+"recording": {"audio": "<id>.adam.mp3", "words": "<id>.adam.words.json", "tempo": 1.06}, both files beside
+the script. The words file is a list of [start seconds, word] heard in the recording. Long pauses are
+trimmed, so the pace matches the other videos and the pictures follow the real words.
 """
+import difflib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -148,12 +155,194 @@ def word_weights(tokens):
     return ws
 
 
-def main(script_path, out_dir):
-    from kokoro_onnx import Kokoro
+REC_SR = 48000
+REC_GAP = {"word": 0.2, "sentence": 0.26, "scene": 0.24}   # longest silence kept in a recording
+NUM_WORDS = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), map(str, range(13))))
 
+
+def _key(w):
+    k = re.sub(r"[^a-z0-9]", "", w.lower())
+    return NUM_WORDS.get(k, k)
+
+
+def match_words(tokens, heard):
+    """Start time in the recording for every script word, by lining the script up with what was heard."""
+    a = [_key(d) for d, _ in tokens]
+    b = [_key(w) for _, w in heard]
+    at = [None] * len(a)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for i in range(blk.size):
+            at[blk.a + i] = float(heard[blk.b + i][0])
+    missing = [tokens[i][0] for i, v in enumerate(at) if v is None]
+    if len(missing) > 0.15 * len(a):
+        sys.exit(f"recording does not match the script; not heard: {missing}")
+    for i, v in enumerate(at):               # a misheard word sits evenly between its neighbours
+        if v is None:
+            lo = i - 1
+            hi = next((j for j in range(i + 1, len(at)) if at[j] is not None), None)
+            t0 = at[lo] if lo >= 0 else 0.0
+            at[i] = t0 + ((at[hi] - t0) / (hi - lo) if hi is not None else 0.25)
+    if missing:
+        print("recording: placed by its neighbours:", missing)
+    return at
+
+
+def silences(x, sr, thresh_db=-38, min_len=0.12):
+    """[(start, end)] in seconds where the recording is quiet."""
+    n = int(0.01 * sr)
+    m = len(x) // n
+    rms = np.sqrt(np.mean(x[:m * n].reshape(m, n) ** 2, axis=1) + 1e-12)
+    quiet = rms < 10 ** (thresh_db / 20)
+    out, i = [], 0
+    while i < m:
+        if quiet[i]:
+            j = i
+            while j < m and quiet[j]:
+                j += 1
+            if (j - i) * 0.01 >= min_len:
+                out.append((i * 0.01, j * 0.01))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def from_recording(script, base, out_dir):
+    rec = script["recording"]
+    tempo = float(rec.get("tempo", 1.0))
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(base / rec["audio"]), "-af", f"atempo={tempo}",
+                          "-ac", "1", "-ar", str(REC_SR), "-f", "f32le", "-"], check=True, stdout=subprocess.PIPE).stdout
+    x = np.frombuffer(raw, dtype=np.float32).copy()
+    x *= 0.89 / (float(np.max(np.abs(x))) or 1.0)
+    heard = [(t / tempo, w) for t, w in json.loads((base / rec["words"]).read_text())]
+    scenes = [tokenize(s["narration"]) for s in script["scenes"]]
+    flat = [tok for s in scenes for tok in s]
+    at = match_words(flat, heard)
+    first, k = {}, 0                          # word index -> what starts there
+    for si, toks in enumerate(scenes):
+        for sent in split_sentences(toks):
+            first[k] = "sentence"
+            k += len(sent)
+        first[k - len(toks)] = "scene"
+    first[0] = "lead"
+    quiet = silences(x, REC_SR)
+    # which word each pause leads into: phrase starts and pauses are lined up in order, because the
+    # heard times are rough next to a pause
+    phrase = [i for i in range(len(flat)) if i == 0 or re.search(r"[.,:;!?]$", flat[i - 1][0])]
+    best = {(0, 0): (0.0, None)}
+    for p in range(len(phrase) + 1):
+        for g in range(len(quiet) + 1):
+            opts = []
+            if p:
+                opts.append((best[p - 1, g][0] + 0.6, "p"))
+            if g:
+                opts.append((best[p, g - 1][0] + 0.3, "g"))
+            if p and g:
+                i, e = phrase[p - 1], quiet[g - 1][1]
+                if abs(at[i] - e) < 0.98 and (i + 1 >= len(at) or at[i + 1] > e - 0.12):
+                    opts.append((best[p - 1, g - 1][0] + abs(at[i] - e), "m"))
+            if opts:
+                best[p, g] = min(opts)
+    gap_of, p, g = {}, len(phrase), len(quiet)
+    while p or g:
+        step = best[p, g][1]
+        if step == "m":
+            gap_of[phrase[p - 1]] = g - 1
+        p, g = p - (step in "pm"), g - (step in "gm")
+    for g, (_, e) in enumerate(quiet):
+        if g not in gap_of.values():
+            i = min(range(len(at)), key=lambda j: abs(at[j] - e))
+            if i not in gap_of and abs(at[i] - e) < 0.3:
+                gap_of[i] = g
+    for i, g in gap_of.items():
+        at[i] = quiet[g][1]
+    for i in range(1, len(at)):
+        at[i] = max(at[i], at[i - 1] + 0.06)
+    owner = {g: i for i, g in gap_of.items()}
+    end_speech = quiet[-1][0] if quiet and quiet[-1][1] > len(x) / REC_SR - 0.05 else len(x) / REC_SR
+
+    pieces, marks = [], []                    # marks: (time in the recording, time in the result)
+    pos, t = 0.0, 0.0
+
+    def keep(a, b):
+        nonlocal t
+        seg = x[int(a * REC_SR):int(b * REC_SR)].copy()
+        f = int(0.006 * REC_SR)
+        if len(seg) > 2 * f:
+            seg[:f] *= np.linspace(0, 1, f, dtype=np.float32)
+            seg[-f:] *= np.linspace(1, 0, f, dtype=np.float32)
+        marks.append((a, t))
+        pieces.append(seg)
+        t += len(seg) / REC_SR
+        marks.append((b, t))
+
+    def hush(sec):
+        nonlocal t
+        pieces.append(np.zeros(int(sec * REC_SR), dtype=np.float32))
+        t += int(sec * REC_SR) / REC_SR
+
+    def out_time(v):
+        prev = marks[0]
+        for m in marks:
+            if m[0] >= v:
+                return prev[1] + (v - prev[0]) if m[0] - prev[0] > 0 else m[1]
+            prev = m
+        return prev[1]
+
+    scene_of_first = {}
+    k = 0
+    for si, toks in enumerate(scenes):
+        scene_of_first[k] = si
+        k += len(toks)
+    hush(LEAD_IN)
+    if quiet and quiet[0][0] < 0.02:
+        pos = max(0.0, quiet[0][1] - 0.03)
+    for g, (a, b) in enumerate(quiet):
+        if b <= pos + 0.05 or a >= end_speech:
+            continue
+        i = owner.get(g)
+        kind = first.get(i, "word") if i is not None else "word"
+        want = REC_GAP.get(kind, REC_GAP["word"])
+        if kind == "scene":
+            sc = script["scenes"][scene_of_first[i] - 1]
+            want += float(sc.get("hold", 0.05))
+        if b - a <= want and kind != "scene":
+            continue
+        keep(pos, min(b, a + 0.05))
+        hush(max(0.0, want - 0.08))
+        pos = max(a, b - 0.03)
+    keep(pos, min(len(x) / REC_SR, end_speech + 0.05))
+    hush(SCENE_GAP + float(script["scenes"][-1].get("hold", 0.3)))
+    times = [out_time(v) for v in at]
+    scenes_out, k = [], 0
+    starts = []
+    for toks in scenes:
+        starts.append(times[k] if k else 0.0)
+        k += len(toks)
+    k = 0
+    for si, toks in enumerate(scenes):
+        s0 = starts[si]
+        s1 = starts[si + 1] if si + 1 < len(starts) else t
+        ws = []
+        for j, (disp, _) in enumerate(toks):
+            nxt = times[k + j + 1] if j + 1 < len(toks) else min(s1, times[k + j] + 0.6)
+            ws.append({"text": disp, "start": round(times[k + j] - s0, 3), "end": round(nxt - s0, 3)})
+        k += len(toks)
+        scenes_out.append({"id": f"s{si + 1:02d}", "type": script["scenes"][si]["type"], "start": round(s0, 3),
+                           "duration": round(s1 - s0, 3), "words": ws})
+        print(f"s{si + 1:02d} {script['scenes'][si]['type']:<10} {s1 - s0:6.2f}s", flush=True)
+    sf.write(out_dir / "assets" / "voice.wav", np.concatenate(pieces), REC_SR, subtype="PCM_16")
+    (out_dir / "timeline.json").write_text(json.dumps({"total": round(t, 3), "scenes": scenes_out}, indent=1))
+    print(f"total {t:.2f}s (recorded voice)")
+
+
+def main(script_path, out_dir):
     script = json.loads(Path(script_path).read_text())
     out_dir = Path(out_dir)
     (out_dir / "assets").mkdir(parents=True, exist_ok=True)
+    if script.get("recording"):
+        return from_recording(script, Path(script_path).parent, out_dir)
+    from kokoro_onnx import Kokoro
     kokoro = Kokoro(str(MODEL_DIR / "kokoro-v1.0.onnx"), str(MODEL_DIR / "voices-v1.0.bin"))
     voice = script.get("voice", "am_michael")
     speed = float(script.get("speed", 1.0))
