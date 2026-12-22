@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-prison-s1",
+ "title": "The NHL Team That Played in a Prison #shorts",
+ "summary": "2 February 1954: the Detroit Red Wings played outdoors inside Marquette Branch Prison in Michigan, against the inmates. It was 18-0 after one period, and the first outdoor game an NHL team ever played.",
+ "tags": ["marquette prison game", "detroit red wings", "gordie howe", "first outdoor nhl game", "nhl history", "weird hockey facts", "hockey stories"],
+ "sources": [
+  "2 February 1954, the warden's invitation, 21 degrees, 18-0 after one period, the first outdoor game by an NHL team (Wikipedia, 1954 Detroit Red Wings prison game): https://en.wikipedia.org/wiki/1954_Detroit_Red_Wings_prison_game",
+  "The players lent to the prison team and the honey bucket trophy (Michiganology): https://michiganology.org/stories/red-wings-vs-marquette-prison-pirates"
+ ],
+ "cast": {
+  "wing": {"base": "hk-red", "num": "9"},
+  "wing2": {"base": "hk-red", "num": "7", "skin": 1},
+  "boss": {"base": "suit", "fat": 1, "hat": "fedora", "hatc": "#3A4568"},
+  "warden": {"base": "guard", "stache": 1},
+  "p1": {"base": "prisoner", "num": "21"},
+  "p2": {"base": "prisoner", "num": "48", "skin": 4},
+  "p3": {"base": "prisoner", "num": "33", "skin": 1, "stache": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This NHL team played a game inside a prison. Against the prisoners.", "shots": [
+    {"bg": "rink outdoor", "cam": [0, -640, 1.0], "hit": "prison", "snd": [["skate", 0.1, 0.4]], "items": [
+     ["wing", {"x": -230, "s": 1, "pose": [[0, "skate"], ["against", "stand"]], "face": [[0, "flat"], ["against", "worry"]], "look": [0.8, 0]}],
+     ["p1", {"x": 220, "s": 1, "flip": 1, "at": 0, "pose": [[0, "skate"], ["against", "wave"]], "face": [[0, "smug"], ["against", "happy"]]}],
+     ["text", {"s": "PRISON GAME", "y": -1130, "px": 150, "col": "cap", "at": "prison", "pop": 1}]]}]},
+  {"type": "toon", "narration": "The boss of the Detroit Red Wings visits a prison. The warden says, bring your team here! He says, sure. He thinks it will never happen.", "shots": [
+    {"bg": {"place": "room", "wall": "#5B6272", "floor": "#3A3F4C"}, "cam": [0, -720, 1.02], "items": [
+     ["warden", {"x": -220, "s": 1, "pose": [[0, "hips"], ["bring", "arms"]], "face": "happy"}],
+     ["boss", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "hips"], ["sure", "wave"], ["thinks", "shrug"]], "face": [[0, "flat"], ["sure", "smug"]]}],
+     ["bubble", {"s": "COME AND|PLAY US!", "x": -70, "y": -1130, "px": 100, "at": "bring", "to": "he", "pop": 1}],
+     ["bubble", {"s": "SURE...", "x": 120, "y": -1110, "px": 120, "at": "sure", "pop": 1, "tail": 1}]]}]},
+  {"type": "toon", "narration": "It happens. February {1954|nineteen fifty-four}. The Red Wings walk into a maximum security prison. With Gordie Howe.", "shots": [
+    {"bg": {"place": "room", "wall": "#5B6272", "floor": "#3A3F4C"}, "cam": [0, -640, 1.0], "hit": "maximum", "snd": [["cc0:error-buzz-soft", "maximum", 0.3]], "items": [
+     ["calendar", {"x": 0, "y": -1040, "top": "FEB", "big": 2, "to": "maximum", "drop": 1}],
+     ["stamp", {"s": "MAX SECURITY", "at": "maximum", "y": 400}],
+     ["wing2", {"x": [[0, -700], ["walk", -330]], "s": 0.95, "pose": [[0, "walk"], ["maximum", "stand"]], "face": "worry"}],
+     ["wing", {"x": [[0, -400], ["walk", 0]], "s": 1, "pose": [[0, "walk"], ["maximum", "stand"], ["gordie", "hips"]], "face": [[0, "worry"], ["gordie", "smug"]]}],
+     ["warden", {"x": 310, "s": 0.95, "flip": 1, "pose": "wave", "face": "happy"}]]}]},
+  {"type": "toon", "narration": "The rink is outside. It's {21|twenty-one} degrees. And the home team, well, they are always home.", "shots": [
+    {"bg": "rink outdoor", "cam": [0, -640, 0.98], "hit": "always", "items": [
+     ["snow", {"n": 60}],
+     ["num", {"v": 21, "fmt": "#°F", "y": -1110, "px": 240, "col": "#9FE3FF", "at": "21", "to": "and", "pop": 1}],
+     ["text", {"s": "HOME TEAM", "y": -1130, "px": 170, "col": "cap", "at": "home", "pop": 1}],
+     ["p1", {"x": -300, "s": 0.95, "pose": [[0, "shiver"], ["always", "wave"]], "face": [[0, "tired"], ["always", "happy"]]}],
+     ["p2", {"x": 0, "y": 40, "s": 0.95, "pose": [[0, "shiver"], ["always", "shrug"]], "face": [[0, "tired"], ["always", "smug"]]}],
+     ["p3", {"x": 300, "s": 0.95, "flip": 1, "pose": [[0, "shiver"], ["always", "wave"]], "face": [[0, "tired"], ["always", "happy"]]}]]}]},
+  {"type": "toon", "narration": "After one period, it's {18|eighteen} to nothing. So they stop counting. And the pros start playing for the prisoners.", "shots": [
+    {"bg": "rink outdoor", "hit": "stop", "snd": [["puck", 0.4, 0.5], ["puck", "18", 0.5]], "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "DETROIT|PRISON", "v": [[0, "0 - 0"], ["18-.2", "9 - 0"], ["18+.2", "18 - 0"], ["stop", "? - ?"]], "col": [[0, "led"], ["18", "bad"]]}],
+     ["p1", {"x": 210, "s": 0.92, "flip": 1, "pose": [[0, "goalie"], ["18", "cover"], ["pros", "cheer"]], "face": [[0, "focus"], ["18", "shock"], ["pros", "happy"]]}],
+     ["wing", {"x": [[0, -210], ["pros", -210], ["prisoners", 0]], "s": 0.92, "pose": [[0, "shoot"], ["stop", "shrug"], ["pros", "wave"]], "face": [[0, "yell"], ["stop", "smug"], ["pros", "happy"]]}]]}]},
+  {"type": "toon", "narration": "At the end, the prisoners give Detroit a trophy. It's a bucket. From a prison cell. It's, the toilet.", "shots": [
+    {"bg": "rink outdoor", "cam": [0, -640, 1.02], "hit": ["bucket", "toilet"], "snd": [["cc0:success-chime", "trophy", 0.4], ["cc0:error-buzz-soft", "toilet", 0.4]], "items": [
+     ["p1", {"x": -260, "s": 0.98, "pose": [[0, "arms"], ["toilet", "shrug"]], "face": [[0, "happy"], ["toilet", "smug"]]}],
+     ["wing", {"x": 270, "s": 0.98, "flip": 1, "pose": [[0, "cheer"], ["toilet", "cover"]], "face": [[0, "happy"], ["toilet", "shock"]]}],
+     ["rays", {"y": 400, "at": "trophy", "to": "toilet"}],
+     ["bucket", {"x": 0, "y": -260, "s": 1.3, "at": "trophy", "drop": 1}],
+     ["text", {"s": "TROPHY", "y": -1100, "px": 190, "col": "cap", "at": "trophy", "to": "toilet", "pop": 1}],
+     ["text", {"s": "TOILET", "y": -1100, "px": 200, "col": "bad", "at": "toilet", "pop": 1}]]}]},
+  {"type": "toon", "narration": "It was the first outdoor game any NHL team ever played. And when it was over, only one team could go home. Because...", "shots": [
+    {"bg": "rink outdoor", "cam": [0, -640, 1.0], "items": [
+     ["text", {"s": "FIRST OUTDOOR GAME", "y": -1130, "px": 110, "col": "cap", "at": "first", "to": "and", "pop": 1}],
+     ["wing", {"x": -230, "s": 1, "pose": [[0, "hips"], ["home", "wave"]], "face": "happy", "look": [0.8, 0]}],
+     ["p1", {"x": 220, "s": 1, "flip": 1, "pose": [[0, "hips"], ["home", "sad"]], "face": [[0, "happy"], ["home", "sad"]]}]]}]}
+ ]
+}

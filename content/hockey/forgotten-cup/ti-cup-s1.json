@@ -1,0 +1,80 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-cup-s1",
+ "title": "They Forgot the Stanley Cup on the Side of the Road #shorts",
+ "summary": "1924: the Montreal Canadiens' car stalled on a hill on the way to a party. They put the Stanley Cup on the curb, pushed, and drove away without it. Nearly an hour later it was still there.",
+ "tags": ["stanley cup", "montreal canadiens", "1924", "forgotten stanley cup", "leo dandurand", "nhl history", "weird hockey facts", "hockey stories"],
+ "sources": [
+  "The 1924 Canadiens, Leo Dandurand's stalled Model T, the Cup left on the curb and found nearly an hour later (NHL.com, the Stanley Cup's strange past): https://www.nhl.com/news/stanley-cup-has-strange-and-colorful-past"
+ ],
+ "cast": {
+  "leo": {"base": "suit", "hat": "fedora", "hatc": "#3A4568"},
+  "p1": {"base": "suit-brown", "hat": "flat", "hatc": "#54402E"},
+  "p2": {"base": "man2", "c1": "#8A2A3A", "hat": "flat", "hatc": "#3A3044", "skin": 0},
+  "guard": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#26232F", "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "They won the Stanley Cup. And forgot it, on the side of the road.", "shots": [
+    {"bg": "road snow night", "cam": [0, -560, 1.05], "hit": "forgot", "snd": [["cc0:whoosh-short", "forgot", 0.4]], "items": [
+     ["glow", {"x": -210, "y": -230, "size": 380, "col": "255,230,150"}],
+     ["cup", {"x": -210, "s": 1.25}],
+     ["car", {"x": [[0, 150], ["forgot", 260], ["road", 1000]], "s": 0.95, "roll": 6}],
+     ["snow", {"n": 50}],
+     ["text", {"s": "OOPS.", "y": -1080, "px": 210, "col": "bad", "at": "forgot", "pop": 1}]]}]},
+  {"type": "toon", "narration": "{1924|Nineteen twenty-four}. The Montreal Canadiens are the champions. So they grab the Cup, get in a car, and drive to a party.", "shots": [
+    {"bg": "street night", "cam": [0, -640, 1.0], "items": [
+     ["text", {"s": "1924", "y": -1120, "px": 200, "col": "cap", "pop": 1, "to": "so"}],
+     ["leo", {"x": -230, "s": 0.95, "pose": "cheer", "face": "happy"}],
+     ["cup", {"x": 10, "y": 30, "s": 0.95}],
+     ["p1", {"x": 220, "s": 0.95, "flip": 1, "pose": "cheer", "face": "yell"}],
+     ["confetti", {"to": "so"}]]},
+    {"at": "get", "bg": "road snow night", "items": [
+     ["car", {"x": [["start", -800], ["party", 40], ["end", 120]], "s": 1.05, "roll": 6}],
+     ["cup", {"x": [["start", -800], ["party", 40], ["end", 120]], "y": -375, "s": 0.55}],
+     ["snow", {"n": 40}],
+     ["bubble", {"s": "PARTY!", "x": 60, "y": -930, "px": 130, "at": "party", "pop": 1}]]}]},
+  {"type": "toon", "narration": "But there's a hill. And the car stops. So everybody gets out, to push.", "shots": [
+    {"bg": "road snow night", "cam": [0, -600, 1.0], "hit": "stops", "snd": [["cc0:error-buzz-soft", "stops", 0.4]], "items": [
+     ["stage", {"x": 120, "y": 160, "w": 1700, "h": 160, "r": -9, "col": "#E9EFF8"}],
+     ["car", {"x": [[0, -500], ["stops", 110]], "y": [[0, 60], ["stops", -40]], "r": -9, "s": 1.0, "roll": [[0, 6], ["stops", 0]], "shake": 0}],
+     ["fog", {"v": 0.15, "at": "stops"}],
+     ["leo", {"x": -330, "y": 40, "s": 0.95, "at": "everybody", "pop": 1, "pose": [["everybody", "stand"], ["push", "push"]], "face": [["everybody", "worry"], ["push", "yell"]]}],
+     ["p2", {"x": -470, "y": 80, "s": 0.95, "at": "gets", "pop": 1, "pose": [["gets", "stand"], ["push", "push"]], "face": "angry"}],
+     ["text", {"s": "PUT... PUT...", "x": 60, "y": -1080, "px": 120, "at": "stops", "to": "so", "pop": 1}],
+     ["snow", {"n": 40}]]}]},
+  {"type": "toon", "narration": "But somebody is holding the Stanley Cup. So he puts it down, on the curb. Just for a second.", "shots": [
+    {"bg": "road snow night", "cam": [0, -640, 1.03], "hit": "down", "items": [
+     ["p1", {"x": -130, "s": 1.02, "pose": [[0, "hold"], ["puts", "kneel"], ["just", "wave"]], "face": [[0, "worry"], ["just", "smug"]]}],
+     ["cup", {"x": [[0, -10], ["puts", 20], ["down", 210]], "y": [[0, -430], ["puts", -430], ["down", 0]], "s": 0.95}],
+     ["bubble", {"s": "JUST FOR|A SECOND", "x": 40, "y": -1120, "px": 96, "at": "just", "pop": 1}],
+     ["snow", {"n": 40}]]}]},
+  {"type": "toon", "narration": "They push. The car starts! Everybody jumps in, and they drive away. To the party.", "shots": [
+    {"bg": "road snow night", "cam": [0, -580, 1.0], "hit": "starts", "snd": [["cc0:success-chime", "starts", 0.35]], "items": [
+     ["cup", {"x": -330, "y": 30, "s": 0.95}],
+     ["leo", {"x": 60, "s": 0.9, "to": "jumps", "pose": [[0, "push"], ["starts", "cheer"]], "face": [[0, "yell"], ["starts", "happy"]]}],
+     ["car", {"x": [[0, 390], ["jumps", 390], ["drive", 420], ["party", 1300]], "s": 0.95, "roll": [[0, 0], ["starts", 7]]}],
+     ["arrow", {"a": [-120, -760], "b": [-300, -480], "bend": -0.3, "col": "bad", "at": "drive"}],
+     ["text", {"s": "UM... GUYS?", "x": -60, "y": -900, "px": 120, "col": "cap", "at": "drive", "pop": 1}],
+     ["snow", {"n": 40}]]}]},
+  {"type": "toon", "narration": "Then, somebody asks. Where's the Cup? They race back. It's been almost an hour. And it's still there. All alone.", "shots": [
+    {"bg": "room night", "cam": [0, -720, 1.02], "hit": "cup", "items": [
+     ["leo", {"x": -220, "s": 1, "pose": [[0, "cheer"], ["asks", "stand"], ["cup", "cover"]], "face": [[0, "happy"], ["asks", "flat"], ["cup", "shock"]]}],
+     ["p1", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "cheer"], ["cup", "eyes"]], "face": [[0, "happy"], ["cup", "yell"]]}],
+     ["bubble", {"s": "WHERE'S|THE CUP?", "x": -80, "y": -1130, "px": 104, "at": "where's", "pop": 1}]]},
+    {"at": "they", "bg": "road snow night", "cam": [0, -560, 1.05], "hit": "still", "snd": [["cc0:success-chime", "still", 0.45]], "items": [
+     ["cup", {"x": -210, "s": 1.15}],
+     ["clock", {"x": -190, "y": -900, "size": 150, "min": [["start", 0], ["hour", 0.95]], "to": "and"}],
+     ["glow", {"x": -210, "y": -230, "size": 400, "at": "still"}],
+     ["car", {"x": [["start", 900], ["still", 270]], "s": 0.95, "flip": 1, "roll": 7}],
+     ["snow", {"n": 50}]]}]},
+  {"type": "toon", "narration": "Today, the Stanley Cup has its own bodyguards. I wonder why. Oh, right...", "shots": [
+    {"bg": "plain", "cam": [0, -600, 1.03], "items": [
+     ["rays", {"y": -450}],
+     ["cup", {"x": 0, "s": 1.3}],
+     ["guard", {"x": -290, "s": 0.98, "pose": "cross", "face": "angry"}],
+     ["guard", {"x": 290, "s": 0.98, "flip": 1, "skin": 4, "pose": "cross", "face": "angry"}],
+     ["text", {"s": "DO NOT FORGET", "y": -1100, "px": 130, "col": "bad", "at": "wonder", "pop": 1}]]}]}
+ ]
+}

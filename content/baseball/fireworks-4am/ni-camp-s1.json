@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-camp-s1",
+ "title": "The 4 A.M. Fireworks That Made People Call 911 #shorts",
+ "summary": "4 July 1985: the Mets and the Braves played 19 innings through the night in Atlanta. Pitcher Rick Camp hit the only home run of his career to save the game, and the fireworks went off at about 4 am.",
+ "tags": ["rick camp", "july 4 1985", "atlanta braves", "new york mets", "19 innings", "mlb history", "weird baseball facts", "baseball stories"],
+ "sources": [
+  "Rick Camp's only career home run in the 18th inning, two outs, two strikes, and the 16-13 final in 19 innings and the calls to 911 (Wikipedia, Rick Camp Game): https://en.wikipedia.org/wiki/Rick_Camp_Game",
+  "The rain delays, the 3:55 am finish, the fireworks and the calls to the police (SABR, July 4, 1985): https://sabr.org/gamesproj/game/july-4-1985-fireworks-and-rain-mets-braves-engage-in-a-holiday-epic/"
+ ],
+ "cast": {
+  "camp": {"base": "bb-white", "num": "37", "logo": "A", "skin": 0, "stache": 1, "fat": 1},
+  "met": {"base": "bb-blue", "c1": "#B9BEC9", "leg": "#B9BEC9", "num": "38"},
+  "boss": {"base": "coach", "c1": "#1C2F5E", "hatc": "#1C2F5E"},
+  "nana": {"base": "woman", "c1": "#8FA5C0", "leg": "#8FA5C0", "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "At four in the morning, a baseball game made people call {911|nine one one}.", "shots": [
+    {"bg": "street night", "cam": [0, -680, 0.98], "hit": "911", "snd": [["boom", 0.05, 0.6], ["boom", 0.65, 0.5], ["boom", "baseball", 0.5], ["boom", "people", 0.5]], "items": [
+     ["firework", {"x": -260, "y": -1180, "at": 0}],
+     ["firework", {"x": 240, "y": -1240, "at": 0.6, "col": "bad"}],
+     ["firework", {"x": -80, "y": -1120, "at": "baseball", "col": "good"}],
+     ["firework", {"x": 280, "y": -1160, "at": "people"}],
+     ["nana", {"x": -160, "s": 1, "pose": [[0, "cover"], ["people", "phone"]], "face": "yell"}],
+     ["clock", {"x": 260, "y": -560, "size": 150, "min": 0, "hour": 4}]]}]},
+  {"type": "toon", "narration": "It starts on the Fourth of July, {1985|nineteen eighty-five}. Atlanta against the Mets. It rains. It stops. It rains again. Nobody can win.", "shots": [
+    {"bg": "diamond night", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "ATLANTA|NEW YORK", "v": [[0, "0 - 0"], ["rains", "8 - 8"], ["win", "10 - 10"]]}],
+     ["camp", {"x": -210, "s": 0.92, "pose": [[0, "hips"], ["rains", "shiver"]], "face": [[0, "happy"], ["rains", "tired"]]}],
+     ["met", {"x": 210, "s": 0.92, "flip": 1, "pose": [[0, "hips"], ["rains", "shiver"]], "face": [[0, "happy"], ["rains", "tired"]]}],
+     ["rain", {"at": "rains", "to": "stops"}],
+     ["rain", {"at": "rains#2"}]]}]},
+  {"type": "toon", "narration": "Eighteenth inning. Atlanta is losing. Two outs. And there's nobody left to bat. Except the pitcher.", "shots": [
+    {"bg": "diamond night", "cam": [0, -700, 1.0], "hit": "pitcher", "items": [
+     ["boss", {"x": -220, "s": 1, "pose": [[0, "think"], ["nobody", "shrug"], ["pitcher", "point"]], "face": [[0, "worry"], ["nobody", "shock"]]}],
+     ["camp", {"x": 230, "s": 1, "flip": 1, "at": "nobody", "slide": "r", "pose": [["nobody", "stand"], ["pitcher", "shrug"]], "face": "shock"}],
+     ["text", {"s": "18TH INNING", "y": -1150, "px": 130, "col": "cap", "to": "except"}],
+     ["bubble", {"s": "ME?!", "x": 200, "y": -1100, "px": 130, "at": "pitcher", "pop": 1, "tail": 1}]]}]},
+  {"type": "toon", "narration": "Rick Camp. He has never hit a home run in his life. Strike one. Strike two.", "shots": [
+    {"bg": "diamond night", "cam": [0, -600, 1.02], "snd": [["cc0:whoosh-short", "one", 0.5], ["cc0:whoosh-short", "two", 0.5]], "items": [
+     ["camp", {"x": -40, "s": 1.02, "pose": [[0, "bat"], ["one", "swing", 0.08], ["one+.3", "bat", 0.15], ["two", "swing", 0.08]], "hold": ["bat", {}], "face": "worry"}],
+     ["num", {"v": 0, "fmt": "HOME RUNS: #", "y": -1130, "px": 120, "at": "never", "to": "strike"}],
+     ["ball", {"size": 38, "spin": 12, "fly": [["strike", "one+.1", [700, -560], [-620, -520], 20], ["strike#2", "two+.1", [700, -560], [-620, -520], 20]], "at": "strike", "trail": 1}],
+     ["tally", {"n": 2, "cols": 2, "gap": 210, "y": -1080, "text": "X", "col": "bad", "from": "one", "till": "two+.4", "at": "strike"}]]}]},
+  {"type": "toon", "narration": "He swings. Oh my! It's gone! The game is tied!", "shots": [
+    {"bg": "diamond night", "cam": [0, -600, 1.02], "hit": "swings", "snd": [["crack", "swings+.05", 0.9], ["crowd", "gone", 0.6]], "items": [
+     ["camp", {"x": -40, "s": 1.02, "pose": [[0, "bat"], ["swings", "swing", 0.08], ["gone", "cheer"]], "hold": ["bat", {}], "face": [[0, "focus"], ["swings", "yell"], ["my", "shock"], ["gone", "happy"]]}],
+     ["ball", {"size": 44, "spin": 9, "at": "swings", "fly": ["swings+.05", "gone+.3", [200, -560], [560, -1560], 120], "trail": 1}],
+     ["text", {"s": "GONE!", "y": -1110, "px": 230, "col": "good", "at": "gone", "pop": 1}],
+     ["confetti", {"at": "gone"}]]}]},
+  {"type": "toon", "narration": "So they play one more. New York scores five. And who makes the last out? Rick Camp.", "shots": [
+    {"bg": "diamond night", "hit": "rick", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": [[0, "19TH INNING"], ["rick", "ATLANTA|NEW YORK"]], "v": [[0, "11 - 11"], ["five", "11 - 16"], ["rick", "13 - 16"]], "col": [[0, "led"], ["rick", "bad"]]}],
+     ["camp", {"x": 0, "s": 0.95, "pose": [[0, "stand"], ["rick", "sad"]], "hold": ["bat", {"r": 70}], "face": [[0, "worry"], ["rick", "sad"]]}]]}]},
+  {"type": "toon", "narration": "It ends at {3:55|three fifty-five}. But Atlanta promised fireworks. So...", "shots": [
+    {"bg": "street night", "cam": [0, -680, 0.95], "snd": [["boom", "so", 0.5]], "items": [
+     ["clock", {"x": 260, "y": -560, "size": 150, "min": 0.917, "hour": 3.917}],
+     ["nana", {"x": -160, "s": 1, "pose": "stand", "face": "sleep"}],
+     ["text", {"s": "Z Z Z", "x": -60, "y": -1050, "px": 110, "col": "cap", "to": "so"}],
+     ["firework", {"x": 40, "y": -1180, "at": "so"}]]}]}
+ ]
+}

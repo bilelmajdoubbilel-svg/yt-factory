@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-octopus-s1",
+ "title": "Why Hockey Fans Throw Octopuses on the Ice #shorts",
+ "summary": "15 April 1952: brothers Pete and Jerry Cusimano, who owned a fish shop, threw an octopus on the ice in Detroit. Eight arms for the eight wins it took to win the Stanley Cup. Fans never stopped.",
+ "tags": ["legend of the octopus", "detroit red wings", "octopus on ice", "stanley cup", "nhl history", "weird hockey facts", "hockey stories"],
+ "sources": [
+  "15 April 1952, the Cusimano brothers' fish shop, eight arms and eight wins, 36 octopuses in one game and one of 38 pounds in 1995 (Wikipedia, Legend of the Octopus): https://en.wikipedia.org/wiki/Legend_of_the_Octopus"
+ ],
+ "cast": {
+  "wing": {"base": "hk-red", "num": "9"},
+  "wing2": {"base": "hk-red", "num": "7", "skin": 1},
+  "pete": {"base": "man", "c1": "#F4F6FB", "leg": "#3A4A66", "apron": 1, "hat": "flat", "hatc": "#4A4658", "stache": 1},
+  "jerry": {"base": "man2", "c1": "#C9D8E8", "hat": "flat", "hatc": "#2A3350", "skin": 0},
+  "ref": "ref"
+ },
+ "scenes": [
+  {"type": "toon", "narration": "In Detroit, hockey fans throw real octopuses on the ice.", "shots": [
+    {"bg": "rink", "cam": [0, -640, 1.0], "hit": "octopuses", "snd": [["cc0:whoosh-short", 0.05, 0.5], ["boom", "octopuses", 0.35]], "items": [
+     ["wing", {"x": -240, "s": 1, "pose": [[0, "skate"], ["throw", "cover"]], "face": [[0, "flat"], ["throw", "shock"]], "look": [0.7, -0.5]}],
+     ["octopus", {"x": [[0, 460], ["throw", 260], ["octopuses", 170]], "y": [[0, -1300], ["throw", -900], ["octopuses", -60]], "r": [[0, -60], ["octopuses", 8]], "s": 1.25}],
+     ["octopus", {"col": "#8E6BFF", "x": [["real", -500], ["ice", 10]], "y": [["real", -1300], ["ice", -860]], "r": [["real", 40], ["ice", -20]], "s": 0.9, "at": "real"}],
+     ["text", {"s": "SPLAT!", "x": 130, "y": -480, "px": 170, "col": "cap", "at": "octopuses", "pop": 1, "r": -8}]]}]},
+  {"type": "toon", "narration": "It starts in {1952|nineteen fifty-two}. Two brothers, who own a fish shop, bring one to a playoff game.", "shots": [
+    {"bg": {"place": "room", "wall": "#2F6B7A", "floor": "#C9D8DE"}, "items": [
+     ["text", {"s": "1952", "y": -1120, "px": 200, "col": "cap", "pop": 1, "to": "fish"}],
+     ["sign", {"s": "FISH SHOP", "x": 0, "y": -1060, "post": 0, "px": 110, "at": "fish", "drop": 1}],
+     ["pete", {"x": -240, "s": 1, "pose": [[0, "hips"], ["bring", "hold"]], "face": "happy", "hold": ["octopus", {"s": 0.5}, "both"]}],
+     ["jerry", {"x": 230, "s": 1, "flip": 1, "at": "brothers", "pop": 1, "pose": [["brothers", "wave"], ["bring", "point"]], "face": "smug"}]]}]},
+  {"type": "toon", "narration": "Why an octopus? Eight arms. And back then, it takes eight wins, to get the Stanley Cup.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 1.0], "hit": ["eight", "stanley"], "snd": [["cc0:success-chime", "stanley", 0.35]], "items": [
+     ["octopus", {"x": [[0, 0], ["back", -230]], "y": -640, "s": [[0, 1.9], ["back", 1.3]]}],
+     ["num", {"v": [[0, 0], ["arms", 8]], "fmt": "# ARMS", "y": -1120, "px": 190, "col": "cap", "at": "eight", "to": "back"}],
+     ["cup", {"x": 240, "y": -360, "s": 1.35, "at": "back", "drop": 1}],
+     ["num", {"v": [["takes", 0], ["wins", 8]], "fmt": "# WINS", "y": -1120, "px": 190, "col": "good", "at": "takes"}]]}]},
+  {"type": "toon", "narration": "So they throw it. Splat! And that night, Detroit wins the Cup. Eight games. Eight wins.", "shots": [
+    {"bg": "rink", "cam": [0, -640, 1.0], "snd": [["cc0:whoosh-short", "throw", 0.55]], "items": [
+     ["pete", {"x": -180, "s": 1, "pose": [[0, "windup"], ["throw", "throw", 0.12]], "face": "yell"}],
+     ["jerry", {"x": -390, "y": 30, "s": 0.95, "pose": "cheer", "face": "yell"}],
+     ["octopus", {"s": 0.85, "at": 0, "x": [[0, -230], ["throw", -100], ["it+.3", 620]], "y": [[0, -900], ["throw", -900], ["it+.3", -1000]], "r": [["throw", 0], ["it+.3", 300]]}]]},
+    {"at": "splat", "bg": "rink", "cam": [0, -640, 1.0], "hit": ["splat", "wins"], "snd": [["boom", 0.02, 0.4], ["crowd", "wins", 0.5]], "items": [
+     ["octopus", {"x": -230, "y": -70, "s": 1.05, "r": 6}],
+     ["cup", {"x": 20, "y": -780, "s": 0.95, "at": "detroit", "pop": 1}],
+     ["wing", {"x": 20, "s": 1, "at": "detroit", "pop": 1, "pose": "cheer", "face": "happy"}],
+     ["wing2", {"x": 290, "y": -20, "s": 0.95, "at": "wins", "pop": 1, "pose": "cheer", "face": "yell"}],
+     ["text", {"s": "SPLAT!", "y": -900, "px": 230, "col": "cap", "pop": 1, "to": "and"}],
+     ["confetti", {"at": "cup"}]]}]},
+  {"type": "toon", "narration": "And fans never stopped. In one game, {36|thirty-six} of them landed on the ice. One weighed {38|thirty-eight} pounds.", "shots": [
+    {"bg": "rink", "cam": [0, -640, 0.98], "hit": "36", "items": [
+     ["group", {"items": [["octopus", {"x": -330, "y": -90, "s": 0.55}], ["octopus", {"x": -160, "y": -50, "s": 0.6, "col": "#8E6BFF"}], ["octopus", {"x": 50, "y": -80, "s": 0.55, "col": "#E58A3A"}], ["octopus", {"x": 230, "y": -50, "s": 0.6}], ["octopus", {"x": 380, "y": -110, "s": 0.5, "col": "#8E6BFF"}]], "at": "36", "drop": 1}],
+     ["ref", {"x": 0, "y": -80, "s": 0.9, "pose": [[0, "hips"], ["36", "cover"]], "face": [[0, "tired"], ["36", "yell"]]}],
+     ["num", {"v": [[0, 1], ["landed", 36]], "fmt": "x #", "y": -1090, "px": 240, "col": "cap", "at": 0}]]},
+    {"at": "one#2", "bg": "rink", "cam": [0, -640, 1.0], "hit": "38", "snd": [["boom", 0.35, 0.5]], "items": [
+     ["octopus", {"x": -140, "y": -230, "s": 2.4, "drop": 1}],
+     ["ref", {"x": 290, "s": 0.8, "flip": 1, "pose": "cover", "face": "shock"}],
+     ["num", {"v": 38, "fmt": "# LB", "y": -1100, "px": 240, "col": "bad", "at": "38", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Today, it takes {16|sixteen} wins. So now, you need two octopuses. And that's why...", "shots": [
+    {"bg": "rink", "cam": [0, -640, 1.0], "hit": "two", "items": [
+     ["num", {"v": [[0, 8], ["16+.1", 16]], "fmt": "# WINS", "y": -1110, "px": 200, "col": "good"}],
+     ["pete", {"x": 0, "s": 1, "pose": [[0, "think"], ["two", "cheer"]], "face": [[0, "worry"], ["two", "smug"]]}],
+     ["octopus", {"x": -260, "y": -780, "s": 0.95, "at": "need", "pop": 1}],
+     ["octopus", {"col": "#8E6BFF", "x": 260, "y": -780, "s": 0.95, "at": "two", "pop": 1}]]}]}
+ ]
+}

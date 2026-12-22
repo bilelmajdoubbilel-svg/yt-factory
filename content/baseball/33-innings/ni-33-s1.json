@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-33-s1",
+ "title": "The Baseball Game That Lasted 33 Innings #shorts",
+ "summary": "Pawtucket against Rochester, 18 April 1981: 32 innings until 4:07 am in freezing cold, 19 fans left, and broken bats burned for warmth. They finished it two months later in 18 minutes.",
+ "tags": ["longest baseball game", "33 innings", "pawtucket red sox", "rochester red wings", "cal ripken", "wade boggs", "weird baseball facts", "baseball stories"],
+ "sources": [
+  "33 innings, 8 hours 25 minutes, 4:07 am, 19 fans, burned bats, the 18-minute finish on 23 June 1981, 3-2, Cal Ripken Jr. and Wade Boggs (Wikipedia, Longest professional baseball game): https://en.wikipedia.org/wiki/Longest_professional_baseball_game"
+ ],
+ "cast": {
+  "paw": {"base": "bb-red", "num": "7", "logo": "P"},
+  "roc": {"base": "bb-grey", "num": "5", "logo": "R", "hats": "#C2282D"},
+  "ump": "umpire",
+  "fan": {"base": "man", "scarf": "#C2282D", "hat": "toque", "hatc": "#3A4A66"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This baseball game was so long, they burned the bats to stay warm.", "shots": [
+    {"bg": "diamond night", "cam": [0, -560, 1.05], "hit": "burned", "items": [
+     ["paw", {"x": -250, "s": 1, "pose": "shiver", "face": "tired"}],
+     ["roc", {"x": 260, "s": 1, "flip": 1, "pose": "shiver", "face": "tired"}],
+     ["glow", {"x": 0, "y": -120, "size": [[0, 260], ["burned", 520]], "col": "255,140,50"}],
+     ["bucket", {"x": 0, "y": 30, "s": 0.9}],
+     ["bat", {"x": -50, "y": -160, "r": -62, "s": 0.8}],
+     ["bat", {"x": 40, "y": -160, "r": -118, "s": 0.8, "at": "burned", "drop": 1}],
+     ["snow", {"n": 30}],
+     ["text", {"s": "SO COLD", "y": -1110, "px": 150, "col": "#9FE3FF", "at": "stay", "pop": 1}]]}]},
+  {"type": "toon", "narration": "April {1981|nineteen eighty-one}. Pawtucket against Rochester. After nine innings, it's tied. So they keep playing.", "shots": [
+    {"bg": "diamond night", "hit": "tied", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "PAWTUCKET|ROCHESTER", "v": [[0, "0 - 0"], ["tied", "1 - 1"]]}],
+     ["paw", {"x": -200, "s": 0.92, "pose": "hips", "face": "focus"}],
+     ["roc", {"x": 210, "s": 0.92, "flip": 1, "pose": "hips", "face": "focus"}]]}]},
+  {"type": "toon", "narration": "Fifteen innings. Twenty. Twenty-five. Thirty. Nobody can win.", "shots": [
+    {"bg": "diamond night", "cam": [0, -680, 1.0], "hit": ["twenty", "thirty"], "snd": [["cc0:clock-tick", "fifteen", 0.5], ["cc0:clock-tick", "twenty", 0.5], ["cc0:clock-tick", "twenty-five", 0.5], ["cc0:clock-tick", "thirty", 0.5]], "items": [
+     ["num", {"v": [[0, 10], ["fifteen+.2", 15], ["twenty", 20], ["twenty-five", 25], ["thirty", 30]], "fmt": "INNING #", "y": -1130, "px": 180}],
+     ["paw", {"x": -190, "s": 0.98, "pose": [[0, "bat"], ["twenty", "stand"], ["twenty-five", "sit"], ["thirty", "lie"]], "face": [[0, "focus"], ["twenty", "tired"], ["thirty", "sleep"]]}],
+     ["roc", {"x": 230, "s": 0.98, "flip": 1, "pose": [[0, "windup"], ["twenty", "sad"], ["thirty", "sit"]], "face": [[0, "focus"], ["twenty", "tired"], ["thirty", "sleep"]]}]]}]},
+  {"type": "toon", "narration": "It's four in the morning. There are {19|nineteen} fans left. Every one of them gets a free pass.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "empty": 19}, "cam": [0, -760, 0.95], "items": [
+     ["clock", {"x": 270, "y": -560, "size": 140, "min": 0.1, "hour": 4.1}],
+     ["num", {"v": 19, "fmt": "# FANS", "x": 0, "y": -1110, "px": 190, "at": "19", "pop": 1}],
+     ["fan", {"x": -150, "s": 0.95, "pose": [[0, "shiver"], ["free", "cheer"]], "face": [[0, "tired"], ["free", "happy"]], "hold": ["sign", {"s": "FREE", "post": 0, "px": 60, "w": 200}, "F"]}]]}]},
+  {"type": "toon", "narration": "At {4:07|four oh seven}, after {32|thirty-two} innings, they finally stop. Still tied! They come back two months later.", "shots": [
+    {"bg": "diamond night", "hit": "tied", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "32 INNINGS", "v": [[0, "4:07"], ["still", "2 - 2"]]}],
+     ["ump", {"x": 0, "s": 0.95, "pose": [[0, "arms"], ["still", "shrug"]], "face": "tired"}]]},
+    {"at": "they#2", "bg": "diamond day", "items": [
+     ["calendar", {"x": 0, "y": -960, "top": "JUNE", "big": 23, "drop": 1}],
+     ["paw", {"x": -210, "s": 0.92, "pose": "wave", "face": "happy"}],
+     ["roc", {"x": 210, "s": 0.92, "flip": 1, "pose": "wave", "face": "happy"}]]}]},
+  {"type": "toon", "narration": "And this time, it's over in eighteen minutes. Pawtucket wins, {3|three} to {2|two}.", "shots": [
+    {"bg": "diamond day", "hit": "wins", "snd": [["crack", "over", 0.7], ["crowd", "pawtucket", 0.5]], "items": [
+     ["paw", {"x": -40, "s": 1, "pose": [[0, "bat"], ["over", "swing", 0.1], ["pawtucket", "cheer"]], "hold": ["bat", {}], "face": [[0, "focus"], ["over", "yell"], ["pawtucket", "happy"]]}],
+     ["num", {"v": [["over", 0], ["minutes", 18]], "fmt": "# MINUTES", "y": -1120, "px": 160, "col": "cap", "to": "pawtucket"}],
+     ["text", {"s": "3 - 2", "y": -1100, "px": 220, "col": "good", "at": "pawtucket", "pop": 1}],
+     ["confetti", {"at": "pawtucket"}]]}]},
+  {"type": "toon", "narration": "It's still the longest game in pro baseball. Two future legends played in it. And yes...", "shots": [
+    {"bg": "diamond night", "cam": [0, -660, 1.0], "items": [
+     ["paw", {"x": -200, "num": "26", "s": 1, "pose": "hips", "face": "smug"}],
+     ["roc", {"x": 210, "num": "8", "s": 1, "flip": 1, "pose": "hips", "face": "smug"}],
+     ["text", {"s": "BOGGS", "x": -250, "y": -1060, "px": 82, "col": "cap", "at": "two", "pop": 1}],
+     ["text", {"s": "RIPKEN", "x": 250, "y": -1060, "px": 82, "col": "cap", "at": "future", "pop": 1}]]}]}
+ ]
+}
