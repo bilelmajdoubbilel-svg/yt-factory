@@ -6,33 +6,26 @@ on:
 jobs:
   design:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 40
+    permissions: { contents: write }
     strategy:
       fail-fast: false
       matrix:
-        key: [A, B, C]
+        key: [A, B, C, D]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq sox libsox-fmt-all ffmpeg
       - run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts
-      - run: python lab/design.py ${{ matrix.key }} out
-      - uses: actions/upload-artifact@v4
-        with: { name: "v-${{ matrix.key }}", path: out/ }
-  save:
-    needs: design
-    if: ${{ !cancelled() }}
-    runs-on: ubuntu-latest
-    permissions: { contents: write }
-    steps:
-      - uses: actions/checkout@v4
-        with: { ref: voice-lab }
-      - uses: actions/download-artifact@v4
-        with: { path: lab/samples, merge-multiple: true }
+          pip install -q qwen-tts faster-whisper
+      - run: python lab/design.py ${{ matrix.key }} assets/voices/${{ matrix.key }}
       - run: |
+          mkdir -p lab_out/${{ matrix.key }}
+          cp content/basketball/money-both-teams/hb-money-s1-both-teams.json lab_out/${{ matrix.key }}/
+          python pipeline/record.py lab_out/${{ matrix.key }}/hb-money-s1-both-teams.json --voice ${{ matrix.key }}
+      - if: always()
+        run: |
           git config user.name "yt-factory bot"; git config user.email "actions@users.noreply.github.com"
-          mkdir -p lab_out && cp -r lab/samples/* lab_out/ && rm -rf lab/samples
-          git add lab_out && git commit -m "Voice samples" && git push
+          git add lab_out assets/voices && git commit -m "Voice sample ${{ matrix.key }}" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 8 + 2)); done
