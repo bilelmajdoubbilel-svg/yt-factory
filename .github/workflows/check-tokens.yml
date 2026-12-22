@@ -27,5 +27,9 @@ jobs:
           SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
           SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
           SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
+          SPORT_TOKEN_2: ${{ secrets.SPORT_TOKEN_2 }}
+          SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
+          SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
+          SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
         run: python pipeline/check_tokens.py
