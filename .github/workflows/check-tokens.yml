@@ -11,8 +11,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -33,3 +37,15 @@ jobs:
           SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
         run: python pipeline/check_tokens.py
+      # GitHub switches off scheduled runs of a public repository after 60 days without activity.
+      # This small weekly commit keeps the schedule alive even when no video is due.
+      - name: Keep the schedule alive
+        if: always()
+        run: |
+          git config user.name "yt-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          date -u +%F > state/heartbeat.txt
+          git add state/heartbeat.txt
+          git diff --cached --quiet || git commit -m "Weekly heartbeat"
+          git pull --rebase --autostash
+          git push
