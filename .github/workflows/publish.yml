@@ -141,7 +141,10 @@ jobs:
             [ -n "${{ inputs.only }}" ] && EXTRA="--only ${{ inputs.only }}"
             [ -n "${{ inputs.privacy }}" ] && EXTRA="$EXTRA --privacy ${{ inputs.privacy }}"
             [ "${{ inputs.dry_run }}" = "true" ] && EXTRA="$EXTRA --dry-run"
-            [ "${{ inputs.test }}" = "true" ] && EXTRA="--test"
+            if [ "${{ inputs.test }}" = "true" ]; then
+              EXTRA="--test"
+              if [ "${{ inputs.dry_run }}" = "true" ]; then EXTRA="--test --dry-run"; fi   # render only, no upload
+            fi
           fi
           python pipeline/publish.py --channel "${{ matrix.channel }}" $EXTRA
 
