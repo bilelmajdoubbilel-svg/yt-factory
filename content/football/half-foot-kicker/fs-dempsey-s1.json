@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-dempsey-s1",
+ "title": "He Had Half a Foot and Broke the NFL Kicking Record #shorts",
+ "summary": "Tom Dempsey was born without toes on his right foot. On 8 November 1970 he kicked a 63-yard field goal with 2 seconds left, seven yards longer than anyone before him. Nobody beat it for 43 years.",
+ "tags": ["tom dempsey", "longest field goal", "new orleans saints", "nfl record", "63 yard field goal", "nfl history", "football stories"],
+ "sources": [
+  "No toes on the right foot, no fingers on the right hand, 63 yards on 8 November 1970 at Tulane Stadium, 19-17 over Detroit with 2 seconds left, the old 56-yard record and Matt Prater's 64 yards in 2013 (Wikipedia, Tom Dempsey): https://en.wikipedia.org/wiki/Tom_Dempsey"
+ ],
+ "cast": {
+  "tom": {"base": "fb-gold", "num": "19", "skin": 0, "fat": 1},
+  "lion": {"base": "fb-blue", "num": "71"},
+  "holder": {"base": "fb-gold", "num": "8", "skin": 1},
+  "young": {"base": "kid", "c1": "#D9B25A"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This kicker had half a foot. And he broke the NFL record.", "shots": [
+    {"bg": "gridiron day", "cam": [[0, [20, -260, 1.5]], ["and", [0, -600, 0.98], "io"]], "hit": "half", "snd": [["kick", "broke+.08", 0.7]], "items": [
+     ["tom", {"x": -40, "s": 1.05, "pose": [[0, "stand"], ["broke", "kick", 0.12]], "face": "focus"}],
+     ["arrow", {"a": [330, -330], "b": [90, -60], "bend": -0.2, "at": "half", "to": "and"}],
+     ["text", {"s": "HALF A FOOT", "x": 150, "y": -420, "px": 74, "col": "cap", "at": "half", "to": "and", "pop": 1}],
+     ["ball", {"kind": "football", "size": 44, "spin": 12, "at": "broke", "fly": ["broke+.1", "record", [210, -260], [620, -1250], 60], "trail": 1}],
+     ["text", {"s": "63 YARDS", "y": -1110, "px": 150, "col": "cap", "at": "nfl", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Tom Dempsey was born with no toes on his right foot, and no fingers on his right hand. He becomes a kicker anyway.", "shots": [
+    {"bg": "street", "snd": [["kick", "kicker", 0.5]], "items": [
+     ["young", {"x": -80, "s": 0.85, "pose": [[0, "stand"], ["becomes", "kickback"], ["kicker", "kick", 0.12]], "face": [[0, "flat"], ["becomes", "focus"], ["kicker", "happy"]]}],
+     ["ball", {"kind": "football", "size": 40, "x": 160, "y": -30, "to": "kicker"}],
+     ["ball", {"kind": "football", "size": 40, "spin": 9, "at": "kicker", "fly": ["kicker", "kicker+.6", [160, -200], [560, -1300], 60], "trail": 1}],
+     ["text", {"s": "SO WHAT?", "x": 100, "y": -1050, "px": 130, "col": "cap", "at": "anyway", "pop": 1}]]}]},
+  {"type": "toon", "narration": "November {1970|nineteen seventy}. New Orleans is down by one, with two seconds left. The goal is {63|sixty-three} yards away.", "shots": [
+    {"bg": "gridiron day", "hit": "two", "items": [
+     ["board", {"y": -920, "w": 900, "h": 420, "label": [[0, "NEW ORLEANS|DETROIT"], ["with", "TIME LEFT"]], "v": [[0, "16 - 17"], ["with", "0:02"]]}],
+     ["tom", {"x": -200, "s": 0.88, "pose": "hips", "face": "focus"}],
+     ["lion", {"x": 220, "s": 0.88, "flip": 1, "pose": "hips", "face": "smug"}]]},
+    {"at": "the", "bg": "gridiron day", "cam": [0, -640, 0.86], "items": [
+     ["posts", {"x": 230, "y": -205, "s": 0.34}],
+     ["tom", {"x": -310, "s": 0.95, "pose": "think", "face": "worry", "look": [0.9, -0.2]}],
+     ["arrow", {"a": [-130, -900], "b": [220, -700], "bend": -0.25, "at": "63"}],
+     ["num", {"v": 63, "fmt": "# YARDS", "y": -1130, "px": 180, "at": "63"}]]}]},
+  {"type": "toon", "narration": "No kicker has ever made one longer than {56|fifty-six}. They try it anyway.", "shots": [
+    {"bg": "plain", "items": [
+     ["text", {"s": "LONGEST EVER", "y": -1120, "px": 110}],
+     ["stage", {"x": -190, "y": 0, "w": 260, "h": 700, "col": "#8E9BB2", "s": "56", "px": 130}],
+     ["stage", {"x": 190, "y": 0, "w": 260, "h": 830, "col": "#C2322B", "s": "63?", "px": 130, "at": "56", "pop": 1}]]},
+    {"at": "they", "bg": "gridiron day", "cam": [0, -560, 1.05], "items": [
+     ["holder", {"x": 200, "s": 0.95, "flip": 1, "pose": "kneel", "face": "focus"}],
+     ["ball", {"kind": "football", "size": 40, "r": 80, "x": 60, "y": -60}],
+     ["tom", {"x": -330, "s": 1, "pose": "stand", "face": "focus"}]]}]},
+  {"type": "toon", "narration": "He steps. He swings. Boom! It flies. And flies. And just clears the bar. It's good!", "shots": [
+    {"bg": "gridiron day", "cam": [0, -560, 1.05], "hit": "boom", "snd": [["kick", "boom", 0.9]], "items": [
+     ["holder", {"x": 230, "s": 0.95, "flip": 1, "pose": "kneel", "face": "focus"}],
+     ["tom", {"x": [[0, -330], ["swings", -130]], "s": 1, "pose": [[0, "run"], ["swings", "kickback", 0.1], ["boom", "kick", 0.08]], "face": "yell"}],
+     ["ball", {"kind": "football", "size": 40, "r": 80, "x": 70, "y": -60, "to": "boom"}],
+     ["ball", {"kind": "football", "size": 44, "spin": 12, "at": "boom", "fly": ["boom", "it", [90, -150], [640, -1150], 60], "trail": 1}]]},
+    {"at": "it", "bg": {"place": "gridiron", "time": "day"}, "cam": [0, -760, 0.95], "hit": "good", "snd": [["crowd", "good", 0.6]], "items": [
+     ["posts", {"x": 80, "y": -160, "s": 0.85}],
+     ["ball", {"kind": "football", "size": [["start", 90], ["bar", 40]], "spin": 9, "fly": ["start", "bar+.2", [-480, -760], [80, -590], 460], "trail": 1}],
+     ["text", {"s": "IT'S GOOD!", "x": 0, "y": -1290, "px": 150, "col": "good", "at": "good", "pop": 1}]]}]},
+  {"type": "toon", "narration": "New Orleans wins, on the last play. And nobody in the NFL kicks a longer one, for {43|forty-three} years.", "shots": [
+    {"bg": "gridiron day", "snd": [["crowd", 0.1, 0.45]], "items": [
+     ["tom", {"x": 0, "y": -90, "s": 0.95, "pose": "cheer", "face": "happy"}],
+     ["holder", {"x": -260, "s": 0.95, "pose": "lift", "face": "happy"}],
+     ["holder", {"num": "55", "skin": 4, "x": 270, "s": 0.95, "flip": 1, "pose": "lift", "face": "happy", "seed": 2}],
+     ["confetti"]]},
+    {"at": "and", "bg": "plain", "cam": [0, -720, 1.0], "items": [
+     ["num", {"v": [["nobody", 1970], ["years", 2013]], "fmt": "#", "y": -1100, "px": 10, "a": 0}],
+     ["num", {"v": [["nobody", 0], ["43", 43]], "fmt": "# YEARS", "y": -1140, "px": 210}],
+     ["tom", {"x": 0, "s": 1, "pose": "hips", "face": "smug"}]]}]},
+  {"type": "toon", "narration": "So next time somebody says you can't, remember...", "shots": [
+    {"bg": "gridiron day", "cam": [[0, [0, -640, 0.95]], ["end", [20, -300, 1.45]]], "items": [
+     ["tom", {"x": -40, "s": 1.05, "pose": "stand", "face": "smug"}]]}]}
+ ]
+}

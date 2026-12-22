@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-222-s1",
+ "title": "Why One Team Lost a Football Game 222-0 #shorts",
+ "summary": "7 October 1916: Cumberland College had dropped football, but Georgia Tech held it to a contract with a $3,000 penalty. A group of students showed up and lost 222-0, the biggest defeat in college football.",
+ "tags": ["222-0", "georgia tech", "cumberland", "john heisman", "biggest blowout", "college football history", "weird football facts", "football stories"],
+ "sources": [
+  "The dropped team, the $3,000 penalty, the 22-0 baseball game, George Allen's scrub team, 63-0 and 126-0, the shortened quarters, no forward pass and no first down (Wikipedia, 1916 Cumberland vs. Georgia Tech football game): https://en.wikipedia.org/wiki/1916_Cumberland_vs._Georgia_Tech_football_game"
+ ],
+ "cast": {
+  "tech": {"base": "old-gold", "num": "7"},
+  "cumb": {"base": "old-red", "num": "3", "skin": 1},
+  "heis": {"base": "suit-brown", "tie": "#D9A93A", "stache": 1},
+  "stud": {"base": "worker", "c1": "#8A2A2A", "glasses": 1, "skin": 1},
+  "stud2": {"base": "worker", "c1": "#6B8A5A", "hat": null, "hairc": 2}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This team lost a football game, {222|two hundred twenty-two} to nothing.", "shots": [
+    {"bg": "gridiron day", "hit": "222", "items": [
+     ["board", {"y": -920, "w": 940, "h": 420, "label": "GEORGIA TECH|CUMBERLAND", "v": [[0, "199 - 0"], ["football", "206 - 0"], ["game", "213 - 0"], ["222", "222 - 0"]], "col": "bad"}],
+     ["cumb", {"x": -60, "s": 0.95, "pose": [[0, "stand"], ["lost", "cover"]], "face": "shock"}],
+     ["cumb", {"num": "8", "skin": 0, "x": 280, "s": 0.95, "flip": 1, "pose": "lie", "face": "hurt"}]]}]},
+  {"type": "toon", "narration": "And they weren't even a football team anymore.", "shots": [
+    {"bg": "gridiron day", "items": [
+     ["stud", {"x": -200, "s": 1, "pose": "shrug", "face": "worry"}],
+     ["stud2", {"x": 200, "s": 1, "flip": 1, "pose": "shiver", "face": "shock", "hold": ["ball", {"kind": "football", "size": 40}, "both"]}]]}]},
+  {"type": "toon", "narration": "{1916|Nineteen sixteen}. Cumberland College shuts down its football team. But Georgia Tech says, play us, or pay three thousand dollars.", "shots": [
+    {"bg": {"place": "room", "wall": "#7A5A3A", "panels": 1}, "hit": "shuts", "items": [
+     ["door", {"x": 60, "y": 20, "col": "#8A2A2A"}],
+     ["sign", {"s": "FOOTBALL", "x": 60, "y": -780, "post": 0, "px": 90}],
+     ["stamp", {"s": "CLOSED", "at": "shuts", "y": 640, "px": 140}],
+     ["stud2", {"x": -290, "s": 0.95, "pose": "shrug", "face": "sad"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#5A4630", "window": -200}, "cam": [0, -740, 1.0], "items": [
+     ["heis", {"x": -90, "s": 1, "pose": [["start", "stand"], ["play", "point"]], "face": "angry"}],
+     ["bubble", {"s": "PLAY US|OR PAY $3,000", "x": 60, "y": -1120, "px": 92, "at": "play", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Why so angry? That spring, Cumberland's baseball team beat Tech, {22|twenty-two} to nothing. And the coach, John Heisman, remembers.", "shots": [
+    {"bg": "diamond day", "hit": "22", "snd": [["crack", "beat", 0.6]], "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "CUMBERLAND|GEORGIA TECH", "v": "22 - 0", "at": "beat"}],
+     ["man", {"who": "bb-red", "x": -150, "s": 0.95, "pose": [[0, "bat"], ["beat", "swing", 0.1]], "hold": ["bat", {}], "face": "happy"}],
+     ["heis", {"x": 290, "y": 20, "s": 0.85, "flip": 1, "pose": "cross", "face": "angry"}]]},
+    {"at": "john", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -640, 0.95]], ["end", [0, -760, 1.35]]], "items": [
+     ["heis", {"x": 0, "s": 1.05, "pose": "cross", "face": "angry"}]]}]},
+  {"type": "toon", "narration": "So a few students show up. After one quarter, it's {63|sixty-three} to nothing. At halftime, {126|one twenty-six}.", "shots": [
+    {"bg": "gridiron day", "items": [
+     ["stud", {"x": -200, "s": 0.95, "pose": "wave", "face": "worry"}],
+     ["man", {"who": "tech", "x": 130, "s": 1.1, "flip": 1, "pose": "hips", "face": "smug"}],
+     ["man", {"who": "tech", "num": "11", "x": 360, "y": 20, "s": 1.1, "flip": 1, "pose": "hips", "face": "smug"}]]},
+    {"at": "after", "bg": "gridiron day", "hit": ["63", "126"], "items": [
+     ["board", {"y": -920, "w": 940, "h": 420, "label": [["start", "1ST QUARTER"], ["at", "HALFTIME"]], "v": [["start", "0 - 0"], ["63", "63 - 0"], ["126", "126 - 0"]]}],
+     ["man", {"who": "tech", "x": [["start", -700], ["end", 700]], "s": 0.95, "pose": "run", "face": "smug", "hold": ["ball", {"kind": "football", "size": 40}, "F"]}],
+     ["cumb", {"x": [["start", -950], ["end", 200]], "y": 30, "s": 0.95, "pose": "run", "face": "yell"}]]}]},
+  {"type": "toon", "narration": "It's so bad, they cut the last quarters short. Cumberland never makes one first down. Tech never throws one pass.", "shots": [
+    {"bg": "plain", "hit": ["cumberland", "tech"], "items": [
+     ["clock", {"y": -760, "size": 260, "min": [[0, 0], ["short", 0.8]], "to": "cumberland"}],
+     ["paper", {"y": -720, "w": 860, "h": 620, "top": "GAME STATS", "rows": 0, "at": "cumberland"}],
+     ["text", {"s": "FIRST DOWNS: 0", "y": -780, "px": 104, "col": "bad", "at": "first", "pop": 1}],
+     ["text", {"s": "PASSES: 0", "y": -600, "px": 104, "col": "good", "at": "throws", "pop": 1}],
+     ["heis", {"x": 0, "y": 60, "s": 0.55, "pose": "hips", "face": "smug"}]]}]},
+  {"type": "toon", "narration": "But hey. They saved three thousand dollars. And that's why...", "shots": [
+    {"bg": "gridiron day", "snd": [["cc0:coins-clink-sequence", "saved", 0.45]], "items": [
+     ["stud", {"x": -220, "s": 0.95, "pose": "arms", "face": "happy"}],
+     ["cumb", {"x": 210, "s": 0.95, "flip": 1, "pose": [[0, "sad"], ["saved", "arms"]], "face": [[0, "hurt"], ["saved", "happy"]]}],
+     ["num", {"v": [["saved", 0], ["dollars", 3000]], "fmt": "+$#", "y": -1080, "px": 210, "col": "good", "at": "saved", "pop": 1}]]}]}
+ ]
+}

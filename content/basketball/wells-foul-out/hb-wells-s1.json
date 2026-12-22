@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-wells-s1",
+ "title": "He Fouled Out of an NBA Game in Under 3 Minutes #shorts",
+ "summary": "On 29 December 1997 the Dallas Mavericks sent rookie Bubba Wells in to foul Dennis Rodman on purpose. He had six fouls in 2 minutes 43 seconds, the fastest foul-out in NBA history, and the Bulls still won.",
+ "tags": ["bubba wells", "dennis rodman", "chicago bulls", "dallas mavericks", "nba record", "weird nba facts", "basketball stories"],
+ "sources": [
+  "29 December 1997, six fouls in 2:43 on Don Nelson's orders, Rodman's 9 of 12, the 111-105 Bulls win and Dick Farley's old record of five minutes from 1956 (Wikipedia, Bubba Wells): https://en.wikipedia.org/wiki/Bubba_Wells"
+ ],
+ "cast": {
+  "bubba": {"base": "bk-blue", "num": "3", "skin": 4},
+  "rodman": {"base": "bk-red", "num": "91", "skin": 4, "hairc": "#7CE04A"},
+  "coach": {"base": "suit", "tie": "#2F6FD0"},
+  "ref": "bk-ref"
+ },
+ "scenes": [
+  {"type": "toon", "narration": "His coach ordered him to foul out. It took less than three minutes.", "shots": [
+    {"bg": "arena", "cam": [0, -680, 1.0], "hit": "foul", "snd": [["whistle", "foul", 0.4]], "items": [
+     ["coach", {"x": -220, "s": 1, "pose": [[0, "yell"], ["foul", "point"]], "face": "yell"}],
+     ["bubba", {"x": 210, "s": 1, "flip": 1, "pose": [[0, "stand"], ["foul", "shrug"]], "face": "shock"}],
+     ["bubble", {"s": "FOUL HIM!", "x": -60, "y": -1100, "px": 110, "at": "ordered", "to": "it", "pop": 1}],
+     ["num", {"v": [["it", 0], ["three", 6]], "fmt": "# FOULS", "y": -1120, "px": 180, "col": "bad", "at": "it"}]]}]},
+  {"type": "toon", "narration": "December {1997|nineteen ninety-seven}. Dallas is facing Michael Jordan's Bulls. And the coach has a crazy plan.", "shots": [
+    {"bg": "arena", "items": [
+     ["board", {"y": -960, "w": 860, "h": 340, "label": "DALLAS|CHICAGO", "v": "0 - 0"}],
+     ["man", {"who": "bubba", "x": -230, "s": 0.85, "pose": "hips", "face": "worry"}],
+     ["man", {"who": "rodman", "num": "23", "hairc": 1, "skin": 5, "x": 230, "s": 0.85, "flip": 1, "pose": "hips", "face": "smug"}]]},
+    {"at": "and", "bg": "room window", "cam": [0, -740, 1.0], "items": [
+     ["coach", {"x": -60, "s": 1, "pose": "think", "face": "smug"}],
+     ["thought", {"x": 160, "y": -1130, "w": 420, "h": 260, "at": "crazy", "pop": 1}],
+     ["text", {"s": "HEHE", "x": 160, "y": -1100, "px": 90, "col": "ink", "sw": 0, "at": "crazy", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Dennis Rodman is terrible at free throws. So every time down the floor, foul him. On purpose.", "shots": [
+    {"bg": "arena", "snd": [["clank", "throws", 0.6]], "items": [
+     ["rodman", {"x": -210, "s": 1, "pose": "up", "face": "focus"}],
+     ["ball", {"kind": "hoops", "size": 54, "spin": 4, "fly": ["terrible", "throws", [-120, -840], [420, -300], 320], "trail": 1}],
+     ["text", {"s": "MISS", "x": 200, "y": -1050, "px": 170, "col": "bad", "at": "throws", "pop": 1, "r": 7}]]},
+    {"at": "so", "bg": "plain", "hit": "purpose", "items": [
+     ["paper", {"y": -740, "w": 760, "h": 700, "top": "THE PLAN", "head": "1. FOUL HIM|2. FOUL HIM|3. FOUL HIM", "px": 104, "rows": 0, "drop": 1}],
+     ["coach", {"x": 0, "y": 60, "s": 0.55, "pose": "hips", "face": "smug"}]]}]},
+  {"type": "toon", "narration": "In comes a rookie, Bubba Wells. One. Two. Three. Four. Five. Six! He's out.", "shots": [
+    {"bg": "arena", "items": [
+     ["bubba", {"x": [[0, -700], ["bubba", -120]], "s": 1, "pose": [[0, "run"], ["bubba", "wave"]], "face": "happy"}],
+     ["rodman", {"x": 270, "s": 1, "flip": 1, "pose": "hold", "face": "flat", "hold": ["ball", {"kind": "hoops", "size": 54}, "both"]}]]},
+    {"at": "one", "bg": "arena", "hit": ["one", "two", "three", "four", "five", "six"], "snd": [["whistle", "one", 0.25], ["whistle", "three", 0.25], ["whistle", "five", 0.25], ["cc0:error-buzz-soft", "six", 0.5]], "items": [
+     ["rodman", {"x": 160, "s": 1, "flip": 1, "pose": "arms", "face": [["start", "shock"], ["three", "angry"], ["five", "tired"]], "shake": ["one", 14, 1.6]}],
+     ["bubba", {"x": [["one", -170], ["two", -110], ["three", -170], ["four", -110], ["five", -170], ["six", -110]], "s": 1, "pose": [["one", "grab"], ["two", "push"], ["three", "grab"], ["four", "push"], ["five", "grab"], ["six", "shrug"]], "face": [["start", "focus"], ["six", "worry"]]}],
+     ["num", {"v": [["one", 1], ["two", 1], ["two+.02", 2], ["three", 2], ["three+.02", 3], ["four", 3], ["four+.02", 4], ["five", 4], ["five+.02", 5], ["six", 5], ["six+.02", 6]], "fmt": "FOUL #", "y": -1100, "px": 180, "col": "bad"}]]}]},
+  {"type": "toon", "narration": "Two minutes, and forty-three seconds. The fastest foul-out in NBA history.", "shots": [
+    {"bg": "arena", "hit": "fastest", "items": [
+     ["board", {"y": -940, "w": 720, "h": 380, "label": "MINUTES PLAYED", "v": "2:43"}],
+     ["bubba", {"x": 0, "s": 0.9, "pose": [[0, "sad"], ["fastest", "shrug"]], "face": [[0, "sad"], ["fastest", "smug"]]}]]}]},
+  {"type": "toon", "narration": "One problem. Rodman makes nine of his twelve free throws. And the Bulls win.", "shots": [
+    {"bg": "arena", "hit": "nine", "snd": [["swish", "nine", 0.5], ["crowd", "bulls", 0.4]], "items": [
+     ["rodman", {"x": -90, "s": 1, "pose": [[0, "hold"], ["makes", "up"], ["bulls", "cheer"]], "face": [[0, "smug"], ["makes", "happy"]]}],
+     ["num", {"v": [["makes", 0], ["twelve", 9]], "fmt": "# OF 12", "y": -1120, "px": 200, "col": "good", "at": "makes"}],
+     ["coach", {"x": 290, "s": 0.85, "flip": 1, "pose": "cover", "face": "sad", "at": "bulls", "pop": 1}]]}]},
+  {"type": "toon", "narration": "The old record had lasted {41|forty-one} years. This one still stands. All because...", "shots": [
+    {"bg": "arena", "cam": [[0, [0, -640, 0.9]], ["end", [0, -680, 1.0]]], "items": [
+     ["text", {"s": "STILL THE RECORD", "y": -1110, "px": 110, "col": "cap", "at": "this", "pop": 1}],
+     ["bubba", {"x": 210, "s": 1, "flip": 1, "pose": "hips", "face": "smug"}],
+     ["coach", {"x": -220, "s": 1, "pose": [[0, "stand"], ["because", "yell"]], "face": "smug"}]]}]}
+ ]
+}

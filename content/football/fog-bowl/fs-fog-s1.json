@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-fog-s1",
+ "title": "The NFL Playoff Game Nobody Could See #shorts",
+ "summary": "The Fog Bowl, 31 December 1988: a wall of fog covered Soldier Field in the second quarter. Players saw 15 to 20 yards, the referee announced plays on his microphone, and Chicago beat Philadelphia 20-12.",
+ "tags": ["fog bowl", "chicago bears", "philadelphia eagles", "nfl playoffs", "randall cunningham", "nfl history", "weird nfl facts", "football stories"],
+ "sources": [
+  "31 December 1988, visibility of 15 to 20 yards, the referee's announcements, Randall Cunningham's 407 yards without a touchdown, and 20-12 (Wikipedia, Fog Bowl): https://en.wikipedia.org/wiki/Fog_Bowl_(American_football)"
+ ],
+ "cast": {
+  "bear": {"base": "fb-black", "c1": "#1C2A4A", "hatc": "#1C2A4A", "hats": "#E0803A", "sock": "#1C2A4A", "num": "50"},
+  "eagle": {"base": "fb-green", "num": "12", "skin": 5},
+  "cam": {"base": "man", "c1": "#4A4658"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Nobody could see this NFL playoff game. Not even the players.", "shots": [
+    {"bg": "gridiron grey", "cam": [0, -640, 0.98], "hit": "nobody", "items": [
+     ["eagle", {"x": -170, "s": 1, "pose": "cock", "face": "shock", "hold": ["ball", {"kind": "football", "size": 40}, "N"], "look": [0.9, 0]}],
+     ["bear", {"x": 270, "y": 20, "s": 1, "flip": 1, "pose": "grab", "face": "worry"}],
+     ["fog", {"v": [[0, 0.75], ["not", 0.8], ["players", 1.25]]}],
+     ["text", {"s": "???", "y": -1110, "px": 220, "col": "cap", "at": "not", "pop": 1}]]}]},
+  {"type": "toon", "narration": "New Year's Eve, {1988|nineteen eighty-eight}. Chicago against Philadelphia. The sun is shining.", "shots": [
+    {"bg": "gridiron day", "items": [
+     ["board", {"y": -920, "w": 900, "h": 400, "label": "CHICAGO|PHILADELPHIA", "v": "0 - 0"}],
+     ["bear", {"x": -210, "s": 0.9, "pose": "hips", "face": "happy"}],
+     ["eagle", {"x": 210, "s": 0.9, "flip": 1, "pose": "hips", "face": "happy"}]]}]},
+  {"type": "toon", "narration": "Then, in the second quarter, a wall of fog rolls in. In minutes, the whole field is gone.", "shots": [
+    {"bg": "gridiron day", "snd": [["cc0:downlifter-2s", "wall", 0.4]], "items": [
+     ["bear", {"x": -210, "s": 0.95, "pose": [[0, "stand"], ["wall", "point"]], "face": [[0, "happy"], ["wall", "shock"]], "look": [0.7, -0.6]}],
+     ["eagle", {"x": 210, "s": 0.95, "flip": 1, "pose": [[0, "run"], ["fog", "eyes"]], "face": "shock"}],
+     ["fog", {"v": [["wall", 0], ["rolls", 0.5], ["gone", 1.35]]}]]}]},
+  {"type": "toon", "narration": "Players see maybe fifteen yards. The fans see nothing. And people watching on TV, get this.", "shots": [
+    {"bg": "gridiron grey", "items": [
+     ["eagle", {"x": -150, "s": 1, "pose": "eyes", "face": "worry"}],
+     ["bear", {"x": 330, "y": -70, "s": 0.8, "flip": 1, "pose": "arms", "face": "yell", "sil": 0.25}],
+     ["fog", {"v": 1.05}],
+     ["text", {"s": "15 YARDS", "y": -1100, "px": 140, "col": "cap", "at": "fifteen", "pop": 1}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#4A3A6B"}, "items": [
+     ["tv", {"y": -780, "view": {"bg": "gridiron grey", "cam": [0, -560, 1.0], "items": [["eagle", {"x": 0, "s": 0.9, "pose": "run"}], ["fog", {"v": 1.3}]]}}],
+     ["man", {"who": "man", "x": -150, "y": 60, "s": 0.7, "pose": [["start", "think"], ["this", "shrug"]], "face": "shock"}],
+     ["dog", {"x": 230, "y": 60, "s": 0.8}]]}]},
+  {"type": "toon", "narration": "So the referee grabs a microphone, and just tells everyone what happened.", "shots": [
+    {"bg": "gridiron grey", "cam": [0, -720, 1.0], "snd": [["cc0:notification-1", "tells", 0.35]], "items": [
+     ["ref", {"x": -60, "s": 1, "pose": [[0, "stand"], ["tells", "yell"]], "face": "yell"}],
+     ["fog", {"v": 0.55}],
+     ["bubble", {"s": "HE CAUGHT IT!|TRUST ME.", "x": 90, "y": -1130, "px": 82, "at": "tells", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Philadelphia's quarterback still throws for {407|four hundred and seven} yards. Into a cloud. And zero touchdowns.", "shots": [
+    {"bg": "gridiron grey", "hit": "zero", "items": [
+     ["eagle", {"x": -190, "s": 1, "pose": [[0, "cock"], ["throws", "throw", 0.12]], "face": "yell"}],
+     ["ball", {"kind": "football", "size": 44, "spin": 8, "fly": ["throws", "yards", [60, -560], [560, -800], 200], "trail": 1}],
+     ["fog", {"v": 0.8}],
+     ["num", {"v": [["throws", 0], ["407", 407]], "fmt": "# YARDS", "y": -1120, "px": 180, "to": "zero"}],
+     ["text", {"s": "0 TOUCHDOWNS", "y": -1120, "px": 130, "col": "bad", "at": "zero", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Chicago wins, {20|twenty} to {12|twelve}. We think. Because...", "shots": [
+    {"bg": "gridiron grey", "cam": [[0, [0, -640, 0.9]], ["end", [0, -640, 0.98]]], "snd": [["crowd", "wins", 0.35]], "items": [
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "CHICAGO|PHILADELPHIA", "v": "20 - 12", "to": "we"}],
+     ["bear", {"x": -170, "s": 0.95, "pose": [[0, "cheer"], ["we", "shrug"]], "face": [[0, "happy"], ["we", "smug"]]}],
+     ["eagle", {"x": 230, "s": 0.95, "flip": 1, "pose": "shrug", "face": "worry"}],
+     ["fog", {"v": [[0, 0.4], ["we", 0.5], ["end", 1.1]]}]]}]}
+ ]
+}

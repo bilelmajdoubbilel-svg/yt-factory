@@ -154,6 +154,29 @@ def wardrobe(script):
     return cast
 
 
+PLACE_WORDS = {"snow": ("snow", 1), "window": ("window", 260), "panels": ("panels", 1), "lockers": ("lockers", "#4A6FA0"), "outdoor": ("outdoor", 1),
+               "flash": ("flash", 1), "empty": ("empty", 1), **{t: ("time", t) for t in ("day", "dusk", "night", "grey", "morning")}}
+
+
+def expand(shot, cast):
+    """Short forms: "bg": "gridiron snow grey" and ["suit", {...}] for ["man", {"who": "suit", ...}]."""
+    shot = dict(shot)
+    if isinstance(shot.get("bg"), str) and " " in shot["bg"]:
+        place, *words = shot["bg"].split()
+        shot["bg"] = {"place": place, **dict(PLACE_WORDS[w] for w in words)}
+    items = []
+    for kind, *rest in shot.get("items", []):
+        o = dict(rest[0]) if rest else {}
+        if kind in cast:
+            kind, o = "man", {"who": kind, **o}
+        for key in ("view", "a", "b"):
+            if isinstance(o.get(key), dict) and "items" in o[key]:
+                o[key] = expand(o[key], cast)
+        items.append([kind, expand(o, cast) if kind == "group" else o])
+    shot["items"] = items
+    return shot
+
+
 def main(script_path, build_dir, channel_path):
     script = json.loads(Path(script_path).read_text())
     look = json.loads(Path(channel_path).read_text()).get("toon", {})
@@ -173,7 +196,7 @@ def main(script_path, build_dir, channel_path):
     make_sfx(assets / "sfx")
     total = round(tl["total"] + .15, 3)
     for spec, sc in zip(script["scenes"], tl["scenes"]):
-        sc["data"] = {"shots": spec["shots"]} if "shots" in spec else spec.get("data", {})
+        sc["data"] = {"shots": [expand(x, wardrobe(script)) for x in spec["shots"]]} if "shots" in spec else spec.get("data", {})
         sc["type"] = "toon" if "shots" in spec else sc.get("type", spec.get("type"))
     tl["scenes"][-1]["duration"] = round(total - tl["scenes"][-1]["start"], 3)
     groups = C.caption_groups(tl, 3, 15)

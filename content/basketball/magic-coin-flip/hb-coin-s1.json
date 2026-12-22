@@ -1,0 +1,62 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-coin-s1",
+ "title": "A Coin Flip Sent Magic Johnson to the Lakers #shorts",
+ "summary": "In 1979 the Bulls and the Lakers flipped a coin for the first pick. Chicago asked its fans, called heads, and lost Magic Johnson. Five years later the Bulls drafted Michael Jordan.",
+ "tags": ["magic johnson", "coin flip", "1979 nba draft", "lakers", "chicago bulls", "michael jordan", "nba history", "basketball stories"],
+ "sources": [
+  "The 1979 coin flip, Chicago's fan vote for heads, tails, and David Greenwood (Wikipedia, 1979 NBA draft): https://en.wikipedia.org/wiki/1979_NBA_draft",
+  "Magic Johnson's five titles, the first as a rookie in 1980, and Michael Jordan's selection by Chicago in 1984 (Basketball Reference): https://www.basketball-reference.com/players/j/johnsma02.html , https://www.basketball-reference.com/players/j/jordami01.html"
+ ],
+ "cast": {
+  "magic": {"base": "bk-gold", "num": "32", "skin": 4},
+  "bull": {"base": "suit", "tie": "#C8262E"},
+  "laker": {"base": "suit-brown", "hat": null, "tie": "#F6B93A", "hairc": 0},
+  "kidj": {"base": "bk-red", "num": "23", "skin": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The Lakers got Magic Johnson, because a coin landed on tails.", "shots": [
+    {"bg": "arena", "cam": [0, -700, 1.0], "hit": "tails", "snd": [["cc0:coin-drop", "tails", 0.6]], "items": [
+     ["magic", {"x": -160, "s": 1.05, "pose": [[0, "arms"], ["because", "point"]], "face": "happy", "look": [0.8, -0.4]}],
+     ["coin", {"x": 240, "y": [[0, -900], ["tails", -640]], "size": 190, "a": "?", "b": "TAILS", "spin": [[0, 0], ["tails", 3.5]]}]]}]},
+  {"type": "toon", "narration": "It's {1979|nineteen seventy-nine}. Two teams could pick first. The Lakers, and the Bulls. So the NBA flips a coin.", "shots": [
+    {"bg": "room window", "hit": "coin", "items": [
+     ["laker", {"x": -290, "s": 0.95, "pose": "hips", "face": "smug", "at": "lakers", "pop": 1}],
+     ["bull", {"x": 290, "s": 0.95, "flip": 1, "pose": "hips", "face": "focus", "at": "bulls", "pop": 1}],
+     ["text", {"s": "1979", "y": -1100, "px": 190, "col": "cap", "to": "coin"}],
+     ["coin", {"x": 0, "y": -640, "size": 150, "spin": [["coin", 0], ["end", 2]], "at": "flips", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Chicago gets to call it. So they ask their own fans to vote. And the fans say, heads!", "shots": [
+    {"bg": "plain", "hit": "heads", "items": [
+     ["crowd", {"n": 5, "gap": 220, "y": 0, "pose": "cheer", "face": "yell", "size": 0.8, "cols": ["#C8262E", "#26232F", "#E05A4A", "#8A1F26", "#C8262E"]}],
+     ["bubble", {"s": "HEADS!", "x": 40, "y": -1010, "px": 170, "at": "heads", "pop": 1}],
+     ["paper", {"y": -960, "w": 620, "h": 330, "head": "HEADS OR|TAILS?", "px": 110, "rows": 0, "at": "vote", "to": "heads", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Heads, Magic goes to Chicago. Tails, he goes to L.A. Up it goes...", "shots": [
+    {"bg": "plain", "items": [
+     ["split", {"a": {"bg": {"place": "plain", "cols": ["#C8262E", "#5A1016"]}, "items": [["magic", {"c1": "#C8262E", "leg": "#C8262E", "numc": "#fff", "trim": "#26232F", "s": 0.95, "pose": "hips", "face": "happy"}], ["text", {"s": "HEADS", "y": -1040, "px": 130}]]}, "b": {"bg": {"place": "plain", "cols": ["#7A4FC8", "#2A1660"]}, "items": [["magic", {"s": 0.95, "pose": "hips", "face": "happy"}], ["text", {"s": "TAILS", "y": -1040, "px": 130}]]}}]]},
+    {"at": "up", "bg": "dark", "cam": [0, -700, 1.0], "snd": [["cc0:riser-short-2s", 0, 0.4]], "items": [
+     ["coin", {"x": 0, "y": [["up", -300], ["end", -1000]], "size": 200, "spin": [["up", 0], ["end", 4]]}]]}]},
+  {"type": "toon", "narration": "Tails! Magic is a Laker. He wins the title in his very first season. Then, he wins four more.", "shots": [
+    {"bg": "dark", "cam": [0, -700, 1.0], "hit": "tails", "snd": [["cc0:coin-drop", 0.05, 0.7]], "items": [
+     ["glow", {"y": -700}],
+     ["coin", {"x": 0, "y": -700, "size": 300, "spin": 0.5}]]},
+    {"at": "magic", "bg": "arena", "snd": [["crowd", 0, 0.4]], "items": [
+     ["magic", {"x": 0, "s": 1, "pose": "cheer", "face": "happy"}],
+     ["tally", {"n": 5, "cols": 5, "gap": 170, "y": -1000, "icon": "wcup", "iz": 0.42, "from": "title", "till": "more"}],
+     ["text", {"s": "NBA TITLES", "y": -1190, "px": 100, "at": "title"}],
+     ["confetti", {"at": "title"}]]}]},
+  {"type": "toon", "narration": "And poor Chicago? They wait five years. Then they pick a kid named, Michael Jordan.", "shots": [
+    {"bg": "room window", "items": [
+     ["bull", {"x": 0, "s": 1, "pose": "cover", "face": "sad"}],
+     ["calendar", {"x": 0, "y": -1010, "s": 0.8, "top": "YEAR", "big": 5, "at": "five", "drop": 1}]]},
+    {"at": "then", "bg": {"place": "dark", "col": "#C8262E"}, "cam": [0, -720, 1.02], "hit": "michael", "snd": [["crowd", "michael", 0.5]], "items": [
+     ["rays", {"y": -600}],
+     ["kidj", {"x": 0, "s": 1.05, "sil": [["start", 0.1], ["michael", 1]], "pose": [["start", "stand"], ["michael", "arms"]], "face": "happy"}],
+     ["text", {"s": "OH.", "y": -1180, "px": 190, "col": "cap", "at": "jordan", "pop": 1}]]}]},
+  {"type": "toon", "narration": "So they were fine. But they never forgot why...", "shots": [
+    {"bg": "arena", "cam": [[0, [0, -640, 0.92]], ["end", [0, -700, 1.0]]], "items": [
+     ["bull", {"x": -160, "s": 1, "pose": "shrug", "face": "worry"}],
+     ["coin", {"x": 240, "y": -900, "size": 190, "a": "?", "b": "TAILS", "spin": [["never", 0], ["end", 1]]}]]}]}
+ ]
+}
