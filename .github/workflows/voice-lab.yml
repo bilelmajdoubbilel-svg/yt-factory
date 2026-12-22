@@ -1,0 +1,38 @@
+name: voice-lab
+on:
+  push:
+    branches: [voice-lab]
+    paths: ["lab/**", ".github/workflows/voice-lab.yml"]
+jobs:
+  design:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        key: [A, B, C]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq sox libsox-fmt-all ffmpeg
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts
+      - run: python lab/design.py ${{ matrix.key }} out
+      - uses: actions/upload-artifact@v4
+        with: { name: "v-${{ matrix.key }}", path: out/ }
+  save:
+    needs: design
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: voice-lab }
+      - uses: actions/download-artifact@v4
+        with: { path: lab/samples, merge-multiple: true }
+      - run: |
+          git config user.name "yt-factory bot"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p lab_out && cp -r lab/samples/* lab_out/ && rm -rf lab/samples
+          git add lab_out && git commit -m "Voice samples" && git push
