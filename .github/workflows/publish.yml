@@ -94,7 +94,12 @@ jobs:
 
       - name: System packages
         if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        run: |   # a slow package mirror must not eat the whole run: give up after 4 minutes and try again
+          for i in 1 2 3; do
+            timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg && exit 0
+            sleep 10
+          done
+          exit 1
 
       - name: Voice model cache
         if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
