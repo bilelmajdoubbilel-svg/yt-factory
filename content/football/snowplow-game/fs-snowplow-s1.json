@@ -1,40 +1,1058 @@
 {
- "format": "short", "channel": "football", "mood": "drive", "id": "fs-snowplow-s1",
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-snowplow-s1",
  "title": "A Prisoner on a Tractor Decided an NFL Game #shorts",
  "summary": "The Snowplow Game, 12 December 1982: with the score 0-0 in a blizzard, a man on work release from prison swept one clean spot on the field, and the Patriots kicked the only points of the game.",
- "tags": ["snowplow game", "nfl history", "patriots", "dolphins", "mark henderson", "weird nfl facts", "football stories"],
+ "tags": [
+  "snowplow game",
+  "nfl history",
+  "patriots",
+  "dolphins",
+  "mark henderson",
+  "weird nfl facts",
+  "football stories"
+ ],
  "sources": [
   "Date, 0-0 score, 4:45 left, John Deere 314 with a sweeper, work release, Don Shula's protest, Pete Rozelle's answer, the ban, the tractor in the Patriots Hall of Fame and the quote (Wikipedia, Snowplow Game, citing ESPN and the Boston Globe): https://en.wikipedia.org/wiki/Snowplow_Game"
  ],
  "cast": {
-  "mark": {"base": "prisoner", "seed": 1}, "kicker": {"base": "fb-red", "num": "1", "skin": 1}, "miami": {"base": "fb-white", "num": "39", "skin": 4},
-  "shula": {"base": "coach", "c1": "#1FA39A", "hatc": "#1FA39A", "leg": "#3A3F55"}, "boss": {"base": "suit", "glasses": 1}
+  "mark": {
+   "base": "prisoner",
+   "seed": 1
+  },
+  "kicker": {
+   "base": "fb-red",
+   "num": "1",
+   "skin": 1
+  },
+  "miami": {
+   "base": "fb-white",
+   "num": "39",
+   "skin": 4
+  },
+  "shula": {
+   "base": "coach",
+   "c1": "#1FA39A",
+   "hatc": "#1FA39A",
+   "leg": "#3A3F55"
+  },
+  "boss": {
+   "base": "suit",
+   "glasses": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A prisoner on a tractor once decided an NFL game.", "shots": [
-   {"bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "cam": [[0, [20, -420, 1.3]], ["decided", [20, -420, 1.36]], ["NFL", [0, -580, 0.98], "io"]], "items": [
-    ["tractor", {"x": [[0, -150], ["end", 30]], "y": 60, "s": 1.25, "snd": ["cc0:riser-short-2s", 0, 0.18]}], ["man", {"who": "mark", "x": [[0, -220], ["end", -40]], "y": -28, "s": 0.8, "pose": "sit", "face": "smug", "sh": 0, "hold": ["gear", {"size": 40, "spin": 0, "col": "#26222E"}, "both"]}],
-    ["man", {"who": "miami", "x": 330, "y": -60, "s": 0.75, "flip": 1, "at": "decided", "pop": 1, "pose": "arms", "face": "shock"}], ["snow", {}], ["stamp", {"s": "PRISONER", "at": "prisoner", "to": "decided", "y": 400}]]}]},
-  {"type": "toon", "narration": "{December 1982|December, nineteen eighty-two}. A blizzard in New England. Zero to zero, under five minutes left.", "shots": [
-   {"bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "items": [
-    ["man", {"who": "miami", "x": [[0, -300], [1.6, -40]], "s": 0.95, "pose": [[0, "run"], [1.5, "lie", 0.2]], "face": [[0, "focus"], [1.5, "hurt"]]}], ["man", {"who": "fb-red", "num": "85", "x": 300, "s": 0.95, "flip": 1, "pose": "shiver", "face": "tired"}], ["snow", {"n": 150, "wind": -420}]], "snd": [["cc0:impact-soft-2", 1.6, 0.4]]},
-   {"at": "zero", "bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "hit": "under", "items": [
-    ["board", {"y": -900, "w": 900, "h": 420, "label": [[0, "NEW ENGLAND|MIAMI"], ["under", "TIME LEFT"]], "v": [[0, "0 - 0"], ["under", "4:45"]]}], ["man", {"who": "kicker", "x": -200, "s": 0.85, "pose": "shiver", "face": "worry"}], ["man", {"who": "miami", "x": 200, "s": 0.85, "flip": 1, "pose": "shiver", "face": "worry"}], ["snow", {"n": 130, "wind": -300}]]}]},
-  {"type": "toon", "narration": "The Patriots could win with one kick. But the grass is gone.", "shots": [
-   {"bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "items": [["posts", {"x": 60, "y": -190, "s": 0.72}], ["man", {"who": "kicker", "x": -180, "s": 0.95, "pose": "think", "face": "worry"}], ["snow", {"n": 110}]]},
-   {"at": "grass", "bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "cam": [0, -560, 1.12], "items": [["man", {"who": "kicker", "x": -60, "s": 1, "pose": "kneel", "face": "shock", "look": [0.2, 0.8]}], ["ball", {"kind": "football", "x": 230, "y": -24, "size": 52}], ["bubble", {"s": "WHERE'S|THE FIELD?", "x": 60, "y": -830, "at": "gone", "pop": 1, "px": 70}], ["snow", {"n": 110}]]}]},
-  {"type": "toon", "narration": "So the coach waves at the tractor. The driver, Mark Henderson, is out of prison for the day, on work release.", "shots": [
-   {"bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "items": [["man", {"who": "coach", "c1": "#C2322B", "hatc": "#C2322B", "x": -230, "s": 1, "pose": "wave", "face": "yell"}], ["tractor", {"x": 270, "y": -90, "s": 0.75, "roll": 0}], ["man", {"who": "mark", "x": 225, "y": -140, "s": 0.48, "pose": "sit", "face": "flat", "sh": 0}], ["snow", {}]]},
-   {"at": "driver", "bg": "plain", "cam": [0, -700, 1.02], "hit": "prison", "items": [["man", {"who": "mark", "x": -90, "s": 1, "pose": [[0, "stand"], ["work", "shrug"]], "face": [[0, "flat"], ["work", "smug"]]}], ["bars", {"at": "prison", "to": "day", "drop": 1, "snd": ["clank", 0.3, 0.6]}], ["sign", {"s": "WORK|RELEASE", "x": 250, "y": -640, "post": 0, "w": 380, "px": 80, "r": 5, "at": "work", "pop": 1}]]}]},
-  {"type": "toon", "narration": "He drives onto the field, swerves, and sweeps one perfect spot. The kick is good. Three to nothing. Final score.", "shots": [
-   {"bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "cam": [0, -420, 1.05], "items": [["patch", {"x": 0, "y": 70, "w": 330, "h": 62, "col": "#3F9A50", "grow": [["swerves", 0], ["spot", 1]]}], ["tractor", {"x": [[0, -900], ["swerves", -330], ["spot", 380]], "y": [[0, 20], ["swerves", 20], ["sweeps", 70]], "s": 1.05, "r": [["onto", 0], ["swerves", -7], ["sweeps", 0]]}], ["man", {"who": "mark", "x": [[0, -960], ["swerves", -390], ["spot", 320]], "y": [[0, -52], ["swerves", -52], ["sweeps", -2]], "s": 0.67, "pose": "sit", "face": "focus", "sh": 0}], ["snow", {}]]},
-   {"at": "kick", "bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "hit": "good", "items": [["posts", {"x": 120, "y": -190, "s": 0.8}], ["patch", {"x": -200, "y": 30, "w": 260, "h": 50, "col": "#3F9A50"}], ["man", {"who": "kicker", "x": -260, "s": 0.95, "pose": [[0, "kickback"], [0.18, "kick", 0.12]], "face": "focus"}], ["ball", {"kind": "football", "size": 40, "spin": 12, "fly": [0.22, 1.0, [-60, -160], [120, -860], 260], "trail": 1, "snd": ["kick", 0.2, 0.6]}], ["snow", {}]]},
-   {"at": "three", "bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "snd": [["crowd", 0, 0.4]], "items": [["board", {"y": -900, "w": 900, "h": 420, "label": "NEW ENGLAND|MIAMI", "v": "3 - 0", "col": "good"}], ["man", {"who": "kicker", "x": -190, "s": 0.85, "pose": "cheer", "face": "happy"}], ["man", {"who": "miami", "x": 210, "s": 0.85, "flip": 1, "pose": "cover", "face": "sad"}], ["snow", {}]]}]},
-  {"type": "toon", "narration": "Miami's coach protests. The league boss agrees it's unfair. But no rule says, no tractors.", "shots": [
-   {"bg": {"place": "room", "window": 260, "wall": "#7A6A52", "panels": 1}, "items": [["man", {"who": "shula", "x": -250, "s": 1, "pose": "point", "face": "yell"}], ["man", {"who": "boss", "x": 250, "s": 1, "flip": 1, "pose": [[0, "cross"], ["agrees", "shrug"]], "face": [[0, "flat"], ["agrees", "worry"]]}]]},
-   {"at": "rule", "bg": "plain", "items": [["paper", {"y": -760, "w": 760, "h": 760, "top": "OFFICIAL NFL", "head": "RULE BOOK", "drop": 1}], ["tractor", {"x": 0, "y": -480, "s": 0.8, "at": "tractors", "pop": 1, "roll": 0}], ["text", {"s": "?", "x": 0, "y": -560, "px": 330, "col": "bad", "to": "tractors"}], ["man", {"who": "boss", "x": 0, "y": 90, "s": 0.55, "pose": "shrug", "face": "worry"}]]}]},
-  {"type": "toon", "narration": "Was the driver worried? \"What are they gonna do? Throw me in jail?\" Now his tractor hangs in the team's museum. Because...", "shots": [
-   {"bg": {"place": "gridiron", "snow": 1, "time": "grey"}, "cam": [0, -790, 1.12], "items": [["man", {"who": "mark", "x": -40, "s": 1.05, "pose": [["start", "stand"], ["what", "shrug"]], "face": [["start", "flat"], ["what", "smug"], ["jail", "happy"]]}], ["bubble", {"s": "THROW ME|IN JAIL?", "x": 90, "y": -1090, "at": "throw", "pop": 1, "px": 92}], ["snow", {}]]},
-   {"at": "now", "bg": {"place": "room", "wall": "#1E4A3A", "floor": "#6B4A2E"}, "cam": [[0, [0, -700, 0.95]], ["end", [0, -640, 1.15]]], "items": [["glow", {"x": 0, "y": -620, "size": 560}], ["text", {"s": "HALL OF FAME", "y": -1010, "px": 120, "col": "cap"}], ["tractor", {"x": 0, "y": -470, "s": 1.05, "sway": 1.5, "roll": 0, "cable": [150, -200]}], ["man", {"who": "kid", "x": -300, "y": 0, "s": 0.55, "pose": "point", "face": "happy", "look": [0.2, -0.8]}], ["man", {"who": "man", "x": 330, "y": 0, "s": 0.7, "flip": 1, "pose": "hips", "face": "happy", "look": [0.2, -0.6]}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A prisoner on a tractor once decided an NFL game.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "cam": [
+      [
+       0,
+       [
+        20,
+        -420,
+        1.3
+       ]
+      ],
+      [
+       "decided",
+       [
+        20,
+        -420,
+        1.36
+       ]
+      ],
+      [
+       "NFL",
+       [
+        0,
+        -580,
+        0.98
+       ],
+       "io"
+      ]
+     ],
+     "items": [
+      [
+       "tractor",
+       {
+        "x": [
+         [
+          0,
+          -150
+         ],
+         [
+          "end",
+          30
+         ]
+        ],
+        "y": 60,
+        "s": 1.25,
+        "snd": [
+         "cc0:riser-short-2s",
+         0,
+         0.18
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "mark",
+        "x": [
+         [
+          0,
+          -220
+         ],
+         [
+          "end",
+          -40
+         ]
+        ],
+        "y": -28,
+        "s": 0.8,
+        "pose": "sit",
+        "face": "smug",
+        "sh": 0,
+        "hold": [
+         "gear",
+         {
+          "size": 40,
+          "spin": 0,
+          "col": "#26222E"
+         },
+         "both"
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "miami",
+        "x": 330,
+        "y": -60,
+        "s": 0.75,
+        "flip": 1,
+        "at": "decided",
+        "pop": 1,
+        "pose": "arms",
+        "face": "shock"
+       }
+      ],
+      [
+       "snow",
+       {}
+      ],
+      [
+       "stamp",
+       {
+        "s": "PRISONER",
+        "at": "prisoner",
+        "to": "decided",
+        "y": 400
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{December 1982|December, nineteen eighty-two}. A blizzard in New England. Zero to zero, under five minutes left.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "items": [
+      [
+       "man",
+       {
+        "who": "miami",
+        "x": [
+         [
+          0,
+          -300
+         ],
+         [
+          1.6,
+          -40
+         ]
+        ],
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          1.5,
+          "lie",
+          0.2
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          1.5,
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "fb-red",
+        "num": "85",
+        "x": 300,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "shiver",
+        "face": "tired"
+       }
+      ],
+      [
+       "snow",
+       {
+        "n": 150,
+        "wind": -420
+       }
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:impact-soft-2",
+       1.6,
+       0.4
+      ]
+     ]
+    },
+    {
+     "at": "zero",
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "hit": "under",
+     "items": [
+      [
+       "board",
+       {
+        "y": -900,
+        "w": 900,
+        "h": 420,
+        "label": [
+         [
+          0,
+          "NEW ENGLAND|MIAMI"
+         ],
+         [
+          "under",
+          "TIME LEFT"
+         ]
+        ],
+        "v": [
+         [
+          0,
+          "0 - 0"
+         ],
+         [
+          "under",
+          "4:45"
+         ]
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "kicker",
+        "x": -200,
+        "s": 0.85,
+        "pose": "shiver",
+        "face": "worry"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "miami",
+        "x": 200,
+        "s": 0.85,
+        "flip": 1,
+        "pose": "shiver",
+        "face": "worry"
+       }
+      ],
+      [
+       "snow",
+       {
+        "n": 130,
+        "wind": -300
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The Patriots could win with one kick. But the grass is gone.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "items": [
+      [
+       "posts",
+       {
+        "x": 60,
+        "y": -190,
+        "s": 0.72
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "kicker",
+        "x": -180,
+        "s": 0.95,
+        "pose": "think",
+        "face": "worry"
+       }
+      ],
+      [
+       "snow",
+       {
+        "n": 110
+       }
+      ]
+     ]
+    },
+    {
+     "at": "grass",
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "cam": [
+      0,
+      -560,
+      1.12
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "kicker",
+        "x": -60,
+        "s": 1,
+        "pose": "kneel",
+        "face": "shock",
+        "look": [
+         0.2,
+         0.8
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "x": 230,
+        "y": -24,
+        "size": 52
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WHERE'S|THE FIELD?",
+        "x": 60,
+        "y": -830,
+        "at": "gone",
+        "pop": 1,
+        "px": 70
+       }
+      ],
+      [
+       "snow",
+       {
+        "n": 110
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the coach waves at the tractor. The driver, Mark Henderson, is out of prison for the day, on work release.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "items": [
+      [
+       "man",
+       {
+        "who": "coach",
+        "c1": "#C2322B",
+        "hatc": "#C2322B",
+        "x": -230,
+        "s": 1,
+        "pose": "wave",
+        "face": "yell"
+       }
+      ],
+      [
+       "tractor",
+       {
+        "x": 270,
+        "y": -90,
+        "s": 0.75,
+        "roll": 0
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "mark",
+        "x": 225,
+        "y": -140,
+        "s": 0.48,
+        "pose": "sit",
+        "face": "flat",
+        "sh": 0
+       }
+      ],
+      [
+       "snow",
+       {}
+      ]
+     ]
+    },
+    {
+     "at": "driver",
+     "bg": "plain",
+     "cam": [
+      0,
+      -700,
+      1.02
+     ],
+     "hit": "prison",
+     "items": [
+      [
+       "man",
+       {
+        "who": "mark",
+        "x": -90,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "work",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "work",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bars",
+       {
+        "at": "prison",
+        "to": "day",
+        "drop": 1,
+        "snd": [
+         "clank",
+         0.3,
+         0.6
+        ]
+       }
+      ],
+      [
+       "sign",
+       {
+        "s": "WORK|RELEASE",
+        "x": 250,
+        "y": -640,
+        "post": 0,
+        "w": 380,
+        "px": 80,
+        "r": 5,
+        "at": "work",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He drives onto the field, swerves, and sweeps one perfect spot. The kick is good. Three to nothing. Final score.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "cam": [
+      0,
+      -420,
+      1.05
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 70,
+        "w": 330,
+        "h": 62,
+        "col": "#3F9A50",
+        "grow": [
+         [
+          "swerves",
+          0
+         ],
+         [
+          "spot",
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "tractor",
+       {
+        "x": [
+         [
+          0,
+          -900
+         ],
+         [
+          "swerves",
+          -330
+         ],
+         [
+          "spot",
+          380
+         ]
+        ],
+        "y": [
+         [
+          0,
+          20
+         ],
+         [
+          "swerves",
+          20
+         ],
+         [
+          "sweeps",
+          70
+         ]
+        ],
+        "s": 1.05,
+        "r": [
+         [
+          "onto",
+          0
+         ],
+         [
+          "swerves",
+          -7
+         ],
+         [
+          "sweeps",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "mark",
+        "x": [
+         [
+          0,
+          -960
+         ],
+         [
+          "swerves",
+          -390
+         ],
+         [
+          "spot",
+          320
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -52
+         ],
+         [
+          "swerves",
+          -52
+         ],
+         [
+          "sweeps",
+          -2
+         ]
+        ],
+        "s": 0.67,
+        "pose": "sit",
+        "face": "focus",
+        "sh": 0
+       }
+      ],
+      [
+       "snow",
+       {}
+      ]
+     ]
+    },
+    {
+     "at": "kick",
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "hit": "good",
+     "items": [
+      [
+       "posts",
+       {
+        "x": 120,
+        "y": -190,
+        "s": 0.8
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": -200,
+        "y": 30,
+        "w": 260,
+        "h": 50,
+        "col": "#3F9A50"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "kicker",
+        "x": -260,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "kickback"
+         ],
+         [
+          0.18,
+          "kick",
+          0.12
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 40,
+        "spin": 12,
+        "fly": [
+         0.22,
+         1.0,
+         [
+          -60,
+          -160
+         ],
+         [
+          120,
+          -860
+         ],
+         260
+        ],
+        "trail": 1,
+        "snd": [
+         "kick",
+         0.2,
+         0.6
+        ]
+       }
+      ],
+      [
+       "snow",
+       {}
+      ]
+     ]
+    },
+    {
+     "at": "three",
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "y": -900,
+        "w": 900,
+        "h": 420,
+        "label": "NEW ENGLAND|MIAMI",
+        "v": "3 - 0",
+        "col": "good"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "kicker",
+        "x": -190,
+        "s": 0.85,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "miami",
+        "x": 210,
+        "s": 0.85,
+        "flip": 1,
+        "pose": "cover",
+        "face": "sad"
+       }
+      ],
+      [
+       "snow",
+       {}
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Miami's coach protests. The league boss agrees it's unfair. But no rule says, no tractors.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "window": 260,
+      "wall": "#7A6A52",
+      "panels": 1
+     },
+     "items": [
+      [
+       "man",
+       {
+        "who": "shula",
+        "x": -250,
+        "s": 1,
+        "pose": "point",
+        "face": "yell"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "boss",
+        "x": 250,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "agrees",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "agrees",
+          "worry"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "at": "rule",
+     "bg": "plain",
+     "items": [
+      [
+       "paper",
+       {
+        "y": -760,
+        "w": 760,
+        "h": 760,
+        "top": "OFFICIAL NFL",
+        "head": "RULE BOOK",
+        "drop": 1
+       }
+      ],
+      [
+       "tractor",
+       {
+        "x": 0,
+        "y": -480,
+        "s": 0.8,
+        "at": "tractors",
+        "pop": 1,
+        "roll": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "x": 0,
+        "y": -560,
+        "px": 330,
+        "col": "bad",
+        "to": "tractors"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "boss",
+        "x": 0,
+        "y": 90,
+        "s": 0.55,
+        "pose": "shrug",
+        "face": "worry"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Was the driver worried? \"What are they gonna do? Throw me in jail?\" Now his tractor hangs in the team's museum. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "snow": 1,
+      "time": "grey"
+     },
+     "cam": [
+      0,
+      -790,
+      1.12
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "mark",
+        "x": -40,
+        "s": 1.05,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "what",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "flat"
+         ],
+         [
+          "what",
+          "smug"
+         ],
+         [
+          "jail",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "THROW ME|IN JAIL?",
+        "x": 90,
+        "y": -1090,
+        "at": "throw",
+        "pop": 1,
+        "px": 92
+       }
+      ],
+      [
+       "snow",
+       {}
+      ]
+     ]
+    },
+    {
+     "at": "now",
+     "bg": {
+      "place": "room",
+      "wall": "#1E4A3A",
+      "floor": "#6B4A2E"
+     },
+     "cam": [
+      [
+       0,
+       [
+        0,
+        -700,
+        0.95
+       ]
+      ],
+      [
+       "end",
+       [
+        0,
+        -640,
+        1.15
+       ]
+      ]
+     ],
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -620,
+        "size": 560
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HALL OF FAME",
+        "y": -1010,
+        "px": 120,
+        "col": "cap"
+       }
+      ],
+      [
+       "tractor",
+       {
+        "x": 0,
+        "y": -470,
+        "s": 1.05,
+        "sway": 1.5,
+        "roll": 0,
+        "cable": [
+         150,
+         -200
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "kid",
+        "x": -300,
+        "y": 0,
+        "s": 0.55,
+        "pose": "point",
+        "face": "happy",
+        "look": [
+         0.2,
+         -0.8
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "man",
+        "x": 330,
+        "y": 0,
+        "s": 0.7,
+        "flip": 1,
+        "pose": "hips",
+        "face": "happy",
+        "look": [
+         0.2,
+         -0.6
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-snowplow-s1.narrator.mp3",
+  "words": "fs-snowplow-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
