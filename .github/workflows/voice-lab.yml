@@ -4,28 +4,26 @@ on:
     branches: [voice-lab]
     paths: ["lab/**", ".github/workflows/voice-lab.yml"]
 jobs:
-  design:
+  read:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     permissions: { contents: write }
     strategy:
       fail-fast: false
       matrix:
-        key: [A, B, C, D]
+        key: [A, B, D]
+        script: [wilt-underhand/hb-wilt-s1-underhand.json, stall-19-18/hb-stall-s1-19-18.json]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts faster-whisper
-      - run: python lab/design.py ${{ matrix.key }} assets/voices/${{ matrix.key }}
+          pip install -q qwen-tts==0.1.1 faster-whisper
       - run: |
-          mkdir -p lab_out/${{ matrix.key }}
-          cp content/basketball/money-both-teams/hb-money-s1-both-teams.json lab_out/${{ matrix.key }}/
-          python pipeline/record.py lab_out/${{ matrix.key }}/hb-money-s1-both-teams.json --voice ${{ matrix.key }}
-      - if: always()
-        run: |
+          cp content/basketball/${{ matrix.script }} lab_out/${{ matrix.key }}/
+          python pipeline/record.py lab_out/${{ matrix.key }}/$(basename ${{ matrix.script }}) --voice ${{ matrix.key }}
+      - run: |
           git config user.name "yt-factory bot"; git config user.email "actions@users.noreply.github.com"
-          git add lab_out assets/voices && git commit -m "Voice sample ${{ matrix.key }}" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 8 + 2)); done
+          git add lab_out && git commit -m "Read ${{ matrix.script }} with ${{ matrix.key }}"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 8 + 2)); done
