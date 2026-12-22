@@ -4,7 +4,7 @@
 (function () {
 'use strict';
 const W = 1080, H = 1920, INK = '#120A24';
-const C = { bg: '#4B2BB5', bg2: '#160A44', hi: '#FF8A1F', cream: '#FFF3E2', led: '#FFB23A', bad: '#FF4B4B', good: '#58E08A', skin: '#8A5232', skin2: '#6B3B22', wood: '#D98B43' };
+const C = { bg: '#4B2BB5', bg2: '#160A44', hi: '#FF8A1F', cream: '#FFF3E2', led: '#FFB23A', bad: '#FF4B4B', good: '#58E08A', skin: '#8A5232', skin2: '#6B3B22', wood: '#D98B43', cap: '#FFD23A', crowd: null };
 let ctx, TL, G = {}, HOST = null;
 
 // ---------- maths
@@ -84,7 +84,7 @@ function board(x, y, w, h, label, s, col, dot, glow = 1) {
 function build() {
   const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
   let [c, g] = mk(1500, 760);
-  const cols = ['#2B1580', '#3A2098', '#24106E', '#4B2BB5', '#5A38C8', '#1D0C5C'];
+  const cols = C.crowd || ['#2B1580', '#3A2098', '#24106E', '#4B2BB5', '#5A38C8', '#1D0C5C'];
   for (let r = 0; r < 13; r++) for (let i = -1; i < 40; i++) {
     const n = r * 97 + i, x = i * 40 + (r % 2) * 20 + rnd(n) * 12, y = 40 + r * 56 + rnd(n + 5) * 12, k = .75 + r * .035;
     const col = rnd(n + 9) > .93 ? '#C46A22' : cols[Math.floor(rnd(n + 3) * cols.length)];
@@ -317,7 +317,7 @@ function panel(x0, x1, col, k) {                    // a flat colour field with 
 }
 function label(s, x, y, px, col, p = 1, a = 0) { if (p <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(p, p); text(s, 0, 0, px, col, { sw: px * .22 }); c.restore(); }
 function stamp(s, x, y, px, col, u, a = -.1) { const p = pr(u, 0, .16, 'out'); if (u <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(mix(2.3, 1, p), mix(2.3, 1, p)); c.globalAlpha = p; c.font = `${px}px HoopsDisplay`; const w = c.measureText(s).width / 2 + px * .35; rr(-w, -px * .74, w * 2, px * 1.42, 18); c.fillStyle = 'rgba(18,10,36,.82)'; c.fill(); c.lineWidth = 14; c.strokeStyle = col; c.stroke(); text(s, 0, px * .37, px, col, { sw: 0 }); c.restore(); }
-const KIT = { get ctx() { return ctx; }, get host() { return HOST; }, W, H, INK, C, G, E, clamp, mix, pr, kf, rnd, wob, path, text, rr, ball, board, led, cam, arena, shadow, hoop, rimFront, RIM, player, hands, flight, burst, under, over, panel, label, stamp };
+const KIT = { get ctx() { return ctx; }, get host() { return HOST; }, get cast() { return TL.cast || {}; }, F57, capsule, limb, ik, face, W, H, INK, C, G, E, clamp, mix, pr, kf, rnd, wob, path, text, rr, ball, board, led, cam, arena, shadow, hoop, rimFront, RIM, player, hands, flight, burst, under, over, panel, label, stamp };
 
 // ---------- captions
 function captions(t) {
@@ -325,17 +325,17 @@ function captions(t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0); const px = 104, p = pr(t, g.start - .03, .12, 'back'); ctx.font = `${px}px HoopsDisplay`;
   const sp = 26, ws = g.words.map(w => w.text.toUpperCase()), wd = ws.map(s => ctx.measureText(s).width), tot = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), k = Math.min(1, 900 / tot);
   ctx.translate(540, 1452); ctx.scale(k * mix(.86, 1, p), k * mix(.86, 1, p)); let x = -tot / 2;
-  ws.forEach((s, i) => { const on = t >= g.words[i].start - .02 && (i === ws.length - 1 || t < g.words[i + 1].start - .02); text(s, x + wd[i] / 2, 0, px, on ? '#FFD23A' : '#FFFFFF', { sw: 26 }); x += wd[i] + sp; });
+  ws.forEach((s, i) => { const on = t >= g.words[i].start - .02 && (i === ws.length - 1 || t < g.words[i + 1].start - .02); text(s, x + wd[i] / 2, 0, px, on ? C.cap : '#FFFFFF', { sw: 26 }); x += wd[i] + sp; });
 }
 
 function draw(t) {
   let i = TL.scenes.findIndex((s, n) => n === TL.scenes.length - 1 || t < TL.scenes[n + 1].start); const s = TL.scenes[i], k = t - s.start, d = s.duration;
   const n = w => w.toLowerCase().replace(/[^a-z0-9%]/g, ''), cue = w => { const m = s.words.find(x => n(x.text) === n(w)); if (!m) throw new Error('cue not found: ' + w + ' in scene ' + s.id); return m.start; };
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.lineCap = 'round'; ctx.clearRect(0, 0, W, H);
-  S[s.type](k, d, cue, s.data || {});
+  S[s.type](k, d, cue, s.data || {}, s);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) ctx.drawImage(G.vig, 0, 0, W, H);
   const cut = i > 0 ? k : 9; if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, W, H); }   // a flash on the cut
   captions(t);
 }
-window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; build(); }, draw };
+window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; Object.assign(C, tl.theme || {}); build(); }, draw };
 })();

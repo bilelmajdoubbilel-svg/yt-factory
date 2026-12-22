@@ -1,11 +1,14 @@
-"""Airball Archives look (basketball): "look": "hoops" in channels/basketball.json.
+"""The cartoon look of the five sports channels: "look": "hoops" in channels/<id>.json.
 
     python pipeline/look_hoops.py <script.json> <build_dir> <channel.json>     # compose step, after voice.py
 
 The pictures are drawn by assets/hoops/engine.js (one canvas, a pure function of time). This file prepares its data,
-the captions, the sound effects and the music. Scene types and their data are listed at the top of engine.js.
+the captions, the sound effects and the music. A scene with "shots" is drawn by assets/hoops/toon.js from the script
+alone (how to write one: SPORTS.md); other scene types are listed at the top of engine.js or live in a story file.
+channels/<id>.json "toon" gives a channel its own colours, fonts and host: {"theme", "display", "text", "host"}.
 """
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -23,7 +26,9 @@ ROOT = HERE.parent
 A = ROOT / "assets" / "hoops"
 W, H = 1080, 1920
 SR = 44100
-MOODS = {"tension": ["music-energetic-jazz-funk.mp3", "music-funky-house.mp3"]}
+MOODS = {"tension": ["music-energetic-jazz-funk.mp3", "music-funky-house.mp3"],
+         "drive": ["music-energetic-22s.mp3", "music-funky-house.mp3"], "vintage": ["music-energetic-jazz-funk.mp3", "music-lofi-lobby.mp3"],
+         "cold": ["music-tension-22s.mp3", "music-funky-house.mp3"], "bright": ["music-happy-clap-17s.mp3", "music-energetic-jazz-funk.mp3"]}
 
 
 def norm(w):
@@ -59,7 +64,18 @@ def make_sfx(out):
     t = np.arange(n) / SR
     crowd = sum(_band(rng.normal(size=n), lo, hi) * g * (1 + .25 * np.sin(2 * np.pi * r * t)) for lo, hi, g, r in
                 [(300, 900, 1, 3.1), (900, 2200, .8, 4.3), (2200, 4200, .25, 5.7)]) * np.minimum(1, t / .25) * np.exp(-np.maximum(0, t - .7) / .7)
-    for name, x in dict(swish=swish, clank=clank, bounce=bounce, crowd=crowd).items():
+    n = int(.4 * SR)
+    t = np.arange(n) / SR
+    crack = _band(rng.normal(size=n), 900, 7000) * np.exp(-t / .012) + .8 * np.sin(2 * np.pi * 1180 * t) * np.exp(-t / .03) + .6 * np.sin(2 * np.pi * 620 * t) * np.exp(-t / .045)
+    kick = np.sin(2 * np.pi * (150 * t - 130 * t * t)) * np.exp(-t / .06) + .7 * _band(rng.normal(size=n), 300, 2600) * np.exp(-t / .018)
+    puck = _band(rng.normal(size=n), 1200, 8000) * np.exp(-t / .01) + .7 * np.sin(2 * np.pi * 420 * t) * np.exp(-t / .04)
+    n = int(.7 * SR)
+    t = np.arange(n) / SR
+    whistle = np.sin(2 * np.pi * (2850 * t + 9 * np.sin(2 * np.pi * 38 * t))) * np.minimum(1, t / .02) * np.minimum(1, (.7 - t) / .08) + .2 * _band(rng.normal(size=n), 2000, 6000) * np.minimum(1, (.7 - t) / .1)
+    ring = (np.sin(2 * np.pi * 1320 * t) + .8 * np.sin(2 * np.pi * 1660 * t)) * (.55 + .45 * np.sign(np.sin(2 * np.pi * 21 * t))) * np.minimum(1, (.7 - t) / .15)
+    skate = _band(rng.normal(size=n), 2500, 9000) * np.sin(np.pi * t / .7) ** 2
+    boom = np.sin(2 * np.pi * (70 * t - 30 * t * t)) * np.exp(-t / .16) + .5 * _band(rng.normal(size=n), 100, 1800) * np.exp(-t / .12)
+    for name, x in dict(swish=swish, clank=clank, bounce=bounce, crowd=crowd, crack=crack, kick=kick, puck=puck, whistle=whistle, ring=ring, skate=skate, boom=boom).items():
         sf.write(out / f"{name}.wav", (x / np.max(np.abs(x)) * .8).astype(np.float32), SR)
 
 
@@ -77,37 +93,98 @@ def plan(sc):
         "fall": [("cc0:disappear", "stopped", -.2, .3), ("cc0:impact-soft-2", pct("to"), .1, .8), ("cc0:downlifter-2s", "Years", 0, .2)],
         "quote": [("cc0:page-turn", None, .05, .5), ("cc0:pencil-write", "know", -.1, .3)],
         "choice": [("cc0:whoosh-short", None, 0, .3), ("cc0:pop-1", None, .4, .35), ("cc0:pop-2", None, .6, .35), ("cc0:pop-1", "Would", .02, .3)],
-    }.get(sc["type"], [])
+    }.get(sc.get("type"), [])
+
+
+CUE = re.compile(r"^(.*?)(?:#(\d+))?([+-][\d.]+)?$")
+
+
+def when(v, words, s0, s1):
+    """The same time words as toon.js: a number from the start of the shot, or "word", "word#2", "word+.2", "end-.3"."""
+    if isinstance(v, (int, float)):
+        return s0 + v
+    if not re.search(r"[+-][\d.]+$", v):
+        w = next((w for w in words if norm(w["text"]) == norm(v)), None)
+        if w:
+            return w["start"] - .05
+    name, n, off = CUE.match(v).groups()
+    off = float(off or 0)
+    if name in ("end", "start"):
+        return (s1 if name == "end" else s0) + off
+    hits = [w for w in words if norm(w["text"]) == norm(name)]
+    if len(hits) < int(n or 1):
+        raise SystemExit(f"cue '{v}' is not a word of: {' '.join(w['text'] for w in words)}")
+    return hits[int(n or 1) - 1]["start"] - .05 + off
+
+
+def shot_sounds(shots, sc):
+    """Sounds that follow from the picture: a cut, a stamp, a thing that pops up or drops, plus each item's own "snd"."""
+    out, words, d = [], sc["words"], sc["duration"]
+    at = [0.0 if i == 0 else when(s["at"], words, 0, d) for i, s in enumerate(shots)]
+    if any(b <= a for a, b in zip(at, at[1:])):
+        raise SystemExit(f"{sc['id']}: shots are not in the order of the words: {at}")
+    for i, s in enumerate(shots):
+        s0, s1 = at[i], at[i + 1] if i + 1 < len(shots) else d
+        out.append(("cc0:whoosh-short" if i % 2 else "cc0:whoosh-soft", s0 - .06, .24))
+        for snd in s.get("snd", []):
+            name, t, vol = (snd + [0, .4])[:3] if len(snd) < 3 else snd
+            out.append((name, when(t, words, s0, s1), vol))
+        for kind, o in ((x[0], x[1] if len(x) > 1 else {}) for x in s.get("items", [])):
+            t = when(o.get("at", 0), words, s0, s1)
+            if o.get("snd"):
+                snd = o["snd"] if isinstance(o["snd"], list) else [o["snd"]]
+                out.append((snd[0], t + (snd[1] if len(snd) > 1 else 0), snd[2] if len(snd) > 2 else .4))
+            elif kind == "stamp":
+                out.append(("cc0:stamp-thud", t + .02, .5))
+            elif o.get("pop"):
+                out.append(("cc0:pop-1" if len(out) % 2 else "cc0:pop-2", t, .26))
+            elif o.get("drop"):
+                out.append(("cc0:impact-soft-2", t + .32, .5))
+    return out
+
+
+def wardrobe(script):
+    """Who can appear: the shared outfits of assets/hoops/cast.json plus the script's own ({"base": <a shared one>, ...})."""
+    cast = json.loads((A / "cast.json").read_text())
+    for name, o in script.get("cast", {}).items():
+        o = {"base": o} if isinstance(o, str) else o
+        if o.get("base") and o["base"] not in cast:
+            raise SystemExit(f"cast {name}: no outfit called {o['base']}")
+        cast[name] = {**cast.get(o.get("base"), {}), **o}
+    return cast
 
 
 def main(script_path, build_dir, channel_path):
     script = json.loads(Path(script_path).read_text())
+    look = json.loads(Path(channel_path).read_text()).get("toon", {})
     build = Path(build_dir)
     tl = json.loads((build / "timeline.json").read_text())
     assets = build / "assets"
     (assets / "sfx").mkdir(parents=True, exist_ok=True)
     (assets / "fonts").mkdir(exist_ok=True)
     shutil.copy(ROOT / "node_modules" / "gsap" / "dist" / "gsap.min.js", assets / "gsap.min.js")
-    for f in ("engine.js", "host.png"):
-        shutil.copy(A / f, assets / f)
-    for f in ("hoops-display.woff2", "hoops-text.woff2"):
-        shutil.copy(A / "fonts" / f, assets / "fonts" / f)
-    story = script.get("story")
+    shutil.copy(A / "engine.js", assets / "engine.js")
+    shutil.copy(A / look.get("host", "host.png"), assets / "host.png")
+    for f, name in (("hoops-display.woff2", "display"), ("hoops-text.woff2", "text")):
+        shutil.copy(A / "fonts" / look.get(name, f), assets / "fonts" / f)
+    story = script.get("story") or ("toon" if any("shots" in s for s in script["scenes"]) else None)
     if story:
-        shutil.copy(A / "stories" / f"{story}.js", assets / "story.js")
+        shutil.copy(A / "toon.js" if story == "toon" else A / "stories" / f"{story}.js", assets / "story.js")
     make_sfx(assets / "sfx")
     total = round(tl["total"] + .15, 3)
     for spec, sc in zip(script["scenes"], tl["scenes"]):
-        sc["data"] = spec.get("data", {})
+        sc["data"] = {"shots": spec["shots"]} if "shots" in spec else spec.get("data", {})
+        sc["type"] = "toon" if "shots" in spec else sc.get("type", spec.get("type"))
     tl["scenes"][-1]["duration"] = round(total - tl["scenes"][-1]["start"], 3)
     groups = C.caption_groups(tl, 3, 15)
-    data = {"scenes": tl["scenes"], "captions": groups, "total": total}
+    data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {})}
     (build / "captions.srt").write_text(C.srt(C.caption_groups(tl, 8, 46)))
     M.MOODS.update(MOODS)
     music = M.build_music(script, assets, total, tl)
     clips = []
     for spec, sc in zip(script["scenes"], tl["scenes"]):
-        for name, word, off, vol in plan(spec):
+        cues = [(n, None, t, v) for n, t, v in shot_sounds(spec["shots"], sc)] if "shots" in spec else plan(spec)
+        for name, word, off, vol in cues:
             t0 = 0 if word is None else next((w["start"] for w in sc["words"] if norm(w["text"]) == norm(word)), None)
             if t0 is None:
                 raise SystemExit(f"sound cue '{word}' not in scene {sc['id']}")
