@@ -16,7 +16,8 @@ publishing robot never needs the voice model.
 import argparse
 import difflib
 import json
-import re
+import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -30,6 +31,7 @@ from voice import _key, tokenize  # noqa: E402
 
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 EARS = "small.en"
+OWN_COPY = "https://github.com/{repo}/releases/download/voice-models-v1/"   # saved by .github/workflows/keep-voice.yml
 GAP = 0.3          # silence between scenes; pipeline/voice.py trims every pause again
 TRIES = 3
 
@@ -58,6 +60,26 @@ def pending():
     return out
 
 
+def own_copy(name):
+    """Folder of a model unpacked from this repository's own release (used when the original page is gone)."""
+    base = OWN_COPY.format(repo=os.environ.get("GITHUB_REPOSITORY", ""))
+    dst = ROOT / "models" / name
+    if not dst.exists():
+        dst.parent.mkdir(exist_ok=True)
+        cmd = (f'set -o pipefail; for p in $(curl -sSfL {base}SHA256SUMS | grep -o "{name}.tar.part[0-9]*"); do '
+               f'curl -sSfL --retry 3 {base}$p || exit 1; done | tar x -C "{dst.parent}"')
+        subprocess.run(["bash", "-c", cmd], check=True)
+    return str(dst)
+
+
+def load(maker, original, name):
+    try:
+        return maker(original)
+    except Exception as e:  # noqa: BLE001  (any download trouble)
+        print(f"{original}: {type(e).__name__}; using our own copy", flush=True)
+        return maker(own_copy(name))
+
+
 class Studio:
     """The models, loaded once for a batch of scripts."""
 
@@ -67,8 +89,8 @@ class Studio:
         from qwen_tts import Qwen3TTSModel
         t = time.time()
         self.torch = torch
-        self.ears = WhisperModel(EARS, device="cpu", compute_type="int8")
-        self.tts = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=torch.float32)
+        self.ears = load(lambda m: WhisperModel(m, device="cpu", compute_type="int8"), EARS, "whisper-small-en")
+        self.tts = load(lambda m: Qwen3TTSModel.from_pretrained(m, device_map="cpu", dtype=torch.float32), MODEL, "qwen3-tts-base")
         self.prompts = {}
         print(f"models ready in {time.time() - t:.0f} s", flush=True)
 

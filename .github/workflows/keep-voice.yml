@@ -1,0 +1,41 @@
+name: keep-voice
+
+# Saves our own copy of the voice models in this repository's releases, so the voice still works if the original
+# download pages ever disappear. Run by hand once, and again only if the model in pipeline/record.py changes.
+on:
+  workflow_dispatch:
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: voice-models-v1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q huggingface_hub
+      - name: Download the models
+        run: |
+          python - <<'PY'
+          from huggingface_hub import snapshot_download, model_info
+          for repo, name in (("Qwen/Qwen3-TTS-12Hz-1.7B-Base", "qwen3-tts-base"), ("Systran/faster-whisper-small.en", "whisper-small-en")):
+              print(repo, "licence:", model_info(repo).card_data.get("license"), flush=True)
+              snapshot_download(repo, local_dir=f"keep/{name}")
+          PY
+          mkdir -p keep/kokoro && cd keep/kokoro
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSfL -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+      - name: Save them in our release
+        run: |
+          cd keep
+          for d in qwen3-tts-base whisper-small-en kokoro; do   # GitHub takes files up to 2 GB, so split
+            rm -rf $d/.cache; tar cf - $d | split -b 1900M -d - $d.tar.part
+          done
+          sha256sum *.part* > SHA256SUMS; ls -la *.part*
+          gh release view $TAG >/dev/null 2>&1 || gh release create $TAG --title "Voice models (our own copy)" --notes "Open models used by pipeline/record.py and pipeline/voice.py: Qwen3-TTS 1.7B Base (Apache-2.0), faster-whisper small.en (MIT), Kokoro v1.0 (Apache-2.0). Join a set with: cat qwen3-tts-base.tar.part* | tar x"
+          gh release upload $TAG *.part* SHA256SUMS --clobber
