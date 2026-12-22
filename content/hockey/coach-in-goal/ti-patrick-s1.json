@@ -1,34 +1,938 @@
 {
- "format": "short", "channel": "hockey", "mood": "cold", "id": "ti-patrick-s1",
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-patrick-s1",
  "title": "The 44-Year-Old Coach Who Played Goalie in the Final #shorts",
  "summary": "7 April 1928, Stanley Cup Final: the New York Rangers lose their only goalie to an eye injury, the other team refuses a substitute, and the 44-year-old coach, Lester Patrick, puts on the pads.",
- "tags": ["lester patrick", "stanley cup", "new york rangers", "nhl history", "goalie", "weird hockey facts", "hockey stories"],
+ "tags": [
+  "lester patrick",
+  "stanley cup",
+  "new york rangers",
+  "nhl history",
+  "goalie",
+  "weird hockey facts",
+  "hockey stories"
+ ],
  "sources": [
   "Age 44, 7 April 1928, Lorne Chabot's eye injury, the refused substitute, 18 saves with one goal allowed, the overtime win, the quote, the Cup, and the oldest man to play in a Final (Wikipedia, Lester Patrick, citing NHL sources): https://en.wikipedia.org/wiki/Lester_Patrick"
  ],
  "cast": {
-  "lester": {"base": "suit", "hairc": 5, "tie": "#1D4FA3"}, "lestergoal": {"base": "goalie-blue", "hairc": 5, "hat": "flat", "hatc": "#4A4658"}, "chabot": {"base": "goalie-blue", "num": "1", "hat": "flat", "hatc": "#26232F"},
-  "ranger": {"base": "hk-blue", "num": "7"}, "maroon": {"base": "hk-maroon", "num": "9"}, "rival": {"base": "suit-brown", "tie": "#6B1F33", "fat": 1}
+  "lester": {
+   "base": "suit",
+   "hairc": 5,
+   "tie": "#1D4FA3"
+  },
+  "lestergoal": {
+   "base": "goalie-blue",
+   "hairc": 5,
+   "hat": "flat",
+   "hatc": "#4A4658"
+  },
+  "chabot": {
+   "base": "goalie-blue",
+   "num": "1",
+   "hat": "flat",
+   "hatc": "#26232F"
+  },
+  "ranger": {
+   "base": "hk-blue",
+   "num": "7"
+  },
+  "maroon": {
+   "base": "hk-maroon",
+   "num": "9"
+  },
+  "rival": {
+   "base": "suit-brown",
+   "tie": "#6B1F33",
+   "fat": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This coach is {44|forty-four}. Tonight, he has to be the goalie.", "shots": [
-   {"bg": "rink", "cam": [0, -600, 1.05], "hit": "goalie", "items": [["goal", {"x": 0, "y": -60, "w": 820, "h": 520, "col": "#E3262F"}], ["man", {"who": "lester", "x": 0, "s": 1.1, "pose": "hips", "face": "worry", "to": "tonight"}], ["text", {"s": "AGE 44", "x": 0, "y": -1120, "px": 180, "col": "cap", "to": "goalie"}], ["text", {"s": "GOALIE?!", "x": 0, "y": -1120, "px": 180, "col": "bad", "at": "goalie", "pop": 1}], ["man", {"who": "lestergoal", "x": 0, "s": 1.1, "at": "tonight", "pose": "goalie", "face": "worry", "hold": ["stick", {"r": 70}]}], ["flash", {"at": "tonight"}]]}]},
-  {"type": "toon", "narration": "In the Stanley Cup Final. {1928|Nineteen twenty-eight}, New York Rangers. A shot hits their only goalie in the eye.", "shots": [
-   {"bg": "rink", "items": [["glow", {"y": -500, "size": 620}], ["cup", {"x": 0, "y": -40, "s": 1.7}], ["text", {"s": "1928", "y": -1080, "px": 190, "col": "cap", "at": "1928", "pop": 1}]]},
-   {"at": "a", "bg": "rink", "cam": [60, -520, 1.1], "hit": "eye", "items": [["goal", {"x": 160, "y": -60, "w": 760, "h": 480, "col": "#E3262F"}], ["man", {"who": "chabot", "x": 160, "s": 1.05, "flip": 1, "pose": [["start", "goalie"], ["eye", "cover", 0.1]], "face": [["start", "focus"], ["eye", "hurt"]]}], ["ball", {"kind": "puck", "size": 44, "spin": 9, "fly": ["hits", "eye", [-560, -120], [110, -720], 120], "trail": 1, "snd": ["puck", 0, 0.7]}], ["text", {"s": "OUCH!", "x": -200, "y": -1010, "px": 150, "col": "bad", "at": "eye", "pop": 1, "r": -8}]]}]},
-  {"type": "toon", "narration": "There's another great goalie, right there in the stands. The other team's boss says, no.", "shots": [
-   {"bg": {"place": "plain"}, "items": [["crowd", {"n": 5, "gap": 220, "y": -330, "pose": "stand", "face": "flat", "size": 0.75}], ["stage", {"y": 20, "w": 1300, "h": 330, "col": "#0C364F"}], ["arrow", {"a": [250, -1180], "b": [20, -990], "at": "right", "bend": 0.2}], ["text", {"s": "HIM!", "x": 200, "y": -1190, "px": 120, "col": "cap", "at": "right", "pop": 1}]]},
-   {"at": "the#2", "bg": "rink", "cam": [0, -800, 1.05], "hit": "no", "items": [["man", {"who": "rival", "x": -30, "s": 1.1, "pose": [["start", "stand"], ["no", "cross"]], "face": [["start", "smug"], ["no", "angry"]]}], ["bubble", {"s": "NO.", "x": 150, "y": -1060, "px": 170, "at": "no", "pop": 1}]]}]},
-  {"type": "toon", "narration": "So Lester Patrick, the coach, takes off his suit, and straps on the pads.", "shots": [
-   {"bg": {"place": "room", "lockers": "#2A5A8A", "wall": "#C9D3E2"}, "cam": [0, -580, 1.05], "items": [["man", {"who": "lester", "x": 0, "s": 1.05, "pose": [[0, "think"], ["takes", "stand"]], "face": [[0, "worry"], ["takes", "focus"]], "to": "straps"}], ["man", {"who": "lestergoal", "feet": "skate", "x": 0, "s": 1.05, "at": "straps", "pose": "hips", "face": "focus"}], ["flash", {"at": "straps"}], ["sign", {"s": "GOALIE|WANTED", "x": 280, "y": -820, "post": 0, "w": 330, "px": 66, "to": "straps"}]]}]},
-  {"type": "toon", "narration": "He tells his players, \"Boys, don't let an old man down.\"", "shots": [
-   {"bg": {"place": "room", "lockers": "#2A5A8A", "wall": "#C9D3E2"}, "items": [["man", {"who": "ranger", "x": 260, "s": 0.9, "flip": 1, "pose": "stand", "face": "shock"}], ["man", {"who": "ranger", "num": "3", "skin": 1, "hairc": 2, "x": 400, "y": 40, "s": 0.9, "flip": 1, "pose": "stand", "face": "worry"}], ["man", {"who": "lestergoal", "x": -210, "s": 1, "pose": [[0, "stand"], ["old", "point"]], "face": "yell"}], ["bubble", {"s": "DON'T LET AN|OLD MAN DOWN", "x": -40, "y": -1070, "px": 84, "at": "don't", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Shot. Save. Shot. Save. Eighteen saves! One goal gets in. It's one to one. Overtime.", "shots": [
-   {"bg": "rink", "cam": [60, -540, 1.05], "items": [["goal", {"x": 150, "y": -60, "w": 760, "h": 480, "col": "#E3262F"}], ["man", {"who": "lestergoal", "x": [[0, 150], ["save", 90], ["shot#2", 90], ["save#2", 210]], "s": 1, "flip": 1, "pose": [[0, "goalie"], ["save", "keeper", 0.1], ["shot#2", "goalie", 0.12], ["save#2", "arms", 0.1]], "face": [[0, "worry"], ["save", "yell"], ["eighteen", "happy"]], "hold": ["stick", {"r": 70}]}],
-     ["ball", {"kind": "puck", "size": 42, "spin": 9, "trail": 1, "fly": [["shot", "save", [-560, -60], [10, -420], 60], ["save", "save+.5", [10, -420], [-620, -900], 120], ["shot#2", "save#2", [-560, -60], [120, -640], 60], ["save#2", "save#2+.5", [120, -640], [-640, -1000], 80]]}], ["num", {"v": [["eighteen", 2], ["eighteen+.5", 18]], "fmt": "# SAVES", "y": -1030, "px": 170, "at": "eighteen", "pop": 1}]], "snd": [["puck", "save", 0.6], ["puck", "save#2", 0.6]]},
-   {"at": "one", "bg": "rink", "hit": "overtime", "items": [["board", {"y": -900, "w": 900, "h": 420, "label": [[0, "RANGERS|MAROONS"], ["overtime", "OVERTIME"]], "v": [[0, "1 - 0"], ["in", "1 - 1"], ["overtime", "OT"]]}], ["man", {"who": "lestergoal", "x": 0, "s": 0.85, "pose": "stand", "face": [[0, "worry"], ["overtime", "tired"]]}]], "snd": [["cc0:error-buzz-soft", "in", 0.4]]}]},
-  {"type": "toon", "narration": "The Rangers score! They win, and a week later, they win the Cup. So if anyone calls you too old, remember...", "shots": [
-   {"bg": "rink", "hit": "score", "snd": [["crowd", "score", 0.5]], "items": [["man", {"who": "ranger", "x": -300, "s": 0.85, "pose": "cheer", "face": "happy"}], ["man", {"who": "ranger", "num": "3", "skin": 1, "hairc": 2, "x": 300, "s": 0.85, "flip": 1, "pose": "cheer", "face": "happy", "seed": 2}], ["man", {"who": "lestergoal", "x": 0, "y": [[0, 0], ["later", 0]], "s": 0.95, "pose": [["start", "arms"], ["later", "lift"]], "face": "happy"}], ["cup", {"x": 10, "y": -810, "s": 0.62, "at": "later", "drop": 1}], ["confetti", {"at": "later"}]]},
-   {"at": "so", "bg": "rink", "cam": [[0, [0, -600, 0.95]], ["end", [0, -640, 1.15]]], "items": [["man", {"who": "lester", "x": 0, "s": 1.1, "pose": [["start", "stand"], ["old", "hips"]], "face": [["start", "flat"], ["old", "smug"]]}], ["text", {"s": "TOO OLD?", "y": -1100, "px": 150, "col": "cap", "at": "old", "pop": 1}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This coach is {44|forty-four}. Tonight, he has to be the goalie.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -600,
+      1.05
+     ],
+     "hit": "goalie",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -60,
+        "w": 820,
+        "h": 520,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "lester",
+        "x": 0,
+        "s": 1.1,
+        "pose": "hips",
+        "face": "worry",
+        "to": "tonight"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 44",
+        "x": 0,
+        "y": -1120,
+        "px": 180,
+        "col": "cap",
+        "to": "goalie"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOALIE?!",
+        "x": 0,
+        "y": -1120,
+        "px": 180,
+        "col": "bad",
+        "at": "goalie",
+        "pop": 1
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "lestergoal",
+        "x": 0,
+        "s": 1.1,
+        "at": "tonight",
+        "pose": "goalie",
+        "face": "worry",
+        "hold": [
+         "stick",
+         {
+          "r": 70
+         }
+        ]
+       }
+      ],
+      [
+       "flash",
+       {
+        "at": "tonight"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In the Stanley Cup Final. {1928|Nineteen twenty-eight}, New York Rangers. A shot hits their only goalie in the eye.",
+   "shots": [
+    {
+     "bg": "rink",
+     "items": [
+      [
+       "glow",
+       {
+        "y": -500,
+        "size": 620
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 0,
+        "y": -40,
+        "s": 1.7
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1928",
+        "y": -1080,
+        "px": 190,
+        "col": "cap",
+        "at": "1928",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "a",
+     "bg": "rink",
+     "cam": [
+      60,
+      -520,
+      1.1
+     ],
+     "hit": "eye",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 160,
+        "y": -60,
+        "w": 760,
+        "h": 480,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "chabot",
+        "x": 160,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "goalie"
+         ],
+         [
+          "eye",
+          "cover",
+          0.1
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "eye",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 44,
+        "spin": 9,
+        "fly": [
+         "hits",
+         "eye",
+         [
+          -560,
+          -120
+         ],
+         [
+          110,
+          -720
+         ],
+         120
+        ],
+        "trail": 1,
+        "snd": [
+         "puck",
+         0,
+         0.7
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUCH!",
+        "x": -200,
+        "y": -1010,
+        "px": 150,
+        "col": "bad",
+        "at": "eye",
+        "pop": 1,
+        "r": -8
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "There's another great goalie, right there in the stands. The other team's boss says, no.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain"
+     },
+     "items": [
+      [
+       "crowd",
+       {
+        "n": 5,
+        "gap": 220,
+        "y": -330,
+        "pose": "stand",
+        "face": "flat",
+        "size": 0.75
+       }
+      ],
+      [
+       "stage",
+       {
+        "y": 20,
+        "w": 1300,
+        "h": 330,
+        "col": "#0C364F"
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         250,
+         -1180
+        ],
+        "b": [
+         20,
+         -990
+        ],
+        "at": "right",
+        "bend": 0.2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIM!",
+        "x": 200,
+        "y": -1190,
+        "px": 120,
+        "col": "cap",
+        "at": "right",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "the#2",
+     "bg": "rink",
+     "cam": [
+      0,
+      -800,
+      1.05
+     ],
+     "hit": "no",
+     "items": [
+      [
+       "man",
+       {
+        "who": "rival",
+        "x": -30,
+        "s": 1.1,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "no",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "smug"
+         ],
+         [
+          "no",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "NO.",
+        "x": 150,
+        "y": -1060,
+        "px": 170,
+        "at": "no",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So Lester Patrick, the coach, takes off his suit, and straps on the pads.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "lockers": "#2A5A8A",
+      "wall": "#C9D3E2"
+     },
+     "cam": [
+      0,
+      -580,
+      1.05
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "lester",
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "takes",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "takes",
+          "focus"
+         ]
+        ],
+        "to": "straps"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "lestergoal",
+        "feet": "skate",
+        "x": 0,
+        "s": 1.05,
+        "at": "straps",
+        "pose": "hips",
+        "face": "focus"
+       }
+      ],
+      [
+       "flash",
+       {
+        "at": "straps"
+       }
+      ],
+      [
+       "sign",
+       {
+        "s": "GOALIE|WANTED",
+        "x": 280,
+        "y": -820,
+        "post": 0,
+        "w": 330,
+        "px": 66,
+        "to": "straps"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He tells his players, \"Boys, don't let an old man down.\"",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "lockers": "#2A5A8A",
+      "wall": "#C9D3E2"
+     },
+     "items": [
+      [
+       "man",
+       {
+        "who": "ranger",
+        "x": 260,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "stand",
+        "face": "shock"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "ranger",
+        "num": "3",
+        "skin": 1,
+        "hairc": 2,
+        "x": 400,
+        "y": 40,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "stand",
+        "face": "worry"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "lestergoal",
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "old",
+          "point"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "DON'T LET AN|OLD MAN DOWN",
+        "x": -40,
+        "y": -1070,
+        "px": 84,
+        "at": "don't",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Shot. Save. Shot. Save. Eighteen saves! One goal gets in. It's one to one. Overtime.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      60,
+      -540,
+      1.05
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 150,
+        "y": -60,
+        "w": 760,
+        "h": 480,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "lestergoal",
+        "x": [
+         [
+          0,
+          150
+         ],
+         [
+          "save",
+          90
+         ],
+         [
+          "shot#2",
+          90
+         ],
+         [
+          "save#2",
+          210
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "save",
+          "keeper",
+          0.1
+         ],
+         [
+          "shot#2",
+          "goalie",
+          0.12
+         ],
+         [
+          "save#2",
+          "arms",
+          0.1
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "save",
+          "yell"
+         ],
+         [
+          "eighteen",
+          "happy"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {
+          "r": 70
+         }
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 42,
+        "spin": 9,
+        "trail": 1,
+        "fly": [
+         [
+          "shot",
+          "save",
+          [
+           -560,
+           -60
+          ],
+          [
+           10,
+           -420
+          ],
+          60
+         ],
+         [
+          "save",
+          "save+.5",
+          [
+           10,
+           -420
+          ],
+          [
+           -620,
+           -900
+          ],
+          120
+         ],
+         [
+          "shot#2",
+          "save#2",
+          [
+           -560,
+           -60
+          ],
+          [
+           120,
+           -640
+          ],
+          60
+         ],
+         [
+          "save#2",
+          "save#2+.5",
+          [
+           120,
+           -640
+          ],
+          [
+           -640,
+           -1000
+          ],
+          80
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "eighteen",
+          2
+         ],
+         [
+          "eighteen+.5",
+          18
+         ]
+        ],
+        "fmt": "# SAVES",
+        "y": -1030,
+        "px": 170,
+        "at": "eighteen",
+        "pop": 1
+       }
+      ]
+     ],
+     "snd": [
+      [
+       "puck",
+       "save",
+       0.6
+      ],
+      [
+       "puck",
+       "save#2",
+       0.6
+      ]
+     ]
+    },
+    {
+     "at": "one",
+     "bg": "rink",
+     "hit": "overtime",
+     "items": [
+      [
+       "board",
+       {
+        "y": -900,
+        "w": 900,
+        "h": 420,
+        "label": [
+         [
+          0,
+          "RANGERS|MAROONS"
+         ],
+         [
+          "overtime",
+          "OVERTIME"
+         ]
+        ],
+        "v": [
+         [
+          0,
+          "1 - 0"
+         ],
+         [
+          "in",
+          "1 - 1"
+         ],
+         [
+          "overtime",
+          "OT"
+         ]
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "lestergoal",
+        "x": 0,
+        "s": 0.85,
+        "pose": "stand",
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "overtime",
+          "tired"
+         ]
+        ]
+       }
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "in",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The Rangers score! They win, and a week later, they win the Cup. So if anyone calls you too old, remember...",
+   "shots": [
+    {
+     "bg": "rink",
+     "hit": "score",
+     "snd": [
+      [
+       "crowd",
+       "score",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "ranger",
+        "x": -300,
+        "s": 0.85,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "ranger",
+        "num": "3",
+        "skin": 1,
+        "hairc": 2,
+        "x": 300,
+        "s": 0.85,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy",
+        "seed": 2
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "lestergoal",
+        "x": 0,
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "later",
+          0
+         ]
+        ],
+        "s": 0.95,
+        "pose": [
+         [
+          "start",
+          "arms"
+         ],
+         [
+          "later",
+          "lift"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 10,
+        "y": -810,
+        "s": 0.62,
+        "at": "later",
+        "drop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "later"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": "rink",
+     "cam": [
+      [
+       0,
+       [
+        0,
+        -600,
+        0.95
+       ]
+      ],
+      [
+       "end",
+       [
+        0,
+        -640,
+        1.15
+       ]
+      ]
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "lester",
+        "x": 0,
+        "s": 1.1,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "old",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "flat"
+         ],
+         [
+          "old",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO OLD?",
+        "y": -1100,
+        "px": 150,
+        "col": "cap",
+        "at": "old",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-patrick-s1.narrator.mp3",
+  "words": "ti-patrick-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
