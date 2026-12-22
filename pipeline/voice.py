@@ -341,7 +341,10 @@ def main(script_path, out_dir):
     out_dir = Path(out_dir)
     (out_dir / "assets").mkdir(parents=True, exist_ok=True)
     if script.get("recording"):
-        return from_recording(script, Path(script_path).parent, out_dir)
+        try:
+            return from_recording(script, Path(script_path).parent, out_dir)
+        except (SystemExit, OSError, ValueError, subprocess.CalledProcessError) as e:
+            print(f"recording not usable ({e}); reading the script with Kokoro instead", flush=True)
     from kokoro_onnx import Kokoro
     kokoro = Kokoro(str(MODEL_DIR / "kokoro-v1.0.onnx"), str(MODEL_DIR / "voices-v1.0.bin"))
     voice = script.get("voice", "am_michael")

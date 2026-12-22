@@ -1,0 +1,150 @@
+"""Record a script's narration with the channel's own open voice (free, no key, no credits).
+
+    python pipeline/record.py <script.json> --voice <name> [--tempo 1.0]
+    python pipeline/record.py --pending          # every script of every channel that has no recording in its voice yet
+    python pipeline/record.py --pending --check  # only print pending=true|false (for the workflow)
+
+The voice of a channel is channels/<id>.json "own_voice": {"name": "<name>", "tempo": 1.0}. The workflow
+.github/workflows/record.yml runs --pending whenever a script arrives.
+
+The voice lives in assets/voices/<name>/: ref.wav (a short clip that was designed from a written description,
+not copied from a person) and ref.txt (its words). Qwen3-TTS Base (Apache-2.0) reads each scene in that voice on a
+plain CPU, Whisper (MIT) listens back, and a scene whose words come out wrong is read again. The result is
+<id>.<name>.mp3 and <id>.<name>.words.json beside the script, named in the script's "recording" key, so the
+publishing robot never needs the voice model.
+"""
+import argparse
+import difflib
+import json
+import re
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).parent))
+from voice import _key, tokenize  # noqa: E402
+
+MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+EARS = "small.en"
+GAP = 0.3          # silence between scenes; pipeline/voice.py trims every pause again
+TRIES = 3
+
+
+def score(tokens, heard):
+    """0..1: how much of the scene was heard back in the right order."""
+    said = [_key(d) for d, _ in tokens]
+    got = [_key(w) for _, w in heard]
+    return difflib.SequenceMatcher(None, said, got, autojunk=False).ratio()
+
+
+def pending():
+    """[(script path, voice name, tempo)] of the scripts that still need their channel's voice."""
+    out = []
+    for cp in sorted((ROOT / "channels").glob("*.json")):
+        cfg = json.loads(cp.read_text())
+        own = cfg.get("own_voice")
+        if not own or cfg.get("retired"):
+            continue
+        for p in sorted((ROOT / "content" / cp.stem).glob("*/*.json")):
+            d = json.loads(p.read_text())
+            if not isinstance(d, dict) or "scenes" not in d or d.get("keep_recording"):
+                continue
+            if (d.get("recording") or {}).get("audio") != f"{d['id']}.{own['name']}.mp3":
+                out.append((p, own["name"], float(own.get("tempo", 1.0))))
+    return out
+
+
+class Studio:
+    """The models, loaded once for a batch of scripts."""
+
+    def __init__(self):
+        import torch
+        from faster_whisper import WhisperModel
+        from qwen_tts import Qwen3TTSModel
+        t = time.time()
+        self.torch = torch
+        self.ears = WhisperModel(EARS, device="cpu", compute_type="int8")
+        self.tts = Qwen3TTSModel.from_pretrained(MODEL, device_map="cpu", dtype=torch.float32)
+        self.prompts = {}
+        print(f"models ready in {time.time() - t:.0f} s", flush=True)
+
+    def prompt(self, voice):
+        if voice not in self.prompts:
+            d = ROOT / "assets" / "voices" / voice
+            self.prompts[voice] = self.tts.create_voice_clone_prompt(ref_audio=str(d / "ref.wav"), ref_text=(d / "ref.txt").read_text().strip())
+        return self.prompts[voice]
+
+    def listen(self, x, sr):
+        import librosa
+        y = librosa.resample(x.astype(np.float32), orig_sr=sr, target_sr=16000)
+        segs, _ = self.ears.transcribe(y, word_timestamps=True, language="en", beam_size=5, condition_on_previous_text=False)
+        return [[round(float(w.start), 2), w.word.strip()] for s in segs for w in s.words]
+
+    def record(self, path, voice, tempo=1.0, seed=7):
+        path = Path(path)
+        script = json.loads(path.read_text())
+        t0 = time.time()
+        pieces, words, t, worst, sr = [], [], 0.0, 1.0, 24000
+        for i, scene in enumerate(script["scenes"]):
+            toks = tokenize(scene["narration"])
+            text = " ".join(s for _, s in toks)
+            best = None
+            for k in range(TRIES):
+                self.torch.manual_seed(seed + 100 * k)
+                t1 = time.time()
+                wav, sr = self.tts.generate_voice_clone(text=text, language="English", voice_clone_prompt=self.prompt(voice),
+                                                        max_new_tokens=len(toks) * 9 + 60)
+                x = np.asarray(wav[0], dtype=np.float32)
+                heard = self.listen(x, sr)
+                ok = score(toks, heard)
+                print(f"  scene {i + 1} try {k + 1}: {len(x) / sr:.1f} s of sound in {time.time() - t1:.0f} s, words {ok:.2f}", flush=True)
+                if best is None or ok > best[0]:
+                    best = (ok, x, heard)
+                if ok >= 0.95:
+                    break
+            ok, x, heard = best
+            worst = min(worst, ok)
+            words += [[round(t + s, 2), w] for s, w in heard]
+            pieces += [x, np.zeros(int(GAP * sr), dtype=np.float32)]
+            t += len(x) / sr + int(GAP * sr) / sr
+        if worst < 0.85:
+            print(f"{path.name}: a scene still reads wrong after {TRIES} tries (words {worst:.2f}); not saved")
+            return False
+        y = np.concatenate(pieces)
+        y *= 0.89 / (float(np.max(np.abs(y))) or 1.0)
+        stem = f"{script['id']}.{voice}"
+        sf.write(path.parent / f"{stem}.mp3", y, sr, format="MP3")
+        (path.parent / f"{stem}.words.json").write_text(json.dumps(words))
+        script["recording"] = {"audio": f"{stem}.mp3", "words": f"{stem}.words.json", "tempo": tempo}
+        path.write_text(json.dumps(script, indent=1, ensure_ascii=False) + "\n")
+        print(f"{path.name}: {t:.1f} s recorded in {time.time() - t0:.0f} s (worst scene {worst:.2f})", flush=True)
+        return True
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("script", nargs="?")
+    ap.add_argument("--voice")
+    ap.add_argument("--tempo", type=float, default=1.0)
+    ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--pending", action="store_true")
+    ap.add_argument("--check", action="store_true")
+    ap.add_argument("--max", type=int, default=20, help="scripts per run")
+    a = ap.parse_args()
+    jobs = pending() if a.pending else [(Path(a.script), a.voice, a.tempo)]
+    if a.check:
+        print(f"pending={'true' if jobs else 'false'}")
+        return
+    if not jobs:
+        return print("nothing to record")
+    st = Studio()
+    if not all([st.record(p, v, t, a.seed) for p, v, t in jobs[:a.max]]):
+        sys.exit("some scripts could not be read correctly (see above)")
+
+
+if __name__ == "__main__":
+    main()

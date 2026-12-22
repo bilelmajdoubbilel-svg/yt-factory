@@ -1,0 +1,56 @@
+name: record
+
+# Reads new scripts aloud in the channel's own open voice (pipeline/record.py) and saves the recording beside the
+# script. Free: open models on GitHub's own runners, no key and no credits. If this ever fails, publish.yml still
+# goes out with the built-in Kokoro voice.
+on:
+  push:
+    branches: [main]
+    paths: ["content/**/*.json", "channels/*.json", "assets/voices/**"]
+  schedule:
+    - cron: "7 3 * * *"   # daily, for scripts the inbox brought in
+  workflow_dispatch:
+
+concurrency:
+  group: record
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q numpy soundfile
+      - id: check
+        run: python pipeline/record.py --pending --check | tee -a "$GITHUB_OUTPUT"
+      - name: Voice models cache
+        if: steps.check.outputs.pending == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: qwen3-tts-base-1.7b
+      - name: Install
+        if: steps.check.outputs.pending == 'true'
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1 faster-whisper
+      - name: Record
+        if: steps.check.outputs.pending == 'true'
+        run: python pipeline/record.py --pending
+      - name: Save
+        if: always() && steps.check.outputs.pending == 'true'
+        run: |
+          git config user.name "yt-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content
+          git diff --cached --quiet || git commit -m "Record new scripts"
+          git pull --rebase --autostash
+          git push
