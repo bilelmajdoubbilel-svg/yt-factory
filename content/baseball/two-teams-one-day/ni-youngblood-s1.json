@@ -17,7 +17,7 @@
  "scenes": [
   {"type": "toon", "narration": "This man got hits for two teams, in two cities, on the same day.", "shots": [
     {"bg": "plain", "hit": "two#2", "snd": [["crack", "hits", 0.6], ["crack", "two#2", 0.6]], "items": [
-     ["split", {"a": {"bg": "diamond day", "items": [["joel", {"s": 0.95, "pose": [[0, "bat"], ["hits", "swing", 0.1]], "hold": ["bat", {}], "face": "yell"}], ["text", {"s": "2 PM", "y": -1090, "px": 120}]]}, "b": {"bg": "diamond night", "items": [["joel2", {"s": 0.95, "pose": [[0, "bat"], ["two#2", "swing", 0.1]], "hold": ["bat", {}], "face": "yell"}], ["text", {"s": "SAME NIGHT", "y": -1090, "px": 84, "col": "cap"}]]}}]]}]},
+     ["split", {"a": {"bg": "diamond day", "items": [["joel", {"s": 0.95, "pose": [[0, "bat"], ["hits", "swing", 0.1]], "hold": ["bat", {}], "face": "yell"}], ["text", {"s": "2 PM", "y": -1090, "px": 120}]]}, "b": {"bg": "diamond night", "items": [["joel2", {"s": 0.95, "pose": [[0, "bat"], ["two#2", "swing", 0.1]], "hold": ["bat", {}], "face": "yell"}], ["text", {"s": "SAME NIGHT", "y": -1090, "px": 60, "col": "cap"}]]}}]]}]},
   {"type": "toon", "narration": "August 4th, {1982|nineteen eighty-two}. Joel Youngblood plays for the Mets, in Chicago. He gets a hit. Nice.", "shots": [
     {"bg": "diamond day", "cam": [0, -580, 1.03], "hit": "hit", "snd": [["crack", "gets", 0.7]], "items": [
      ["joel", {"x": -40, "s": 1.03, "pose": [[0, "bat"], ["gets", "swing", 0.1], ["nice", "hips"]], "face": [[0, "focus"], ["nice", "smug"]], "hold": ["bat", {}]}],
@@ -35,7 +35,7 @@
   {"type": "toon", "narration": "So he runs for the airport. Wait! He forgot his glove! He goes back.", "shots": [
     {"bg": "street", "cam": [0, -640, 0.95], "hit": "wait", "snd": [["cc0:error-buzz-soft", "wait", 0.4]], "items": [
      ["joel", {"x": [[0, -420], ["wait", 160]], "s": 1, "pose": [[0, "run"], ["wait", "cover"]], "face": [[0, "yell"], ["wait", "shock"]], "hold": ["parcel", {"s": 0.5}, "F"], "to": "he#3"}],
-     ["joel", {"x": [["he#3", 160], ["end", -700]], "s": 1, "flip": 1, "at": "he#3", "pose": "run", "face": "yell"}],
+     ["joel", {"x": [["he#3", 160], ["end", -430]], "s": 1, "flip": 1, "at": "he#3", "pose": "run", "face": "yell"}],
      ["thought", {"x": 60, "y": -1140, "at": "forgot", "pop": 1, "w": 380}],
      ["mitt", {"x": 60, "y": -1140, "at": "forgot", "pop": 1, "s": 1.1}]]}]},
   {"type": "toon", "narration": "{6:05|Six oh five}, he's in the air. The other game has already started. He runs in, and they send him up to bat.", "shots": [
@@ -49,7 +49,7 @@
     {"bg": "diamond night", "cam": [0, -580, 1.03], "hit": "another", "snd": [["crack", "another", 0.75], ["crowd", "another+.1", 0.45]], "items": [
      ["joel2", {"x": -40, "s": 1.03, "pose": [[0, "bat"], ["another", "swing", 0.1], ["two", "cheer"]], "face": [[0, "focus"], ["another", "yell"], ["two", "happy"]], "hold": ["bat", {}]}],
      ["ball", {"size": 42, "spin": 9, "at": "another", "fly": ["another", "two", [200, -560], [640, -1500], 60], "trail": 1}],
-     ["text", {"s": "2 HITS|2 LEGENDS", "y": -1140, "px": 120, "col": "cap", "at": "two#2", "pop": 1}]]}]},
+     ["text", {"s": "2 HALL OF FAMERS", "y": -1150, "px": 100, "col": "cap", "at": "two#2", "pop": 1}]]}]},
   {"type": "toon", "narration": "Not once. So out of everybody who ever played baseball, only...", "shots": [
     {"bg": "plain", "cam": [0, -680, 1.0], "items": [
      ["rays", {"y": -500}],
