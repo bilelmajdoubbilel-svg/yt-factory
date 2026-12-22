@@ -10,7 +10,7 @@ on:
         description: only this kind (empty = everything due)
         default: ""
       channel:
-        description: channel id (file name in channels/)
+        description: channel id (file name in channels/), basketball | football | baseball | hockey | soccer
         default: basketball
       privacy:
         description: "empty = upload now, scheduled for the queue's slot (private until then). Or private / unlisted / public"
@@ -68,7 +68,7 @@ jobs:
       max-parallel: 1
       fail-fast: false   # one channel's failure must not cancel the others
       matrix:
-        channel: ${{ github.event_name == 'workflow_dispatch' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON(vars.CHANNELS || '["basketball"]') }}
+        channel: ${{ github.event_name == 'workflow_dispatch' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON('["basketball","football","baseball","hockey","soccer"]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -163,7 +163,7 @@ jobs:
 
       - name: Save what was published
         if: always() && (steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch')
-        run: |
+        run: |   # tomorrow's run reads this log, so try hard to save it
           git config user.name "yt-factory bot"
           git config user.email "actions@users.noreply.github.com"
           git add state content

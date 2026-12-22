@@ -4,7 +4,7 @@ make its thumbnail, upload it scheduled for its slot, and log it in state/publis
 Usage: python publish.py --channel money [--dry-run] [--privacy private] [--only long|short]
 Queue items: {"script": path, "kind": "long"|"short", "date": "YYYY-MM-DD"}.
 Slots come from channels/<id>.json "publish_local" (audience clock, e.g. America/Toronto) or "publish_hour_utc".
-Items are uploaded one day ahead and scheduled for their slot, so a failed run can retry the next day.
+Items are uploaded two days ahead and scheduled for their slot, so a failed run can retry the next day.
 If the queue fell behind (the first unpublished item is in the past), every unpublished date slides
 forward by the same number of days, so the spacing (weekly long, Shorts every 2 days) is kept.
 If nothing is queued for the next 7 days and GEMINI_API_KEY is set, write.py drafts a new topic.
@@ -31,7 +31,7 @@ def run(*cmd):
     subprocess.run([str(c) for c in cmd], check=True, cwd=ROOT)
 
 
-LOOKAHEAD = 1  # days: upload this far ahead of the publish date
+LOOKAHEAD = 2  # days: upload this far ahead of the publish date, so one missed run never leaves an empty day
 
 
 def slot(cfg, kind, day):

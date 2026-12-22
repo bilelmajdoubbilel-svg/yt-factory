@@ -43,13 +43,13 @@ def score(tokens, heard):
     return difflib.SequenceMatcher(None, said, got, autojunk=False).ratio()
 
 
-def pending():
-    """[(script path, voice name, tempo)] of the scripts that still need their channel's voice."""
+def pending(only=None):
+    """[(script path, voice name, tempo)] of the scripts that still need their channel's voice (one channel, or all)."""
     out = []
     for cp in sorted((ROOT / "channels").glob("*.json")):
         cfg = json.loads(cp.read_text())
         own = cfg.get("own_voice")
-        if not own or cfg.get("retired"):
+        if not own or cfg.get("retired") or (only and cp.stem != only):
             continue
         for p in sorted((ROOT / "content" / cp.stem).glob("*/*.json")):
             d = json.loads(p.read_text())
@@ -155,9 +155,10 @@ def main():
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--pending", action="store_true")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--channel", help="with --pending: only this channel")
     ap.add_argument("--max", type=int, default=20, help="scripts per run")
     a = ap.parse_args()
-    jobs = pending() if a.pending else [(Path(a.script), a.voice, a.tempo)]
+    jobs = pending(a.channel) if a.pending else [(Path(a.script), a.voice, a.tempo)]
     if a.check:
         print(f"pending={'true' if jobs else 'false'}")
         return
