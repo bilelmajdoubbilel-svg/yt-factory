@@ -11,7 +11,7 @@ on:
         default: ""
       channel:
         description: channel id (file name in channels/)
-        default: money
+        default: basketball
       privacy:
         description: "empty = upload now, scheduled for the queue's slot (private until then). Or private / unlisted / public"
         default: ""
@@ -68,7 +68,7 @@ jobs:
       max-parallel: 1
       fail-fast: false   # one channel's failure must not cancel the others
       matrix:
-        channel: ${{ github.event_name == 'workflow_dispatch' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON(vars.CHANNELS || '["money","history","hidden"]') }}
+        channel: ${{ github.event_name == 'workflow_dispatch' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON(vars.CHANNELS || '["basketball"]') }}
     steps:
       - uses: actions/checkout@v4
         with:
