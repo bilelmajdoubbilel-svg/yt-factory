@@ -1,35 +1,954 @@
 {
- "format": "short", "channel": "baseball", "mood": "vintage", "id": "ni-haddix-s1",
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-haddix-s1",
  "title": "He Threw 12 Perfect Innings. And Lost. #shorts",
  "summary": "On 26 May 1959 Harvey Haddix of Pittsburgh retired 36 batters in a row in Milwaukee, then lost 1-0 in the 13th inning. In 1991 baseball took the no-hitter off its list.",
- "tags": ["harvey haddix", "perfect game", "mlb history", "milwaukee braves", "pittsburgh pirates", "weird baseball facts", "baseball stories"],
+ "tags": [
+  "harvey haddix",
+  "perfect game",
+  "mlb history",
+  "milwaukee braves",
+  "pittsburgh pirates",
+  "weird baseball facts",
+  "baseball stories"
+ ],
  "sources": [
   "12 perfect innings, cold pills, the 13th inning, the 1-0 score, stolen signs revealed in 1989, the 1991 rule and the quote (Wikipedia, Harvey Haddix's near-perfect game, citing Life, SABR and MLB): https://en.wikipedia.org/wiki/Harvey_Haddix%27s_near-perfect_game"
  ],
  "cast": {
-  "haddix": {"base": "bb-grey", "logo": "P", "num": "31", "gloveF": "mitt", "stache": false}, "brave": {"base": "bb-red", "logo": "M", "num": "9"}, "third": {"base": "bb-grey", "logo": "P", "num": "7", "gloveF": "mitt", "skin": 1}
+  "haddix": {
+   "base": "bb-grey",
+   "logo": "P",
+   "num": "31",
+   "gloveF": "mitt",
+   "stache": false
+  },
+  "brave": {
+   "base": "bb-red",
+   "logo": "M",
+   "num": "9"
+  },
+  "third": {
+   "base": "bb-grey",
+   "logo": "P",
+   "num": "7",
+   "gloveF": "mitt",
+   "skin": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This man threw twelve perfect innings. And lost.", "shots": [
-   {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -560, 1.05], "hit": "perfect", "items": [["man", {"who": "haddix", "x": -60, "s": 1.1, "pose": [[0, "windup"], ["threw", "throw", 0.14]], "face": "focus"}], ["ball", {"size": 40, "spin": 14, "fly": ["threw", "threw+.4", [200, -600], [700, -560], 30], "trail": 1}], ["stamp", {"s": "PERFECT", "at": "perfect", "col": "good", "y": 400}]]},
-   {"at": "and", "bg": {"place": "dark", "col": "#C2282D"}, "hit": "lost", "items": [["man", {"who": "haddix", "x": 0, "s": 1.05, "pose": "sad", "face": "sad"}], ["stamp", {"s": "LOST", "at": "lost", "y": 400, "px": 170}]]}]},
-  {"type": "toon", "narration": "{May 1959|May, nineteen fifty-nine}. Harvey Haddix is sick. He's munching cold pills all game.", "shots": [
-   {"bg": {"place": "room", "lockers": "#4A6FA0", "wall": "#C9D3E2"}, "items": [["man", {"who": "haddix", "x": -90, "s": 1.05, "pose": [[0, "stand"], ["sick", "shiver"]], "face": [[0, "flat"], ["sick", "tired"]], "gloveF": null}], ["text", {"s": "ACHOO!", "x": 150, "y": -1080, "px": 130, "col": "cap", "at": "sick", "pop": 1, "r": 8}], ["jar", {"s": "PILLS", "x": 260, "y": 0, "at": "cold", "drop": 1}]]}]},
-  {"type": "toon", "narration": "But nobody can touch him. {27|Twenty-seven} batters up, {27|twenty-seven} down. A perfect game!", "shots": [
-   {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -560, 1.05], "items": [["man", {"who": "brave", "x": 60, "s": 1.05, "pose": [[0, "bat"], ["touch", "swing", 0.1], ["touch+.4", "follow", 0.14]], "hold": ["bat", {}], "face": "yell"}], ["ball", {"size": 38, "spin": 14, "fly": ["nobody", "touch+.15", [-700, -640], [520, -500], 20], "trail": 1}], ["text", {"s": "WHIFF", "x": 230, "y": -1090, "px": 130, "col": "cap", "at": "touch", "pop": 1, "r": -8}]]},
-   {"at": "27", "bg": "plain", "snd": [["cc0:success-chime", "perfect", 0.4]], "items": [["text", {"s": "BATTERS OUT", "y": -1110, "px": 100}], ["num", {"v": [["start", 0], ["27#2", 27]], "y": -790, "px": 300}], ["tally", {"n": 27, "cols": 9, "gap": 90, "y": -570, "text": "X", "col": "bad", "from": "start", "till": "27#2+.2"}], ["man", {"who": "haddix", "x": 0, "y": 40, "s": 0.55, "pose": [["start", "windup"], ["perfect", "arms"]], "face": [["start", "focus"], ["perfect", "happy"]]}]]}]},
-  {"type": "toon", "narration": "Except his own team hasn't scored either. So, it's not over.", "shots": [
-   {"bg": {"place": "diamond", "time": "night"}, "hit": "over", "items": [["board", {"y": -880, "w": 900, "h": 400, "label": [[0, "PITTSBURGH|MILWAUKEE"], ["so", "INNING"]], "v": [[0, "0 - 0"], ["so", "10"]]}], ["man", {"who": "haddix", "x": 0, "s": 0.85, "pose": [[0, "arms"], ["either", "stand"], ["so", "eyes"]], "face": [[0, "happy"], ["either", "shock"], ["so", "tired"]]}]]}]},
-  {"type": "toon", "narration": "He keeps going. Ten. Eleven. Twelve. {36|Thirty-six} straight outs. And the other team is stealing his signs!", "shots": [
-   {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -580, 1.02], "items": [["man", {"who": "haddix", "x": -80, "s": 1.05, "pose": [[0, "windup"], ["ten", "throw", 0.12], ["ten+.3", "windup", 0.2], ["eleven", "throw", 0.12], ["eleven+.35", "windup", 0.2], ["twelve", "throw", 0.12]], "face": "yell"}], ["num", {"v": [[0, 9], ["ten", 9], ["ten+.05", 10], ["eleven", 10], ["eleven+.05", 11], ["twelve", 11], ["twelve+.05", 12]], "x": 210, "y": -960, "px": 300}]]},
-   {"at": "36", "bg": {"place": "diamond", "time": "night"}, "items": [["text", {"s": "36 STRAIGHT", "y": -1000, "px": 140, "col": "good", "pop": 1}], ["man", {"who": "haddix", "x": 0, "s": 1, "pose": "arms", "face": "tired"}]]},
-   {"at": "and", "bg": {"place": "room", "wall": "#1E4A3A", "floor": "#3A2A1E"}, "items": [["man", {"who": "brave", "x": -230, "s": 0.95, "pose": "crouch", "face": "smug"}], ["man", {"who": "brave", "num": "4", "x": 190, "s": 0.95, "flip": 1, "pose": "wave", "face": "smug", "hold": ["sign", {"s": "PSST", "post": 0, "w": 230, "px": 70, "r": 8}, "F"]}], ["text", {"s": "SIGN STEALERS", "y": -1090, "px": 104, "col": "bad", "at": "stealing", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Thirteenth inning. One bad throw. One big hit. One to nothing. He loses.", "shots": [
-   {"bg": {"place": "diamond", "time": "night"}, "items": [["man", {"who": "third", "x": -220, "s": 0.95, "pose": [[0, "cock"], ["throw", "throw", 0.12]], "face": [[0, "focus"], ["throw", "shock"]]}], ["ball", {"size": 40, "spin": 9, "fly": ["throw", "throw+.45", [40, -600], [640, -1050], 160], "trail": "bad"}], ["text", {"s": "13TH", "x": 190, "y": -940, "px": 210, "col": "cap", "to": "one"}], ["text", {"s": "ERROR", "x": 160, "y": -900, "px": 150, "col": "bad", "at": "throw", "pop": 1, "r": 6}]]},
-   {"at": "one#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -560, 1.08], "hit": "hit", "items": [["man", {"who": "brave", "num": "9", "x": -40, "s": 1.08, "pose": [[0, "bat"], ["hit", "swing", 0.08]], "hold": ["bat", {}], "face": "yell"}], ["ball", {"size": 42, "spin": 9, "fly": [["start", "hit", [700, -560], [250, -540], 10], ["hit", "hit+.6", [250, -540], [420, -1500], 100]], "trail": 1}]], "snd": [["crack", "hit", 0.75], ["crowd", "hit+.1", 0.45]]},
-   {"at": "one#3", "bg": {"place": "diamond", "time": "night"}, "items": [["board", {"y": -880, "w": 900, "h": 400, "label": "PITTSBURGH|MILWAUKEE", "v": "0 - 1", "col": "bad"}], ["man", {"who": "haddix", "x": 0, "s": 0.9, "pose": "sad", "face": "sad"}]]}]},
-  {"type": "toon", "narration": "In {1991|nineteen ninety-one}, baseball even erases his no-hitter. Haddix just says, \"It's OK. I know what I did.\"", "shots": [
-   {"bg": "plain", "items": [["paper", {"y": -700, "w": 780, "h": 700, "top": "MAJOR LEAGUE BASEBALL", "head": "NO-HITTERS", "px": 100, "rows": 3}], ["text", {"s": "H. HADDIX, 1959", "y": -530, "px": 76, "col": "#8A1F26", "sw": 0}], ["cross", {"x": 0, "y": -555, "size": 170, "at": "erases", "snd": ["cc0:paper-rip", 0, 0.5]}]]},
-   {"at": "haddix", "bg": {"place": "diamond", "time": "dusk"}, "cam": [[0, [0, -600, 0.95]], ["end", [-20, -800, 1.12]]], "items": [["man", {"who": "haddix", "x": -60, "s": 1.1, "pose": [["start", "stand"], ["know", "hips"]], "face": [["start", "flat"], ["know", "smug"]]}], ["bubble", {"s": "I KNOW|WHAT I DID", "x": 80, "y": -1090, "px": 92, "at": "know", "pop": 1}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This man threw twelve perfect innings. And lost.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "cam": [
+      0,
+      -560,
+      1.05
+     ],
+     "hit": "perfect",
+     "items": [
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": -60,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "threw",
+          "throw",
+          0.14
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 40,
+        "spin": 14,
+        "fly": [
+         "threw",
+         "threw+.4",
+         [
+          200,
+          -600
+         ],
+         [
+          700,
+          -560
+         ],
+         30
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "PERFECT",
+        "at": "perfect",
+        "col": "good",
+        "y": 400
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": {
+      "place": "dark",
+      "col": "#C2282D"
+     },
+     "hit": "lost",
+     "items": [
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": 0,
+        "s": 1.05,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "LOST",
+        "at": "lost",
+        "y": 400,
+        "px": 170
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{May 1959|May, nineteen fifty-nine}. Harvey Haddix is sick. He's munching cold pills all game.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "lockers": "#4A6FA0",
+      "wall": "#C9D3E2"
+     },
+     "items": [
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": -90,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "sick",
+          "shiver"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "sick",
+          "tired"
+         ]
+        ],
+        "gloveF": null
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ACHOO!",
+        "x": 150,
+        "y": -1080,
+        "px": 130,
+        "col": "cap",
+        "at": "sick",
+        "pop": 1,
+        "r": 8
+       }
+      ],
+      [
+       "jar",
+       {
+        "s": "PILLS",
+        "x": 260,
+        "y": 0,
+        "at": "cold",
+        "drop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But nobody can touch him. {27|Twenty-seven} batters up, {27|twenty-seven} down. A perfect game!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "cam": [
+      0,
+      -560,
+      1.05
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "brave",
+        "x": 60,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "touch",
+          "swing",
+          0.1
+         ],
+         [
+          "touch+.4",
+          "follow",
+          0.14
+         ]
+        ],
+        "hold": [
+         "bat",
+         {}
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 38,
+        "spin": 14,
+        "fly": [
+         "nobody",
+         "touch+.15",
+         [
+          -700,
+          -640
+         ],
+         [
+          520,
+          -500
+         ],
+         20
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHIFF",
+        "x": 230,
+        "y": -1090,
+        "px": 130,
+        "col": "cap",
+        "at": "touch",
+        "pop": 1,
+        "r": -8
+       }
+      ]
+     ]
+    },
+    {
+     "at": "27",
+     "bg": "plain",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "perfect",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "text",
+       {
+        "s": "BATTERS OUT",
+        "y": -1110,
+        "px": 100
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "start",
+          0
+         ],
+         [
+          "27#2",
+          27
+         ]
+        ],
+        "y": -790,
+        "px": 300
+       }
+      ],
+      [
+       "tally",
+       {
+        "n": 27,
+        "cols": 9,
+        "gap": 90,
+        "y": -570,
+        "text": "X",
+        "col": "bad",
+        "from": "start",
+        "till": "27#2+.2"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": 0,
+        "y": 40,
+        "s": 0.55,
+        "pose": [
+         [
+          "start",
+          "windup"
+         ],
+         [
+          "perfect",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "perfect",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Except his own team hasn't scored either. So, it's not over.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "over",
+     "items": [
+      [
+       "board",
+       {
+        "y": -880,
+        "w": 900,
+        "h": 400,
+        "label": [
+         [
+          0,
+          "PITTSBURGH|MILWAUKEE"
+         ],
+         [
+          "so",
+          "INNING"
+         ]
+        ],
+        "v": [
+         [
+          0,
+          "0 - 0"
+         ],
+         [
+          "so",
+          "10"
+         ]
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": 0,
+        "s": 0.85,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "either",
+          "stand"
+         ],
+         [
+          "so",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "either",
+          "shock"
+         ],
+         [
+          "so",
+          "tired"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He keeps going. Ten. Eleven. Twelve. {36|Thirty-six} straight outs. And the other team is stealing his signs!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "cam": [
+      0,
+      -580,
+      1.02
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": -80,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "ten",
+          "throw",
+          0.12
+         ],
+         [
+          "ten+.3",
+          "windup",
+          0.2
+         ],
+         [
+          "eleven",
+          "throw",
+          0.12
+         ],
+         [
+          "eleven+.35",
+          "windup",
+          0.2
+         ],
+         [
+          "twelve",
+          "throw",
+          0.12
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          9
+         ],
+         [
+          "ten",
+          9
+         ],
+         [
+          "ten+.05",
+          10
+         ],
+         [
+          "eleven",
+          10
+         ],
+         [
+          "eleven+.05",
+          11
+         ],
+         [
+          "twelve",
+          11
+         ],
+         [
+          "twelve+.05",
+          12
+         ]
+        ],
+        "x": 210,
+        "y": -960,
+        "px": 300
+       }
+      ]
+     ]
+    },
+    {
+     "at": "36",
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "items": [
+      [
+       "text",
+       {
+        "s": "36 STRAIGHT",
+        "y": -1000,
+        "px": 140,
+        "col": "good",
+        "pop": 1
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": 0,
+        "s": 1,
+        "pose": "arms",
+        "face": "tired"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": {
+      "place": "room",
+      "wall": "#1E4A3A",
+      "floor": "#3A2A1E"
+     },
+     "items": [
+      [
+       "man",
+       {
+        "who": "brave",
+        "x": -230,
+        "s": 0.95,
+        "pose": "crouch",
+        "face": "smug"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "brave",
+        "num": "4",
+        "x": 190,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "wave",
+        "face": "smug",
+        "hold": [
+         "sign",
+         {
+          "s": "PSST",
+          "post": 0,
+          "w": 230,
+          "px": 70,
+          "r": 8
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SIGN STEALERS",
+        "y": -1090,
+        "px": 104,
+        "col": "bad",
+        "at": "stealing",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Thirteenth inning. One bad throw. One big hit. One to nothing. He loses.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "items": [
+      [
+       "man",
+       {
+        "who": "third",
+        "x": -220,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "throw",
+          "throw",
+          0.12
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "throw",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 40,
+        "spin": 9,
+        "fly": [
+         "throw",
+         "throw+.45",
+         [
+          40,
+          -600
+         ],
+         [
+          640,
+          -1050
+         ],
+         160
+        ],
+        "trail": "bad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "13TH",
+        "x": 190,
+        "y": -940,
+        "px": 210,
+        "col": "cap",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ERROR",
+        "x": 160,
+        "y": -900,
+        "px": 150,
+        "col": "bad",
+        "at": "throw",
+        "pop": 1,
+        "r": 6
+       }
+      ]
+     ]
+    },
+    {
+     "at": "one#2",
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "cam": [
+      0,
+      -560,
+      1.08
+     ],
+     "hit": "hit",
+     "items": [
+      [
+       "man",
+       {
+        "who": "brave",
+        "num": "9",
+        "x": -40,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "hit",
+          "swing",
+          0.08
+         ]
+        ],
+        "hold": [
+         "bat",
+         {}
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 42,
+        "spin": 9,
+        "fly": [
+         [
+          "start",
+          "hit",
+          [
+           700,
+           -560
+          ],
+          [
+           250,
+           -540
+          ],
+          10
+         ],
+         [
+          "hit",
+          "hit+.6",
+          [
+           250,
+           -540
+          ],
+          [
+           420,
+           -1500
+          ],
+          100
+         ]
+        ],
+        "trail": 1
+       }
+      ]
+     ],
+     "snd": [
+      [
+       "crack",
+       "hit",
+       0.75
+      ],
+      [
+       "crowd",
+       "hit+.1",
+       0.45
+      ]
+     ]
+    },
+    {
+     "at": "one#3",
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "items": [
+      [
+       "board",
+       {
+        "y": -880,
+        "w": 900,
+        "h": 400,
+        "label": "PITTSBURGH|MILWAUKEE",
+        "v": "0 - 1",
+        "col": "bad"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": 0,
+        "s": 0.9,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In {1991|nineteen ninety-one}, baseball even erases his no-hitter. Haddix just says, \"It's OK. I know what I did.\"",
+   "shots": [
+    {
+     "bg": "plain",
+     "items": [
+      [
+       "paper",
+       {
+        "y": -700,
+        "w": 780,
+        "h": 700,
+        "top": "MAJOR LEAGUE BASEBALL",
+        "head": "NO-HITTERS",
+        "px": 100,
+        "rows": 3
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "H. HADDIX, 1959",
+        "y": -530,
+        "px": 76,
+        "col": "#8A1F26",
+        "sw": 0
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -555,
+        "size": 170,
+        "at": "erases",
+        "snd": [
+         "cc0:paper-rip",
+         0,
+         0.5
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "at": "haddix",
+     "bg": {
+      "place": "diamond",
+      "time": "dusk"
+     },
+     "cam": [
+      [
+       0,
+       [
+        0,
+        -600,
+        0.95
+       ]
+      ],
+      [
+       "end",
+       [
+        -20,
+        -800,
+        1.12
+       ]
+      ]
+     ],
+     "items": [
+      [
+       "man",
+       {
+        "who": "haddix",
+        "x": -60,
+        "s": 1.1,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "know",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "flat"
+         ],
+         [
+          "know",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "I KNOW|WHAT I DID",
+        "x": 80,
+        "y": -1090,
+        "px": 92,
+        "at": "know",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-haddix-s1.narrator.mp3",
+  "words": "ni-haddix-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
