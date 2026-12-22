@@ -1,0 +1,88 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "recording": {
+  "audio": "hb-wilt-s1-underhand.B.mp3",
+  "words": "hb-wilt-s1-underhand.B.words.json",
+  "tempo": 1.0
+ },
+ "mood": "tension",
+ "id": "hb-wilt-s1-underhand",
+ "title": "He Scored 100, Then Quit the Shot That Helped #shorts",
+ "summary": "Wilt Chamberlain shot free throws underhand in the best free-throw season of his career, and on the night he scored 100 points. Then he gave it up, because he felt silly.",
+ "tags": [
+  "wilt chamberlain",
+  "100 point game",
+  "underhand free throw",
+  "granny shot",
+  "nba history",
+  "basketball stories"
+ ],
+ "sources": [
+  "Free-throw percentages by season: .504 in 1960-61, .613 in 1961-62 (career best), .380 in 1967-68 (Basketball Reference): https://www.basketball-reference.com/players/c/chambwi01.html",
+  "28 of 32 free throws in the 100-point game, March 2, 1962 (ESPN): https://www.espn.com/nba/story/_/id/7622578/nba-wilt-chamberlain-100-point-game-50-years-later",
+  "Began shooting free throws underhand that season (Wikipedia, Wilt Chamberlain's 100-point game): https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game",
+  "Improved underhand, then gave it up; 'I felt silly', from his 1973 autobiography (Sports Illustrated, 'Paging Dr. Barry', 2006): https://vault.si.com/vault/2006/12/11/paging-dr-barry",
+  "'I know I was wrong', from the same autobiography, as quoted by Malcolm Gladwell (The Olympians): https://theolympians.co/2016/09/09/walt-chamberlains-100-point-game-and-the-granny-throw-part-2-doing-something-dumb-even-when-you-know-its-dumb/"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "hold": 0.02,
+   "narration": "The man who scored {100|one hundred} points in one NBA game had a secret weapon. And he was too embarrassed to keep it."
+  },
+  {
+   "type": "tall",
+   "hold": 0.02,
+   "narration": "Wilt Chamberlain was over seven feet tall, and awful at free throws. One season, he made barely half.",
+   "data": {
+    "pct": 50,
+    "height": "7'1\""
+   }
+  },
+  {
+   "type": "under",
+   "hold": 0.05,
+   "narration": "So he tried something kids do. He shot them underhand. Granny style."
+  },
+  {
+   "type": "rise",
+   "hold": 0.05,
+   "narration": "And it worked. {61%|Sixty-one percent}, the best season of his career. The night he scored {100|one hundred}, he hit {28|twenty-eight} out of {32|thirty-two}.",
+   "data": {
+    "from": 50,
+    "to": 61,
+    "made": 28,
+    "of": 32
+   }
+  },
+  {
+   "type": "fall",
+   "hold": 0.05,
+   "narration": "Then, he just stopped. Years later, he was down to {38%|thirty-eight percent}.",
+   "data": {
+    "from": 61,
+    "to": 38
+   }
+  },
+  {
+   "type": "quote",
+   "hold": 0.1,
+   "narration": "Why? In his own book, he wrote: I felt silly. And then: I know I was wrong.",
+   "data": {
+    "lines": [
+     "“I felt silly…”",
+     "“I know I was wrong.”"
+    ],
+    "credit": "Wilt Chamberlain, 1973"
+   }
+  },
+  {
+   "type": "choice",
+   "hold": 0.35,
+   "narration": "It worked, and he quit because of how it looked. Would you have kept shooting it?"
+  }
+ ]
+}
