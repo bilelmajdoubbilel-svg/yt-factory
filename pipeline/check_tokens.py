@@ -5,7 +5,9 @@ For each channels/<id>.json with a "youtube_channel_id": swap the refresh token 
 and compare. Exit 1 if any channel fails, so the run turns red and GitHub emails the owner.
 
 Optional: GDRIVE_SA_JSON (Drive inbox, service account) is checked when it is set.
-Needs env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN_1/2/3 (no other libraries than requests).
+Channels with "retired": true are skipped.
+Needs env: <client>_CLIENT_ID and <client>_CLIENT_SECRET for each "youtube_client", plus the token secrets
+(no other libraries than requests).
 Usage: python pipeline/check_tokens.py
 """
 import json
@@ -36,7 +38,7 @@ def main():
     for f in sorted((ROOT / "channels").glob("*.json")):
         cfg = json.loads(f.read_text())
         want, secret = cfg.get("youtube_channel_id"), cfg.get("youtube_token_secret")
-        if not want or not secret:
+        if not want or not secret or cfg.get("retired"):
             continue
         name = cfg.get("name", f.stem)
         refresh = os.environ.get(secret, "")

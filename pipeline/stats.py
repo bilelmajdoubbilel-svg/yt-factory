@@ -146,11 +146,12 @@ def main():
         cfg = json.loads(f.read_text())
         if a.channel and cfg["id"] != a.channel:
             continue
-        if not cfg.get("youtube_channel_id") or not os.environ.get(cfg.get("youtube_token_secret", ""), ""):
+        if cfg.get("retired") or not cfg.get("youtube_channel_id") or not os.environ.get(cfg.get("youtube_token_secret", ""), ""):
             continue
         try:
             rep = channel_report(cfg, published, today)
-            where = save(rep, files.get(cfg["id"]), a.local)
+            can_save = a.local or (files.get(cfg["id"]) and drive_auth.configured())
+            where = save(rep, files.get(cfg["id"]), a.local) if can_save else "nowhere (no Drive file for it yet)"
             # public numbers only in the log (the repo and its logs are public)
             lines.append(f"OK    {cfg['name']}: {rep['subscribers']} subscribers, {rep['views']} views, "
                          f"{len(rep['items'])} tracked videos, analytics {rep['analytics'].split(':')[0]}, saved to {where}")
