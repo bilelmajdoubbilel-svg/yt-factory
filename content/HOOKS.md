@@ -25,6 +25,9 @@ Openings of the first three Shorts:
 
 ## Voice
 
-The owner chose Adam (vidIQ voiceover, free monthly credits only, nothing paid). One recording holds up to 1,000
-characters for the same credits, so record two Shorts at once. Save the audio and its word times beside the
-script and name them in `"recording"` (see `pipeline/voice.py`). A script without a recording is read by Kokoro.
+The owner wants nothing that can expire, run out or cost money (22 Dec 2026). So no credit-based voices: Adam
+(ElevenLabs, through vidIQ) was tried and dropped, and nobody else's voice is ever copied. The narrator is our own voice,
+designed from a written description with an open model and kept in `assets/voices/<name>/`. The workflow `record.yml`
+reads every new script with it on GitHub's free runners and saves the recording beside the script
+(`pipeline/record.py`). `keep-voice.yml` keeps our own copy of the models in the repository's releases. If a recording is
+missing or unusable, `pipeline/voice.py` reads the script with Kokoro, so a video is never missed.
