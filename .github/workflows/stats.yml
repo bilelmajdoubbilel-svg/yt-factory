@@ -26,5 +26,8 @@ jobs:
           YT_REFRESH_TOKEN_1: ${{ secrets.YT_REFRESH_TOKEN_1 }}
           YT_REFRESH_TOKEN_2: ${{ secrets.YT_REFRESH_TOKEN_2 }}
           YT_REFRESH_TOKEN_3: ${{ secrets.YT_REFRESH_TOKEN_3 }}
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
         run: python pipeline/stats.py

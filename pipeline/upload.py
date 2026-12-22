@@ -22,10 +22,12 @@ TOKEN_URL = "https://oauth2.googleapis.com/token"
 API = "https://www.googleapis.com"
 
 
-def access_token(refresh_token):
+def access_token(refresh_token, client="YT"):
+    """client: prefix of the OAuth client secrets (channels/<id>.json "youtube_client"): <client>_CLIENT_ID / _CLIENT_SECRET.
+    A refresh token only works with the client that made it."""
     r = requests.post(TOKEN_URL, data={
-        "client_id": os.environ["YT_CLIENT_ID"],
-        "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "client_id": os.environ[f"{client}_CLIENT_ID"],
+        "client_secret": os.environ[f"{client}_CLIENT_SECRET"],
         "refresh_token": refresh_token,
         "grant_type": "refresh_token",
     }, timeout=30)
@@ -96,7 +98,7 @@ def upload(args):
         print(json.dumps(body, indent=1))
         return None
 
-    token = access_token(os.environ[channel["youtube_token_secret"]])
+    token = access_token(os.environ[channel["youtube_token_secret"]], channel.get("youtube_client", "YT"))
     h = {"Authorization": f"Bearer {token}"}
     size = Path(args.video).stat().st_size
     r = requests.post(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",

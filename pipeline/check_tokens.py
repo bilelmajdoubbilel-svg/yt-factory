@@ -22,9 +22,9 @@ ROOT = Path(__file__).resolve().parent.parent
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 
 
-def access_token(refresh):
-    r = requests.post(TOKEN_URL, data={"client_id": os.environ["YT_CLIENT_ID"],
-                                       "client_secret": os.environ["YT_CLIENT_SECRET"],
+def access_token(refresh, client="YT"):
+    r = requests.post(TOKEN_URL, data={"client_id": os.environ[f"{client}_CLIENT_ID"],
+                                       "client_secret": os.environ[f"{client}_CLIENT_SECRET"],
                                        "refresh_token": refresh, "grant_type": "refresh_token"}, timeout=30)
     if not r.ok:
         raise RuntimeError(f"token refused ({r.status_code} {r.json().get('error', '') if r.headers.get('content-type', '').startswith('application/json') else ''})")
@@ -43,7 +43,7 @@ def main():
         try:
             if not refresh:
                 raise RuntimeError(f"GitHub secret {secret} is empty or missing")
-            tok = access_token(refresh)
+            tok = access_token(refresh, cfg.get("youtube_client", "YT"))
             r = requests.get("https://www.googleapis.com/youtube/v3/channels",
                              params={"part": "id,snippet", "mine": "true"},
                              headers={"Authorization": f"Bearer {tok}"}, timeout=30)

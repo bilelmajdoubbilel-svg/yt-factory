@@ -66,6 +66,7 @@ jobs:
       contents: write
     strategy:
       max-parallel: 1
+      fail-fast: false   # one channel's failure must not cancel the others
       matrix:
         channel: ${{ github.event_name == 'workflow_dispatch' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON(vars.CHANNELS || '["money","history","hidden"]') }}
     steps:
@@ -125,6 +126,9 @@ jobs:
           YT_REFRESH_TOKEN_1: ${{ secrets.YT_REFRESH_TOKEN_1 }}
           YT_REFRESH_TOKEN_2: ${{ secrets.YT_REFRESH_TOKEN_2 }}
           YT_REFRESH_TOKEN_3: ${{ secrets.YT_REFRESH_TOKEN_3 }}
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |

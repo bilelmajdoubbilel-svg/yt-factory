@@ -30,9 +30,9 @@ DATA = "https://www.googleapis.com/youtube/v3"
 ANALYTICS = "https://youtubeanalytics.googleapis.com/v2/reports"
 
 
-def yt_token(refresh):
+def yt_token(refresh, client="YT"):
     r = requests.post("https://oauth2.googleapis.com/token", data={
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "client_id": os.environ[f"{client}_CLIENT_ID"], "client_secret": os.environ[f"{client}_CLIENT_SECRET"],
         "refresh_token": refresh, "grant_type": "refresh_token"}, timeout=30)
     r.raise_for_status()
     return r.json()["access_token"]
@@ -58,7 +58,7 @@ def analytics(h, **params):
 
 
 def channel_report(cfg, published, today):
-    h = {"Authorization": f"Bearer {yt_token(os.environ[cfg['youtube_token_secret']])}"}
+    h = {"Authorization": f"Bearer {yt_token(os.environ[cfg['youtube_token_secret']], cfg.get('youtube_client', 'YT'))}"}
     ch = requests.get(f"{DATA}/channels", headers=h, timeout=30,
                       params={"part": "statistics,snippet", "id": cfg["youtube_channel_id"]}).json()["items"][0]
     st = ch["statistics"]
