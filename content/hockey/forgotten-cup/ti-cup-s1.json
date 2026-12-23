@@ -38,7 +38,7 @@
   {"type": "toon", "narration": "But there's a hill. And the car stops. So everybody gets out, to push.", "shots": [
     {"bg": "road snow night", "cam": [0, -600, 1.0], "hit": "stops", "snd": [["cc0:error-buzz-soft", "stops", 0.4]], "items": [
      ["stage", {"x": 120, "y": 160, "w": 1700, "h": 160, "r": -9, "col": "#E9EFF8"}],
-     ["car", {"x": [[0, -500], ["stops", 110]], "y": [[0, 60], ["stops", -40]], "r": -9, "s": 1.0, "roll": [[0, 6], ["stops", 0]], "shake": 0}],
+     ["car", {"x": [[0, -500], ["stops", 110]], "y": [[0, 60], ["stops", -40]], "r": -9, "s": 1.0, "roll": [[0, 6], ["stops", 0]]}],
      ["fog", {"v": 0.15, "at": "stops"}],
      ["leo", {"x": -330, "y": 40, "s": 0.95, "at": "everybody", "pop": 1, "pose": [["everybody", "stand"], ["push", "push"]], "face": [["everybody", "worry"], ["push", "yell"]]}],
      ["p2", {"x": -470, "y": 80, "s": 0.95, "at": "gets", "pop": 1, "pose": [["gets", "stand"], ["push", "push"]], "face": "angry"}],

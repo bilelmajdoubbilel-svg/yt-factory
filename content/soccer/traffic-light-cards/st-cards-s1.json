@@ -34,7 +34,7 @@
      ["ref", {"x": 0, "y": -30, "s": 0.95, "pose": [[0, "hips"], ["total", "cover"]], "face": "shock"}],
      ["blue", {"x": 300, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["total", "point"]], "face": "angry"}],
      ["text", {"s": "1966", "y": -1090, "px": 200, "col": "cap", "to": "total", "pop": 1}],
-     ["text", {"s": "CHAOS", "y": -1090, "px": 220, "col": "bad", "at": "chaos", "pop": 1, "shake": 8}]]}]},
+     ["text", {"s": "CHAOS", "y": -1090, "px": 220, "col": "bad", "at": "chaos", "pop": 1, "shake": ["chaos", 16, 0.7]}]]}]},
   {"type": "toon", "narration": "Ken Aston is in charge of the referees. He drives home, thinking. And he stops, at a traffic light. Yellow. Red. Wait!", "shots": [
     {"bg": "street night", "cam": [0, -560, 1.0], "hit": ["red", "wait"], "snd": [["cc0:success-chime", "wait", 0.45]], "items": [
      ["light", {"x": 330, "y": -330, "s": 0.95, "on": [[0, "green"], ["yellow", "yellow"], ["red", "red"]]}],

@@ -72,7 +72,7 @@ def moments(doc, timeline):
     return out
 
 
-def sheet(build, times, out, cols=8, width=240):
+def sheet(build, times, end, out, cols=8, width=240):
     from PIL import Image
     from playwright.sync_api import sync_playwright
     errors, frames, height = [], [], width * 16 // 9
@@ -86,6 +86,10 @@ def sheet(build, times, out, cols=8, width=240):
         page.on("pageerror", lambda e: errors.append(str(e)[:200]))
         page.goto("file://" + os.path.abspath(build) + "/index.html")
         page.evaluate("Promise.all([...document.fonts].map(f => f.load()))")
+        # every tenth of a second, drawn but not photographed: a bad cue only fails while its item is on screen
+        errors += page.evaluate("""end => { const bad = {}; for (let t = 0; t < end; t += .1) {
+            try { HOOPS.draw(t); } catch (e) { const m = String(e.message); bad[m] = bad[m] || `${t.toFixed(1)}s ${m}`; } }
+            return Object.values(bad); }""", end)
         for t in times:
             error = page.evaluate("t => { try { HOOPS.draw(t); return ''; } catch (e) { return String(e.stack).slice(0, 200); } }", t)
             if error:
@@ -116,9 +120,9 @@ def check(path):
     timeline = json.load(open(os.path.join(build, "timeline.json"), encoding="utf-8"))
     times = moments(doc, timeline)
     out = os.path.join(ROOT, "build", "sheets", doc["id"] + ".png")
-    errors = sheet(build, times, out)
     last = timeline["scenes"][-1]
     seconds = last["start"] + last["duration"]
+    errors = sheet(build, times, seconds, out)
     note = " TOO LONG, cut it under 50 s" if seconds > 50 else ""
     return f"{'ERRORS' if errors else 'ok'} {doc['id']}: {seconds:.1f} s, {len(times)} stills, {out}{note}" + "".join("\n   " + e for e in errors)
 

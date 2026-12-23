@@ -76,7 +76,7 @@ long video, and send that first one to the owner before it goes out.
 - **Any number can move**: `"x": [[0, -400], ["runs", 200]]`. Poses, faces and words step the same way.
 - **Shot**: `bg`, `cam` [x, y, zoom] (default [0, -640, .9]; close talk [0, -720, 1.05]), `hit` (camera punch on a cue), `snd` [[name, time, volume]], `items`.
 - **Common to every item**: x, y (0 is the ground, up is negative, a man at s 1 is 880 tall), s, r, flip, at, to, pop, drop, slide "l"/"r",
-  shake, sway, bob, trail, spin, sil. `fly`: [t0, t1, [x, y], [x, y], height] or a list of them.
+  shake [cue, size, seconds], sway, bob, trail, spin, sil. `fly`: [t0, t1, [x, y], [x, y], height] or a list of them.
 - **Words** use `z` for size, `px` for letters, `col` cap / good / bad / ink / hex. At most 3 words on screen.
 - **Places**: arena gridiron diamond pitch rink room factory street road river plain dark, plus the words snow window panels lockers outdoor empty flash
   day dusk night grey morning. Or an object: `{"place": "room", "wall": "#5A4630", "lockers": "#7A1319"}`.
