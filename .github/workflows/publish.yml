@@ -10,7 +10,7 @@ on:
         description: only this kind (empty = everything due)
         default: ""
       channel:
-        description: channel id (file name in channels/), basketball | football | baseball | hockey | soccer
+        description: channel id (file name in channels/), basketball | football | baseball | hockey | soccer | all (in the order of their slots)
         default: basketball
       privacy:
         description: "empty = upload now, scheduled for the queue's slot (private until then). Or private / unlisted / public"
@@ -68,7 +68,7 @@ jobs:
       max-parallel: 1
       fail-fast: false   # one channel's failure must not cancel the others
       matrix:
-        channel: ${{ github.event_name == 'workflow_dispatch' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON('["basketball","football","baseball","hockey","soccer"]') }}
+        channel: ${{ github.event_name == 'workflow_dispatch' && inputs.channel != 'all' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON('["soccer","baseball","football","basketball","hockey"]') }}
     steps:
       - uses: actions/checkout@v4
         with:
