@@ -59,13 +59,11 @@ def tidy(path):
 
 
 def moments(doc, timeline):
-    """Two times per shot: a third of the way in, and just before it ends."""
+    """Two times per shot (or per scene without shots): a third of the way in, and just before it ends."""
     from look_hoops import when
     out = []
     for timed, scene in zip(timeline["scenes"], doc["scenes"]):
-        shots = scene.get("shots")
-        if not shots:
-            continue
+        shots = scene.get("shots") or [{}]   # the first basketball stories have hand-drawn scenes without shots
         edges = [0] + [when(s["at"], timed["words"], 0, timed["duration"]) for s in shots[1:]] + [timed["duration"]]
         for a, b in zip(edges, edges[1:]):
             out += [timed["start"] + a + (b - a) * .3, timed["start"] + b - .12] if b - a > 1.3 else [timed["start"] + b - .1]
