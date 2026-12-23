@@ -5,59 +5,850 @@
  "id": "ti-sixot-s1",
  "title": "The Playoff Game That Needed Six Overtimes #shorts",
  "summary": "24 March 1936: Detroit and the Montreal Maroons played 116 minutes and 30 seconds of overtime. Rookie Mud Bruneteau, with two goals all season, ended it at 2:25 am. It is still the longest game in NHL history.",
- "tags": ["longest nhl game", "six overtimes", "mud bruneteau", "normie smith", "detroit red wings", "montreal maroons", "weird hockey facts", "hockey stories"],
+ "tags": [
+  "longest nhl game",
+  "six overtimes",
+  "mud bruneteau",
+  "normie smith",
+  "detroit red wings",
+  "montreal maroons",
+  "weird hockey facts",
+  "hockey stories"
+ ],
  "sources": [
   "24-25 March 1936, 116:30 of overtime, 2:25 am, 1-0, Mud Bruneteau's two goals that season, Normie Smith's saves, 90 or 92 depending on the source (NHL.com, This Date in NHL History, March 24): https://www.nhl.com/news/this-date-in-nhl-history-march-24-279805016"
  ],
  "cast": {
-  "mud": {"base": "hk-red", "num": "5"},
-  "norm": {"base": "goalie-red", "num": "1", "hat": "flat", "hatc": "#26232F"},
-  "mar": {"base": "goalie-maroon", "num": "1", "hat": "flat", "hatc": "#26232F"},
-  "mar2": {"base": "hk-maroon", "num": "7"},
-  "boss": {"base": "suit", "fat": 1, "hat": "fedora", "hatc": "#3A4568"}
+  "mud": {
+   "base": "hk-red",
+   "num": "5"
+  },
+  "norm": {
+   "base": "goalie-red",
+   "num": "1",
+   "hat": "flat",
+   "hatc": "#26232F"
+  },
+  "mar": {
+   "base": "goalie-maroon",
+   "num": "1",
+   "hat": "flat",
+   "hatc": "#26232F"
+  },
+  "mar2": {
+   "base": "hk-maroon",
+   "num": "7"
+  },
+  "boss": {
+   "base": "suit",
+   "fat": 1,
+   "hat": "fedora",
+   "hatc": "#3A4568"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This playoff game needed six overtimes.", "shots": [
-    {"bg": "rink", "cam": [0, -600, 1.03], "hit": "six", "items": [
-     ["num", {"v": [[0, 1], ["needed", 3], ["six", 6]], "fmt": "OVERTIME #", "y": -1090, "px": 160, "col": "bad"}],
-     ["mar2", {"x": 160, "y": 60, "s": 0.95, "pose": "lie", "face": "sleep"}],
-     ["mud", {"x": -230, "s": 1, "pose": [[0, "sad"], ["six", "cover"]], "face": [[0, "tired"], ["six", "shock"]]}]]}]},
-  {"type": "toon", "narration": "March {1936|nineteen thirty-six}. Detroit against Montreal. After three periods, it's zero to zero. So they keep playing.", "shots": [
-    {"bg": "rink", "snd": [["skate", 0.2, 0.4]], "items": [
-     ["board", {"y": -920, "w": 900, "h": 400, "label": "DETROIT|MONTREAL", "v": "0 - 0"}],
-     ["mud", {"x": -200, "s": 0.92, "pose": "skate", "face": "focus"}],
-     ["mar2", {"x": 210, "s": 0.92, "flip": 1, "pose": "skate", "face": "focus"}]]}]},
-  {"type": "toon", "narration": "One overtime. Nothing. Two. Three. Four. Five. Still, nothing!", "shots": [
-    {"bg": "rink", "cam": [0, -640, 1.0], "hit": ["two", "three", "four", "five"], "snd": [["cc0:clock-tick", "two", 0.5], ["cc0:clock-tick", "three", 0.5], ["cc0:clock-tick", "four", 0.5], ["cc0:clock-tick", "five", 0.5]], "items": [
-     ["num", {"v": [[0, 1], ["two", 2], ["three", 3], ["four", 4], ["five", 5]], "fmt": "OVERTIME #", "y": -1120, "px": 160, "col": "cap"}],
-     ["mud", {"x": -200, "s": 0.98, "pose": [[0, "skate"], ["two", "stand"], ["three", "sad"], ["four", "crouch"], ["five", "sit"]], "face": [[0, "focus"], ["two", "worry"], ["three", "tired"], ["five", "sleep"]]}],
-     ["mar2", {"x": 230, "y": 20, "s": 0.98, "flip": 1, "pose": [[0, "skate"], ["two", "stand"], ["three", "sad"], ["four", "sit"], ["five", "lie"]], "face": [[0, "focus"], ["two", "worry"], ["three", "tired"], ["four", "sleep"]]}]]}]},
-  {"type": "toon", "narration": "It's past two in the morning. Detroit's goalie stops about ninety shots. Ninety!", "shots": [
-    {"bg": "rink", "cam": [0, -640, 1.0], "hit": "ninety", "snd": [["puck", "stops", 0.5], ["puck", "ninety+.3", 0.5], ["puck", "shots+.3", 0.5]], "items": [
-     ["goal", {"x": 120, "y": -60, "w": 680, "h": 500, "col": "#E3262F"}],
-     ["norm", {"x": 120, "s": 1, "flip": 1, "pose": [[0, "goalie"], ["stops", "keeper"], ["shots", "goalie"], ["ninety#2", "sad"]], "face": [[0, "focus"], ["shots", "tired"]]}],
-     ["clock", {"x": -270, "y": -640, "size": 150, "min": 0.1, "hour": 2.1}],
-     ["ball", {"kind": "puck", "size": 40, "at": "goalie", "fly": [["goalie", "stops", [-620, -200], [40, -300], 20], ["ninety", "ninety+.3", [-620, -300], [60, -200], 20], ["shots", "shots+.3", [-620, -100], [40, -420], 20]], "trail": 1}],
-     ["num", {"v": [["stops", 50], ["ninety", 90]], "fmt": "~# SAVES", "y": -1120, "px": 180, "col": "good", "at": "stops"}]]}]},
-  {"type": "toon", "narration": "Then the coach sends in a rookie. Mud Bruneteau. He has scored two goals. All season.", "shots": [
-    {"bg": "rink", "cam": [0, -700, 1.02], "hit": "two", "items": [
-     ["boss", {"x": -230, "s": 1, "pose": [[0, "think"], ["rookie", "point"]], "face": [[0, "tired"], ["rookie", "yell"]]}],
-     ["mud", {"x": 220, "s": 1, "flip": 1, "at": "rookie", "slide": "r", "pose": [["rookie", "stand"], ["two", "shrug"]], "face": [["rookie", "worry"], ["two", "shy"]]}],
-     ["text", {"s": "2 GOALS", "y": -1130, "px": 180, "col": "cap", "at": "two", "pop": 1}]]}]},
-  {"type": "toon", "narration": "He gets the puck. He shoots. He scores! At {2:25|two twenty-five} in the morning, it's over!", "shots": [
-    {"bg": "rink", "cam": [20, -600, 1.03], "hit": "scores", "snd": [["puck", "shoots", 0.8], ["crowd", "scores", 0.6]], "items": [
-     ["goal", {"x": 180, "y": -60, "w": 620, "h": 470, "col": "#E3262F"}],
-     ["mar", {"x": 250, "y": -40, "s": 0.88, "flip": 1, "pose": [[0, "goalie"], ["scores", "lie"]], "face": [[0, "tired"], ["scores", "shock"]]}],
-     ["mud", {"x": [[0, -520], ["puck", -230]], "s": 1, "pose": [[0, "skate"], ["puck", "slap"], ["shoots", "shoot", 0.1], ["scores+.3", "cheer"]], "face": [[0, "focus"], ["shoots", "yell"], ["scores+.3", "happy"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "shoots", "fly": ["shoots", "scores", [40, -60], [170, -330], 30], "trail": 1}],
-     ["text", {"s": "1 - 0", "y": -1110, "px": 240, "col": "good", "at": "scores", "to": "2:25", "pop": 1}],
-     ["text", {"s": "2:25 AM", "y": -1110, "px": 190, "col": "cap", "at": "2:25", "pop": 1}],
-     ["confetti", {"at": "scores"}]]}]},
-  {"type": "toon", "narration": "That's almost three full games, in one night. And it's still the longest game in NHL history. So if you think your night was long...", "shots": [
-    {"bg": "rink", "cam": [[0, [0, -640, 0.98]], ["end", [0, -600, 1.03]]], "items": [
-     ["text", {"s": "3 GAMES, 1 NIGHT", "y": -1110, "px": 120, "col": "cap", "at": "three", "to": "and", "pop": 1}],
-     ["text", {"s": "STILL #1", "y": -1110, "px": 190, "col": "cap", "at": "still", "to": "so", "pop": 1}],
-     ["mar2", {"x": 160, "y": 60, "s": 0.95, "pose": "lie", "face": "sleep"}],
-     ["mud", {"x": -230, "s": 1, "pose": [[0, "cheer"], ["and", "sad"]], "face": [[0, "happy"], ["and", "tired"]]}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This playoff game needed six overtimes.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -600,
+      1.03
+     ],
+     "hit": "six",
+     "items": [
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ],
+         [
+          "needed",
+          3
+         ],
+         [
+          "six",
+          6
+         ]
+        ],
+        "fmt": "OVERTIME #",
+        "y": -1090,
+        "px": 160,
+        "col": "bad"
+       }
+      ],
+      [
+       "mar2",
+       {
+        "x": 160,
+        "y": 60,
+        "s": 0.95,
+        "pose": "lie",
+        "face": "sleep"
+       }
+      ],
+      [
+       "mud",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "six",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "six",
+          "shock"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "March {1936|nineteen thirty-six}. Detroit against Montreal. After three periods, it's zero to zero. So they keep playing.",
+   "shots": [
+    {
+     "bg": "rink",
+     "snd": [
+      [
+       "skate",
+       0.2,
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "y": -920,
+        "w": 900,
+        "h": 400,
+        "label": "DETROIT|MONTREAL",
+        "v": "0 - 0"
+       }
+      ],
+      [
+       "mud",
+       {
+        "x": -200,
+        "s": 0.92,
+        "pose": "skate",
+        "face": "focus"
+       }
+      ],
+      [
+       "mar2",
+       {
+        "x": 210,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "skate",
+        "face": "focus"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One overtime. Nothing. Two. Three. Four. Five. Still, nothing!",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "hit": [
+      "two",
+      "three",
+      "four",
+      "five"
+     ],
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "two",
+       0.5
+      ],
+      [
+       "cc0:clock-tick",
+       "three",
+       0.5
+      ],
+      [
+       "cc0:clock-tick",
+       "four",
+       0.5
+      ],
+      [
+       "cc0:clock-tick",
+       "five",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ],
+         [
+          "two",
+          2
+         ],
+         [
+          "three",
+          3
+         ],
+         [
+          "four",
+          4
+         ],
+         [
+          "five",
+          5
+         ]
+        ],
+        "fmt": "OVERTIME #",
+        "y": -1120,
+        "px": 160,
+        "col": "cap"
+       }
+      ],
+      [
+       "mud",
+       {
+        "x": -200,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "two",
+          "stand"
+         ],
+         [
+          "three",
+          "sad"
+         ],
+         [
+          "four",
+          "crouch"
+         ],
+         [
+          "five",
+          "sit"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "worry"
+         ],
+         [
+          "three",
+          "tired"
+         ],
+         [
+          "five",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "mar2",
+       {
+        "x": 230,
+        "y": 20,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "two",
+          "stand"
+         ],
+         [
+          "three",
+          "sad"
+         ],
+         [
+          "four",
+          "sit"
+         ],
+         [
+          "five",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "worry"
+         ],
+         [
+          "three",
+          "tired"
+         ],
+         [
+          "four",
+          "sleep"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's past two in the morning. Detroit's goalie stops about ninety shots. Ninety!",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "hit": "ninety",
+     "snd": [
+      [
+       "puck",
+       "stops",
+       0.5
+      ],
+      [
+       "puck",
+       "ninety+.3",
+       0.5
+      ],
+      [
+       "puck",
+       "shots+.3",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 120,
+        "y": -60,
+        "w": 680,
+        "h": 500,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "norm",
+       {
+        "x": 120,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "stops",
+          "keeper"
+         ],
+         [
+          "shots",
+          "goalie"
+         ],
+         [
+          "ninety#2",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "shots",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": -270,
+        "y": -640,
+        "size": 150,
+        "min": 0.1,
+        "hour": 2.1
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "goalie",
+        "fly": [
+         [
+          "goalie",
+          "stops",
+          [
+           -620,
+           -200
+          ],
+          [
+           40,
+           -300
+          ],
+          20
+         ],
+         [
+          "ninety",
+          "ninety+.3",
+          [
+           -620,
+           -300
+          ],
+          [
+           60,
+           -200
+          ],
+          20
+         ],
+         [
+          "shots",
+          "shots+.3",
+          [
+           -620,
+           -100
+          ],
+          [
+           40,
+           -420
+          ],
+          20
+         ]
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "stops",
+          50
+         ],
+         [
+          "ninety",
+          90
+         ]
+        ],
+        "fmt": "~# SAVES",
+        "y": -1120,
+        "px": 180,
+        "col": "good",
+        "at": "stops"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the coach sends in a rookie. Mud Bruneteau. He has scored two goals. All season.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -700,
+      1.02
+     ],
+     "hit": "two",
+     "items": [
+      [
+       "boss",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "rookie",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "rookie",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "mud",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "at": "rookie",
+        "slide": "r",
+        "pose": [
+         [
+          "rookie",
+          "stand"
+         ],
+         [
+          "two",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "rookie",
+          "worry"
+         ],
+         [
+          "two",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 GOALS",
+        "y": -1130,
+        "px": 180,
+        "col": "cap",
+        "at": "two",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He gets the puck. He shoots. He scores! At {2:25|two twenty-five} in the morning, it's over!",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      20,
+      -600,
+      1.03
+     ],
+     "hit": "scores",
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.8
+      ],
+      [
+       "crowd",
+       "scores",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 180,
+        "y": -60,
+        "w": 620,
+        "h": 470,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": 250,
+        "y": -40,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "scores",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "scores",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "mud",
+       {
+        "x": [
+         [
+          0,
+          -520
+         ],
+         [
+          "puck",
+          -230
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "puck",
+          "slap"
+         ],
+         [
+          "shoots",
+          "shoot",
+          0.1
+         ],
+         [
+          "scores+.3",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "shoots",
+          "yell"
+         ],
+         [
+          "scores+.3",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "shoots",
+        "fly": [
+         "shoots",
+         "scores",
+         [
+          40,
+          -60
+         ],
+         [
+          170,
+          -330
+         ],
+         30
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 - 0",
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "at": "scores",
+        "to": "2:25",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2:25 AM",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "at": "2:25",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "scores"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That's almost three full games, in one night. And it's still the longest game in NHL history. So if you think your night was long...",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      [
+       0,
+       [
+        0,
+        -640,
+        0.98
+       ]
+      ],
+      [
+       "end",
+       [
+        0,
+        -600,
+        1.03
+       ]
+      ]
+     ],
+     "items": [
+      [
+       "text",
+       {
+        "s": "3 GAMES, 1 NIGHT",
+        "y": -1110,
+        "px": 120,
+        "col": "cap",
+        "at": "three",
+        "to": "and",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STILL #1",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "at": "still",
+        "to": "so",
+        "pop": 1
+       }
+      ],
+      [
+       "mar2",
+       {
+        "x": 160,
+        "y": 60,
+        "s": 0.95,
+        "pose": "lie",
+        "face": "sleep"
+       }
+      ],
+      [
+       "mud",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "and",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "and",
+          "tired"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-sixot-s1.narrator.mp3",
+  "words": "ti-sixot-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
