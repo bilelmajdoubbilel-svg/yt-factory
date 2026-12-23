@@ -17,6 +17,25 @@ Long videos go out at 3:00 pm Eastern. In summer the owner's times are one hour 
 The slots are a test: two channels in the morning, three in the evening, because the studies disagree. Compare after
 four weeks of posts and move a channel only on its own numbers.
 
+## Who we make videos for
+
+The owner's rule (23 Dec 2026): aim at viewers in the countries that pay most, and choose what those viewers really watch.
+Shorts pay about $0.33 per 1,000 views in the United States, $0.19 in Australia, $0.17 in the United Kingdom, Canada and
+Germany, and under $0.01 in India (AIR Media-Tech, Nov 2026, https://air.io/en/monetization/what-rpm-can-you-expect-from-shorts-in-2026).
+An American audience does not mean American teams only: soccer fans there follow Europe.
+
+| Channel | Choose | Avoid |
+|---|---|---|
+| soccer | Premier League, Champions League, La Liga, the big clubs, the World Cup, stars like Messi, Ronaldo, Haaland, Beckham | MLS stories, unless the star is world-famous; a small country only when the story is absurd, one a week at most |
+| football | NFL: Super Bowls, famous teams (Cowboys, Chiefs, Patriots, Packers, Steelers) and famous names | college stories more than once a week |
+| basketball | NBA: LeBron, Curry, Jordan, Kobe, Shaq, Jokic, Wembanyama; Lakers, Celtics, Bulls, Warriors | teams and names only experts know |
+| baseball | MLB: World Series, Yankees, Dodgers, Red Sox, Cubs, Ohtani, Babe Ruth | minor leagues, unless the record is the whole story |
+| hockey | NHL and the Stanley Cup, Gretzky, Crosby, Ovechkin, the Canadian teams, the Olympics | leagues below the NHL |
+
+At least 5 of the 7 Shorts a week carry a name a casual fan knows, in the title or the first two lines. The other 2 may be about
+nobodies when the hook works without any name ("A prisoner on a tractor decided an NFL game"). Big name + unknown true story
+beats unknown name + unknown story. Compare the two groups in LESSONS.md after two weeks and follow the numbers.
+
 ## What the owner asked for
 
 - One Short a day on each channel from 23 December 2026, and one long video every 2 days in total from 4 January 2027,
@@ -106,3 +125,13 @@ long video, and send that first one to the owner before it goes out.
 David Ayres the emergency goalie; Jacques Plante's mask; Muggsy Bogues blocks Patrick Ewing; the college dunk ban; the erased Super Bowl I
 tapes; the Ice Bowl; the Euro 1968 coin toss; the World Cup hidden in a shoebox; the fastest red card; the referee who sent himself
 off; the Stanley Cup used as a flower pot; Zaire's free kick in 1974.
+
+Big names, little-known stories (check every fact before use):
+- soccer: Messi's first contract on a napkin; the beach ball that beat Liverpool; Ali Dia, the fake who played in the Premier League;
+  Leicester at 5000 to 1; the Champions League final Liverpool won from three goals down; Haaland's nine goals in one game.
+- football: Tom Brady picked 199th; Kurt Warner stacking shelves before the Super Bowl; the Cowboys player who celebrated too early;
+  the Super Bowl blackout; the crowd that shook the ground in Seattle.
+- basketball: Jokic drafted during a taco advert; Shaq's only three-pointer; Curry's ankles; the draft pick before Jordan;
+  Kobe traded on draft night; LeBron's block in Game 7.
+- baseball: Randy Johnson and the bird; Bobby Bonilla paid every July; Babe Ruth sold; the fan and the Cubs foul ball; Ohtani the pitcher.
+- hockey: Gretzky traded; the Miracle on Ice team; Ovechkin and the goal record; the goalie who scored; the Cup at the bottom of a pool.
