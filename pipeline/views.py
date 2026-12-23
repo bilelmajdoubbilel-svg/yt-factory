@@ -27,7 +27,7 @@ def _fetch(cfg, ids):
     """{video_id: (views, likes, comments, publishedAt)} from the Data API with the channel's own token."""
     import requests
     from upload import access_token
-    h = {"Authorization": f"Bearer {access_token(os.environ[cfg['youtube_token_secret']])}"}
+    h = {"Authorization": f"Bearer {access_token(os.environ[cfg['youtube_token_secret']], cfg.get('youtube_client', 'YT'))}"}
     out = {}
     for i in range(0, len(ids), 50):
         r = requests.get(f"{DATA}/videos", headers=h, timeout=30,
