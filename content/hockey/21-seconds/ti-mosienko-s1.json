@@ -5,80 +5,1074 @@
  "id": "ti-mosienko-s1",
  "title": "Three Goals in 21 Seconds #shorts",
  "summary": "23 March 1952: Bill Mosienko of Chicago scored three goals in 21 seconds against the New York Rangers, just missed a fourth 45 seconds later, and his coach asked if he was in a slump.",
- "tags": ["bill mosienko", "fastest hat trick", "21 seconds", "chicago blackhawks", "new york rangers", "nhl record", "weird hockey facts", "hockey stories"],
+ "tags": [
+  "bill mosienko",
+  "fastest hat trick",
+  "21 seconds",
+  "chicago blackhawks",
+  "new york rangers",
+  "nhl record",
+  "weird hockey facts",
+  "hockey stories"
+ ],
  "sources": [
   "23 March 1952, goals at 6:09, 6:20 and 6:30 of the third period, 7-6, the missed fourth goal and the coach's joke (Wikipedia, Bill Mosienko): https://en.wikipedia.org/wiki/Bill_Mosienko"
  ],
  "cast": {
-  "bill": {"base": "hk-red", "num": "8"},
-  "rang": {"base": "goalie-blue", "num": "1", "hat": "flat", "hatc": "#26232F"},
+  "bill": {
+   "base": "hk-red",
+   "num": "8"
+  },
+  "rang": {
+   "base": "goalie-blue",
+   "num": "1",
+   "hat": "flat",
+   "hatc": "#26232F"
+  },
   "ref": "ref",
-  "boss": {"base": "suit-brown", "tie": "#C8262E", "fat": 1}
+  "boss": {
+   "base": "suit-brown",
+   "tie": "#C8262E",
+   "fat": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He scored three goals, in {21|twenty-one} seconds.", "shots": [
-    {"bg": "rink", "cam": [0, -640, 1.0], "hit": "21", "snd": [["puck", 0.05, 0.6], ["puck", "three", 0.6], ["puck", "goals", 0.6]], "items": [
-     ["num", {"v": [[0, 0], ["goals", 3]], "fmt": "# GOALS", "y": -1130, "px": 170, "col": "cap", "to": "21"}],
-     ["num", {"v": [["21", 1], ["seconds", 21]], "fmt": "# SECONDS", "y": -1130, "px": 170, "col": "bad", "at": "21"}],
-     ["goal", {"x": 160, "y": -60, "w": 620, "h": 470, "col": "#E3262F"}],
-     ["ball", {"kind": "puck", "x": 60, "y": -110, "size": 44}],
-     ["ball", {"kind": "puck", "x": 180, "y": -150, "size": 44, "at": "three", "pop": 1}],
-     ["ball", {"kind": "puck", "x": 300, "y": -110, "size": 44, "at": "goals", "pop": 1}],
-     ["bill", {"x": -230, "s": 1, "pose": [[0, "shoot"], ["21", "cheer"]], "face": [[0, "yell"], ["21", "happy"]]}]]}]},
-  {"type": "toon", "narration": "March {1952|nineteen fifty-two}. Chicago is losing, {6|six} to {2|two}. It looks over.", "shots": [
-    {"bg": "rink", "items": [
-     ["board", {"y": -920, "w": 900, "h": 400, "label": "CHICAGO|NEW YORK", "v": "2 - 6", "col": "bad"}],
-     ["bill", {"x": -190, "s": 0.92, "pose": "sad", "face": "sad"}],
-     ["rang", {"x": 210, "s": 0.92, "flip": 1, "pose": "goalie", "face": "smug"}]]}]},
-  {"type": "toon", "narration": "But Bill Mosienko gets the puck. Goal! Okay, nice.", "shots": [
-    {"bg": "rink", "cam": [20, -600, 1.03], "hit": "goal", "snd": [["puck", "goal-.1", 0.8], ["crowd", "goal", 0.35]], "items": [
-     ["goal", {"x": 180, "y": -60, "w": 620, "h": 470, "col": "#E3262F"}],
-     ["rang", {"x": 240, "y": -40, "s": 0.85, "flip": 1, "pose": [[0, "goalie"], ["goal", "dive"]], "face": [[0, "focus"], ["goal", "shock"]]}],
-     ["bill", {"x": [[0, -520], ["puck", -230]], "s": 1, "pose": [[0, "skate"], ["puck", "slap"], ["goal-.1", "shoot", 0.1], ["okay", "hips"]], "face": [[0, "focus"], ["goal", "yell"], ["okay", "smug"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "goal-.1", "fly": ["goal-.1", "goal+.25", [40, -60], [200, -330], 30], "trail": 1}],
-     ["text", {"s": "6:09", "y": -1120, "px": 190, "col": "cap", "at": "goal", "pop": 1}]]}]},
-  {"type": "toon", "narration": "They drop the puck. He gets it again. Goal! They drop the puck. Him, again? Goal!", "shots": [
-    {"bg": "rink", "cam": [0, -640, 1.0], "items": [
-     ["ref", {"x": 60, "y": -60, "s": 0.92, "pose": "hold", "face": "flat"}],
-     ["ball", {"kind": "puck", "x": 0, "y": [[0, -560], ["puck", -40]], "size": 44}],
-     ["bill", {"x": -340, "s": 0.95, "pose": "skate", "face": "focus"}],
-     ["num", {"v": 1, "fmt": "GOAL #", "y": -1130, "px": 160}]]},
-    {"at": "gets", "bg": "rink", "cam": [20, -600, 1.03], "hit": "goal", "snd": [["puck", "goal-.1", 0.8]], "items": [
-     ["goal", {"x": 180, "y": -60, "w": 620, "h": 470, "col": "#E3262F"}],
-     ["rang", {"x": 240, "y": -40, "s": 0.85, "flip": 1, "pose": [["start", "goalie"], ["goal", "lie"]], "face": "shock"}],
-     ["bill", {"x": -230, "s": 1, "pose": [["start", "slap"], ["goal-.1", "shoot", 0.1]], "face": [["start", "focus"], ["goal", "yell"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "goal-.1", "fly": ["goal-.1", "goal+.25", [40, -60], [200, -330], 30], "trail": 1}],
-     ["text", {"s": "6:20", "y": -1120, "px": 190, "col": "cap", "at": "goal", "pop": 1}]]},
-    {"at": "they#2", "bg": "rink", "cam": [0, -640, 1.0], "items": [
-     ["ref", {"x": 60, "y": -60, "s": 0.92, "pose": "hold", "face": "worry"}],
-     ["ball", {"kind": "puck", "x": 0, "y": [["start", -560], ["puck#2", -40]], "size": 44}],
-     ["bill", {"x": -340, "s": 0.95, "pose": "skate", "face": "smug"}],
-     ["num", {"v": 2, "fmt": "GOAL #", "y": -1130, "px": 160}]]},
-    {"at": "him", "bg": "rink", "cam": [20, -600, 1.03], "hit": "goal#2", "snd": [["puck", "goal#2-.1", 0.8], ["crowd", "goal#2", 0.5]], "items": [
-     ["goal", {"x": 180, "y": -60, "w": 620, "h": 470, "col": "#E3262F"}],
-     ["rang", {"x": 240, "y": -40, "s": 0.85, "flip": 1, "pose": [["start", "goalie"], ["goal#2", "cover"]], "face": [["start", "worry"], ["goal#2", "yell"]]}],
-     ["bill", {"x": -230, "s": 1, "pose": [["start", "slap"], ["goal#2-.1", "shoot", 0.1]], "face": [["start", "smug"], ["goal#2", "yell"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "goal#2-.1", "fly": ["goal#2-.1", "goal#2+.25", [40, -60], [200, -330], 30], "trail": 1}],
-     ["text", {"s": "6:30", "y": -1120, "px": 190, "col": "good", "at": "goal#2", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Then he almost scores a fourth. He misses. So his own coach yells, \"Mosie, what's the matter? Are you in a slump?\"", "shots": [
-    {"bg": "rink", "cam": [20, -600, 1.03], "hit": "misses", "snd": [["puck", "scores", 0.7], ["cc0:error-buzz-soft", "misses", 0.35]], "items": [
-     ["goal", {"x": 180, "y": -60, "w": 620, "h": 470, "col": "#E3262F"}],
-     ["bill", {"x": -230, "s": 1, "pose": [[0, "slap"], ["scores", "shoot", 0.1], ["misses", "cover"]], "face": [[0, "focus"], ["misses", "shock"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "scores", "fly": ["scores", "misses", [40, -60], [560, -760], 60], "trail": 1}]]},
-    {"at": "so", "bg": "rink", "cam": [0, -720, 1.05], "hit": "slump", "items": [
-     ["boss", {"x": -200, "s": 1, "pose": [["start", "yell"], ["matter", "shrug"]], "face": [["start", "yell"], ["slump", "smug"]]}],
-     ["bill", {"x": 230, "s": 1, "flip": 1, "pose": [["start", "stand"], ["slump", "shrug"]], "face": [["start", "flat"], ["slump", "shock"]]}],
-     ["bubble", {"s": "ARE YOU IN|A SLUMP?", "x": -40, "y": -1130, "px": 96, "at": "are", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Chicago comes all the way back, and wins, {7|seven} to {6|six}. And in seventy years, nobody has beaten his record.", "shots": [
-    {"bg": "rink", "hit": "wins", "snd": [["crowd", "wins", 0.5]], "items": [
-     ["board", {"y": -920, "w": 900, "h": 400, "label": "CHICAGO|NEW YORK", "v": [[0, "5 - 6"], ["way", "6 - 6"], ["wins", "7 - 6"]], "col": [[0, "led"], ["wins", "good"]]}],
-     ["bill", {"x": -190, "s": 0.92, "pose": [[0, "skate"], ["wins", "cheer"]], "face": "happy"}],
-     ["rang", {"x": 210, "s": 0.92, "flip": 1, "pose": [[0, "goalie"], ["wins", "sad"]], "face": [[0, "worry"], ["wins", "sad"]]}],
-     ["confetti", {"at": "wins", "to": "and#2"}]]}]},
-  {"type": "toon", "narration": "Try it. Count to {21|twenty-one}. Because in that time...", "shots": [
-    {"bg": "rink", "cam": [0, -640, 1.0], "snd": [["cc0:clock-tick", "count", 0.4]], "items": [
-     ["num", {"v": [["count", 1], ["because", 21]], "fmt": "#", "y": -1100, "px": 320, "col": "bad"}],
-     ["bill", {"x": -230, "s": 1, "pose": [[0, "point"], ["because", "slap"]], "face": "smug"}],
-     ["goal", {"x": 160, "y": -60, "w": 620, "h": 470, "col": "#E3262F"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He scored three goals, in {21|twenty-one} seconds.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "hit": "21",
+     "snd": [
+      [
+       "puck",
+       0.05,
+       0.6
+      ],
+      [
+       "puck",
+       "three",
+       0.6
+      ],
+      [
+       "puck",
+       "goals",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "goals",
+          3
+         ]
+        ],
+        "fmt": "# GOALS",
+        "y": -1130,
+        "px": 170,
+        "col": "cap",
+        "to": "21"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "21",
+          1
+         ],
+         [
+          "seconds",
+          21
+         ]
+        ],
+        "fmt": "# SECONDS",
+        "y": -1130,
+        "px": 170,
+        "col": "bad",
+        "at": "21"
+       }
+      ],
+      [
+       "goal",
+       {
+        "x": 160,
+        "y": -60,
+        "w": 620,
+        "h": 470,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "x": 60,
+        "y": -110,
+        "size": 44
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "x": 180,
+        "y": -150,
+        "size": 44,
+        "at": "three",
+        "pop": 1
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "x": 300,
+        "y": -110,
+        "size": 44,
+        "at": "goals",
+        "pop": 1
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "21",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "21",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "March {1952|nineteen fifty-two}. Chicago is losing, {6|six} to {2|two}. It looks over.",
+   "shots": [
+    {
+     "bg": "rink",
+     "items": [
+      [
+       "board",
+       {
+        "y": -920,
+        "w": 900,
+        "h": 400,
+        "label": "CHICAGO|NEW YORK",
+        "v": "2 - 6",
+        "col": "bad"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -190,
+        "s": 0.92,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "rang",
+       {
+        "x": 210,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "goalie",
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But Bill Mosienko gets the puck. Goal! Okay, nice.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      20,
+      -600,
+      1.03
+     ],
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "goal-.1",
+       0.8
+      ],
+      [
+       "crowd",
+       "goal",
+       0.35
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 180,
+        "y": -60,
+        "w": 620,
+        "h": 470,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "rang",
+       {
+        "x": 240,
+        "y": -40,
+        "s": 0.85,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "goal",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": [
+         [
+          0,
+          -520
+         ],
+         [
+          "puck",
+          -230
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "puck",
+          "slap"
+         ],
+         [
+          "goal-.1",
+          "shoot",
+          0.1
+         ],
+         [
+          "okay",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "yell"
+         ],
+         [
+          "okay",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "goal-.1",
+        "fly": [
+         "goal-.1",
+         "goal+.25",
+         [
+          40,
+          -60
+         ],
+         [
+          200,
+          -330
+         ],
+         30
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6:09",
+        "y": -1120,
+        "px": 190,
+        "col": "cap",
+        "at": "goal",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They drop the puck. He gets it again. Goal! They drop the puck. Him, again? Goal!",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "items": [
+      [
+       "ref",
+       {
+        "x": 60,
+        "y": -60,
+        "s": 0.92,
+        "pose": "hold",
+        "face": "flat"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "x": 0,
+        "y": [
+         [
+          0,
+          -560
+         ],
+         [
+          "puck",
+          -40
+         ]
+        ],
+        "size": 44
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -340,
+        "s": 0.95,
+        "pose": "skate",
+        "face": "focus"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": 1,
+        "fmt": "GOAL #",
+        "y": -1130,
+        "px": 160
+       }
+      ]
+     ]
+    },
+    {
+     "at": "gets",
+     "bg": "rink",
+     "cam": [
+      20,
+      -600,
+      1.03
+     ],
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "goal-.1",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 180,
+        "y": -60,
+        "w": 620,
+        "h": 470,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "rang",
+       {
+        "x": 240,
+        "y": -40,
+        "s": 0.85,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "goalie"
+         ],
+         [
+          "goal",
+          "lie"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "slap"
+         ],
+         [
+          "goal-.1",
+          "shoot",
+          0.1
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "goal",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "goal-.1",
+        "fly": [
+         "goal-.1",
+         "goal+.25",
+         [
+          40,
+          -60
+         ],
+         [
+          200,
+          -330
+         ],
+         30
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6:20",
+        "y": -1120,
+        "px": 190,
+        "col": "cap",
+        "at": "goal",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "they#2",
+     "bg": "rink",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "items": [
+      [
+       "ref",
+       {
+        "x": 60,
+        "y": -60,
+        "s": 0.92,
+        "pose": "hold",
+        "face": "worry"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "x": 0,
+        "y": [
+         [
+          "start",
+          -560
+         ],
+         [
+          "puck#2",
+          -40
+         ]
+        ],
+        "size": 44
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -340,
+        "s": 0.95,
+        "pose": "skate",
+        "face": "smug"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": 2,
+        "fmt": "GOAL #",
+        "y": -1130,
+        "px": 160
+       }
+      ]
+     ]
+    },
+    {
+     "at": "him",
+     "bg": "rink",
+     "cam": [
+      20,
+      -600,
+      1.03
+     ],
+     "hit": "goal#2",
+     "snd": [
+      [
+       "puck",
+       "goal#2-.1",
+       0.8
+      ],
+      [
+       "crowd",
+       "goal#2",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 180,
+        "y": -60,
+        "w": 620,
+        "h": 470,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "rang",
+       {
+        "x": 240,
+        "y": -40,
+        "s": 0.85,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "goalie"
+         ],
+         [
+          "goal#2",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "worry"
+         ],
+         [
+          "goal#2",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "slap"
+         ],
+         [
+          "goal#2-.1",
+          "shoot",
+          0.1
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "smug"
+         ],
+         [
+          "goal#2",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "goal#2-.1",
+        "fly": [
+         "goal#2-.1",
+         "goal#2+.25",
+         [
+          40,
+          -60
+         ],
+         [
+          200,
+          -330
+         ],
+         30
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6:30",
+        "y": -1120,
+        "px": 190,
+        "col": "good",
+        "at": "goal#2",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then he almost scores a fourth. He misses. So his own coach yells, \"Mosie, what's the matter? Are you in a slump?\"",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      20,
+      -600,
+      1.03
+     ],
+     "hit": "misses",
+     "snd": [
+      [
+       "puck",
+       "scores",
+       0.7
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "misses",
+       0.35
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 180,
+        "y": -60,
+        "w": 620,
+        "h": 470,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "slap"
+         ],
+         [
+          "scores",
+          "shoot",
+          0.1
+         ],
+         [
+          "misses",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "misses",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "scores",
+        "fly": [
+         "scores",
+         "misses",
+         [
+          40,
+          -60
+         ],
+         [
+          560,
+          -760
+         ],
+         60
+        ],
+        "trail": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": "rink",
+     "cam": [
+      0,
+      -720,
+      1.05
+     ],
+     "hit": "slump",
+     "items": [
+      [
+       "boss",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "yell"
+         ],
+         [
+          "matter",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "yell"
+         ],
+         [
+          "slump",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "slump",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "flat"
+         ],
+         [
+          "slump",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "ARE YOU IN|A SLUMP?",
+        "x": -40,
+        "y": -1130,
+        "px": 96,
+        "at": "are",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Chicago comes all the way back, and wins, {7|seven} to {6|six}. And in seventy years, nobody has beaten his record.",
+   "shots": [
+    {
+     "bg": "rink",
+     "hit": "wins",
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "y": -920,
+        "w": 900,
+        "h": 400,
+        "label": "CHICAGO|NEW YORK",
+        "v": [
+         [
+          0,
+          "5 - 6"
+         ],
+         [
+          "way",
+          "6 - 6"
+         ],
+         [
+          "wins",
+          "7 - 6"
+         ]
+        ],
+        "col": [
+         [
+          0,
+          "led"
+         ],
+         [
+          "wins",
+          "good"
+         ]
+        ]
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -190,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "wins",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "rang",
+       {
+        "x": 210,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "wins",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "wins",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "wins",
+        "to": "and#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Try it. Count to {21|twenty-one}. Because in that time...",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "count",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "num",
+       {
+        "v": [
+         [
+          "count",
+          1
+         ],
+         [
+          "because",
+          21
+         ]
+        ],
+        "fmt": "#",
+        "y": -1100,
+        "px": 320,
+        "col": "bad"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "because",
+          "slap"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "goal",
+       {
+        "x": 160,
+        "y": -60,
+        "w": 620,
+        "h": 470,
+        "col": "#E3262F"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-mosienko-s1.narrator.mp3",
+  "words": "ti-mosienko-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

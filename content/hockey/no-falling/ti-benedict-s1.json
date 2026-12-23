@@ -5,59 +5,747 @@
  "id": "ti-benedict-s1",
  "title": "When Hockey Goalies Were Not Allowed to Fall #shorts",
  "summary": "In the NHL's first season a goalie had to stay on his feet. Clint Benedict of Ottawa kept falling on the puck, so the league changed the rule in January 1918: the first rule change in NHL history.",
- "tags": ["clint benedict", "praying benny", "goalie rules", "first nhl season", "ottawa senators", "nhl history", "weird hockey facts", "hockey stories"],
+ "tags": [
+  "clint benedict",
+  "praying benny",
+  "goalie rules",
+  "first nhl season",
+  "ottawa senators",
+  "nhl history",
+  "weird hockey facts",
+  "hockey stories"
+ ],
  "sources": [
   "Dropping to the ice was illegal, the nickname Praying Benny, and the NHL's first rule change (Wikipedia, Clint Benedict): https://en.wikipedia.org/wiki/Clint_Benedict"
  ],
  "cast": {
-  "clint": {"base": "goalie-red", "num": "1", "hat": "flat", "hatc": "#26232F"},
-  "blue": {"base": "hk-blue", "num": "4"},
-  "ref": {"base": "ref", "stache": 1},
-  "boss": {"base": "suit", "fat": 1}
+  "clint": {
+   "base": "goalie-red",
+   "num": "1",
+   "hat": "flat",
+   "hatc": "#26232F"
+  },
+  "blue": {
+   "base": "hk-blue",
+   "num": "4"
+  },
+  "ref": {
+   "base": "ref",
+   "stache": 1
+  },
+  "boss": {
+   "base": "suit",
+   "fat": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Hockey goalies were not allowed, to fall down.", "shots": [
-    {"bg": "rink", "cam": [0, -580, 1.05], "hit": "fall", "snd": [["whistle", "fall", 0.45]], "items": [
-     ["goal", {"x": 0, "y": -60, "w": 820, "h": 520, "col": "#E3262F"}],
-     ["clint", {"x": 0, "s": 1.02, "pose": [[0, "goalie"], ["fall", "kneel", 0.15]], "face": [[0, "focus"], ["fall", "shock"]]}],
-     ["ref", {"x": 330, "y": 40, "s": 0.95, "flip": 1, "at": "fall", "slide": "r", "pose": "point", "face": "yell"}],
-     ["stamp", {"s": "ILLEGAL", "at": "down", "y": 400}]]}]},
-  {"type": "toon", "narration": "{1917|Nineteen seventeen}. The NHL is brand new. And the rule is simple. A goalie has to stay on his feet. The whole game.", "shots": [
-    {"bg": "plain", "items": [
-     ["paper", {"y": -830, "w": 760, "h": 760, "top": "NHL RULES 1917", "head": "GOALIES|MUST STAND", "px": 100, "rows": 3}],
-     ["check", {"x": 250, "y": -480, "size": 140, "at": "simple"}],
-     ["clint", {"x": 0, "y": 50, "s": 0.6, "pose": "stand", "face": "worry"}]]}]},
-  {"type": "toon", "narration": "So if the puck comes low? Too bad. Kick it.", "shots": [
-    {"bg": "rink", "cam": [0, -580, 1.05], "hit": "bad", "snd": [["puck", "puck", 0.6], ["cc0:error-buzz-soft", "bad", 0.35]], "items": [
-     ["goal", {"x": 160, "y": -60, "w": 640, "h": 500, "col": "#E3262F"}],
-     ["clint", {"x": 160, "s": 1, "flip": 1, "pose": [[0, "goalie"], ["low", "stand"], ["kick", "shrug"]], "face": [[0, "focus"], ["bad", "sad"]]}],
-     ["ball", {"kind": "puck", "size": 44, "at": "puck", "fly": ["puck", "low+.2", [-620, -30], [230, -60], 0], "trail": 1}],
-     ["text", {"s": "GOAL", "y": -1110, "px": 200, "col": "bad", "at": "bad", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Then comes Clint Benedict, from Ottawa. The puck comes low. And, oops! He falls. Right on top of it.", "shots": [
-    {"bg": "rink", "cam": [0, -580, 1.05], "hit": "falls", "snd": [["puck", "low", 0.6], ["cc0:disappear", "oops", 0.4]], "items": [
-     ["goal", {"x": 160, "y": -60, "w": 640, "h": 500, "col": "#E3262F"}],
-     ["clint", {"x": 130, "s": 1, "flip": 1, "pose": [[0, "hips"], ["puck", "goalie"], ["oops", "dive", 0.15], ["right", "kneel"]], "face": [[0, "smug"], ["puck", "focus"], ["oops", "shock"], ["right", "smug"]]}],
-     ["ball", {"kind": "puck", "size": 44, "at": "low", "fly": ["low", "oops+.15", [-620, -30], [-40, -40], 0], "trail": 1, "to": "falls"}],
-     ["bubble", {"s": "OOPS!", "x": -40, "y": -960, "px": 150, "at": "oops", "pop": 1, "tail": 1}]]}]},
-  {"type": "toon", "narration": "Next shot. Oops! He falls again. And again. Sorry, sir. It's an accident.", "shots": [
-    {"bg": "rink", "cam": [0, -700, 1.02], "hit": ["oops", "again"], "items": [
-     ["clint", {"x": -180, "s": 1, "pose": [[0, "goalie"], ["oops", "kneel", 0.15], ["again", "goalie", 0.1], ["again+.3", "kneel", 0.15], ["again#2", "goalie", 0.1], ["again#2+.3", "kneel", 0.15], ["sir", "shrug"]], "face": [[0, "focus"], ["oops", "shock"], ["sorry", "shy"]]}],
-     ["ref", {"x": 250, "s": 1, "flip": 1, "pose": [[0, "stand"], ["again", "point"], ["sorry", "hips"]], "face": [[0, "flat"], ["again", "angry"]]}],
-     ["num", {"v": [[0, 1], ["oops", 2], ["again", 3], ["again#2", 4]], "fmt": "OOPS x#", "y": -1130, "px": 150, "col": "cap", "to": "sorry"}],
-     ["bubble", {"s": "SORRY, SIR!", "x": -60, "y": -1110, "px": 104, "at": "sorry", "pop": 1}]]}]},
-  {"type": "toon", "narration": "It is never an accident. He's on his knees so much, they call him, Praying Benny.", "shots": [
-    {"bg": {"place": "dark", "col": "#6FA8E8"}, "cam": [0, -560, 1.08], "hit": "praying", "snd": [["cc0:success-chime", "praying", 0.4]], "items": [
-     ["glow", {"x": 0, "y": -500, "size": 700, "col": "255,240,190", "at": "praying"}],
-     ["clint", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["knees", "kneel"]], "face": [[0, "smug"], ["praying", "happy"]]}],
-     ["text", {"s": "PRAYING BENNY", "y": -1070, "px": 130, "col": "cap", "at": "praying", "pop": 1}]]}]},
-  {"type": "toon", "narration": "So the NHL gives up. And changes the rule. The first rule change it ever made.", "shots": [
-    {"bg": "room window", "cam": [0, -640, 1.0], "hit": "changes", "items": [
-     ["boss", {"x": -260, "s": 0.95, "pose": [[0, "cover"], ["changes", "point"]], "face": [[0, "tired"], ["changes", "flat"]]}],
-     ["paper", {"x": 170, "y": -680, "w": 580, "h": 640, "top": "NHL RULES 1918", "head": "GOALIES|MAY FALL", "px": 92, "rows": 2, "at": "changes", "pop": 1}],
-     ["text", {"s": "FINE!", "x": -190, "y": -1080, "px": 170, "col": "bad", "at": "gives", "to": "changes", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Now goalies spend half their life on the ice. All because of one guy. Because before him...", "shots": [
-    {"bg": "rink", "cam": [0, -580, 1.05], "items": [
-     ["goal", {"x": 0, "y": -60, "w": 820, "h": 520, "col": "#E3262F"}],
-     ["clint", {"x": 0, "s": 1.02, "pose": [[0, "dive"], ["one", "kneel"], ["before", "goalie"]], "face": [[0, "focus"], ["one", "smug"], ["before", "focus"]]}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Hockey goalies were not allowed, to fall down.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -580,
+      1.05
+     ],
+     "hit": "fall",
+     "snd": [
+      [
+       "whistle",
+       "fall",
+       0.45
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -60,
+        "w": 820,
+        "h": 520,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "clint",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "fall",
+          "kneel",
+          0.15
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fall",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 330,
+        "y": 40,
+        "s": 0.95,
+        "flip": 1,
+        "at": "fall",
+        "slide": "r",
+        "pose": "point",
+        "face": "yell"
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "ILLEGAL",
+        "at": "down",
+        "y": 400
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1917|Nineteen seventeen}. The NHL is brand new. And the rule is simple. A goalie has to stay on his feet. The whole game.",
+   "shots": [
+    {
+     "bg": "plain",
+     "items": [
+      [
+       "paper",
+       {
+        "y": -830,
+        "w": 760,
+        "h": 760,
+        "top": "NHL RULES 1917",
+        "head": "GOALIES|MUST STAND",
+        "px": 100,
+        "rows": 3
+       }
+      ],
+      [
+       "check",
+       {
+        "x": 250,
+        "y": -480,
+        "size": 140,
+        "at": "simple"
+       }
+      ],
+      [
+       "clint",
+       {
+        "x": 0,
+        "y": 50,
+        "s": 0.6,
+        "pose": "stand",
+        "face": "worry"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So if the puck comes low? Too bad. Kick it.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -580,
+      1.05
+     ],
+     "hit": "bad",
+     "snd": [
+      [
+       "puck",
+       "puck",
+       0.6
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "bad",
+       0.35
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 160,
+        "y": -60,
+        "w": 640,
+        "h": 500,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "clint",
+       {
+        "x": 160,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "low",
+          "stand"
+         ],
+         [
+          "kick",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "bad",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 44,
+        "at": "puck",
+        "fly": [
+         "puck",
+         "low+.2",
+         [
+          -620,
+          -30
+         ],
+         [
+          230,
+          -60
+         ],
+         0
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "at": "bad",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then comes Clint Benedict, from Ottawa. The puck comes low. And, oops! He falls. Right on top of it.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -580,
+      1.05
+     ],
+     "hit": "falls",
+     "snd": [
+      [
+       "puck",
+       "low",
+       0.6
+      ],
+      [
+       "cc0:disappear",
+       "oops",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 160,
+        "y": -60,
+        "w": 640,
+        "h": 500,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "clint",
+       {
+        "x": 130,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "puck",
+          "goalie"
+         ],
+         [
+          "oops",
+          "dive",
+          0.15
+         ],
+         [
+          "right",
+          "kneel"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "puck",
+          "focus"
+         ],
+         [
+          "oops",
+          "shock"
+         ],
+         [
+          "right",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 44,
+        "at": "low",
+        "fly": [
+         "low",
+         "oops+.15",
+         [
+          -620,
+          -30
+         ],
+         [
+          -40,
+          -40
+         ],
+         0
+        ],
+        "trail": 1,
+        "to": "falls"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "OOPS!",
+        "x": -40,
+        "y": -960,
+        "px": 150,
+        "at": "oops",
+        "pop": 1,
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Next shot. Oops! He falls again. And again. Sorry, sir. It's an accident.",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -700,
+      1.02
+     ],
+     "hit": [
+      "oops",
+      "again"
+     ],
+     "items": [
+      [
+       "clint",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "oops",
+          "kneel",
+          0.15
+         ],
+         [
+          "again",
+          "goalie",
+          0.1
+         ],
+         [
+          "again+.3",
+          "kneel",
+          0.15
+         ],
+         [
+          "again#2",
+          "goalie",
+          0.1
+         ],
+         [
+          "again#2+.3",
+          "kneel",
+          0.15
+         ],
+         [
+          "sir",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "oops",
+          "shock"
+         ],
+         [
+          "sorry",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 250,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "again",
+          "point"
+         ],
+         [
+          "sorry",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "again",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ],
+         [
+          "oops",
+          2
+         ],
+         [
+          "again",
+          3
+         ],
+         [
+          "again#2",
+          4
+         ]
+        ],
+        "fmt": "OOPS x#",
+        "y": -1130,
+        "px": 150,
+        "col": "cap",
+        "to": "sorry"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "SORRY, SIR!",
+        "x": -60,
+        "y": -1110,
+        "px": 104,
+        "at": "sorry",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It is never an accident. He's on his knees so much, they call him, Praying Benny.",
+   "shots": [
+    {
+     "bg": {
+      "place": "dark",
+      "col": "#6FA8E8"
+     },
+     "cam": [
+      0,
+      -560,
+      1.08
+     ],
+     "hit": "praying",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "praying",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -500,
+        "size": 700,
+        "col": "255,240,190",
+        "at": "praying"
+       }
+      ],
+      [
+       "clint",
+       {
+        "x": 0,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "knees",
+          "kneel"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "praying",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PRAYING BENNY",
+        "y": -1070,
+        "px": 130,
+        "col": "cap",
+        "at": "praying",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the NHL gives up. And changes the rule. The first rule change it ever made.",
+   "shots": [
+    {
+     "bg": "room window",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "hit": "changes",
+     "items": [
+      [
+       "boss",
+       {
+        "x": -260,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "changes",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "changes",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 170,
+        "y": -680,
+        "w": 580,
+        "h": 640,
+        "top": "NHL RULES 1918",
+        "head": "GOALIES|MAY FALL",
+        "px": 92,
+        "rows": 2,
+        "at": "changes",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FINE!",
+        "x": -190,
+        "y": -1080,
+        "px": 170,
+        "col": "bad",
+        "at": "gives",
+        "to": "changes",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now goalies spend half their life on the ice. All because of one guy. Because before him...",
+   "shots": [
+    {
+     "bg": "rink",
+     "cam": [
+      0,
+      -580,
+      1.05
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -60,
+        "w": 820,
+        "h": 520,
+        "col": "#E3262F"
+       }
+      ],
+      [
+       "clint",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "dive"
+         ],
+         [
+          "one",
+          "kneel"
+         ],
+         [
+          "before",
+          "goalie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "one",
+          "smug"
+         ],
+         [
+          "before",
+          "focus"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-benedict-s1.narrator.mp3",
+  "words": "ti-benedict-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
