@@ -44,6 +44,7 @@ HOOPS.story(K => {
     kickback: () => ({ fN: [-210, -120], fF: [30, 0], lean: 14, hF: [190, -580], hN: [-170, -560], ed: -1, hip: [0, 20] }), kick: () => ({ fN: [268, -270], fF: [0, 0], lean: -15, hN: [170, -560], hF: [-170, -600], hip: [0, 6], hr: 10 }),
     dive: () => ({ rot: 76, lift: [-330, -190], hN: [30, -850], hF: [90, -850], fN: [-60, -10], fF: [40, -60], ed: 1, eF: -1, hr: -30 }), lie: () => ({ rot: -88, lift: [330, -66], hN: [-70, -340], hF: [90, -420], fF: [40, 0] }),
     phone: () => ({ hF: [74, -676], hN: [-90, -390], eF: 1, ed: -1, hr: 5 }), yell: k => ({ hN: [48, -672], hF: [112, -668], hr: -12 + S(k * 14) * 2, ed: 1, eF: 1 }), cover: () => ({ hN: [-76, -770], hF: [92, -775], ed: 1, eF: -1, hr: 10 }),
+    omg: () => ({ hN: [-112, -676], hF: [142, -690], ed: -1, eF: 1, hr: -4 }),     // hands on the cheeks, the face stays free
     eyes: () => ({ hN: [6, -712], hF: [58, -712], ed: 1, eF: 1, hr: 12 }), cross: () => ({ hN: [92, -500], hF: [-24, -490], ed: 1, eF: 1 }),
     skate: k => { const w = k * 6; return { fN: [-70 + S(w) * 110, -Math.max(0, -S(w)) * 30], fF: [60 - S(w) * 80, 0], hip: [0, 60], lean: 24, hN: [36, -470], hF: [150, -400], hr: -14 }; },
     slap: () => ({ hN: [-60, -600], hF: [-150, -560], hip: [-10, 40], lean: 6, fN: [-90, 0], fF: [100, 0] }), shoot: () => ({ hN: [70, -520], hF: [190, -470], hip: [30, 50], lean: 20, fN: [-140, -30], fF: [110, 0], hr: -12 }),
@@ -53,7 +54,7 @@ HOOPS.story(K => {
   };
   const lerp = (a, b, u) => { const r = { ...b }; for (const n in b) r[n] = Array.isArray(b[n]) ? b[n].map((v, i) => mix(a[n][i], v, u)) : n === 'ed' || n === 'eF' || n === 'kd' ? (u > .5 ? b[n] : a[n]) : mix(a[n], b[n], u); return r; };
   function pose(v, k, tweak) { const [n, was, u] = step(v, 'stand'), get = m => { if (!POSE[m]) throw new Error('no pose ' + m); return { ...REST, ...POSE[m](k) }; }; let P = get(n); if (was && u < 1) P = lerp(get(was), P, u); for (const n in tweak || {}) P[n] = V(tweak[n]); return P; }
-  const FACE = { flat: {}, happy: { mouth: 'smile', brow: .6 }, smug: { mouth: 'smile', lid: .42, brow: .2, browIn: -.4 }, sad: { mouth: 'sad', brow: .4, browIn: 1 }, shock: { mouth: 'open', brow: 1.1, lid: 0 }, angry: { mouth: 'sad', browIn: -1.3 }, yell: { mouth: 'open', browIn: -1.2, blush: .5 },
+  const FACE = { flat: {}, happy: { mouth: 'smile', brow: .6 }, smug: { mouth: 'smile', lid: .42, brow: .2, browIn: -.4 }, sad: { mouth: 'sad', brow: .4, browIn: 1 }, shock: { mouth: 'open', brow: 1.1, lid: 0 }, scream: { mouth: 'scream', brow: 1.6, lid: 0, eye: 1.24 }, angry: { mouth: 'sad', browIn: -1.3 }, yell: { mouth: 'open', browIn: -1.2, blush: .5 },
     worry: { mouth: 'wobble', brow: .7, browIn: 1, sweat: 1, lid: .05 }, shy: { mouth: 'wobble', brow: .5, browIn: 1, blush: 1 }, tired: { mouth: 'sad', lid: .55, brow: .2, browIn: .8 }, sleep: { mouth: 'open', lid: 1 }, focus: { mouth: 'flat', browIn: -.9, lid: .2 }, hurt: { mouth: 'wobble', lid: .75, brow: .2, browIn: 1.2 } };
   const SKIN = [['#E8B48C', '#C0855C'], ['#F0C39C', '#CB9168'], ['#D9A07A', '#AE7450'], ['#C98A5E', '#A2663E'], ['#8A5232', '#6B3B22'], ['#6B3E26', '#4E2A18']];
   const HAIRC = ['#3A1D10', '#1B1018', '#A8743A', '#5A3218', '#D8B45A', '#B9B4C4', '#8C3B1C'];
@@ -235,6 +236,7 @@ HOOPS.story(K => {
   function beams() { const q = c(); q.save(); q.globalCompositeOperation = 'screen'; for (const [x, w, a] of [[-420, 260, .15], [180, 330, .19], [820, 260, .14]]) { const g = q.createLinearGradient(0, -1700, 0, 120); g.addColorStop(0, `rgba(215,228,255,${a})`); g.addColorStop(1, 'rgba(215,228,255,0)'); q.fillStyle = g; q.beginPath(); q.moveTo(x - 30, -1800); q.lineTo(x + 30, -1800); q.lineTo(x + w, 160); q.lineTo(x - w, 160); q.fill(); } q.restore(); }
   const band = (y, h, f) => { c().fillStyle = f; c().fillRect(G.cx - 3000, y, 6000, h); };
   const PLACE = {
+    none() { },                                            // nothing behind the items: thumbnails cut them out
     arena(o, k) { K.arena(k, o); },
     gridiron(o, k) { const w = o.snow; sky(o.time || 'night', -1100); stands(o, k); band(-206, 50, INK); band(-200, 38, w ? '#C9D6E2' : '#123A28'); ground(w ? '#E8F1F8' : '#2F8A46', w ? '#B8CBDB' : '#1B5E2E'); if (!w) for (let i = -9; i <= 9; i += 2) persp(280 + i * 170, 170, 280 + i * 560, 560, 'rgba(255,255,255,.055)'); for (let i = -9; i <= 9; i++) persp(195 + i * 170, 11, 0 + i * 560, 34, w ? 'rgba(255,255,255,.35)' : 'rgba(255,255,255,.8)'); if (w) for (let i = 0; i < 30; i++) { c().fillStyle = 'rgba(255,255,255,.6)'; c().beginPath(); c().ellipse(-1300 + rnd(i) * 2600, -100 + rnd(i + 4) * 700, 90, 14, 0, 0, 7); c().fill(); } if ((o.time || 'night') === 'night') beams(); },
     diamond(o, k) { o = { time: 'day', ...o }; sky(o.time || 'day', -1100); stands(o, k); band(-330, 176, INK); band(-324, 164, '#1E6B4A'); band(-324, 14, C.cap); if (o.ads !== 0) ['#F2EBD8', '#C9463A', '#E8C24A'].forEach((f, i) => { for (const s of [-1, 0, 1]) { c().fillStyle = f; c().globalAlpha = .5; c().fillRect(-560 + i * 420 + s * 1260, -286, 250, 96); c().globalAlpha = 1; } }); ground('#4FA556', '#2E7A3C'); for (let i = -9; i <= 9; i += 2) persp(280 + i * 170, 170, 280 + i * 560, 560, 'rgba(255,255,255,.06)'); c().fillStyle = '#B5793F'; c().beginPath(); c().ellipse(o.dx || 0, 120, o.dirt || 900, 190, 0, 0, 7); c().fill(); c().fillStyle = 'rgba(80,40,10,.14)'; c().beginPath(); c().ellipse(o.dx || 0, 150, (o.dirt || 900) * .9, 130, 0, 0, 7); c().fill(); if (o.plate) path(`M${o.plate - 60},16 L${o.plate + 60},16 L${o.plate + 74},36 L${o.plate},58 L${o.plate - 74},36Z`, '#fff', INK, 9); if (o.time === 'night') beams(); },
@@ -287,5 +289,5 @@ HOOPS.story(K => {
     if (i && k - at[i] < .1 && sh[i].cut !== 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(255,255,255,${.38 * (1 - (k - at[i]) / .1)})`; ctx.fillRect(0, 0, W, H); }
   }
   window.TOON = { places: Object.keys(PLACE), props: Object.keys(PROP), poses: Object.keys(POSE), faces: Object.keys(FACE), hats: Object.keys(HAT), fx: Object.keys(FX) };
-  return { scenes: { toon }, noVig: [] };
+  return { scenes: { toon, sprite: toon }, noVig: ['sprite'] };   // sprite: no vignette, used by thumb.js
 });

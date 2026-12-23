@@ -140,7 +140,7 @@ def main():
         out = ROOT / "out"
         up = [sys.executable, "pipeline/upload.py", "--channel", a.channel, "--video", out / f"{sid}.mp4", "--script", script,
               "--srt", out / f"{sid}.srt", "--timeline", ROOT / "build" / sid / "timeline.json"]
-        if q["kind"] == "long":
+        if q["kind"] == "long" and cfg.get("look") != "hoops":   # the sports channels: set_thumbs.py, right after this
             run(sys.executable, "pipeline/thumbnail.py", script, ROOT / "channels" / f"{a.channel}.json", out / f"{sid}.png")
             up += ["--thumb", out / f"{sid}.png"]
         when = None if a.privacy else slot(cfg, q["kind"], dt.date.fromisoformat(q["date"]))

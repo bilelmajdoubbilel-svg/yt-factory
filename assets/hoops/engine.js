@@ -144,7 +144,7 @@ function face(o, t) {                       // local units: head about 150 tall,
   if (o.hair === 'afro') path('M-60,8 C-72,-52 -44,-96 8,-96 C54,-96 74,-66 67,-36 C44,-58 -2,-62 -30,-50 C-40,-34 -38,-14 -42,6Z', o.hairc || '#1B1018');
   else path(o.hair === 'kid' ? 'M-62,-6 C-78,-84 -34,-112 14,-106 C62,-104 78,-70 66,-34 C40,-54 10,-58 -20,-50 C-30,-36 -34,-20 -36,-2Z' : 'M-58,2 C-70,-66 -46,-104 8,-104 C56,-104 74,-70 66,-38 C44,-60 -4,-62 -30,-50 C-36,-34 -36,-16 -38,2Z', o.hairc || '#1B1018', INK, 9);
   path('M-52,6 C-72,-4 -74,34 -50,34Z', sk, INK, 9);
-  const eyes = [[4, -10, 17, 20], [44, -10, 14, 19]];
+  const ez = o.eye || 1, eyes = [[4, -10, 17 * ez, 20 * ez], [44 + (ez - 1) * 16, -10, 14 * ez, 19 * ez]];
   eyes.forEach(([x, y, rx, ry], i) => {
     ctx.beginPath(); ctx.ellipse(x, y, rx + 5, ry + 5, 0, 0, 7); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.beginPath(); ctx.ellipse(x, y, rx, ry, 0, 0, 7); ctx.fillStyle = '#FFFDF7'; ctx.fill(); ctx.clip();
     const X = x + lk[0] * rx * .48 + 1, Y = y + lk[1] * ry * .45; ctx.beginPath(); ctx.arc(X, Y, 9.5, 0, 7); ctx.fillStyle = '#2A140C'; ctx.fill(); ctx.beginPath(); ctx.arc(X - 3, Y - 4, 3.2, 0, 7); ctx.fillStyle = '#fff'; ctx.fill();
@@ -157,6 +157,7 @@ function face(o, t) {                       // local units: head about 150 tall,
   if (o.stache !== false && o.hair !== 'kid') path(`M${mx - 26},${my - 11} C${mx - 10},${my - 19} ${mx + 12},${my - 19} ${mx + 26},${my - 11}`, null, '#1B1018', 7);
   if (m === 'smile') path(`M${mx - 28},${my} C${mx - 10},${my + 6} ${mx + 12},${my + 5} ${mx + 28},${my - 3} C${mx + 22},${my + 25} ${mx - 14},${my + 29} ${mx - 28},${my}Z`, '#FFFDF7', INK, 8);
   else if (m === 'open') { ctx.beginPath(); ctx.ellipse(mx, my + 8, 13, 16, 0, 0, 7); ctx.fillStyle = '#4A0F14'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke(); }
+  else if (m === 'scream') { const mp = path(`M${mx - 27},${my - 6} C${mx - 12},${my - 15} ${mx + 14},${my - 15} ${mx + 28},${my - 7} C${mx + 32},${my + 18} ${mx + 18},${my + 40} ${mx},${my + 40} C${mx - 20},${my + 40} ${mx - 32},${my + 18} ${mx - 27},${my - 6}Z`, '#4A0F14', INK, 9); ctx.save(); ctx.clip(mp); ctx.fillStyle = '#FFFDF7'; ctx.fillRect(mx - 30, my - 16, 62, 15); ctx.fillStyle = '#FF6B6B'; ctx.beginPath(); ctx.ellipse(mx, my + 38, 20, 15, 0, 0, 7); ctx.fill(); ctx.restore(); }
   else if (m === 'wobble') { const q = Math.sin(t * 22) * 2.5; path(`M${mx - 24},${my + 7} q8,${-9 + q} 16,0 t16,0 t16,${q}`, null, INK, 7.5); }
   else if (m === 'sad') path(`M${mx - 20},${my + 13} C${mx - 8},${my - 1} ${mx + 10},${my - 1} ${mx + 22},${my + 11}`, null, INK, 8);
   else path(`M${mx - 20},${my + 6} C${mx - 6},${my + 9} ${mx + 8},${my + 8} ${mx + 22},${my + 2}`, null, INK, 8);

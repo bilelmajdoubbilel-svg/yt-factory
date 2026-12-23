@@ -177,6 +177,13 @@ def expand(shot, cast):
     return shot
 
 
+def thumbnail(script_path, channel_path, out):
+    """What thumbnail.py calls: the drawing lives in thumb.py and assets/hoops/thumb.js."""
+    import thumb
+    thumb.save(thumb.draw([thumb.job(script_path)])[0], out)
+    print("thumbnail", out)
+
+
 def main(script_path, build_dir, channel_path):
     script = json.loads(Path(script_path).read_text())
     look = json.loads(Path(channel_path).read_text()).get("toon", {})

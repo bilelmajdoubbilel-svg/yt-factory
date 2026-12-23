@@ -1,0 +1,56 @@
+name: thumbs
+
+# Puts missing or changed thumbnails on the uploaded videos of the sports channels (pipeline/set_thumbs.py).
+# publish.yml does the same after every upload; run this one by hand after changing a "thumbnail" of an uploaded video.
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: soccer | baseball | football | basketball | hockey | all
+        default: all
+
+concurrency:
+  group: thumbs
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -q requests google-auth pillow playwright numpy soundfile
+          timeout 150 python -m playwright install --with-deps chromium || python -m playwright install chromium
+      - name: Thumbnails
+        env:
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
+          SPORT_TOKEN_2: ${{ secrets.SPORT_TOKEN_2 }}
+          SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
+          SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
+          SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+        run: python pipeline/set_thumbs.py --channel "${{ inputs.channel }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: thumbs-${{ github.run_id }}
+          path: out/
+          retention-days: 7
+      - name: Save what was sent
+        if: always()
+        run: |
+          git config user.name "yt-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -m "Thumbnails log"
+          git pull --rebase --autostash || true
+          git push

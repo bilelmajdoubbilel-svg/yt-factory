@@ -122,6 +122,7 @@ def check(path):
     seconds = last["start"] + last["duration"]
     errors = sheet(build, times, seconds, out)
     note = " TOO LONG, cut it under 50 s" if seconds > 50 else ""
+    note += "" if doc.get("thumbnail") else " NO THUMBNAIL yet"
     return f"{'ERRORS' if errors else 'ok'} {doc['id']}: {seconds:.1f} s, {len(times)} stills, {out}{note}" + "".join("\n   " + e for e in errors)
 
 
