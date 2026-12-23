@@ -73,7 +73,8 @@ long video, and send that first one to the owner before it goes out.
 - `{shown|spoken}`: the caption shows the left side, the voice reads the right side. Always do this for numbers.
 - **Times** are seconds after the shot starts, or a cue: `"word"`, `"word+.2"`, `"word#2"` (second time it is said), `"end"`, `"start"`. A cue is
   a word as SHOWN in that scene, lower case, no punctuation. Every shot after the first needs `at`, in spoken order.
-- **Any number can move**: `"x": [[0, -400], ["runs", 200]]`. Poses, faces and words step the same way.
+- **Any number can move**: `"x": [[0, -400], ["runs", 200]]`. Poses, faces and words step the same way. A `num` slides from key to key; add `"hold": 1`
+  when the voice counts out loud ("Two. Three. Four."), so it jumps on each word.
 - **Shot**: `bg`, `cam` [x, y, zoom] (default [0, -640, .9]; close talk [0, -720, 1.05]), `hit` (camera punch on a cue), `snd` [[name, time, volume]], `items`.
 - **Common to every item**: x, y (0 is the ground, up is negative, a man at s 1 is 880 tall), s, r, flip, at, to, pop, drop, slide "l"/"r",
   shake [cue, size, seconds], sway, bob, trail, spin, sil. `fly`: [t0, t1, [x, y], [x, y], height] or a list of them.
