@@ -68,12 +68,12 @@ def plain(text):
     words = re.sub(r"[^a-z0-9' ]", "", re.sub(r"(?<=\d)[.,:](?=\d)", "", re.sub(r"[-–—]", " ", text.lower()))).replace("'", "").split()
     out, run = [], []
     for w in words + [""]:
-        if w in UNITS or w in TENS or w in SCALES or w.isdigit() or (run and w in ("and", "point", "oh")):
+        if w in UNITS or w in TENS or w in SCALES or w.isdigit() or (run and w in ("and", "point", "oh", "to")):
             run.append(w)
             continue
         if run:
             tail = []
-            while run and run[-1] in ("and", "point", "oh"):
+            while run and run[-1] in ("and", "point", "oh", "to"):
                 tail.insert(0, run.pop())
             number, spoken = "", []
             for r in run:
@@ -83,7 +83,7 @@ def plain(text):
                 elif r == "oh":
                     number += digits(spoken) + "0"
                     spoken = []
-                elif r == "point":
+                elif r in ("point", "to"):   # "three to two" is written "3-2"
                     number += digits(spoken)
                     spoken = []
                 elif r != "and":
