@@ -17,6 +17,7 @@ import argparse
 import difflib
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -27,7 +28,7 @@ import soundfile as sf
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).parent))
-from voice import _key, tokenize  # noqa: E402
+from voice import tokenize  # noqa: E402
 
 MODEL = "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
 EARS = "small.en"
@@ -36,11 +37,76 @@ GAP = 0.3          # silence between scenes; pipeline/voice.py trims every pause
 TRIES = 3
 
 
+UNITS = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen "
+                                    "fifteen sixteen seventeen eighteen nineteen".split())}
+TENS = {w: 10 * i for i, w in enumerate("twenty thirty forty fifty sixty seventy eighty ninety".split(), 2)}
+SCALES = {"hundred": 100, "thousand": 1000, "million": 1000000, "billion": 1000000000}
+
+
+def digits(words):
+    """Number words as a list of digits, the way the ear writes them: nineteen sixteen > 1916, two twenty-five > 225,
+    two hundred twenty-two > 222, three point nine > 39."""
+    out, total, part, last = "", 0, None, 0
+    for w in words + [""]:
+        n = UNITS.get(w, TENS.get(w))
+        if w in SCALES:
+            part = (part or 1) * SCALES[w]
+            if SCALES[w] > 100:
+                total, part = total + part, 0
+            last = SCALES[w]
+        elif n is not None and part is not None and (last >= 100 or (last in range(20, 100) and last % 10 == 0 and n < 10)):
+            part, last = part + n, n
+        else:
+            if part is not None or total:
+                out += str(total + (part or 0))
+            total, part, last = 0, n, n or 0
+    return out
+
+
+def plain(text):
+    """Words to compare, with every way of writing a number made the same ("three thousand dollars" and "$3,000")."""
+    words = re.sub(r"[^a-z0-9' ]", "", re.sub(r"(?<=\d)[.,:](?=\d)", "", re.sub(r"[-–—]", " ", text.lower()))).replace("'", "").split()
+    out, run = [], []
+    for w in words + [""]:
+        if w in UNITS or w in TENS or w in SCALES or w.isdigit() or (run and w in ("and", "point", "oh")):
+            run.append(w)
+            continue
+        if run:
+            tail = []
+            while run and run[-1] in ("and", "point", "oh"):
+                tail.insert(0, run.pop())
+            number, spoken = "", []
+            for r in run:
+                if r.isdigit():
+                    number += digits(spoken) + r
+                    spoken = []
+                elif r == "oh":
+                    number += digits(spoken) + "0"
+                    spoken = []
+                elif r == "point":
+                    number += digits(spoken)
+                    spoken = []
+                elif r != "and":
+                    spoken.append(r)
+            out += [number + digits(spoken)] + tail
+            run = []
+        if w and w not in ("dollar", "dollars", "percent", "degrees"):
+            out.append(w)
+    return out
+
+
 def score(tokens, heard):
-    """0..1: how much of the scene was heard back in the right order."""
-    said = [_key(d) for d, _ in tokens]
-    got = [_key(w) for _, w in heard]
-    return difflib.SequenceMatcher(None, said, got, autojunk=False).ratio()
+    """0..1: how much of the scene was heard back in the right order. A name the ear spells its own way ("Brunetto")
+    counts as heard when it is close enough."""
+    said, got = plain(" ".join(s for _, s in tokens)), plain(" ".join(w for _, w in heard))
+    hit = 0
+    for op, a0, a1, b0, b1 in difflib.SequenceMatcher(None, said, got, autojunk=False).get_opcodes():
+        a, b = "".join(said[a0:a1]), "".join(got[b0:b1])
+        if op == "equal":
+            hit += 2 * (a1 - a0)
+        elif op == "replace" and not re.search(r"\d", a + b) and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7:
+            hit += (a1 - a0) + (b1 - b0)
+    return hit / max(1, len(said) + len(got))
 
 
 def pending(only=None):
@@ -116,14 +182,16 @@ class Studio:
             text = " ".join(s for _, s in toks)
             best = None
             for k in range(TRIES):
-                self.torch.manual_seed(seed + 100 * k)
+                # the first try always sounds the same; the others change from one run to the next, so a stubborn line can pass later
+                self.torch.manual_seed(seed + (100 * k + int(os.environ.get("GITHUB_RUN_NUMBER", 0)) if k else 0))
                 t1 = time.time()
                 wav, sr = self.tts.generate_voice_clone(text=text, language="English", voice_clone_prompt=self.prompt(voice),
                                                         max_new_tokens=len(toks) * 9 + 60)
                 x = np.asarray(wav[0], dtype=np.float32)
                 heard = self.listen(x, sr)
                 ok = score(toks, heard)
-                print(f"  scene {i + 1} try {k + 1}: {len(x) / sr:.1f} s of sound in {time.time() - t1:.0f} s, words {ok:.2f}", flush=True)
+                print(f"  scene {i + 1} try {k + 1}: {len(x) / sr:.1f} s of sound in {time.time() - t1:.0f} s, words {ok:.2f}"
+                      + ("" if ok >= 0.95 else f" | heard: {' '.join(w for _, w in heard)}"), flush=True)
                 if best is None or ok > best[0]:
                     best = (ok, x, heard)
                 if ok >= 0.95:

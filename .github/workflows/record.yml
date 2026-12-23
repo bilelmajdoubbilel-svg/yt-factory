@@ -6,7 +6,7 @@ name: record
 on:
   push:
     branches: [main]
-    paths: ["content/**/*.json", "channels/*.json", "assets/voices/**"]
+    paths: ["content/**/*.json", "channels/*.json", "assets/voices/**", "pipeline/record.py"]
   schedule:
     - cron: "7 3 * * *"   # daily, for scripts the inbox brought in
   workflow_dispatch:
