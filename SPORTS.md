@@ -19,7 +19,7 @@ four weeks of posts and move a channel only on its own numbers.
 
 ## What the owner asked for
 
-- One Short a day on each channel from 28 December 2026, and one long video every 2 days in total from 4 January 2027,
+- One Short a day on each channel from 23 December 2026, and one long video every 2 days in total from 4 January 2027,
   rotating: basketball, football, soccer, baseball, hockey. That was the approval; do not ask again.
 - Crazy hooks, funny animation, Voice 1 (`narrator`). They liked this look and voice: keep both.
 - Free only. Nothing that costs money, runs on credits or expires. Never copy a real person's voice.
@@ -31,7 +31,8 @@ four weeks of posts and move a channel only on its own numbers.
    `publish` and `record` runs (`gh api repos/bilelmajdoubbilel-svg/yt-factory/actions/runs`) and fix the cause first.
 2. **Learn.** `python3 pipeline/learn.py`. Write one dated line per channel in `content/<id>/LESSONS.md`: what beat that
    channel's own median and why. Under 5 posts, say it is too early and change nothing.
-3. **Choose stories.** Seven per channel. The test: can you say the craziest true thing in under 10 words, and would a
+3. **Choose stories.** Fill every empty day of each channel up to the Tuesday 12 days after the run (Thursday runs cover Wednesday
+   to Tuesday), and first any gap before that. The test: can you say the craziest true thing in under 10 words, and would a
    person who does not follow the sport still want to know why? Tie one or two to that week's real events (playoffs, drafts,
    anniversaries). Never repeat a story: look in `content/<id>/` first.
 4. **Check facts.** Open at least one solid page per story (Wikipedia page, league site, newspaper, SABR, Hall of Fame) and
@@ -47,8 +48,8 @@ four weeks of posts and move a channel only on its own numbers.
    10 minutes, free, no reminders, colour above. Update the planned events instead of adding second ones.
 9. **Tell the owner** in one short message: next week's titles by channel, what worked, anything only they can do.
 
-Uploads happen 2 days ahead (`publish.yml`, daily 12:17 UTC, private until the slot), so Monday's videos must be on main,
-recorded, before Saturday 12:17 UTC. Aim to stay 14 days ahead. A channel posts only while `channels/<id>.json` says `"ready": true`.
+Uploads happen 2 days ahead (`publish.yml`, daily 12:17 UTC, private until the slot), so a video must be on main,
+recorded, before 12:17 UTC two days before its date. Aim to stay 14 days ahead. A channel posts only while `channels/<id>.json` says `"ready": true`.
 
 ## Long videos (16:9, 6 to 8 minutes)
 
