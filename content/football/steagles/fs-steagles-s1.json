@@ -5,66 +5,760 @@
  "id": "fs-steagles-s1",
  "title": "The NFL Team Made of Two Teams #shorts",
  "summary": "In 1943 the war took so many players that the Eagles and the Steelers played as one team, the Steagles. They worked in defense plants all day, had two head coaches who hated each other, and still finished with a winning record.",
- "tags": ["steagles", "philadelphia eagles", "pittsburgh steelers", "1943", "nfl history", "world war 2", "weird nfl facts", "football stories"],
+ "tags": [
+  "steagles",
+  "philadelphia eagles",
+  "pittsburgh steelers",
+  "1943",
+  "nfl history",
+  "world war 2",
+  "weird nfl facts",
+  "football stories"
+ ],
  "sources": [
   "The 1943 merger, 5-4-1, Greasy Neale and Walt Kiesling, defense-plant jobs, players rejected by the army, ten fumbles in a 28-14 win (Wikipedia, Steagles): https://en.wikipedia.org/wiki/Steagles"
  ],
  "cast": {
-  "stea": {"base": "old-green", "num": "10"},
-  "stee": {"base": "old-gold", "c1": "#26232F", "sock": "#26232F", "num": "35", "numc": "#D9A93A", "skin": 1},
-  "c1": {"base": "suit-brown", "tie": "#2F6B45"},
-  "c2": {"base": "suit", "tie": "#D9A93A", "fat": 1, "hat": "fedora", "hatc": "#26232F"}
+  "stea": {
+   "base": "old-green",
+   "num": "10"
+  },
+  "stee": {
+   "base": "old-gold",
+   "c1": "#26232F",
+   "sock": "#26232F",
+   "num": "35",
+   "numc": "#D9A93A",
+   "skin": 1
+  },
+  "c1": {
+   "base": "suit-brown",
+   "tie": "#2F6B45"
+  },
+  "c2": {
+   "base": "suit",
+   "tie": "#D9A93A",
+   "fat": 1,
+   "hat": "fedora",
+   "hatc": "#26232F"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The Eagles and the Steelers were once the same team.", "shots": [
-    {"bg": "gridiron day", "cam": [0, -640, 1.0], "hit": "same", "snd": [["cc0:impact-soft-3", "same", 0.6]], "items": [
-     ["stea", {"x": [[0, -330], ["same", -120]], "s": 1, "pose": [[0, "hips"], ["same", "shrug"]], "face": [[0, "angry"], ["same", "worry"]]}],
-     ["stee", {"x": [[0, 330], ["same", 120]], "s": 1, "flip": 1, "pose": [[0, "hips"], ["same", "shrug"]], "face": [[0, "angry"], ["same", "worry"]]}],
-     ["stamp", {"s": "STEAGLES", "at": "same", "y": 400, "col": "cap"}]]}]},
-  {"type": "toon", "narration": "{1943|Nineteen forty-three}. The players are off at war. Neither team has enough men. So the league mixes them together.", "shots": [
-    {"bg": {"place": "room", "lockers": "#4A5A4A", "wall": "#8A8A6A"}, "items": [
-     ["text", {"s": "1943", "y": -1080, "px": 200, "col": "cap", "to": "neither"}],
-     ["stea", {"x": 0, "s": 0.95, "pose": "shrug", "face": "worry"}],
-     ["bubble", {"s": "HELLO?|ANYBODY?", "x": 60, "y": -1080, "px": 92, "at": "neither", "pop": 1}]]},
-    {"at": "so", "bg": "plain", "hit": "together", "items": [
-     ["bucket", {"x": 0, "y": 0, "s": 1.7}],
-     ["stea", {"x": -40, "y": [["start", -900], ["mixes", -200]], "s": 0.55, "pose": "arms", "face": "shock", "sh": 0, "to": "together"}],
-     ["stee", {"x": 60, "y": [["start", -1100], ["them", -200]], "s": 0.55, "flip": 1, "pose": "arms", "face": "shock", "sh": 0, "to": "together"}],
-     ["text", {"s": "STEAGLES", "y": -900, "px": 150, "col": "cap", "at": "together", "pop": 1}]]}]},
-  {"type": "toon", "narration": "One player is blind in one eye. One is almost deaf. One has ulcers. The army said no. The NFL said, welcome!", "shots": [
-    {"bg": "plain", "hit": ["one", "one#3", "one#4"], "items": [
-     ["stea", {"x": -300, "s": 0.9, "hat": null, "pose": "eyes", "face": "worry"}],
-     ["stee", {"x": 0, "y": 20, "s": 0.9, "hat": null, "pose": "cover", "face": "worry", "at": "one#3", "pop": 1}],
-     ["stea", {"x": 300, "s": 0.9, "num": "72", "skin": 1, "hairc": 2, "hat": null, "flip": 1, "pose": "sad", "face": "hurt", "at": "one#4", "pop": 1}],
-     ["stamp", {"s": "ARMY: NO", "at": "no", "to": "nfl", "y": 420}],
-     ["stamp", {"s": "NFL: WELCOME", "at": "welcome", "y": 420, "col": "good", "px": 110}]]}]},
-  {"type": "toon", "narration": "All day, they build things for the war, in factories. At night, they practice football.", "shots": [
-    {"bg": "factory", "items": [
-     ["gear", {"x": 280, "y": -800, "size": 120}],
-     ["gear", {"x": 130, "y": -900, "size": 80, "spin": -1.5}],
-     ["man", {"who": "worker", "x": -140, "s": 1, "pose": "scrub", "face": "tired"}],
-     ["table", {"x": 60, "y": 10, "w": 460, "h": 330}]]},
-    {"at": "at", "bg": "gridiron night", "items": [
-     ["stea", {"x": -190, "s": 1, "pose": "yell", "face": "sleep"}],
-     ["stee", {"x": 200, "s": 1, "flip": 1, "pose": "run", "face": "tired", "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["text", {"s": "YAWN...", "x": -160, "y": -1070, "px": 110, "col": "cap", "pop": 1}]]}]},
-  {"type": "toon", "narration": "They even have two head coaches. And the two coaches, hate, each other.", "shots": [
-    {"bg": {"place": "room", "wall": "#5A6B4A", "panels": 1}, "hit": "hate", "items": [
-     ["c1", {"x": -200, "s": 1, "pose": [[0, "hips"], ["hate", "point"]], "face": [[0, "flat"], ["hate", "yell"]]}],
-     ["c2", {"x": 210, "s": 1, "flip": 1, "pose": [[0, "hips"], ["hate", "point"]], "face": [[0, "flat"], ["hate", "yell"]]}],
-     ["bubble", {"s": "RUN!", "x": -220, "y": -1070, "px": 110, "at": "hate", "pop": 1}],
-     ["bubble", {"s": "PASS!", "x": 230, "y": -1070, "px": 110, "at": "each", "pop": 1, "tail": 1}]]}]},
-  {"type": "toon", "narration": "In one game, they drop the ball ten times. And still win, {28|twenty-eight} to {14|fourteen}!", "shots": [
-    {"bg": "gridiron day", "hit": "win", "snd": [["cc0:impact-soft-2", "drop", 0.4], ["crowd", "win", 0.5]], "items": [
-     ["stea", {"x": -140, "s": 1, "pose": [[0, "grab"], ["win", "cheer"]], "face": [[0, "worry"], ["win", "happy"]]}],
-     ["ball", {"kind": "football", "size": 44, "spin": 6, "x": 160, "y": -300, "bob": 220, "to": "win"}],
-     ["num", {"v": [["drop", 0], ["times", 10]], "fmt": "# FUMBLES", "y": -1110, "px": 150, "col": "bad", "to": "win"}],
-     ["stee", {"x": 220, "s": 1, "flip": 1, "at": "win", "pop": 1, "pose": "cheer", "face": "happy", "seed": 2}],
-     ["text", {"s": "28 - 14", "y": -1100, "px": 210, "col": "good", "at": "28", "pop": 1}]]}]},
-  {"type": "toon", "narration": "They finish with more wins than losses. Then they split up, forever. But don't forget...", "shots": [
-    {"bg": "gridiron day", "cam": [0, -640, 0.98], "items": [
-     ["text", {"s": "5 WINS, 4 LOSSES", "y": -1110, "px": 104, "col": "cap", "at": "more", "to": "but", "pop": 1}],
-     ["stea", {"x": [[0, -120], ["split", -120], ["forever", -330]], "s": 1, "pose": [[0, "arms"], ["split", "wave"], ["forget", "hips"]], "face": [[0, "happy"], ["split", "sad"], ["forget", "angry"]]}],
-     ["stee", {"x": [[0, 120], ["split", 120], ["forever", 330]], "s": 1, "flip": 1, "pose": [[0, "arms"], ["split", "wave"], ["forget", "hips"]], "face": [[0, "happy"], ["split", "sad"], ["forget", "angry"]]}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "The Eagles and the Steelers were once the same team.",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "hit": "same",
+     "snd": [
+      [
+       "cc0:impact-soft-3",
+       "same",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "stea",
+       {
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "same",
+          -120
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "same",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "same",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "stee",
+       {
+        "x": [
+         [
+          0,
+          330
+         ],
+         [
+          "same",
+          120
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "same",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "same",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "STEAGLES",
+        "at": "same",
+        "y": 400,
+        "col": "cap"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1943|Nineteen forty-three}. The players are off at war. Neither team has enough men. So the league mixes them together.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "lockers": "#4A5A4A",
+      "wall": "#8A8A6A"
+     },
+     "items": [
+      [
+       "text",
+       {
+        "s": "1943",
+        "y": -1080,
+        "px": 200,
+        "col": "cap",
+        "to": "neither"
+       }
+      ],
+      [
+       "stea",
+       {
+        "x": 0,
+        "s": 0.95,
+        "pose": "shrug",
+        "face": "worry"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "HELLO?|ANYBODY?",
+        "x": 60,
+        "y": -1080,
+        "px": 92,
+        "at": "neither",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": "plain",
+     "hit": "together",
+     "items": [
+      [
+       "bucket",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.7
+       }
+      ],
+      [
+       "stea",
+       {
+        "x": -40,
+        "y": [
+         [
+          "start",
+          -900
+         ],
+         [
+          "mixes",
+          -200
+         ]
+        ],
+        "s": 0.55,
+        "pose": "arms",
+        "face": "shock",
+        "sh": 0,
+        "to": "together"
+       }
+      ],
+      [
+       "stee",
+       {
+        "x": 60,
+        "y": [
+         [
+          "start",
+          -1100
+         ],
+         [
+          "them",
+          -200
+         ]
+        ],
+        "s": 0.55,
+        "flip": 1,
+        "pose": "arms",
+        "face": "shock",
+        "sh": 0,
+        "to": "together"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STEAGLES",
+        "y": -900,
+        "px": 150,
+        "col": "cap",
+        "at": "together",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One player is blind in one eye. One is almost deaf. One has ulcers. The army said no. The NFL said, welcome!",
+   "shots": [
+    {
+     "bg": "plain",
+     "hit": [
+      "one",
+      "one#3",
+      "one#4"
+     ],
+     "items": [
+      [
+       "stea",
+       {
+        "x": -300,
+        "s": 0.9,
+        "hat": null,
+        "pose": "eyes",
+        "face": "worry"
+       }
+      ],
+      [
+       "stee",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 0.9,
+        "hat": null,
+        "pose": "cover",
+        "face": "worry",
+        "at": "one#3",
+        "pop": 1
+       }
+      ],
+      [
+       "stea",
+       {
+        "x": 300,
+        "s": 0.9,
+        "num": "72",
+        "skin": 1,
+        "hairc": 2,
+        "hat": null,
+        "flip": 1,
+        "pose": "sad",
+        "face": "hurt",
+        "at": "one#4",
+        "pop": 1
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "ARMY: NO",
+        "at": "no",
+        "to": "nfl",
+        "y": 420
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "NFL: WELCOME",
+        "at": "welcome",
+        "y": 420,
+        "col": "good",
+        "px": 110
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "All day, they build things for the war, in factories. At night, they practice football.",
+   "shots": [
+    {
+     "bg": "factory",
+     "items": [
+      [
+       "gear",
+       {
+        "x": 280,
+        "y": -800,
+        "size": 120
+       }
+      ],
+      [
+       "gear",
+       {
+        "x": 130,
+        "y": -900,
+        "size": 80,
+        "spin": -1.5
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "worker",
+        "x": -140,
+        "s": 1,
+        "pose": "scrub",
+        "face": "tired"
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 60,
+        "y": 10,
+        "w": 460,
+        "h": 330
+       }
+      ]
+     ]
+    },
+    {
+     "at": "at",
+     "bg": "gridiron night",
+     "items": [
+      [
+       "stea",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": "yell",
+        "face": "sleep"
+       }
+      ],
+      [
+       "stee",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "pose": "run",
+        "face": "tired",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YAWN...",
+        "x": -160,
+        "y": -1070,
+        "px": 110,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They even have two head coaches. And the two coaches, hate, each other.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6B4A",
+      "panels": 1
+     },
+     "hit": "hate",
+     "items": [
+      [
+       "c1",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "hate",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "hate",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "hate",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "hate",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "RUN!",
+        "x": -220,
+        "y": -1070,
+        "px": 110,
+        "at": "hate",
+        "pop": 1
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "PASS!",
+        "x": 230,
+        "y": -1070,
+        "px": 110,
+        "at": "each",
+        "pop": 1,
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In one game, they drop the ball ten times. And still win, {28|twenty-eight} to {14|fourteen}!",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "hit": "win",
+     "snd": [
+      [
+       "cc0:impact-soft-2",
+       "drop",
+       0.4
+      ],
+      [
+       "crowd",
+       "win",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "stea",
+       {
+        "x": -140,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "win",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "win",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 44,
+        "spin": 6,
+        "x": 160,
+        "y": -300,
+        "bob": 220,
+        "to": "win"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "drop",
+          0
+         ],
+         [
+          "times",
+          10
+         ]
+        ],
+        "fmt": "# FUMBLES",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "to": "win"
+       }
+      ],
+      [
+       "stee",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "at": "win",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "happy",
+        "seed": 2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "28 - 14",
+        "y": -1100,
+        "px": 210,
+        "col": "good",
+        "at": "28",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They finish with more wins than losses. Then they split up, forever. But don't forget...",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "cam": [
+      0,
+      -640,
+      0.98
+     ],
+     "items": [
+      [
+       "text",
+       {
+        "s": "5 WINS, 4 LOSSES",
+        "y": -1110,
+        "px": 104,
+        "col": "cap",
+        "at": "more",
+        "to": "but",
+        "pop": 1
+       }
+      ],
+      [
+       "stea",
+       {
+        "x": [
+         [
+          0,
+          -120
+         ],
+         [
+          "split",
+          -120
+         ],
+         [
+          "forever",
+          -330
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "split",
+          "wave"
+         ],
+         [
+          "forget",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "split",
+          "sad"
+         ],
+         [
+          "forget",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "stee",
+       {
+        "x": [
+         [
+          0,
+          120
+         ],
+         [
+          "split",
+          120
+         ],
+         [
+          "forever",
+          330
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "split",
+          "wave"
+         ],
+         [
+          "forget",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "split",
+          "sad"
+         ],
+         [
+          "forget",
+          "angry"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-steagles-s1.narrator.mp3",
+  "words": "fs-steagles-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

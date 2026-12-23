@@ -5,59 +5,615 @@
  "id": "fs-heidi-s1",
  "title": "TV Cut Off the Ending and Fans Broke the Phones #shorts",
  "summary": "The Heidi Game, 17 November 1968: NBC left the Jets at Raiders game with about a minute to play to show a children's film. Oakland scored twice and won 43-32, and angry callers blew the network's switchboard.",
- "tags": ["heidi game", "raiders", "jets", "nbc", "1968", "nfl history", "weird nfl facts", "football stories"],
+ "tags": [
+  "heidi game",
+  "raiders",
+  "jets",
+  "nbc",
+  "1968",
+  "nfl history",
+  "weird nfl facts",
+  "football stories"
+ ],
  "sources": [
   "17 November 1968, the switch to Heidi with 1:01 left, two Oakland touchdowns, 43-32, the blown switchboard fuses, the 'Heidi phone' and the rule to show games to the end (Wikipedia, Heidi Game): https://en.wikipedia.org/wiki/Heidi_Game"
  ],
  "cast": {
-  "raid": {"base": "fb-black", "num": "12"},
-  "jet": {"base": "fb-green", "num": "33", "hatc": "#F4F6FB", "hats": "#1E7A4A"},
-  "fan": {"base": "man", "c1": "#1E7A4A"},
-  "heidi": {"base": "woman", "c1": "#D2342C", "leg": "#F4F6FB", "legs": "none", "sleeve": "short", "apron": 1, "hairc": 4, "hs": 1.1},
-  "boss": {"base": "suit"}
+  "raid": {
+   "base": "fb-black",
+   "num": "12"
+  },
+  "jet": {
+   "base": "fb-green",
+   "num": "33",
+   "hatc": "#F4F6FB",
+   "hats": "#1E7A4A"
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#1E7A4A"
+  },
+  "heidi": {
+   "base": "woman",
+   "c1": "#D2342C",
+   "leg": "#F4F6FB",
+   "legs": "none",
+   "sleeve": "short",
+   "apron": 1,
+   "hairc": 4,
+   "hs": 1.1
+  },
+  "boss": {
+   "base": "suit"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "TV cut off this football game, one minute before the ending.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A3A", "panels": 1}, "hit": "cut", "snd": [["cc0:glitch-soft-1", "cut", 0.6]], "items": [
-     ["tv", {"y": -780, "view": {"bg": "gridiron night", "cam": [0, -560, 1.0], "items": [["raid", {"x": 0, "s": 0.9, "pose": "run", "hold": ["ball", {"kind": "football", "size": 40}, "F"]}], ["static", {"at": "cut"}]]}}],
-     ["fan", {"x": 0, "y": 70, "s": 0.75, "pose": [[0, "cheer"], ["cut", "cover"]], "face": [[0, "happy"], ["cut", "yell"]]}],
-     ["stamp", {"s": "1:01 LEFT", "at": "one", "y": 420, "px": 110}]]}]},
-  {"type": "toon", "narration": "November {1968|nineteen sixty-eight}. The New York Jets are beating Oakland, by three.", "shots": [
-    {"bg": "gridiron night", "items": [
-     ["board", {"y": -920, "w": 900, "h": 420, "label": "NEW YORK|OAKLAND", "v": "32 - 29"}],
-     ["jet", {"x": -210, "s": 0.92, "pose": "arms", "face": "happy"}],
-     ["raid", {"x": 210, "s": 0.92, "flip": 1, "pose": "hips", "face": "angry"}]]}]},
-  {"type": "toon", "narration": "But it's seven o'clock. And the network promised a children's movie. Heidi.", "shots": [
-    {"bg": {"place": "room", "wall": "#2F4A6B", "window": -230}, "items": [
-     ["clock", {"x": 210, "y": -900, "size": 180, "min": 0, "hour": 7}],
-     ["boss", {"x": -120, "s": 1, "pose": [[0, "think"], ["network", "shrug"]], "face": "worry"}]]},
-    {"at": "heidi", "bg": "river", "snd": [["cc0:success-chime", 0.05, 0.4]], "items": [
-     ["heidi", {"x": 0, "s": 1, "pose": "cheer", "face": "happy"}],
-     ["tree", {"x": -380, "y": -80, "s": 0.8}],
-     ["text", {"s": "LA LA LA!", "y": -1080, "px": 130, "col": "cap"}]]}]},
-  {"type": "toon", "narration": "So goodbye, football. And while everyone watches a girl on a mountain, Oakland scores.", "shots": [
-    {"bg": {"place": "plain"}, "hit": "oakland", "snd": [["crowd", "oakland", 0.5]], "items": [
-     ["split", {"a": {"bg": "river", "items": [["heidi", {"s": 0.95, "pose": "walk", "face": "happy"}], ["text", {"s": "ON TV", "y": -1060, "px": 100}]]}, "b": {"bg": "gridiron night", "items": [["raid", {"s": 0.95, "pose": [["start", "run"], ["oakland", "cheer"]], "face": "happy"}], ["text", {"s": "REAL LIFE", "y": -1060, "px": 82, "col": "cap"}]]}}]]}]},
-  {"type": "toon", "narration": "Then, they score again! Two touchdowns, in the last minute. Oakland wins.", "shots": [
-    {"bg": "gridiron night", "hit": ["again", "wins"], "snd": [["crowd", 0.1, 0.5]], "items": [
-     ["board", {"y": -920, "w": 900, "h": 420, "label": "NEW YORK|OAKLAND", "v": [[0, "32 - 36"], ["again", "32 - 43"]], "col": "good"}],
-     ["raid", {"x": -210, "s": 0.92, "pose": "cheer", "face": "happy"}],
-     ["jet", {"x": 210, "s": 0.92, "flip": 1, "pose": "cover", "face": "shock"}]]}]},
-  {"type": "toon", "narration": "When fans find out, they all call the network. So many calls, the phone system blows its fuses.", "shots": [
-    {"bg": "street", "items": [
-     ["fan", {"x": -260, "s": 0.95, "pose": "phone", "face": "yell"}],
-     ["man", {"who": "man2", "x": 40, "y": 30, "s": 0.95, "pose": "phone", "face": "angry"}],
-     ["man", {"who": "woman", "x": 320, "s": 0.95, "flip": 1, "pose": "phone", "face": "yell"}],
-     ["bubble", {"s": "WHERE'S|MY GAME?!", "x": 0, "y": -1090, "px": 92, "at": "call", "pop": 1}]]},
-    {"at": "so", "bg": {"place": "room", "wall": "#2F4A6B"}, "hit": "blows", "snd": [["ring", 0, 0.4], ["ring", 0.7, 0.4], ["boom", "blows", 0.7]], "items": [
-     ["table", {"x": 60, "y": 20, "w": 700}],
-     ["phone", {"x": 60, "y": -262, "s": 1.3, "ring": 1, "to": "blows"}],
-     ["boss", {"x": -330, "s": 0.95, "pose": [["start", "stand"], ["blows", "cover"]], "face": "shock"}],
-     ["firework", {"x": 60, "y": -420, "at": "blows", "size": 420}],
-     ["text", {"s": "BOOM", "x": 100, "y": -900, "px": 200, "col": "bad", "at": "blows", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Today, networks show football to the very last second. All because...", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A3A", "panels": 1}, "items": [
-     ["tv", {"y": -780, "view": {"bg": "gridiron night", "cam": [0, -560, 1.0], "items": [["raid", {"x": 0, "s": 0.9, "pose": "run", "hold": ["ball", {"kind": "football", "size": 40}, "F"]}]]}}],
-     ["fan", {"x": 0, "y": 70, "s": 0.75, "pose": [[0, "stand"], ["very", "cheer"]], "face": "happy"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "TV cut off this football game, one minute before the ending.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A3A",
+      "panels": 1
+     },
+     "hit": "cut",
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "cut",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "tv",
+       {
+        "y": -780,
+        "view": {
+         "bg": "gridiron night",
+         "cam": [
+          0,
+          -560,
+          1.0
+         ],
+         "items": [
+          [
+           "raid",
+           {
+            "x": 0,
+            "s": 0.9,
+            "pose": "run",
+            "hold": [
+             "ball",
+             {
+              "kind": "football",
+              "size": 40
+             },
+             "F"
+            ]
+           }
+          ],
+          [
+           "static",
+           {
+            "at": "cut"
+           }
+          ]
+         ]
+        }
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 0,
+        "y": 70,
+        "s": 0.75,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "cut",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "cut",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "1:01 LEFT",
+        "at": "one",
+        "y": 420,
+        "px": 110
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "November {1968|nineteen sixty-eight}. The New York Jets are beating Oakland, by three.",
+   "shots": [
+    {
+     "bg": "gridiron night",
+     "items": [
+      [
+       "board",
+       {
+        "y": -920,
+        "w": 900,
+        "h": 420,
+        "label": "NEW YORK|OAKLAND",
+        "v": "32 - 29"
+       }
+      ],
+      [
+       "jet",
+       {
+        "x": -210,
+        "s": 0.92,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "raid",
+       {
+        "x": 210,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "hips",
+        "face": "angry"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But it's seven o'clock. And the network promised a children's movie. Heidi.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#2F4A6B",
+      "window": -230
+     },
+     "items": [
+      [
+       "clock",
+       {
+        "x": 210,
+        "y": -900,
+        "size": 180,
+        "min": 0,
+        "hour": 7
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "network",
+          "shrug"
+         ]
+        ],
+        "face": "worry"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "heidi",
+     "bg": "river",
+     "snd": [
+      [
+       "cc0:success-chime",
+       0.05,
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "heidi",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "tree",
+       {
+        "x": -380,
+        "y": -80,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LA LA LA!",
+        "y": -1080,
+        "px": 130,
+        "col": "cap"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So goodbye, football. And while everyone watches a girl on a mountain, Oakland scores.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain"
+     },
+     "hit": "oakland",
+     "snd": [
+      [
+       "crowd",
+       "oakland",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "split",
+       {
+        "a": {
+         "bg": "river",
+         "items": [
+          [
+           "heidi",
+           {
+            "s": 0.95,
+            "pose": "walk",
+            "face": "happy"
+           }
+          ],
+          [
+           "text",
+           {
+            "s": "ON TV",
+            "y": -1060,
+            "px": 100
+           }
+          ]
+         ]
+        },
+        "b": {
+         "bg": "gridiron night",
+         "items": [
+          [
+           "raid",
+           {
+            "s": 0.95,
+            "pose": [
+             [
+              "start",
+              "run"
+             ],
+             [
+              "oakland",
+              "cheer"
+             ]
+            ],
+            "face": "happy"
+           }
+          ],
+          [
+           "text",
+           {
+            "s": "REAL LIFE",
+            "y": -1060,
+            "px": 82,
+            "col": "cap"
+           }
+          ]
+         ]
+        }
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, they score again! Two touchdowns, in the last minute. Oakland wins.",
+   "shots": [
+    {
+     "bg": "gridiron night",
+     "hit": [
+      "again",
+      "wins"
+     ],
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "y": -920,
+        "w": 900,
+        "h": 420,
+        "label": "NEW YORK|OAKLAND",
+        "v": [
+         [
+          0,
+          "32 - 36"
+         ],
+         [
+          "again",
+          "32 - 43"
+         ]
+        ],
+        "col": "good"
+       }
+      ],
+      [
+       "raid",
+       {
+        "x": -210,
+        "s": 0.92,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "jet",
+       {
+        "x": 210,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "cover",
+        "face": "shock"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "When fans find out, they all call the network. So many calls, the phone system blows its fuses.",
+   "shots": [
+    {
+     "bg": "street",
+     "items": [
+      [
+       "fan",
+       {
+        "x": -260,
+        "s": 0.95,
+        "pose": "phone",
+        "face": "yell"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "man2",
+        "x": 40,
+        "y": 30,
+        "s": 0.95,
+        "pose": "phone",
+        "face": "angry"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "woman",
+        "x": 320,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "phone",
+        "face": "yell"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WHERE'S|MY GAME?!",
+        "x": 0,
+        "y": -1090,
+        "px": 92,
+        "at": "call",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": {
+      "place": "room",
+      "wall": "#2F4A6B"
+     },
+     "hit": "blows",
+     "snd": [
+      [
+       "ring",
+       0,
+       0.4
+      ],
+      [
+       "ring",
+       0.7,
+       0.4
+      ],
+      [
+       "boom",
+       "blows",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 60,
+        "y": 20,
+        "w": 700
+       }
+      ],
+      [
+       "phone",
+       {
+        "x": 60,
+        "y": -262,
+        "s": 1.3,
+        "ring": 1,
+        "to": "blows"
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": -330,
+        "s": 0.95,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "blows",
+          "cover"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "firework",
+       {
+        "x": 60,
+        "y": -420,
+        "at": "blows",
+        "size": 420
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOM",
+        "x": 100,
+        "y": -900,
+        "px": 200,
+        "col": "bad",
+        "at": "blows",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, networks show football to the very last second. All because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A3A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "tv",
+       {
+        "y": -780,
+        "view": {
+         "bg": "gridiron night",
+         "cam": [
+          0,
+          -560,
+          1.0
+         ],
+         "items": [
+          [
+           "raid",
+           {
+            "x": 0,
+            "s": 0.9,
+            "pose": "run",
+            "hold": [
+             "ball",
+             {
+              "kind": "football",
+              "size": 40
+             },
+             "F"
+            ]
+           }
+          ]
+         ]
+        }
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 0,
+        "y": 70,
+        "s": 0.75,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "very",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-heidi-s1.narrator.mp3",
+  "words": "fs-heidi-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

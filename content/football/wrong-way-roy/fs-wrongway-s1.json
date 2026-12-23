@@ -5,61 +5,745 @@
  "id": "fs-wrongway-s1",
  "title": "He Ran 69 Yards the Wrong Way in the Rose Bowl #shorts",
  "summary": "New Year's Day 1929: Roy Riegels of California picked up a fumble and ran 69 yards toward his own end zone. California lost 8-7, but he went back out, blocked a punt and was captain the next year.",
- "tags": ["wrong way riegels", "roy riegels", "rose bowl", "college football history", "california", "georgia tech", "weird football facts", "football stories"],
+ "tags": [
+  "wrong way riegels",
+  "roy riegels",
+  "rose bowl",
+  "college football history",
+  "california",
+  "georgia tech",
+  "weird football facts",
+  "football stories"
+ ],
  "sources": [
   "1 January 1929, 69 yards, Benny Lom's chase, the blocked punt and safety, 8-7, the coach's words, the punt Riegels blocked and the captaincy (Wikipedia, Roy Riegels): https://en.wikipedia.org/wiki/Roy_Riegels"
  ],
  "cast": {
-  "roy": {"base": "old-blue", "num": "11", "skin": 0},
-  "benny": {"base": "old-blue", "num": "27", "skin": 1},
-  "tech": {"base": "old-gold", "num": "5"},
-  "coach": {"base": "suit-brown", "tie": "#24407A"}
+  "roy": {
+   "base": "old-blue",
+   "num": "11",
+   "skin": 0
+  },
+  "benny": {
+   "base": "old-blue",
+   "num": "27",
+   "skin": 1
+  },
+  "tech": {
+   "base": "old-gold",
+   "num": "5"
+  },
+  "coach": {
+   "base": "suit-brown",
+   "tie": "#24407A"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He ran {69|sixty-nine} yards in the Rose Bowl. The wrong way.", "shots": [
-    {"bg": "gridiron day", "cam": [0, -620, 1.0], "hit": "wrong", "items": [
-     ["roy", {"x": [[0, 160], ["the#2", 40], ["way", -60]], "s": 1.05, "flip": 1, "pose": "run", "face": [[0, "happy"], ["wrong", "smug"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["arrow", {"a": [-160, -1010], "b": [330, -1010], "at": 0, "col": "good", "to": "wrong"}],
-     ["text", {"s": "GOAL THIS WAY", "y": -1130, "px": 92, "to": "wrong"}],
-     ["stamp", {"s": "WRONG WAY", "at": "wrong", "y": 400}]]}]},
-  {"type": "toon", "narration": "New Year's Day, {1929|nineteen twenty-nine}. California against Georgia Tech. Roy Riegels picks up a loose ball.", "shots": [
-    {"bg": "gridiron day", "hit": "roy", "items": [
-     ["text", {"s": "1929", "y": -1080, "px": 200, "col": "cap", "to": "roy"}],
-     ["ball", {"kind": "football", "size": 44, "x": 60, "y": -30, "bob": 14, "to": "picks"}],
-     ["roy", {"x": [[0, -330], ["picks", -60]], "s": 1, "pose": [[0, "run"], ["picks", "crouch"], ["loose", "hold"]], "face": "focus"}],
-     ["ball", {"kind": "football", "size": 42, "x": 50, "y": -440, "at": "loose"}],
-     ["tech", {"x": 330, "s": 1, "flip": 1, "pose": "lie", "face": "hurt"}]]}]},
-  {"type": "toon", "narration": "He spins around. He sees nobody in front of him. So he runs!", "shots": [
-    {"bg": "gridiron day", "cam": [0, -640, 0.95], "items": [
-     ["roy", {"x": 60, "s": 1, "pose": "hold", "face": "focus", "r": [[0, 0], ["around", 360]], "to": "sees"}],
-     ["roy", {"x": [["sees", 60], ["runs", 0], ["end", -900]], "s": 1, "flip": 1, "at": "sees", "pose": [["sees", "hold"], ["runs", "run"]], "face": [["sees", "shock"], ["runs", "happy"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["bubble", {"s": "WIDE OPEN!", "x": -60, "y": -1080, "px": 100, "at": "nobody", "to": "runs", "pop": 1, "tail": 1}],
-     ["benny", {"x": 380, "s": 0.95, "flip": 1, "at": "runs", "pose": "cover", "face": "yell"}]]}]},
-  {"type": "toon", "narration": "The crowd is screaming. His own teammate has to chase him, all the way down the field.", "shots": [
-    {"bg": "gridiron day", "cam": [0, -600, 1.0], "snd": [["crowd", 0.1, 0.5]], "items": [
-     ["roy", {"x": [[0, -160], ["end", -220]], "s": 1, "flip": 1, "pose": "run", "face": "happy", "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["benny", {"x": [[0, 700], ["chase", 300], ["end", 90]], "y": 20, "s": 1, "flip": 1, "pose": "run", "face": "yell"}],
-     ["bubble", {"s": "STOP!", "x": 260, "y": -1060, "px": 150, "at": "chase", "pop": 1, "tail": 1}],
-     ["num", {"v": [["the", 0], ["field", 69]], "fmt": "# YARDS", "x": 0, "y": -1130, "px": 160, "to": "chase"}]]}]},
-  {"type": "toon", "narration": "He grabs him, one step from disaster. But the next play goes wrong too. California loses, by one point.", "shots": [
-    {"bg": "gridiron day", "hit": "grabs", "items": [
-     ["roy", {"x": -190, "s": 1, "flip": 1, "pose": "stand", "face": "shock", "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["benny", {"x": 90, "s": 1, "flip": 1, "pose": "grab", "face": "yell"}]]},
-    {"at": "but", "bg": "gridiron day", "hit": "loses", "items": [
-     ["board", {"y": -920, "w": 900, "h": 420, "label": "CALIFORNIA|GEORGIA TECH", "v": [["start", "0 - 0"], ["wrong", "0 - 2"], ["loses", "7 - 8"]], "col": "bad"}],
-     ["roy", {"x": 0, "s": 0.95, "pose": [["start", "stand"], ["loses", "cover"]], "face": "sad"}]]}]},
-  {"type": "toon", "narration": "At halftime, he wants to quit. His coach says, \"Roy, get up. The game is only half over.\"", "shots": [
-    {"bg": {"place": "room", "lockers": "#24407A", "wall": "#C9B48A"}, "cam": [0, -700, 1.0], "items": [
-     ["roy", {"x": 190, "s": 1, "flip": 1, "pose": [[0, "sit"], ["up", "stand"]], "face": [[0, "sad"], ["up", "worry"]], "hat": null}],
-     ["coach", {"x": -210, "s": 1, "pose": [[0, "stand"], ["roy", "point"]], "face": "flat"}],
-     ["bubble", {"s": "ONLY|HALF OVER", "x": -60, "y": -1130, "px": 96, "at": "only", "pop": 1}]]}]},
-  {"type": "toon", "narration": "So he goes back out, and blocks a kick himself. Next year? They make him captain. Even though...", "shots": [
-    {"bg": "gridiron day", "hit": "blocks", "snd": [["cc0:impact-soft-3", "blocks", 0.6]], "items": [
-     ["tech", {"x": 270, "s": 0.95, "flip": 1, "pose": "kick", "face": "shock"}],
-     ["roy", {"x": [[0, -500], ["blocks", -90]], "s": 1, "pose": [[0, "run"], ["blocks", "arms", 0.1]], "face": "yell"}],
-     ["ball", {"kind": "football", "size": 44, "spin": 9, "fly": [["back", "blocks", [130, -270], [30, -760], 40], ["blocks", "himself", [30, -760], [620, -900], 200]], "trail": 1}]]},
-    {"at": "next", "bg": "gridiron day", "cam": [0, -640, 1.0], "items": [
-     ["roy", {"x": 0, "s": 1.05, "pose": [["start", "hips"], ["even", "shrug"]], "face": [["start", "smug"], ["even", "worry"]], "num": "C"}],
-     ["text", {"s": "CAPTAIN", "y": -1120, "px": 160, "col": "cap", "at": "captain", "pop": 1}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He ran {69|sixty-nine} yards in the Rose Bowl. The wrong way.",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "cam": [
+      0,
+      -620,
+      1.0
+     ],
+     "hit": "wrong",
+     "items": [
+      [
+       "roy",
+       {
+        "x": [
+         [
+          0,
+          160
+         ],
+         [
+          "the#2",
+          40
+         ],
+         [
+          "way",
+          -60
+         ]
+        ],
+        "s": 1.05,
+        "flip": 1,
+        "pose": "run",
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "wrong",
+          "smug"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         -160,
+         -1010
+        ],
+        "b": [
+         330,
+         -1010
+        ],
+        "at": 0,
+        "col": "good",
+        "to": "wrong"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL THIS WAY",
+        "y": -1130,
+        "px": 92,
+        "to": "wrong"
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "WRONG WAY",
+        "at": "wrong",
+        "y": 400
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "New Year's Day, {1929|nineteen twenty-nine}. California against Georgia Tech. Roy Riegels picks up a loose ball.",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "hit": "roy",
+     "items": [
+      [
+       "text",
+       {
+        "s": "1929",
+        "y": -1080,
+        "px": 200,
+        "col": "cap",
+        "to": "roy"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 44,
+        "x": 60,
+        "y": -30,
+        "bob": 14,
+        "to": "picks"
+       }
+      ],
+      [
+       "roy",
+       {
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "picks",
+          -60
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "picks",
+          "crouch"
+         ],
+         [
+          "loose",
+          "hold"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 42,
+        "x": 50,
+        "y": -440,
+        "at": "loose"
+       }
+      ],
+      [
+       "tech",
+       {
+        "x": 330,
+        "s": 1,
+        "flip": 1,
+        "pose": "lie",
+        "face": "hurt"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He spins around. He sees nobody in front of him. So he runs!",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "cam": [
+      0,
+      -640,
+      0.95
+     ],
+     "items": [
+      [
+       "roy",
+       {
+        "x": 60,
+        "s": 1,
+        "pose": "hold",
+        "face": "focus",
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "around",
+          360
+         ]
+        ],
+        "to": "sees"
+       }
+      ],
+      [
+       "roy",
+       {
+        "x": [
+         [
+          "sees",
+          60
+         ],
+         [
+          "runs",
+          0
+         ],
+         [
+          "end",
+          -900
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "at": "sees",
+        "pose": [
+         [
+          "sees",
+          "hold"
+         ],
+         [
+          "runs",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          "sees",
+          "shock"
+         ],
+         [
+          "runs",
+          "happy"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WIDE OPEN!",
+        "x": -60,
+        "y": -1080,
+        "px": 100,
+        "at": "nobody",
+        "to": "runs",
+        "pop": 1,
+        "tail": 1
+       }
+      ],
+      [
+       "benny",
+       {
+        "x": 380,
+        "s": 0.95,
+        "flip": 1,
+        "at": "runs",
+        "pose": "cover",
+        "face": "yell"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The crowd is screaming. His own teammate has to chase him, all the way down the field.",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "cam": [
+      0,
+      -600,
+      1.0
+     ],
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "roy",
+       {
+        "x": [
+         [
+          0,
+          -160
+         ],
+         [
+          "end",
+          -220
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": "run",
+        "face": "happy",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "benny",
+       {
+        "x": [
+         [
+          0,
+          700
+         ],
+         [
+          "chase",
+          300
+         ],
+         [
+          "end",
+          90
+         ]
+        ],
+        "y": 20,
+        "s": 1,
+        "flip": 1,
+        "pose": "run",
+        "face": "yell"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "STOP!",
+        "x": 260,
+        "y": -1060,
+        "px": 150,
+        "at": "chase",
+        "pop": 1,
+        "tail": 1
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "the",
+          0
+         ],
+         [
+          "field",
+          69
+         ]
+        ],
+        "fmt": "# YARDS",
+        "x": 0,
+        "y": -1130,
+        "px": 160,
+        "to": "chase"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He grabs him, one step from disaster. But the next play goes wrong too. California loses, by one point.",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "hit": "grabs",
+     "items": [
+      [
+       "roy",
+       {
+        "x": -190,
+        "s": 1,
+        "flip": 1,
+        "pose": "stand",
+        "face": "shock",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "benny",
+       {
+        "x": 90,
+        "s": 1,
+        "flip": 1,
+        "pose": "grab",
+        "face": "yell"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "but",
+     "bg": "gridiron day",
+     "hit": "loses",
+     "items": [
+      [
+       "board",
+       {
+        "y": -920,
+        "w": 900,
+        "h": 420,
+        "label": "CALIFORNIA|GEORGIA TECH",
+        "v": [
+         [
+          "start",
+          "0 - 0"
+         ],
+         [
+          "wrong",
+          "0 - 2"
+         ],
+         [
+          "loses",
+          "7 - 8"
+         ]
+        ],
+        "col": "bad"
+       }
+      ],
+      [
+       "roy",
+       {
+        "x": 0,
+        "s": 0.95,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "loses",
+          "cover"
+         ]
+        ],
+        "face": "sad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At halftime, he wants to quit. His coach says, \"Roy, get up. The game is only half over.\"",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "lockers": "#24407A",
+      "wall": "#C9B48A"
+     },
+     "cam": [
+      0,
+      -700,
+      1.0
+     ],
+     "items": [
+      [
+       "roy",
+       {
+        "x": 190,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "up",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "up",
+          "worry"
+         ]
+        ],
+        "hat": null
+       }
+      ],
+      [
+       "coach",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "roy",
+          "point"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "ONLY|HALF OVER",
+        "x": -60,
+        "y": -1130,
+        "px": 96,
+        "at": "only",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he goes back out, and blocks a kick himself. Next year? They make him captain. Even though...",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "hit": "blocks",
+     "snd": [
+      [
+       "cc0:impact-soft-3",
+       "blocks",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "tech",
+       {
+        "x": 270,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "kick",
+        "face": "shock"
+       }
+      ],
+      [
+       "roy",
+       {
+        "x": [
+         [
+          0,
+          -500
+         ],
+         [
+          "blocks",
+          -90
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "blocks",
+          "arms",
+          0.1
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 44,
+        "spin": 9,
+        "fly": [
+         [
+          "back",
+          "blocks",
+          [
+           130,
+           -270
+          ],
+          [
+           30,
+           -760
+          ],
+          40
+         ],
+         [
+          "blocks",
+          "himself",
+          [
+           30,
+           -760
+          ],
+          [
+           620,
+           -900
+          ],
+          200
+         ]
+        ],
+        "trail": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "next",
+     "bg": "gridiron day",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "items": [
+      [
+       "roy",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          "start",
+          "hips"
+         ],
+         [
+          "even",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "smug"
+         ],
+         [
+          "even",
+          "worry"
+         ]
+        ],
+        "num": "C"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAPTAIN",
+        "y": -1120,
+        "px": 160,
+        "col": "cap",
+        "at": "captain",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-wrongway-s1.narrator.mp3",
+  "words": "fs-wrongway-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
