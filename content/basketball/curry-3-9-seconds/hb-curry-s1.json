@@ -5,55 +5,567 @@
  "id": "hb-curry-s1",
  "title": "His NBA Career Lasted 3.9 Seconds #shorts",
  "summary": "JamesOn Curry played 3.9 seconds for the Los Angeles Clippers in Boston on 25 January 2010. He never touched the ball and was let go about twelve hours later: the shortest career in NBA history.",
- "tags": ["jameson curry", "shortest nba career", "nba history", "clippers", "celtics", "weird nba facts", "basketball stories"],
+ "tags": [
+  "jameson curry",
+  "shortest nba career",
+  "nba history",
+  "clippers",
+  "celtics",
+  "weird nba facts",
+  "basketball stories"
+ ],
  "sources": [
   "3.9 seconds at the end of the third quarter on 25 January 2010, the 10-day contract, being waived the next day, and the shortest career by time (Wikipedia, JamesOn Curry): https://en.wikipedia.org/wiki/JamesOn_Curry",
   "His own words, 'It was the quickest four seconds ever' (ABC7 / AP): https://abc7.com/post/gone-in-39-seconds-where-basketball-took-jameson-curry/5498131/"
  ],
  "cast": {
-  "curry": {"base": "bk-red", "num": "44", "skin": 3},
-  "green": {"base": "bk-green", "num": "9", "skin": 4},
-  "boss": {"base": "suit"}
+  "curry": {
+   "base": "bk-red",
+   "num": "44",
+   "skin": 3
+  },
+  "green": {
+   "base": "bk-green",
+   "num": "9",
+   "skin": 4
+  },
+  "boss": {
+   "base": "suit"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This man's entire NBA career lasted {3.9|three point nine} seconds.", "shots": [
-    {"bg": "arena", "cam": [0, -700, 1.0], "hit": "3.9", "snd": [["cc0:clock-tick", "lasted", 0.4]], "items": [
-     ["curry", {"x": 0, "s": 1.05, "pose": [[0, "wave"], ["lasted", "shrug"]], "face": [[0, "happy"], ["3.9", "shock"]]}],
-     ["num", {"v": [[0, 0], ["lasted", 0], ["seconds", 3.9]], "dec": 1, "fmt": "# SEC", "y": -1180, "px": 200, "col": "cap"}]]}]},
-  {"type": "toon", "narration": "And he never touched the ball. Not once.", "shots": [
-    {"bg": "arena", "hit": "once", "items": [
-     ["curry", {"x": -190, "s": 1, "pose": "grab", "face": "worry"}],
-     ["ball", {"kind": "hoops", "size": 70, "x": 240, "y": -620, "bob": 20}],
-     ["cross", {"x": 240, "y": -620, "size": 130, "at": "once"}]]}]},
-  {"type": "toon", "narration": "January {2010|twenty ten}. JamesOn Curry signs with the Clippers. A tiny contract. Ten days.", "shots": [
-    {"bg": "room window", "items": [
-     ["paper", {"x": 190, "y": -760, "w": 560, "h": 560, "top": "CLIPPERS", "head": "CONTRACT", "drop": 1}],
-     ["curry", {"x": -230, "s": 1, "pose": [[0, "stand"], ["signs", "point"]], "face": "happy"}],
-     ["stamp", {"s": "10 DAYS", "at": "ten", "y": 720, "x": 720, "px": 100}]]}]},
-  {"type": "toon", "narration": "Three days later, in Boston. The coach calls his name. Go in. Play defense.", "shots": [
-    {"bg": "arena", "items": [
-     ["man", {"who": "boss", "x": -230, "s": 1, "pose": [[0, "stand"], ["coach", "yell"], ["go", "point"]], "face": "yell"}],
-     ["bubble", {"s": "CURRY!", "x": -100, "y": -1080, "px": 110, "at": "coach", "to": "go", "pop": 1}],
-     ["bubble", {"s": "GO IN!", "x": -100, "y": -1080, "px": 110, "at": "go", "pop": 1}],
-     ["curry", {"x": 230, "y": 0, "s": 1, "flip": 1, "pose": [[0, "sit"], ["name", "stand"], ["go", "arms"]], "face": [[0, "tired"], ["name", "shock"], ["go", "happy"]]}]]}]},
-  {"type": "toon", "narration": "Tick. Tick. Tick. Buzzer!", "shots": [
-    {"bg": "arena", "cam": [0, -640, 0.95], "hit": "buzzer", "snd": [["cc0:clock-tick", 0.1, 0.6], ["cc0:clock-tick", "tick#2", 0.6], ["cc0:clock-tick", "tick#3", 0.6], ["cc0:error-buzz-soft", "buzzer", 0.7]], "items": [
-     ["board", {"y": -960, "w": 560, "h": 340, "label": "3RD QUARTER", "v": [["start", 3.9], ["buzzer", 0]], "dec": 1}],
-     ["curry", {"x": 210, "s": 0.95, "flip": 1, "pose": [[0, "crouch"], ["buzzer", "stand"]], "face": [[0, "focus"], ["buzzer", "shock"]]}],
-     ["green", {"x": -210, "s": 0.95, "pose": [[0, "run"], ["buzzer", "stand"]], "face": "focus", "hold": ["ball", {"kind": "hoops", "size": 52}, "F"]}]]}]},
-  {"type": "toon", "narration": "He sits back down. And about twelve hours later, the team lets him go. He never plays another second.", "shots": [
-    {"bg": "arena", "items": [
-     ["stage", {"x": 0, "y": 0, "w": 900, "h": 150, "col": "#5A3A8A"}],
-     ["curry", {"x": 0, "y": -30, "s": 0.95, "pose": "sit", "face": "sad"}]]},
-    {"at": "twelve", "bg": "room window", "items": [
-     ["door", {"x": 230, "y": 20, "open": "twelve"}],
-     ["man", {"who": "curry", "x": [["twelve", -140], ["second", 190]], "s": 0.95, "pose": [["start", "stand"], ["lets", "walk"]], "face": "sad"}],
-     ["stamp", {"s": "RELEASED", "at": "lets", "y": 380}]]}]},
-  {"type": "toon", "narration": "It's the shortest career in NBA history. He calls it, \"the quickest four seconds ever.\" So don't blink. Because...", "shots": [
-    {"bg": "arena", "hit": "shortest", "items": [
-     ["curry", {"x": 0, "s": 1, "pose": "shrug", "face": "smug"}],
-     ["text", {"s": "SHORTEST|CAREER EVER", "y": -1110, "px": 120, "col": "cap", "at": "shortest", "pop": 1}]]},
-    {"at": "so", "bg": "arena", "cam": [[0, [0, -680, 0.95]], ["end", [0, -700, 1.0]]], "items": [
-     ["curry", {"x": 0, "s": 1.05, "pose": [["start", "stand"], ["because", "wave"]], "face": "happy"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This man's entire NBA career lasted {3.9|three point nine} seconds.",
+   "shots": [
+    {
+     "bg": "arena",
+     "cam": [
+      0,
+      -700,
+      1.0
+     ],
+     "hit": "3.9",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "lasted",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "curry",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "lasted",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "3.9",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "lasted",
+          0
+         ],
+         [
+          "seconds",
+          3.9
+         ]
+        ],
+        "dec": 1,
+        "fmt": "# SEC",
+        "y": -1180,
+        "px": 200,
+        "col": "cap"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he never touched the ball. Not once.",
+   "shots": [
+    {
+     "bg": "arena",
+     "hit": "once",
+     "items": [
+      [
+       "curry",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": "grab",
+        "face": "worry"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 70,
+        "x": 240,
+        "y": -620,
+        "bob": 20
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 240,
+        "y": -620,
+        "size": 130,
+        "at": "once"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January {2010|twenty ten}. JamesOn Curry signs with the Clippers. A tiny contract. Ten days.",
+   "shots": [
+    {
+     "bg": "room window",
+     "items": [
+      [
+       "paper",
+       {
+        "x": 190,
+        "y": -760,
+        "w": 560,
+        "h": 560,
+        "top": "CLIPPERS",
+        "head": "CONTRACT",
+        "drop": 1
+       }
+      ],
+      [
+       "curry",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "signs",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "10 DAYS",
+        "at": "ten",
+        "y": 720,
+        "x": 720,
+        "px": 100
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Three days later, in Boston. The coach calls his name. Go in. Play defense.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "man",
+       {
+        "who": "boss",
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "coach",
+          "yell"
+         ],
+         [
+          "go",
+          "point"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "CURRY!",
+        "x": -100,
+        "y": -1080,
+        "px": 110,
+        "at": "coach",
+        "to": "go",
+        "pop": 1
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "GO IN!",
+        "x": -100,
+        "y": -1080,
+        "px": 110,
+        "at": "go",
+        "pop": 1
+       }
+      ],
+      [
+       "curry",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "name",
+          "stand"
+         ],
+         [
+          "go",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "name",
+          "shock"
+         ],
+         [
+          "go",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Tick. Tick. Tick. Buzzer!",
+   "shots": [
+    {
+     "bg": "arena",
+     "cam": [
+      0,
+      -640,
+      0.95
+     ],
+     "hit": "buzzer",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.1,
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "tick#2",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "tick#3",
+       0.6
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "buzzer",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "y": -960,
+        "w": 560,
+        "h": 340,
+        "label": "3RD QUARTER",
+        "v": [
+         [
+          "start",
+          3.9
+         ],
+         [
+          "buzzer",
+          0
+         ]
+        ],
+        "dec": 1
+       }
+      ],
+      [
+       "curry",
+       {
+        "x": 210,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "buzzer",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "buzzer",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "green",
+       {
+        "x": -210,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "buzzer",
+          "stand"
+         ]
+        ],
+        "face": "focus",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 52
+         },
+         "F"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He sits back down. And about twelve hours later, the team lets him go. He never plays another second.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 900,
+        "h": 150,
+        "col": "#5A3A8A"
+       }
+      ],
+      [
+       "curry",
+       {
+        "x": 0,
+        "y": -30,
+        "s": 0.95,
+        "pose": "sit",
+        "face": "sad"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "twelve",
+     "bg": "room window",
+     "items": [
+      [
+       "door",
+       {
+        "x": 230,
+        "y": 20,
+        "open": "twelve"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "curry",
+        "x": [
+         [
+          "twelve",
+          -140
+         ],
+         [
+          "second",
+          190
+         ]
+        ],
+        "s": 0.95,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "lets",
+          "walk"
+         ]
+        ],
+        "face": "sad"
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "RELEASED",
+        "at": "lets",
+        "y": 380
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's the shortest career in NBA history. He calls it, \"the quickest four seconds ever.\" So don't blink. Because...",
+   "shots": [
+    {
+     "bg": "arena",
+     "hit": "shortest",
+     "items": [
+      [
+       "curry",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "shrug",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHORTEST|CAREER EVER",
+        "y": -1110,
+        "px": 120,
+        "col": "cap",
+        "at": "shortest",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": "arena",
+     "cam": [
+      [
+       0,
+       [
+        0,
+        -680,
+        0.95
+       ]
+      ],
+      [
+       "end",
+       [
+        0,
+        -700,
+        1.0
+       ]
+      ]
+     ],
+     "items": [
+      [
+       "curry",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "because",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "hb-curry-s1.narrator.mp3",
+  "words": "hb-curry-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
