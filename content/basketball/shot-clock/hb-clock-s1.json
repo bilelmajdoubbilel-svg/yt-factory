@@ -5,71 +5,716 @@
  "id": "hb-clock-s1",
  "title": "A Bowling Alley Owner Saved the NBA With Math #shorts",
  "summary": "Danny Biasone owned a bowling alley and the Syracuse Nationals. In 1954 he divided 2,880 seconds by 120 shots and gave the NBA its 24-second shot clock. His own team won the first title played with it.",
- "tags": ["shot clock", "danny biasone", "nba history", "syracuse nationals", "24 second clock", "weird nba facts", "basketball stories"],
+ "tags": [
+  "shot clock",
+  "danny biasone",
+  "nba history",
+  "syracuse nationals",
+  "24 second clock",
+  "weird nba facts",
+  "basketball stories"
+ ],
  "sources": [
   "Danny Biasone, his bowling alley, the 2,880 / 120 = 24 calculation (Wikipedia): https://en.wikipedia.org/wiki/Danny_Biasone",
   "Scoring from 79.5 to 93.1 points a game and Syracuse's 1955 title (NBA.com, 1954-55 season review): https://www.nba.com/news/history-season-review-1954-55"
  ],
  "cast": {
-  "danny": {"base": "suit-brown", "tie": "#C2322B"},
-  "holder": {"base": "bk-white", "num": "7", "skin": 0},
-  "chaser": {"base": "bk-blue", "num": "4", "skin": 1},
-  "syr": {"base": "bk-red", "num": "4", "skin": 0}
+  "danny": {
+   "base": "suit-brown",
+   "tie": "#C2322B"
+  },
+  "holder": {
+   "base": "bk-white",
+   "num": "7",
+   "skin": 0
+  },
+  "chaser": {
+   "base": "bk-blue",
+   "num": "4",
+   "skin": 1
+  },
+  "syr": {
+   "base": "bk-red",
+   "num": "4",
+   "skin": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A bowling alley owner saved the NBA. With one piece of math.", "shots": [
-    {"bg": {"place": "room", "wall": "#7A4FA8", "panels": 1, "floor": "#C98A4A"}, "cam": [0, -640, 1.0], "snd": [["cc0:impact-soft-3", "saved", 0.6]], "items": [
-     ["pins", {"x": 230, "y": -10, "s": 1.5, "at": "saved"}],
-     ["pins", {"x": 230, "y": -10, "s": 1.5, "to": "saved"}],
-     ["danny", {"x": -170, "s": 1.05, "pose": [[0, "cock"], ["bowling", "throw", 0.14], ["saved", "arms"]], "face": "happy"}],
-     ["ball", {"kind": "hoops", "size": 62, "spin": 9, "x": [["bowling", 20], ["saved", 260]], "y": -64, "at": "bowling", "to": "saved+.3"}],
-     ["text", {"s": "STRIKE!", "y": -1130, "px": 150, "col": "cap", "at": "saved", "pop": 1}]]},
-    {"at": "with", "bg": "plain", "hit": "math", "items": [
-     ["text", {"s": "2,880 ÷ 120", "y": -900, "px": 170, "col": "led", "at": "one", "pop": 1}],
-     ["danny", {"x": 0, "s": 0.95, "pose": "think", "face": "smug"}]]}]},
-  {"type": "toon", "narration": "It's the early fifties. Teams get a lead, and just hold the ball. For minutes.", "shots": [
-    {"bg": "arena", "items": [
-     ["holder", {"x": -80, "s": 1, "pose": "hold", "face": "smug", "hold": ["ball", {"kind": "hoops", "size": 60}, "both"]}],
-     ["chaser", {"x": 260, "s": 1, "flip": 1, "pose": [[0, "arms"], ["hold", "cross"]], "face": "angry"}]]},
-    {"at": "for", "bg": "arena", "items": [
-     ["clock", {"x": 0, "y": -960, "size": 200}],
-     ["crowd", {"n": 4, "gap": 260, "pose": "sad", "face": "sleep", "size": 0.8}],
-     ["text", {"s": "ZZZ", "x": 190, "y": -880, "px": 120, "col": "cap"}]]}]},
-  {"type": "toon", "narration": "Danny Biasone runs the bowling alley, and a team, in Syracuse. He looks at the games he enjoyed. Each team took about {60|sixty} shots.", "shots": [
-    {"bg": {"place": "room", "wall": "#7A4FA8", "panels": 1, "floor": "#C98A4A"}, "items": [
-     ["danny", {"x": -210, "s": 1, "pose": "hips", "face": "happy"}],
-     ["sign", {"s": "DANNY'S|LANES", "x": 200, "y": -640, "post": 0, "px": 96, "to": "team"}],
-     ["syr", {"x": 210, "s": 1, "flip": 1, "at": "team", "pop": 1, "pose": "hold", "face": "happy", "hold": ["ball", {"kind": "hoops", "size": 56}, "both"]}]]},
-    {"at": "he", "bg": "plain", "hit": "60", "items": [
-     ["paper", {"y": -760, "w": 760, "h": 620, "top": "BOX SCORES", "head": "GOOD GAMES", "drop": 1}],
-     ["text", {"s": "60 + 60 = 120", "y": -640, "px": 128, "col": "bad", "at": "60", "pop": 1}],
-     ["danny", {"x": 0, "y": 60, "s": 0.55, "pose": "think", "face": "focus", "look": [0.1, -0.9]}]]}]},
-  {"type": "toon", "narration": "So, {2,880|two thousand, eight hundred, eighty} seconds in a game. Divided by {120|a hundred and twenty} shots. Equals, {24|twenty-four}.", "shots": [
-    {"bg": "plain", "hit": "24", "snd": [["cc0:success-bell", "24", 0.5]], "items": [
-     ["text", {"s": "2,880 SECONDS", "y": -1120, "px": 130, "pop": 1}],
-     ["text", {"s": "÷ 120 SHOTS", "y": -960, "px": 130, "at": "divided", "pop": 1}],
-     ["board", {"y": -640, "w": 620, "h": 420, "label": "SHOT CLOCK", "v": "24", "hang": 0, "at": "24", "pop": 1}],
-     ["danny", {"x": 0, "y": 60, "s": 0.55, "pose": [[0, "think"], ["24", "arms"]], "face": [[0, "focus"], ["24", "happy"]]}]]}]},
-  {"type": "toon", "narration": "{1954|Nineteen fifty-four}. The new rule. Shoot in {24|twenty-four} seconds, or lose the ball.", "shots": [
-    {"bg": "arena", "cam": [40, -640, 0.95], "hit": "lose", "snd": [["cc0:error-buzz-soft", "lose", 0.6]], "items": [
-     ["board", {"x": 0, "y": -960, "w": 520, "h": 340, "label": "SHOT CLOCK", "v": [[0, 24], ["lose", 0]]}],
-     ["holder", {"x": -120, "s": 1, "pose": [[0, "hold"], ["shoot", "up", 0.14]], "face": "yell", "hold": ["ball", {"kind": "hoops", "size": 56}, "F"]}],
-     ["chaser", {"x": 260, "s": 1, "flip": 1, "pose": "arms", "face": "yell"}]]}]},
-  {"type": "toon", "narration": "Scoring jumps almost {14|fourteen} points a game, per team. And the first champion? Syracuse. Danny's own team.", "shots": [
-    {"bg": "plain", "items": [
-     ["text", {"s": "POINTS A GAME", "y": -1120, "px": 96}],
-     ["num", {"v": [["scoring", 79.5], ["game", 93.1]], "dec": 1, "y": -800, "px": 300, "col": "good"}],
-     ["holder", {"x": 0, "s": 0.75, "pose": "cheer", "face": "happy"}]]},
-    {"at": "and", "bg": "arena", "hit": "syracuse", "snd": [["crowd", "syracuse", 0.5]], "items": [
-     ["syr", {"x": -260, "s": 0.95, "pose": "cheer", "face": "happy"}],
-     ["syr", {"x": 270, "s": 0.95, "flip": 1, "num": "12", "skin": 1, "seed": 2, "pose": "cheer", "face": "happy"}],
-     ["danny", {"x": 0, "s": 1, "at": "danny's", "pop": 1, "pose": "arms", "face": "happy"}],
-     ["confetti", {"at": "syracuse"}],
-     ["text", {"s": "1955 CHAMPIONS", "y": -1120, "px": 120, "col": "cap", "at": "syracuse", "pop": 1}]]}]},
-  {"type": "toon", "narration": "So every time that clock hits zero, remember...", "shots": [
-    {"bg": {"place": "room", "wall": "#7A4FA8", "panels": 1, "floor": "#C98A4A"}, "cam": [[0, [0, -640, 0.9]], ["end", [0, -640, 1.0]]], "snd": [["cc0:clock-tick", 0.4, 0.4], ["cc0:clock-tick", "clock", 0.4]], "items": [
-     ["board", {"x": 230, "y": -760, "w": 380, "h": 300, "v": [[0, 3], ["zero", 0]], "hang": 0}],
-     ["pins", {"x": 230, "y": -10, "s": 1.5}],
-     ["danny", {"x": -170, "s": 1.05, "pose": [[0, "stand"], ["remember", "cock"]], "face": "smug"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A bowling alley owner saved the NBA. With one piece of math.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4FA8",
+      "panels": 1,
+      "floor": "#C98A4A"
+     },
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "snd": [
+      [
+       "cc0:impact-soft-3",
+       "saved",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "pins",
+       {
+        "x": 230,
+        "y": -10,
+        "s": 1.5,
+        "at": "saved"
+       }
+      ],
+      [
+       "pins",
+       {
+        "x": 230,
+        "y": -10,
+        "s": 1.5,
+        "to": "saved"
+       }
+      ],
+      [
+       "danny",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "bowling",
+          "throw",
+          0.14
+         ],
+         [
+          "saved",
+          "arms"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 62,
+        "spin": 9,
+        "x": [
+         [
+          "bowling",
+          20
+         ],
+         [
+          "saved",
+          260
+         ]
+        ],
+        "y": -64,
+        "at": "bowling",
+        "to": "saved+.3"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STRIKE!",
+        "y": -1130,
+        "px": 150,
+        "col": "cap",
+        "at": "saved",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "with",
+     "bg": "plain",
+     "hit": "math",
+     "items": [
+      [
+       "text",
+       {
+        "s": "2,880 ÷ 120",
+        "y": -900,
+        "px": 170,
+        "col": "led",
+        "at": "one",
+        "pop": 1
+       }
+      ],
+      [
+       "danny",
+       {
+        "x": 0,
+        "s": 0.95,
+        "pose": "think",
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's the early fifties. Teams get a lead, and just hold the ball. For minutes.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "holder",
+       {
+        "x": -80,
+        "s": 1,
+        "pose": "hold",
+        "face": "smug",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 60
+         },
+         "both"
+        ]
+       }
+      ],
+      [
+       "chaser",
+       {
+        "x": 260,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "hold",
+          "cross"
+         ]
+        ],
+        "face": "angry"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "for",
+     "bg": "arena",
+     "items": [
+      [
+       "clock",
+       {
+        "x": 0,
+        "y": -960,
+        "size": 200
+       }
+      ],
+      [
+       "crowd",
+       {
+        "n": 4,
+        "gap": 260,
+        "pose": "sad",
+        "face": "sleep",
+        "size": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ZZZ",
+        "x": 190,
+        "y": -880,
+        "px": 120,
+        "col": "cap"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Danny Biasone runs the bowling alley, and a team, in Syracuse. He looks at the games he enjoyed. Each team took about {60|sixty} shots.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4FA8",
+      "panels": 1,
+      "floor": "#C98A4A"
+     },
+     "items": [
+      [
+       "danny",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": "hips",
+        "face": "happy"
+       }
+      ],
+      [
+       "sign",
+       {
+        "s": "DANNY'S|LANES",
+        "x": 200,
+        "y": -640,
+        "post": 0,
+        "px": 96,
+        "to": "team"
+       }
+      ],
+      [
+       "syr",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "at": "team",
+        "pop": 1,
+        "pose": "hold",
+        "face": "happy",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 56
+         },
+         "both"
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "at": "he",
+     "bg": "plain",
+     "hit": "60",
+     "items": [
+      [
+       "paper",
+       {
+        "y": -760,
+        "w": 760,
+        "h": 620,
+        "top": "BOX SCORES",
+        "head": "GOOD GAMES",
+        "drop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "60 + 60 = 120",
+        "y": -640,
+        "px": 128,
+        "col": "bad",
+        "at": "60",
+        "pop": 1
+       }
+      ],
+      [
+       "danny",
+       {
+        "x": 0,
+        "y": 60,
+        "s": 0.55,
+        "pose": "think",
+        "face": "focus",
+        "look": [
+         0.1,
+         -0.9
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So, {2,880|two thousand, eight hundred, eighty} seconds in a game. Divided by {120|a hundred and twenty} shots. Equals, {24|twenty-four}.",
+   "shots": [
+    {
+     "bg": "plain",
+     "hit": "24",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "24",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "text",
+       {
+        "s": "2,880 SECONDS",
+        "y": -1120,
+        "px": 130,
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "÷ 120 SHOTS",
+        "y": -960,
+        "px": 130,
+        "at": "divided",
+        "pop": 1
+       }
+      ],
+      [
+       "board",
+       {
+        "y": -640,
+        "w": 620,
+        "h": 420,
+        "label": "SHOT CLOCK",
+        "v": "24",
+        "hang": 0,
+        "at": "24",
+        "pop": 1
+       }
+      ],
+      [
+       "danny",
+       {
+        "x": 0,
+        "y": 60,
+        "s": 0.55,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "24",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "24",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1954|Nineteen fifty-four}. The new rule. Shoot in {24|twenty-four} seconds, or lose the ball.",
+   "shots": [
+    {
+     "bg": "arena",
+     "cam": [
+      40,
+      -640,
+      0.95
+     ],
+     "hit": "lose",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "lose",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "x": 0,
+        "y": -960,
+        "w": 520,
+        "h": 340,
+        "label": "SHOT CLOCK",
+        "v": [
+         [
+          0,
+          24
+         ],
+         [
+          "lose",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "holder",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "shoot",
+          "up",
+          0.14
+         ]
+        ],
+        "face": "yell",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 56
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "chaser",
+       {
+        "x": 260,
+        "s": 1,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Scoring jumps almost {14|fourteen} points a game, per team. And the first champion? Syracuse. Danny's own team.",
+   "shots": [
+    {
+     "bg": "plain",
+     "items": [
+      [
+       "text",
+       {
+        "s": "POINTS A GAME",
+        "y": -1120,
+        "px": 96
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "scoring",
+          79.5
+         ],
+         [
+          "game",
+          93.1
+         ]
+        ],
+        "dec": 1,
+        "y": -800,
+        "px": 300,
+        "col": "good"
+       }
+      ],
+      [
+       "holder",
+       {
+        "x": 0,
+        "s": 0.75,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": "arena",
+     "hit": "syracuse",
+     "snd": [
+      [
+       "crowd",
+       "syracuse",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "syr",
+       {
+        "x": -260,
+        "s": 0.95,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "syr",
+       {
+        "x": 270,
+        "s": 0.95,
+        "flip": 1,
+        "num": "12",
+        "skin": 1,
+        "seed": 2,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "danny",
+       {
+        "x": 0,
+        "s": 1,
+        "at": "danny's",
+        "pop": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "syracuse"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1955 CHAMPIONS",
+        "y": -1120,
+        "px": 120,
+        "col": "cap",
+        "at": "syracuse",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So every time that clock hits zero, remember...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4FA8",
+      "panels": 1,
+      "floor": "#C98A4A"
+     },
+     "cam": [
+      [
+       0,
+       [
+        0,
+        -640,
+        0.9
+       ]
+      ],
+      [
+       "end",
+       [
+        0,
+        -640,
+        1.0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.4,
+       0.4
+      ],
+      [
+       "cc0:clock-tick",
+       "clock",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "x": 230,
+        "y": -760,
+        "w": 380,
+        "h": 300,
+        "v": [
+         [
+          0,
+          3
+         ],
+         [
+          "zero",
+          0
+         ]
+        ],
+        "hang": 0
+       }
+      ],
+      [
+       "pins",
+       {
+        "x": 230,
+        "y": -10,
+        "s": 1.5
+       }
+      ],
+      [
+       "danny",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "remember",
+          "cock"
+         ]
+        ],
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "hb-clock-s1.narrator.mp3",
+  "words": "hb-clock-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
