@@ -3,7 +3,9 @@ name: publish
 on:
   schedule:
     - cron: "17 12 * * *"   # daily 12:17 UTC: pull the Drive inbox, then render + upload what each channel has due
-                            # tomorrow, scheduled for its slot (channels/<id>.json "publish_local", Eastern time)
+                            # in the next 2 days, scheduled for its slot (channels/<id>.json "publish_local", Eastern time)
+    - cron: "43 15 * * *"   # GitHub sometimes starts a timed run hours late or not at all: these two do whatever is still
+    - cron: "9 20 * * *"    # missing, and stop within a minute when nothing is
   workflow_dispatch:
     inputs:
       only:
