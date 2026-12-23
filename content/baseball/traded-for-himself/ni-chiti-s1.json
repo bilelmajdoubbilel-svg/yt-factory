@@ -5,58 +5,582 @@
  "id": "ni-chiti-s1",
  "title": "The Player Who Was Traded for Himself #shorts",
  "summary": "In April 1962 Cleveland sent catcher Harry Chiti to the New York Mets for a player to be named later. In June the Mets named the player: Harry Chiti.",
- "tags": ["harry chiti", "traded for himself", "new york mets", "1962 mets", "mlb history", "weird baseball facts", "baseball stories"],
+ "tags": [
+  "harry chiti",
+  "traded for himself",
+  "new york mets",
+  "1962 mets",
+  "mlb history",
+  "weird baseball facts",
+  "baseball stories"
+ ],
  "sources": [
   "25 April 1962, the player to be named later, 15 games at .195 and the return on 15 June 1962 (Wikipedia, Harry Chiti): https://en.wikipedia.org/wiki/Harry_Chiti"
  ],
  "cast": {
-  "harry": {"base": "bb-blue", "num": "18", "logo": "NY"},
-  "cle": {"base": "suit", "tie": "#C2282D"},
-  "met": {"base": "suit-brown", "tie": "#F08A3A"}
+  "harry": {
+   "base": "bb-blue",
+   "num": "18",
+   "logo": "NY"
+  },
+  "cle": {
+   "base": "suit",
+   "tie": "#C2282D"
+  },
+  "met": {
+   "base": "suit-brown",
+   "tie": "#F08A3A"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This baseball player was traded, for himself.", "shots": [
-    {"bg": "plain", "cam": [0, -660, 1.0], "hit": "himself", "items": [
-     ["harry", {"x": -230, "s": 1, "pose": "stand", "face": [[0, "flat"], ["himself", "shock"]], "look": [0.8, 0]}],
-     ["harry", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "stand"], ["himself", "shrug"]], "face": "shock", "look": [0.8, 0]}],
-     ["arrow", {"a": [-190, -1010], "b": [190, -1010], "bend": 0.25, "at": "traded"}],
-     ["arrow", {"a": [190, -150], "b": [-190, -150], "bend": 0.25, "at": "for", "col": "bad"}]]}]},
-  {"type": "toon", "narration": "April {1962|nineteen sixty-two}. The New York Mets need a catcher. So Cleveland sends them Harry Chiti.", "shots": [
-    {"bg": "room window", "items": [
-     ["met", {"x": -240, "s": 1, "pose": [[0, "think"], ["harry", "arms"]], "face": [[0, "worry"], ["harry", "happy"]]}],
-     ["bubble", {"s": "NEED A|CATCHER!", "x": -120, "y": -1100, "px": 92, "at": "need", "to": "harry", "pop": 1}],
-     ["harry", {"x": 200, "s": 1, "flip": 1, "at": "cleveland", "slide": "r", "pose": "wave", "face": "happy"}]]}]},
-  {"type": "toon", "narration": "And what does Cleveland get? A player to be named later. That's normal. You take the guy now, and pay the bill later.", "shots": [
-    {"bg": {"place": "room", "wall": "#5A4630"}, "items": [
-     ["cle", {"x": -230, "s": 0.95, "pose": "think", "face": "flat"}],
-     ["paper", {"x": 170, "y": -720, "w": 560, "h": 640, "top": "TRADE", "head": "METS GET:|H. CHITI", "px": 88, "rows": 0}],
-     ["text", {"s": "WE GET: ???", "x": 170, "y": -540, "px": 78, "col": "bad", "at": "named", "pop": 1}]]},
-    {"at": "that's", "bg": "plain", "items": [
-     ["calendar", {"x": -250, "y": -800, "top": "APRIL", "big": "GET", "at": "take", "pop": 1}],
-     ["calendar", {"x": 250, "y": -800, "top": "JUNE", "big": "PAY", "at": "pay", "pop": 1}],
-     ["met", {"x": 0, "y": 30, "s": 0.6, "pose": "hips", "face": "smug"}]]}]},
-  {"type": "toon", "narration": "But Harry can't hit. And the Mets are losing. A lot. It's one of the worst teams ever.", "shots": [
-    {"bg": "diamond day", "cam": [0, -580, 1.03], "hit": "worst", "items": [
-     ["harry", {"x": 0, "s": 1.03, "pose": [[0, "bat"], ["can't", "swing", 0.1], ["hit", "follow", 0.12]], "hold": ["bat", {}], "face": [[0, "focus"], ["hit", "shock"]]}],
-     ["ball", {"size": 38, "spin": 14, "fly": [0, "hit", [700, -560], [-620, -520], 20], "trail": 1}],
-     ["text", {"s": "WHIFF", "x": 170, "y": -1100, "px": 150, "col": "cap", "at": "hit", "to": "losing", "pop": 1, "r": 7}],
-     ["text", {"s": "120 LOSSES", "y": -1110, "px": 150, "col": "bad", "at": "losing", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Then June comes. Time to pay Cleveland back. So, who do the Mets send? Harry Chiti!", "shots": [
-    {"bg": "room window", "hit": "harry", "items": [
-     ["cle", {"x": -260, "s": 0.95, "pose": [[0, "point"], ["harry", "cover"]], "face": [[0, "angry"], ["harry", "shock"]]}],
-     ["met", {"x": 40, "y": 0, "s": 0.95, "pose": [[0, "shrug"], ["harry", "point"]], "face": "smug"}],
-     ["harry", {"x": 330, "s": 0.95, "flip": 1, "at": "harry", "pop": 1, "pose": "wave", "face": "worry"}],
-     ["bubble", {"s": "PAY UP!", "x": -130, "y": -1080, "px": 110, "at": "pay", "to": "harry", "pop": 1}]]}]},
-  {"type": "toon", "narration": "He is the player to be named later. The price of Harry Chiti, was Harry Chiti.", "shots": [
-    {"bg": "plain", "hit": ["named", "was"], "items": [
-     ["paper", {"y": -760, "w": 800, "h": 620, "top": "FINAL BILL", "rows": 0}],
-     ["text", {"s": "METS GOT: H. CHITI", "y": -760, "px": 60, "col": "ink", "sw": 0}],
-     ["text", {"s": "METS PAID: H. CHITI", "y": -620, "px": 60, "col": "#B0202A", "sw": 0, "at": "was", "pop": 1}],
-     ["harry", {"x": 0, "y": 40, "s": 0.58, "pose": [[0, "think"], ["was", "shrug"]], "face": [[0, "worry"], ["was", "shock"]]}]]}]},
-  {"type": "toon", "narration": "So who won the trade? Nobody. Because...", "shots": [
-    {"bg": "plain", "cam": [0, -660, 1.0], "items": [
-     ["text", {"s": "0 - 0", "y": -1100, "px": 200, "col": "cap", "at": "nobody", "pop": 1}],
-     ["harry", {"x": -230, "s": 1, "pose": "think", "face": "worry"}],
-     ["harry", {"x": 230, "s": 1, "flip": 1, "pose": "think", "face": "worry"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This baseball player was traded, for himself.",
+   "shots": [
+    {
+     "bg": "plain",
+     "cam": [
+      0,
+      -660,
+      1.0
+     ],
+     "hit": "himself",
+     "items": [
+      [
+       "harry",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": "stand",
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "himself",
+          "shock"
+         ]
+        ],
+        "look": [
+         0.8,
+         0
+        ]
+       }
+      ],
+      [
+       "harry",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "himself",
+          "shrug"
+         ]
+        ],
+        "face": "shock",
+        "look": [
+         0.8,
+         0
+        ]
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         -190,
+         -1010
+        ],
+        "b": [
+         190,
+         -1010
+        ],
+        "bend": 0.25,
+        "at": "traded"
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         190,
+         -150
+        ],
+        "b": [
+         -190,
+         -150
+        ],
+        "bend": 0.25,
+        "at": "for",
+        "col": "bad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "April {1962|nineteen sixty-two}. The New York Mets need a catcher. So Cleveland sends them Harry Chiti.",
+   "shots": [
+    {
+     "bg": "room window",
+     "items": [
+      [
+       "met",
+       {
+        "x": -240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "harry",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "harry",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "NEED A|CATCHER!",
+        "x": -120,
+        "y": -1100,
+        "px": 92,
+        "at": "need",
+        "to": "harry",
+        "pop": 1
+       }
+      ],
+      [
+       "harry",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "at": "cleveland",
+        "slide": "r",
+        "pose": "wave",
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And what does Cleveland get? A player to be named later. That's normal. You take the guy now, and pay the bill later.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A4630"
+     },
+     "items": [
+      [
+       "cle",
+       {
+        "x": -230,
+        "s": 0.95,
+        "pose": "think",
+        "face": "flat"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 170,
+        "y": -720,
+        "w": 560,
+        "h": 640,
+        "top": "TRADE",
+        "head": "METS GET:|H. CHITI",
+        "px": 88,
+        "rows": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WE GET: ???",
+        "x": 170,
+        "y": -540,
+        "px": 78,
+        "col": "bad",
+        "at": "named",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "that's",
+     "bg": "plain",
+     "items": [
+      [
+       "calendar",
+       {
+        "x": -250,
+        "y": -800,
+        "top": "APRIL",
+        "big": "GET",
+        "at": "take",
+        "pop": 1
+       }
+      ],
+      [
+       "calendar",
+       {
+        "x": 250,
+        "y": -800,
+        "top": "JUNE",
+        "big": "PAY",
+        "at": "pay",
+        "pop": 1
+       }
+      ],
+      [
+       "met",
+       {
+        "x": 0,
+        "y": 30,
+        "s": 0.6,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But Harry can't hit. And the Mets are losing. A lot. It's one of the worst teams ever.",
+   "shots": [
+    {
+     "bg": "diamond day",
+     "cam": [
+      0,
+      -580,
+      1.03
+     ],
+     "hit": "worst",
+     "items": [
+      [
+       "harry",
+       {
+        "x": 0,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "can't",
+          "swing",
+          0.1
+         ],
+         [
+          "hit",
+          "follow",
+          0.12
+         ]
+        ],
+        "hold": [
+         "bat",
+         {}
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "hit",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 38,
+        "spin": 14,
+        "fly": [
+         0,
+         "hit",
+         [
+          700,
+          -560
+         ],
+         [
+          -620,
+          -520
+         ],
+         20
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHIFF",
+        "x": 170,
+        "y": -1100,
+        "px": 150,
+        "col": "cap",
+        "at": "hit",
+        "to": "losing",
+        "pop": 1,
+        "r": 7
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "120 LOSSES",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "at": "losing",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then June comes. Time to pay Cleveland back. So, who do the Mets send? Harry Chiti!",
+   "shots": [
+    {
+     "bg": "room window",
+     "hit": "harry",
+     "items": [
+      [
+       "cle",
+       {
+        "x": -260,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "harry",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "harry",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "met",
+       {
+        "x": 40,
+        "y": 0,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "harry",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "harry",
+       {
+        "x": 330,
+        "s": 0.95,
+        "flip": 1,
+        "at": "harry",
+        "pop": 1,
+        "pose": "wave",
+        "face": "worry"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "PAY UP!",
+        "x": -130,
+        "y": -1080,
+        "px": 110,
+        "at": "pay",
+        "to": "harry",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He is the player to be named later. The price of Harry Chiti, was Harry Chiti.",
+   "shots": [
+    {
+     "bg": "plain",
+     "hit": [
+      "named",
+      "was"
+     ],
+     "items": [
+      [
+       "paper",
+       {
+        "y": -760,
+        "w": 800,
+        "h": 620,
+        "top": "FINAL BILL",
+        "rows": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "METS GOT: H. CHITI",
+        "y": -760,
+        "px": 60,
+        "col": "ink",
+        "sw": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "METS PAID: H. CHITI",
+        "y": -620,
+        "px": 60,
+        "col": "#B0202A",
+        "sw": 0,
+        "at": "was",
+        "pop": 1
+       }
+      ],
+      [
+       "harry",
+       {
+        "x": 0,
+        "y": 40,
+        "s": 0.58,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "was",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "was",
+          "shock"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So who won the trade? Nobody. Because...",
+   "shots": [
+    {
+     "bg": "plain",
+     "cam": [
+      0,
+      -660,
+      1.0
+     ],
+     "items": [
+      [
+       "text",
+       {
+        "s": "0 - 0",
+        "y": -1100,
+        "px": 200,
+        "col": "cap",
+        "at": "nobody",
+        "pop": 1
+       }
+      ],
+      [
+       "harry",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": "think",
+        "face": "worry"
+       }
+      ],
+      [
+       "harry",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": "think",
+        "face": "worry"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-chiti-s1.narrator.mp3",
+  "words": "ni-chiti-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

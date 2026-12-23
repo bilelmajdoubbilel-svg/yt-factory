@@ -5,62 +5,833 @@
  "id": "ni-tatis-s1",
  "title": "Two Grand Slams. Same Inning. Same Pitcher. #shorts",
  "summary": "23 April 1999: Fernando Tatis of St. Louis hit two grand slams in the third inning in Los Angeles, both off Chan Ho Park. He is the only player who has ever done it.",
- "tags": ["fernando tatis", "two grand slams", "chan ho park", "st louis cardinals", "mlb record", "mlb history", "weird baseball facts", "baseball stories"],
+ "tags": [
+  "fernando tatis",
+  "two grand slams",
+  "chan ho park",
+  "st louis cardinals",
+  "mlb record",
+  "mlb history",
+  "weird baseball facts",
+  "baseball stories"
+ ],
  "sources": [
   "23 April 1999, two grand slams in the third inning off Chan Ho Park at Dodger Stadium, the only time in history, and odds of about 12 million to one (MLB.com): https://www.mlb.com/news/fernando-tatis-hit-2-grand-slams-in-1-inning"
  ],
  "cast": {
-  "nando": {"base": "bb-red", "c1": "#B9BEC9", "leg": "#B9BEC9", "num": "23", "logo": "S", "skin": 3, "hairc": 1},
-  "park": {"base": "bb-white", "num": "61", "logo": "LA", "skin": 1, "hairc": 1, "gloveF": "mitt"},
-  "runner": {"base": "bb-red", "c1": "#B9BEC9", "leg": "#B9BEC9", "num": "4", "skin": 0}
+  "nando": {
+   "base": "bb-red",
+   "c1": "#B9BEC9",
+   "leg": "#B9BEC9",
+   "num": "23",
+   "logo": "S",
+   "skin": 3,
+   "hairc": 1
+  },
+  "park": {
+   "base": "bb-white",
+   "num": "61",
+   "logo": "LA",
+   "skin": 1,
+   "hairc": 1,
+   "gloveF": "mitt"
+  },
+  "runner": {
+   "base": "bb-red",
+   "c1": "#B9BEC9",
+   "leg": "#B9BEC9",
+   "num": "4",
+   "skin": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He hit two grand slams, in the same inning, off the same pitcher.", "shots": [
-    {"bg": "diamond night", "cam": [0, -600, 1.02], "hit": ["two", "same"], "snd": [["crack", 0.05, 0.8], ["crack", "same", 0.8]], "items": [
-     ["nando", {"x": -60, "s": 1.02, "pose": [[0, "swing"], ["two", "swing"], ["grand", "bat", 0.15], ["same", "swing", 0.08]], "hold": ["bat", {}], "face": "yell"}],
-     ["ball", {"size": 44, "spin": 9, "fly": [[0, "two+.4", [190, -560], [520, -1560], 90], ["same", "same+.6", [190, -560], [340, -1560], 60]], "trail": 1}],
-     ["text", {"s": "GRAND SLAM", "y": -1130, "px": 130, "col": "cap", "to": "same"}],
-     ["text", {"s": "GRAND SLAM x2", "y": -1130, "px": 130, "col": "good", "at": "same", "pop": 1}]]}]},
-  {"type": "toon", "narration": "April {1999|nineteen ninety-nine}. St. Louis at Los Angeles. Third inning. The bases are loaded.", "shots": [
-    {"bg": "plain", "hit": "loaded", "items": [
-     ["text", {"s": "BASES LOADED", "y": -1130, "px": 130, "col": "cap", "at": "loaded", "pop": 1}],
-     ["stage", {"x": 0, "y": -20, "w": 1300, "h": 260, "col": "#4FA556"}],
-     ["text", {"s": "3RD INNING", "y": -1130, "px": 130, "to": "loaded", "pop": 1}],
-     ["runner", {"x": -300, "y": -180, "s": 0.75, "pop": 1, "pose": "crouch", "face": "focus"}],
-     ["runner", {"num": "8", "skin": 4, "x": 0, "y": -180, "s": 0.75, "at": "louis", "pop": 1, "pose": "crouch", "face": "focus"}],
-     ["runner", {"num": "12", "skin": 1, "x": 300, "y": -180, "s": 0.75, "at": "third", "pop": 1, "pose": "crouch", "face": "focus"}]]}]},
-  {"type": "toon", "narration": "Chan Ho Park pitches. Fernando Tatis swings. Gone! Four runs.", "shots": [
-    {"bg": "diamond night", "items": [
-     ["park", {"x": -40, "s": 1, "pose": [[0, "windup"], ["pitches", "throw", 0.12]], "face": "focus"}],
-     ["ball", {"size": 40, "spin": 14, "at": "pitches", "fly": ["pitches", "fernando", [220, -560], [760, -560], 30], "trail": 1}]]},
-    {"at": "fernando", "bg": "diamond night", "cam": [0, -600, 1.02], "hit": "gone", "snd": [["crack", "swings+.05", 0.85], ["crowd", "gone", 0.4]], "items": [
-     ["nando", {"x": -60, "s": 1.02, "pose": [["start", "bat"], ["swings", "swing", 0.08], ["four", "cheer"]], "hold": ["bat", {}], "face": [["start", "focus"], ["swings", "yell"], ["four", "happy"]]}],
-     ["ball", {"size": 44, "spin": 9, "at": "swings", "fly": ["swings+.05", "four", [190, -560], [480, -1560], 90], "trail": 1}],
-     ["text", {"s": "+4", "y": -1100, "px": 260, "col": "good", "at": "four", "pop": 1}]]}]},
-  {"type": "toon", "narration": "But the inning doesn't end. Everybody keeps hitting. And then, guess who's back. Bases loaded. Again.", "shots": [
-    {"bg": "diamond night", "hit": "everybody", "snd": [["crack", "everybody", 0.45], ["crack", "keeps", 0.45], ["crack", "hitting", 0.45]], "items": [
-     ["park", {"x": 0, "s": 1, "pose": [[0, "stand"], ["everybody", "eyes"]], "face": [[0, "worry"], ["everybody", "sad"]]}],
-     ["ball", {"size": 38, "spin": 9, "fly": [["everybody", "everybody+.5", [-620, -300], [620, -1100], 80], ["keeps", "keeps+.5", [-620, -500], [620, -700], 200], ["hitting", "hitting+.5", [-620, -400], [620, -1300], 60]], "at": "everybody", "trail": 1}]]},
-    {"at": "guess", "bg": {"place": "dark", "col": "#C2282D"}, "cam": [0, -680, 1.0], "hit": "again", "items": [
-     ["nando", {"x": 0, "s": 1.02, "pose": "stand", "hold": ["bat", {"r": -60}, "F"], "face": "smug"}],
-     ["text", {"s": "BASES LOADED|AGAIN", "y": -1130, "px": 120, "col": "cap", "at": "bases", "pop": 1}]]}]},
-  {"type": "toon", "narration": "And the same tired pitcher is still out there. He throws. Tatis swings. Gone again!", "shots": [
-    {"bg": "diamond night", "items": [
-     ["park", {"x": -40, "s": 1, "pose": [[0, "sad"], ["throws", "throw", 0.12]], "face": "tired"}]]},
-    {"at": "tatis", "bg": "diamond night", "cam": [0, -600, 1.02], "hit": "gone", "snd": [["crack", "swings+.05", 0.9], ["crowd", "gone", 0.6]], "items": [
-     ["nando", {"x": -60, "s": 1.02, "pose": [["start", "bat"], ["swings", "swing", 0.08], ["again", "cheer"]], "hold": ["bat", {}], "face": [["start", "focus"], ["swings", "yell"], ["again", "happy"]]}],
-     ["ball", {"size": 44, "spin": 9, "at": "swings", "fly": ["swings+.05", "again+.2", [190, -560], [300, -1560], 90], "trail": 1}],
-     ["confetti", {"at": "gone"}]]}]},
-  {"type": "toon", "narration": "Eight runs. One man. One inning. The odds? About twelve million to one.", "shots": [
-    {"bg": "plain", "cam": [0, -680, 1.0], "hit": ["eight", "twelve"], "items": [
-     ["num", {"v": [[0, 4], ["eight+.2", 8]], "fmt": "# RUNS", "y": -1120, "px": 220, "col": "good", "to": "the"}],
-     ["num", {"v": [["the", 1], ["million", 12000000]], "y": -1110, "px": 170, "col": "cap", "at": "the"}],
-     ["text", {"s": "TO 1", "y": -960, "px": 110, "at": "to", "pop": 1}],
-     ["nando", {"x": 0, "s": 0.95, "pose": [[0, "hips"], ["twelve", "shrug"]], "face": "happy"}]]}]},
-  {"type": "toon", "narration": "Nobody did it before. Nobody has done it since. His own son plays in the majors now. Good luck, kid. Because...", "shots": [
-    {"bg": "diamond day", "cam": [0, -660, 1.0], "items": [
-     ["nando", {"x": -170, "s": 1, "pose": [[0, "hips"], ["good", "point"]], "face": "smug"}],
-     ["man", {"who": "kid", "legs": "pants", "c1": "#5A3A24", "leg": "#C9A84A", "hat": "cap", "hatc": "#5A3A24", "skin": 3, "hairc": 1, "x": 210, "s": 0.8, "flip": 1, "at": "son", "pop": 1, "pose": [["son", "stand"], ["good", "shrug"]], "face": "worry"}],
-     ["bubble", {"s": "GOOD LUCK!", "x": -20, "y": -1110, "px": 100, "at": "good", "pop": 1}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He hit two grand slams, in the same inning, off the same pitcher.",
+   "shots": [
+    {
+     "bg": "diamond night",
+     "cam": [
+      0,
+      -600,
+      1.02
+     ],
+     "hit": [
+      "two",
+      "same"
+     ],
+     "snd": [
+      [
+       "crack",
+       0.05,
+       0.8
+      ],
+      [
+       "crack",
+       "same",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "nando",
+       {
+        "x": -60,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "swing"
+         ],
+         [
+          "two",
+          "swing"
+         ],
+         [
+          "grand",
+          "bat",
+          0.15
+         ],
+         [
+          "same",
+          "swing",
+          0.08
+         ]
+        ],
+        "hold": [
+         "bat",
+         {}
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 44,
+        "spin": 9,
+        "fly": [
+         [
+          0,
+          "two+.4",
+          [
+           190,
+           -560
+          ],
+          [
+           520,
+           -1560
+          ],
+          90
+         ],
+         [
+          "same",
+          "same+.6",
+          [
+           190,
+           -560
+          ],
+          [
+           340,
+           -1560
+          ],
+          60
+         ]
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GRAND SLAM",
+        "y": -1130,
+        "px": 130,
+        "col": "cap",
+        "to": "same"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GRAND SLAM x2",
+        "y": -1130,
+        "px": 130,
+        "col": "good",
+        "at": "same",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "April {1999|nineteen ninety-nine}. St. Louis at Los Angeles. Third inning. The bases are loaded.",
+   "shots": [
+    {
+     "bg": "plain",
+     "hit": "loaded",
+     "items": [
+      [
+       "text",
+       {
+        "s": "BASES LOADED",
+        "y": -1130,
+        "px": 130,
+        "col": "cap",
+        "at": "loaded",
+        "pop": 1
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -20,
+        "w": 1300,
+        "h": 260,
+        "col": "#4FA556"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3RD INNING",
+        "y": -1130,
+        "px": 130,
+        "to": "loaded",
+        "pop": 1
+       }
+      ],
+      [
+       "runner",
+       {
+        "x": -300,
+        "y": -180,
+        "s": 0.75,
+        "pop": 1,
+        "pose": "crouch",
+        "face": "focus"
+       }
+      ],
+      [
+       "runner",
+       {
+        "num": "8",
+        "skin": 4,
+        "x": 0,
+        "y": -180,
+        "s": 0.75,
+        "at": "louis",
+        "pop": 1,
+        "pose": "crouch",
+        "face": "focus"
+       }
+      ],
+      [
+       "runner",
+       {
+        "num": "12",
+        "skin": 1,
+        "x": 300,
+        "y": -180,
+        "s": 0.75,
+        "at": "third",
+        "pop": 1,
+        "pose": "crouch",
+        "face": "focus"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Chan Ho Park pitches. Fernando Tatis swings. Gone! Four runs.",
+   "shots": [
+    {
+     "bg": "diamond night",
+     "items": [
+      [
+       "park",
+       {
+        "x": -40,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "pitches",
+          "throw",
+          0.12
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 40,
+        "spin": 14,
+        "at": "pitches",
+        "fly": [
+         "pitches",
+         "fernando",
+         [
+          220,
+          -560
+         ],
+         [
+          760,
+          -560
+         ],
+         30
+        ],
+        "trail": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "fernando",
+     "bg": "diamond night",
+     "cam": [
+      0,
+      -600,
+      1.02
+     ],
+     "hit": "gone",
+     "snd": [
+      [
+       "crack",
+       "swings+.05",
+       0.85
+      ],
+      [
+       "crowd",
+       "gone",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "nando",
+       {
+        "x": -60,
+        "s": 1.02,
+        "pose": [
+         [
+          "start",
+          "bat"
+         ],
+         [
+          "swings",
+          "swing",
+          0.08
+         ],
+         [
+          "four",
+          "cheer"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {}
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "swings",
+          "yell"
+         ],
+         [
+          "four",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 44,
+        "spin": 9,
+        "at": "swings",
+        "fly": [
+         "swings+.05",
+         "four",
+         [
+          190,
+          -560
+         ],
+         [
+          480,
+          -1560
+         ],
+         90
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+4",
+        "y": -1100,
+        "px": 260,
+        "col": "good",
+        "at": "four",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the inning doesn't end. Everybody keeps hitting. And then, guess who's back. Bases loaded. Again.",
+   "shots": [
+    {
+     "bg": "diamond night",
+     "hit": "everybody",
+     "snd": [
+      [
+       "crack",
+       "everybody",
+       0.45
+      ],
+      [
+       "crack",
+       "keeps",
+       0.45
+      ],
+      [
+       "crack",
+       "hitting",
+       0.45
+      ]
+     ],
+     "items": [
+      [
+       "park",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "everybody",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "everybody",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 38,
+        "spin": 9,
+        "fly": [
+         [
+          "everybody",
+          "everybody+.5",
+          [
+           -620,
+           -300
+          ],
+          [
+           620,
+           -1100
+          ],
+          80
+         ],
+         [
+          "keeps",
+          "keeps+.5",
+          [
+           -620,
+           -500
+          ],
+          [
+           620,
+           -700
+          ],
+          200
+         ],
+         [
+          "hitting",
+          "hitting+.5",
+          [
+           -620,
+           -400
+          ],
+          [
+           620,
+           -1300
+          ],
+          60
+         ]
+        ],
+        "at": "everybody",
+        "trail": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "guess",
+     "bg": {
+      "place": "dark",
+      "col": "#C2282D"
+     },
+     "cam": [
+      0,
+      -680,
+      1.0
+     ],
+     "hit": "again",
+     "items": [
+      [
+       "nando",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": "stand",
+        "hold": [
+         "bat",
+         {
+          "r": -60
+         },
+         "F"
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BASES LOADED|AGAIN",
+        "y": -1130,
+        "px": 120,
+        "col": "cap",
+        "at": "bases",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the same tired pitcher is still out there. He throws. Tatis swings. Gone again!",
+   "shots": [
+    {
+     "bg": "diamond night",
+     "items": [
+      [
+       "park",
+       {
+        "x": -40,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "throws",
+          "throw",
+          0.12
+         ]
+        ],
+        "face": "tired"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "tatis",
+     "bg": "diamond night",
+     "cam": [
+      0,
+      -600,
+      1.02
+     ],
+     "hit": "gone",
+     "snd": [
+      [
+       "crack",
+       "swings+.05",
+       0.9
+      ],
+      [
+       "crowd",
+       "gone",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "nando",
+       {
+        "x": -60,
+        "s": 1.02,
+        "pose": [
+         [
+          "start",
+          "bat"
+         ],
+         [
+          "swings",
+          "swing",
+          0.08
+         ],
+         [
+          "again",
+          "cheer"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {}
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "swings",
+          "yell"
+         ],
+         [
+          "again",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 44,
+        "spin": 9,
+        "at": "swings",
+        "fly": [
+         "swings+.05",
+         "again+.2",
+         [
+          190,
+          -560
+         ],
+         [
+          300,
+          -1560
+         ],
+         90
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "gone"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Eight runs. One man. One inning. The odds? About twelve million to one.",
+   "shots": [
+    {
+     "bg": "plain",
+     "cam": [
+      0,
+      -680,
+      1.0
+     ],
+     "hit": [
+      "eight",
+      "twelve"
+     ],
+     "items": [
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          4
+         ],
+         [
+          "eight+.2",
+          8
+         ]
+        ],
+        "fmt": "# RUNS",
+        "y": -1120,
+        "px": 220,
+        "col": "good",
+        "to": "the"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "the",
+          1
+         ],
+         [
+          "million",
+          12000000
+         ]
+        ],
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "at": "the"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TO 1",
+        "y": -960,
+        "px": 110,
+        "at": "to",
+        "pop": 1
+       }
+      ],
+      [
+       "nando",
+       {
+        "x": 0,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "twelve",
+          "shrug"
+         ]
+        ],
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nobody did it before. Nobody has done it since. His own son plays in the majors now. Good luck, kid. Because...",
+   "shots": [
+    {
+     "bg": "diamond day",
+     "cam": [
+      0,
+      -660,
+      1.0
+     ],
+     "items": [
+      [
+       "nando",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "good",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "kid",
+        "legs": "pants",
+        "c1": "#5A3A24",
+        "leg": "#C9A84A",
+        "hat": "cap",
+        "hatc": "#5A3A24",
+        "skin": 3,
+        "hairc": 1,
+        "x": 210,
+        "s": 0.8,
+        "flip": 1,
+        "at": "son",
+        "pop": 1,
+        "pose": [
+         [
+          "son",
+          "stand"
+         ],
+         [
+          "good",
+          "shrug"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "GOOD LUCK!",
+        "x": -20,
+        "y": -1110,
+        "px": 100,
+        "at": "good",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-tatis-s1.narrator.mp3",
+  "words": "ni-tatis-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,56 +5,560 @@
  "id": "ni-mud-s1",
  "title": "Every MLB Baseball Is Rubbed With Secret Mud #shorts",
  "summary": "New baseballs are too slippery to grip. Since Lena Blackburne found the right mud in 1938, every major league ball has been rubbed with mud from one secret spot near the Delaware River in New Jersey.",
- "tags": ["baseball rubbing mud", "lena blackburne", "secret mud", "mlb baseball", "delaware river", "weird baseball facts", "baseball stories"],
+ "tags": [
+  "baseball rubbing mud",
+  "lena blackburne",
+  "secret mud",
+  "mlb baseball",
+  "delaware river",
+  "weird baseball facts",
+  "baseball stories"
+ ],
  "sources": [
   "Lena Blackburne, 1938, the secret spot on the New Jersey side of the Delaware River, about 30 seconds a ball, 10 pounds per team and about $20,000 a year (Wikipedia, Baseball rubbing mud): https://en.wikipedia.org/wiki/Baseball_rubbing_mud"
  ],
  "cast": {
-  "pit": {"base": "bb-white", "num": "22"},
-  "lena": {"base": "bb-grey", "num": "4", "logo": "A", "skin": 1, "hairc": 5},
+  "pit": {
+   "base": "bb-white",
+   "num": "22"
+  },
+  "lena": {
+   "base": "bb-grey",
+   "num": "4",
+   "logo": "A",
+   "skin": 1,
+   "hairc": 5
+  },
   "ump": "umpire",
-  "digger": {"base": "worker", "hat": "fedora", "hatc": "#6B5B4A"}
+  "digger": {
+   "base": "worker",
+   "hat": "fedora",
+   "hatc": "#6B5B4A"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Every major league baseball is rubbed with secret mud.", "shots": [
-    {"bg": "river", "cam": [0, -560, 1.05], "hit": "secret", "snd": [["cc0:paper-rip", "rubbed", 0.25]], "items": [
-     ["ball", {"x": -170, "y": -640, "size": 190, "mud": [[0, 0], ["rubbed", 0], ["mud", 1]], "spin": 0.5}],
-     ["jar", {"x": 220, "y": -20, "s": "MUD", "z": 1.7}],
-     ["stamp", {"s": "SECRET", "at": "secret", "y": 400}]]}]},
-  {"type": "toon", "narration": "New balls are shiny, and slippery. A pitcher can't grip them.", "shots": [
-    {"bg": "diamond day", "snd": [["cc0:disappear", "slippery", 0.4]], "items": [
-     ["pit", {"x": -140, "s": 1, "pose": [[0, "windup"], ["slippery", "throw", 0.12], ["can't", "cover"]], "face": [[0, "focus"], ["slippery", "shock"]]}],
-     ["ball", {"size": 46, "spin": 9, "at": "slippery", "fly": ["slippery", "can't+.3", [100, -560], [330, -1500], 100], "trail": 1}],
-     ["text", {"s": "OOPS!", "x": 190, "y": -1090, "px": 150, "col": "cap", "at": "can't", "pop": 1, "r": 7}]]}]},
-  {"type": "toon", "narration": "Teams try everything. Tobacco juice. Shoe polish. Dirt from the field. It ruins the ball.", "shots": [
-    {"bg": "plain", "hit": ["tobacco", "shoe", "dirt"], "snd": [["cc0:error-buzz-soft", "ruins", 0.4]], "items": [
-     ["jar", {"s": "JUICE", "x": -290, "y": -560, "z": 1.0, "at": "tobacco", "drop": 1}],
-     ["jar", {"s": "POLISH", "x": 0, "y": -560, "z": 1.0, "at": "shoe", "drop": 1}],
-     ["jar", {"s": "DIRT", "x": 290, "y": -560, "z": 1.0, "at": "dirt", "drop": 1}],
-     ["ball", {"x": 0, "y": -240, "size": 120, "mud": [[0, 0], ["dirt", 1]]}],
-     ["cross", {"x": 0, "y": -240, "size": 150, "at": "ruins"}],
-     ["text", {"s": "TRY EVERYTHING", "y": -1100, "px": 110}]]}]},
-  {"type": "toon", "narration": "Then in {1938|nineteen thirty-eight}, a coach named Lena Blackburne finds perfect mud. In a river, in New Jersey.", "shots": [
-    {"bg": "river", "cam": [0, -640, 1.0], "hit": "perfect", "snd": [["cc0:success-chime", "perfect", 0.45]], "items": [
-     ["lena", {"x": -120, "s": 1, "pose": [[0, "walk"], ["finds", "kneel"], ["perfect", "arms"]], "face": [[0, "flat"], ["finds", "shock"], ["perfect", "happy"]]}],
-     ["glow", {"x": 220, "y": -80, "size": 330, "at": "perfect"}],
-     ["patch", {"x": 220, "y": -20, "w": 170, "h": 34, "col": "#4A3020"}],
-     ["text", {"s": "PERFECT MUD", "y": -1100, "px": 130, "col": "cap", "at": "perfect", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Where exactly? Nobody will tell you. The spot is still a secret today.", "shots": [
-    {"bg": "plain", "hit": "nobody", "items": [
-     ["map", {"y": -760, "d": 9999, "plane": 0, "an": "N.J.", "bn": "?"}],
-     ["text", {"s": "?", "x": 0, "y": -560, "px": 420, "col": "bad", "at": "nobody", "pop": 1}],
-     ["digger", {"x": 0, "y": 60, "s": 0.62, "pose": [[0, "shrug"], ["secret", "cross"]], "face": "smug"}]]}]},
-  {"type": "toon", "narration": "Before every game, somebody rubs that mud on every ball. About thirty seconds each. The whole league runs on it.", "shots": [
-    {"bg": {"place": "room", "lockers": "#7A1319", "wall": "#C9B48A"}, "items": [
-     ["ump", {"x": -90, "s": 1, "pose": "scrub", "face": "tired", "hold": ["ball", {"size": 40, "mud": 0.8, "spin": 3}, "both"]}],
-     ["jar", {"s": "MUD", "x": 260, "y": 10}],
-     ["tally", {"n": 18, "cols": 6, "gap": 104, "y": -1010, "from": 0.2, "till": "each", "p": {"mud": 0.7}}],
-     ["text", {"s": "30 SECONDS EACH", "y": -780, "px": 84, "col": "cap", "at": "thirty", "pop": 1}]]}]},
-  {"type": "toon", "narration": "It's a sport worth billions. And it all depends on, a bucket of dirt. Because...", "shots": [
-    {"bg": "river", "cam": [[0, [0, -560, 0.98]], ["end", [0, -560, 1.05]]], "hit": "bucket", "items": [
-     ["bucket", {"x": 220, "y": -10, "s": 1.2, "at": "bucket", "drop": 1}],
-     ["digger", {"x": -170, "s": 1, "pose": [[0, "hips"], ["bucket", "point"]], "face": "smug"}],
-     ["text", {"s": "$$$", "y": -1070, "px": 190, "col": "good", "at": "billions", "to": "and", "pop": 1}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Every major league baseball is rubbed with secret mud.",
+   "shots": [
+    {
+     "bg": "river",
+     "cam": [
+      0,
+      -560,
+      1.05
+     ],
+     "hit": "secret",
+     "snd": [
+      [
+       "cc0:paper-rip",
+       "rubbed",
+       0.25
+      ]
+     ],
+     "items": [
+      [
+       "ball",
+       {
+        "x": -170,
+        "y": -640,
+        "size": 190,
+        "mud": [
+         [
+          0,
+          0
+         ],
+         [
+          "rubbed",
+          0
+         ],
+         [
+          "mud",
+          1
+         ]
+        ],
+        "spin": 0.5
+       }
+      ],
+      [
+       "jar",
+       {
+        "x": 220,
+        "y": -20,
+        "s": "MUD",
+        "z": 1.7
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "SECRET",
+        "at": "secret",
+        "y": 400
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "New balls are shiny, and slippery. A pitcher can't grip them.",
+   "shots": [
+    {
+     "bg": "diamond day",
+     "snd": [
+      [
+       "cc0:disappear",
+       "slippery",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "pit",
+       {
+        "x": -140,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "slippery",
+          "throw",
+          0.12
+         ],
+         [
+          "can't",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "slippery",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 46,
+        "spin": 9,
+        "at": "slippery",
+        "fly": [
+         "slippery",
+         "can't+.3",
+         [
+          100,
+          -560
+         ],
+         [
+          330,
+          -1500
+         ],
+         100
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS!",
+        "x": 190,
+        "y": -1090,
+        "px": 150,
+        "col": "cap",
+        "at": "can't",
+        "pop": 1,
+        "r": 7
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Teams try everything. Tobacco juice. Shoe polish. Dirt from the field. It ruins the ball.",
+   "shots": [
+    {
+     "bg": "plain",
+     "hit": [
+      "tobacco",
+      "shoe",
+      "dirt"
+     ],
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "ruins",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "jar",
+       {
+        "s": "JUICE",
+        "x": -290,
+        "y": -560,
+        "z": 1.0,
+        "at": "tobacco",
+        "drop": 1
+       }
+      ],
+      [
+       "jar",
+       {
+        "s": "POLISH",
+        "x": 0,
+        "y": -560,
+        "z": 1.0,
+        "at": "shoe",
+        "drop": 1
+       }
+      ],
+      [
+       "jar",
+       {
+        "s": "DIRT",
+        "x": 290,
+        "y": -560,
+        "z": 1.0,
+        "at": "dirt",
+        "drop": 1
+       }
+      ],
+      [
+       "ball",
+       {
+        "x": 0,
+        "y": -240,
+        "size": 120,
+        "mud": [
+         [
+          0,
+          0
+         ],
+         [
+          "dirt",
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -240,
+        "size": 150,
+        "at": "ruins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRY EVERYTHING",
+        "y": -1100,
+        "px": 110
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then in {1938|nineteen thirty-eight}, a coach named Lena Blackburne finds perfect mud. In a river, in New Jersey.",
+   "shots": [
+    {
+     "bg": "river",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "hit": "perfect",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "perfect",
+       0.45
+      ]
+     ],
+     "items": [
+      [
+       "lena",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "finds",
+          "kneel"
+         ],
+         [
+          "perfect",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "finds",
+          "shock"
+         ],
+         [
+          "perfect",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 220,
+        "y": -80,
+        "size": 330,
+        "at": "perfect"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 220,
+        "y": -20,
+        "w": 170,
+        "h": 34,
+        "col": "#4A3020"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PERFECT MUD",
+        "y": -1100,
+        "px": 130,
+        "col": "cap",
+        "at": "perfect",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Where exactly? Nobody will tell you. The spot is still a secret today.",
+   "shots": [
+    {
+     "bg": "plain",
+     "hit": "nobody",
+     "items": [
+      [
+       "map",
+       {
+        "y": -760,
+        "d": 9999,
+        "plane": 0,
+        "an": "N.J.",
+        "bn": "?"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "x": 0,
+        "y": -560,
+        "px": 420,
+        "col": "bad",
+        "at": "nobody",
+        "pop": 1
+       }
+      ],
+      [
+       "digger",
+       {
+        "x": 0,
+        "y": 60,
+        "s": 0.62,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "secret",
+          "cross"
+         ]
+        ],
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Before every game, somebody rubs that mud on every ball. About thirty seconds each. The whole league runs on it.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "lockers": "#7A1319",
+      "wall": "#C9B48A"
+     },
+     "items": [
+      [
+       "ump",
+       {
+        "x": -90,
+        "s": 1,
+        "pose": "scrub",
+        "face": "tired",
+        "hold": [
+         "ball",
+         {
+          "size": 40,
+          "mud": 0.8,
+          "spin": 3
+         },
+         "both"
+        ]
+       }
+      ],
+      [
+       "jar",
+       {
+        "s": "MUD",
+        "x": 260,
+        "y": 10
+       }
+      ],
+      [
+       "tally",
+       {
+        "n": 18,
+        "cols": 6,
+        "gap": 104,
+        "y": -1010,
+        "from": 0.2,
+        "till": "each",
+        "p": {
+         "mud": 0.7
+        }
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "30 SECONDS EACH",
+        "y": -780,
+        "px": 84,
+        "col": "cap",
+        "at": "thirty",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's a sport worth billions. And it all depends on, a bucket of dirt. Because...",
+   "shots": [
+    {
+     "bg": "river",
+     "cam": [
+      [
+       0,
+       [
+        0,
+        -560,
+        0.98
+       ]
+      ],
+      [
+       "end",
+       [
+        0,
+        -560,
+        1.05
+       ]
+      ]
+     ],
+     "hit": "bucket",
+     "items": [
+      [
+       "bucket",
+       {
+        "x": 220,
+        "y": -10,
+        "s": 1.2,
+        "at": "bucket",
+        "drop": 1
+       }
+      ],
+      [
+       "digger",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "bucket",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$$$",
+        "y": -1070,
+        "px": 190,
+        "col": "good",
+        "at": "billions",
+        "to": "and",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-mud-s1.narrator.mp3",
+  "words": "ni-mud-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
