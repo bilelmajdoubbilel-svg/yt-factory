@@ -5,62 +5,724 @@
  "id": "st-bartram-s1",
  "title": "The Goalkeeper Who Guarded an Empty Field #shorts",
  "summary": "Christmas Day 1937, Chelsea against Charlton: the game was stopped because of fog, but nobody told goalkeeper Sam Bartram. He stood there for a quarter of an hour until a policeman found him.",
- "tags": ["sam bartram", "fog match", "charlton athletic", "chelsea 1937", "goalkeeper alone", "weird football facts", "soccer stories"],
+ "tags": [
+  "sam bartram",
+  "fog match",
+  "charlton athletic",
+  "chelsea 1937",
+  "goalkeeper alone",
+  "weird football facts",
+  "soccer stories"
+ ],
  "sources": [
   "25 December 1937, the fog, the policeman's words, the quarter of an hour and the statue (Wikipedia, Sam Bartram, citing his autobiography): https://en.wikipedia.org/wiki/Sam_Bartram"
  ],
  "cast": {
-  "sam": {"base": "keeper", "num": "1", "skin": 0, "hairc": 3},
+  "sam": {
+   "base": "keeper",
+   "num": "1",
+   "skin": 0,
+   "hairc": 3
+  },
   "cop": "cop",
-  "mate": {"base": "sc-red", "num": "5", "skin": 0},
-  "mate2": {"base": "sc-red", "num": "9", "skin": 1, "hairc": 2},
+  "mate": {
+   "base": "sc-red",
+   "num": "5",
+   "skin": 0
+  },
+  "mate2": {
+   "base": "sc-red",
+   "num": "9",
+   "skin": 1,
+   "hairc": 2
+  },
   "ref": "sc-ref"
  },
  "scenes": [
-  {"type": "toon", "narration": "This goalkeeper guarded his goal, for fifteen minutes, after the game was over.", "shots": [
-    {"bg": "pitch grey empty", "cam": [0, -560, 1.05], "hit": "over", "items": [
-     ["goal", {"x": 0, "y": -100, "w": 800, "h": 500}],
-     ["sam", {"x": 0, "s": 1, "pose": [[0, "goalie"], ["game", "stand"]], "face": [[0, "focus"], ["game", "worry"]]}],
-     ["fog", {"v": [[0, 0.35], ["after", 0.7]]}],
-     ["text", {"s": "HELLO?", "y": -1060, "px": 180, "col": "cap", "at": "over", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Christmas Day, {1937|nineteen thirty-seven}. Chelsea against Charlton. And the fog, is getting, thicker.", "shots": [
-    {"bg": "pitch grey", "items": [
-     ["text", {"s": "DEC 25, 1937", "y": -1100, "px": 150, "col": "cap", "to": "and", "pop": 1}],
-     ["mate", {"x": -190, "s": 0.95, "pose": "run", "face": "focus"}],
-     ["man", {"who": "sc-blue", "num": "7", "skin": 0, "x": 210, "s": 0.95, "flip": 1, "pose": "run", "face": "focus"}],
-     ["ball", {"kind": "soccer", "x": 10, "y": -40, "size": 42, "spin": 6}],
-     ["fog", {"v": [[0, 0.1], ["fog", 0.3], ["thicker", 0.85]]}]]}]},
-  {"type": "toon", "narration": "In goal, Sam Bartram can't see a thing. He thinks, great. My team is attacking. They must be all over them.", "shots": [
-    {"bg": "pitch grey", "cam": [0, -660, 1.0], "hit": "great", "items": [
-     ["goal", {"x": 0, "y": -100, "w": 800, "h": 500}],
-     ["sam", {"x": -150, "s": 1, "pose": [[0, "eyes"], ["great", "hips"]], "face": [[0, "worry"], ["great", "happy"]]}],
-     ["fog", {"v": 0.55}],
-     ["thought", {"x": 190, "y": -1010, "w": 440, "h": 320, "at": "attacking", "pop": 1}],
-     ["mate", {"x": 185, "y": -905, "s": 0.24, "at": "attacking", "pop": 1, "pose": "cheer", "face": "happy"}]]}]},
-  {"type": "toon", "narration": "So he waits. He walks up and down. Minutes go by. Still nobody. Wow. We must be really good today.", "shots": [
-    {"bg": "pitch grey empty", "cam": [0, -640, 1.0], "hit": "wow", "snd": [["cc0:clock-tick", "minutes", 0.45], ["cc0:clock-tick", "still", 0.45]], "items": [
-     ["goal", {"x": 0, "y": -100, "w": 800, "h": 500}],
-     ["sam", {"x": [[0, 0], ["walks", -200], ["down", 200], ["by", 0]], "flip": [[0, 0], ["walks", 1], ["up", 0], ["down", 1], ["by", 0]], "s": 1, "pose": [[0, "stand"], ["he#2", "walk"], ["minutes", "stand"], ["wow", "arms"]], "face": [[0, "focus"], ["still", "worry"], ["wow", "smug"]]}],
-     ["fog", {"v": 0.55}],
-     ["clock", {"x": 260, "y": -980, "size": 150, "min": [["he#2", 0], ["wow", 0.25]]}]]}]},
-  {"type": "toon", "narration": "Then a shape comes out of the fog. It's a policeman. \"What on earth are you doing here? The game stopped a quarter of an hour ago!\"", "shots": [
-    {"bg": "pitch grey empty", "cam": [0, -720, 1.03], "hit": "policeman", "snd": [["cc0:riser-short-2s", 0, 0.3]], "items": [
-     ["sam", {"x": -230, "s": 1, "pose": [[0, "goalie"], ["policeman", "stand"], ["stopped", "cover"]], "face": [[0, "focus"], ["policeman", "flat"], ["stopped", "shock"]]}],
-     ["cop", {"x": [[0, 520], ["fog", 240]], "s": 1, "flip": 1, "sil": true, "to": "policeman", "pose": [[0, "walk"], ["fog", "stand"]]}],
-     ["cop", {"x": 240, "s": 1, "flip": 1, "at": "policeman", "pose": [["policeman", "stand"], ["what", "shrug"], ["stopped", "point"]], "face": [["policeman", "flat"], ["what", "shock"]]}],
-     ["fog", {"v": [[0, 0.7], ["policeman", 0.4]]}],
-     ["bubble", {"s": "WHAT ARE YOU|DOING HERE?", "x": 60, "y": -1130, "px": 90, "at": "what", "to": "the#2", "pop": 1, "tail": 1}],
-     ["bubble", {"s": "IT'S OVER!", "x": 80, "y": -1110, "px": 120, "at": "stopped", "pop": 1, "tail": 1}]]}]},
-  {"type": "toon", "narration": "Everybody left. The whole field is empty. His teammates are in the dressing room, laughing.", "shots": [
-    {"bg": {"place": "room", "lockers": "#8A2A2A", "wall": "#C9B48A"}, "cam": [0, -660, 1.0], "hit": "laughing", "items": [
-     ["mate", {"x": -290, "s": 0.95, "pose": [[0, "point"], ["laughing", "cheer"]], "face": "happy"}],
-     ["mate2", {"x": 0, "y": 30, "s": 0.95, "pose": [[0, "arms"], ["laughing", "crouch"]], "face": "happy"}],
-     ["sam", {"x": 300, "s": 0.95, "flip": 1, "at": "dressing", "slide": "r", "pose": "hips", "face": "angry"}],
-     ["text", {"s": "HA HA HA", "y": -1090, "px": 170, "col": "cap", "at": "laughing", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Today, there's a statue of him outside Charlton's stadium. And yes. He's still standing there. Alone. Because...", "shots": [
-    {"bg": {"place": "road", "snow": 0, "time": "grey"}, "cam": [0, -560, 1.05], "items": [
-     ["stage", {"x": 0, "y": 20, "w": 480, "h": 200, "col": "#8C93A3", "s": "SAM", "px": 110}],
-     ["sam", {"x": 0, "y": -170, "s": 0.92, "c1": "#8A7A4A", "leg": "#7A6A3E", "sock": "#7A6A3E", "gloveN": "#9A8A56", "gloveF": "#9A8A56", "skin": "#A8965E", "hairc": "#7A6A3E", "pose": "hips", "face": "flat"}],
-     ["fog", {"v": [[0, 0.1], ["standing", 0.4]]}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This goalkeeper guarded his goal, for fifteen minutes, after the game was over.",
+   "shots": [
+    {
+     "bg": "pitch grey empty",
+     "cam": [
+      0,
+      -560,
+      1.05
+     ],
+     "hit": "over",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -100,
+        "w": 800,
+        "h": 500
+       }
+      ],
+      [
+       "sam",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "game",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "game",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "fog",
+       {
+        "v": [
+         [
+          0,
+          0.35
+         ],
+         [
+          "after",
+          0.7
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELLO?",
+        "y": -1060,
+        "px": 180,
+        "col": "cap",
+        "at": "over",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Christmas Day, {1937|nineteen thirty-seven}. Chelsea against Charlton. And the fog, is getting, thicker.",
+   "shots": [
+    {
+     "bg": "pitch grey",
+     "items": [
+      [
+       "text",
+       {
+        "s": "DEC 25, 1937",
+        "y": -1100,
+        "px": 150,
+        "col": "cap",
+        "to": "and",
+        "pop": 1
+       }
+      ],
+      [
+       "mate",
+       {
+        "x": -190,
+        "s": 0.95,
+        "pose": "run",
+        "face": "focus"
+       }
+      ],
+      [
+       "man",
+       {
+        "who": "sc-blue",
+        "num": "7",
+        "skin": 0,
+        "x": 210,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "run",
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "x": 10,
+        "y": -40,
+        "size": 42,
+        "spin": 6
+       }
+      ],
+      [
+       "fog",
+       {
+        "v": [
+         [
+          0,
+          0.1
+         ],
+         [
+          "fog",
+          0.3
+         ],
+         [
+          "thicker",
+          0.85
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In goal, Sam Bartram can't see a thing. He thinks, great. My team is attacking. They must be all over them.",
+   "shots": [
+    {
+     "bg": "pitch grey",
+     "cam": [
+      0,
+      -660,
+      1.0
+     ],
+     "hit": "great",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -100,
+        "w": 800,
+        "h": 500
+       }
+      ],
+      [
+       "sam",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "great",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "great",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "fog",
+       {
+        "v": 0.55
+       }
+      ],
+      [
+       "thought",
+       {
+        "x": 190,
+        "y": -1010,
+        "w": 440,
+        "h": 320,
+        "at": "attacking",
+        "pop": 1
+       }
+      ],
+      [
+       "mate",
+       {
+        "x": 185,
+        "y": -905,
+        "s": 0.24,
+        "at": "attacking",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he waits. He walks up and down. Minutes go by. Still nobody. Wow. We must be really good today.",
+   "shots": [
+    {
+     "bg": "pitch grey empty",
+     "cam": [
+      0,
+      -640,
+      1.0
+     ],
+     "hit": "wow",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "minutes",
+       0.45
+      ],
+      [
+       "cc0:clock-tick",
+       "still",
+       0.45
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -100,
+        "w": 800,
+        "h": 500
+       }
+      ],
+      [
+       "sam",
+       {
+        "x": [
+         [
+          0,
+          0
+         ],
+         [
+          "walks",
+          -200
+         ],
+         [
+          "down",
+          200
+         ],
+         [
+          "by",
+          0
+         ]
+        ],
+        "flip": [
+         [
+          0,
+          0
+         ],
+         [
+          "walks",
+          1
+         ],
+         [
+          "up",
+          0
+         ],
+         [
+          "down",
+          1
+         ],
+         [
+          "by",
+          0
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "he#2",
+          "walk"
+         ],
+         [
+          "minutes",
+          "stand"
+         ],
+         [
+          "wow",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "still",
+          "worry"
+         ],
+         [
+          "wow",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "fog",
+       {
+        "v": 0.55
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 260,
+        "y": -980,
+        "size": 150,
+        "min": [
+         [
+          "he#2",
+          0
+         ],
+         [
+          "wow",
+          0.25
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then a shape comes out of the fog. It's a policeman. \"What on earth are you doing here? The game stopped a quarter of an hour ago!\"",
+   "shots": [
+    {
+     "bg": "pitch grey empty",
+     "cam": [
+      0,
+      -720,
+      1.03
+     ],
+     "hit": "policeman",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       0,
+       0.3
+      ]
+     ],
+     "items": [
+      [
+       "sam",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "policeman",
+          "stand"
+         ],
+         [
+          "stopped",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "policeman",
+          "flat"
+         ],
+         [
+          "stopped",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": [
+         [
+          0,
+          520
+         ],
+         [
+          "fog",
+          240
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "sil": true,
+        "to": "policeman",
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "fog",
+          "stand"
+         ]
+        ]
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 240,
+        "s": 1,
+        "flip": 1,
+        "at": "policeman",
+        "pose": [
+         [
+          "policeman",
+          "stand"
+         ],
+         [
+          "what",
+          "shrug"
+         ],
+         [
+          "stopped",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          "policeman",
+          "flat"
+         ],
+         [
+          "what",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "fog",
+       {
+        "v": [
+         [
+          0,
+          0.7
+         ],
+         [
+          "policeman",
+          0.4
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WHAT ARE YOU|DOING HERE?",
+        "x": 60,
+        "y": -1130,
+        "px": 90,
+        "at": "what",
+        "to": "the#2",
+        "pop": 1,
+        "tail": 1
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "IT'S OVER!",
+        "x": 80,
+        "y": -1110,
+        "px": 120,
+        "at": "stopped",
+        "pop": 1,
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Everybody left. The whole field is empty. His teammates are in the dressing room, laughing.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "lockers": "#8A2A2A",
+      "wall": "#C9B48A"
+     },
+     "cam": [
+      0,
+      -660,
+      1.0
+     ],
+     "hit": "laughing",
+     "items": [
+      [
+       "mate",
+       {
+        "x": -290,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "laughing",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "mate2",
+       {
+        "x": 0,
+        "y": 30,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "laughing",
+          "crouch"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "sam",
+       {
+        "x": 300,
+        "s": 0.95,
+        "flip": 1,
+        "at": "dressing",
+        "slide": "r",
+        "pose": "hips",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA HA",
+        "y": -1090,
+        "px": 170,
+        "col": "cap",
+        "at": "laughing",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, there's a statue of him outside Charlton's stadium. And yes. He's still standing there. Alone. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "snow": 0,
+      "time": "grey"
+     },
+     "cam": [
+      0,
+      -560,
+      1.05
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": 20,
+        "w": 480,
+        "h": 200,
+        "col": "#8C93A3",
+        "s": "SAM",
+        "px": 110
+       }
+      ],
+      [
+       "sam",
+       {
+        "x": 0,
+        "y": -170,
+        "s": 0.92,
+        "c1": "#8A7A4A",
+        "leg": "#7A6A3E",
+        "sock": "#7A6A3E",
+        "gloveN": "#9A8A56",
+        "gloveF": "#9A8A56",
+        "skin": "#A8965E",
+        "hairc": "#7A6A3E",
+        "pose": "hips",
+        "face": "flat"
+       }
+      ],
+      [
+       "fog",
+       {
+        "v": [
+         [
+          0,
+          0.1
+         ],
+         [
+          "standing",
+          0.4
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-bartram-s1.narrator.mp3",
+  "words": "st-bartram-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,72 +5,727 @@
  "id": "st-pickles-s1",
  "title": "The Dog That Found the Stolen World Cup #shorts",
  "summary": "March 1966: the World Cup trophy was stolen in London four months before the tournament. A week later a dog called Pickles found it, wrapped in newspaper, next to a parked car.",
- "tags": ["pickles the dog", "stolen world cup", "1966 world cup", "jules rimet trophy", "england 1966", "weird football facts", "soccer stories"],
+ "tags": [
+  "pickles the dog",
+  "stolen world cup",
+  "1966 world cup",
+  "jules rimet trophy",
+  "england 1966",
+  "weird football facts",
+  "soccer stories"
+ ],
  "sources": [
   "The theft on 20 March 1966 at Methodist Central Hall, the ransom note for 15,000 pounds, the find on 27 March by David Corbett's dog, and the reward (Wikipedia, Pickles (dog)): https://en.wikipedia.org/wiki/Pickles_(dog)"
  ],
  "cast": {
   "cop": "cop",
-  "dave": {"base": "man", "c1": "#5B6E4A", "leg": "#3A3A46", "hairc": 0},
-  "eng": {"base": "sc-red", "num": "6", "skin": 0, "hairc": 2},
-  "thief": {"base": "man2", "c1": "#26232F", "leg": "#26232F", "hat": "flat", "hatc": "#26232F", "skin": 1},
-  "boss": {"base": "suit", "fat": 1}
+  "dave": {
+   "base": "man",
+   "c1": "#5B6E4A",
+   "leg": "#3A3A46",
+   "hairc": 0
+  },
+  "eng": {
+   "base": "sc-red",
+   "num": "6",
+   "skin": 0,
+   "hairc": 2
+  },
+  "thief": {
+   "base": "man2",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "hat": "flat",
+   "hatc": "#26232F",
+   "skin": 1
+  },
+  "boss": {
+   "base": "suit",
+   "fat": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A dog named Pickles found the stolen World Cup.", "shots": [
-    {"bg": "street", "cam": [0, -430, 1.25], "hit": "stolen", "snd": [["cc0:success-chime", "found", 0.4]], "items": [
-     ["dog", {"x": -140, "s": 1.3}],
-     ["glow", {"x": 270, "y": -260, "size": 420}],
-     ["wcup", {"x": 270, "s": 1.2}],
-     ["text", {"s": "GOOD BOY", "y": -850, "px": 150, "col": "cap", "at": "found", "pop": 1}]]}]},
-  {"type": "toon", "narration": "London, {1966|nineteen sixty-six}. The World Cup starts in four months. The trophy is on show, with guards all around.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B2A3A", "floor": "#3A1A22"}, "items": [
-     ["stage", {"x": 0, "y": -10, "w": 260, "h": 330, "col": "#E9D9C0"}],
-     ["glow", {"x": 0, "y": -480, "size": 380}],
-     ["wcup", {"x": 0, "y": -340, "s": 1.05}],
-     ["cop", {"x": -300, "s": 0.95, "pose": "hips", "face": "smug"}],
-     ["cop", {"x": 300, "s": 0.95, "flip": 1, "skin": 1, "pose": "hips", "face": "smug"}],
-     ["text", {"s": "1966", "y": -1120, "px": 200, "col": "cap", "pop": 1, "to": "trophy"}]]}]},
-  {"type": "toon", "narration": "And, somebody steals it. The police look everywhere. A man asks for fifteen thousand pounds. They catch him. Still no Cup.", "shots": [
-    {"bg": {"place": "room", "wall": "#3A1A2A", "floor": "#22101A"}, "hit": "steals", "snd": [["cc0:whoosh-short", "steals", 0.5]], "items": [
-     ["stage", {"x": 0, "y": -10, "w": 260, "h": 330, "col": "#E9D9C0"}],
-     ["wcup", {"x": [[0, 0], ["steals", 0], ["it", 700]], "y": [[0, -340], ["steals", -340], ["it", -420]], "s": 1.05}],
-     ["thief", {"x": [[0, -260], ["steals", -60], ["it", 640]], "y": 40, "s": 0.95, "pose": "run", "face": "smug"}],
-     ["text", {"s": "GONE!", "y": -1100, "px": 220, "col": "bad", "at": "it", "pop": 1}]]},
-    {"at": "the", "bg": "street night", "hit": "catch", "items": [
-     ["cop", {"x": -250, "s": 0.95, "pose": [["start", "eyes"], ["catch", "point"], ["still", "shrug"]], "face": [["start", "focus"], ["catch", "yell"], ["still", "worry"]]}],
-     ["thief", {"x": 200, "s": 0.95, "flip": 1, "at": "man", "pop": 1, "pose": [["man", "hips"], ["catch", "cheer"], ["still", "shrug"]], "face": [["man", "smug"], ["catch", "shock"]]}],
-     ["text", {"s": "£15,000", "y": -1100, "px": 190, "col": "good", "at": "fifteen", "to": "still", "pop": 1}],
-     ["text", {"s": "NO CUP", "y": -1100, "px": 200, "col": "bad", "at": "still", "pop": 1}]]}]},
-  {"type": "toon", "narration": "A week later, David Corbett walks his dog. Pickles starts sniffing, at something by a parked car. It's wrapped in newspaper.", "shots": [
-    {"bg": "street night", "cam": [0, -600, 1.0], "hit": "pickles", "items": [
-     ["car", {"x": 380, "y": -20, "s": 0.9, "at": "pickles", "slide": "r"}],
-     ["parcel", {"x": 150, "y": 30, "s": 1.0, "at": "pickles"}],
-     ["dave", {"x": [[0, -420], ["dog", -300]], "s": 0.95, "pose": [[0, "walk"], ["dog", "stand"], ["something", "think"]], "face": [[0, "flat"], ["something", "worry"]]}],
-     ["dog", {"x": [[0, -190], ["dog", -80], ["sniffing", 0]], "y": 50, "s": 1.05}],
-     ["bubble", {"s": "SNIFF SNIFF", "x": 10, "y": -470, "px": 72, "at": "sniffing", "to": "wrapped", "pop": 1}]]}]},
-  {"type": "toon", "narration": "He opens it, and it's the World Cup. The dog did it! In one week.", "shots": [
-    {"bg": "street night", "cam": [0, -560, 1.08], "hit": "world", "snd": [["cc0:success-chime", "world", 0.5]], "items": [
-     ["glow", {"x": 170, "y": -260, "size": 560, "at": "world"}],
-     ["parcel", {"x": 170, "y": 0, "s": 1.2, "to": "world"}],
-     ["wcup", {"x": 170, "s": 1.35, "at": "world", "pop": 1}],
-     ["dave", {"x": -230, "s": 1, "pose": [[0, "crouch"], ["world", "cheer"]], "face": [[0, "worry"], ["world", "shock"]]}],
-     ["dog", {"x": -20, "y": 60, "s": 1.05}],
-     ["text", {"s": "WORLD CUP!", "y": -1070, "px": 160, "col": "cap", "at": "world", "pop": 1}],
-     ["confetti", {"at": "dog"}]]}]},
-  {"type": "toon", "narration": "Pickles becomes a star. He's in a movie. And when England wins the Cup, he goes to the party.", "shots": [
-    {"bg": "plain", "cam": [0, -560, 1.05], "hit": "england", "snd": [["crowd", "wins", 0.5]], "items": [
-     ["rays", {"y": -350}],
-     ["dog", {"x": -20, "y": 20, "s": 1.25}],
-     ["eng", {"x": -400, "s": 0.95, "at": "england", "pop": 1, "pose": "cheer", "face": "happy"}],
-     ["eng", {"num": "10", "skin": 1, "x": 400, "s": 0.95, "flip": 1, "at": "wins", "pop": 1, "pose": "cheer", "face": "yell"}],
-     ["text", {"s": "MOVIE STAR", "y": -1050, "px": 160, "col": "cap", "at": "star", "to": "and", "pop": 1}],
-     ["text", {"s": "CHAMPIONS", "y": -1050, "px": 170, "col": "good", "at": "wins", "pop": 1}],
-     ["confetti", {"at": "wins"}]]}]},
-  {"type": "toon", "narration": "England hasn't won it since. Maybe they just need...", "shots": [
-    {"bg": "street", "cam": [0, -430, 1.25], "items": [
-     ["dog", {"x": -140, "s": 1.3}],
-     ["thought", {"x": 210, "y": -660, "w": 380, "h": 300, "at": "need", "pop": 1}],
-     ["wcup", {"x": 210, "y": -580, "s": 0.55, "at": "need", "pop": 1}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A dog named Pickles found the stolen World Cup.",
+   "shots": [
+    {
+     "bg": "street",
+     "cam": [
+      0,
+      -430,
+      1.25
+     ],
+     "hit": "stolen",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "found",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "dog",
+       {
+        "x": -140,
+        "s": 1.3
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 270,
+        "y": -260,
+        "size": 420
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": 270,
+        "s": 1.2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOOD BOY",
+        "y": -850,
+        "px": 150,
+        "col": "cap",
+        "at": "found",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "London, {1966|nineteen sixty-six}. The World Cup starts in four months. The trophy is on show, with guards all around.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B2A3A",
+      "floor": "#3A1A22"
+     },
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -10,
+        "w": 260,
+        "h": 330,
+        "col": "#E9D9C0"
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -480,
+        "size": 380
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": 0,
+        "y": -340,
+        "s": 1.05
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": -300,
+        "s": 0.95,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 300,
+        "s": 0.95,
+        "flip": 1,
+        "skin": 1,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1966",
+        "y": -1120,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "to": "trophy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And, somebody steals it. The police look everywhere. A man asks for fifteen thousand pounds. They catch him. Still no Cup.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#3A1A2A",
+      "floor": "#22101A"
+     },
+     "hit": "steals",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "steals",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -10,
+        "w": 260,
+        "h": 330,
+        "col": "#E9D9C0"
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": [
+         [
+          0,
+          0
+         ],
+         [
+          "steals",
+          0
+         ],
+         [
+          "it",
+          700
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -340
+         ],
+         [
+          "steals",
+          -340
+         ],
+         [
+          "it",
+          -420
+         ]
+        ],
+        "s": 1.05
+       }
+      ],
+      [
+       "thief",
+       {
+        "x": [
+         [
+          0,
+          -260
+         ],
+         [
+          "steals",
+          -60
+         ],
+         [
+          "it",
+          640
+         ]
+        ],
+        "y": 40,
+        "s": 0.95,
+        "pose": "run",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE!",
+        "y": -1100,
+        "px": 220,
+        "col": "bad",
+        "at": "it",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "the",
+     "bg": "street night",
+     "hit": "catch",
+     "items": [
+      [
+       "cop",
+       {
+        "x": -250,
+        "s": 0.95,
+        "pose": [
+         [
+          "start",
+          "eyes"
+         ],
+         [
+          "catch",
+          "point"
+         ],
+         [
+          "still",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "catch",
+          "yell"
+         ],
+         [
+          "still",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "thief",
+       {
+        "x": 200,
+        "s": 0.95,
+        "flip": 1,
+        "at": "man",
+        "pop": 1,
+        "pose": [
+         [
+          "man",
+          "hips"
+         ],
+         [
+          "catch",
+          "cheer"
+         ],
+         [
+          "still",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "man",
+          "smug"
+         ],
+         [
+          "catch",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "£15,000",
+        "y": -1100,
+        "px": 190,
+        "col": "good",
+        "at": "fifteen",
+        "to": "still",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO CUP",
+        "y": -1100,
+        "px": 200,
+        "col": "bad",
+        "at": "still",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A week later, David Corbett walks his dog. Pickles starts sniffing, at something by a parked car. It's wrapped in newspaper.",
+   "shots": [
+    {
+     "bg": "street night",
+     "cam": [
+      0,
+      -600,
+      1.0
+     ],
+     "hit": "pickles",
+     "items": [
+      [
+       "car",
+       {
+        "x": 380,
+        "y": -20,
+        "s": 0.9,
+        "at": "pickles",
+        "slide": "r"
+       }
+      ],
+      [
+       "parcel",
+       {
+        "x": 150,
+        "y": 30,
+        "s": 1.0,
+        "at": "pickles"
+       }
+      ],
+      [
+       "dave",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "dog",
+          -300
+         ]
+        ],
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "dog",
+          "stand"
+         ],
+         [
+          "something",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "something",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": [
+         [
+          0,
+          -190
+         ],
+         [
+          "dog",
+          -80
+         ],
+         [
+          "sniffing",
+          0
+         ]
+        ],
+        "y": 50,
+        "s": 1.05
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "SNIFF SNIFF",
+        "x": 10,
+        "y": -470,
+        "px": 72,
+        "at": "sniffing",
+        "to": "wrapped",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He opens it, and it's the World Cup. The dog did it! In one week.",
+   "shots": [
+    {
+     "bg": "street night",
+     "cam": [
+      0,
+      -560,
+      1.08
+     ],
+     "hit": "world",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "world",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -260,
+        "size": 560,
+        "at": "world"
+       }
+      ],
+      [
+       "parcel",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.2,
+        "to": "world"
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": 170,
+        "s": 1.35,
+        "at": "world",
+        "pop": 1
+       }
+      ],
+      [
+       "dave",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "world",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "world",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": -20,
+        "y": 60,
+        "s": 1.05
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORLD CUP!",
+        "y": -1070,
+        "px": 160,
+        "col": "cap",
+        "at": "world",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "dog"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Pickles becomes a star. He's in a movie. And when England wins the Cup, he goes to the party.",
+   "shots": [
+    {
+     "bg": "plain",
+     "cam": [
+      0,
+      -560,
+      1.05
+     ],
+     "hit": "england",
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "rays",
+       {
+        "y": -350
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": -20,
+        "y": 20,
+        "s": 1.25
+       }
+      ],
+      [
+       "eng",
+       {
+        "x": -400,
+        "s": 0.95,
+        "at": "england",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "eng",
+       {
+        "num": "10",
+        "skin": 1,
+        "x": 400,
+        "s": 0.95,
+        "flip": 1,
+        "at": "wins",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MOVIE STAR",
+        "y": -1050,
+        "px": 160,
+        "col": "cap",
+        "at": "star",
+        "to": "and",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS",
+        "y": -1050,
+        "px": 170,
+        "col": "good",
+        "at": "wins",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "wins"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "England hasn't won it since. Maybe they just need...",
+   "shots": [
+    {
+     "bg": "street",
+     "cam": [
+      0,
+      -430,
+      1.25
+     ],
+     "items": [
+      [
+       "dog",
+       {
+        "x": -140,
+        "s": 1.3
+       }
+      ],
+      [
+       "thought",
+       {
+        "x": 210,
+        "y": -660,
+        "w": 380,
+        "h": 300,
+        "at": "need",
+        "pop": 1
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": 210,
+        "y": -580,
+        "s": 0.55,
+        "at": "need",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-pickles-s1.narrator.mp3",
+  "words": "st-pickles-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

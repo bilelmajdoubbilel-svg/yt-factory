@@ -5,59 +5,714 @@
  "id": "st-cards-s1",
  "title": "Red Cards Came From a Traffic Light #shorts",
  "summary": "After a chaotic match at the 1966 World Cup, referee boss Ken Aston stopped at a traffic light in London and had an idea: yellow, then red. The cards were first used at the 1970 World Cup.",
- "tags": ["red card", "yellow card", "ken aston", "1966 world cup", "1970 world cup", "weird football facts", "soccer stories"],
+ "tags": [
+  "red card",
+  "yellow card",
+  "ken aston",
+  "1966 world cup",
+  "1970 world cup",
+  "weird football facts",
+  "soccer stories"
+ ],
  "sources": [
   "Ken Aston, the traffic light on Kensington High Street and the first use in 1970 (Wikipedia, Penalty card): https://en.wikipedia.org/wiki/Penalty_card"
  ],
  "cast": {
-  "ref": {"base": "sc-ref"},
-  "ken": {"base": "suit", "stache": 1},
-  "hilda": {"base": "woman", "c1": "#8A6BB8", "leg": "#6A4E90", "skin": 0, "hairc": 2},
-  "blue": {"base": "sc-blue", "num": "4", "skin": 1},
-  "red": {"base": "sc-red", "num": "8", "skin": 0}
+  "ref": {
+   "base": "sc-ref"
+  },
+  "ken": {
+   "base": "suit",
+   "stache": 1
+  },
+  "hilda": {
+   "base": "woman",
+   "c1": "#8A6BB8",
+   "leg": "#6A4E90",
+   "skin": 0,
+   "hairc": 2
+  },
+  "blue": {
+   "base": "sc-blue",
+   "num": "4",
+   "skin": 1
+  },
+  "red": {
+   "base": "sc-red",
+   "num": "8",
+   "skin": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Red cards exist, because of a traffic light.", "shots": [
-    {"bg": "street", "cam": [0, -620, 1.0], "hit": "traffic", "snd": [["whistle", 0.05, 0.4]], "items": [
-     ["light", {"x": 230, "y": -340, "on": [[0, "yellow"], ["traffic", "red"]], "s": 1.1}],
-     ["ref", {"x": -180, "s": 1, "pose": "cheer", "face": "yell", "hold": ["card", {"y": -80}, "F"]}],
-     ["text", {"s": "SAME THING?", "y": -1130, "px": 140, "col": "cap", "at": "light", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Before that, referees just talked. You're in trouble. What? You're out! But what if the player speaks another language?", "shots": [
-    {"bg": "pitch", "cam": [0, -720, 1.02], "hit": "out", "items": [
-     ["ref", {"x": -210, "s": 1, "pose": [[0, "point"], ["out", "yell"], ["speaks", "shrug"]], "face": [[0, "angry"], ["out", "yell"], ["speaks", "worry"]]}],
-     ["blue", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "hips"], ["what", "shrug"]], "face": [[0, "flat"], ["what", "shock"]]}],
-     ["bubble", {"s": "OUT!", "x": -90, "y": -1110, "px": 140, "at": "out", "to": "speaks", "pop": 1}],
-     ["bubble", {"s": "???", "x": 130, "y": -1110, "px": 150, "at": "speaks", "pop": 1, "tail": 1}]]}]},
-  {"type": "toon", "narration": "World Cup, {1966|nineteen sixty-six}. England against Argentina. Total chaos. Nobody is sure who's in trouble.", "shots": [
-    {"bg": "pitch", "hit": "chaos", "snd": [["whistle", "chaos", 0.5]], "items": [
-     ["red", {"x": -300, "s": 0.95, "pose": [[0, "stand"], ["total", "yell"]], "face": "yell"}],
-     ["ref", {"x": 0, "y": -30, "s": 0.95, "pose": [[0, "hips"], ["total", "cover"]], "face": "shock"}],
-     ["blue", {"x": 300, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["total", "point"]], "face": "angry"}],
-     ["text", {"s": "1966", "y": -1090, "px": 200, "col": "cap", "to": "total", "pop": 1}],
-     ["text", {"s": "CHAOS", "y": -1090, "px": 220, "col": "bad", "at": "chaos", "pop": 1, "shake": ["chaos", 16, 0.7]}]]}]},
-  {"type": "toon", "narration": "Ken Aston is in charge of the referees. He drives home, thinking. And he stops, at a traffic light. Yellow. Red. Wait!", "shots": [
-    {"bg": "street night", "cam": [0, -560, 1.0], "hit": ["red", "wait"], "snd": [["cc0:success-chime", "wait", 0.45]], "items": [
-     ["light", {"x": 330, "y": -330, "s": 0.95, "on": [[0, "green"], ["yellow", "yellow"], ["red", "red"]]}],
-     ["car", {"x": [[0, -700], ["stops", -90]], "y": 40, "s": 1.0, "col": "#2F5F8A", "roll": [[0, 7], ["stops", 0]]}],
-     ["thought", {"x": -90, "y": -780, "w": 420, "h": 320, "at": "wait", "pop": 1}],
-     ["card", {"x": -160, "y": -780, "col": "#FFD23A", "s": 1.0, "at": "wait", "pop": 1}],
-     ["card", {"x": -20, "y": -780, "s": 1.0, "at": "wait", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Yellow means careful. Red means stop. Everybody on earth knows that! So he tells his wife, Hilda. And she cuts out two cards.", "shots": [
-    {"bg": {"place": "room", "wall": "#5F7F8A", "floor": "#6B4E36"}, "cam": [0, -700, 1.02], "hit": "cards", "snd": [["cc0:paper-rip", "cuts", 0.45]], "items": [
-     ["ken", {"x": -230, "s": 1, "pose": [[0, "arms"], ["tells", "point"]], "face": "happy"}],
-     ["hilda", {"x": 220, "s": 1, "flip": 1, "at": "wife", "pop": 1, "pose": [["wife", "think"], ["cuts", "hold"]], "face": [["wife", "flat"], ["cuts", "smug"]]}],
-     ["card", {"x": -90, "y": -1080, "col": "#FFD23A", "s": 1.4, "at": "careful", "to": "so", "pop": 1}],
-     ["card", {"x": 130, "y": -1080, "s": 1.4, "at": "stop", "to": "so", "pop": 1}],
-     ["card", {"x": -70, "y": -1080, "col": "#FFD23A", "s": 1.4, "at": "two", "pop": 1}],
-     ["card", {"x": 130, "y": -1080, "s": 1.4, "at": "cards", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Four years later, they're at the World Cup in Mexico. No words needed. In any language.", "shots": [
-    {"bg": "pitch", "cam": [0, -660, 1.0], "hit": "words", "snd": [["whistle", "no", 0.4]], "items": [
-     ["text", {"s": "MEXICO 1970", "y": -1110, "px": 140, "col": "cap", "to": "no", "pop": 1}],
-     ["ref", {"x": -170, "s": 1, "pose": [[0, "stand"], ["no", "cheer"]], "face": [[0, "flat"], ["no", "yell"]], "hold": ["card", {"col": "#FFD23A", "y": -80}, "F"]}],
-     ["blue", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "arms"], ["no", "sad"]], "face": [[0, "angry"], ["no", "sad"]]}]]}]},
-  {"type": "toon", "narration": "So the next time a player gets sent off, blame London traffic. Because...", "shots": [
-    {"bg": "street", "cam": [0, -620, 1.0], "items": [
-     ["light", {"x": 230, "y": -340, "on": [[0, "green"], ["blame", "yellow"], ["because", "red"]], "s": 1.1}],
-     ["ref", {"x": -180, "s": 1, "pose": [[0, "hips"], ["because", "cheer"]], "face": "smug", "hold": ["card", {"y": -80}, "F"]}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Red cards exist, because of a traffic light.",
+   "shots": [
+    {
+     "bg": "street",
+     "cam": [
+      0,
+      -620,
+      1.0
+     ],
+     "hit": "traffic",
+     "snd": [
+      [
+       "whistle",
+       0.05,
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "light",
+       {
+        "x": 230,
+        "y": -340,
+        "on": [
+         [
+          0,
+          "yellow"
+         ],
+         [
+          "traffic",
+          "red"
+         ]
+        ],
+        "s": 1.1
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": "cheer",
+        "face": "yell",
+        "hold": [
+         "card",
+         {
+          "y": -80
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAME THING?",
+        "y": -1130,
+        "px": 140,
+        "col": "cap",
+        "at": "light",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Before that, referees just talked. You're in trouble. What? You're out! But what if the player speaks another language?",
+   "shots": [
+    {
+     "bg": "pitch",
+     "cam": [
+      0,
+      -720,
+      1.02
+     ],
+     "hit": "out",
+     "items": [
+      [
+       "ref",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "out",
+          "yell"
+         ],
+         [
+          "speaks",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "out",
+          "yell"
+         ],
+         [
+          "speaks",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "blue",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "what",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "what",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "OUT!",
+        "x": -90,
+        "y": -1110,
+        "px": 140,
+        "at": "out",
+        "to": "speaks",
+        "pop": 1
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "???",
+        "x": 130,
+        "y": -1110,
+        "px": 150,
+        "at": "speaks",
+        "pop": 1,
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "World Cup, {1966|nineteen sixty-six}. England against Argentina. Total chaos. Nobody is sure who's in trouble.",
+   "shots": [
+    {
+     "bg": "pitch",
+     "hit": "chaos",
+     "snd": [
+      [
+       "whistle",
+       "chaos",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "red",
+       {
+        "x": -300,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "total",
+          "yell"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 0,
+        "y": -30,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "total",
+          "cover"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "blue",
+       {
+        "x": 300,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "total",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1966",
+        "y": -1090,
+        "px": 200,
+        "col": "cap",
+        "to": "total",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAOS",
+        "y": -1090,
+        "px": 220,
+        "col": "bad",
+        "at": "chaos",
+        "pop": 1,
+        "shake": [
+         "chaos",
+         16,
+         0.7
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Ken Aston is in charge of the referees. He drives home, thinking. And he stops, at a traffic light. Yellow. Red. Wait!",
+   "shots": [
+    {
+     "bg": "street night",
+     "cam": [
+      0,
+      -560,
+      1.0
+     ],
+     "hit": [
+      "red",
+      "wait"
+     ],
+     "snd": [
+      [
+       "cc0:success-chime",
+       "wait",
+       0.45
+      ]
+     ],
+     "items": [
+      [
+       "light",
+       {
+        "x": 330,
+        "y": -330,
+        "s": 0.95,
+        "on": [
+         [
+          0,
+          "green"
+         ],
+         [
+          "yellow",
+          "yellow"
+         ],
+         [
+          "red",
+          "red"
+         ]
+        ]
+       }
+      ],
+      [
+       "car",
+       {
+        "x": [
+         [
+          0,
+          -700
+         ],
+         [
+          "stops",
+          -90
+         ]
+        ],
+        "y": 40,
+        "s": 1.0,
+        "col": "#2F5F8A",
+        "roll": [
+         [
+          0,
+          7
+         ],
+         [
+          "stops",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "thought",
+       {
+        "x": -90,
+        "y": -780,
+        "w": 420,
+        "h": 320,
+        "at": "wait",
+        "pop": 1
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -160,
+        "y": -780,
+        "col": "#FFD23A",
+        "s": 1.0,
+        "at": "wait",
+        "pop": 1
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -20,
+        "y": -780,
+        "s": 1.0,
+        "at": "wait",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Yellow means careful. Red means stop. Everybody on earth knows that! So he tells his wife, Hilda. And she cuts out two cards.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5F7F8A",
+      "floor": "#6B4E36"
+     },
+     "cam": [
+      0,
+      -700,
+      1.02
+     ],
+     "hit": "cards",
+     "snd": [
+      [
+       "cc0:paper-rip",
+       "cuts",
+       0.45
+      ]
+     ],
+     "items": [
+      [
+       "ken",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "tells",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "hilda",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "at": "wife",
+        "pop": 1,
+        "pose": [
+         [
+          "wife",
+          "think"
+         ],
+         [
+          "cuts",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          "wife",
+          "flat"
+         ],
+         [
+          "cuts",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -90,
+        "y": -1080,
+        "col": "#FFD23A",
+        "s": 1.4,
+        "at": "careful",
+        "to": "so",
+        "pop": 1
+       }
+      ],
+      [
+       "card",
+       {
+        "x": 130,
+        "y": -1080,
+        "s": 1.4,
+        "at": "stop",
+        "to": "so",
+        "pop": 1
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -70,
+        "y": -1080,
+        "col": "#FFD23A",
+        "s": 1.4,
+        "at": "two",
+        "pop": 1
+       }
+      ],
+      [
+       "card",
+       {
+        "x": 130,
+        "y": -1080,
+        "s": 1.4,
+        "at": "cards",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Four years later, they're at the World Cup in Mexico. No words needed. In any language.",
+   "shots": [
+    {
+     "bg": "pitch",
+     "cam": [
+      0,
+      -660,
+      1.0
+     ],
+     "hit": "words",
+     "snd": [
+      [
+       "whistle",
+       "no",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "text",
+       {
+        "s": "MEXICO 1970",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "to": "no",
+        "pop": 1
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "no",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "no",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "card",
+         {
+          "col": "#FFD23A",
+          "y": -80
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "blue",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "no",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "no",
+          "sad"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the next time a player gets sent off, blame London traffic. Because...",
+   "shots": [
+    {
+     "bg": "street",
+     "cam": [
+      0,
+      -620,
+      1.0
+     ],
+     "items": [
+      [
+       "light",
+       {
+        "x": 230,
+        "y": -340,
+        "on": [
+         [
+          0,
+          "green"
+         ],
+         [
+          "blame",
+          "yellow"
+         ],
+         [
+          "because",
+          "red"
+         ]
+        ],
+        "s": 1.1
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "because",
+          "cheer"
+         ]
+        ],
+        "face": "smug",
+        "hold": [
+         "card",
+         {
+          "y": -80
+         },
+         "F"
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-cards-s1.narrator.mp3",
+  "words": "st-cards-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
