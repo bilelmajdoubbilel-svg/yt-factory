@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-warner-s1",
+ "title": "He Stocked Shelves, Then Won Super Bowl MVP #shorts",
+ "summary": "Kurt Warner was cut by Green Bay in 1994 and stocked shelves at an Iowa supermarket for $5.50 an hour. In January 2000 he threw for a record 414 yards and was the MVP of Super Bowl XXXIV.",
+ "tags": ["kurt warner", "super bowl mvp", "st louis rams", "underdog stories", "nfl history", "super bowl stories", "nfl facts", "football stories"],
+ "sources": [
+  "Undrafted in 1994, released by Green Bay, the night shift at a Cedar Falls supermarket for $5.50 an hour, arena football 1995 to 1997, Trent Green's preseason injury, 41 touchdowns and the 1999 league MVP, 414 yards in Super Bowl XXXIV, a record at the time, the Hall of Fame in 2017 (Wikipedia, Kurt Warner): https://en.wikipedia.org/wiki/Kurt_Warner",
+  "The supermarket years (Sports Illustrated): https://www.si.com/nfl/2016/01/31/nfl-super-bowl-kurt-warner-hy-vee-grocery-story"
+ ],
+ "thumbnail": {"words": [["$5.50", "yellow"], ["AN HOUR?!", "white"]], "colors": ["#2F8AE0", "#0A1F5A"], "items": [["trophy", {"x": 195, "y": -330, "s": 0.85}], ["clerk", {"x": -110, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "kurt": {"base": "fb-gold", "c1": "#1F3F8A", "leg": "#D9B25A", "num": "13", "hatc": "#1F3F8A", "hats": "#F0B429", "numc": "#F0B429", "sock": "#1F3F8A", "skin": 0},
+  "clerk": {"base": "man", "c1": "#C2322B", "apron": 1, "hairc": 3},
+  "gb": {"base": "fb-green", "num": "4", "skin": 1},
+  "arena": {"base": "fb-blue", "num": "13", "skin": 0},
+  "green": {"base": "fb-gold", "c1": "#1F3F8A", "num": "10", "hatc": "#1F3F8A", "hats": "#F0B429", "numc": "#F0B429", "skin": 0},
+  "coach": {"base": "coach", "c1": "#1F3F8A", "hatc": "#1F3F8A"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Five years before the Super Bowl, this quarterback was stocking shelves, at night.", "shots": [
+    {"bg": {"place": "room", "wall": "#D9A04A", "floor": "#C9BFA8"}, "hit": "quarterback", "cam": [0, -620, 1.0], "snd": [["cc0:drop-item", "shelves", 0.5]], "items": [
+     ["group", {"x": 0, "y": -80, "s": 1.15, "items": [["stage", {"y": -60, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -90, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": -174, "y": -90, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"x": -58, "y": -90, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": 58, "y": -90, "w": 84, "h": 140, "col": "#3FA84E"}], ["stage", {"x": 174, "y": -90, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": 290, "y": -90, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"y": -290, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -320, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": -174, "y": -320, "w": 84, "h": 140, "col": "#3FA84E"}], ["stage", {"x": -58, "y": -320, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": 58, "y": -320, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"x": 174, "y": -320, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": 290, "y": -320, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"y": -520, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -550, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": -174, "y": -550, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"x": -58, "y": -550, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": 58, "y": -550, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"x": 174, "y": -550, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": 290, "y": -550, "w": 84, "h": 140, "col": "#3FA84E"}]]}],
+     ["kurt", {"x": -150, "s": 1, "pose": [[0, "hold"], ["shelves", "up"]], "face": [[0, "tired"], ["shelves", "flat"]], "hold": ["parcel", {}, "both"]}],
+     ["text", {"s": "AISLE 7", "y": -1120, "px": 130, "col": "cap", "pop": 1, "at": "stocking"}]]}]},
+  {"type": "toon", "narration": "{1994|Nineteen ninety-four}. No team drafts Kurt Warner. Green Bay gives him a try. Then sends him home.", "shots": [
+    {"bg": "gridiron day", "hit": "sends", "items": [
+     ["kurt", {"x": [[0, -150], ["sends", -150], ["home", -150], ["home+.6", -900]], "s": 1, "c1": "#1E7A4A", "hatc": "#F0B429", "hats": "#1E7A4A", "pose": [[0, "wave"], ["sends", "sad"], ["home", "walk"]], "face": [[0, "happy"], ["sends", "shock"], ["home", "sad"]]}],
+     ["gb", {"x": 230, "s": 0.95, "flip": 1, "pose": [[0, "cross"], ["sends", "point"]], "face": "flat"}],
+     ["text", {"s": "1994", "y": -1100, "px": 200, "col": "cap", "pop": 1, "to": "green"}],
+     ["text", {"s": "GO HOME", "y": -1100, "px": 160, "col": "bad", "pop": 1, "at": "sends"}]]}]},
+  {"type": "toon", "narration": "So he takes a job in a supermarket, in Iowa. Night shift. {$5.50|Five dollars and fifty cents} an hour.", "shots": [
+    {"bg": {"place": "room", "wall": "#3A3F6B", "floor": "#C9BFA8", "window": -300}, "hit": ["night", "an"], "snd": [["cc0:cash-register-cha-ching", "hour", 0.4]], "items": [
+     ["group", {"x": 140, "y": -60, "s": 0.95, "items": [["stage", {"y": -60, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -90, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": -174, "y": -90, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"x": -58, "y": -90, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": 58, "y": -90, "w": 84, "h": 140, "col": "#3FA84E"}], ["stage", {"x": 174, "y": -90, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": 290, "y": -90, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"y": -290, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -320, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": -174, "y": -320, "w": 84, "h": 140, "col": "#3FA84E"}], ["stage", {"x": -58, "y": -320, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": 58, "y": -320, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"x": 174, "y": -320, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": 290, "y": -320, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"y": -520, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -550, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": -174, "y": -550, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"x": -58, "y": -550, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": 58, "y": -550, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"x": 174, "y": -550, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": 290, "y": -550, "w": 84, "h": 140, "col": "#3FA84E"}]]}],
+     ["clerk", {"x": -240, "s": 1, "pose": [[0, "stand"], ["night", "yell"]], "face": [[0, "flat"], ["night", "tired"]]}],
+     ["sign", {"x": 0, "y": -780, "s": "NIGHT|SHIFT", "px": 100, "post": 0, "col": "#FFD23A", "at": "night", "to": "an", "pop": 1}],
+     ["bill", {"x": 130, "y": -930, "z": 1.9, "s": 1.9, "at": "an", "pop": 1}],
+     ["text", {"s": "$5.50", "y": -1090, "px": 170, "col": "cap", "pop": 1, "x": 130, "at": "an"}]]}]},
+  {"type": "toon", "narration": "Then he plays arena football. Indoors. On a tiny field.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "cam": [0, -460, 1.2], "items": [
+     ["arena", {"x": [[0, -320], ["field", 250]], "s": 0.8, "pose": "run", "face": "focus", "hold": ["ball", {"kind": "football", "size": 40}, "F"]}],
+     ["text", {"s": "TINY", "y": -1050, "px": 220, "col": "cap", "pop": 1, "at": "tiny"}]]}]},
+  {"type": "toon", "narration": "{1999|Nineteen ninety-nine}. He's a backup in St. Louis. Then the starter hurts his knee.", "shots": [
+    {"bg": "gridiron night", "hit": "hurts", "snd": [["boom", "hurts", 0.4]], "items": [
+     ["green", {"x": -60, "s": 1, "pose": [[0, "cock"], ["hurts", "lie"]], "face": [[0, "focus"], ["hurts", "hurt"]]}],
+     ["coach", {"x": 330, "y": 30, "s": 0.95, "flip": 1, "pose": [[0, "cross"], ["hurts", "cover"]], "face": [[0, "flat"], ["hurts", "shock"]]}],
+     ["kurt", {"x": -390, "y": 60, "s": 0.9, "pose": [[0, "sit"], ["knee", "stand"]], "face": [[0, "flat"], ["knee", "worry"]]}],
+     ["text", {"s": "BACKUP", "y": -1050, "px": 110, "col": "cap", "pop": 1, "x": -260, "at": "backup", "to": "then"}]]}]},
+  {"type": "toon", "narration": "So in comes the supermarket guy. And he throws {41|forty-one} touchdowns. He's the league MVP.", "shots": [
+    {"bg": "gridiron night", "hit": ["throws", "mvp"], "snd": [["crowd", "mvp", 0.4]], "items": [
+     ["kurt", {"x": [[0, -600], ["supermarket", -170]], "s": 1, "pose": [[0, "run"], ["supermarket", "hold"], ["throws-.2", "cock"], ["throws", "throw", 0.12], ["mvp", "cheer"]], "face": [[0, "worry"], ["throws", "yell"], ["mvp", "happy"]]}],
+     ["ball", {"kind": "football", "size": 46, "spin": 9, "trail": 1, "at": "throws", "fly": ["throws", "touchdowns", [80, -560], [620, -900], 160]}],
+     ["num", {"v": [["throws", 0], ["touchdowns", 41]], "fmt": "# TOUCHDOWNS", "y": -1110, "px": 140, "at": "throws", "to": "he's"}],
+     ["text", {"s": "MVP", "y": -1080, "px": 250, "col": "cap", "pop": 1, "at": "mvp"}]]}]},
+  {"type": "toon", "narration": "Then, the Super Bowl. {414|Four hundred and fourteen} yards. A new record. He wins. MVP, again!", "shots": [
+    {"bg": "gridiron night", "hit": ["414", "wins"], "snd": [["crowd", "wins", 0.6]], "items": [
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "SUPER BOWL", "v": [[0, "0 YARDS"], ["414", "414 YARDS"], ["wins", "MVP"]], "col": [[0, "led"], ["wins", "good"]]}],
+     ["kurt", {"x": -130, "s": 0.92, "pose": [[0, "cock"], ["414", "throw", 0.12], ["wins", "lift"]], "face": [[0, "focus"], ["wins", "yell"]]}],
+     ["trophy", {"x": 230, "y": -20, "s": 1.0, "at": "wins", "pop": 1}],
+     ["confetti", {"at": "wins"}]]}]},
+  {"type": "toon", "narration": "Today, he's in the Hall of Fame. Not bad. Because...", "shots": [
+    {"bg": {"place": "room", "wall": "#D9A04A", "floor": "#C9BFA8"}, "items": [
+     ["group", {"x": 0, "y": -80, "s": 1.15, "items": [["stage", {"y": -60, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -90, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": -174, "y": -90, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"x": -58, "y": -90, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": 58, "y": -90, "w": 84, "h": 140, "col": "#3FA84E"}], ["stage", {"x": 174, "y": -90, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": 290, "y": -90, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"y": -290, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -320, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": -174, "y": -320, "w": 84, "h": 140, "col": "#3FA84E"}], ["stage", {"x": -58, "y": -320, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": 58, "y": -320, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"x": 174, "y": -320, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": 290, "y": -320, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"y": -520, "w": 720, "h": 30, "col": "#8A8F9C"}], ["stage", {"x": -290, "y": -550, "w": 84, "h": 140, "col": "#B9548A"}], ["stage", {"x": -174, "y": -550, "w": 84, "h": 140, "col": "#FF8A3A"}], ["stage", {"x": -58, "y": -550, "w": 84, "h": 140, "col": "#C2322B"}], ["stage", {"x": 58, "y": -550, "w": 84, "h": 140, "col": "#2F6FD0"}], ["stage", {"x": 174, "y": -550, "w": 84, "h": 140, "col": "#F0B429"}], ["stage", {"x": 290, "y": -550, "w": 84, "h": 140, "col": "#3FA84E"}]]}],
+     ["clerk", {"x": -150, "s": 1, "pose": [[0, "hips"], ["because", "hold"]], "face": [[0, "smug"], ["because", "tired"]]}],
+     ["trophy", {"x": 230, "y": -20, "s": 0.9}],
+     ["text", {"s": "HALL OF FAME", "y": -1120, "px": 110, "col": "cap", "pop": 1, "at": "hall"}]]}]}
+ ]
+}

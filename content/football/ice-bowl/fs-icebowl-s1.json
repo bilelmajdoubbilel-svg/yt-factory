@@ -1,0 +1,83 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-icebowl-s1",
+ "title": "The Whistle Froze to the Referee's Lips #shorts",
+ "summary": "The Ice Bowl, 31 December 1967: about 13 below zero at kickoff in Green Bay. The field heating failed, the referee's metal whistle froze to his lips, and the Packers beat the Cowboys 21-17 with 13 seconds left.",
+ "tags": ["ice bowl", "green bay packers", "dallas cowboys", "1967", "vince lombardi", "coldest nfl game", "nfl history", "football stories"],
+ "sources": [
+  "31 December 1967, about -13 F at kickoff, the broken field heating, the referee's whistle, the voice calls, the band and the seven members taken to hospital, the last drive, 21-17, attendance 50,861 (Wikipedia, Ice Bowl): https://en.wikipedia.org/wiki/Ice_Bowl_(NFL)",
+  "Weather of the day (US National Weather Service, Green Bay): https://www.weather.gov/grb/123167_Icebowl"
+ ],
+ "thumbnail": {"words": [["IT'S", "white", 0.6], ["STUCK!", "red"]], "place": "gridiron snow grey", "colors": ["#4FB3F2", "#0A2A5A"], "items": [["ref", {"x": 0, "pose": "omg", "face": "scream"}], ["whistle", {"x": 95, "y": -600, "s": 0.62, "r": 0, "flip": true}]]},
+ "cast": {
+  "gb": {"base": "fb-green", "num": "15", "hatc": "#F0B429", "hats": "#1E7A4A", "leg": "#F0B429", "skin": 0},
+  "dal": {"base": "fb-white", "num": "74", "hatc": "#C9D3E2", "hats": "#1F4FA0", "numc": "#1F4FA0", "sock": "#1F4FA0", "skin": 4},
+  "ref": {"base": "ref"},
+  "coach": {"base": "suit-brown", "c1": "#8A6A48", "tie": "#1E7A4A", "scarf": "#1E7A4A"},
+  "tuba": {"base": "guard", "c1": "#8A2A2A", "leg": "#F4F6FB", "hatc": "#8A2A2A"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The referee blew his whistle. And it froze to his lips.", "shots": [
+    {"bg": "gridiron snow grey", "cam": [20, -680, 1.15], "hit": "froze", "snd": [["whistle", 0.1, 0.5]], "items": [
+     ["ref", {"x": -40, "s": 1.05, "pose": [[0, "hips"], ["froze", "omg"]], "face": [[0, "focus"], ["froze", "shock"]]}],
+     ["whistle", {"x": 95, "y": -668, "s": 0.55, "flip": 1, "blow": 1, "to": "froze"}],
+     ["whistle", {"x": 95, "y": -668, "s": 0.55, "flip": 1, "at": "froze", "shake": ["froze", 12, 1.2]}],
+     ["snow", {"n": 70}],
+     ["text", {"s": "STUCK", "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "froze"}]]}]},
+  {"type": "toon", "narration": "December {31|thirty-first}, {1967|nineteen sixty-seven}. Green Bay against Dallas, for the title. And it's {13|thirteen} below zero.", "shots": [
+    {"bg": "gridiron snow grey", "hit": "13", "items": [
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "GREEN BAY|DALLAS", "v": "0 - 0", "to": "and"}],
+     ["gb", {"x": -210, "s": 0.92, "pose": "shiver", "face": "worry"}],
+     ["dal", {"x": 210, "s": 0.92, "flip": 1, "pose": "shiver", "face": "hurt"}],
+     ["num", {"v": [["and", 32], ["zero", -13]], "fmt": "#°F", "y": -1000, "px": 320, "col": "#7FD0FF", "at": "and"}],
+     ["snow", {"n": 60}]]}]},
+  {"type": "toon", "narration": "Under the grass, there's a heating system. It breaks. So the field turns into a skating rink.", "shots": [
+    {"bg": "gridiron snow grey", "cam": [-60, -560, 1.0], "hit": "breaks", "snd": [["cc0:error-buzz-soft", "breaks", 0.5]], "items": [
+     ["gear", {"x": -200, "y": -260, "size": 130, "spin": 1, "col": "#C2322B"}],
+     ["gear", {"x": 60, "y": -200, "size": 90, "spin": -1.4}],
+     ["cross", {"x": -80, "y": -300, "size": 260, "at": "breaks"}],
+     ["text", {"s": "HEATING", "y": -900, "px": 150, "col": "cap", "pop": 1, "to": "so"}]]},
+    {"at": "so", "bg": "gridiron snow grey", "hit": "skating", "snd": [["skate", "turns", 0.4]], "items": [
+     ["gb", {"x": [["start", -420], ["rink", 60]], "s": 1, "pose": [["start", "run"], ["into", "arms"], ["skating", "lie"]], "face": [["start", "focus"], ["into", "shock"], ["skating", "hurt"]]}],
+     ["dal", {"x": [["start", 460], ["rink", 220]], "y": 50, "s": 0.95, "flip": 1, "pose": [["start", "run"], ["turns", "arms"]], "face": "yell"}],
+     ["snow", {"n": 50}],
+     ["text", {"s": "WHOOOA!", "y": -1080, "px": 150, "col": "cream", "pop": 1, "at": "turns"}]]}]},
+  {"type": "toon", "narration": "The referee pulls the whistle off. With some skin. So, no more whistles. For the rest of the game, they just yell.", "shots": [
+    {"bg": "gridiron snow grey", "cam": [0, -680, 1.05], "hit": "off", "items": [
+     ["ref", {"x": -120, "s": 1, "pose": [[0, "omg"], ["off", "lift"]], "face": [[0, "worry"], ["off", "hurt"]]}],
+     ["whistle", {"x": 20, "y": -655, "s": 0.5, "flip": 1, "to": "off"}],
+     ["whistle", {"size": 1, "s": 0.7, "spin": 6, "at": "off", "fly": ["off", "skin", [60, -660], [520, -900], 200]}],
+     ["text", {"s": "OW!", "y": -1080, "px": 210, "col": "bad", "pop": 1, "x": 140, "at": "off", "to": "so"}],
+     ["snow", {"n": 50}]]},
+    {"at": "so", "bg": "gridiron snow grey", "items": [
+     ["ref", {"x": -200, "s": 1, "pose": "yell", "face": "yell"}],
+     ["dal", {"x": 230, "s": 0.95, "flip": 1, "pose": "cover", "face": "shock"}],
+     ["bubble", {"s": "STOP!!!", "x": 30, "y": -1110, "px": 130, "pop": 1, "at": "they"}],
+     ["snow", {"n": 50}]]}]},
+  {"type": "toon", "narration": "The marching band can't play. The instruments freeze. Seven of them go to the hospital.", "shots": [
+    {"bg": "gridiron snow grey", "snd": [["cc0:error-4", "freeze", 0.4]], "items": [
+     ["tuba", {"x": -250, "s": 0.95, "pose": "shiver", "face": "hurt"}],
+     ["tuba", {"x": 30, "y": 40, "s": 0.95, "skin": 4, "pose": [[0, "yell"], ["freeze", "shiver"]], "face": "worry"}],
+     ["tuba", {"x": 310, "s": 0.95, "flip": 1, "skin": 0, "pose": "shiver", "face": "tired"}],
+     ["num", {"v": [["seven", 0], ["them", 7]], "fmt": "# FROZEN", "y": -1100, "px": 150, "col": "#7FD0FF", "at": "seven"}],
+     ["snow", {"n": 80}]]}]},
+  {"type": "toon", "narration": "{16|Sixteen} seconds left. Green Bay is losing. The coach says, run it, and let's get out of here.", "shots": [
+    {"bg": "gridiron snow grey", "items": [
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "GREEN BAY|DALLAS", "v": "14 - 17", "to": "the", "col": "bad"}],
+     ["gb", {"x": -220, "s": 0.95, "pose": [[0, "shiver"], ["the", "think"]], "face": "worry"}],
+     ["coach", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "cross"], ["run", "point"]], "face": [[0, "angry"], ["run", "yell"]]}],
+     ["bubble", {"s": "I'M COLD.", "x": 0, "y": -1090, "px": 120, "pop": 1, "at": "get"}],
+     ["snow", {"n": 60}]]}]},
+  {"type": "toon", "narration": "The quarterback dives. Touchdown! Green Bay wins. But the coldest man out there? The referee. Because...", "shots": [
+    {"bg": "gridiron snow grey", "hit": "touchdown", "snd": [["crowd", "touchdown", 0.6]], "items": [
+     ["gb", {"x": [[0, -420], ["dives", -100], ["touchdown", 140]], "s": 1, "pose": [[0, "run"], ["dives", "dive"], ["green", "cheer"]], "face": "yell"}],
+     ["num", {"v": 21, "fmt": "# - 17", "y": -1090, "px": 230, "col": "good", "at": "touchdown", "pop": 1}],
+     ["snow", {"n": 60}]]},
+    {"at": "but", "bg": "gridiron snow grey", "cam": [20, -680, 1.12], "items": [
+     ["ref", {"x": -40, "s": 1.05, "pose": [["start", "shiver"], ["because", "hips"]], "face": [["start", "worry"], ["because", "focus"]]}],
+     ["whistle", {"x": 95, "y": -668, "s": 0.55, "flip": 1, "blow": 1, "at": "because"}],
+     ["snow", {"n": 70}]]}]}
+ ]
+}
