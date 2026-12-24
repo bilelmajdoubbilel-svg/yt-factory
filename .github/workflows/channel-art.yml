@@ -1,0 +1,35 @@
+name: channel-art
+
+# Says which profile picture each sports channel shows, and puts our cover on the channels named (pipeline/channel_art.py).
+on:
+  workflow_dispatch:
+    inputs:
+      cover:
+        description: "channels that get their cover again, e.g. soccer football (empty = only look)"
+        default: ""
+
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Look and fix
+        env:
+          COVER: ${{ inputs.cover }}
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
+          SPORT_TOKEN_2: ${{ secrets.SPORT_TOKEN_2 }}
+          SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
+          SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
+          SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+        run: python pipeline/channel_art.py --cover $COVER

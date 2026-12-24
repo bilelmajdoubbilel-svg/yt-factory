@@ -35,6 +35,16 @@ def access_token(refresh_token, client="YT"):
     return r.json()["access_token"]
 
 
+def right_channel(cfg, h):
+    """Stop unless this token controls the channel named in channels/<id>.json: a video can never go to the wrong channel."""
+    r = requests.get(f"{API}/youtube/v3/channels", params={"part": "id,snippet", "mine": "true"}, headers=h, timeout=30)
+    r.raise_for_status()
+    me = (r.json().get("items") or [{}])[0]
+    if me.get("id") != cfg["youtube_channel_id"]:
+        raise SystemExit(f"STOP: {cfg['youtube_token_secret']} opens '{me.get('snippet', {}).get('title')}', not {cfg['name']}. Nothing was sent.")
+    return me
+
+
 def fmt_ts(sec):
     sec = int(sec)
     return f"{sec // 60}:{sec % 60:02d}" if sec < 3600 else f"{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}"
@@ -100,6 +110,8 @@ def upload(args):
 
     token = access_token(os.environ[channel["youtube_token_secret"]], channel.get("youtube_client", "YT"))
     h = {"Authorization": f"Bearer {token}"}
+    if channel.get("youtube_channel_id"):
+        right_channel(channel, h)
     size = Path(args.video).stat().st_size
     r = requests.post(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                       headers={**h, "Content-Type": "application/json; charset=UTF-8",
