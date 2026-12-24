@@ -74,8 +74,23 @@ recorded, before 12:17 UTC two days before its date. Aim to stay 14 days ahead. 
 
 Why they matter: from 1 February 2027 a new channel needs 8,000 watch hours in a year, or 20 million Shorts views in
 90 days, to earn. Turn the Short that did best into the long one: the same story with the before, the after and two
-related stories. The storyteller draws portrait only today; widen `view()` in `assets/hoops/toon.js` before the first
-long video, and send that first one to the owner before it goes out.
+related stories. Copy the layout of the first one, `content/basketball/granny-shot/hb-granny-l1.json`. Same storyteller and
+script format as a Short (below), with these differences:
+
+- `"format": "long"`, name ends in `-l1`, queue it with the same `queue` command. 1,000 to 1,250 spoken words, 35 to 40 scenes,
+  80 to 100 shots of 2 to 8 seconds. The title is 45 to 65 characters, has no hashtag, and does not give the answer away.
+- **Structure**: the hook in 25 seconds (the impossible picture, the question, one promise of what is coming), then 7 or 8 chapters.
+  A scene that opens a chapter has `"chapter": "Granny style"`; `intro_chapter` at the top names the part before the first one. The robot
+  writes them into the description. Each chapter ends on a new question. Say the twist about halfway, not at the end.
+- **Music**: `"score": [{"scene": 0, "mood": "tension"}, {"scene": 4, "mood": "drive"}]`, a new mood with every chapter.
+- **Picture**: 1920x1080. With the default camera x from -1300 to 1300 is visible, y from -1190 to 60. Fill the width: two or three people and a
+  thing, or one person beside a big board. Big words still go at y -1100, captions are at the bottom (keep feet and words out of the
+  lowest 60 px). Pictures inside a `tv` or a `thought` keep the upright frame of a Short.
+- `python3 pipeline/story.py check <file>` takes 3 to 4 minutes, writes numbered sheets with the scene and shot on every still, and names the
+  shots that are too long or too short. Look at every sheet.
+- The recording takes about 2 hours, so push the script two days earlier than a Short. Pictures and thumbnail can still change
+  afterwards, but wait until "Record new scripts" is on main before pushing the same file again: the robot writes into it.
+- 12 to 20 sources: every number, date and quote. Label our own sums as ours ("our math").
 
 ## Script format
 
@@ -103,9 +118,9 @@ long video, and send that first one to the owner before it goes out.
   day dusk night grey morning. Or an object: `{"place": "room", "wall": "#5A4630", "lockers": "#7A1319"}`.
 - **Things**: ball (kind football / baseball / puck / soccer / hoops / beach / record) bat posts goal cup wcup trophy coin clock calendar paper sign phone bill jar bucket tractor car plane
   octopus dog goat bird nessie boot taco parcel firework light card bubble thought arrow map gear pins plates table bars whistle cross check board tally text num stamp tv split rays glow
-  house tree bed crowd mitt door patch stage hoop group. Weather and effects: snow rain fog confetti dark flash tint static.
+  house tree bed crowd mitt door patch stage hoop group book (open, with `rows`) pinball (its words in `s`, size in `z`) shades (sunglasses). Weather and effects: snow rain fog confetti dark flash tint static.
 - **Poses**: stand hips cheer arms point up down sad think shrug wave run walk crouch sit kneel hold lift read windup cock throw bat swing follow kickback kick dive lie phone
-  yell cover eyes cross skate slap shoot goalie keeper push shiver scrub grab. **Faces**: flat happy smug sad shock angry yell worry shy tired sleep focus hurt.
+  yell cover eyes cross skate slap shoot goalie keeper push shiver scrub grab, dip then toss (the underhand free throw). **Faces**: flat happy smug sad shock angry yell worry shy tired sleep focus hurt.
 - **Wardrobe** (`assets/hoops/cast.json`, use directly or as a `base`): fb- old- bb- hk- goalie- sc- bk- colours, keeper, umpire, ref, sc-ref, bk-ref, suit, suit-brown,
   coach, worker, prisoner, guard, cop, doctor, man, man2, woman, kid. Skin 0 to 5, hairc 0 to 5, or a colour.
 - **Sounds**: crack kick puck whistle ring skate boom crowd, and `cc0:<file name>` from `assets/sfx-cc0`.

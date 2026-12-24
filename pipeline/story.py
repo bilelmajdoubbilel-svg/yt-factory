@@ -5,7 +5,8 @@
   python3 pipeline/story.py week 2027-01-04                           what every channel has for the 7 days from a Monday
 
 `check` times the story with the channel's recording when there is one, otherwise with the built-in Kokoro voice, so a
-new script can be looked at before it is recorded. Sheets land in build/sheets/<id>.png: two stills per shot.
+new script can be looked at before it is recorded. Sheets land in build/sheets/<id>.png: two stills per shot. A long
+video gets several numbered sheets.
 """
 import datetime as dt
 import glob
@@ -59,19 +60,22 @@ def tidy(path):
 
 
 def moments(doc, timeline):
-    """Two times per shot (or per scene without shots): a third of the way in, and just before it ends."""
+    """[time, label] twice per shot (or per scene without shots): a third of the way in, and just before it ends; and the length of every shot."""
     from look_hoops import when
-    out = []
-    for timed, scene in zip(timeline["scenes"], doc["scenes"]):
+    out, lengths = [], []
+    for n, (timed, scene) in enumerate(zip(timeline["scenes"], doc["scenes"])):
         shots = scene.get("shots") or [{}]   # the first basketball stories have hand-drawn scenes without shots
         edges = [0] + [when(s["at"], timed["words"], 0, timed["duration"]) for s in shots[1:]] + [timed["duration"]]
-        for a, b in zip(edges, edges[1:]):
-            out += [timed["start"] + a + (b - a) * .3, timed["start"] + b - .12] if b - a > 1.3 else [timed["start"] + b - .1]
-    return out
+        for k, (a, b) in enumerate(zip(edges, edges[1:])):
+            label, start = f"scene {n} shot {k}", timed["start"]
+            lengths.append((label, b - a))
+            out += [[start + a + (b - a) * .3, label], [start + b - .12, label]] if b - a > 1.3 else [[start + b - .1, label]]
+    return out, lengths
 
 
-def sheet(build, times, end, out, cols=8, width=240, size=(1080, 1920)):
-    from PIL import Image
+def stills(build, times, first, end, width, size):
+    """Draw every tenth of a second from first to end, and photograph the moments in times. -> frames, errors"""
+    from PIL import Image, ImageDraw
     from playwright.sync_api import sync_playwright
     errors, frames, height = [], [], width * size[1] // size[0]
     with sync_playwright() as p:
@@ -84,24 +88,40 @@ def sheet(build, times, end, out, cols=8, width=240, size=(1080, 1920)):
         page.on("pageerror", lambda e: errors.append(str(e)[:200]))
         page.goto("file://" + os.path.abspath(build) + "/index.html")
         page.evaluate("Promise.all([...document.fonts].map(f => f.load()))")
-        # every tenth of a second, drawn but not photographed: a bad cue only fails while its item is on screen
-        errors += page.evaluate("""end => { const bad = {}; for (let t = 0; t < end; t += .1) {
+        # drawn but not photographed: a bad cue only fails while its item is on screen
+        errors += page.evaluate("""([first, end]) => { const bad = {}; for (let t = first; t < end; t += .1) {
             try { HOOPS.draw(t); } catch (e) { const m = String(e.message); bad[m] = bad[m] || `${t.toFixed(1)}s ${m}`; } }
-            return Object.values(bad); }""", end)
-        for t in times:
+            return Object.values(bad); }""", [first, end])
+        for t, label in times:
             error = page.evaluate("t => { try { HOOPS.draw(t); return ''; } catch (e) { return String(e.stack).slice(0, 200); } }", t)
             if error:
                 errors.append(f"{t:.2f}s {error}")
-            shot = Image.open(io.BytesIO(page.screenshot(type="jpeg", quality=88)))
-            frames.append(shot.resize((width, height), Image.LANCZOS))
+            frame = Image.open(io.BytesIO(page.screenshot(type="jpeg", quality=88))).resize((width, height), Image.LANCZOS)
+            ImageDraw.Draw(frame).text((5, 3), label, fill="#fff", stroke_width=2, stroke_fill="#000")
+            frames.append(frame)
         browser.close()
-    rows = (len(frames) + cols - 1) // cols
-    canvas = Image.new("RGB", (cols * (width + 6), rows * (height + 6)), "#888")
-    for i, frame in enumerate(frames):
-        canvas.paste(frame, ((i % cols) * (width + 6), (i // cols) * (height + 6)))
+    return frames, errors
+
+
+def sheet(build, times, end, out, cols=8, width=240, size=(1080, 1920), page=0, parts=1):
+    """Contact sheets of at most `page` stills each (0: one sheet). -> the files, the errors"""
+    from PIL import Image
+    step = -(-len(times) // parts)
+    groups = [times[i:i + step] for i in range(0, len(times), step)]
+    edges = [0] + [g[0][0] for g in groups[1:]] + [end]
+    with ThreadPoolExecutor(parts) as pool:   # one browser per part
+        done = list(pool.map(lambda j: stills(build, groups[j], edges[j], edges[j + 1], width, size), range(len(groups))))
+    frames, errors = [f for fs, _ in done for f in fs], [e for _, es in done for e in es]
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    canvas.save(out)
-    return list(dict.fromkeys(errors))
+    height, files, page = width * size[1] // size[0], [], page or len(frames)
+    for at in range(0, len(frames), page):
+        part = frames[at:at + page]
+        canvas = Image.new("RGB", (cols * (width + 6), -(-len(part) // cols) * (height + 6)), "#888")
+        for i, frame in enumerate(part):
+            canvas.paste(frame, ((i % cols) * (width + 6), (i // cols) * (height + 6)))
+        files.append(out if len(frames) <= page else f"{out[:-4]}-{at // page + 1}.png")
+        canvas.save(files[-1])
+    return files, list(dict.fromkeys(errors))
 
 
 def check(path):
@@ -116,18 +136,19 @@ def check(path):
         if run.returncode:
             return f"FAILED {doc['id']} in {step[0]}: " + (run.stderr or run.stdout).strip()[-500:]
     timeline = json.load(open(os.path.join(build, "timeline.json"), encoding="utf-8"))
-    times = moments(doc, timeline)
+    times, lengths = moments(doc, timeline)
     out = os.path.join(ROOT, "build", "sheets", doc["id"] + ".png")
     last = timeline["scenes"][-1]
     seconds = last["start"] + last["duration"]
     if doc["format"] == "short":
-        errors = sheet(build, times, seconds, out)
+        files, errors = sheet(build, times, seconds, out)
         note = " TOO LONG, cut it under 50 s" if seconds > 50 else ""
     else:
-        errors = sheet(build, times, seconds, out, cols=6, width=420, size=(1920, 1080))
+        files, errors = sheet(build, times, seconds, out, cols=4, width=480, size=(1920, 1080), page=44, parts=3)
         note = "" if 330 <= seconds <= 510 else " aim for 6 to 8 minutes"
+        note += "".join(f"\n   {label} lasts {s:.1f} s, {'split it' if s > 8.5 else 'too quick to read'}" for label, s in lengths if s > 8.5 or s < 1)
     note += "" if doc.get("thumbnail") else " NO THUMBNAIL yet"
-    return f"{'ERRORS' if errors else 'ok'} {doc['id']}: {seconds:.1f} s, {len(times)} stills, {out}{note}" + "".join("\n   " + e for e in errors)
+    return f"{'ERRORS' if errors else 'ok'} {doc['id']}: {seconds:.1f} s, {len(times)} stills, {' '.join(files)}{note}" + "".join("\n   " + e for e in errors)
 
 
 def queue(channel, pairs):
