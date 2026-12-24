@@ -5,77 +5,1074 @@
  "id": "st-figo-s1",
  "title": "They Threw a PIG'S HEAD at Him. During the Game. #shorts",
  "summary": "Luis Figo, once Barcelona's captain, moved to Real Madrid in 2000. On 23 November 2002 fans at Camp Nou threw coins, phones, a knife, a whisky bottle and a pig's head when he took corners. The game ended 0-0.",
- "tags": ["luis figo", "el clasico", "barcelona", "real madrid", "pigs head", "camp nou", "football stories", "soccer history"],
+ "tags": [
+  "luis figo",
+  "el clasico",
+  "barcelona",
+  "real madrid",
+  "pigs head",
+  "camp nou",
+  "football stories",
+  "soccer history"
+ ],
  "sources": [
   "The objects, Salgado's words, the pig's head, 0-0 (World Soccer Talk): https://worldsoccertalk.com/news/iconic-el-clasico-moments-fans-throw-pigs-head-at-luis-figo-in-camp-nou-video-20150321-CMS-134135.html",
   "The captain who left, the phones, the photo, the joke in 2020 (BeSoccer): https://www.besoccer.com/new/amp/figo-on-2002-el-clasico-i-ll-be-eating-pig-s-head-this-friday-822817"
  ],
- "thumbnail": {"words": [["WHO THREW", "white"], ["THIS?!", "yellow"]], "colors": ["#8A2BC2", "#1E0638"], "items": [["fig", {"x": -150, "s": 1, "pose": "omg", "face": "scream"}], ["pig", {"x": 175, "y": -380, "s": 1.15}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHO THREW",
+    "white"
+   ],
+   [
+    "THIS?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8A2BC2",
+   "#1E0638"
+  ],
+  "items": [
+   [
+    "fig",
+    {
+     "x": -150,
+     "s": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "pig",
+    {
+     "x": 175,
+     "y": -380,
+     "s": 1.15
+    }
+   ]
+  ]
+ },
  "cast": {
-  "fib": {"base": "sc-blue", "c1": "#A8243F", "vstripes": ["#1D3F9A", 44, 0.5], "leg": "#1D3F9A", "num": "7", "numc": "#FFD23A", "sock": "#1D3F9A", "sock2": "#A8243F", "skin": 1, "hairc": 0},
-  "fig": {"base": "sc-white", "leg": "#F4F6FB", "sock": "#F4F6FB", "sock2": "#8E9BB2", "numc": "#26232F", "skin": 1, "hairc": 0, "num": "10"},
-  "sal": {"base": "sc-white", "leg": "#F4F6FB", "sock": "#F4F6FB", "sock2": "#8E9BB2", "numc": "#26232F", "skin": 1, "hairc": 3, "num": "2"},
-  "fan": {"base": "man", "c1": "#A8243F", "skin": 1, "hairc": 0},
-  "fan2": {"base": "man", "c1": "#1D3F9A", "skin": 0, "hairc": 1},
-  "pre": {"base": "suit", "hairc": 5, "glasses": 1},
-  "fio": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "skin": 1, "hairc": 0}
+  "fib": {
+   "base": "sc-blue",
+   "c1": "#A8243F",
+   "vstripes": [
+    "#1D3F9A",
+    44,
+    0.5
+   ],
+   "leg": "#1D3F9A",
+   "num": "7",
+   "numc": "#FFD23A",
+   "sock": "#1D3F9A",
+   "sock2": "#A8243F",
+   "skin": 1,
+   "hairc": 0
+  },
+  "fig": {
+   "base": "sc-white",
+   "leg": "#F4F6FB",
+   "sock": "#F4F6FB",
+   "sock2": "#8E9BB2",
+   "numc": "#26232F",
+   "skin": 1,
+   "hairc": 0,
+   "num": "10"
+  },
+  "sal": {
+   "base": "sc-white",
+   "leg": "#F4F6FB",
+   "sock": "#F4F6FB",
+   "sock2": "#8E9BB2",
+   "numc": "#26232F",
+   "skin": 1,
+   "hairc": 3,
+   "num": "2"
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#A8243F",
+   "skin": 1,
+   "hairc": 0
+  },
+  "fan2": {
+   "base": "man",
+   "c1": "#1D3F9A",
+   "skin": 0,
+   "hairc": 1
+  },
+  "pre": {
+   "base": "suit",
+   "hairc": 5,
+   "glasses": 1
+  },
+  "fio": {
+   "base": "suit",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "skin": 1,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He wants to take a corner. And from the crowd, comes the head, of a pig.", "shots": [
-    {"hit": "pig", "snd": [["cc0:whoosh-long-2s", "comes", 0.4], ["cc0:impact-soft-1", "pig", 0.9]], "bg": "pitch night", "items": [
-     ["fig", {"x": -190, "s": 1, "pose": [[0, "hips"], ["crowd", "eyes"], ["pig", "omg"]], "face": [[0, "focus"], ["crowd", "worry"], ["pig", "shock"]]}],
-     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "x": -60, "y": -36}],
-     ["pig", {"s": 1.15, "at": "comes", "fly": ["comes", "pig", [700, -1400], [190, -20], 120], "spin": 1}],
-     ["text", {"s": "A PIG?!", "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "pig"}]]}]},
-  {"type": "toon", "narration": "Luis Figo was the captain of Barcelona. They loved him. Then he leaves. For Real Madrid. The biggest rival.", "shots": [
-    {"hit": "real", "bg": "pitch", "items": [
-     ["fib", {"x": 0, "s": 1.04, "to": "then", "pose": [[0, "hips"], ["loved", "cheer"]], "face": [[0, "smug"], ["loved", "happy"]]}],
-     ["fan", {"x": -310, "s": 0.86, "pose": [[0, "cheer"], ["leaves", "omg"], ["real", "yell"]], "face": [[0, "happy"], ["leaves", "shock"], ["real", "angry"]]}],
-     ["fan2", {"x": 310, "s": 0.86, "flip": 1, "pose": [[0, "cheer"], ["leaves", "cover"], ["real", "yell"]], "face": [[0, "happy"], ["leaves", "sad"], ["real", "angry"]]}],
-     ["fig", {"x": 0, "s": 1.04, "at": "then", "pop": 1, "pose": [["then", "shrug"], ["real", "wave"]], "face": [["then", "shy"]]}],
-     ["text", {"s": "FIGO", "y": -1110, "px": 240, "col": "good", "pop": 1, "to": "they"}],
-     ["text", {"s": "LOVED.", "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "loved", "to": "then"}],
-     ["text", {"s": "REAL MADRID", "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "real"}]]}]},
-  {"type": "toon", "narration": "{2002|Two thousand and two}. He's back, in Barcelona. He takes a corner. And it rains. Coins. Phones. A knife. A bottle, of whisky.", "shots": [
-    {"hit": ["coins", "phones", "knife", "bottle"], "snd": [["cc0:coins-clink-sequence", "coins", 0.8], ["cc0:drop-item", "phones+.5", 0.7], ["cc0:drop-item", "whisky", 0.8]], "bg": "pitch night", "items": [
-     ["fig", {"x": -60, "s": 1, "pose": [[0, "hips"], ["rains", "cover"], ["knife", "omg"], ["bottle", "cover"]], "face": [[0, "worry"], ["rains", "hurt"], ["knife", "shock"], ["bottle", "hurt"]]}],
-     ["coin", {"size": 44, "a": "$", "at": "coins", "fly": ["coins", "coins+0.5", [-400, -1500], [-380, -20], 0]}],
-     ["coin", {"size": 44, "a": "$", "at": "coins", "fly": ["coins", "coins+0.7", [-230, -1500], [-190, -20], 0]}],
-     ["coin", {"size": 44, "a": "$", "at": "coins", "fly": ["coins", "coins+0.8", [-60, -1500], [0, -20], 0]}],
-     ["coin", {"size": 44, "a": "$", "at": "coins", "fly": ["coins", "coins+0.9", [110, -1500], [190, -20], 0]}],
-     ["coin", {"size": 44, "a": "$", "at": "coins", "fly": ["coins", "coins+1.1", [280, -1500], [380, -20], 0]}],
-     ["stage", {"at": "phones", "w": 80, "h": 140, "col": "#26232F", "s": "", "px": 20, "spin": 1.5, "fly": ["phones", "phones+.6", [420, -1500], [260, -40], 0]}],
-     ["stage", {"at": "phones", "w": 80, "h": 140, "col": "#4F6FB8", "s": "", "px": 20, "spin": -1.2, "fly": ["phones+.2", "phones+.8", [-460, -1500], [-310, -40], 0]}],
-     ["stage", {"at": "bottle", "w": 64, "h": 170, "col": "#B8732E", "s": "", "px": 20, "spin": 1.2, "fly": ["bottle", "whisky", [360, -1500], [300, -30], 0]}],
-     ["text", {"s": "IT RAINS...", "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "rains", "to": "coins"}],
-     ["text", {"s": "COINS!", "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "coins", "to": "phones"}],
-     ["text", {"s": "PHONES!", "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "phones", "to": "knife"}],
-     ["text", {"s": "A KNIFE!", "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "knife", "to": "bottle"}],
-     ["text", {"s": "WHISKY?!", "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "bottle"}]]}]},
-  {"type": "toon", "narration": "Salgado always stands next to him, for the short pass. Now he says: forget it, mate. You're on your own.", "shots": [
-    {"hit": "forget", "bg": "pitch night", "items": [
-     ["fig", {"x": -220, "s": 1, "pose": [[0, "hips"], ["forget", "shrug"], ["own", "omg"]], "face": [[0, "worry"], ["forget", "shock"]]}],
-     ["sal", {"x": [[0, 150], ["you're", 150], ["end", 620]], "s": 1, "flip": 1, "pose": [[0, "hips"], ["forget", "shrug"], ["you're", "run"]], "face": [[0, "flat"], ["forget", "worry"]]}],
-     ["text", {"s": "SALGADO", "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "salgado", "to": "for"}],
-     ["bubble", {"s": "FORGET IT!", "x": 90, "y": -1110, "px": 120, "pop": 1, "at": "forget", "to": "you're", "tail": 1}],
-     ["text", {"s": "BYE!", "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "you're"}]]}]},
-  {"type": "toon", "narration": "And then, on the grass. A pig's head! The photo goes around the world. The score? Nil nil.", "shots": [
-    {"hit": ["pig's", "photo"], "snd": [["cc0:click-sharp", "photo", 0.9]], "bg": "pitch night", "items": [
-     ["fig", {"x": -230, "s": 0.98, "pose": [[0, "eyes"], ["pig's", "omg"]], "face": [[0, "worry"], ["pig's", "shock"]]}],
-     ["pig", {"x": 200, "y": -20, "s": 1.35, "at": "grass", "pop": 1}],
-     ["text", {"s": "PIG'S HEAD!", "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "pig's", "to": "the#2"}],
-     ["flash", {"at": "photo"}],
-     ["text", {"s": "CLICK!", "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "photo", "to": "score"}],
-     ["text", {"s": "0 - 0", "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "nil"}]]}]},
-  {"type": "toon", "narration": "And Figo? Years later, on TV, he joked: I'll eat pig's head, this Friday.", "shots": [
-    {"hit": "i'll", "bg": {"place": "room", "wall": "#4E5B8A", "floor": "#2F3856"}, "items": [
-     ["pre", {"x": 230, "s": 0.96, "flip": 1, "pose": [[0, "hold"], ["i'll", "omg"]], "face": [[0, "flat"], ["i'll", "happy"]]}],
-     ["fio", {"x": -200, "s": 1, "pose": [[0, "hips"], ["i'll", "up"]], "face": [[0, "smug"], ["i'll", "happy"]]}],
-     ["text", {"s": "YUMMY.", "y": -1110, "px": 210, "col": "good", "pop": 1, "at": "eat"}]]}]},
-  {"type": "toon", "narration": "So you can change your job. Just never go back, when...", "shots": [
-    {"bg": "pitch night", "items": [
-     ["fig", {"x": -190, "s": 1, "pose": [[0, "hips"], ["never", "shrug"]], "face": [[0, "flat"], ["never", "worry"]]}],
-     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "x": -60, "y": -36}],
-     ["text", {"s": "NEVER GO BACK", "y": -1110, "px": 128, "col": "bad", "pop": 1, "at": "never"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He wants to take a corner. And from the crowd, comes the head, of a pig.",
+   "shots": [
+    {
+     "hit": "pig",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       "comes",
+       0.4
+      ],
+      [
+       "cc0:impact-soft-1",
+       "pig",
+       0.9
+      ]
+     ],
+     "bg": "pitch night",
+     "items": [
+      [
+       "fig",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "crowd",
+          "eyes"
+         ],
+         [
+          "pig",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "crowd",
+          "worry"
+         ],
+         [
+          "pig",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "x": -60,
+        "y": -36
+       }
+      ],
+      [
+       "pig",
+       {
+        "s": 1.15,
+        "at": "comes",
+        "fly": [
+         "comes",
+         "pig",
+         [
+          700,
+          -1400
+         ],
+         [
+          190,
+          -20
+         ],
+         120
+        ],
+        "spin": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A PIG?!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "pig"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Luis Figo was the captain of Barcelona. They loved him. Then he leaves. For Real Madrid. The biggest rival.",
+   "shots": [
+    {
+     "hit": "real",
+     "bg": "pitch",
+     "items": [
+      [
+       "fib",
+       {
+        "x": 0,
+        "s": 1.04,
+        "to": "then",
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "loved",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "loved",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": -310,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "leaves",
+          "omg"
+         ],
+         [
+          "real",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "leaves",
+          "shock"
+         ],
+         [
+          "real",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "fan2",
+       {
+        "x": 310,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "leaves",
+          "cover"
+         ],
+         [
+          "real",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "leaves",
+          "sad"
+         ],
+         [
+          "real",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "fig",
+       {
+        "x": 0,
+        "s": 1.04,
+        "at": "then",
+        "pop": 1,
+        "pose": [
+         [
+          "then",
+          "shrug"
+         ],
+         [
+          "real",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          "then",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FIGO",
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "to": "they"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOVED.",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "loved",
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REAL MADRID",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "real"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{2002|Two thousand and two}. He's back, in Barcelona. He takes a corner. And it rains. Coins. Phones. A knife. A bottle, of whisky.",
+   "shots": [
+    {
+     "hit": [
+      "coins",
+      "phones",
+      "knife",
+      "bottle"
+     ],
+     "snd": [
+      [
+       "cc0:coins-clink-sequence",
+       "coins",
+       0.8
+      ],
+      [
+       "cc0:drop-item",
+       "phones+.5",
+       0.7
+      ],
+      [
+       "cc0:drop-item",
+       "whisky",
+       0.8
+      ]
+     ],
+     "bg": "pitch night",
+     "items": [
+      [
+       "fig",
+       {
+        "x": -60,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "rains",
+          "cover"
+         ],
+         [
+          "knife",
+          "omg"
+         ],
+         [
+          "bottle",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "rains",
+          "hurt"
+         ],
+         [
+          "knife",
+          "shock"
+         ],
+         [
+          "bottle",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "size": 44,
+        "a": "$",
+        "at": "coins",
+        "fly": [
+         "coins",
+         "coins+0.5",
+         [
+          -400,
+          -1500
+         ],
+         [
+          -380,
+          -20
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "size": 44,
+        "a": "$",
+        "at": "coins",
+        "fly": [
+         "coins",
+         "coins+0.7",
+         [
+          -230,
+          -1500
+         ],
+         [
+          -190,
+          -20
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "size": 44,
+        "a": "$",
+        "at": "coins",
+        "fly": [
+         "coins",
+         "coins+0.8",
+         [
+          -60,
+          -1500
+         ],
+         [
+          0,
+          -20
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "size": 44,
+        "a": "$",
+        "at": "coins",
+        "fly": [
+         "coins",
+         "coins+0.9",
+         [
+          110,
+          -1500
+         ],
+         [
+          190,
+          -20
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "size": 44,
+        "a": "$",
+        "at": "coins",
+        "fly": [
+         "coins",
+         "coins+1.1",
+         [
+          280,
+          -1500
+         ],
+         [
+          380,
+          -20
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "at": "phones",
+        "w": 80,
+        "h": 140,
+        "col": "#26232F",
+        "s": "",
+        "px": 20,
+        "spin": 1.5,
+        "fly": [
+         "phones",
+         "phones+.6",
+         [
+          420,
+          -1500
+         ],
+         [
+          260,
+          -40
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "at": "phones",
+        "w": 80,
+        "h": 140,
+        "col": "#4F6FB8",
+        "s": "",
+        "px": 20,
+        "spin": -1.2,
+        "fly": [
+         "phones+.2",
+         "phones+.8",
+         [
+          -460,
+          -1500
+         ],
+         [
+          -310,
+          -40
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "at": "bottle",
+        "w": 64,
+        "h": 170,
+        "col": "#B8732E",
+        "s": "",
+        "px": 20,
+        "spin": 1.2,
+        "fly": [
+         "bottle",
+         "whisky",
+         [
+          360,
+          -1500
+         ],
+         [
+          300,
+          -30
+         ],
+         0
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT RAINS...",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "rains",
+        "to": "coins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COINS!",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "coins",
+        "to": "phones"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PHONES!",
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "phones",
+        "to": "knife"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A KNIFE!",
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "knife",
+        "to": "bottle"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHISKY?!",
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "bottle"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Salgado always stands next to him, for the short pass. Now he says: forget it, mate. You're on your own.",
+   "shots": [
+    {
+     "hit": "forget",
+     "bg": "pitch night",
+     "items": [
+      [
+       "fig",
+       {
+        "x": -220,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "forget",
+          "shrug"
+         ],
+         [
+          "own",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "forget",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "sal",
+       {
+        "x": [
+         [
+          0,
+          150
+         ],
+         [
+          "you're",
+          150
+         ],
+         [
+          "end",
+          620
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "forget",
+          "shrug"
+         ],
+         [
+          "you're",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "forget",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SALGADO",
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "salgado",
+        "to": "for"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "FORGET IT!",
+        "x": 90,
+        "y": -1110,
+        "px": 120,
+        "pop": 1,
+        "at": "forget",
+        "to": "you're",
+        "tail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "you're"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And then, on the grass. A pig's head! The photo goes around the world. The score? Nil nil.",
+   "shots": [
+    {
+     "hit": [
+      "pig's",
+      "photo"
+     ],
+     "snd": [
+      [
+       "cc0:click-sharp",
+       "photo",
+       0.9
+      ]
+     ],
+     "bg": "pitch night",
+     "items": [
+      [
+       "fig",
+       {
+        "x": -230,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "pig's",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "pig's",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "pig",
+       {
+        "x": 200,
+        "y": -20,
+        "s": 1.35,
+        "at": "grass",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PIG'S HEAD!",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "pig's",
+        "to": "the#2"
+       }
+      ],
+      [
+       "flash",
+       {
+        "at": "photo"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLICK!",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "photo",
+        "to": "score"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 - 0",
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "nil"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And Figo? Years later, on TV, he joked: I'll eat pig's head, this Friday.",
+   "shots": [
+    {
+     "hit": "i'll",
+     "bg": {
+      "place": "room",
+      "wall": "#4E5B8A",
+      "floor": "#2F3856"
+     },
+     "items": [
+      [
+       "pre",
+       {
+        "x": 230,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "i'll",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "i'll",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "fio",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "i'll",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "i'll",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YUMMY.",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "eat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So you can change your job. Just never go back, when...",
+   "shots": [
+    {
+     "bg": "pitch night",
+     "items": [
+      [
+       "fig",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "never",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "never",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "x": -60,
+        "y": -36
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER GO BACK",
+        "y": -1110,
+        "px": 128,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-figo-s1.narrator.mp3",
+  "words": "st-figo-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,81 +5,1184 @@
  "id": "st-zaire-s1",
  "title": "The World Laughed at This Free Kick. Then He Explained. #shorts",
  "summary": "At the 1974 World Cup Zaire's Mwepu Ilunga ran out of the wall and kicked away a Brazil free kick in the 78th minute. He later said the players' bonus had been taken, that the dictator had threatened them if they lost by more than five, and that he wanted a red card. He was booked and Zaire lost 3-0.",
- "tags": ["world cup 1974", "zaire", "mwepu ilunga", "brazil", "free kick", "world cup history", "football stories", "soccer history"],
+ "tags": [
+  "world cup 1974",
+  "zaire",
+  "mwepu ilunga",
+  "brazil",
+  "free kick",
+  "world cup history",
+  "football stories",
+  "soccer history"
+ ],
  "sources": [
   "The free kick, the bonus, the 9-0, the threat, the red card he wanted, in his own words (ESPN): https://africa.espn.com/football/story/_/id/37370095/mwepu-ilunga-explains-zaire-dismal-1974-campaign"
  ],
- "thumbnail": {"words": [["WHAT IS HE", "white"], ["DOING?!", "red"]], "colors": ["#F0B429", "#4A2A04"], "items": [["ilu", {"x": -140, "s": 1, "pose": "shrug", "face": "angry"}], ["bra", {"x": 200, "s": 0.96, "flip": 1, "pose": "omg", "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHAT IS HE",
+    "white"
+   ],
+   [
+    "DOING?!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#F0B429",
+   "#4A2A04"
+  ],
+  "items": [
+   [
+    "ilu",
+    {
+     "x": -140,
+     "s": 1,
+     "pose": "shrug",
+     "face": "angry"
+    }
+   ],
+   [
+    "bra",
+    {
+     "x": 200,
+     "s": 0.96,
+     "flip": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ilu": {"base": "sc-green", "num": "2", "skin": 5, "hairc": 1, "leg": "#FFD23A", "sock": "#2F9A54"},
-  "z2": {"base": "sc-green", "num": "5", "skin": 5, "hairc": 1, "leg": "#FFD23A", "sock": "#2F9A54"},
-  "z3": {"base": "sc-green", "num": "8", "skin": 5, "hairc": 1, "leg": "#FFD23A", "sock": "#2F9A54"},
-  "bra": {"base": "sc-yellow", "num": "10", "skin": 4, "hairc": 1, "leg": "#2F56B8", "sock": "#F4F6FB"},
-  "bra2": {"base": "sc-yellow", "num": "7", "skin": 1, "hairc": 0, "leg": "#2F56B8", "sock": "#F4F6FB"},
-  "ref": {"base": "sc-ref", "skin": 0, "hairc": 3},
-  "yug": {"base": "sc-blue", "num": "9", "skin": 0, "hairc": 3},
-  "man": {"base": "man2", "c1": "#3A4A3A", "leg": "#26232F", "skin": 5, "hairc": 1, "shades": 1}
+  "ilu": {
+   "base": "sc-green",
+   "num": "2",
+   "skin": 5,
+   "hairc": 1,
+   "leg": "#FFD23A",
+   "sock": "#2F9A54"
+  },
+  "z2": {
+   "base": "sc-green",
+   "num": "5",
+   "skin": 5,
+   "hairc": 1,
+   "leg": "#FFD23A",
+   "sock": "#2F9A54"
+  },
+  "z3": {
+   "base": "sc-green",
+   "num": "8",
+   "skin": 5,
+   "hairc": 1,
+   "leg": "#FFD23A",
+   "sock": "#2F9A54"
+  },
+  "bra": {
+   "base": "sc-yellow",
+   "num": "10",
+   "skin": 4,
+   "hairc": 1,
+   "leg": "#2F56B8",
+   "sock": "#F4F6FB"
+  },
+  "bra2": {
+   "base": "sc-yellow",
+   "num": "7",
+   "skin": 1,
+   "hairc": 0,
+   "leg": "#2F56B8",
+   "sock": "#F4F6FB"
+  },
+  "ref": {
+   "base": "sc-ref",
+   "skin": 0,
+   "hairc": 3
+  },
+  "yug": {
+   "base": "sc-blue",
+   "num": "9",
+   "skin": 0,
+   "hairc": 3
+  },
+  "man": {
+   "base": "man2",
+   "c1": "#3A4A3A",
+   "leg": "#26232F",
+   "skin": 5,
+   "hairc": 1,
+   "shades": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Free kick for Brazil. But a defender runs out, and kicks the ball away! The whole world laughs. Nobody knew why.", "shots": [
-    {"hit": "kicks", "snd": [["kick", "kicks", 0.9], ["whistle", "the#2", 0.6]], "bg": "pitch", "items": [
-     ["bra", {"x": -290, "s": 0.94, "pose": [[0, "hips"], ["kicks", "omg"]], "face": [[0, "focus"], ["kicks", "shock"]]}],
-     ["ilu", {"x": [[0, 340], ["runs", 340], ["kicks", -10]], "s": 1, "flip": 1, "pose": [[0, "stand"], ["runs", "run"], ["kicks", "kick"], ["nobody", "shrug"]], "face": [[0, "flat"], ["runs", "angry"], ["kicks", "yell"], ["nobody", "sad"]]}],
-     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "x": -140, "y": -36, "to": "kicks"}],
-     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "at": "kicks", "to": "nobody", "trail": 1, "fly": ["kicks", "the#2", [-140, -40], [-700, -1300], 100]}],
-     ["text", {"s": "WHAT?!", "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "kicks", "to": "the#2"}],
-     ["text", {"s": "HA HA HA", "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "laughs", "to": "nobody"}],
-     ["text", {"s": "WHY?", "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "nobody"}]]}]},
-  {"type": "toon", "narration": "The World Cup, {1974|nineteen seventy-four}. Zaire, from Africa. They were promised a bonus. And Ilunga says: somebody, took it.", "shots": [
-    {"hit": "took", "snd": [["cc0:coin-clink", "bonus", 0.7], ["cc0:whoosh-short", "took", 0.6]], "bg": "pitch", "items": [
-     ["ilu", {"x": -200, "s": 1, "pose": [[0, "hips"], ["promised", "up"], ["took", "omg"]], "face": [[0, "happy"], ["took", "angry"]]}],
-     ["man", {"x": [[0, 700], ["somebody", 200], ["took", 200], ["end", 700]], "s": 0.98, "flip": 0, "pose": [[0, "walk"], ["took", "run"]], "face": "smug", "at": "somebody"}],
-     ["bill", {"x": 80, "y": -560, "s": 0.9, "at": "promised", "to": "took", "pop": 1}],
-     ["bill", {"x": 130, "y": -640, "s": 0.9, "at": "bonus", "to": "took", "pop": 1}],
-     ["text", {"s": "1974", "y": -1110, "px": 220, "col": "cap", "pop": 1, "to": "zaire"}],
-     ["text", {"s": "ZAIRE", "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "zaire", "to": "they"}],
-     ["text", {"s": "BONUS!", "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "bonus", "to": "and"}],
-     ["text", {"s": "GONE.", "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "took"}]]}]},
-  {"type": "toon", "narration": "So they don't want to play. They go out, but they don't really try. Nine nil!", "shots": [
-    {"hit": "nil", "snd": [["kick", "nine", 0.5], ["crowd", "nil", 0.6]], "bg": "pitch", "items": [
-     ["goal", {"x": 0, "y": -150, "w": 760, "h": 430}],
-     ["ilu", {"x": -250, "s": 0.96, "pose": [[0, "cross"], ["go", "walk"], ["really", "cross"], ["nine", "shrug"]], "face": [[0, "angry"], ["nine", "flat"]]}],
-     ["z2", {"x": 20, "s": 0.96, "pose": [[0, "cross"], ["nine", "sad"]], "face": "angry"}],
-     ["yug", {"x": 290, "s": 0.96, "flip": 1, "at": "go", "pose": [["go", "hips"], ["nine", "cheer"]], "face": [["go", "flat"], ["nine", "yell"]]}],
-     ["text", {"s": "NO MONEY,", "y": -1110, "px": 180, "col": "bad", "pop": 1, "to": "they#2"}],
-     ["text", {"s": "NO RUNNING.", "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "really", "to": "nine"}],
-     ["num", {"v": [["nine", 0], ["nil", 9]], "fmt": "0 - #", "y": -1110, "px": 230, "col": "bad", "at": "nine"}]]}]},
-  {"type": "toon", "narration": "The last game: Brazil. And a message comes, from the dictator at home. Lose by more than five? Then never, come back.", "shots": [
-    {"hit": "never", "snd": [["cc0:stinger-serious-low", "message", 0.6]], "bg": {"place": "room", "time": "night", "wall": "#4A3E4E", "floor": "#2B2430", "lockers": "#6E5E74"}, "items": [
-     ["ilu", {"x": -230, "s": 0.98, "pose": [[0, "stand"], ["message", "eyes"], ["never", "cover"]], "face": [[0, "flat"], ["message", "worry"], ["never", "shock"]]}],
-     ["z3", {"x": 30, "s": 0.98, "pose": [[0, "stand"], ["never", "omg"]], "face": [[0, "flat"], ["message", "worry"], ["never", "shock"]]}],
-     ["man", {"x": 300, "s": 1, "flip": 1, "at": "message", "slide": "r", "pose": [["message", "read"], ["never", "point"]], "face": "angry"}],
-     ["text", {"s": "BRAZIL...", "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "brazil", "to": "and"}],
-     ["text", {"s": "MORE THAN 5?", "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "more", "to": "then"}],
-     ["text", {"s": "NEVER HOME.", "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "never"}]]}]},
-  {"type": "toon", "narration": "Minute seventy-eight. A free kick. He's angry. He runs. And, boom!", "shots": [
-    {"hit": "boom", "snd": [["kick", "boom", 1], ["boom", "boom", 0.4]], "bg": "pitch", "items": [
-     ["bra", {"x": -290, "s": 0.94, "pose": [[0, "windup"], ["boom", "omg"]], "face": [[0, "focus"], ["boom", "shock"]]}],
-     ["z2", {"x": 330, "s": 0.9, "flip": 1, "pose": [[0, "cover"], ["boom", "omg"]], "face": [[0, "worry"], ["boom", "shock"]]}],
-     ["ilu", {"x": [[0, 140], ["runs", 140], ["boom", -20]], "s": 1, "flip": 1, "pose": [[0, "cross"], ["runs", "run"], ["boom", "kick"]], "face": [[0, "angry"], ["runs", "angry"], ["boom", "yell"]]}],
-     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "x": -150, "y": -36, "to": "boom"}],
-     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "at": "boom", "trail": 1, "fly": ["boom", "end+.3", [-150, -40], [-720, -1500], 60]}],
-     ["text", {"s": "78'", "y": -1110, "px": 240, "col": "cap", "pop": 1, "to": "runs"}],
-     ["text", {"s": "BOOM!", "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "boom"}]]}]},
-  {"type": "toon", "narration": "People said: he doesn't know the rules! He did. He explained: I wanted a red card. He got, a yellow.", "shots": [
-    {"hit": "yellow", "snd": [["whistle", "he#4", 0.5]], "bg": "pitch", "items": [
-     ["ilu", {"x": 150, "s": 1, "flip": 1, "pose": [[0, "shrug"], ["did", "cross"], ["wanted", "point"], ["yellow", "cover"]], "face": [[0, "flat"], ["did", "angry"], ["yellow", "tired"]]}],
-     ["ref", {"x": -200, "s": 1.02, "at": "he#4", "pop": 1, "pose": [["he#4", "up"]], "face": "yell"}],
-     ["card", {"x": -72, "y": -915, "s": 0.62, "r": 8, "col": "#FFD23A", "at": "yellow"}],
-     ["text", {"s": "HE KNEW.", "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "did", "to": "he#3"}],
-     ["text", {"s": "RED, PLEASE!", "y": -1110, "px": 140, "col": "bad", "pop": 1, "at": "wanted", "to": "he#4"}],
-     ["text", {"s": "YELLOW.", "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "yellow"}]]}]},
-  {"type": "toon", "narration": "They lost, only three nil. So before you laugh at someone? Ask, what happened before...", "shots": [
-    {"bg": "pitch", "items": [
-     ["ilu", {"x": -200, "s": 1, "pose": [[0, "walk"], ["laugh", "hips"]], "face": [[0, "tired"], ["laugh", "flat"]]}],
-     ["z2", {"x": 60, "s": 0.96, "pose": [[0, "walk"], ["laugh", "hips"]], "face": [[0, "tired"], ["laugh", "flat"]]}],
-     ["z3", {"x": 300, "s": 0.96, "pose": [[0, "walk"], ["laugh", "hips"]], "face": [[0, "tired"], ["laugh", "flat"]]}],
-     ["text", {"s": "0 - 3", "y": -1110, "px": 230, "col": "cap", "pop": 1, "to": "so"}],
-     ["text", {"s": "ASK FIRST.", "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "ask"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Free kick for Brazil. But a defender runs out, and kicks the ball away! The whole world laughs. Nobody knew why.",
+   "shots": [
+    {
+     "hit": "kicks",
+     "snd": [
+      [
+       "kick",
+       "kicks",
+       0.9
+      ],
+      [
+       "whistle",
+       "the#2",
+       0.6
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "bra",
+       {
+        "x": -290,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "kicks",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "kicks",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ilu",
+       {
+        "x": [
+         [
+          0,
+          340
+         ],
+         [
+          "runs",
+          340
+         ],
+         [
+          "kicks",
+          -10
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "runs",
+          "run"
+         ],
+         [
+          "kicks",
+          "kick"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "runs",
+          "angry"
+         ],
+         [
+          "kicks",
+          "yell"
+         ],
+         [
+          "nobody",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "x": -140,
+        "y": -36,
+        "to": "kicks"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "at": "kicks",
+        "to": "nobody",
+        "trail": 1,
+        "fly": [
+         "kicks",
+         "the#2",
+         [
+          -140,
+          -40
+         ],
+         [
+          -700,
+          -1300
+         ],
+         100
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT?!",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "kicks",
+        "to": "the#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA HA",
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "laughs",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHY?",
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The World Cup, {1974|nineteen seventy-four}. Zaire, from Africa. They were promised a bonus. And Ilunga says: somebody, took it.",
+   "shots": [
+    {
+     "hit": "took",
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "bonus",
+       0.7
+      ],
+      [
+       "cc0:whoosh-short",
+       "took",
+       0.6
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "ilu",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "promised",
+          "up"
+         ],
+         [
+          "took",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "took",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "x": [
+         [
+          0,
+          700
+         ],
+         [
+          "somebody",
+          200
+         ],
+         [
+          "took",
+          200
+         ],
+         [
+          "end",
+          700
+         ]
+        ],
+        "s": 0.98,
+        "flip": 0,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "took",
+          "run"
+         ]
+        ],
+        "face": "smug",
+        "at": "somebody"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 80,
+        "y": -560,
+        "s": 0.9,
+        "at": "promised",
+        "to": "took",
+        "pop": 1
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 130,
+        "y": -640,
+        "s": 0.9,
+        "at": "bonus",
+        "to": "took",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1974",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "zaire"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ZAIRE",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "zaire",
+        "to": "they"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BONUS!",
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "bonus",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE.",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "took"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So they don't want to play. They go out, but they don't really try. Nine nil!",
+   "shots": [
+    {
+     "hit": "nil",
+     "snd": [
+      [
+       "kick",
+       "nine",
+       0.5
+      ],
+      [
+       "crowd",
+       "nil",
+       0.6
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -150,
+        "w": 760,
+        "h": 430
+       }
+      ],
+      [
+       "ilu",
+       {
+        "x": -250,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "go",
+          "walk"
+         ],
+         [
+          "really",
+          "cross"
+         ],
+         [
+          "nine",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "nine",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "z2",
+       {
+        "x": 20,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "nine",
+          "sad"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "yug",
+       {
+        "x": 290,
+        "s": 0.96,
+        "flip": 1,
+        "at": "go",
+        "pose": [
+         [
+          "go",
+          "hips"
+         ],
+         [
+          "nine",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          "go",
+          "flat"
+         ],
+         [
+          "nine",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MONEY,",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "to": "they#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO RUNNING.",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "really",
+        "to": "nine"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "nine",
+          0
+         ],
+         [
+          "nil",
+          9
+         ]
+        ],
+        "fmt": "0 - #",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "at": "nine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The last game: Brazil. And a message comes, from the dictator at home. Lose by more than five? Then never, come back.",
+   "shots": [
+    {
+     "hit": "never",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "message",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "time": "night",
+      "wall": "#4A3E4E",
+      "floor": "#2B2430",
+      "lockers": "#6E5E74"
+     },
+     "items": [
+      [
+       "ilu",
+       {
+        "x": -230,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "message",
+          "eyes"
+         ],
+         [
+          "never",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "message",
+          "worry"
+         ],
+         [
+          "never",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "z3",
+       {
+        "x": 30,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "never",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "message",
+          "worry"
+         ],
+         [
+          "never",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "man",
+       {
+        "x": 300,
+        "s": 1,
+        "flip": 1,
+        "at": "message",
+        "slide": "r",
+        "pose": [
+         [
+          "message",
+          "read"
+         ],
+         [
+          "never",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BRAZIL...",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "brazil",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MORE THAN 5?",
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "more",
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER HOME.",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Minute seventy-eight. A free kick. He's angry. He runs. And, boom!",
+   "shots": [
+    {
+     "hit": "boom",
+     "snd": [
+      [
+       "kick",
+       "boom",
+       1
+      ],
+      [
+       "boom",
+       "boom",
+       0.4
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "bra",
+       {
+        "x": -290,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "boom",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "boom",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "z2",
+       {
+        "x": 330,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "boom",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "boom",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ilu",
+       {
+        "x": [
+         [
+          0,
+          140
+         ],
+         [
+          "runs",
+          140
+         ],
+         [
+          "boom",
+          -20
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "runs",
+          "run"
+         ],
+         [
+          "boom",
+          "kick"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "runs",
+          "angry"
+         ],
+         [
+          "boom",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "x": -150,
+        "y": -36,
+        "to": "boom"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "at": "boom",
+        "trail": 1,
+        "fly": [
+         "boom",
+         "end+.3",
+         [
+          -150,
+          -40
+         ],
+         [
+          -720,
+          -1500
+         ],
+         60
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "78'",
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "to": "runs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOM!",
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "boom"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "People said: he doesn't know the rules! He did. He explained: I wanted a red card. He got, a yellow.",
+   "shots": [
+    {
+     "hit": "yellow",
+     "snd": [
+      [
+       "whistle",
+       "he#4",
+       0.5
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "ilu",
+       {
+        "x": 150,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "did",
+          "cross"
+         ],
+         [
+          "wanted",
+          "point"
+         ],
+         [
+          "yellow",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "did",
+          "angry"
+         ],
+         [
+          "yellow",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": -200,
+        "s": 1.02,
+        "at": "he#4",
+        "pop": 1,
+        "pose": [
+         [
+          "he#4",
+          "up"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -72,
+        "y": -915,
+        "s": 0.62,
+        "r": 8,
+        "col": "#FFD23A",
+        "at": "yellow"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE KNEW.",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "did",
+        "to": "he#3"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RED, PLEASE!",
+        "y": -1110,
+        "px": 140,
+        "col": "bad",
+        "pop": 1,
+        "at": "wanted",
+        "to": "he#4"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YELLOW.",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "yellow"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They lost, only three nil. So before you laugh at someone? Ask, what happened before...",
+   "shots": [
+    {
+     "bg": "pitch",
+     "items": [
+      [
+       "ilu",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "laugh",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "laugh",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "z2",
+       {
+        "x": 60,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "laugh",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "laugh",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "z3",
+       {
+        "x": 300,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "laugh",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "laugh",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 - 3",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ASK FIRST.",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "ask"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-zaire-s1.narrator.mp3",
+  "words": "st-zaire-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
