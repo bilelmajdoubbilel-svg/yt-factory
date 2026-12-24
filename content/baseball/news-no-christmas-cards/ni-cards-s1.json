@@ -5,97 +5,1207 @@
  "id": "ni-cards-s1",
  "title": "MLB Teams Can't Send Their Own Players a Christmas Card #shorts",
  "summary": "The owners of Major League Baseball locked out the players on 2 December 2026. A league memo says teams may not send players holiday cards or gifts during the lockout, may not talk business with them at a wedding, and player photos were removed from the official websites. Shirts are still on sale.",
- "tags": ["mlb lockout", "mlb news", "baseball news", "lockout 2026", "mlb", "salary cap", "christmas", "baseball stories"],
+ "tags": [
+  "mlb lockout",
+  "mlb news",
+  "baseball news",
+  "lockout 2026",
+  "mlb",
+  "salary cap",
+  "christmas",
+  "baseball stories"
+ ],
  "sources": [
   "The memo: holiday cards or gifts 'would not be permissible during a Lockout', weddings without business talk, be cordial (Yahoo Sports): https://sports.yahoo.com/articles/mlb-warns-teams-not-send-225009299.html",
   "The lockout began 2 December 2026, no free agency, no trades, no communication, the salary cap fight (MLB.com): https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
   "Player photos removed, a picture of stadium floodlights in their place, shirts with names still sold (The Mirror, on AOL): https://www.aol.com/articles/mlb-enacts-strict-ban-strips-184003000.html",
   "Names and pictures removed from headlines too (Yahoo Sports): https://sports.yahoo.com/mlb/breaking-news/article/mlb-lockout-league-scrubs-official-websites-of-almost-any-trace-of-players-including-names-and-images-052327882.html"
  ],
- "thumbnail": {"words": [["NO XMAS CARD", "white"], ["FOR YOU!", "red"]], "colors": ["#2F9A4A", "#062A18"], "items": [["paper", {"x": 175, "y": -430, "w": 300, "h": 270, "head": "MERRY|XMAS", "px": 72, "rows": 0, "r": 8}], ["cross", {"x": 175, "y": -430, "size": 130}], ["star", {"x": -130, "pose": "omg", "face": "sad"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NO XMAS CARD",
+    "white"
+   ],
+   [
+    "FOR YOU!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#2F9A4A",
+   "#062A18"
+  ],
+  "items": [
+   [
+    "paper",
+    {
+     "x": 175,
+     "y": -430,
+     "w": 300,
+     "h": 270,
+     "head": "MERRY|XMAS",
+     "px": 72,
+     "rows": 0,
+     "r": 8
+    }
+   ],
+   [
+    "cross",
+    {
+     "x": 175,
+     "y": -430,
+     "size": 130
+    }
+   ],
+   [
+    "star",
+    {
+     "x": -130,
+     "pose": "omg",
+     "face": "sad"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "star": {"base": "bb-white", "c1": "#2F6FD0", "num": "27", "numc": "#fff", "leg": "#F4F6FB", "skin": 3, "hairc": 1, "hat": "cap", "hatc": "#2F6FD0"},
-  "star2": {"base": "bb-red", "num": "5", "skin": 0, "hat": "cap"},
-  "boss": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#C2322B", "hairc": 3},
-  "boss2": {"base": "suit", "c1": "#4A5A7A", "leg": "#26232F", "tie": "#2F9A4A", "fat": 1},
-  "santa": {"base": "suit", "c1": "#D2342C", "leg": "#D2342C", "tie": "#fff", "fat": 1, "hairc": "#F4F6FB", "stache": 1, "hat": "toque", "hatc": "#D2342C", "hats": "#fff"},
-  "bride": {"base": "woman", "c1": "#F4F6FB", "leg": "#F4F6FB", "hairc": 2},
-  "fan": {"base": "man", "c1": "#2F6FD0"}
+  "star": {
+   "base": "bb-white",
+   "c1": "#2F6FD0",
+   "num": "27",
+   "numc": "#fff",
+   "leg": "#F4F6FB",
+   "skin": 3,
+   "hairc": 1,
+   "hat": "cap",
+   "hatc": "#2F6FD0"
+  },
+  "star2": {
+   "base": "bb-red",
+   "num": "5",
+   "skin": 0,
+   "hat": "cap"
+  },
+  "boss": {
+   "base": "suit",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "tie": "#C2322B",
+   "hairc": 3
+  },
+  "boss2": {
+   "base": "suit",
+   "c1": "#4A5A7A",
+   "leg": "#26232F",
+   "tie": "#2F9A4A",
+   "fat": 1
+  },
+  "santa": {
+   "base": "suit",
+   "c1": "#D2342C",
+   "leg": "#D2342C",
+   "tie": "#fff",
+   "fat": 1,
+   "hairc": "#F4F6FB",
+   "stache": 1,
+   "hat": "toque",
+   "hatc": "#D2342C",
+   "hats": "#fff"
+  },
+  "bride": {
+   "base": "woman",
+   "c1": "#F4F6FB",
+   "leg": "#F4F6FB",
+   "hairc": 2
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#2F6FD0"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This Christmas, baseball teams are not allowed to send their own players, a card.", "shots": [
-    {"hit": ["not", "card"], "snd": [["cc0:success-bell", 0.05, 0.4], ["cc0:error-buzz-soft", "card", 0.6]], "bg": {"place": "room", "wall": "#7A2A3A", "floor": "#4A1A24", "window": -280}, "items": [
-     ["tree", {"x": 300, "y": 30, "s": 1.5, "col": "#2F8A4A"}],
-     ["ball", {"kind": "beach", "x": 200, "y": -420, "size": 26}],
-     ["ball", {"kind": "beach", "x": 300, "y": -330, "size": 26}],
-     ["ball", {"kind": "beach", "x": 400, "y": -430, "size": 26}],
-     ["ball", {"kind": "beach", "x": 270, "y": -540, "size": 26}],
-     ["ball", {"kind": "beach", "x": 370, "y": -560, "size": 26}],
-     ["ball", {"kind": "beach", "x": 310, "y": -640, "size": 26}],
-     ["boss2", {"x": -250, "s": 1, "pose": [[0, "hold"], ["not", "up"], ["card", "sad"]], "face": [[0, "happy"], ["not", "shock"], ["card", "sad"]]}],
-     ["paper", {"x": 110, "y": -660, "w": 440, "h": 340, "head": "MERRY|XMAS!", "px": 96, "rows": 0, "r": 5, "at": "baseball", "pop": 1}],
-     ["cross", {"x": 110, "y": -660, "size": 190, "at": "card"}],
-     ["text", {"s": "NOT ALLOWED", "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "not"}]]}]},
-  {"type": "toon", "narration": "No card. No gift. It's in a real memo, from the league.", "shots": [
-    {"hit": ["card", "gift"], "snd": [["cc0:pop-1", "card", 0.5], ["cc0:pop-2", "gift", 0.5], ["cc0:paper-handle-1", "it's", 0.6]], "bg": {"place": "room", "wall": "#33506B", "floor": "#22384C"}, "items": [
-     ["sign", {"x": -230, "y": -560, "s": "CARD", "px": 110, "post": 0, "to": "it's"}],
-     ["sign", {"x": 230, "y": -560, "s": "GIFT", "px": 110, "post": 0, "at": "no#2", "to": "it's", "pop": 1}],
-     ["cross", {"x": -230, "y": -640, "size": 150, "at": "card", "to": "it's"}],
-     ["cross", {"x": 230, "y": -640, "size": 150, "at": "gift", "to": "it's"}],
-     ["paper", {"x": 80, "y": -760, "w": 720, "h": 620, "top": "LEAGUE MEMO", "head": "CARDS OR GIFTS|NOT PERMISSIBLE", "px": 62, "rows": 4, "at": "it's", "pop": 1}],
-     ["boss", {"x": -250, "y": 40, "s": 0.82, "pose": [[0, "hips"], ["it's", "read"]], "face": "flat"}]]}]},
-  {"type": "toon", "narration": "Why? On December {2nd|second}, the owners locked the players out. No signings. No trades. No talking.", "shots": [
-    {"hit": ["locked", "signings", "trades", "talking"], "snd": [["cc0:stamp-thud", "locked", 0.7]], "bg": {"place": "street", "time": "dusk"}, "items": [
-     ["door", {"x": 60, "y": 0, "s": 1.05}],
-     ["star", {"x": -250, "s": 0.95, "pose": [[0, "walk"], ["locked", "omg"]], "face": [[0, "happy"], ["locked", "shock"]]}],
-     ["star2", {"x": 370, "s": 0.9, "flip": 1, "pose": [[0, "stand"], ["locked", "shrug"]], "face": [[0, "flat"], ["locked", "worry"]]}],
-     ["stamp", {"s": "LOCKED", "x": 60, "y": -450, "px": 120, "at": "locked"}],
-     ["text", {"s": "NO SIGNINGS", "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "signings-.2", "to": "no#2"}],
-     ["text", {"s": "NO TRADES", "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "no#2", "to": "no#3"}],
-     ["text", {"s": "NO TALKING", "y": -1110, "px": 160, "col": "bad", "pop": 1, "at": "no#3"}]]}]},
-  {"type": "toon", "narration": "Then, the league deleted them. Every player photo, gone from the official websites. You click on a star? You get, stadium lights.", "shots": [
-    {"hit": "gone", "snd": [["cc0:disappear", "gone", 0.6]], "bg": "plain", "items": [
-     ["tv", {"x": 0, "y": -740, "s": 1.05, "view": {"bg": "diamond", "cam": [0, -560, 1.2], "items": [["star", {"x": -130, "pose": "hips", "face": "happy", "to": "gone"}], ["star2", {"x": 170, "pose": "cross", "face": "smug", "to": "gone"}]]}}],
-     ["static", {"at": "gone", "to": "gone+.25"}],
-     ["text", {"s": "DELETED", "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "deleted", "to": "you"}],
-     ["fan", {"x": 0, "y": 100, "s": 0.62, "pose": [[0, "stand"], ["gone", "omg"]], "face": [[0, "happy"], ["gone", "shock"]], "look": [0.1, -0.9]}]]},
-    {"at": "you", "snd": [["cc0:click-mouse", "click", 0.8]], "bg": "plain", "items": [
-     ["tv", {"x": 0, "y": -740, "s": 1.05, "view": {"bg": "diamond night", "cam": [0, -560, 1.2], "items": [["rays", {"x": 0, "y": -900, "at": "stadium-.3"}], ["glow", {"x": 0, "y": -800, "size": 600, "at": "stadium-.3"}]]}}],
-     ["text", {"s": "YOUR STAR:", "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "start"}],
-     ["fan", {"x": 0, "y": 100, "s": 0.62, "pose": [["start", "point"], ["stadium", "shrug"]], "face": [["start", "happy"], ["stadium", "worry"]], "look": [0.1, -0.9]}]]}]},
-  {"type": "toon", "narration": "And if a boss is invited to a player's wedding? He can go. But he can't talk, about business.", "shots": [
-    {"hit": "can't", "bg": {"place": "room", "wall": "#B9748A", "floor": "#7A4A5A", "window": -300}, "items": [
-     ["star", {"x": 60, "s": 0.95, "hat": 0, "c1": "#26232F", "num": "", "pose": [[0, "stand"], ["go", "wave"]], "face": "happy"}],
-     ["bride", {"x": 290, "s": 0.92, "flip": 1, "pose": "wave", "face": "happy"}],
-     ["boss", {"x": [[0, -620], ["wedding", -240]], "s": 0.97, "pose": [[0, "walk"], ["go", "wave"], ["can't", "cover"]], "face": [[0, "happy"], ["can't", "worry"]]}],
-     ["bubble", {"s": "NICE CAKE.", "x": -80, "y": -1110, "px": 120, "pop": 1, "at": "talk"}],
-     ["confetti", {"to": "can't"}]]}]},
-  {"type": "toon", "narration": "The fight is about a salary cap. Owners want it. Players hate it. But, one thing is still for sale. The players' shirts.", "shots": [
-    {"hit": ["owners", "players"], "bg": {"place": "room", "wall": "#33506B", "floor": "#22384C"}, "items": [
-     ["boss", {"x": -220, "s": 1, "pose": [[0, "cross"], ["owners", "up"]], "face": [[0, "angry"], ["owners", "yell"]]}],
-     ["star", {"x": 220, "s": 1, "flip": 1, "pose": [[0, "cross"], ["players", "yell"]], "face": [[0, "angry"], ["players", "yell"]]}],
-     ["text", {"s": "SALARY CAP", "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "salary", "to": "owners"}],
-     ["text", {"s": "YES!", "y": -1110, "px": 170, "col": "good", "pop": 1, "x": -230, "at": "owners"}],
-     ["text", {"s": "NO!", "y": -1110, "px": 190, "col": "bad", "pop": 1, "x": 230, "at": "players"}]]},
-    {"at": "but", "hit": "shirts", "snd": [["cc0:cash-register-cha-ching", "shirts", 0.5]], "bg": {"place": "room", "wall": "#2F6B45", "floor": "#1F4A30"}, "items": [
-     ["boss2", {"x": -200, "s": 1, "pose": [["start", "stand"], ["sale", "lift"]], "face": [["start", "flat"], ["sale", "smug"]]}],
-     ["sign", {"x": 220, "y": -330, "s": "No. 27|SALE!", "px": 110, "post": 330, "at": "sale", "pop": 1}],
-     ["bill", {"x": -300, "y": -960, "s": 1.4, "r": -12, "at": "shirts", "pop": 1}],
-     ["bill", {"x": 60, "y": -1000, "s": 1.4, "r": 10, "at": "shirts", "pop": 1}]]}]},
-  {"type": "toon", "narration": "So no photo. No card. But his shirt? Buy two. Because...", "shots": [
-    {"hit": "buy", "bg": {"place": "room", "wall": "#7A2A3A", "floor": "#4A1A24", "window": -280}, "items": [
-     ["tree", {"x": 300, "y": 30, "s": 1.5, "col": "#2F8A4A"}],
-     ["ball", {"kind": "beach", "x": 200, "y": -420, "size": 26}],
-     ["ball", {"kind": "beach", "x": 300, "y": -330, "size": 26}],
-     ["ball", {"kind": "beach", "x": 400, "y": -430, "size": 26}],
-     ["ball", {"kind": "beach", "x": 270, "y": -540, "size": 26}],
-     ["ball", {"kind": "beach", "x": 370, "y": -560, "size": 26}],
-     ["ball", {"kind": "beach", "x": 310, "y": -640, "size": 26}],
-     ["fan", {"x": -170, "s": 1, "pose": [[0, "shrug"], ["shirt", "hold"], ["two", "cheer"]], "face": [[0, "sad"], ["shirt", "happy"], ["two", "yell"]]}],
-     ["sign", {"x": 170, "y": -560, "s": "PHOTO", "px": 80, "post": 0, "to": "card"}],
-     ["sign", {"x": 170, "y": -560, "s": "CARD", "px": 80, "post": 0, "at": "card", "to": "but"}],
-     ["cross", {"x": 170, "y": -630, "size": 120, "at": "photo", "to": "but"}],
-     ["sign", {"x": 150, "y": -520, "s": "No. 27", "px": 120, "post": 0, "col": "#2F6FD0", "tc": "#fff", "at": "shirt", "pop": 1}],
-     ["text", {"s": "BUY TWO", "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "buy"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This Christmas, baseball teams are not allowed to send their own players, a card.",
+   "shots": [
+    {
+     "hit": [
+      "not",
+      "card"
+     ],
+     "snd": [
+      [
+       "cc0:success-bell",
+       0.05,
+       0.4
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "card",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#7A2A3A",
+      "floor": "#4A1A24",
+      "window": -280
+     },
+     "items": [
+      [
+       "tree",
+       {
+        "x": 300,
+        "y": 30,
+        "s": 1.5,
+        "col": "#2F8A4A"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 200,
+        "y": -420,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 300,
+        "y": -330,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 400,
+        "y": -430,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 270,
+        "y": -540,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 370,
+        "y": -560,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 310,
+        "y": -640,
+        "size": 26
+       }
+      ],
+      [
+       "boss2",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "not",
+          "up"
+         ],
+         [
+          "card",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "not",
+          "shock"
+         ],
+         [
+          "card",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 110,
+        "y": -660,
+        "w": 440,
+        "h": 340,
+        "head": "MERRY|XMAS!",
+        "px": 96,
+        "rows": 0,
+        "r": 5,
+        "at": "baseball",
+        "pop": 1
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 110,
+        "y": -660,
+        "size": 190,
+        "at": "card"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT ALLOWED",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "not"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "No card. No gift. It's in a real memo, from the league.",
+   "shots": [
+    {
+     "hit": [
+      "card",
+      "gift"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "card",
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "gift",
+       0.5
+      ],
+      [
+       "cc0:paper-handle-1",
+       "it's",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#33506B",
+      "floor": "#22384C"
+     },
+     "items": [
+      [
+       "sign",
+       {
+        "x": -230,
+        "y": -560,
+        "s": "CARD",
+        "px": 110,
+        "post": 0,
+        "to": "it's"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 230,
+        "y": -560,
+        "s": "GIFT",
+        "px": 110,
+        "post": 0,
+        "at": "no#2",
+        "to": "it's",
+        "pop": 1
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": -230,
+        "y": -640,
+        "size": 150,
+        "at": "card",
+        "to": "it's"
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 230,
+        "y": -640,
+        "size": 150,
+        "at": "gift",
+        "to": "it's"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 80,
+        "y": -760,
+        "w": 720,
+        "h": 620,
+        "top": "LEAGUE MEMO",
+        "head": "CARDS OR GIFTS|NOT PERMISSIBLE",
+        "px": 62,
+        "rows": 4,
+        "at": "it's",
+        "pop": 1
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": -250,
+        "y": 40,
+        "s": 0.82,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "it's",
+          "read"
+         ]
+        ],
+        "face": "flat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Why? On December {2nd|second}, the owners locked the players out. No signings. No trades. No talking.",
+   "shots": [
+    {
+     "hit": [
+      "locked",
+      "signings",
+      "trades",
+      "talking"
+     ],
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "locked",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "dusk"
+     },
+     "items": [
+      [
+       "door",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.05
+       }
+      ],
+      [
+       "star",
+       {
+        "x": -250,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "locked",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "locked",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "star2",
+       {
+        "x": 370,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "locked",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "locked",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "LOCKED",
+        "x": 60,
+        "y": -450,
+        "px": 120,
+        "at": "locked"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO SIGNINGS",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "signings-.2",
+        "to": "no#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO TRADES",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "no#2",
+        "to": "no#3"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO TALKING",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "no#3"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, the league deleted them. Every player photo, gone from the official websites. You click on a star? You get, stadium lights.",
+   "shots": [
+    {
+     "hit": "gone",
+     "snd": [
+      [
+       "cc0:disappear",
+       "gone",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "tv",
+       {
+        "x": 0,
+        "y": -740,
+        "s": 1.05,
+        "view": {
+         "bg": "diamond",
+         "cam": [
+          0,
+          -560,
+          1.2
+         ],
+         "items": [
+          [
+           "star",
+           {
+            "x": -130,
+            "pose": "hips",
+            "face": "happy",
+            "to": "gone"
+           }
+          ],
+          [
+           "star2",
+           {
+            "x": 170,
+            "pose": "cross",
+            "face": "smug",
+            "to": "gone"
+           }
+          ]
+         ]
+        }
+       }
+      ],
+      [
+       "static",
+       {
+        "at": "gone",
+        "to": "gone+.25"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DELETED",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "deleted",
+        "to": "you"
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 0,
+        "y": 100,
+        "s": 0.62,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "gone",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "gone",
+          "shock"
+         ]
+        ],
+        "look": [
+         0.1,
+         -0.9
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "at": "you",
+     "snd": [
+      [
+       "cc0:click-mouse",
+       "click",
+       0.8
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "tv",
+       {
+        "x": 0,
+        "y": -740,
+        "s": 1.05,
+        "view": {
+         "bg": "diamond night",
+         "cam": [
+          0,
+          -560,
+          1.2
+         ],
+         "items": [
+          [
+           "rays",
+           {
+            "x": 0,
+            "y": -900,
+            "at": "stadium-.3"
+           }
+          ],
+          [
+           "glow",
+           {
+            "x": 0,
+            "y": -800,
+            "size": 600,
+            "at": "stadium-.3"
+           }
+          ]
+         ]
+        }
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YOUR STAR:",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "start"
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 0,
+        "y": 100,
+        "s": 0.62,
+        "pose": [
+         [
+          "start",
+          "point"
+         ],
+         [
+          "stadium",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "happy"
+         ],
+         [
+          "stadium",
+          "worry"
+         ]
+        ],
+        "look": [
+         0.1,
+         -0.9
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And if a boss is invited to a player's wedding? He can go. But he can't talk, about business.",
+   "shots": [
+    {
+     "hit": "can't",
+     "bg": {
+      "place": "room",
+      "wall": "#B9748A",
+      "floor": "#7A4A5A",
+      "window": -300
+     },
+     "items": [
+      [
+       "star",
+       {
+        "x": 60,
+        "s": 0.95,
+        "hat": 0,
+        "c1": "#26232F",
+        "num": "",
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "go",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "bride",
+       {
+        "x": 290,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": [
+         [
+          0,
+          -620
+         ],
+         [
+          "wedding",
+          -240
+         ]
+        ],
+        "s": 0.97,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "go",
+          "wave"
+         ],
+         [
+          "can't",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "can't",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "NICE CAKE.",
+        "x": -80,
+        "y": -1110,
+        "px": 120,
+        "pop": 1,
+        "at": "talk"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "to": "can't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The fight is about a salary cap. Owners want it. Players hate it. But, one thing is still for sale. The players' shirts.",
+   "shots": [
+    {
+     "hit": [
+      "owners",
+      "players"
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#33506B",
+      "floor": "#22384C"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -220,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "owners",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "owners",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "star",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "players",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "players",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SALARY CAP",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "salary",
+        "to": "owners"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YES!",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "x": -230,
+        "at": "owners"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO!",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "x": 230,
+        "at": "players"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "but",
+     "hit": "shirts",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "shirts",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2F6B45",
+      "floor": "#1F4A30"
+     },
+     "items": [
+      [
+       "boss2",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "sale",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "flat"
+         ],
+         [
+          "sale",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 220,
+        "y": -330,
+        "s": "No. 27|SALE!",
+        "px": 110,
+        "post": 330,
+        "at": "sale",
+        "pop": 1
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -300,
+        "y": -960,
+        "s": 1.4,
+        "r": -12,
+        "at": "shirts",
+        "pop": 1
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 60,
+        "y": -1000,
+        "s": 1.4,
+        "r": 10,
+        "at": "shirts",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So no photo. No card. But his shirt? Buy two. Because...",
+   "shots": [
+    {
+     "hit": "buy",
+     "bg": {
+      "place": "room",
+      "wall": "#7A2A3A",
+      "floor": "#4A1A24",
+      "window": -280
+     },
+     "items": [
+      [
+       "tree",
+       {
+        "x": 300,
+        "y": 30,
+        "s": 1.5,
+        "col": "#2F8A4A"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 200,
+        "y": -420,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 300,
+        "y": -330,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 400,
+        "y": -430,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 270,
+        "y": -540,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 370,
+        "y": -560,
+        "size": 26
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "beach",
+        "x": 310,
+        "y": -640,
+        "size": 26
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "shirt",
+          "hold"
+         ],
+         [
+          "two",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "shirt",
+          "happy"
+         ],
+         [
+          "two",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 170,
+        "y": -560,
+        "s": "PHOTO",
+        "px": 80,
+        "post": 0,
+        "to": "card"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 170,
+        "y": -560,
+        "s": "CARD",
+        "px": 80,
+        "post": 0,
+        "at": "card",
+        "to": "but"
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 170,
+        "y": -630,
+        "size": 120,
+        "at": "photo",
+        "to": "but"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 150,
+        "y": -520,
+        "s": "No. 27",
+        "px": 120,
+        "post": 0,
+        "col": "#2F6FD0",
+        "tc": "#fff",
+        "at": "shirt",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BUY TWO",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "buy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-cards-s1.narrator.mp3",
+  "words": "ni-cards-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
