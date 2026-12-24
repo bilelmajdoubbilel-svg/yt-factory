@@ -40,6 +40,8 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
 
 - One Short a day on each channel from 23 December 2026, and one long video every 2 days in total from 4 January 2027,
   rotating: basketball, football, soccer, baseball, hockey. That was the approval; do not ask again.
+- One of the seven Shorts a week on every channel is about something new in that sport this month (24 Dec 2026): the News Short, every
+  Saturday. The other six are free choice, true stories as before.
 - Crazy hooks, funny animation, Voice 1 (`narrator`). They liked this look and voice: keep both.
 - Free only. Nothing that costs money, runs on credits or expires. Never copy a real person's voice.
 - Never publish what they have said no to. Secrets stay in GitHub secrets, and private stats stay out of this public repo.
@@ -69,6 +71,23 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
 
 Uploads happen 2 days ahead (`publish.yml`, daily 12:17 UTC, private until the slot), so a video must be on main,
 recorded, before 12:17 UTC two days before its date. Aim to stay 14 days ahead. A channel posts only while `channels/<id>.json` says `"ready": true`.
+
+## The News Short (every Saturday, all five channels)
+
+One Short a week on each channel tells the biggest thing that is happening in that sport right now, for someone who does not follow it.
+The Thursday run writes all five; they go up on Thursday evening and out on Saturday. Leave Saturdays empty when filling the weeks ahead.
+
+- **Find it**: one extended web search per sport ("<league> news <month> <year> record", "first time since", "banned", "bottom", "verdict"), then
+  open two solid pages (league site, ESPN, Sky, BBC, AP, Hall of Fame). Take the news with a famous name or club and a fact that sounds
+  impossible: "Man United are last at Christmas. The last time was 1936." Not a score, not a transfer rumour, not an injury update.
+- **It must still be true on Saturday.** Give the date or tie it to a moment ("at Christmas", "when he said it"), never "today" or "right now" for a table or
+  a count that moves. Look for games between Thursday and Saturday that could undo it.
+- **Accusations**: only what an official body decided, in its words, with "the club says it did nothing wrong" and "the appeal is open" in the
+  Short itself. Never guess a punishment; list what the rules allow. Nothing about a player's health, family, arrest or private life.
+- **Shape**: the news in the first line, the old story that makes it bigger (last time, who held the record), the number that shocks, what happens
+  next, and a last line that runs into the first. No "breaking", no news-reader voice.
+- File `content/<id>/news-<slug>/<prefix><name>-s1.json`, summary says "as of <date>". Copy the layout of `content/soccer/news-united-bottom`.
+- Compare them with the story Shorts in LESSONS.md: they may start faster and die sooner.
 
 ## Long videos (16:9, 6 to 8 minutes)
 

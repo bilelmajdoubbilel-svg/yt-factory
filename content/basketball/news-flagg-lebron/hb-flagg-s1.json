@@ -1,0 +1,86 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "drive",
+ "id": "hb-flagg-s1",
+ "title": "LeBron Just Lost a Record to a Teenager #shorts",
+ "summary": "On 19 December 2026, two days before his 20th birthday, Cooper Flagg of the Dallas Mavericks scored 48 points against Chicago in his last game as a teenager. He has six 40-point games as a teenager; LeBron James had three. The three highest-scoring games by a teenager in NBA history (51, 49, 48) are all his.",
+ "tags": ["cooper flagg", "lebron james", "dallas mavericks", "nba news", "nba records", "teenager", "basketball news", "nba stories"],
+ "sources": [
+  "48 points, 8 assists, 7 rebounds against Chicago on 19 December, final game as a teenager, passed LeBron, six 40-point games (NBA.com): https://www.nba.com/news/starting-5-december-20-2026",
+  "The three highest-scoring games by a teenager, 51, 49 and 48 (NBA.com): https://www.nba.com/news/starting-5-december-22-2026",
+  "LeBron James had three 40-point games as a teenager (NBA.com): https://www.nba.com/news/visualizing-the-game-cooper-flagg-teenage-stats",
+  "He turned 20 on 21 December (Sports Illustrated): https://www.si.com/nba/mavericks/onsi/dallas-mavericks-cooper-flagg-lights-chicago-bulls-48-points-final-game-teenager-"
+ ],
+ "thumbnail": {"words": [["BYE BYE", "white"], ["LEBRON?", "yellow"]], "colors": ["#2F7BFF", "#0A1450"], "items": [["bron", {"x": 190, "y": 10, "flip": true, "pose": "omg", "face": "shock"}], ["coop", {"x": -150, "pose": "cross", "face": "smug"}]]},
+ "cast": {
+  "coop": {"base": "bk-blue", "c1": "#1D4FC2", "num": "32", "numc": "#fff", "leg": "#1D4FC2", "skin": 0, "hairc": 2},
+  "bron": {"base": "bk-red", "c1": "#8A1F3A", "num": "23", "numc": "#FFC93A", "leg": "#8A1F3A", "skin": 4, "hairc": 1},
+  "chi": {"base": "bk-red", "num": "7", "skin": 3, "hairc": 1},
+  "chi2": {"base": "bk-red", "num": "14", "skin": 0},
+  "kid": {"base": "kid", "c1": "#FF8A3A", "skin": 4, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "LeBron James just lost a record. To a teenager.", "shots": [
+    {"hit": ["lost", "teenager"], "snd": [["cc0:whoosh-short", "lost", 0.6], ["crowd", "teenager", 0.5]], "bg": "arena", "items": [
+     ["bron", {"x": -200, "s": 1.05, "pose": [[0, "hold"], ["lost", "omg"], ["teenager", "sad"]], "face": [[0, "smug"], ["lost", "shock"], ["teenager", "worry"]]}],
+     ["trophy", {"x": [[0, -130], ["lost", -130], ["record", 230]], "y": [[0, -640], ["lost", -900], ["record", -880]], "s": 0.5}],
+     ["coop", {"x": 230, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["record", "lift"]], "face": [[0, "happy"], ["record", "yell"]]}],
+     ["text", {"s": "AGE 19", "y": -1110, "px": 170, "col": "cap", "pop": 1, "x": -190, "at": "teenager"}]]}]},
+  {"type": "toon", "narration": "His name is Cooper Flagg. He plays for Dallas. And on December {19th|nineteenth}, it's his last game, as a teenager.", "shots": [
+    {"bg": "arena", "items": [
+     ["coop", {"x": 0, "s": 1.02, "pose": [[0, "hips"], ["dallas", "arms"]], "face": "happy"}],
+     ["text", {"s": "COOPER FLAGG", "y": -1110, "px": 130, "col": "cap", "pop": 1, "at": "cooper"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#1F3F8A", "floor": "#0F2050", "lockers": "#2F5FC2"}, "items": [
+     ["coop", {"x": -190, "s": 1, "pose": [["start", "stand"], ["last", "think"]], "face": [["start", "flat"], ["last", "worry"]]}],
+     ["calendar", {"x": 210, "y": -640, "top": "DECEMBER", "big": "19"}],
+     ["text", {"s": "LAST GAME", "y": -1110, "px": 160, "col": "bad", "pop": 1, "at": "last"}]]}]},
+  {"type": "toon", "narration": "In two days, he turns twenty. And you can't break teenage records, when you're twenty. So he has one night.", "shots": [
+    {"hit": "one", "snd": [["cc0:clock-tick", "can't", 0.5]], "bg": {"place": "room", "wall": "#1F3F8A", "floor": "#0F2050", "lockers": "#2F5FC2"}, "items": [
+     ["coop", {"x": -200, "s": 1, "pose": [[0, "think"], ["can't", "cover"], ["one", "point"]], "face": [[0, "worry"], ["can't", "shock"], ["one", "focus"]]}],
+     ["calendar", {"x": 210, "y": -640, "top": "DECEMBER", "big": "21", "to": "can't"}],
+     ["clock", {"x": 220, "y": -680, "size": 200, "min": [["can't", 0], ["end", 3]], "at": "can't"}],
+     ["text", {"s": "20 = TOO OLD", "y": -1110, "px": 130, "col": "bad", "pop": 1, "at": "twenty", "to": "so"}],
+     ["text", {"s": "ONE NIGHT", "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "one"}]]}]},
+  {"type": "toon", "narration": "He shoots. In. He dunks. In. {48|Forty-eight} points! Plus eight assists, and seven rebounds.", "shots": [
+    {"hit": ["in", "in#2", "48"], "snd": [["cc0:pop-1", "in", 0.6], ["cc0:pop-2", "in#2", 0.6], ["crowd", "48", 0.6]], "bg": "arena", "items": [
+     ["chi", {"x": 310, "y": -40, "s": 0.85, "flip": 1, "pose": [[0, "up"], ["48", "cover"]], "face": [[0, "focus"], ["48", "sad"]]}],
+     ["chi2", {"x": -330, "y": -40, "s": 0.85, "pose": [[0, "up"], ["48", "omg"]], "face": [[0, "worry"], ["48", "shock"]]}],
+     ["coop", {"x": 0, "y": [[0, 0], ["dunks", -120], ["in#2", 0]], "s": 1.04, "pose": [[0, "shoot"], ["in", "cheer"], ["dunks", "throw"], ["48", "arms"]], "face": [[0, "focus"], ["in", "happy"], ["dunks", "yell"]]}],
+     ["num", {"v": [[0, 0], ["in", 12], ["dunks", 26], ["48", 48]], "fmt": "# POINTS", "y": -1110, "px": 190, "col": "good"}],
+     ["confetti", {"at": "48"}]]}]},
+  {"type": "toon", "narration": "Games with forty points, as a teenager? LeBron: three. Cooper Flagg: six. Nobody has more.", "shots": [
+    {"hit": ["three", "six"], "snd": [["cc0:dry-thud", "three", 0.6], ["cc0:success-1", "six", 0.6]], "bg": "plain", "items": [
+     ["stage", {"x": -200, "y": 0, "w": 330, "h": 240, "col": "#8A1F3A", "s": "3", "px": 170}],
+     ["stage", {"x": 200, "y": 0, "w": 330, "h": 480, "col": "#1D4FC2", "s": "6", "px": 220, "at": "cooper-.1", "pop": 0}],
+     ["bron", {"x": -200, "y": -240, "s": 0.76, "pose": [[0, "hips"], ["six", "omg"]], "face": [[0, "smug"], ["six", "shock"]]}],
+     ["coop", {"x": 200, "y": -480, "s": 0.68, "flip": 1, "at": "cooper", "pop": 1, "pose": [["cooper", "stand"], ["six", "cheer"]], "face": [["cooper", "flat"], ["six", "yell"]]}],
+     ["text", {"s": "40+ POINT GAMES", "y": -1110, "px": 116, "col": "cap", "pop": 1, "to": "cooper"}]]}]},
+  {"type": "toon", "narration": "And the three biggest games, by any teenager, ever? {51|Fifty-one}. {49|Forty-nine}. {48|Forty-eight}. All him.", "shots": [
+    {"hit": ["51", "49", "48"], "snd": [["cc0:pop-1", "51", 0.6], ["cc0:pop-1", "49", 0.6], ["cc0:pop-2", "48", 0.6]], "bg": "arena", "items": [
+     ["coop", {"num": "32", "x": -300, "y": 20, "s": 0.72, "at": "51", "pop": 1, "pose": "cheer", "face": "yell"}],
+     ["coop", {"x": 0, "y": 20, "s": 0.72, "at": "49", "pop": 1, "pose": "arms", "face": "happy"}],
+     ["coop", {"x": 300, "y": 20, "s": 0.72, "at": "48", "pop": 1, "flip": 1, "pose": "hips", "face": "smug"}],
+     ["text", {"s": "TOP 3 EVER", "y": -1110, "px": 150, "col": "cap", "pop": 1, "to": "51"}],
+     ["text", {"s": "51", "y": -800, "px": 190, "col": "cap", "pop": 1, "x": -300, "at": "51"}],
+     ["coop", {"x": -300, "y": 20, "s": 0.72, "sil": 1, "pose": "hips", "to": "51"}],
+     ["text", {"s": "?", "y": -800, "px": 190, "col": "cream", "pop": 1, "x": -300, "at": 0, "to": "51"}],
+     ["text", {"s": "49", "y": -800, "px": 190, "col": "cap", "pop": 1, "at": "49"}],
+     ["coop", {"x": 0, "y": 20, "s": 0.72, "sil": 1, "pose": "hips", "to": "49"}],
+     ["text", {"s": "?", "y": -800, "px": 190, "col": "cream", "pop": 1, "at": 0, "to": "49"}],
+     ["text", {"s": "48", "y": -800, "px": 190, "col": "cap", "pop": 1, "x": 300, "at": "48"}],
+     ["coop", {"x": 300, "y": 20, "s": 0.72, "sil": 1, "pose": "hips", "to": "48"}],
+     ["text", {"s": "?", "y": -800, "px": 190, "col": "cream", "pop": 1, "x": 300, "at": 0, "to": "48"}],
+     ["text", {"s": "ALL HIM", "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "all"}]]}]},
+  {"type": "toon", "narration": "Two days later, he turns twenty. The records are closed. But somewhere, there's a kid with a ball. And one day, we'll say...", "shots": [
+    {"bg": {"place": "room", "wall": "#7A4A9A", "floor": "#4A2A6A"}, "items": [
+     ["table", {"x": 120, "y": 20, "w": 460, "h": 260}],
+     ["text", {"s": "20", "x": 130, "y": -330, "px": 170, "col": "cap"}],
+     ["coop", {"x": -210, "s": 1, "pose": [[0, "cheer"], ["closed", "shrug"]], "face": [[0, "happy"], ["closed", "shy"]]}],
+     ["confetti", {"to": "closed"}],
+     ["text", {"s": "CLOSED", "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "closed"}]]},
+    {"at": "but", "bg": {"place": "street", "time": "dusk"}, "items": [
+     ["kid", {"x": 0, "s": 0.72, "pose": [["start", "hold"], ["one", "shoot"]], "face": [["start", "focus"], ["one", "happy"]]}],
+     ["ball", {"kind": "hoops", "size": 50, "trail": 1, "x": 85, "y": -350, "fly": ["one", "end", [60, -620], [200, -1300], 60]}]]}]}
+ ]
+}
