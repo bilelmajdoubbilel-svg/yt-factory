@@ -1,0 +1,931 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-brett-s1",
+ "title": "He Hit a Home Run. The Umpire Called Him OUT. #shorts",
+ "summary": "On 24 July 1983 George Brett's two-run homer against the Yankees was cancelled because pine tar covered about 24 inches of his bat and the rule allowed 18. The league restored it and the game was finished 25 days later before about 1,200 fans: Kansas City 5, New York 4.",
+ "tags": [
+  "george brett",
+  "pine tar game",
+  "new york yankees",
+  "kansas city royals",
+  "billy martin",
+  "mlb history",
+  "baseball stories",
+  "baseball rules"
+ ],
+ "sources": [
+  "The home run, 24 inches against 18, the protest, 25 days, 1,200 fans, 5-4, the bat in the Hall of Fame (Wikipedia): https://en.wikipedia.org/wiki/Pine_Tar_Incident"
+ ],
+ "cast": {
+  "bre": {
+   "base": "bb-blue",
+   "num": "5",
+   "numc": "#F4F6FB",
+   "c1": "#7FB4E8",
+   "leg": "#7FB4E8",
+   "hatc": "#1D4FC2",
+   "skin": 0,
+   "hairc": 3
+  },
+  "kc2": {
+   "base": "bb-blue",
+   "num": "36",
+   "numc": "#F4F6FB",
+   "c1": "#7FB4E8",
+   "leg": "#7FB4E8",
+   "hatc": "#1D4FC2",
+   "skin": 4,
+   "hairc": 3
+  },
+  "nyc": {
+   "base": "bb-white",
+   "num": "1",
+   "hairc": 5
+  },
+  "nyp": {
+   "base": "bb-white",
+   "num": "54",
+   "skin": 0,
+   "s": 1.05,
+   "beard": 1
+  },
+  "ny2": {
+   "base": "bb-white",
+   "num": "23",
+   "skin": 0
+  },
+  "ump": "umpire",
+  "boss": {
+   "base": "suit",
+   "hairc": 5
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "HOME RUN?",
+    "white"
+   ],
+   [
+    "YOU'RE OUT!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#2F6FE0",
+   "#0A1A4A"
+  ],
+  "items": [
+   [
+    "bre",
+    {
+     "x": -90,
+     "s": 1.05,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ],
+   [
+    "ump",
+    {
+     "x": 235,
+     "s": 0.9,
+     "flip": 1,
+     "pose": "point",
+     "face": "angry"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He hits a huge home run. Then the umpire looks at his bat. And says: you're out. Game over.",
+   "shots": [
+    {
+     "hit": "you're",
+     "snd": [
+      [
+       "crack",
+       0.05,
+       0.8
+      ],
+      [
+       "crowd",
+       0.2,
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "bre",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "follow"
+         ],
+         [
+          "then",
+          "hips"
+         ],
+         [
+          "you're",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "then",
+          "flat"
+         ],
+         [
+          "you're",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "looks",
+          "hold"
+         ],
+         [
+          "you're",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "looks",
+          "worry"
+         ],
+         [
+          "you're",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOME RUN!",
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YOU'RE OUT!",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "you're"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "New York, {1983|nineteen eighty-three}. Kansas City is losing, by one. George Brett. Last inning. Boom! Two runs. They lead!",
+   "shots": [
+    {
+     "hit": "boom",
+     "snd": [
+      [
+       "crack",
+       "boom",
+       0.9
+      ],
+      [
+       "crowd",
+       "two",
+       0.7
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "nyp",
+       {
+        "x": 280,
+        "y": -110,
+        "s": 0.72,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "last",
+          "throw"
+         ],
+         [
+          "two",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bre",
+       {
+        "x": -150,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "boom",
+          "swing"
+         ],
+         [
+          "two",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "boom",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "at": "boom",
+        "trail": 1,
+        "fly": [
+         "boom",
+         "two",
+         [
+          -40,
+          -420
+         ],
+         [
+          700,
+          -1700
+         ],
+         60
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1983",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "kansas"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GEORGE BRETT",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "george",
+        "to": "boom"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOM!",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "boom",
+        "to": "they"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 - 4",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "they"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the Yankees manager walks out. Look at that bat! It's full of pine tar. Sticky stuff, for a better grip.",
+   "shots": [
+    {
+     "hit": "look",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "pine",
+       0.5
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "nyc",
+       {
+        "x": [
+         [
+          0,
+          -520
+         ],
+         [
+          "look",
+          -190
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "look",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "look",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "bat",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "bat",
+          "worry"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "THAT BAT!",
+        "x": -60,
+        "y": -1110,
+        "px": 125,
+        "pop": 1,
+        "at": "look",
+        "to": "pine",
+        "tail": -1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PINE TAR",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "pine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The rule says: eighteen inches. They measure. Twenty-four! So, no home run. He's out!",
+   "shots": [
+    {
+     "hit": [
+      "twenty-four",
+      "he's"
+     ],
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "twenty-four",
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "ump",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "twenty-four",
+          "omg"
+         ],
+         [
+          "he's",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "twenty-four",
+          "shock"
+         ],
+         [
+          "he's",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "nyc",
+       {
+        "x": 220,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "he's",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "he's",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MAX 18 INCHES",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "eighteen",
+        "to": "twenty-four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "24!",
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "twenty-four",
+        "to": "he's"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUT!",
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "he's"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And George Brett, goes completely, insane.",
+   "shots": [
+    {
+     "hit": "goes",
+     "snd": [
+      [
+       "crowd",
+       "goes",
+       0.8
+      ],
+      [
+       "boom",
+       "goes",
+       0.5
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "ump",
+       {
+        "x": [
+         [
+          0,
+          240
+         ],
+         [
+          "end",
+          420
+         ]
+        ],
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "goes",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "goes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bre",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "goes",
+          -300
+         ],
+         [
+          "end",
+          120
+         ]
+        ],
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "insane",
+          "arms"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "kc2",
+       {
+        "x": -330,
+        "s": 0.92,
+        "pose": "grab",
+        "face": "shock",
+        "at": "completely",
+        "slide": "l"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AAAAARGH!",
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "goes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Four days later, the league says: sorry. The home run counts. So they finish the game. Twenty-five days later. With twelve hundred fans.",
+   "shots": [
+    {
+     "hit": "counts",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "counts",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#6E5638",
+      "floor": "#3E3022"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "sorry",
+          "shrug"
+         ],
+         [
+          "counts",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "sorry",
+          "shy"
+         ],
+         [
+          "counts",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -620,
+        "w": 480,
+        "h": 480,
+        "top": "THE LEAGUE",
+        "head": "IT|COUNTS",
+        "px": 84,
+        "rows": 1,
+        "at": "the#2",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": {
+      "place": "diamond",
+      "empty": 1
+     },
+     "items": [
+      [
+       "bre",
+       {
+        "x": -160,
+        "s": 0.98,
+        "pose": "eyes",
+        "face": "shock"
+       }
+      ],
+      [
+       "kc2",
+       {
+        "x": 170,
+        "s": 0.96,
+        "flip": 1,
+        "pose": "shrug",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "25 DAYS LATER",
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Kansas City wins. Five to four. And the bat? It's in a museum. The bat, that...",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "bre",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "bat",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "bat",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bat",
+       {
+        "x": 250,
+        "y": -360,
+        "s": 1.5,
+        "r": -82,
+        "at": "bat",
+        "pop": 1
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 240,
+        "y": -560,
+        "size": 230,
+        "col": "255,220,120",
+        "at": "bat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 - 4",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HALL OF FAME",
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "museum"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

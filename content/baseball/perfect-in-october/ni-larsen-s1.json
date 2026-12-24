@@ -1,0 +1,989 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-larsen-s1",
+ "title": "He Was Perfect. So His Team Stopped Talking to Him. #shorts",
+ "summary": "Don Larsen was knocked out in the second inning of Game 2 of the 1956 World Series, found out he was starting Game 5 from a ball in his shoe and threw the only perfect game in World Series history while his teammates avoided him on the bench.",
+ "tags": [
+  "don larsen",
+  "perfect game",
+  "yogi berra",
+  "new york yankees",
+  "world series",
+  "1956",
+  "mlb history",
+  "baseball stories"
+ ],
+ "sources": [
+  "Game 2, the ball in the shoe, the silent bench, the last strike, Berra's jump (SABR): https://sabr.org/gamesproj/game/october-8-1956-don-larsen-throws-a-perfect-game-in-the-world-series/"
+ ],
+ "cast": {
+  "lar": {
+   "base": "bb-white",
+   "num": "18",
+   "skin": 0,
+   "s": 1.05
+  },
+  "ber": {
+   "base": "bb-white",
+   "num": "8",
+   "skin": 0,
+   "s": 0.92,
+   "fat": 0.4
+  },
+  "t1": {
+   "base": "bb-white",
+   "num": "7",
+   "skin": 0,
+   "hairc": 3
+  },
+  "t2": {
+   "base": "bb-white",
+   "num": "1",
+   "skin": 0
+  },
+  "bro": {
+   "base": "bb-grey",
+   "num": "8",
+   "hatc": "#1D4FC2",
+   "cuff": "#1D4FC2",
+   "skin": 0
+  },
+  "bro2": {
+   "base": "bb-grey",
+   "num": "42",
+   "hatc": "#1D4FC2",
+   "cuff": "#1D4FC2",
+   "skin": 4
+  },
+  "ump": "umpire"
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "PERFECT.",
+    "yellow"
+   ],
+   [
+    "DON'T TALK",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1F3E8E",
+   "#070F2E"
+  ],
+  "items": [
+   [
+    "lar",
+    {
+     "x": -120,
+     "s": 1,
+     "pose": "shrug",
+     "face": "worry"
+    }
+   ],
+   [
+    "ber",
+    {
+     "x": 215,
+     "s": 1,
+     "pose": "cover",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He is doing something, nobody has ever done. And his team, won't talk to him.",
+   "shots": [
+    {
+     "hit": "won't",
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "lar",
+       {
+        "x": -150,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "talk",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "talk",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "t1",
+       {
+        "x": [
+         [
+          0,
+          190
+         ],
+         [
+          "talk",
+          190
+         ],
+         [
+          "end",
+          460
+         ]
+        ],
+        "s": 0.96,
+        "flip": 0,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "won't",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "won't",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": [
+         [
+          0,
+          340
+         ],
+         [
+          "talk",
+          340
+         ],
+         [
+          "end",
+          640
+         ]
+        ],
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "won't",
+          "run"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOBODY TALKS",
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "won't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1956|Nineteen fifty-six}. The World Series. Don Larsen pitched three days ago. They took him out, in the second inning. A disaster.",
+   "shots": [
+    {
+     "hit": "disaster",
+     "snd": [
+      [
+       "crack",
+       "disaster",
+       0.8
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "lar",
+       {
+        "x": -170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "throw"
+         ],
+         [
+          "took",
+          "sad"
+         ],
+         [
+          "disaster",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "took",
+          "sad"
+         ],
+         [
+          "disaster",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "bro",
+       {
+        "x": 220,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "swing"
+         ],
+         [
+          "took",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "took",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORLD SERIES",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "world",
+        "to": "don"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DON LARSEN",
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "don",
+        "to": "disaster"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DISASTER",
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "disaster"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then he walks into the locker room. There's a ball, in his shoe. That means: you're pitching today.",
+   "shots": [
+    {
+     "hit": "ball",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "ball",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "lar",
+       {
+        "x": -170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "ball",
+          "eyes"
+         ],
+         [
+          "you're",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "ball",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "boot",
+       {
+        "x": 210,
+        "y": -10,
+        "s": 1.3
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 74,
+        "spin": 8,
+        "x": 215,
+        "y": -235,
+        "at": "ball",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IN HIS SHOE?",
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "shoe",
+        "to": "that"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YOU PITCH.",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "you're"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "First batter: out. Second: out. Ten. Twenty. Nobody gets to first base.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:pop-1",
+       "out",
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "out#2",
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "ten",
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "twenty",
+       0.5
+      ],
+      [
+       "crowd",
+       "nobody",
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "lar",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "out",
+          "throw"
+         ],
+         [
+          "second",
+          "windup"
+         ],
+         [
+          "out#2",
+          "throw"
+         ],
+         [
+          "nobody",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "nobody",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bro",
+       {
+        "x": 220,
+        "s": 0.96,
+        "flip": 1,
+        "to": "ten",
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "out",
+          "swing"
+         ],
+         [
+          "second",
+          "bat"
+         ],
+         [
+          "out#2",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "out#2",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bro2",
+       {
+        "x": 220,
+        "s": 0.96,
+        "flip": 1,
+        "at": "ten",
+        "pose": [
+         [
+          "ten",
+          "swing"
+         ],
+         [
+          "nobody",
+          "cover"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "out",
+          1
+         ],
+         [
+          "out#2",
+          2
+         ],
+         [
+          "ten",
+          10
+         ],
+         [
+          "twenty",
+          20
+         ]
+        ],
+        "fmt": "OUT #",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "hold": 1,
+        "at": "out",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PERFECT",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "On the bench, he tries to talk. Everybody avoids him. Because if a game is perfect? You never say it out loud.",
+   "shots": [
+    {
+     "hit": "never",
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "t1",
+       {
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "avoids",
+          -460
+         ]
+        ],
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "avoids",
+          "walk"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "lar",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "avoids",
+          "shrug"
+         ],
+         [
+          "never",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "avoids",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ber",
+       {
+        "x": 280,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "HI GUYS?",
+        "x": -40,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "at": "talk",
+        "to": "avoids",
+        "tail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHHHH!",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Last man. Strike three! Twenty-seven up. Twenty-seven down. And his catcher, Yogi Berra, jumps into his arms.",
+   "shots": [
+    {
+     "hit": "three",
+     "snd": [
+      [
+       "whistle",
+       "three",
+       0.4
+      ],
+      [
+       "crowd",
+       "three",
+       0.9
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "lar",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "strike",
+          "throw"
+         ],
+         [
+          "three",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "three",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bro",
+       {
+        "x": 140,
+        "s": 0.94,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "three",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "three",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 340,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "three",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "three",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STRIKE 3!",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "three",
+        "to": "twenty-seven"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "27 OF 27",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "twenty-seven"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "hit": "jumps",
+     "snd": [
+      [
+       "crowd",
+       "jumps",
+       0.8
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "lar",
+       {
+        "x": -60,
+        "s": 1.02,
+        "pose": "grab",
+        "face": "yell"
+       }
+      ],
+      [
+       "ber",
+       {
+        "x": [
+         [
+          0,
+          500
+         ],
+         [
+          "jumps",
+          110
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "jumps",
+          -190
+         ]
+        ],
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "jumps",
+          "arms"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "YOGI BERRA",
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The only perfect game, in World Series history. So if your friends stop talking to you? Maybe, it's because...",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "lar",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "friends",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "friends",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE ONLY ONE",
+        "y": -1110,
+        "px": 145,
+        "col": "good",
+        "pop": 1,
+        "to": "so"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

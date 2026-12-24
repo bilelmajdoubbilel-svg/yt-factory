@@ -1,0 +1,909 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-canseco-s1",
+ "title": "A Home Run Bounced Off His HEAD #shorts",
+ "summary": "On 26 May 1993 a fly ball by Cleveland's Carlos Martinez hit Texas outfielder Jose Canseco on the head and went over the wall for a home run. Cleveland won 7-6 and Canseco said he would be on ESPN for a month.",
+ "tags": [
+  "jose canseco",
+  "texas rangers",
+  "cleveland baseball",
+  "baseball bloopers",
+  "mlb funny moments",
+  "mlb history",
+  "baseball stories",
+  "home run"
+ ],
+ "sources": [
+  "The ball, the wall, Hulse laughing, the empty glove, 7-6, the ESPN quote (SABR): https://sabr.org/gamesproj/game/may-26-1993-ball-bounces-off-jose-cansecos-head-and-caroms-over-the-fence"
+ ],
+ "cast": {
+  "can": {
+   "base": "bb-blue",
+   "c1": "#8FB4DE",
+   "leg": "#8FB4DE",
+   "hatc": "#1D4FC2",
+   "num": "33",
+   "numc": "#C8262E",
+   "skin": 2,
+   "hairc": 1,
+   "s": 1.1
+  },
+  "hul": {
+   "base": "bb-blue",
+   "c1": "#8FB4DE",
+   "leg": "#8FB4DE",
+   "hatc": "#1D4FC2",
+   "num": "14",
+   "numc": "#C8262E",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1
+  },
+  "cle": {
+   "base": "bb-white",
+   "num": "24",
+   "hatc": "#B3202A",
+   "cuff": "#B3202A",
+   "skin": 3
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#B3202A"
+  },
+  "fan2": {
+   "base": "woman",
+   "c1": "#F2B632"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "BONK!",
+    "yellow"
+   ],
+   [
+    "HOME RUN",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#E8622A",
+   "#3A1206"
+  ],
+  "items": [
+   [
+    "can",
+    {
+     "x": 0,
+     "s": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "baseball",
+     "x": 40,
+     "y": -880,
+     "size": 74
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A baseball just hit this man, on the head. And it's a home run.",
+   "shots": [
+    {
+     "hit": "head",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "head",
+       0.9
+      ],
+      [
+       "crowd",
+       "home",
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "can",
+       {
+        "x": -60,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "head",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "head",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         [
+          0,
+          "head",
+          [
+           -700,
+           -1500
+          ],
+          [
+           -40,
+           -1010
+          ],
+          20
+         ],
+         [
+          "head",
+          "end",
+          [
+           -40,
+           -1010
+          ],
+          [
+           760,
+           -900
+          ],
+          260
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BONK!",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "head",
+        "to": "home"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOME RUN?!",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "home"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1993|Nineteen ninety-three}. Jose Canseco. One of the biggest stars in baseball. But today? Oh boy.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "can",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "biggest",
+          "arms"
+         ],
+         [
+          "oh",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "biggest",
+          "happy"
+         ],
+         [
+          "oh",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1993",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "jose"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JOSE CANSECO",
+        "y": -1110,
+        "px": 140,
+        "col": "good",
+        "pop": 1,
+        "at": "jose",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH BOY",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "oh"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Cleveland hits a long, high ball. He goes back. And back. And back. Glove up. He's got it.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crack",
+       "hits",
+       0.9
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "cle",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "hits",
+          "swing"
+         ],
+         [
+          "high",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "high",
+          "happy"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "at": "hits",
+        "trail": 1,
+        "fly": [
+         "hits",
+         "end",
+         [
+          -60,
+          -420
+         ],
+         [
+          640,
+          -1700
+         ],
+         80
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "at": "he",
+     "bg": "diamond",
+     "items": [
+      [
+       "fence",
+       {
+        "x": 240,
+        "y": 0,
+        "w": 900,
+        "h": 330
+       }
+      ],
+      [
+       "can",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "up",
+          -60
+         ]
+        ],
+        "s": 1,
+        "flip": 0,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "up",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "he's",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "at": "up",
+        "fly": [
+         "up",
+         "end",
+         [
+          -500,
+          -1700
+         ],
+         [
+          -40,
+          -1150
+         ],
+         10
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BACK...",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "to": "up"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOT IT",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "he's"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He does not have it. Right on top of his head! And the ball jumps, over the wall.",
+   "shots": [
+    {
+     "hit": "top",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "top",
+       0.9
+      ],
+      [
+       "crowd",
+       "wall",
+       0.7
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "fence",
+       {
+        "x": 240,
+        "y": 0,
+        "w": 900,
+        "h": 330
+       }
+      ],
+      [
+       "can",
+       {
+        "x": -40,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "top",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "top",
+          "hurt"
+         ],
+         [
+          "jumps",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         [
+          0,
+          "top",
+          [
+           -260,
+           -1500
+          ],
+          [
+           -20,
+           -1010
+          ],
+          10
+         ],
+         [
+          "top",
+          "wall",
+          [
+           -20,
+           -1010
+          ],
+          [
+           620,
+           -300
+          ],
+          420
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BONK!",
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "top",
+        "to": "jumps"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OVER!",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "jumps"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His own teammate is laughing. He looks inside his glove. Nothing. It's a home run!",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.4
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "fence",
+       {
+        "x": 240,
+        "y": 0,
+        "w": 900,
+        "h": 330
+       }
+      ],
+      [
+       "hul",
+       {
+        "x": -240,
+        "s": 0.96,
+        "pose": "grab",
+        "face": "happy"
+       }
+      ],
+      [
+       "can",
+       {
+        "x": 150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "nothing",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "nothing",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA HA",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "to": "he"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EMPTY",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing",
+        "to": "home"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOME RUN",
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "home"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Texas loses that game, by one run. One! And he says: I'll be on TV, for a month.",
+   "shots": [
+    {
+     "hit": "one#2",
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "can",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "i'll",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "i'll",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "hul",
+       {
+        "x": 230,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "i'll",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "i'll",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 - 6",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "to": "and"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "ON TV|FOR A MONTH",
+        "x": -40,
+        "y": -1110,
+        "px": 115,
+        "pop": 1,
+        "at": "i'll",
+        "tail": -1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A month? It's been more than thirty years. And we still can't stop watching. So, one more time...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "thirty",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A4A7E",
+      "floor": "#33284E"
+     },
+     "items": [
+      [
+       "tv",
+       {
+        "x": 0,
+        "y": -560,
+        "w": 640,
+        "h": 520,
+        "view": {
+         "bg": "diamond",
+         "items": [
+          [
+           "can",
+           {
+            "x": 0,
+            "s": 1.1,
+            "pose": [
+             [
+              0,
+              "up"
+             ],
+             [
+              "thirty",
+              "omg"
+             ]
+            ],
+            "face": [
+             [
+              0,
+              "focus"
+             ],
+             [
+              "thirty",
+              "shock"
+             ]
+            ]
+           }
+          ],
+          [
+           "ball",
+           {
+            "kind": "baseball",
+            "size": 50,
+            "spin": 8,
+            "fly": [
+             [
+              0,
+              "thirty",
+              [
+               -500,
+               -1500
+              ],
+              [
+               20,
+               -1090
+              ],
+              10
+             ],
+             [
+              "thirty",
+              "end",
+              [
+               20,
+               -1090
+              ],
+              [
+               700,
+               -800
+              ],
+              240
+             ]
+            ]
+           }
+          ]
+         ]
+        }
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "30+ YEARS",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty"
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": -300,
+        "y": 150,
+        "s": 0.8,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "fan2",
+       {
+        "x": 300,
+        "y": 150,
+        "s": 0.8,
+        "flip": 1,
+        "pose": "grab",
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

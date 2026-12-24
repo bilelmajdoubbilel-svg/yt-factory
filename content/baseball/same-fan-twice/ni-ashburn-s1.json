@@ -1,0 +1,1032 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-ashburn-s1",
+ "title": "He Hit the Same Fan TWICE. On Two Straight Pitches. #shorts",
+ "summary": "On 17 August 1957 a foul ball by Philadelphia's Richie Ashburn broke Alice Roth's nose. While she was being treated he fouled off the next pitch, which hit her again and broke her leg. He visited her, they became friends and her son became a Phillies batboy.",
+ "tags": [
+  "richie ashburn",
+  "philadelphia phillies",
+  "foul ball",
+  "alice roth",
+  "mlb history",
+  "baseball stories",
+  "unlucky fan",
+  "weird baseball"
+ ],
+ "sources": [
+  "Both foul balls, the injuries, the grandsons, the visit, the friendship, the batboy (HISTORY): https://www.history.com/this-day-in-history/august-17/philadelphia-phillies-fan-hit-foul-balls-1957"
+ ],
+ "cast": {
+  "ash": {
+   "base": "bb-white",
+   "num": "1",
+   "hatc": "#C8262E",
+   "cuff": "#C8262E",
+   "skin": 0,
+   "hairc": 3
+  },
+  "ashc": {
+   "base": "suit",
+   "c1": "#4A5A78",
+   "hairc": 3
+  },
+  "ali": {
+   "base": "woman",
+   "c1": "#3E8FA8",
+   "skin": 0,
+   "hairc": 5
+  },
+  "k1": {
+   "base": "kid",
+   "c1": "#F2B632"
+  },
+  "k2": {
+   "base": "kid",
+   "c1": "#C8262E"
+  },
+  "doc": "doctor",
+  "bb": {
+   "base": "kid",
+   "c1": "#F6F3EA",
+   "hat": "cap",
+   "hatc": "#C8262E"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "SAME FAN",
+    "white"
+   ],
+   [
+    "TWICE!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#C9463A",
+   "#3A0A08"
+  ],
+  "items": [
+   [
+    "ali",
+    {
+     "x": -60,
+     "s": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "baseball",
+     "x": 220,
+     "y": -640,
+     "size": 84
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This player hit a fan in the face. And then, he hit her again. On the next pitch.",
+   "shots": [
+    {
+     "hit": "again",
+     "snd": [
+      [
+       "cc0:impact-soft-1",
+       0.1,
+       0.8
+      ],
+      [
+       "crack",
+       "then",
+       0.8
+      ],
+      [
+       "cc0:impact-soft-1",
+       "again",
+       0.9
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "ash",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "follow"
+         ],
+         [
+          "then",
+          "bat"
+         ],
+         [
+          "again",
+          "follow"
+         ],
+         [
+          "next",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "then",
+          "worry"
+         ],
+         [
+          "again",
+          "shock"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ali",
+       {
+        "x": 250,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "then",
+          "cross"
+         ],
+         [
+          "again",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "then",
+          "angry"
+         ],
+         [
+          "again",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "trail": 1,
+        "at": "then",
+        "to": "next",
+        "fly": [
+         "then",
+         "again",
+         [
+          -60,
+          -430
+         ],
+         [
+          240,
+          -300
+         ],
+         420
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUCH!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN?!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "again"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Philadelphia, {1957|nineteen fifty-seven}. Alice Roth is at the game, with her grandsons. The batter: Richie Ashburn.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": -260,
+        "s": 0.82,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "ali",
+       {
+        "x": 0,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 250,
+        "s": 0.82,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1957",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "alice"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALICE",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "alice"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "the#2",
+     "bg": "diamond",
+     "items": [
+      [
+       "ash",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": "bat",
+        "face": "focus",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RICHIE ASHBURN",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He swings. A foul ball. It flies into the seats. Straight into Alice. Her nose, is broken.",
+   "shots": [
+    {
+     "hit": "swings",
+     "snd": [
+      [
+       "crack",
+       "swings",
+       0.9
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "ash",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "swings",
+          "swing"
+         ],
+         [
+          "foul",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "foul",
+          "worry"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "at": "swings",
+        "trail": 1,
+        "fly": [
+         "swings",
+         "end",
+         [
+          -60,
+          -430
+         ],
+         [
+          640,
+          -1300
+         ],
+         60
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOUL",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "foul"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "straight",
+     "hit": "nose",
+     "snd": [
+      [
+       "cc0:impact-soft-1",
+       "nose",
+       0.9
+      ]
+     ],
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": -260,
+        "s": 0.82,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "ali",
+       {
+        "x": 20,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "nose",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "nose",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 46,
+        "spin": 8,
+        "fly": [
+         0,
+         "nose",
+         [
+          -700,
+          -1400
+         ],
+         [
+          40,
+          -770
+         ],
+         10
+        ],
+        "to": "nose+.1"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MY NOSE!",
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "nose"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The game stops. They help her. Okay. Everything is fine. Next pitch.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ali",
+       {
+        "x": -60,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "fine",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "fine",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "doc",
+       {
+        "x": 230,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "fine",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "fine",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL GOOD",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "fine"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "next",
+     "bg": "diamond",
+     "items": [
+      [
+       "ash",
+       {
+        "x": -120,
+        "s": 1.02,
+        "pose": "bat",
+        "face": "focus",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEXT PITCH",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He swings. Foul again. It goes up. Over there. No. No. No! It hits Alice. Again! It breaks her leg.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crack",
+       "swings",
+       0.9
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "ash",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "swings",
+          "swing"
+         ],
+         [
+          "over",
+          "eyes"
+         ],
+         [
+          "no",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "over",
+          "worry"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "at": "swings",
+        "trail": 1,
+        "fly": [
+         "swings",
+         "no#3",
+         [
+          -60,
+          -430
+         ],
+         [
+          520,
+          -1500
+         ],
+         60
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO...",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "no",
+        "to": "no#3"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "it#2",
+     "hit": "alice",
+     "snd": [
+      [
+       "cc0:impact-soft-1",
+       "alice",
+       0.9
+      ]
+     ],
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "doc",
+       {
+        "x": 280,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "ali",
+       {
+        "x": -40,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "alice",
+          "omg"
+         ],
+         [
+          "leg",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "leg",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 46,
+        "spin": 8,
+        "fly": [
+         0,
+         "alice",
+         [
+          700,
+          -1500
+         ],
+         [
+          -10,
+          -190
+         ],
+         10
+        ],
+        "to": "alice+.15"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "again#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The next day, he visits her. And they become friends. Really. Her son, even becomes the bat boy.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A"
+     },
+     "items": [
+      [
+       "bed",
+       {
+        "x": 90,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "ali",
+       {
+        "x": 60,
+        "y": -190,
+        "s": 0.8,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "friends",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ashc",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "friends",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "friends",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SORRY!",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FRIENDS",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "friends"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "her#2",
+     "bg": "diamond",
+     "items": [
+      [
+       "bb",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": "hold",
+        "face": "happy",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BAT BOY",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And Alice? She kept going to the games. But maybe, she changed her seat. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ali",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "maybe",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "maybe",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": -260,
+        "s": 0.82,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 260,
+        "s": 0.82,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "maybe",
+          "eyes"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STILL A FAN",
+        "y": -1110,
+        "px": 155,
+        "col": "good",
+        "pop": 1,
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEW SEAT?",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "seat"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

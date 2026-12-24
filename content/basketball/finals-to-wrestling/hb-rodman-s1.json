@@ -5,76 +5,961 @@
  "id": "hb-rodman-s1",
  "title": "He Left the NBA Finals to Go WRESTLING #shorts",
  "summary": "During the 1998 NBA Finals Dennis Rodman missed a Bulls practice to appear on WCW Nitro in Detroit with Hulk Hogan. He came back for Game 4, took 14 rebounds and the Bulls won. In July he wrestled against Karl Malone, his opponent in those Finals.",
- "tags": ["dennis rodman", "chicago bulls", "1998 nba finals", "hulk hogan", "karl malone", "wcw nitro", "nba history", "basketball stories"],
+ "tags": [
+  "dennis rodman",
+  "chicago bulls",
+  "1998 nba finals",
+  "hulk hogan",
+  "karl malone",
+  "wcw nitro",
+  "nba history",
+  "basketball stories"
+ ],
  "sources": [
   "The 42-point win, the missed practice, Detroit, Hogan, the attack, 14 rebounds in Game 4 (Sports Illustrated): https://www.si.com/wrestling/2020/04/27/dennis-rodman-wcw-nitro-1998-nba-finals-practice",
   "The match against Karl Malone on 12 July 1998, less than a month after the Finals (Wikipedia): https://en.wikipedia.org/wiki/Bash_at_the_Beach_(1998)"
  ],
- "thumbnail": {"words": [["HE LEFT", "white"], ["THE FINALS", "red"]], "colors": ["#7A3BD0", "#1B0A3C"], "items": [["rod", {"x": -130, "s": 1.02, "pose": "arms", "face": "yell"}], ["hog", {"x": 200, "s": 0.98, "flip": 1, "pose": "point", "face": "yell"}]]},
  "cast": {
-  "rod": {"base": "bk-red", "num": "91", "skin": 4, "hairc": "#7CE04A", "s": 1.08},
-  "rodw": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 4, "hairc": "#7CE04A", "s": 1.08},
-  "hog": {"base": "man", "c1": "#14101F", "leg": "#14101F", "skin": 1, "hairc": 3, "beard": 1, "s": 1.14, "fat": 0.5},
-  "wre": {"base": "man2", "c1": "#F2B632", "leg": "#2F6FD0", "skin": 0, "hairc": 3},
-  "coa": {"base": "suit", "hairc": 5},
-  "bul": {"base": "bk-red", "num": "23", "skin": 5, "hairc": "#6B3E26", "hat": "bald"},
-  "mal": {"base": "bk-blue", "c1": "#5A3EA8", "leg": "#5A3EA8", "num": "32", "skin": 4, "hairc": 1, "s": 1.1, "fat": 0.3},
-  "malw": {"base": "man", "c1": "#5A3EA8", "leg": "#26232F", "skin": 4, "hairc": 1, "s": 1.1, "fat": 0.3}
+  "rod": {
+   "base": "bk-red",
+   "num": "91",
+   "skin": 4,
+   "hairc": "#7CE04A",
+   "s": 1.08
+  },
+  "rodw": {
+   "base": "man",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "skin": 4,
+   "hairc": "#7CE04A",
+   "s": 1.08
+  },
+  "hog": {
+   "base": "man",
+   "c1": "#14101F",
+   "leg": "#14101F",
+   "skin": 1,
+   "hairc": 3,
+   "beard": 1,
+   "s": 1.14,
+   "fat": 0.5
+  },
+  "wre": {
+   "base": "man2",
+   "c1": "#F2B632",
+   "leg": "#2F6FD0",
+   "skin": 0,
+   "hairc": 3
+  },
+  "coa": {
+   "base": "suit",
+   "hairc": 5
+  },
+  "bul": {
+   "base": "bk-red",
+   "num": "23",
+   "skin": 5,
+   "hairc": "#6B3E26",
+   "hat": "bald"
+  },
+  "mal": {
+   "base": "bk-blue",
+   "c1": "#5A3EA8",
+   "leg": "#5A3EA8",
+   "num": "32",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.1,
+   "fat": 0.3
+  },
+  "malw": {
+   "base": "man",
+   "c1": "#5A3EA8",
+   "leg": "#26232F",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.1,
+   "fat": 0.3
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "HE LEFT",
+    "white"
+   ],
+   [
+    "THE FINALS",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#7A3BD0",
+   "#1B0A3C"
+  ],
+  "items": [
+   [
+    "rod",
+    {
+     "x": -130,
+     "s": 1.02,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ],
+   [
+    "hog",
+    {
+     "x": 200,
+     "s": 0.98,
+     "flip": 1,
+     "pose": "point",
+     "face": "yell"
+    }
+   ]
+  ]
  },
  "scenes": [
-  {"type": "toon", "narration": "It's the NBA Finals. And one of the stars skips practice. To go wrestling. On live TV.", "shots": [
-    {"hit": "wrestling", "snd": [["boom", "wrestling", 0.6], ["crowd", "wrestling", 0.5]], "bg": {"place": "room", "wall": "#2A1A4E", "floor": "#C9463A", "panels": 1}, "items": [
-     ["ropes", {}],
-     ["rodw", {"x": -170, "s": 1.02, "pose": [[0, "hips"], ["wrestling", "arms"]], "face": [[0, "smug"], ["wrestling", "yell"]]}],
-     ["hog", {"x": 190, "s": 1.02, "flip": 1, "at": "wrestling", "slide": "r", "pose": [["wrestling", "arms"]], "face": "yell"}],
-     ["text", {"s": "NBA FINALS", "y": -1110, "px": 165, "col": "cap", "pop": 1, "to": "wrestling"}],
-     ["text", {"s": "WRESTLING?!", "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "wrestling"}]]}]},
-  {"type": "toon", "narration": "June, {1998|nineteen ninety-eight}. Chicago just won game three. By forty-two points. The next day, Dennis Rodman has practice.", "shots": [
-    {"hit": "by", "bg": "arena", "items": [
-     ["rod", {"x": -170, "s": 1, "pose": [[0, "cheer"], ["dennis", "hips"]], "face": [[0, "yell"], ["dennis", "smug"]]}],
-     ["bul", {"x": 210, "s": 1, "flip": 1, "pose": [[0, "up"], ["next", "cross"]], "face": [[0, "happy"], ["next", "flat"]]}],
-     ["text", {"s": "1998", "y": -1110, "px": 220, "col": "cap", "pop": 1, "to": "by"}],
-     ["text", {"s": "+42", "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "by", "to": "next"}],
-     ["text", {"s": "PRACTICE", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "practice"}]]}]},
-  {"type": "toon", "narration": "But Dennis has other plans. He flies to Detroit. And walks into a wrestling show, next to Hulk Hogan.", "shots": [
-    {"bg": {"place": "road", "time": "dusk", "snow": 0}, "items": [
-     ["plane", {"x": [[0, -500], ["and", 420]], "y": [[0, -560], ["and", -860]], "s": 1, "r": -10}],
-     ["text", {"s": "BYE!", "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "flies"}]]},
-    {"at": "and", "hit": "hulk", "snd": [["crowd", "hulk", 0.6]], "bg": {"place": "room", "wall": "#2A1A4E", "floor": "#C9463A", "panels": 1}, "items": [
-     ["ropes", {}],
-     ["rodw", {"x": -170, "s": 1.02, "pose": [[0, "walk"], ["next", "arms"]], "face": [[0, "smug"], ["next", "yell"]]}],
-     ["hog", {"x": 190, "s": 1.04, "flip": 1, "pose": [[0, "hips"], ["next", "up"]], "face": [[0, "smug"], ["next", "yell"]]}],
-     ["text", {"s": "HULK HOGAN", "y": -1110, "px": 160, "col": "good", "pop": 1, "at": "hulk"}]]}]},
-  {"type": "toon", "narration": "Back in Chicago, the team trains without him. And on TV, he's beating up a wrestler.", "shots": [
-    {"bg": "arena", "items": [
-     ["coa", {"x": -190, "s": 1, "pose": [[0, "eyes"], ["without", "shrug"]], "face": [[0, "worry"], ["without", "angry"]]}],
-     ["bul", {"x": 200, "s": 1, "flip": 1, "pose": [[0, "hold"], ["without", "cross"]], "face": "flat", "hold": ["ball", {"kind": "hoops", "size": 54}, "F"]}],
-     ["text", {"s": "WHERE IS HE?", "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "without"}]]},
-    {"at": "and", "hit": "beating", "snd": [["cc0:dry-thud", "beating", 0.8], ["crowd", "beating", 0.5]], "bg": {"place": "room", "wall": "#2A1A4E", "floor": "#C9463A", "panels": 1}, "items": [
-     ["ropes", {}],
-     ["rodw", {"x": -120, "s": 1.02, "pose": [[0, "windup"], ["beating", "push"], ["wrestler", "cheer"]], "face": "yell"}],
-     ["wre", {"x": [[0, 190], ["beating", 190], ["wrestler", 300]], "s": 1, "flip": 1, "r": [["beating", 0], ["wrestler", 38]], "pose": [[0, "arms"], ["beating", "omg"]], "face": [[0, "angry"], ["beating", "shock"]]}],
-     ["text", {"s": "POW!", "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "beating"}]]}]},
-  {"type": "toon", "narration": "So the coach kicks him out, right? No. Two days later, he plays. Fourteen rebounds. They win. Then they win it all.", "shots": [
-    {"hit": ["no", "then"], "snd": [["crowd", "win", 0.5], ["crowd", "then", 0.7]], "bg": "arena", "items": [
-     ["coa", {"x": 220, "s": 0.98, "flip": 1, "pose": [[0, "point"], ["no", "shrug"]], "face": [[0, "angry"], ["no", "flat"]], "to": "fourteen"}],
-     ["rod", {"x": -150, "s": 1, "pose": [[0, "shrug"], ["plays", "up"], ["win", "cheer"]], "face": [[0, "shy"], ["plays", "focus"], ["win", "yell"]]}],
-     ["trophy", {"x": 230, "y": -260, "s": 0.9, "at": "then", "pop": 1}],
-     ["text", {"s": "NOPE", "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "no", "to": "fourteen"}],
-     ["text", {"s": "14 REBOUNDS", "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "fourteen", "to": "then"}],
-     ["text", {"s": "CHAMPIONS", "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "then"}],
-     ["confetti", {"at": "then"}]]}]},
-  {"type": "toon", "narration": "One month later, he wrestles again. Against Karl Malone. The star he just beat, in the Finals.", "shots": [
-    {"hit": "karl", "snd": [["boom", "karl", 0.7]], "bg": {"place": "room", "wall": "#2A1A4E", "floor": "#C9463A", "panels": 1}, "items": [
-     ["ropes", {}],
-     ["rodw", {"x": -190, "s": 1, "pose": [[0, "arms"], ["against", "point"]], "face": [[0, "yell"], ["against", "smug"]]}],
-     ["malw", {"x": 200, "s": 1.02, "flip": 1, "at": "karl", "slide": "r", "pose": [["karl", "cross"], ["beat", "push"]], "face": "angry"}],
-     ["text", {"s": "REMATCH?!", "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "wrestles", "to": "karl"}],
-     ["text", {"s": "KARL MALONE", "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "karl"}]]}]},
-  {"type": "toon", "narration": "So, you want to skip work? Just win, two days later. Because...", "shots": [
-    {"bg": "arena", "items": [
-     ["rod", {"x": 0, "s": 1.05, "pose": [[0, "think"], ["win", "cheer"], ["because", "shrug"]], "face": [[0, "smug"], ["win", "yell"], ["because", "smug"]]}],
-     ["text", {"s": "SKIP WORK?", "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "skip", "to": "win"}],
-     ["text", {"s": "JUST WIN", "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "win"}]]}]}
+  {
+   "type": "toon",
+   "narration": "It's the NBA Finals. And one of the stars skips practice. To go wrestling. On live TV.",
+   "shots": [
+    {
+     "hit": "wrestling",
+     "snd": [
+      [
+       "boom",
+       "wrestling",
+       0.6
+      ],
+      [
+       "crowd",
+       "wrestling",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2A1A4E",
+      "floor": "#C9463A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "ropes",
+       {}
+      ],
+      [
+       "rodw",
+       {
+        "x": -170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "wrestling",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "wrestling",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "hog",
+       {
+        "x": 190,
+        "s": 1.02,
+        "flip": 1,
+        "at": "wrestling",
+        "slide": "r",
+        "pose": [
+         [
+          "wrestling",
+          "arms"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NBA FINALS",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "to": "wrestling"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WRESTLING?!",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "wrestling"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "June, {1998|nineteen ninety-eight}. Chicago just won game three. By forty-two points. The next day, Dennis Rodman has practice.",
+   "shots": [
+    {
+     "hit": "by",
+     "bg": "arena",
+     "items": [
+      [
+       "rod",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "dennis",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "dennis",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bul",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "next",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "next",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1998",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "by"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+42",
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "by",
+        "to": "next"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PRACTICE",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "practice"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But Dennis has other plans. He flies to Detroit. And walks into a wrestling show, next to Hulk Hogan.",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "dusk",
+      "snow": 0
+     },
+     "items": [
+      [
+       "plane",
+       {
+        "x": [
+         [
+          0,
+          -500
+         ],
+         [
+          "and",
+          420
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -560
+         ],
+         [
+          "and",
+          -860
+         ]
+        ],
+        "s": 1,
+        "r": -10
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "flies"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "hit": "hulk",
+     "snd": [
+      [
+       "crowd",
+       "hulk",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2A1A4E",
+      "floor": "#C9463A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "ropes",
+       {}
+      ],
+      [
+       "rodw",
+       {
+        "x": -170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "next",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "next",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "hog",
+       {
+        "x": 190,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "next",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "next",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HULK HOGAN",
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "hulk"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Back in Chicago, the team trains without him. And on TV, he's beating up a wrestler.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "coa",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "without",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "without",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bul",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "without",
+          "cross"
+         ]
+        ],
+        "face": "flat",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 54
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHERE IS HE?",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "without"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "hit": "beating",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "beating",
+       0.8
+      ],
+      [
+       "crowd",
+       "beating",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2A1A4E",
+      "floor": "#C9463A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "ropes",
+       {}
+      ],
+      [
+       "rodw",
+       {
+        "x": -120,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "beating",
+          "push"
+         ],
+         [
+          "wrestler",
+          "cheer"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "wre",
+       {
+        "x": [
+         [
+          0,
+          190
+         ],
+         [
+          "beating",
+          190
+         ],
+         [
+          "wrestler",
+          300
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "r": [
+         [
+          "beating",
+          0
+         ],
+         [
+          "wrestler",
+          38
+         ]
+        ],
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "beating",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "beating",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "POW!",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "beating"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the coach kicks him out, right? No. Two days later, he plays. Fourteen rebounds. They win. Then they win it all.",
+   "shots": [
+    {
+     "hit": [
+      "no",
+      "then"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "win",
+       0.5
+      ],
+      [
+       "crowd",
+       "then",
+       0.7
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "coa",
+       {
+        "x": 220,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "no",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "no",
+          "flat"
+         ]
+        ],
+        "to": "fourteen"
+       }
+      ],
+      [
+       "rod",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "plays",
+          "up"
+         ],
+         [
+          "win",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "plays",
+          "focus"
+         ],
+         [
+          "win",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 230,
+        "y": -260,
+        "s": 0.9,
+        "at": "then",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOPE",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "no",
+        "to": "fourteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 REBOUNDS",
+        "y": -1110,
+        "px": 155,
+        "col": "good",
+        "pop": 1,
+        "at": "fourteen",
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS",
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "then"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "then"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One month later, he wrestles again. Against Karl Malone. The star he just beat, in the Finals.",
+   "shots": [
+    {
+     "hit": "karl",
+     "snd": [
+      [
+       "boom",
+       "karl",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2A1A4E",
+      "floor": "#C9463A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "ropes",
+       {}
+      ],
+      [
+       "rodw",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "against",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "against",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "malw",
+       {
+        "x": 200,
+        "s": 1.02,
+        "flip": 1,
+        "at": "karl",
+        "slide": "r",
+        "pose": [
+         [
+          "karl",
+          "cross"
+         ],
+         [
+          "beat",
+          "push"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REMATCH?!",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "wrestles",
+        "to": "karl"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KARL MALONE",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "karl"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So, you want to skip work? Just win, two days later. Because...",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "rod",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "win",
+          "cheer"
+         ],
+         [
+          "because",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "win",
+          "yell"
+         ],
+         [
+          "because",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SKIP WORK?",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "skip",
+        "to": "win"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JUST WIN",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "win"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  ]
 }

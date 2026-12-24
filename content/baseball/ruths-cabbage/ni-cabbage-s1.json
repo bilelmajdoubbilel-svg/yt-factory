@@ -1,0 +1,796 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-cabbage-s1",
+ "title": "Babe Ruth Hid CABBAGE Under His Hat #shorts",
+ "summary": "Babe Ruth kept cabbage leaves on ice and wore them under his cap to stay cool in a wool uniform; it was said he needed two. In 2005 the Korean league banned frozen cabbage under the cap after leaves fell out of a pitcher's hat.",
+ "tags": [
+  "babe ruth",
+  "new york yankees",
+  "cabbage",
+  "korean baseball",
+  "mlb history",
+  "baseball stories",
+  "weird baseball",
+  "baseball rules"
+ ],
+ "sources": [
+  "The leaves on ice, two leaves for a big head, the wool uniforms (Biography): https://www.biography.com/athletes/babe-ruth-facts",
+  "The Korean pitcher and the ban in 2005 (NPR): https://www.npr.org/2005/06/23/4715763/korean-baseball-takes-hard-line-on-cabbage"
+ ],
+ "cast": {
+  "babe": {
+   "base": "bb-white",
+   "num": "3",
+   "skin": 0,
+   "hairc": 1,
+   "fat": 0.8,
+   "s": 1.08
+  },
+  "t2": {
+   "base": "bb-white",
+   "num": "4",
+   "skin": 0
+  },
+  "kor": {
+   "base": "bb-blue",
+   "num": "21",
+   "skin": 1,
+   "hairc": 1
+  },
+  "kor2": {
+   "base": "bb-red",
+   "num": "8",
+   "skin": 1,
+   "hairc": 1
+  },
+  "boss": {
+   "base": "suit",
+   "hairc": 5,
+   "skin": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "CABBAGE?!",
+    "green"
+   ],
+   [
+    "UNDER THERE",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#3E9E4A",
+   "#08280F"
+  ],
+  "items": [
+   [
+    "babe",
+    {
+     "x": -110,
+     "s": 0.98,
+     "pose": "up",
+     "face": "smug"
+    }
+   ],
+   [
+    "cabbage",
+    {
+     "x": 190,
+     "y": -420,
+     "s": 1.15
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Babe Ruth had a secret, under his hat. A vegetable.",
+   "shots": [
+    {
+     "hit": "vegetable",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "vegetable",
+       0.7
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "babe",
+       {
+        "x": -60,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "hat",
+          "up"
+         ],
+         [
+          "vegetable",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "vegetable",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "cabbage",
+       {
+        "x": 30,
+        "y": [
+         [
+          "vegetable",
+          -1040
+         ],
+         [
+          "end",
+          -1060
+         ]
+        ],
+        "s": 0.95,
+        "at": "vegetable",
+        "pop": 1,
+        "bob": 8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SECRET",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "to": "vegetable"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The {1920s|nineteen twenties}. It's burning hot. And the players wear, wool. Thick, heavy wool.",
+   "shots": [
+    {
+     "hit": "wool",
+     "bg": "diamond",
+     "items": [
+      [
+       "glow",
+       {
+        "x": 300,
+        "y": -1250,
+        "size": 260,
+        "col": "255,220,90"
+       }
+      ],
+      [
+       "babe",
+       {
+        "x": -140,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "wool",
+          "scrub"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "wool",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 220,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "scrub"
+         ],
+         [
+          "wool",
+          "shiver"
+         ]
+        ],
+        "face": "tired"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1920s",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "to": "wear"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WOOL?!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "wool"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the most famous player in the world, gets an idea. He takes a cabbage. And puts the leaves, on ice.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:bell-ding",
+       "idea",
+       0.6
+      ],
+      [
+       "cc0:drop-item",
+       "leaves",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "babe",
+       {
+        "x": -190,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "idea",
+          "up"
+         ],
+         [
+          "takes",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "idea",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 1.25
+       }
+      ],
+      [
+       "cabbage",
+       {
+        "x": [
+         [
+          "takes",
+          220
+         ],
+         [
+          "end",
+          220
+         ]
+        ],
+        "y": [
+         [
+          "takes",
+          -1000
+         ],
+         [
+          "leaves",
+          -330
+         ]
+        ],
+        "s": 0.8,
+        "at": "takes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IDEA!",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "idea",
+        "to": "takes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CABBAGE?!",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "cabbage"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One cold leaf, goes on his head. The hat, goes on top. Air conditioning, for free.",
+   "shots": [
+    {
+     "hit": "hat",
+     "snd": [
+      [
+       "cc0:sweep-long",
+       "air",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "babe",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "air",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "air",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "cabbage",
+       {
+        "x": 16,
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          "head",
+          -1030
+         ]
+        ],
+        "s": 0.62,
+        "to": "hat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AHHH...",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "air"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But his head was really big. So they say, he needed two leaves. And every few innings? Fresh cabbage.",
+   "shots": [
+    {
+     "hit": "two",
+     "bg": "diamond",
+     "items": [
+      [
+       "babe",
+       {
+        "x": -150,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "two",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "two",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "cabbage",
+       {
+        "x": 180,
+        "y": -560,
+        "s": 0.8,
+        "at": "really",
+        "pop": 1
+       }
+      ],
+      [
+       "cabbage",
+       {
+        "x": 290,
+        "y": -760,
+        "s": 0.8,
+        "at": "two",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BIG HEAD",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "big",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 LEAVES",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "two",
+        "to": "fresh"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FRESH ONE!",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "fresh"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Sounds like a joke? In {2005|two thousand and five}, a pitcher in Korea lost his cap. And cabbage fell out! So the league made a rule. Banned.",
+   "shots": [
+    {
+     "hit": "cabbage",
+     "snd": [
+      [
+       "cc0:drop-item",
+       "fell",
+       0.8
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "kor",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "lost",
+          "throw"
+         ],
+         [
+          "cabbage",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "cabbage",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "cabbage",
+       {
+        "x": [
+         [
+          "cabbage",
+          -60
+         ],
+         [
+          "so",
+          120
+         ]
+        ],
+        "y": [
+         [
+          "cabbage",
+          -960
+         ],
+         [
+          "so",
+          -60
+         ]
+        ],
+        "s": 0.6,
+        "at": "cabbage"
+       }
+      ],
+      [
+       "kor2",
+       {
+        "x": 290,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "cabbage",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "cabbage",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2005",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "lost"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "cabbage"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "hit": "banned",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "banned",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#6E5638",
+      "floor": "#3E3022"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "banned",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "banned",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 190,
+        "y": -620,
+        "w": 480,
+        "h": 480,
+        "top": "NEW RULE",
+        "head": "NO|CABBAGE",
+        "px": 82,
+        "rows": 2
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So if you're too hot this summer? You know what to do. Just like the great...",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "babe",
+       {
+        "x": -120,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "do",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "do",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "cabbage",
+       {
+        "x": 220,
+        "y": -600,
+        "s": 1,
+        "at": "do",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO HOT?",
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "to": "you"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

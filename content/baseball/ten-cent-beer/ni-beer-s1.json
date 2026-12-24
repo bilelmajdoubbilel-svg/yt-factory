@@ -1,0 +1,971 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-beer-s1",
+ "title": "Beer Cost 10 Cents. Then Came the RIOT. #shorts",
+ "summary": "On 4 June 1974 Cleveland sold beer for 10 cents and 25,134 fans came, about twice the expected number. In the ninth inning a fan went for Jeff Burroughs' cap, both teams fought the crowd with bats and the game was forfeited to Texas. A second Beer Night, with a two-cup limit, followed on 18 June.",
+ "tags": [
+  "ten cent beer night",
+  "cleveland baseball",
+  "texas rangers",
+  "billy martin",
+  "mlb history",
+  "baseball stories",
+  "craziest games",
+  "1974"
+ ],
+ "sources": [
+  "The price, the crowd, the firecrackers and hot dogs, the cap, the bats, the forfeit, the second Beer Night (Wikipedia): https://en.wikipedia.org/wiki/Ten-Cent_Beer_Night"
+ ],
+ "cast": {
+  "cle": {
+   "base": "bb-white",
+   "num": "11",
+   "hatc": "#B3202A",
+   "cuff": "#B3202A",
+   "skin": 0
+  },
+  "cle2": {
+   "base": "bb-white",
+   "num": "24",
+   "hatc": "#B3202A",
+   "cuff": "#B3202A",
+   "skin": 4
+  },
+  "tex": {
+   "base": "bb-blue",
+   "num": "25",
+   "skin": 0
+  },
+  "tex2": {
+   "base": "bb-blue",
+   "num": "9",
+   "skin": 3
+  },
+  "boss": {
+   "base": "suit-brown"
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#E0672A",
+   "fat": 1
+  },
+  "f2": {
+   "base": "man2",
+   "c1": "#3E8E5E",
+   "beard": 1
+  },
+  "f3": {
+   "base": "man",
+   "c1": "#7A4FB0",
+   "skin": 3
+  },
+  "ump": "umpire"
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "BEER 10c",
+    "yellow"
+   ],
+   [
+    "BAD IDEA",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#F2A02E",
+   "#4A1E04"
+  ],
+  "items": [
+   [
+    "f1",
+    {
+     "x": -140,
+     "s": 1,
+     "pose": "cheer",
+     "face": "scream"
+    }
+   ],
+   [
+    "mug",
+    {
+     "x": 190,
+     "y": -330,
+     "s": 1.05
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A baseball team sold beer, for ten cents. What could go wrong? Everything.",
+   "shots": [
+    {
+     "hit": "everything",
+     "snd": [
+      [
+       "crowd",
+       "everything",
+       0.8
+      ],
+      [
+       "boom",
+       "everything",
+       0.5
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "f1",
+       {
+        "x": -290,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "everything",
+          "run"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 290,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "everything",
+          "run"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "mug",
+       {
+        "x": -10,
+        "y": -20,
+        "s": 1.5
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 CENTS",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "to": "everything"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERYTHING",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "everything"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Cleveland, {1974|nineteen seventy-four}. The stadium is empty. So they have an idea. Beer. Ten cents a cup. Not sixty-five.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:bell-ding",
+       "idea",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "diamond",
+      "time": "day",
+      "empty": 1
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "idea",
+          "up"
+         ],
+         [
+          "ten",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "idea",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 210,
+        "y": -640,
+        "s": "BEER|65c",
+        "px": 105,
+        "at": "beer",
+        "to": "ten"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 210,
+        "y": -640,
+        "s": "BEER|10c",
+        "px": 115,
+        "at": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1974",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IDEA!",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "idea"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Twenty-five thousand people come. Twice as many as expected. Six cups at a time. And you can always, come back for more.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.6
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "f1",
+       {
+        "x": -280,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "six",
+          "hold"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "mug",
+       {
+        "x": -140,
+        "y": -430,
+        "s": 0.45,
+        "at": "six",
+        "pop": 1
+       }
+      ],
+      [
+       "mug",
+       {
+        "x": 400,
+        "y": -430,
+        "s": 0.45,
+        "at": "six",
+        "pop": 1
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": 0,
+        "s": 0.88,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "six",
+          "cheer"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 270,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "six",
+          "hold"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "come",
+          25134
+         ]
+        ],
+        "fmt": "#",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "to": "six"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6 CUPS EACH",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "six",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AND AGAIN",
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "always"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Soon, firecrackers. Fans run across the field. Players get hit, with hot dogs.",
+   "shots": [
+    {
+     "hit": "hit",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "firecrackers",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "firecrackers+.3",
+       0.8
+      ],
+      [
+       "cc0:drop-item",
+       "hit",
+       0.7
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "firework",
+       {
+        "x": -200,
+        "y": -900,
+        "at": "firecrackers"
+       }
+      ],
+      [
+       "firework",
+       {
+        "x": 240,
+        "y": -760,
+        "at": "firecrackers+.4"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": [
+         [
+          "fans",
+          -700
+         ],
+         [
+          "end",
+          500
+         ]
+        ],
+        "y": -60,
+        "s": 0.85,
+        "at": "fans",
+        "pose": "run",
+        "face": "yell"
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": [
+         [
+          "fans",
+          -900
+         ],
+         [
+          "end",
+          260
+         ]
+        ],
+        "y": -30,
+        "s": 0.85,
+        "at": "fans",
+        "pose": "run",
+        "face": "happy"
+       }
+      ],
+      [
+       "tex",
+       {
+        "x": 180,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "hit",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "hit",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANG!",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "firecrackers",
+        "to": "players"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOT DOGS?!",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "hot"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Last inning. Five to five. A fan tries to steal a player's cap. And it explodes. His team runs to help. With bats!",
+   "shots": [
+    {
+     "hit": "explodes",
+     "snd": [
+      [
+       "crowd",
+       "explodes",
+       0.9
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "tex",
+       {
+        "x": 130,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "steal",
+          "yell"
+         ],
+         [
+          "explodes",
+          "kick"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "steal",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": [
+         [
+          "a",
+          -700
+         ],
+         [
+          "steal",
+          -120
+         ],
+         [
+          "explodes",
+          -260
+         ]
+        ],
+        "s": 0.95,
+        "at": "a",
+        "pose": [
+         [
+          "a",
+          "run"
+         ],
+         [
+          "steal",
+          "grab"
+         ],
+         [
+          "explodes",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "a",
+          "yell"
+         ],
+         [
+          "explodes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 - 5",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "steal"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MY CAP!",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "steal"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "his",
+     "bg": "diamond night",
+     "items": [
+      [
+       "tex2",
+       {
+        "x": [
+         [
+          0,
+          -500
+         ],
+         [
+          "end",
+          -60
+         ]
+        ],
+        "s": 1,
+        "pose": "run",
+        "face": "yell",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "tex",
+       {
+        "x": [
+         [
+          0,
+          -760
+         ],
+         [
+          "end",
+          -300
+         ]
+        ],
+        "s": 0.96,
+        "pose": "run",
+        "face": "angry",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 280,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BATS!",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "bats"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now the crazy part. Cleveland's players grab bats too. To save the other team. From their own fans!",
+   "shots": [
+    {
+     "hit": "own",
+     "snd": [
+      [
+       "crowd",
+       "own",
+       0.8
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "cle",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "grab",
+          "hold"
+         ],
+         [
+          "own",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "grab",
+          "angry"
+         ],
+         [
+          "own",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "tex",
+       {
+        "x": 40,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "save",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "save",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": 330,
+        "s": 0.94,
+        "flip": 1,
+        "at": "own",
+        "slide": "r",
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TEAM UP",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "save",
+        "to": "own"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "VS OWN FANS",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "own"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The umpire stops the game. Cleveland loses. To beer. And two weeks later? They did it again. Because...",
+   "shots": [
+    {
+     "hit": "game",
+     "snd": [
+      [
+       "whistle",
+       0.2,
+       0.7
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "ump",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "cleveland",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 200,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "they",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "they",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GAME OVER",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "to": "to"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BEER WINS",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "to",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN?!",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "again"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

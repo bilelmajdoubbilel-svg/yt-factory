@@ -1,0 +1,909 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-schaefer-s1",
+ "title": "He Stole FIRST Base. From Second. #shorts",
+ "summary": "On 4 August 1911 Washington's Germany Schaefer stole second to draw a throw so Clyde Milan could steal home from third. The catcher held the ball, so Schaefer ran back and stole first. Umpire Tommy Connolly said he had a perfect right to do it, and the rules were later changed.",
+ "tags": [
+  "germany schaefer",
+  "stolen base",
+  "washington senators",
+  "chicago white sox",
+  "mlb history",
+  "baseball stories",
+  "baseball rules",
+  "weird baseball"
+ ],
+ "sources": [
+  "The two steals, the manager's protest, the umpire's words, the raincoat story, the rule change (SABR): https://sabr.org/bioproj/person/germany-schaefer/"
+ ],
+ "cast": {
+  "sch": {
+   "base": "bb-grey",
+   "num": "5",
+   "hatc": "#16285A",
+   "cuff": "#16285A",
+   "skin": 0,
+   "hairc": 3
+  },
+  "mil": {
+   "base": "bb-grey",
+   "num": "9",
+   "hatc": "#16285A",
+   "cuff": "#16285A",
+   "skin": 0,
+   "hairc": 1
+  },
+  "cat": {
+   "base": "bb-white",
+   "num": "12",
+   "hatc": "#1A1626",
+   "cuff": "#1A1626"
+  },
+  "man": {
+   "base": "bb-white",
+   "num": "1",
+   "hatc": "#1A1626",
+   "cuff": "#1A1626",
+   "hairc": 5
+  },
+  "ump": "umpire",
+  "coat": {
+   "base": "man",
+   "c1": "#F2C832",
+   "leg": "#F2C832",
+   "hat": "fedora",
+   "hatc": "#F2C832"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WRONG WAY!",
+    "yellow"
+   ],
+   [
+    "IT WAS LEGAL",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#C9463A",
+   "#3A0A08"
+  ],
+  "items": [
+   [
+    "sch",
+    {
+     "x": -90,
+     "s": 1,
+     "flip": 1,
+     "pose": "run",
+     "face": "yell"
+    }
+   ],
+   [
+    "ump",
+    {
+     "x": 225,
+     "s": 0.92,
+     "flip": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This man is on second base. And he's about to steal, first base. Backwards.",
+   "shots": [
+    {
+     "hit": "steal",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "steal",
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "stage",
+       {
+        "x": 240,
+        "y": 20,
+        "w": 150,
+        "h": 44,
+        "col": "#F4F6FB",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -300,
+        "y": 20,
+        "w": 150,
+        "h": 44,
+        "col": "#F4F6FB",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "sch",
+       {
+        "x": [
+         [
+          0,
+          220
+         ],
+         [
+          "steal",
+          220
+         ],
+         [
+          "end",
+          -240
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "steal",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "steal",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2nd BASE",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "to": "steal"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1st BASE?!",
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "first"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1911|Nineteen eleven}. Germany Schaefer. Last inning. His friend is on third base. If he gets home, they win.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "stage",
+       {
+        "x": 230,
+        "y": 20,
+        "w": 150,
+        "h": 44,
+        "col": "#F4F6FB",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "mil",
+       {
+        "x": 230,
+        "s": 0.96,
+        "flip": 1,
+        "at": "friend",
+        "pop": 1,
+        "pose": [
+         [
+          "friend",
+          "wave"
+         ],
+         [
+          "home",
+          "crouch"
+         ]
+        ],
+        "face": [
+         [
+          "friend",
+          "happy"
+         ],
+         [
+          "home",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "sch",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "friend",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1911",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "germany"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SCHAEFER",
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "germany",
+        "to": "his"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3rd BASE",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "third"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The plan? He steals second. The catcher throws. And his friend runs home. So he goes! And the catcher, does nothing.",
+   "shots": [
+    {
+     "hit": "nothing",
+     "bg": "diamond",
+     "items": [
+      [
+       "cat",
+       {
+        "x": 250,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "catcher#2",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "catcher#2",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "sch",
+       {
+        "x": [
+         [
+          0,
+          -380
+         ],
+         [
+          "goes",
+          -330
+         ],
+         [
+          "and#2",
+          -60
+         ]
+        ],
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "goes",
+          "run"
+         ],
+         [
+          "and#2",
+          "arms"
+         ],
+         [
+          "nothing",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "goes",
+          "focus"
+         ],
+         [
+          "nothing",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE PLAN",
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GO!",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "goes",
+        "to": "nothing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING.",
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now he's on second. Useless. So he thinks: I'll do it again. And he runs. Back. To first!",
+   "shots": [
+    {
+     "hit": "back",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "runs",
+       0.6
+      ],
+      [
+       "crowd",
+       "first",
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "stage",
+       {
+        "x": 240,
+        "y": 20,
+        "w": 150,
+        "h": 44,
+        "col": "#F4F6FB",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -330,
+        "y": 20,
+        "w": 150,
+        "h": 44,
+        "col": "#F4F6FB",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "sch",
+       {
+        "x": [
+         [
+          0,
+          220
+         ],
+         [
+          "runs",
+          220
+         ],
+         [
+          "first",
+          -280
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "useless",
+          "shrug"
+         ],
+         [
+          "thinks",
+          "think"
+         ],
+         [
+          "runs",
+          "run"
+         ],
+         [
+          "first",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "useless",
+          "sad"
+         ],
+         [
+          "thinks",
+          "smug"
+         ],
+         [
+          "runs",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "USELESS",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "useless",
+        "to": "thinks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "again",
+        "to": "runs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT?!",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "back"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The other manager storms onto the field. Allowed? The umpire says: he had, a perfect right.",
+   "shots": [
+    {
+     "hit": "right",
+     "snd": [
+      [
+       "whistle",
+       "right",
+       0.5
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "man",
+       {
+        "x": [
+         [
+          0,
+          -620
+         ],
+         [
+          "field",
+          -210
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "field",
+          "yell"
+         ],
+         [
+          "right",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "right",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "allowed",
+          "think"
+         ],
+         [
+          "says",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "allowed",
+          "focus"
+         ],
+         [
+          "says",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALLOWED?",
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "allowed",
+        "to": "says"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YES.",
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "right"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And they say this same man, once came to bat in a raincoat, and rubber boots. He was thrown out.",
+   "shots": [
+    {
+     "hit": "thrown",
+     "bg": {
+      "place": "diamond",
+      "time": "grey"
+     },
+     "items": [
+      [
+       "coat",
+       {
+        "x": -130,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "thrown",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "thrown",
+          "sad"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "thrown",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "thrown",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "rain",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "RAINCOAT?!",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "raincoat",
+        "to": "thrown"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUT!",
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "thrown"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later, they changed the rules. But if you ever see a man, running the wrong way? Remember...",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "stage",
+       {
+        "x": 240,
+        "y": 20,
+        "w": 150,
+        "h": 44,
+        "col": "#F4F6FB",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -330,
+        "y": 20,
+        "w": 150,
+        "h": 44,
+        "col": "#F4F6FB",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 250,
+        "y": -90,
+        "s": 0.72,
+        "pose": "cross",
+        "face": "angry"
+       }
+      ],
+      [
+       "sch",
+       {
+        "x": [
+         [
+          0,
+          -100
+         ],
+         [
+          "running",
+          220
+         ],
+         [
+          "end",
+          -240
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "running",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "running",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANNED",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WRONG WAY",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "wrong"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

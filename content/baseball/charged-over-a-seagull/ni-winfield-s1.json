@@ -1,0 +1,795 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-winfield-s1",
+ "title": "The Police Took a Yankees Star Away. Over a SEAGULL. #shorts",
+ "summary": "On 4 August 1983 a warm-up throw by Dave Winfield killed a seagull in Toronto and police charged him with cruelty to animals; the Crown attorney moved to drop it the next day. A gull painting he auctioned raised 32,000 dollars for Easter Seals and in 1992 he won the World Series with Toronto.",
+ "tags": [
+  "dave winfield",
+  "new york yankees",
+  "toronto blue jays",
+  "seagull",
+  "world series 1992",
+  "mlb history",
+  "baseball stories",
+  "weird baseball"
+ ],
+ "sources": [
+  "The throw, the station, the charge, the dropped case, the painting, 1992 (CBC Archives): https://www.cbc.ca/archives/dave-winfield-seagull-1.5230144"
+ ],
+ "cast": {
+  "win": {
+   "base": "bb-grey",
+   "num": "31",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "wins": {
+   "base": "suit-brown",
+   "skin": 4,
+   "hairc": 1,
+   "hat": null,
+   "s": 1.12
+  },
+  "wint": {
+   "base": "bb-white",
+   "num": "32",
+   "hatc": "#1D4FC2",
+   "cuff": "#1D4FC2",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "cop": "cop",
+  "boss": {
+   "base": "suit",
+   "hairc": 5
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#1D4FC2"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "POLICE!",
+    "red"
+   ],
+   [
+    "FOR A BIRD?",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2F9CCB",
+   "#062B45"
+  ],
+  "items": [
+   [
+    "win",
+    {
+     "x": -130,
+     "s": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "bird",
+    {
+     "x": 170,
+     "y": -420,
+     "s": 1.05
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A Yankees star threw a baseball. And the police took him away. Because of a bird.",
+   "shots": [
+    {
+     "hit": "police",
+     "snd": [
+      [
+       "whistle",
+       "police",
+       0.7
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "win",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "throw"
+         ],
+         [
+          "police",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "police",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "at": "police",
+        "slide": "r",
+        "pose": [
+         [
+          "police",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "POLICE?!",
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "police",
+        "to": "bird"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A BIRD.",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "bird"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Toronto, {1983|nineteen eighty-three}. Dave Winfield is warming up. And on the grass, there's a seagull.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "win",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "warming",
+          "cock"
+         ],
+         [
+          "seagull",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "seagull",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": 230,
+        "y": -60,
+        "s": 0.9,
+        "at": "grass"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1983",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "dave"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DAVE WINFIELD",
+        "y": -1110,
+        "px": 130,
+        "col": "good",
+        "pop": 1,
+        "at": "dave",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SEAGULL",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "seagull"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He throws the ball. Oh no. The seagull, is gone. And a whole stadium, saw it.",
+   "shots": [
+    {
+     "hit": "no",
+     "snd": [
+      [
+       "cc0:impact-soft-1",
+       "no",
+       0.8
+      ],
+      [
+       "crowd",
+       "stadium",
+       0.5
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "win",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "throws",
+          "throw"
+         ],
+         [
+          "no",
+          "omg"
+         ],
+         [
+          "gone",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "no",
+          "shock"
+         ],
+         [
+          "gone",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": 230,
+        "y": -60,
+        "s": 0.9,
+        "to": "no"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "at": "throws",
+        "to": "no",
+        "trail": 1,
+        "fly": [
+         "throws",
+         "no",
+         [
+          -140,
+          -640
+         ],
+         [
+          230,
+          -110
+         ],
+         160
+        ]
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 230,
+        "y": -60,
+        "size": 70,
+        "at": "gone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH NO",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "After the game, the police take him to the station. The charge? Cruelty, to animals.",
+   "shots": [
+    {
+     "hit": "cruelty",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "cruelty",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#4E5B74",
+      "floor": "#2B3240"
+     },
+     "items": [
+      [
+       "win",
+       {
+        "x": -150,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "cruelty",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "cruelty",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "cruelty",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "cruelty",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE CHARGE:",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "charge",
+        "to": "cruelty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ANIMAL CRUELTY",
+        "y": -1110,
+        "px": 125,
+        "col": "bad",
+        "pop": 1,
+        "at": "cruelty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He says it was an accident. The next day, they want to drop it. Case closed.",
+   "shots": [
+    {
+     "hit": "closed",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "closed",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#4E5B74",
+      "floor": "#2B3240"
+     },
+     "items": [
+      [
+       "win",
+       {
+        "x": -160,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "drop",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "drop",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 220,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "closed",
+          "up"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ACCIDENT",
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "accident",
+        "to": "drop"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CASE CLOSED",
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "closed"
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": 0,
+        "size": 2
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But he comes back to Toronto, with a painting. Of a seagull. It sells for thirty-two thousand dollars. All of it, for charity.",
+   "shots": [
+    {
+     "hit": "dollars",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "dollars",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A4A7E",
+      "floor": "#33284E"
+     },
+     "items": [
+      [
+       "wins",
+       {
+        "x": -190,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "seagull",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 200,
+        "y": -420,
+        "w": 430,
+        "h": 430,
+        "col": "#8A5A34",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 200,
+        "y": -460,
+        "w": 350,
+        "h": 350,
+        "col": "#8FC7E8",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": 200,
+        "y": -570,
+        "s": 0.85,
+        "at": "seagull",
+        "pop": 1
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "sells",
+          0
+         ],
+         [
+          "dollars",
+          32000
+         ]
+        ],
+        "fmt": "$#",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "at": "sells"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nine years later, he plays for Toronto. And they win the World Series. So yes, they forgave him. Even though...",
+   "shots": [
+    {
+     "hit": "win",
+     "snd": [
+      [
+       "crowd",
+       "win",
+       0.8
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "wint",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "win",
+          "cheer"
+         ],
+         [
+          "yes",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "win",
+          "yell"
+         ],
+         [
+          "yes",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 240,
+        "y": -220,
+        "s": 0.9,
+        "at": "win",
+        "pop": 1
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": [
+         [
+          "yes",
+          700
+         ],
+         [
+          "end",
+          250
+         ]
+        ],
+        "y": [
+         [
+          "yes",
+          -1000
+         ],
+         [
+          "end",
+          -800
+         ]
+        ],
+        "s": 0.8,
+        "at": "yes"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "win",
+        "to": "yes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1992",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "win"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS!",
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "win"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

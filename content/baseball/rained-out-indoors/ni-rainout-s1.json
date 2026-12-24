@@ -1,0 +1,828 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-rainout-s1",
+ "title": "This Game Was RAINED OUT. Indoors. #shorts",
+ "summary": "On 15 June 1976 a storm dropped 10 to 15 inches of rain on Houston. The Astrodome field stayed dry and the players were there, but the umpires were stuck at their hotel. The game was called off and both teams, staff and fans ate dinner at tables behind second base.",
+ "tags": [
+  "astrodome",
+  "houston astros",
+  "pittsburgh pirates",
+  "rainout",
+  "bob watson",
+  "mlb history",
+  "baseball stories",
+  "weird baseball"
+ ],
+ "sources": [
+  "The rain, the umpires' hotel, the dinner behind second base, the only rainout (MLB.com): https://www.mlb.com/news/astrodome-has-only-rainout-during-flood-in-76-c236681020"
+ ],
+ "cast": {
+  "hou": {
+   "base": "bb-white",
+   "num": "27",
+   "hatc": "#E0672A",
+   "cuff": "#E0672A",
+   "c1": "#F2A640",
+   "skin": 4
+  },
+  "pit": {
+   "base": "bb-white",
+   "num": "8",
+   "c1": "#F4C842",
+   "hatc": "#1A1626",
+   "cuff": "#1A1626",
+   "skin": 4
+  },
+  "pit2": {
+   "base": "bb-white",
+   "num": "20",
+   "c1": "#F4C842",
+   "hatc": "#1A1626",
+   "cuff": "#1A1626",
+   "skin": 0
+  },
+  "ump": "umpire",
+  "ump2": {
+   "base": "umpire",
+   "skin": 4
+  },
+  "wor": {
+   "base": "worker",
+   "c1": "#E0672A"
+  },
+  "fan": {
+   "base": "woman",
+   "c1": "#3E8FA8"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "RAINED OUT",
+    "white"
+   ],
+   [
+    "INDOORS?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#3E6FB0",
+   "#0A1B3A"
+  ],
+  "items": [
+   [
+    "ump",
+    {
+     "x": 0,
+     "y": 40,
+     "s": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "rain",
+    {}
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This baseball game was rained out. Inside. The stadium, has a roof.",
+   "shots": [
+    {
+     "hit": "inside",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "inside",
+       0.6
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "hou",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "inside",
+          "omg"
+         ],
+         [
+          "roof",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "inside",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "pit",
+       {
+        "x": 200,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "roof",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "roof",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RAINED OUT",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "to": "inside"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "INSIDE?!",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "inside"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Houston, {1976|nineteen seventy-six}. The Astrodome. A giant roof, over a baseball field. Rain can't stop a game here.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "dome",
+       {
+        "x": 0,
+        "y": -120,
+        "s": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1976",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "the"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ASTRODOME",
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "astrodome"
+       }
+      ],
+      [
+       "hou",
+       {
+        "x": -250,
+        "s": 0.8,
+        "at": "rain",
+        "slide": "l",
+        "pose": [
+         [
+          "rain",
+          "cross"
+         ]
+        ],
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then it rains. And rains. Ten inches of water. In one afternoon. The streets turn into rivers.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "boom",
+       0.2,
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "grey"
+     },
+     "items": [
+      [
+       "car",
+       {
+        "x": 60,
+        "y": [
+         [
+          0,
+          30
+         ],
+         [
+          "rivers",
+          -60
+         ]
+        ],
+        "s": 1,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "rivers",
+          -7
+         ]
+        ]
+       }
+      ],
+      [
+       "water",
+       {
+        "y": [
+         [
+          0,
+          130
+         ],
+         [
+          "ten",
+          60
+         ],
+         [
+          "rivers",
+          -190
+         ]
+        ]
+       }
+      ],
+      [
+       "rain",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "10 INCHES!",
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "ten",
+        "to": "streets"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELP",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "rivers"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The players are inside. The field is dry. But one thing is missing. The umpires! They're stuck, at the hotel.",
+   "shots": [
+    {
+     "hit": "umpires",
+     "bg": "diamond night",
+     "items": [
+      [
+       "hou",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "one",
+          "eyes"
+         ],
+         [
+          "umpires",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "one",
+          "worry"
+         ],
+         [
+          "umpires",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "pit",
+       {
+        "x": 190,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "one",
+          "eyes"
+         ],
+         [
+          "umpires",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "one",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL READY",
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "dry",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UMPIRES?!",
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "umpires"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "they're",
+     "bg": {
+      "place": "street",
+      "time": "grey"
+     },
+     "items": [
+      [
+       "ump",
+       {
+        "x": -150,
+        "y": 170,
+        "s": 0.98,
+        "pose": "shrug",
+        "face": "worry"
+       }
+      ],
+      [
+       "ump2",
+       {
+        "x": 180,
+        "y": 170,
+        "s": 0.96,
+        "flip": 1,
+        "pose": "wave",
+        "face": "shock"
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -160
+       }
+      ],
+      [
+       "rain",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "STUCK",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "stuck"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "No umpires, no game. And nobody can go home. Players. Workers. Fans. All trapped.",
+   "shots": [
+    {
+     "hit": "trapped",
+     "bg": "diamond night",
+     "items": [
+      [
+       "hou",
+       {
+        "x": -310,
+        "s": 0.88,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "trapped",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "trapped",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "wor",
+       {
+        "x": -100,
+        "s": 0.88,
+        "at": "workers",
+        "pop": 1,
+        "pose": [
+         [
+          "workers",
+          "shrug"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 110,
+        "s": 0.88,
+        "at": "fans",
+        "pop": 1,
+        "pose": [
+         [
+          "fans",
+          "wave"
+         ],
+         [
+          "trapped",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "fans",
+          "happy"
+         ],
+         [
+          "trapped",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "pit2",
+       {
+        "x": 310,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO GAME",
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "to": "players"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRAPPED!",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "trapped"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So what do they do? They put tables on the field. Right behind second base. And everybody, eats dinner together.",
+   "shots": [
+    {
+     "hit": "tables",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "tables",
+       0.8
+      ],
+      [
+       "cc0:bell-ding",
+       "dinner",
+       0.6
+      ]
+     ],
+     "bg": "diamond night",
+     "items": [
+      [
+       "hou",
+       {
+        "x": -300,
+        "y": -10,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "tables",
+          "grab"
+         ],
+         [
+          "dinner",
+          "sit"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "tables",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "pit",
+       {
+        "x": 310,
+        "y": -10,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "tables",
+          "grab"
+         ],
+         [
+          "dinner",
+          "sit"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "tables",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 250,
+        "at": "tables",
+        "drop": 1
+       }
+      ],
+      [
+       "plates",
+       {
+        "x": -120,
+        "y": -285,
+        "s": 0.8,
+        "n": 3,
+        "at": "eats",
+        "pop": 1
+       }
+      ],
+      [
+       "taco",
+       {
+        "x": 60,
+        "y": -300,
+        "s": 0.6,
+        "at": "eats",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DINNER!",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "dinner"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It never happened again. So a roof can stop the rain. But it can't bring you the umpires. That's how...",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "grey"
+     },
+     "items": [
+      [
+       "ump",
+       {
+        "x": 0,
+        "y": 170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "shiver"
+         ],
+         [
+          "that's",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "that's",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -160
+       }
+      ],
+      [
+       "rain",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY ONCE",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WET.",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "umpires"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

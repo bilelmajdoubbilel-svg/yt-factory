@@ -1,0 +1,802 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-williams-s1",
+ "title": "Just Sit Down and You're a Legend. He Said NO. #shorts",
+ "summary": "Ted Williams was hitting .39955 before the last day of the 1941 season, which rounds up to .400. He refused to sit out, went 6 for 8 in two games, broke a loudspeaker horn with a line drive and finished at .406. No one has hit .400 since.",
+ "tags": [
+  "ted williams",
+  ".406",
+  "boston red sox",
+  "1941",
+  "batting average",
+  "mlb history",
+  "baseball stories",
+  "baseball records"
+ ],
+ "sources": [
+  ".39955, the manager's idea, the long walk, both games, the broken horn, .406 (SABR): https://sabr.org/gamesproj/game/september-28-1941-teddy-ballgame-finishes-at-406/"
+ ],
+ "cast": {
+  "ted": {
+   "base": "bb-grey",
+   "num": "9",
+   "hatc": "#16285A",
+   "cuff": "#B3202A",
+   "sock": "#B3202A",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.08
+  },
+  "tedc": {
+   "base": "man",
+   "c1": "#8A6A4A",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.08
+  },
+  "man": {
+   "base": "bb-grey",
+   "num": "4",
+   "hatc": "#16285A",
+   "cuff": "#B3202A",
+   "hairc": 5,
+   "fat": 0.4
+  },
+  "pit": {
+   "base": "bb-white",
+   "num": "17",
+   "hatc": "#1D4FC2",
+   "cuff": "#1D4FC2"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "SIT DOWN?",
+    "white"
+   ],
+   [
+    "NO.",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#B3202A",
+   "#2E060A"
+  ],
+  "items": [
+   [
+    "ted",
+    {
+     "x": 0,
+     "s": 1.02,
+     "pose": "cross",
+     "face": "angry"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "All he had to do, was sit down. And he'd be a legend. He said: no.",
+   "shots": [
+    {
+     "hit": "no",
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "ted",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "no",
+          "stand"
+         ]
+        ],
+        "y": -10,
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "no",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "table",
+       {
+        "x": -150,
+        "y": 0,
+        "w": 420,
+        "h": 190,
+        "col": "#6B4A34",
+        "to": "no"
+       }
+      ],
+      [
+       "man",
+       {
+        "x": 230,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "no",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JUST SIT.",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1941|Nineteen forty-one}. The last day of the season. Ted Williams' average rounds up, to four hundred. The magic number in baseball.",
+   "shots": [
+    {
+     "hit": "four",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "four",
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "ted",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "magic",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "magic",
+          "smug"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1941",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "ted"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": ".39955",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "ted",
+        "to": "four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": ".400",
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "four"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His manager says: you don't have to play. Sit, and you keep it. Play, and miss? It's gone. Williams says: I'm playing.",
+   "shots": [
+    {
+     "hit": "i'm",
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#4A3628",
+      "lockers": "#A8845A"
+     },
+     "items": [
+      [
+       "man",
+       {
+        "x": -210,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "keep",
+          "up"
+         ],
+         [
+          "miss",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "miss",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ted",
+       {
+        "x": 190,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "i'm",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "i'm",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SIT = .400",
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "sit",
+        "to": "play#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MISS = GONE",
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "miss",
+        "to": "williams"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I'M PLAYING",
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "i'm"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The night before, he can't relax. He walks through the city. For more than three hours.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.2,
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "walks",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "items": [
+      [
+       "tedc",
+       {
+        "x": [
+         [
+          0,
+          -300
+         ],
+         [
+          "end",
+          240
+         ]
+        ],
+        "s": 1,
+        "pose": "walk",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TICK. TOCK.",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "to": "for"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 HOURS",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "for"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Game day. Hit. Home run. Hit. Hit. And there's a second game. Hit. And then a ball so hard, it breaks a loudspeaker.",
+   "shots": [
+    {
+     "hit": [
+      "hit",
+      "home",
+      "hit#4",
+      "breaks"
+     ],
+     "snd": [
+      [
+       "crack",
+       "hit",
+       0.7
+      ],
+      [
+       "crack",
+       "home",
+       0.9
+      ],
+      [
+       "crack",
+       "hit#2",
+       0.7
+      ],
+      [
+       "crack",
+       "hit#3",
+       0.7
+      ],
+      [
+       "crack",
+       "hit#4",
+       0.7
+      ],
+      [
+       "crack",
+       "hard",
+       0.9
+      ],
+      [
+       "boom",
+       "breaks",
+       0.6
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "pit",
+       {
+        "x": 280,
+        "y": -110,
+        "s": 0.72,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "throw"
+         ],
+         [
+          "home",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "home",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ted",
+       {
+        "x": -150,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "hit",
+          "swing"
+         ],
+         [
+          "home",
+          "follow"
+         ],
+         [
+          "hit#2",
+          "swing"
+         ],
+         [
+          "hit#3",
+          "follow"
+         ],
+         [
+          "second",
+          "bat"
+         ],
+         [
+          "hit#4",
+          "swing"
+         ],
+         [
+          "hard",
+          "follow"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "hard",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "hit",
+          1
+         ],
+         [
+          "home",
+          2
+         ],
+         [
+          "hit#2",
+          3
+         ],
+         [
+          "hit#3",
+          4
+         ],
+         [
+          "hit#4",
+          5
+         ],
+         [
+          "breaks",
+          6
+         ]
+        ],
+        "fmt": "# HITS",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "hold": 1,
+        "at": "hit"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 34,
+        "spin": 8,
+        "at": "hard",
+        "trail": 1,
+        "fly": [
+         "hard",
+         "breaks",
+         [
+          -40,
+          -430
+         ],
+         [
+          330,
+          -1250
+         ],
+         40
+        ]
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 330,
+        "y": -1250,
+        "size": 60,
+        "at": "breaks"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Eight tries. Six hits. So it's not four hundred. It's four-oh-six!",
+   "shots": [
+    {
+     "hit": "it's#2",
+     "snd": [
+      [
+       "crowd",
+       "it's#2",
+       0.9
+      ]
+     ],
+     "bg": "diamond",
+     "items": [
+      [
+       "ted",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "it's#2",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "it's#2",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6 FOR 8",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": ".400",
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "four",
+        "to": "it's#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": ".406!",
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "pop": 1,
+        "at": "it's#2"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "it's#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That was more than eighty years ago. Nobody has hit four hundred since. And remember...",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "ted",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "remember",
+          "point"
+         ]
+        ],
+        "face": "smug",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "80+ YEARS",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "eighty",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOBODY.",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
