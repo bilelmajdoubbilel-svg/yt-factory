@@ -1,0 +1,80 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "drive",
+ "id": "hb-vegas-s1",
+ "title": "Someone Paid $10.5 Billion for a Team With No Players #shorts",
+ "summary": "On 22 December 2026 the NBA approved a new team in Las Vegas. Nancy Walton Laurie and Bill Laurie pay 10.5 billion dollars for it, plus 2.5 billion for a new arena. It has no players, no name and no home yet, and starts in the 2029-30 season. Seattle is expected to be next.",
+ "tags": ["nba expansion", "las vegas nba team", "lebron james", "seattle supersonics", "nba news", "adam silver", "basketball news", "nba stories"],
+ "sources": [
+  "The vote of 22 December 2026, 10.5 billion dollars, 2.5 billion for an arena, the Lauries, the 2029-30 season, Seattle at 8 billion (ESPN): https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
+  "Still unnamed, 350 million dollars for each existing owner (SportsPro): https://www.sportspro.com/news/nba-expansion-las-vegas-franchise-december-2026",
+  "'I want the team here, Adam', LeBron James no longer pursuing it, the money is not shared with the players (CBS Sports): https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
+  "The site of the arena is not chosen yet (CBS Sports): https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/"
+ ],
+ "thumbnail": {"words": [["$10.5B", "yellow"], ["0 PLAYERS", "white"]], "colors": ["#8E3AD0", "#1A0A3A"], "items": [["nan", {"x": 0, "pose": "arms", "face": "yell"}]]},
+ "cast": {
+  "nan": {"base": "woman", "c1": "#2F6FD0", "leg": "#22305E", "hairc": "#D9D5E4", "hat": "long", "skin": 0},
+  "bil": {"base": "suit", "c1": "#3A3E4E", "leg": "#26232F", "tie": "#2F6FD0", "hairc": 5, "skin": 0},
+  "bron": {"base": "suit", "c1": "#5A2D91", "leg": "#3A1C66", "tie": "#FFC93A", "skin": 4, "hairc": 1, "beard": 1},
+  "silv": {"base": "suit", "c1": "#22305E", "leg": "#17203F", "tie": "#C2322B", "hat": "bald", "glasses": 1, "skin": 0},
+  "own": {"base": "suit", "c1": "#2F6B45", "leg": "#1E4A30", "tie": "#FFD23A", "fat": 1.1, "hairc": 5},
+  "own2": {"base": "suit", "c1": "#7A2A3A", "leg": "#4A1A24", "tie": "#F4F6FB", "hairc": 1},
+  "pl": {"base": "bk-blue", "num": "7", "skin": 4, "hairc": 1},
+  "sea": {"base": "man", "c1": "#1E7A4A", "leg": "#26304E", "skin": 1, "hairc": 2},
+  "sea2": {"base": "woman", "c1": "#F0B429", "leg": "#1E7A4A", "skin": 0, "hairc": 3}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Somebody just paid ten and a half billion dollars, for a basketball team. With no players.", "shots": [
+    {"hit": ["billion", "players"], "snd": [["cc0:cash-register-cha-ching", "billion", 0.6], ["cc0:dry-thud", "players", 0.6]], "bg": "arena", "items": [
+     ["group", {"x": -290, "y": 20, "s": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}]]}],
+     ["group", {"x": 300, "y": 20, "s": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}]]}],
+     ["nan", {"x": 0, "s": 1.02, "pose": [[0, "arms"], ["players", "shrug"]], "face": [[0, "happy"], ["players", "smug"]]}],
+     ["text", {"s": "$10.5 BILLION", "y": -1110, "px": 128, "col": "cap", "pop": 1, "to": "players"}],
+     ["text", {"s": "0 PLAYERS", "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "players"}]]}]},
+  {"type": "toon", "narration": "No coach. No arena. It doesn't even have a name.", "shots": [
+    {"hit": ["coach", "arena", "name"], "snd": [["cc0:pop-1", 0.1, 0.5], ["cc0:pop-1", "arena", 0.5], ["cc0:question", "name", 0.5]], "bg": {"place": "dark"}, "items": [
+     ["glow", {"x": 0, "y": -480, "size": 760, "col": "255,170,80"}],
+     ["silv", {"x": 0, "s": 0.98, "sil": 1, "pose": "cross", "to": "arena"}],
+     ["text", {"s": "NO COACH", "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": 0.05, "to": "arena"}],
+     ["silv", {"x": 0, "s": 0.98, "at": "arena", "pose": [["arena", "shrug"], ["name", "think"]], "face": "shy"}],
+     ["text", {"s": "NO ARENA", "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "arena", "to": "doesn't"}],
+     ["text", {"s": "NO NAME", "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "name"}]]}]},
+  {"type": "toon", "narration": "It's the NBA's new team, in Las Vegas. And it doesn't play until {2029|twenty twenty-nine}.", "shots": [
+    {"hit": ["las", "2029"], "snd": [["cc0:stinger-hit-short", "las", 0.5], ["cc0:clock-tick", "until", 0.6]], "bg": {"place": "street", "time": "night"}, "items": [
+     ["silv", {"x": -190, "s": 1, "pose": [[0, "arms"], ["play", "shrug"]], "face": [[0, "happy"], ["play", "shy"]]}],
+     ["sign", {"x": 220, "y": -560, "s": "LAS|VEGAS", "px": 110, "at": "las", "pop": 1}],
+     ["text", {"s": "NEW TEAM", "y": -1110, "px": 170, "col": "cap", "pop": 1, "to": "and"}],
+     ["text", {"s": "NOT UNTIL 2029", "y": -1110, "px": 122, "col": "bad", "pop": 1, "at": "until"}]]}]},
+  {"type": "toon", "narration": "The buyers are Nancy Walton Laurie, from the Walmart family. And her husband, Bill.", "shots": [
+    {"snd": [["cc0:cash-register-cha-ching", "walmart", 0.5]], "bg": {"place": "room", "wall": "#2F5A8A", "floor": "#1C3A5E"}, "items": [
+     ["nan", {"x": -200, "s": 1, "pose": [[0, "wave"], ["walmart", "hips"]], "face": "happy"}],
+     ["bil", {"x": 230, "s": 1, "flip": 1, "at": "husband", "pop": 1, "pose": [["husband", "hold"], ["bill", "wave"]], "face": "happy"}],
+     ["text", {"s": "NANCY", "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "nancy", "to": "walmart"}],
+     ["text", {"s": "WALMART FAMILY", "y": -1110, "px": 116, "col": "cap", "pop": 1, "at": "walmart"}]]}]},
+  {"type": "toon", "narration": "Every old team gets {$350|three hundred and fifty} million dollars. Just like that. And the players? Nothing.", "shots": [
+    {"hit": ["350", "nothing"], "snd": [["cc0:cash-register-cha-ching", "350", 0.6], ["cc0:error-buzz-soft", "nothing", 0.5]], "bg": "plain", "items": [
+     ["own", {"x": -220, "s": 0.95, "pose": [[0, "stand"], ["350", "cheer"], ["players", "arms"]], "face": [[0, "flat"], ["350", "yell"], ["players", "smug"]]}],
+     ["group", {"x": 20, "y": 20, "s": 0.85, "at": "350", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}]]}],
+     ["pl", {"x": 260, "s": 0.95, "flip": 1, "at": "players", "pop": 1, "pose": [["players", "hold"], ["nothing", "sad"]], "face": [["players", "happy"], ["nothing", "sad"]]}],
+     ["text", {"s": "+$350,000,000", "y": -1110, "px": 122, "col": "good", "pop": 1, "at": "350", "to": "players"}],
+     ["text", {"s": "$0", "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "LeBron James wanted this team, too. He told the boss of the NBA: I want the team here. But then the price exploded. And now, he's out.", "shots": [
+    {"bg": "arena", "items": [
+     ["bron", {"x": -210, "s": 1, "pose": [[0, "hips"], ["i", "point"]], "face": [[0, "smug"], ["i", "happy"]]}],
+     ["silv", {"x": 230, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["i", "think"]], "face": "flat"}],
+     ["text", {"s": "LEBRON?!", "y": -1110, "px": 170, "col": "cap", "pop": 1, "to": "i"}],
+     ["bubble", {"s": "I WANT IT!", "x": -120, "y": -1110, "px": 125, "pop": 1, "at": "i", "tail": -1}]]},
+    {"at": "but", "hit": ["exploded", "out"], "snd": [["cc0:riser-short-2s", "price", 0.4], ["cc0:dry-thud", "out", 0.6]], "bg": {"place": "dark"}, "items": [
+     ["glow", {"x": 0, "y": -420, "size": 760, "col": "255,90,60"}],
+     ["bron", {"x": 0, "s": 1.02, "pose": [["start", "omg"], ["out", "sad"]], "face": [["start", "shock"], ["out", "sad"]]}],
+     ["num", {"v": [["start", 2], ["exploded", 10.5]], "fmt": "$# BILLION", "y": -1110, "px": 128, "col": "bad", "dec": 1, "at": "start", "to": "out"}],
+     ["text", {"s": "HE'S OUT", "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "out"}]]}]},
+  {"type": "toon", "narration": "And next, Seattle wants its team back. That one is cheaper. Only eight billion. So if you have some money left...", "shots": [
+    {"snd": [["cc0:pop-1", "only", 0.5], ["cc0:question", "money", 0.4]], "bg": {"place": "street", "time": "day"}, "items": [
+     ["sea", {"x": -220, "s": 0.97, "pose": [[0, "cheer"], ["cheaper", "hold"], ["money", "point"]], "face": [[0, "yell"], ["cheaper", "smug"], ["money", "happy"]]}],
+     ["sea2", {"x": 220, "s": 0.95, "flip": 1, "pose": [[0, "cheer"], ["money", "hold"]], "face": "happy"}],
+     ["text", {"s": "SEATTLE!", "y": -1110, "px": 180, "col": "good", "pop": 1, "to": "only"}],
+     ["text", {"s": "ONLY $8 BILLION", "y": -1110, "px": 118, "col": "cap", "pop": 1, "at": "only"}]]}]}
+ ]
+}
