@@ -1,0 +1,74 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-tapes-s1",
+ "title": "TV Erased the First Super Bowl #shorts",
+ "summary": "CBS and NBC both showed Super Bowl I live in January 1967, and neither kept it: the tapes were wiped and used again. The only known recording was made at home by a fan's father and turned up in a Pennsylvania attic.",
+ "tags": ["super bowl 1", "lost tapes", "lost media", "green bay packers", "kansas city chiefs", "1967", "nfl history", "football stories"],
+ "sources": [
+  "Tapes wiped and reused, 'they recorded soap operas over the game tapes', two networks, the attic in Wilkes-Barre, the missing halftime (NFL.com, The mystery of the Super Bowl I tapes): https://nfl.com/news/the-mystery-of-the-super-bowl-i-tapes-0ap3000000622357",
+  "The only known full recording, the father who made it, found in 2005, $1 million asked, $30,000 offered, the legal warning, the tapes in storage (Mental Floss): https://www.mentalfloss.com/article/74955/only-recording-super-bowl-i-collecting-dust-storage"
+ ],
+ "thumbnail": {"words": [["WHO", "white", 0.5], ["ERASED IT?!", "red"]], "colors": ["#8E6BFF", "#1A0A4A"], "items": [["tv", {"x": 150, "y": -540, "s": 0.5, "view": {"bg": "plain", "items": [["static", {}]]}}], ["troy", {"x": -140, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "gb": {"base": "fb-green", "num": "15", "hatc": "#F0B429", "hats": "#1E7A4A", "leg": "#F0B429", "skin": 0},
+  "kc": {"base": "fb-red", "num": "16", "skin": 4},
+  "tech": {"base": "worker", "c1": "#4A6B5A", "hat": "", "glasses": 1},
+  "troy": {"base": "man", "c1": "#3F8AA8"},
+  "dad": {"base": "man", "c1": "#8A6A48", "hairc": 5, "glasses": 1},
+  "boss": {"base": "suit"},
+  "diva": {"base": "woman", "c1": "#B9548A"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "TV erased the first Super Bowl. And recorded soap operas over it.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A3A6B"}, "hit": ["erased", "soap"], "snd": [["cc0:glitch-soft-1", "erased", 0.6]], "items": [
+     ["tv", {"y": -760, "view": {"bg": "gridiron night", "cam": [0, -560, 1.0], "items": [["gb", {"x": 0, "s": 0.95, "pose": "run", "hold": ["ball", {"kind": "football", "size": 40}, "F"]}], ["static", {"at": "erased"}]]}, "to": "and"}],
+     ["tv", {"y": -760, "at": "and", "view": {"bg": {"place": "room", "wall": "#C2548A", "window": -200}, "cam": [0, -600, 1.05], "items": [["diva", {"x": -160, "pose": "omg", "face": "sad"}], ["boss", {"x": 170, "flip": true, "pose": "shrug", "face": "worry"}]]}}],
+     ["text", {"s": "OH, RICARDO!", "y": -1180, "px": 110, "col": "cream", "pop": 1, "at": "soap"}]]}]},
+  {"type": "toon", "narration": "January {1967|nineteen sixty-seven}. Two networks show the game, live. But video tape is expensive.", "shots": [
+    {"bg": "gridiron night", "items": [
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "CHANNEL A|CHANNEL B", "v": "LIVE", "to": "but", "col": "good"}],
+     ["gb", {"x": -210, "s": 0.92, "pose": "cheer", "face": "happy"}],
+     ["kc", {"x": 210, "s": 0.92, "flip": 1, "pose": "hips", "face": "angry"}],
+     ["bill", {"x": 0, "y": -930, "s": 1.9, "at": "but", "pop": 1}],
+     ["text", {"s": "EXPENSIVE", "y": -1140, "px": 130, "col": "bad", "pop": 1, "at": "expensive"}]]}]},
+  {"type": "toon", "narration": "So both of them use it again. The game is gone. For almost forty years, nobody can watch it. Anywhere.", "shots": [
+    {"bg": {"place": "room", "wall": "#33506B"}, "snd": [["cc0:drop-item", "again", 0.5]], "items": [
+     ["tech", {"x": -180, "s": 1, "pose": [[0, "stand"], ["again", "shrug"]], "face": [[0, "flat"], ["again", "smug"]]}],
+     ["bucket", {"x": 220, "s": 1.4}],
+     ["coin", {"x": 210, "y": -560, "size": 130, "a": "TAPE", "b": "TAPE", "spin": 0, "to": "use"}],
+     ["coin", {"size": 130, "a": "TAPE", "b": "TAPE", "spin": 0, "at": "use", "fly": ["use", "again", [210, -560], [220, -330], 60], "to": "again"}]]},
+    {"at": "the", "bg": "dark", "hit": "gone", "items": [
+     ["tv", {"y": -760, "view": {"bg": "plain", "items": [["static", {}]]}}],
+     ["text", {"s": "GONE", "y": -1140, "px": 230, "col": "bad", "pop": 1, "at": "gone"}]]}]},
+  {"type": "toon", "narration": "Then, a man finds giant tapes in an attic, in Pennsylvania. His father had recorded it.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#4A3018", "panels": 1}, "hit": "giant", "snd": [["cc0:success-chime", "giant", 0.4]], "items": [
+     ["glow", {"x": 180, "y": -260, "size": 420, "col": "255,230,150", "at": "giant"}],
+     ["parcel", {"x": 180, "s": 1.7}],
+     ["coin", {"x": 150, "y": -370, "size": 150, "a": "REEL 1", "b": "REEL 1", "spin": 0, "at": "giant", "pop": 1}],
+     ["coin", {"x": 290, "y": -300, "size": 130, "a": "REEL 2", "b": "REEL 2", "spin": 0, "at": "giant+.2", "pop": 1}],
+     ["troy", {"x": -190, "s": 1, "pose": [[0, "walk"], ["finds", "omg"]], "face": [[0, "flat"], ["finds", "shock"]]}],
+     ["text", {"s": "DAD?!", "y": -1100, "px": 200, "col": "cap", "pop": 1, "at": "father"}]]}]},
+  {"type": "toon", "narration": "It's the only copy in the world. He asks the NFL for a million dollars. They offer {30,000|thirty thousand}.", "shots": [
+    {"bg": {"place": "room", "wall": "#1F2F5A"}, "hit": ["million", "offer"], "items": [
+     ["troy", {"x": -220, "s": 1, "pose": [[0, "hold"], ["asks", "hips"], ["offer", "omg"]], "face": [[0, "happy"], ["asks", "smug"], ["offer", "shock"]]}],
+     ["boss", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "stand"], ["offer", "shrug"]], "face": [[0, "flat"], ["million", "shock"], ["offer", "smug"]]}],
+     ["bubble", {"s": "$1,000,000", "x": -120, "y": -1110, "px": 110, "pop": 1, "at": "million", "to": "they"}],
+     ["bubble", {"s": "$30,000", "x": 120, "y": -1110, "px": 120, "pop": 1, "tail": 1, "at": "offer"}]]}]},
+  {"type": "toon", "narration": "And he can't sell it to anybody else. Because the tape is his. But the game, belongs to the NFL.", "shots": [
+    {"bg": {"place": "room", "wall": "#1F2F5A"}, "items": [
+     ["troy", {"x": -220, "s": 1, "pose": [[0, "shrug"], ["tape", "hold"], ["game", "cover"]], "face": [[0, "worry"], ["tape", "happy"], ["game", "angry"]]}],
+     ["boss", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "cross"], ["game", "point"]], "face": "smug"}],
+     ["coin", {"x": -20, "y": -480, "size": 86, "a": "TAPE", "b": "TAPE", "spin": 0, "at": "tape"}],
+     ["text", {"s": "MINE", "y": -1100, "px": 160, "col": "good", "pop": 1, "x": -200, "at": "tape", "to": "but"}],
+     ["text", {"s": "MINE", "y": -1100, "px": 160, "col": "bad", "pop": 1, "x": 230, "at": "game"}]]}]},
+  {"type": "toon", "narration": "So the only tape of the first Super Bowl, goes into storage. All because...", "shots": [
+    {"bg": {"place": "room", "wall": "#3A3646", "floor": "#26232F"}, "items": [
+     ["parcel", {"x": 0, "s": 2.2}],
+     ["coin", {"x": 0, "y": -430, "size": 150, "a": "REEL 1", "b": "REEL 1", "spin": 0, "to": "storage"}],
+     ["dark", {"v": [["goes", 0], ["storage", 0.45]]}],
+     ["troy", {"x": -300, "y": 40, "s": 0.9, "pose": [[0, "wave"], ["because", "sad"]], "face": "sad"}],
+     ["sign", {"x": 250, "y": -330, "s": "STORAGE", "px": 74, "post": 330}]]}]}
+ ]
+}

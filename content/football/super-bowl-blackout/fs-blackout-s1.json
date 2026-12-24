@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-blackout-s1",
+ "title": "The Lights Went Out at the Super Bowl #shorts",
+ "summary": "Super Bowl XLVII, New Orleans, February 2013: Baltimore led 28-6 when half the Superdome lost power. After 34 minutes San Francisco scored 17 straight points and nearly won. The cause was a relay meant to protect the stadium.",
+ "tags": ["super bowl blackout", "super bowl 47", "ravens", "49ers", "superdome", "2013", "nfl history", "football stories"],
+ "sources": [
+  "Half the stadium dark early in the third quarter at 28-6, play stopped for 34 minutes, 17 unanswered points, 34-31, the 108-yard kick return, the coaches who are brothers (Wikipedia, Super Bowl XLVII): https://en.wikipedia.org/wiki/Super_Bowl_XLVII",
+  "The power company said a faulty device installed to protect the stadium's supply caused it (Bleacher Report): https://bleacherreport.com/articles/1521428-new-orleans-power-company-entergy-claims-faulty-relay-caused-super-bowl-blackout"
+ ],
+ "thumbnail": {"words": [["34 MINUTES", "yellow"], ["IN THE DARK", "white"]], "place": "gridiron night", "colors": ["#4A3AD0", "#05031A"], "items": [["bal", {"x": -165, "pose": "omg", "face": "scream"}], ["sf", {"x": 185, "flip": true, "pose": "shrug", "face": "shock"}]]},
+ "cast": {
+  "bal": {"base": "fb-black", "c1": "#3A2A7A", "hatc": "#26232F", "hats": "#7A5AD0", "leg": "#F4F6FB", "num": "12", "skin": 5},
+  "sf": {"base": "fb-red", "num": "7", "hatc": "#D9B25A", "hats": "#C2322B", "leg": "#D9B25A", "skin": 4},
+  "tech": {"base": "worker", "hatc": "#FFD23A"},
+  "c1": {"base": "coach", "c1": "#26232F", "hatc": "#26232F"},
+  "c2": {"base": "coach", "c1": "#26232F", "hatc": "#C2322B"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "In the middle of the Super Bowl, the lights went out. For {34|thirty-four} minutes.", "shots": [
+    {"bg": "gridiron night", "hit": "out", "snd": [["cc0:switch-1", "out", 0.8], ["cc0:downlifter-2s", "out", 0.4]], "items": [
+     ["bal", {"x": -200, "s": 1, "pose": [[0, "run"], ["out", "stand"]], "face": [[0, "focus"], ["out", "shock"]], "hold": ["ball", {"kind": "football", "size": 40}, "F"]}],
+     ["sf", {"x": 220, "s": 1, "flip": 1, "pose": [[0, "grab"], ["out", "shrug"]], "face": [[0, "angry"], ["out", "shock"]]}],
+     ["dark", {"v": [["out-.05", 0], ["out", 0.82]]}],
+     ["text", {"s": "CLICK.", "y": -1100, "px": 220, "col": "cap", "pop": 1, "at": "out", "to": "for"}],
+     ["num", {"v": [["for", 0], ["minutes", 34]], "fmt": "# MINUTES", "y": -1100, "px": 150, "at": "for", "ui": 0}]]}]},
+  {"type": "toon", "narration": "February {2013|twenty thirteen}. Baltimore is destroying San Francisco. A kick return, {108|a hundred and eight} yards. {28|Twenty-eight} to {6|six}.", "shots": [
+    {"bg": "gridiron night", "hit": "28", "snd": [["crowd", "yards", 0.5]], "items": [
+     ["num", {"v": [["return", 0], ["yards", 108]], "fmt": "# YARDS", "y": -1110, "px": 170, "at": "return", "to": "28"}],
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "BALTIMORE|SAN FRANCISCO", "v": "28 - 6", "at": "28"}],
+     ["bal", {"x": [[0, -460], ["yards", 60]], "s": 0.92, "pose": [[0, "run"], ["28", "cheer"]], "face": "yell", "hold": ["ball", {"kind": "football", "size": 40}, "F"]}]]}]},
+  {"type": "toon", "narration": "Then, half the stadium goes black. The game stops. And everybody just waits. Ten minutes. Twenty. Thirty.", "shots": [
+    {"bg": "gridiron night", "hit": "black", "snd": [["cc0:switch-1", "black", 0.8], ["cc0:clock-tick", "ten", 0.5], ["cc0:clock-tick", "twenty", 0.5]], "items": [
+     ["sf", {"x": -240, "s": 0.95, "pose": [[0, "stand"], ["waits", "sit"]], "face": [[0, "shock"], ["waits", "tired"]]}],
+     ["bal", {"x": 230, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["waits", "cross"]], "face": [[0, "shock"], ["waits", "angry"]]}],
+     ["dark", {"v": [["half", 0], ["black", 0.7]]}],
+     ["clock", {"x": 0, "y": -990, "size": 170, "min": [["waits", 0], ["thirty", 0.5]], "at": "waits", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Click. The lights come back. And it's a different game. San Francisco scores. And scores. And scores!", "shots": [
+    {"bg": "gridiron night", "hit": ["scores", "scores#2", "scores#3"], "snd": [["cc0:switch-1", 0.05, 0.8], ["crowd", "scores", 0.5]], "items": [
+     ["dark", {"v": [[0, 0.75], ["lights", 0]]}],
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "BALTIMORE|SAN FRANCISCO", "v": [[0, "28 - 6"], ["scores", "28 - 13"], ["scores#2", "28 - 20"], ["scores#3", "28 - 23"]], "at": "lights"}],
+     ["sf", {"x": -190, "s": 0.92, "pose": [[0, "stand"], ["scores", "run"], ["scores#2", "throw"], ["scores#3", "cheer"]], "face": [[0, "tired"], ["scores", "yell"]]}],
+     ["bal", {"x": 220, "s": 0.92, "flip": 1, "pose": [[0, "stand"], ["scores#2", "cover"]], "face": [[0, "flat"], ["scores", "worry"], ["scores#3", "shock"]]}]]}]},
+  {"type": "toon", "narration": "Seventeen points in a row. Baltimore barely survives. {34|Thirty-four} to {31|thirty-one}.", "shots": [
+    {"bg": "gridiron night", "hit": "34", "snd": [["crowd", "34", 0.5]], "items": [
+     ["board", {"y": -930, "w": 900, "h": 400, "label": "BALTIMORE|SAN FRANCISCO", "v": [[0, "28 - 23"], ["34", "34 - 31"]], "col": [[0, "led"], ["34", "good"]]}],
+     ["bal", {"x": -200, "s": 0.92, "pose": [[0, "push"], ["survives", "omg"], ["34", "cheer"]], "face": [[0, "worry"], ["34", "tired"]]}],
+     ["sf", {"x": 210, "s": 0.92, "flip": 1, "pose": [[0, "push"], ["34", "sad"]], "face": [[0, "angry"], ["34", "sad"]]}]]}]},
+  {"type": "toon", "narration": "And what broke the power? One small device, from the power company. Its job? To protect the stadium. From power problems.", "shots": [
+    {"bg": {"place": "factory"}, "snd": [["boom", "broke", 0.5]], "items": [
+     ["tech", {"x": -200, "s": 1, "pose": [[0, "think"], ["device", "point"], ["protect", "shrug"]], "face": [[0, "worry"], ["protect", "shy"]]}],
+     ["stage", {"x": 230, "y": -240, "w": 260, "h": 300, "col": "#8E9BB2"}],
+     ["patch", {"x": 230, "y": -400, "w": 52, "h": 52, "col": "#120A24"}],
+     ["patch", {"x": 230, "y": -400, "w": 40, "h": 40, "col": "#FF3B3B"}],
+     ["firework", {"x": 230, "y": -420, "at": "broke", "size": 300}],
+     ["bubble", {"s": "SAFETY FIRST!", "x": 120, "y": -1090, "px": 92, "pop": 1, "at": "protect", "tail": 1}]]}]},
+  {"type": "toon", "narration": "So if your team is losing {28|twenty-eight} to {6|six}, find the switch. Because...", "shots": [
+    {"bg": "gridiron night", "snd": [["cc0:switch-1", "switch", 0.7]], "items": [
+     ["sf", {"x": -120, "s": 1, "pose": [[0, "think"], ["find", "point"]], "face": [[0, "sad"], ["find", "smug"]]}],
+     ["stage", {"x": 270, "y": -420, "w": 170, "h": 250, "col": "#F4F6FB"}],
+     ["stage", {"x": 270, "y": -500, "w": 60, "h": 90, "col": "#C2322B"}],
+     ["dark", {"v": [["because", 0], ["end", 0.8]]}]]}]}
+ ]
+}
