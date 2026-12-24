@@ -24,7 +24,7 @@ import mapminutes as M  # noqa: E402  (its music bed, loudness and effect-level 
 
 ROOT = HERE.parent
 A = ROOT / "assets" / "hoops"
-W, H = 1080, 1920
+SIZE = {"short": (1080, 1920), "long": (1920, 1080)}      # what engine.js calls TALL and WIDE
 SR = 44100
 MOODS = {"tension": ["music-energetic-jazz-funk.mp3", "music-funky-house.mp3"],
          "drive": ["music-energetic-22s.mp3", "music-funky-house.mp3"], "vintage": ["music-energetic-jazz-funk.mp3", "music-lofi-lobby.mp3"],
@@ -187,6 +187,8 @@ def thumbnail(script_path, channel_path, out):
 def main(script_path, build_dir, channel_path):
     script = json.loads(Path(script_path).read_text())
     look = json.loads(Path(channel_path).read_text()).get("toon", {})
+    wide = script["format"] != "short"
+    W, H = SIZE["long" if wide else "short"]
     build = Path(build_dir)
     tl = json.loads((build / "timeline.json").read_text())
     assets = build / "assets"
@@ -206,8 +208,8 @@ def main(script_path, build_dir, channel_path):
         sc["data"] = {"shots": [expand(x, wardrobe(script)) for x in spec["shots"]]} if "shots" in spec else spec.get("data", {})
         sc["type"] = "toon" if "shots" in spec else sc.get("type", spec.get("type"))
     tl["scenes"][-1]["duration"] = round(total - tl["scenes"][-1]["start"], 3)
-    groups = C.caption_groups(tl, 3, 15)
-    data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {})}
+    groups = C.caption_groups(tl, *((7, 40) if wide else (3, 15)))
+    data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {}), "wide": wide}
     (build / "captions.srt").write_text(C.srt(C.caption_groups(tl, 8, 46)))
     M.MOODS.update(MOODS)
     music = M.build_music(script, assets, total, tl)

@@ -4,6 +4,10 @@
 (function () {
 'use strict';
 const W = 1080, H = 1920, INK = '#120A24';
+// the frame: how big the picture is, where the camera looks in it, how much smaller things are drawn, and the caption line
+const TALL = { w: W, h: H, cx: 540, cy: 760, z: 1, cap: { y: 1452, px: 104, max: 900 }, safe: [44, 1020, 214, 1390], big: 486 };
+const WIDE = { w: 1920, h: 1080, cx: 960, cy: 500, z: .79, cap: { y: 1036, px: 60, max: 1500 }, safe: [60, 1860, 40, 960], big: 860 };
+let F = TALL;
 const C = { bg: '#4B2BB5', bg2: '#160A44', hi: '#FF8A1F', cream: '#FFF3E2', led: '#FFB23A', bad: '#FF4B4B', good: '#58E08A', skin: '#8A5232', skin2: '#6B3B22', wood: '#D98B43', cap: '#FFD23A', crowd: null };
 let ctx, TL, G = {}, HOST = null;
 
@@ -94,9 +98,9 @@ function build() {
   const [c2, g2] = mk(1500, 760); g2.filter = 'blur(5px)'; g2.drawImage(c, 0, 0); g2.filter = 'none';
   const sh = g2.createLinearGradient(0, 0, 0, 760); sh.addColorStop(0, 'rgba(14,6,48,.92)'); sh.addColorStop(.6, 'rgba(14,6,48,.35)'); sh.addColorStop(1, 'rgba(14,6,48,.55)'); g2.fillStyle = sh; g2.fillRect(0, 0, 1500, 760);
   G.crowd = c2;
-  const [v, gv] = mk(W / 4, H / 4); const rg = gv.createRadialGradient(W / 8, H / 9, 120, W / 8, H / 8, 330); rg.addColorStop(0, 'rgba(8,3,30,0)'); rg.addColorStop(1, 'rgba(8,3,30,.62)'); gv.fillStyle = rg; gv.fillRect(0, 0, W / 4, H / 4); G.vig = v;
+  const [v, gv] = mk(F.w / 4, F.h / 4); const rg = F === WIDE ? gv.createRadialGradient(240, 125, 130, 240, 135, 330) : gv.createRadialGradient(W / 8, H / 9, 120, W / 8, H / 8, 330); rg.addColorStop(0, 'rgba(8,3,30,0)'); rg.addColorStop(1, 'rgba(8,3,30,.62)'); gv.fillStyle = rg; gv.fillRect(0, 0, F.w / 4, F.h / 4); G.vig = v;
 }
-function cam(x, y, z, r = 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540, 760); ctx.rotate(r); ctx.scale(z, z); ctx.translate(-x, -y); G.cx = x; G.cy = y; G.z = z; }
+function cam(x, y, z, r = 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); z *= F.z; ctx.translate(F.cx, F.cy); ctx.rotate(r); ctx.scale(z, z); ctx.translate(-x, -y); G.cx = x; G.cy = y; G.z = z; }
 function arena(t, o = {}) {
   const { cx, cy } = G;
   ctx.fillStyle = C.bg2; ctx.fillRect(cx - 3000, cy - 4000, 6000, 8000);
@@ -109,7 +113,7 @@ function arena(t, o = {}) {
   ctx.strokeStyle = 'rgba(70,32,10,.32)'; ctx.lineWidth = 5; ctx.beginPath(); for (let i = -24; i <= 24; i++) { ctx.moveTo(280 + i * 90, -160); ctx.lineTo(280 + i * 330, 900); } ctx.stroke();
   ctx.strokeStyle = 'rgba(255,243,226,.82)'; ctx.lineWidth = 13; ctx.beginPath(); ctx.moveTo(cx - 3000, -112); ctx.lineTo(cx + 3000, -112); ctx.moveTo(78, -112); ctx.lineTo(118, 40); ctx.lineTo(330, 900); ctx.stroke();
   ctx.save(); ctx.globalCompositeOperation = 'screen';
-  for (const [x, w, a] of [[-260, 260, .17], [260, 330, .22], [820, 260, .15]]) { const g = ctx.createLinearGradient(0, -1700, 0, 120); g.addColorStop(0, `rgba(190,170,255,${a})`); g.addColorStop(1, 'rgba(190,170,255,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x - 30, -1800); ctx.lineTo(x + 30, -1800); ctx.lineTo(x + w, 160); ctx.lineTo(x - w, 160); ctx.fill(); }
+  for (const [x, w, a] of [[-260, 260, .17], [260, 330, .22], [820, 260, .15], ...(F === WIDE ? [[-1420, 280, .13], [-840, 330, .19], [1420, 330, .19]] : [])]) { const g = ctx.createLinearGradient(0, -1700, 0, 120); g.addColorStop(0, `rgba(190,170,255,${a})`); g.addColorStop(1, 'rgba(190,170,255,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x - 30, -1800); ctx.lineTo(x + 30, -1800); ctx.lineTo(x + w, 160); ctx.lineTo(x - w, 160); ctx.fill(); }
   ctx.restore();
 }
 function shadow(x, y, w, a = .42) { ctx.fillStyle = `rgba(20,6,30,${a})`; ctx.beginPath(); ctx.ellipse(x, y, w, w * .17, 0, 0, 7); ctx.fill(); }
@@ -318,25 +322,25 @@ function panel(x0, x1, col, k) {                    // a flat colour field with 
 }
 function label(s, x, y, px, col, p = 1, a = 0) { if (p <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(p, p); text(s, 0, 0, px, col, { sw: px * .22 }); c.restore(); }
 function stamp(s, x, y, px, col, u, a = -.1) { const p = pr(u, 0, .16, 'out'); if (u <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(mix(2.3, 1, p), mix(2.3, 1, p)); c.globalAlpha = p; c.font = `${px}px HoopsDisplay`; const w = c.measureText(s).width / 2 + px * .35; rr(-w, -px * .74, w * 2, px * 1.42, 18); c.fillStyle = 'rgba(18,10,36,.82)'; c.fill(); c.lineWidth = 14; c.strokeStyle = col; c.stroke(); text(s, 0, px * .37, px, col, { sw: 0 }); c.restore(); }
-const KIT = { get ctx() { return ctx; }, get host() { return HOST; }, get cast() { return TL.cast || {}; }, F57, capsule, limb, ik, face, W, H, INK, C, G, E, clamp, mix, pr, kf, rnd, wob, path, text, rr, ball, board, led, cam, arena, shadow, hoop, rimFront, RIM, player, hands, flight, burst, under, over, panel, label, stamp };
+const KIT = { get ctx() { return ctx; }, get F() { return F; }, frame(f) { const was = F; F = f; return was; }, TALL, WIDE, get host() { return HOST; }, get cast() { return TL.cast || {}; }, F57, capsule, limb, ik, face, W, H, INK, C, G, E, clamp, mix, pr, kf, rnd, wob, path, text, rr, ball, board, led, cam, arena, shadow, hoop, rimFront, RIM, player, hands, flight, burst, under, over, panel, label, stamp };
 
 // ---------- captions
 function captions(t) {
   const g = TL.captions.find(c => t >= c.start - .03 && t < c.end); if (!g) return;
-  ctx.setTransform(1, 0, 0, 1, 0, 0); const px = 104, p = pr(t, g.start - .03, .12, 'back'); ctx.font = `${px}px HoopsDisplay`;
-  const sp = 26, ws = g.words.map(w => w.text.toUpperCase()), wd = ws.map(s => ctx.measureText(s).width), tot = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), k = Math.min(1, 900 / tot);
-  ctx.translate(540, 1452); ctx.scale(k * mix(.86, 1, p), k * mix(.86, 1, p)); let x = -tot / 2;
-  ws.forEach((s, i) => { const on = t >= g.words[i].start - .02 && (i === ws.length - 1 || t < g.words[i + 1].start - .02); text(s, x + wd[i] / 2, 0, px, on ? C.cap : '#FFFFFF', { sw: 26 }); x += wd[i] + sp; });
+  ctx.setTransform(1, 0, 0, 1, 0, 0); const px = F.cap.px, p = pr(t, g.start - .03, .12, 'back'); ctx.font = `${px}px HoopsDisplay`;
+  const sp = px * .25, ws = g.words.map(w => w.text.toUpperCase()), wd = ws.map(s => ctx.measureText(s).width), tot = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), k = Math.min(1, F.cap.max / tot);
+  ctx.translate(F.cx, F.cap.y); ctx.scale(k * mix(.86, 1, p), k * mix(.86, 1, p)); let x = -tot / 2;
+  ws.forEach((s, i) => { const on = t >= g.words[i].start - .02 && (i === ws.length - 1 || t < g.words[i + 1].start - .02); text(s, x + wd[i] / 2, 0, px, on ? C.cap : '#FFFFFF', { sw: px * .25 }); x += wd[i] + sp; });
 }
 
 function draw(t) {
   let i = TL.scenes.findIndex((s, n) => n === TL.scenes.length - 1 || t < TL.scenes[n + 1].start); const s = TL.scenes[i], k = t - s.start, d = s.duration;
   const n = w => w.toLowerCase().replace(/[^a-z0-9%]/g, ''), cue = w => { const m = s.words.find(x => n(x.text) === n(w)); if (!m) throw new Error('cue not found: ' + w + ' in scene ' + s.id); return m.start; };
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.lineCap = 'round'; ctx.clearRect(0, 0, W, H);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.lineCap = 'round'; ctx.clearRect(0, 0, F.w, F.h);
   S[s.type](k, d, cue, s.data || {}, s);
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) ctx.drawImage(G.vig, 0, 0, W, H);
-  const cut = i > 0 ? k : 9; if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, W, H); }   // a flash on the cut
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) ctx.drawImage(G.vig, 0, 0, F.w, F.h);
+  const cut = i > 0 ? k : 9; if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, F.w, F.h); }   // a flash on the cut
   captions(t);
 }
-window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; Object.assign(C, tl.theme || {}); build(); }, draw };
+window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; F = tl.wide ? WIDE : TALL; Object.assign(C, tl.theme || {}); build(); }, draw };
 })();

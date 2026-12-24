@@ -70,17 +70,17 @@ def moments(doc, timeline):
     return out
 
 
-def sheet(build, times, end, out, cols=8, width=240):
+def sheet(build, times, end, out, cols=8, width=240, size=(1080, 1920)):
     from PIL import Image
     from playwright.sync_api import sync_playwright
-    errors, frames, height = [], [], width * 16 // 9
+    errors, frames, height = [], [], width * size[1] // size[0]
     with sync_playwright() as p:
         args = ["--allow-file-access-from-files"]
         try:
             browser = p.chromium.launch(args=args)
         except Exception:   # Claude's cloud machines keep their own Chromium here
             browser = p.chromium.launch(args=args, executable_path="/opt/pw-browsers/chromium")
-        page = browser.new_page(viewport={"width": 1080, "height": 1920})
+        page = browser.new_page(viewport={"width": size[0], "height": size[1]})
         page.on("pageerror", lambda e: errors.append(str(e)[:200]))
         page.goto("file://" + os.path.abspath(build) + "/index.html")
         page.evaluate("Promise.all([...document.fonts].map(f => f.load()))")
@@ -120,8 +120,12 @@ def check(path):
     out = os.path.join(ROOT, "build", "sheets", doc["id"] + ".png")
     last = timeline["scenes"][-1]
     seconds = last["start"] + last["duration"]
-    errors = sheet(build, times, seconds, out)
-    note = " TOO LONG, cut it under 50 s" if seconds > 50 else ""
+    if doc["format"] == "short":
+        errors = sheet(build, times, seconds, out)
+        note = " TOO LONG, cut it under 50 s" if seconds > 50 else ""
+    else:
+        errors = sheet(build, times, seconds, out, cols=6, width=420, size=(1920, 1080))
+        note = "" if 330 <= seconds <= 510 else " aim for 6 to 8 minutes"
     note += "" if doc.get("thumbnail") else " NO THUMBNAIL yet"
     return f"{'ERRORS' if errors else 'ok'} {doc['id']}: {seconds:.1f} s, {len(times)} stills, {out}{note}" + "".join("\n   " + e for e in errors)
 
