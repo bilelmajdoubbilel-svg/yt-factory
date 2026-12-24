@@ -1,0 +1,557 @@
+{
+ "format": "long",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-orr-l1",
+ "title": "Bobby Orr Was Offered 18.5% of the Bruins. He Never Knew.",
+ "summary": "In 1976, the Boston Bruins offered Bobby Orr a piece of the team. His agent told the newspapers. Orr says he never told him. The true story of the greatest defenseman of all time, his best friend, sixteen hundred phone calls and a secret that would be worth more than $500 million today.",
+ "intro_chapter": "The offer nobody mentioned",
+ "tags": ["bobby orr", "boston bruins", "alan eagleson", "chicago blackhawks", "hockey history", "nhl history", "hockey stories", "derek sanderson", "hockey hall of fame", "canada cup 1976", "flying goal", "hockey documentary", "nhl"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 2, "mood": "bright"}, {"scene": 7, "mood": "drive"}, {"scene": 10, "mood": "tension"}, {"scene": 14, "mood": "cold"}, {"scene": 17, "mood": "tension"}, {"scene": 20, "mood": "drive"}, {"scene": 23, "mood": "cold"}, {"scene": 25, "mood": "bright"}],
+ "sources": [
+  "The offer: five years, then $925,000 or 18.6 percent of the club in 1980; Chicago's three million; Orr never told (NHL.com, Stan Fischler, 2021): https://www.nhl.com/news/remembering-bobby-orr-free-agent-departure-from-boston-bruins-325818350",
+  "'Probably the best offer in hockey history', 'I trusted him', 'I never knew', he never spoke to Eagleson again (NHL.com, Stan Fischler, 2017): https://nhl.com/news/bobby-orr-deceived-in-free-agency-departure-to-chicago-blackhawks-290185946",
+  "The Toronto Star of June 7, 1976, the signing on June 8, the paychecks he never cashed, $456,604 and $469,546, April 1, 1980 (Wikipedia, Bobby Orr): https://en.wikipedia.org/wiki/Bobby_Orr",
+  "The scouts who came for Eaton and Higgins, the mother, the contract at 14 (Boston.com): https://www.boston.com/sports/boston-bruins/2017/07/20/the-bruins-went-to-scout-two-players-they-found-bobby-orr-instead/",
+  "Highest-paid rookie, the 18.5 percent, Derek Sanderson, the company that doesn't touch the players' money (Sports Illustrated, 2009): https://vault.si.com/vault/2009/03/02/the-ever-elusive-always-inscrutable-and-still-incomparable-bobby-orr",
+  "The used car, the stucco, the suit, 'near broke', 'It's your money' (Maclean's): https://macleans.ca/sports/on-being-left-broke-and-betrayed-pushy-rinkside-parents-and-the-future-of-the-game/",
+  "The taxi and the dynamite, 'My big mistake was not paying attention', 'I'm a lucky guy' (Zoomer, 2014): https://www.everythingzoomer.com/featured/sports/2014/04/29/defenceman-rests/",
+  "The summer of 1976, Chicago's guaranteed contract (Sports Illustrated, 1976): https://vault.si.com/vault/1976/06/21/byebye-boston-chicago-buys",
+  "What Eagleson told Orr about the Bruins (The Christian Science Monitor on Orr's own book): https://www.csmonitor.com/Books/2014/0109/Bobby-Orr-12-things-I-learned-from-Bobby-Orr-s-autobiography-Orr-My-Story/Missed-opportunity",
+  "The flying goal and the photographer who went to buy a beer (The Georgia Straight): https://straight.com/node/1386441",
+  "Russ Conway: the reunion, 1,600 calls, 200 interviews, 15 months, the three million dollars lent out (Wikipedia): https://en.wikipedia.org/wiki/Russ_Conway_(journalist)",
+  "Alan Eagleson: the union, the Canada Cup money, 34 charges, both guilty pleas, 18 months, Brad Park and 18 others (Wikipedia): https://en.wikipedia.org/wiki/Alan_Eagleson",
+  "Guilty in Boston, guilty in Toronto one day later (The Hockey News): https://thehockeynews.com/hockey-history/history/in-1998-disgraced-nhlpa-boss-alan-eagleson-faced-severe-legal-consequences-for-his-acts",
+  "He leaves the Hall of Fame six days before the vote (CBS News, 1998): https://www.cbsnews.com/news/eagleson-resigns-from-hall-of-fame",
+  "The Bruins are worth $2.9 billion (Forbes list of December 2025, Wikipedia): https://en.wikipedia.org/wiki/Forbes_list_of_the_most_valuable_NHL_teams"
+ ],
+ "thumbnail": {"words": [["NOBODY", "white"], ["TOLD ME", "yellow"]], "colors": ["#26304E", "#0E1220"], "items": [["orr", {"x": 84, "s": 1, "pose": "omg", "face": "shock"}]], "back": [["bill", {"x": -95, "y": -845, "s": 0.62, "r": -8}], ["bill", {"x": -80, "y": -770, "s": 0.62, "r": 6}]]},
+ "cast": {
+  "orr": {"base": "hk-white", "c1": "#26232F", "band": "#F5B921", "cuff": "#F5B921", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#F5B921", "sock2": "#26232F", "num": "4", "skin": 0, "hairc": "#B9854A", "k": 1.04},
+  "or8": {"base": "hk-white", "c1": "#26232F", "band": "#F5B921", "cuff": "#F5B921", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#F5B921", "sock2": "#26232F", "num": "4", "skin": 0, "hairc": "#B9854A"},
+  "orx": {"base": "hk-red", "c1": "#C8262E", "band": "#26232F", "cuff": "#26232F", "leg": "#26232F", "num": "4", "skin": 0, "hairc": "#B9854A", "k": 1.04},
+  "ort": {"base": "hk-white", "c1": "#F4F6FB", "band": "#C8262E", "cuff": "#C8262E", "numc": "#C8262E", "leg": "#C8262E", "sock": "#C8262E", "sock2": "#F4F6FB", "num": "4", "skin": 0, "hairc": "#B9854A", "k": 1.04},
+  "ors": {"base": "suit", "c1": "#3A5A8A", "leg": "#2A3E60", "tie": "#F5B921", "skin": 0, "hairc": "#B9854A", "k": 1.04},
+  "orc": {"base": "suit", "c1": "#3A5A8A", "leg": "#2A3E60", "tie": "#C8262E", "skin": 0, "hairc": "#B9854A", "k": 1.04},
+  "orw": {"base": "man", "c1": "#2F7A8A", "leg": "#5A4A3A", "skin": 0, "hairc": "#B9854A", "k": 1.04},
+  "orh": {"base": "man", "c1": "#A8D8E8", "leg": "#A8D8E8", "skin": 0, "hairc": "#B9854A", "k": 1.04},
+  "oro": {"base": "suit", "c1": "#2E3E5A", "leg": "#22304A", "tie": "#F5B921", "skin": 0, "hairc": 5, "k": 1.03},
+  "ork": {"base": "hk-white", "c1": "#2F9A6A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#2F9A6A", "sock2": "#F4F6FB", "num": "2", "skin": 0, "hairc": "#B9854A"},
+  "orb": {"base": "suit", "c1": "#3A5A8A", "leg": "#2A3E60", "tie": "#C2322B", "skin": 0, "hairc": "#B9854A", "k": 0.95},
+  "eat": {"base": "hk-blue", "num": "8", "skin": 0, "hairc": 1},
+  "hig": {"base": "hk-blue", "num": "9", "skin": 0, "hairc": 3},
+  "eag": {"base": "suit", "c1": "#4A4E62", "leg": "#33364A", "tie": "#C2322B", "skin": 0, "hairc": 0, "glasses": 1},
+  "eag2": {"base": "suit", "c1": "#4A4E62", "leg": "#33364A", "tie": "#C2322B", "skin": 0, "hairc": 0, "glasses": 1},
+  "eag3": {"base": "suit", "c1": "#4A4E62", "leg": "#33364A", "tie": "#C2322B", "skin": 0, "hairc": 0, "glasses": 1},
+  "eao": {"base": "suit", "c1": "#4A4E62", "leg": "#33364A", "tie": "#C2322B", "skin": 0, "hairc": 5, "glasses": 1},
+  "sco": {"base": "suit-brown", "hat": "fedora", "hatc": "#6B4A2E", "skin": 0, "hairc": 0},
+  "sc2": {"base": "suit", "c1": "#3E4A60", "leg": "#2E3648", "tie": "#F5B921", "skin": 0, "hairc": 5, "hat": "fedora", "hatc": "#3E4A60"},
+  "dad": {"base": "man", "c1": "#C2322B", "leg": "#3A4A66", "skin": 0, "hairc": 3},
+  "mom": {"base": "woman", "c1": "#F0B429", "skin": 0, "hat": "bun", "hairc": 0},
+  "ply": {"base": "hk-white", "c1": "#26232F", "band": "#F5B921", "cuff": "#F5B921", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#F5B921", "sock2": "#26232F", "num": "18", "skin": 0, "hairc": 1},
+  "gmb": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#F5B921", "skin": 0, "hairc": 1, "fat": 0.3},
+  "blu": {"base": "hk-white", "c1": "#F4F6FB", "band": "#2F6FD0", "cuff": "#F5B921", "numc": "#2F6FD0", "leg": "#2F6FD0", "sock": "#2F6FD0", "sock2": "#F5B921", "num": "4", "skin": 0, "hairc": 1},
+  "bl2": {"base": "hk-white", "c1": "#F4F6FB", "band": "#2F6FD0", "cuff": "#F5B921", "numc": "#2F6FD0", "leg": "#2F6FD0", "sock": "#2F6FD0", "sock2": "#F5B921", "num": "12", "skin": 0, "hairc": 3},
+  "san": {"base": "hk-white", "c1": "#26232F", "band": "#F5B921", "cuff": "#F5B921", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#F5B921", "sock2": "#26232F", "num": "16", "skin": 0, "hairc": 1, "stache": 1},
+  "sas": {"base": "man", "c1": "#7A5A4A", "leg": "#3A3E4E", "skin": 0, "hairc": 1, "stache": 1},
+  "ph1": {"base": "man", "c1": "#C9A06A", "leg": "#3A3E4E", "skin": 0, "hairc": 3},
+  "ph2": {"base": "man", "c1": "#5A6B8A", "leg": "#3A3E4E", "skin": 0, "hairc": 0, "hat": "cap", "hatc": "#26232F"},
+  "doc": {"base": "woman", "c1": "#F4F6FB", "skin": 1, "hat": "bun", "hairc": 1, "glasses": 1},
+  "rep": {"base": "suit-brown", "skin": 0, "hairc": 1},
+  "wir": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#C8262E", "skin": 0, "hairc": 5, "fat": 0.45},
+  "fan": {"base": "man", "c1": "#F5B921", "leg": "#33364A", "skin": 0, "hairc": 3, "hat": "toque", "hatc": "#26232F"},
+  "fa2": {"base": "woman", "c1": "#26232F", "skin": 3, "hat": "long", "hairc": 1},
+  "cla": {"base": "hk-white", "c1": "#F4F6FB", "band": "#C8262E", "cuff": "#C8262E", "numc": "#C8262E", "leg": "#C8262E", "sock": "#C8262E", "sock2": "#F4F6FB", "num": "16", "skin": 0, "hairc": 4},
+  "acc": {"base": "woman", "c1": "#2F56B8", "skin": 3, "hat": "bun", "hairc": 1, "glasses": 1},
+  "ol1": {"base": "man", "c1": "#F5B921", "leg": "#26232F", "skin": 0, "hairc": 5, "fat": 0.4},
+  "ol2": {"base": "man", "c1": "#26232F", "leg": "#5A5F70", "skin": 0, "hairc": 5, "glasses": 1},
+  "ol3": {"base": "man", "c1": "#5A7AA8", "leg": "#3A3E4E", "skin": 0, "hairc": 5, "stache": 1},
+  "con": {"base": "man", "c1": "#F4F6FB", "leg": "#5A4A3A", "skin": 0, "hairc": 3, "glasses": 1},
+  "fr1": {"base": "suit", "c1": "#6B5A3A", "leg": "#4A3E28", "tie": "#2F6FD0", "skin": 0, "hairc": 1},
+  "fr2": {"base": "suit", "c1": "#5A3A4A", "leg": "#3E2834", "tie": "#FFD23A", "skin": 0, "hairc": 0},
+  "inj": {"base": "man", "c1": "#A8D8E8", "leg": "#A8D8E8", "skin": 0, "hairc": 3},
+  "fbi": {"base": "suit", "c1": "#1E2434", "leg": "#1E2434", "tie": "#C2322B", "skin": 3, "hairc": 1},
+  "jud": {"base": "suit", "c1": "#1E1C26", "leg": "#1E1C26", "tie": "#F4F6FB", "skin": 0, "hairc": 5, "glasses": 1},
+  "par": {"base": "suit", "c1": "#2F56B8", "leg": "#26304E", "tie": "#C8262E", "skin": 0, "hairc": 3},
+  "how": {"base": "suit", "c1": "#A8202E", "leg": "#5A1A24", "tie": "#F4F6FB", "skin": 0, "hairc": 5},
+  "hul": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#C8262E", "skin": 0, "hairc": 4},
+  "yo1": {"base": "hk-white", "c1": "#2F9A6A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#2F9A6A", "sock2": "#F5B921", "num": "11", "skin": 0, "hairc": 1},
+  "yo2": {"base": "hk-white", "c1": "#8E6BFF", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#8E6BFF", "sock2": "#F5B921", "num": "27", "skin": 3, "hairc": 1},
+  "sta": {"base": "hk-white", "c1": "#D09A4A", "band": "#A87430", "cuff": "#8A6028", "numc": "#6A4820", "leg": "#8A6028", "sock": "#A87A3A", "sock2": "#8A6028", "gloveN": "#8A6028", "gloveF": "#8A6028", "num": "4", "skin": "#B98A4A", "hairc": "#7A5626", "k": 1.04}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "{1976|Nineteen seventy-six}. The Boston Bruins want to keep the best player in the world. So they make him a crazy offer. Not just money. A piece of the team. Eighteen and a half percent. Today, that'd be worth more than {500|five hundred} million dollars. And what does Bobby Orr say? Nothing. Because nobody tells him.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [0, -560, 0.93], "snd": [["cc0:pop-1", "1976", 0.4]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 470, "col": "#8A8496"}], ["stage", {"x": 0, "y": -470, "w": 1380, "h": 60, "col": "#26232F"}], ["stage", {"x": 0, "y": -500, "w": 760, "h": 190, "col": "#26232F"}], ["text", {"s": "BRUINS", "x": 0, "y": -545, "px": 150, "col": "#F5B921", "sw": 0, "pop": 0}], ["stage", {"x": -520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": -320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 0, "y": 0, "w": 240, "h": 300, "col": "#5A4030"}]]}],
+     ["text", {"s": "BOSTON, 1976", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "1976"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "offer", 0.5], ["cc0:cash-register-cha-ching", "money", 0.4]], "items": [
+     ["paper", {"x": -470, "y": -560, "w": 760, "h": 860, "top": "THE OFFER", "head": "BOBBY|ORR", "px": 170, "rows": 4}],
+     ["group", {"x": 420, "y": -60, "s": 1.3, "at": "money", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}]]}]]},
+    {"at": "a#2", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -560, 0.94], "hit": "500", "snd": [["cc0:pop-2", "eighteen", 0.4], ["cc0:cash-register-cha-ching", "500", 0.5]], "items": [
+     ["group", {"x": 0, "y": -330, "items": [["stage", {"x": 0, "y": 0, "w": 1700, "h": 260, "col": "#26232F"}], ["stage", {"x": -692.75, "y": 0, "w": 314.5, "h": 260, "col": "#F5B921", "at": "eighteen", "pop": 1}]]}],
+     ["text", {"s": "18.5%", "x": 0, "y": -1090, "px": 290, "col": "cap", "pop": 1, "at": "eighteen"}],
+     ["text", {"s": "> $500,000,000", "x": 0, "y": -130, "px": 190, "col": "cap", "pop": 1, "at": "500"}]]},
+    {"at": "and#2", "bg": {"place": "rink"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "nothing", "snd": [["cc0:stinger-serious-low", "nothing", 0.5]], "items": [
+     ["orr", {"x": 0, "s": 1.1, "pose": [[0, "hips"], ["nothing", "shrug"]], "face": [[0, "happy"], ["nothing", "worry"]]}],
+     ["text", {"s": "...?", "x": 0, "y": -1090, "px": 280, "col": "cap", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "The man, who should've told him, is his agent. His friend. For Bobby, he's like a brother. This man even tells the newspapers about it. Everybody can read it. Only Bobby Orr says, he never knew. And four years later, the greatest defenseman of all time is broke. This is the story of the most expensive secret in hockey.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "agent", 0.4], ["cc0:pop-2", "brother", 0.4]], "items": [
+     ["ors", {"x": -320, "s": 1.08, "pose": "stand", "face": "happy"}],
+     ["eag", {"x": 340, "s": 1.08, "pose": [[0, "stand"], ["brother", "arms"]], "face": "smug", "flip": 1}],
+     ["text", {"s": "THE AGENT", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "agent", "to": "brother"}],
+     ["text", {"s": "\"BROTHERS\"", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "brother"}]]},
+    {"at": "this", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", 0.1, 0.5]], "items": [
+     ["paper", {"x": 0, "y": -560, "w": 1100, "h": 900, "top": "TORONTO", "head": "18.6% OF|THE BRUINS", "px": 190, "rows": 3, "at": 0}]]},
+    {"at": "only", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:dry-thud", "never", 0.5]], "items": [
+     ["ors", {"x": 0, "s": 1.9, "pose": "stand", "face": "worry", "y": 760}],
+     ["text", {"s": "NEVER KNEW", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "never"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#8E8AA0", "#3E3A50"]}, "cam": [0, -600, 0.95], "hit": "broke", "snd": [["cc0:downlifter-2s", "broke", 0.5]], "items": [
+     ["ors", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["broke", "grab"]], "face": [[0, "sad"], ["broke", "shock"]]}],
+     ["text", {"s": "$0", "x": 0, "y": -1090, "px": 330, "col": "bad", "pop": 1, "at": "broke"}]]},
+    {"at": "this#2", "bg": {"place": "dark", "col": "#F5B921"}, "cam": [[0, [0, -440, 0.9]], ["end", [0, -440, 1.05], "lin"]], "snd": [["cc0:stamp-thud", "secret", 0.6], ["cc0:stinger-serious-low", "expensive", 0.4]], "items": [
+     ["group", {"x": 0, "y": -420, "s": 1, "items": [["stage", {"x": 0, "y": 260, "w": 900, "h": 560, "col": "#26232F"}], ["stage", {"x": 0, "y": 220, "w": 820, "h": 480, "col": "#F4F6FB"}], ["text", {"s": "TOP SECRET", "x": 0, "y": 40, "px": 170, "col": "#C2322B", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "March {1961|nineteen sixty-one}. A few men from the Boston Bruins drive to a small town in Canada. They want to watch two boys play. Eaton and Higgins. But after the game, nobody's talking about Eaton and Higgins. They say: forget those two. We'll take that Orr kid! That kid's just turned thirteen.", "chapter": "That Orr kid", "shots": [
+    {"bg": {"place": "road", "time": "day"}, "cam": [0, -560, 0.94], "snd": [["cc0:whoosh-long-2s", 0.2, 0.4]], "items": [
+     ["car", {"x": [[0, -900], ["end", 600]], "y": 0, "s": 1.2, "col": "#3A5A8A"}],
+     ["text", {"s": "CANADA, 1961", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "1961"}]]},
+    {"at": "they", "bg": {"place": "rink", "outdoor": 1, "snow": 1}, "cam": [0, -560, 0.95], "snd": [["skate", 0.2, 0.5], ["cc0:pop-1", "eaton", 0.3], ["cc0:pop-1", "higgins", 0.3]], "items": [
+     ["eat", {"x": -620, "s": 0.8, "pose": "skate", "face": "focus"}],
+     ["hig", {"x": -160, "s": 0.8, "pose": "skate", "face": "focus"}],
+     ["sco", {"x": 640, "s": 1.04, "pose": "hold", "face": "flat", "flip": 1}],
+     ["text", {"s": "EATON", "x": -640, "y": -960, "px": 130, "col": "cap", "pop": 1, "at": "eaton"}],
+     ["text", {"s": "HIGGINS", "x": -140, "y": -960, "px": 130, "col": "cap", "pop": 1, "at": "higgins"}]]},
+    {"at": "but", "bg": {"place": "rink", "outdoor": 1, "snow": 1}, "cam": [0, -560, 0.95], "hit": "orr", "snd": [["skate", 0.2, 0.5], ["cc0:pop-2", "orr", 0.5]], "items": [
+     ["ork", {"x": [[0, -900], ["end", -100]], "s": 0.78, "pose": "skate", "face": "happy"}],
+     ["sco", {"x": 500, "s": 1.04, "pose": [[0, "omg"], ["take", "point"]], "face": "shock", "flip": 1}],
+     ["sc2", {"x": 900, "s": 1.02, "pose": "point", "face": "shock", "flip": 1}],
+     ["bubble", {"s": "THAT ORR KID!", "x": 440, "y": -1060, "px": 130, "pop": 1, "at": "orr", "tail": -1}]]},
+    {"at": "that#2", "bg": {"place": "plain", "cols": ["#7FC4EE", "#1D4F8A"]}, "cam": [0, -560, 0.98], "snd": [["cc0:success-1", "thirteen", 0.4]], "items": [
+     ["ork", {"x": 0, "s": 0.95, "pose": "hips", "face": "happy"}],
+     ["text", {"s": "AGE: 13", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "thirteen"}]]}]},
+  {"type": "toon", "narration": "His father drives a taxi, and packs dynamite in a factory. They don't have much. So a scout from Boston keeps coming back to their house. Again, and again, and again. Until Bobby's mother gives in. At fourteen, he signs. And what does the family get? A used car. New stucco for the house. And a new suit for Bobby.", "shots": [
+    {"bg": {"place": "factory"}, "cam": [0, -560, 0.94], "snd": [["cc0:question", "dynamite", 0.4]], "items": [
+     ["dad", {"x": -420, "s": 1.06, "pose": "hold", "face": "flat"}],
+     ["table", {"x": 260, "y": 40, "w": 900, "h": 260, "col": "#8A5A34"}],
+     ["group", {"x": 60, "y": -240, "s": 0.9, "at": "dynamite", "pop": 1, "items": [["stage", {"x": -66, "y": 0, "w": 60, "h": 230, "col": "#C2322B"}], ["stage", {"x": 0, "y": 0, "w": 60, "h": 230, "col": "#C2322B"}], ["stage", {"x": 66, "y": 0, "w": 60, "h": 230, "col": "#C2322B"}], ["stage", {"x": 0, "y": -90, "w": 220, "h": 44, "col": "#26232F"}], ["stage", {"x": 0, "y": -230, "w": 12, "h": 70, "col": "#C9B48A"}]]}],
+     ["group", {"x": 420, "y": -240, "s": 0.9, "at": "dynamite+.2", "pop": 1, "items": [["stage", {"x": -66, "y": 0, "w": 60, "h": 230, "col": "#C2322B"}], ["stage", {"x": 0, "y": 0, "w": 60, "h": 230, "col": "#C2322B"}], ["stage", {"x": 66, "y": 0, "w": 60, "h": 230, "col": "#C2322B"}], ["stage", {"x": 0, "y": -90, "w": 220, "h": 44, "col": "#26232F"}], ["stage", {"x": 0, "y": -230, "w": 12, "h": 70, "col": "#C9B48A"}]]}],
+     ["group", {"x": -1000, "y": 0, "s": 0.01, "items": [["car", {"x": 0, "y": 0, "s": 1, "col": "#F5B921"}], ["stage", {"x": 0, "y": -300, "w": 170, "h": 70, "col": "#F4F6FB"}], ["text", {"s": "TAXI", "x": 0, "y": -316, "px": 56, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "TAXI + DYNAMITE", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "dynamite"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-wood-light", "back", 0.5], ["cc0:impact-wood-light", "again", 0.5], ["cc0:impact-wood-light", "again#2", 0.5]], "items": [
+     ["door", {"x": -300, "y": 0, "s": 1.1, "open": "again", "in": "#BFE0FF"}],
+     ["sco", {"x": -300, "s": 1.0, "pose": "wave", "face": "happy", "at": "again+.2"}],
+     ["mom", {"x": 480, "s": 1.04, "pose": [[0, "cross"], ["gives", "shrug"]], "face": [[0, "angry"], ["gives", "happy"]], "flip": 1}],
+     ["text", {"s": "AGAIN?!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "again#2"}]]},
+    {"at": "at", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -560, 0.93], "snd": [["cc0:pencil-write", "signs", 0.5], ["cc0:pop-1", "car", 0.4], ["cc0:pop-1", "stucco", 0.4], ["cc0:pop-2", "suit", 0.4]], "items": [
+     ["house", {"x": -560, "y": 0, "s": 1.35}],
+     ["car", {"x": 300, "y": 0, "s": 1.05, "col": "#7A8A5A", "at": "car", "pop": 1}],
+     ["orb", {"x": 900, "s": 0.86, "pose": [[0, "stand"], ["bobby", "hips"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "CONTRACT, AGE 14", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "fourteen", "to": "car"}],
+     ["text", {"s": "CAR + HOUSE + SUIT", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "suit"}]]}]},
+  {"type": "toon", "narration": "And then, a lawyer from Toronto shows up. Alan Eagleson. He says: this boy needs an agent. Back then, hockey players don't have agents. They sign, whatever the team puts in front of them. But Eagleson fights with the Bruins. And at eighteen, no rookie in the league has ever earned more than Bobby Orr.", "shots": [
+    {"bg": {"place": "room", "wall": "#D8A05A", "floor": "#8A5A2E", "window": 820}, "cam": [0, -600, 0.93], "snd": [["cc0:impact-wood-light", "shows", 0.4], ["cc0:pop-1", "alan", 0.4]], "items": [
+     ["eag", {"x": -420, "s": 1.08, "pose": [[0, "hold"], ["agent", "point"]], "face": "smug"}],
+     ["orb", {"x": 160, "s": 0.84, "pose": "stand", "face": "happy"}],
+     ["dad", {"x": 560, "s": 1.04, "pose": "think", "face": "flat", "flip": 1}],
+     ["mom", {"x": 920, "s": 1.0, "pose": "stand", "face": "flat", "flip": 1}],
+     ["text", {"s": "ALAN EAGLESON", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "alan"}]]},
+    {"at": "back", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "sign", 0.5]], "items": [
+     ["ply", {"x": -420, "s": 1.0, "pose": "hold", "face": "shy"}],
+     ["gmb", {"x": 420, "s": 1.06, "pose": "point", "face": "smug", "flip": 1}],
+     ["table", {"x": 100, "y": 80, "w": 760, "h": 270, "col": "#8A5A34"}],
+     ["paper", {"x": 60, "y": -330, "w": 380, "h": 230, "head": "SIGN!", "px": 120, "rows": 0, "at": "sign", "pop": 1}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "hit": "fights", "snd": [["cc0:dry-thud", "fights", 0.7]], "items": [
+     ["eag", {"x": -420, "s": 1.08, "pose": "yell", "face": "angry"}],
+     ["gmb", {"x": 420, "s": 1.06, "pose": "omg", "face": "shock", "flip": 1}],
+     ["table", {"x": 0, "y": 80, "w": 760, "h": 270, "col": "#8A5A34"}],
+     ["text", {"s": "MORE!", "x": 0, "y": -1090, "px": 270, "col": "cap", "pop": 1, "at": "fights"}]]},
+    {"at": "and#2", "bg": {"place": "rink", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["crowd", "eighteen", 0.5], ["cc0:cash-register-cha-ching", "more", 0.4]], "items": [
+     ["or8", {"x": 0, "s": 1.06, "pose": "cheer", "face": "happy"}],
+     ["text", {"s": "AGE: 18", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "eighteen"}]]}]},
+  {"type": "toon", "narration": "One year later, Eagleson's also the boss of the players' union. He's the most powerful man in hockey now. And Bobby signs, whatever he puts in front of him. He says: that's why players have agents. To stay out of all that.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.93], "snd": [["cc0:stamp-thud", "union", 0.5]], "items": [
+     ["eag", {"x": 0, "s": 1.12, "pose": [[0, "hips"], ["powerful", "arms"]], "face": "smug"}],
+     ["text", {"s": "AGENT", "x": -760, "y": -760, "px": 170, "col": "cap", "pop": 1, "at": 0}],
+     ["text", {"s": "UNION BOSS", "x": 700, "y": -760, "px": 150, "col": "cap", "pop": 1, "at": "union"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:pencil-write", "signs", 0.6]], "items": [
+     ["ors", {"x": -360, "s": 1.06, "pose": [[0, "hold"], ["stay", "shrug"]], "face": "happy"}],
+     ["eag", {"x": 440, "s": 1.06, "pose": "point", "face": "smug", "flip": 1}],
+     ["table", {"x": -60, "y": 80, "w": 760, "h": 270, "col": "#8A5A34"}],
+     ["paper", {"x": -60, "y": -330, "w": 380, "h": 230, "rows": 4}],
+     ["text", {"s": "SIGN HERE...", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "signs"}]]}]},
+  {"type": "toon", "narration": "Quick stop. If you like stories like this one, subscribe. It's free. And there's no small print. I promise.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.4], ["cc0:pop-2", "print", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1010, "px": 190, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["paper", {"x": 560, "y": -430, "w": 560, "h": 560, "top": "CONTRACT", "head": "IT IS|FREE", "px": 130, "rows": 1, "at": "print", "pop": 1}]]}]},
+  {"type": "toon", "narration": "And what a player he is! Defensemen are supposed to stay at the back. But Bobby Orr just skates through everybody. In {1970|nineteen seventy}, he scores the most points in the whole league. As a defenseman! Nobody had ever done that before. And except for him, nobody's ever done it since.", "chapter": "Number four", "shots": [
+    {"bg": {"place": "rink"}, "cam": [0, -600, 0.93], "snd": [["skate", "skates", 0.6], ["skate", "through", 0.6]], "items": [
+     ["blu", {"x": 300, "s": 1.02, "pose": [[0, "skate"], ["skates", "omg"]], "face": [[0, "focus"], ["skates", "shock"]], "flip": 1}],
+     ["bl2", {"x": 760, "s": 1.02, "pose": [[0, "skate"], ["skates+.4", "omg"]], "face": [[0, "focus"], ["skates+.4", "shock"]], "flip": 1}],
+     ["orr", {"x": [[0, -900], ["skates", -700], ["end", 1500]], "s": 1.08, "pose": "skate", "face": "happy"}],
+     ["text", {"s": "NUMBER 4", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "bobby"}]]},
+    {"at": "in", "bg": {"place": "rink", "flash": 1}, "cam": [0, -600, 0.94], "hit": "most", "snd": [["puck", 0.2, 0.6], ["crowd", "most", 0.6]], "items": [
+     ["orr", {"x": -460, "s": 1.1, "pose": [[0, "shoot"], ["defenseman", "cheer"]], "face": "yell"}],
+     ["trophy", {"x": 560, "y": -120, "s": 1.5, "at": "most", "pop": 1}],
+     ["text", {"s": "1970: NO. 1", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "1970"}]]},
+    {"at": "nobody", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-hit-short", "except", 0.5]], "items": [
+     ["orr", {"x": 0, "s": 1.12, "pose": "hips", "face": "smug"}],
+     ["text", {"s": "ONLY ONE. EVER.", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "except"}]]}]},
+  {"type": "toon", "narration": "The same year, the final. Boston against St. Louis. Overtime. Derek Sanderson passes the puck to Orr. He shoots. Goal! And in the same second, somebody trips him. He flies through the air, with both arms up. It's one of the most famous photos in all of sports. And the photographer only got it, because another one had left his place. To buy a beer.", "shots": [
+    {"bg": {"place": "rink"}, "cam": [0, -600, 0.93], "snd": [["cc0:clock-tick", "overtime", 0.5], ["puck", "passes", 0.6], ["puck", "shoots", 0.8]], "items": [
+     ["san", {"x": -620, "s": 1.04, "pose": [[0, "skate"], ["passes", "shoot"]], "face": "focus"}],
+     ["orr", {"x": 420, "s": 1.08, "pose": [[0, "skate"], ["shoots", "shoot"]], "face": "focus"}],
+     ["ball", {"kind": "puck", "size": 44, "at": "passes", "fly": ["passes", "to", [-420, -30], [400, -30], 20]}],
+     ["text", {"s": "OVERTIME", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "overtime"}]]},
+    {"at": "goal", "bg": {"place": "rink", "flash": 1}, "cam": [0, -600, 0.93], "hit": "goal", "snd": [["crowd", "goal", 0.9], ["cc0:whoosh-soft", "flies", 0.5]], "items": [
+     ["goal", {"x": 1120, "y": 0, "s": 1.0}],
+     ["group", {"x": [[0, -160], ["end", 240]], "y": [[0, -300], ["flies", -580], ["end", -440]], "s": 1.0, "r": -78, "items": [["orr", {"x": 0, "s": 1, "pose": "cheer", "face": "yell", "y": 320}]]}],
+     ["blu", {"x": -860, "s": 1.0, "pose": "push", "face": "angry"}],
+     ["text", {"s": "GOAL!", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "goal", "to": "flies"}]]},
+    {"at": "it's", "bg": {"place": "dark", "col": "#F5B921"}, "cam": [[0, [0, -560, 0.93]], ["end", [0, -560, 1.0], "lin"]], "snd": [["cc0:switch-1", 0.1, 0.5]], "items": [
+     ["group", {"x": 0, "y": -140, "s": 1.05, "items": [["stage", {"x": 0, "y": 0, "w": 1240, "h": 840, "col": "#26232F"}], ["stage", {"x": 0, "y": -40, "w": 1160, "h": 760, "col": "#E4EEF8"}], ["stage", {"x": 0, "y": -40, "w": 1160, "h": 170, "col": "#F4F8FD"}], ["group", {"x": 90, "y": -410, "s": 0.9, "r": -78, "items": [["orr", {"x": 0, "s": 1, "pose": "cheer", "face": "yell", "y": 320}]]}]]}],
+     ["camera", {"x": 850, "y": -200, "s": 0.9, "at": "photos", "pop": 1}]]},
+    {"at": "and#2", "bg": {"place": "rink"}, "cam": [0, -600, 0.94], "hit": "beer", "snd": [["cc0:pop-2", "beer", 0.5]], "items": [
+     ["ph1", {"x": -420, "s": 1.06, "pose": [[0, "hold"], ["only", "cheer"]], "face": "happy"}],
+     ["camera", {"x": -180, "y": -560, "s": 0.7}],
+     ["ph2", {"x": 560, "s": 1.04, "pose": [[0, "stand"], ["beer", "omg"]], "face": [[0, "happy"], ["beer", "shock"]], "flip": 1}],
+     ["mug", {"x": 240, "y": -420, "s": 1.0, "at": "beer", "pop": 1}],
+     ["text", {"s": "ONE BEER!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "beer"}]]}]},
+  {"type": "toon", "narration": "The next season, his plus-minus is {124|plus a hundred and twenty-four}. More than fifty years later, that's still the record. But somebody who flies, has to land again, too. His left knee. They have to operate on it, again and again. Thirteen or fourteen times, he says.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7FC4EE", "#1D4F8A"]}, "cam": [0, -600, 0.94], "hit": "124", "snd": [["cc0:success-2", "124", 0.5]], "items": [
+     ["orr", {"x": -520, "s": 1.1, "pose": "cheer", "face": "happy"}],
+     ["text", {"s": "+124", "x": 460, "y": -560, "px": 420, "col": "cap", "pop": 1, "at": "124"}],
+     ["text", {"s": "STILL THE RECORD", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "still"}]]},
+    {"at": "but", "bg": {"place": "rink"}, "cam": [0, -600, 0.95], "hit": "knee", "snd": [["cc0:dry-thud", "land", 0.6], ["cc0:error-buzz-soft", "knee", 0.5]], "items": [
+     ["group", {"x": 0, "y": 70, "s": 2.4, "items": [["orr", {"x": 0, "s": 1, "pose": [[0, "skate"], ["knee", "stand"]], "face": "flat"}]]}],
+     ["bolt", {"x": 560, "y": -520, "s": 1.4, "at": "knee", "pop": 1}],
+     ["text", {"s": "OUCH!", "x": -620, "y": -760, "px": 230, "col": "bad", "pop": 1, "at": "knee"}]]},
+    {"at": "they", "bg": {"place": "room", "wall": "#8FC4C0", "floor": "#4E827E"}, "cam": [0, -560, 0.94], "snd": [["cc0:clock-tick", "again", 0.4], ["cc0:clock-tick", "again#2", 0.4], ["cc0:pop-2", "fourteen", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 1100, "h": 190, "col": "#E4EAF4"}],
+     ["orh", {"x": 0, "s": 1.0, "pose": "lie", "face": "tired", "y": -180}],
+     ["doc", {"x": -820, "s": 1.04, "pose": "hold", "face": "flat"}],
+     ["text", {"s": "OPERATIONS: 14?", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "fourteen"}]]}]},
+  {"type": "toon", "narration": "{1976|Nineteen seventy-six}. Bobby's twenty-eight. Because of his knee, he only plays ten games that season. And his contract's running out. He tells his agent, what he wants. And it's only one thing. He wants to stay in Boston.", "chapter": "The offer", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -600, 0.95], "snd": [["cc0:dry-thud", "ten", 0.4]], "items": [
+     ["orw", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["knee", "grab"]], "face": [[0, "flat"], ["knee", "hurt"]]}],
+     ["text", {"s": "10 GAMES", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "ten"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -560, 0.95], "snd": [["cc0:clock-tick", "running", 0.6]], "items": [
+     ["paper", {"x": 0, "y": -540, "w": 900, "h": 860, "top": "BRUINS CONTRACT", "head": "ENDS|1976", "px": 230, "rows": 2}],
+     ["clock", {"x": 720, "y": -420, "size": 300, "at": "running", "pop": 1}]]},
+    {"at": "he#2", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "boston", 0.5]], "items": [
+     ["orw", {"x": -380, "s": 1.08, "pose": [[0, "stand"], ["stay", "point"]], "face": [[0, "flat"], ["stay", "happy"]]}],
+     ["eag", {"x": 420, "s": 1.06, "pose": "hold", "face": "flat", "flip": 1}],
+     ["bubble", {"s": "BOSTON!", "x": -460, "y": -1070, "px": 160, "pop": 1, "at": "boston"}]]}]},
+  {"type": "toon", "narration": "And the Bruins want him, too. The general manager will say later: it was probably the best offer in hockey history. Money for five years. And in {1980|nineteen eighty}, he can choose. Either {$925,000|nine hundred and twenty-five thousand dollars}. Or a piece of the club.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "offer", 0.5]], "items": [
+     ["gmb", {"x": -420, "s": 1.08, "pose": [[0, "hold"], ["best", "cheer"]], "face": "happy"}],
+     ["table", {"x": 300, "y": 60, "w": 900, "h": 280, "col": "#8A5A34"}],
+     ["paper", {"x": 300, "y": -560, "w": 620, "h": 640, "top": "BRUINS", "head": "BEST|OFFER", "px": 150, "rows": 2, "at": "offer", "pop": 1}]]},
+    {"at": "money", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -560, 0.94], "snd": [["cc0:cash-register-cha-ching", "money", 0.4], ["cc0:pop-2", "years", 0.4]], "items": [
+     ["group", {"x": -800, "y": -120, "s": 1.0, "at": "money+.1", "pop": 1, "items": [["bill", {"x": 0, "y": 0, "s": 0.9}], ["bill", {"x": 0, "y": -46, "s": 0.9}], ["bill", {"x": 0, "y": -92, "s": 0.9}], ["bill", {"x": 0, "y": -138, "s": 0.9}], ["bill", {"x": 0, "y": -184, "s": 0.9}]]}],
+     ["group", {"x": -400, "y": -120, "s": 1.0, "at": "money+.3", "pop": 1, "items": [["bill", {"x": 0, "y": 0, "s": 0.9}], ["bill", {"x": 0, "y": -46, "s": 0.9}], ["bill", {"x": 0, "y": -92, "s": 0.9}], ["bill", {"x": 0, "y": -138, "s": 0.9}], ["bill", {"x": 0, "y": -184, "s": 0.9}]]}],
+     ["group", {"x": 0, "y": -120, "s": 1.0, "at": "money+.5", "pop": 1, "items": [["bill", {"x": 0, "y": 0, "s": 0.9}], ["bill", {"x": 0, "y": -46, "s": 0.9}], ["bill", {"x": 0, "y": -92, "s": 0.9}], ["bill", {"x": 0, "y": -138, "s": 0.9}], ["bill", {"x": 0, "y": -184, "s": 0.9}]]}],
+     ["group", {"x": 400, "y": -120, "s": 1.0, "at": "money+.7", "pop": 1, "items": [["bill", {"x": 0, "y": 0, "s": 0.9}], ["bill", {"x": 0, "y": -46, "s": 0.9}], ["bill", {"x": 0, "y": -92, "s": 0.9}], ["bill", {"x": 0, "y": -138, "s": 0.9}], ["bill", {"x": 0, "y": -184, "s": 0.9}]]}],
+     ["group", {"x": 800, "y": -120, "s": 1.0, "at": "years", "pop": 1, "items": [["bill", {"x": 0, "y": 0, "s": 0.9}], ["bill", {"x": 0, "y": -46, "s": 0.9}], ["bill", {"x": 0, "y": -92, "s": 0.9}], ["bill", {"x": 0, "y": -138, "s": 0.9}], ["bill", {"x": 0, "y": -184, "s": 0.9}]]}],
+     ["text", {"s": "5 YEARS", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "years"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -560, 0.93], "hit": "piece", "snd": [["cc0:page-turn", "1980", 0.4], ["cc0:cash-register-cha-ching", "925,000", 0.4], ["cc0:stinger-hit-short", "piece", 0.5]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1, "to": "925,000", "items": [["calendar", {"x": 0, "y": -420, "s": 1.5, "top": "CHOOSE!", "big": "1980"}]]}],
+     ["group", {"x": -640, "y": -60, "s": 1.3, "at": "925,000", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}]]}],
+     ["text", {"s": "$925,000", "x": -640, "y": -760, "px": 170, "col": "cap", "pop": 1, "at": "925,000"}],
+     ["text", {"s": "OR", "x": 0, "y": -420, "px": 230, "col": "cap", "pop": 1, "at": "or"}],
+     ["group", {"x": 680, "y": -40, "s": 0.62, "at": "piece", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 470, "col": "#8A8496"}], ["stage", {"x": 0, "y": -470, "w": 1380, "h": 60, "col": "#26232F"}], ["stage", {"x": 0, "y": -500, "w": 760, "h": 190, "col": "#26232F"}], ["text", {"s": "BRUINS", "x": 0, "y": -545, "px": 150, "col": "#F5B921", "sw": 0, "pop": 0}], ["stage", {"x": -520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": -320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 0, "y": 0, "w": 240, "h": 300, "col": "#5A4030"}]]}],
+     ["text", {"s": "18.6%", "x": 680, "y": -760, "px": 200, "col": "cap", "pop": 1, "at": "piece"}]]}]},
+  {"type": "toon", "narration": "But his agent tells him something else. He says: the Bruins are ready to get rid of you. Chicago's the one, that's guaranteeing you three million dollars! And Bobby believes him. He says later: I trusted him.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "hit": "rid", "snd": [["cc0:dry-thud", "rid", 0.5]], "items": [
+     ["eag", {"x": -380, "s": 1.0, "pose": "shrug", "face": "worry"}],
+     ["orw", {"x": 420, "s": 1.02, "pose": [[0, "stand"], ["rid", "omg"]], "face": [[0, "flat"], ["rid", "shock"]], "flip": 1}],
+     ["bubble", {"s": "THEY DON'T|WANT YOU!", "x": -520, "y": -1030, "px": 125, "pop": 1, "at": "rid"}]]},
+    {"at": "chicago's", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.94], "hit": "three", "snd": [["cc0:cash-register-cha-ching", "three", 0.5]], "items": [
+     ["eag", {"x": -420, "s": 1.08, "pose": [[0, "point"], ["three", "arms"]], "face": "happy"}],
+     ["group", {"x": 480, "y": -60, "s": 1.3, "at": "three", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}], ["bill", {"x": -14, "y": -414, "s": 0.9}]]}],
+     ["text", {"s": "CHICAGO: $3,000,000", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "three"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:stinger-calm-pad", 0.2, 0.5]], "items": [
+     ["orw", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "worry"], ["trusted", "sad"]], "y": 760}],
+     ["text", {"s": "I TRUSTED HIM", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "trusted"}]]}]},
+  {"type": "toon", "narration": "And now comes the craziest part. It isn't even a secret! On June {7th|seventh}, it's in the newspaper. The Toronto Star. And who's telling the reporter about the {18.6%|eighteen point six percent}? The agent himself! One day later, on June {8th|eighth}, Bobby Orr signs with Chicago. And nobody's asked him: Bobby, are you sure?", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "hit": "7th", "snd": [["cc0:page-turn", "7th", 0.5], ["cc0:stinger-serious-low", "secret", 0.4]], "items": [
+     ["paper", {"x": 0, "y": -470, "w": 1100, "h": 820, "top": "TORONTO", "head": "ORR OFFERED|18.6%", "px": 170, "rows": 3, "at": 0}],
+     ["text", {"s": "JUNE 7TH", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "7th"}]]},
+    {"at": "the#2", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.95], "snd": [["cc0:typing-clicks-3s", "reporter", 0.4], ["cc0:pop-2", "18.6%", 0.5]], "items": [
+     ["rep", {"x": -420, "s": 1.06, "pose": "hold", "face": "flat"}],
+     ["eag", {"x": 420, "s": 1.08, "pose": [[0, "stand"], ["himself", "point"]], "face": "smug", "flip": 1}],
+     ["bubble", {"s": "18.6%!", "x": 440, "y": -1070, "px": 170, "pop": 1, "at": "18.6%", "tail": -1}]]},
+    {"at": "one", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "hit": "8th", "snd": [["cc0:page-turn", "8th", 0.5], ["cc0:pencil-write", "signs", 0.6]], "items": [
+     ["orc", {"x": -300, "s": 1.08, "pose": [[0, "stand"], ["signs", "hold"]], "face": "flat"}],
+     ["wir", {"x": 460, "s": 1.06, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["table", {"x": 0, "y": 80, "w": 760, "h": 270, "col": "#8A5A34"}],
+     ["paper", {"x": -20, "y": -330, "w": 380, "h": 230, "head": "CHICAGO", "px": 84, "rows": 0}],
+     ["text", {"s": "JUNE 8TH", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "8th"}]]},
+    {"at": "and#3", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "sure", 0.5]], "items": [
+     ["fan", {"x": -420, "s": 1.04, "pose": [[0, "hold"], ["sure", "shrug"]], "face": "shock"}],
+     ["paper", {"x": -160, "y": -500, "w": 360, "h": 420, "head": "18.6%", "px": 100, "rows": 3}],
+     ["fa2", {"x": 420, "s": 1.02, "pose": "omg", "face": "shock", "flip": 1}],
+     ["bubble", {"s": "BOBBY?!", "x": -420, "y": -1080, "px": 150, "pop": 1, "at": "bobby#2"}]]}]},
+  {"type": "toon", "narration": "That summer, he plays one last great tournament. The first Canada Cup. His teammate Bobby Clarke says: he can't skate like he used to. But he can still go. Canada wins. And the best player of the whole tournament? Bobby Orr. By the way: the man, who organized it, is Alan Eagleson. Keep that in mind.", "chapter": "Twenty-six games", "shots": [
+    {"bg": {"place": "rink", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["skate", 0.3, 0.5], ["cc0:pop-1", "canada", 0.4]], "items": [
+     ["ort", {"x": [[0, -500], ["end", 200]], "s": 1.08, "pose": "skate", "face": "hurt"}],
+     ["trophy", {"x": 700, "y": -120, "s": 1.2}],
+     ["text", {"s": "CANADA CUP, 1976", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "canada"}]]},
+    {"at": "his", "bg": {"place": "room", "wall": "#5A5648", "floor": "#33302A", "lockers": "#8A7A3A"}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-2", "go", 0.5]], "items": [
+     ["cla", {"x": -300, "s": 1.06, "pose": [[0, "shrug"], ["go", "point"]], "face": [[0, "worry"], ["go", "happy"]]}],
+     ["ort", {"x": 460, "s": 1.08, "pose": [[0, "stand"], ["go", "hips"]], "face": [[0, "tired"], ["go", "smug"]], "flip": 1}],
+     ["bubble", {"s": "HE CAN GO!", "x": -360, "y": -1070, "px": 140, "pop": 1, "at": "go"}]]},
+    {"at": "canada#2", "bg": {"place": "rink", "flash": 1}, "cam": [0, -600, 0.94], "hit": "best", "snd": [["crowd", "wins", 0.8]], "items": [
+     ["ort", {"x": 0, "s": 1.12, "pose": "cheer", "face": "happy"}],
+     ["confetti", {}],
+     ["trophy", {"x": -700, "y": -120, "s": 1.3, "at": "best", "pop": 1}],
+     ["text", {"s": "BEST PLAYER!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "best"}]]},
+    {"at": "by", "bg": {"place": "dark", "col": "#C8262E"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:stinger-serious-low", "alan", 0.5]], "items": [
+     ["eag", {"x": 0, "s": 1.12, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "REMEMBER HIM", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "alan"}]]}]},
+  {"type": "toon", "narration": "Then, Chicago. And his knee's finished. In three years, he plays twenty-six games. And he does something, that nobody understands. He doesn't cash his paychecks. Not a single one. He says: I get paid to play hockey. And I'm not playing.", "shots": [
+    {"bg": {"place": "rink"}, "cam": [0, -600, 0.95], "snd": [["skate", 0.2, 0.5], ["cc0:dry-thud", "finished", 0.6]], "items": [
+     ["orx", {"x": 0, "s": 1.08, "pose": [[0, "skate"], ["finished", "grab"]], "face": [[0, "focus"], ["finished", "hurt"]]}],
+     ["text", {"s": "3 YEARS, 26 GAMES", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "twenty-six"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#C8262E"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:question", "something", 0.4]], "items": [
+     ["orx", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "sad"], ["nobody", "focus"]], "y": 760}],
+     ["text", {"s": "BUT THEN...", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "something"}]]},
+    {"at": "he#3", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "paychecks", 0.6], ["cc0:pop-2", "single", 0.4]], "items": [
+     ["orw", {"x": -420, "s": 1.08, "pose": [[0, "hold"], ["single", "cross"]], "face": [[0, "flat"], ["single", "focus"]]}],
+     ["table", {"x": 380, "y": 40, "w": 900, "h": 270, "col": "#8A5A34"}],
+     ["paper", {"x": 100, "y": -350, "w": 330, "h": 170, "head": "$$$", "px": 90, "rows": 0, "r": -8}],
+     ["paper", {"x": 290, "y": -380, "w": 330, "h": 170, "head": "$$$", "px": 90, "rows": 0, "r": -2}],
+     ["paper", {"x": 480, "y": -350, "w": 330, "h": 170, "head": "$$$", "px": 90, "rows": 0, "r": 4}],
+     ["paper", {"x": 670, "y": -380, "w": 330, "h": 170, "head": "$$$", "px": 90, "rows": 0, "r": 10}],
+     ["text", {"s": "NO, THANKS.", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "single"}]]}]},
+  {"type": "toon", "narration": "In November {1978|nineteen seventy-eight}, he quits. In tears. He's thirty. Normally, you have to wait three years for the Hall of Fame. For him, they throw out the rule. He's thirty-one, when he gets in. Nobody that young had ever done that.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.95], "snd": [["cc0:switch-1", 0.4, 0.4], ["cc0:stinger-calm-pad", "quits", 0.5]], "items": [
+     ["orw", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["tears", "cover"]], "face": "sad"}],
+     ["table", {"x": 0, "y": 90, "w": 860, "h": 270, "col": "#8A5A34"}],
+     ["camera", {"x": -900, "y": -300, "s": 0.9}],
+     ["camera", {"x": 900, "y": -300, "s": 0.9}],
+     ["text", {"s": "AGE: 30", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "thirty"}]]},
+    {"at": "normally", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#8A6A44", "panels": 1}, "cam": [0, -600, 0.93], "hit": "rule", "snd": [["cc0:clock-tick", "wait", 0.5], ["cc0:paper-rip", "rule", 0.6]], "items": [
+     ["text", {"s": "HALL OF FAME", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "hall"}],
+     ["paper", {"x": 0, "y": -460, "w": 760, "h": 780, "top": "THE RULES", "head": "WAIT|3 YEARS", "px": 150, "rows": 2}],
+     ["cross", {"x": 0, "y": -430, "size": 330, "at": "rule", "pop": 1}]]},
+    {"at": "he's#2", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#8A6A44", "panels": 1}, "cam": [0, -600, 0.94], "hit": "thirty-one", "snd": [["cc0:success-1", "thirty-one", 0.5]], "items": [
+     ["group", {"x": 360, "y": -40, "s": 1.25, "at": 0, "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 520, "h": 680, "col": "#6B4326"}], ["stage", {"x": 0, "y": -160, "w": 430, "h": 470, "col": "#D8E4F0"}], ["orr", {"x": 0, "s": 0.62, "pose": "stand", "face": "smug", "y": -160}], ["stage", {"x": 0, "y": -20, "w": 430, "h": 150, "col": "#C9A24A"}], ["text", {"s": "ORR", "x": 0, "y": -66, "px": 68, "col": "#2B2530", "sw": 0, "pop": 0}]]}],
+     ["orc", {"x": -460, "s": 1.08, "pose": "hips", "face": "happy"}],
+     ["text", {"s": "AGE: 31", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "thirty-one"}]]}]},
+  {"type": "toon", "narration": "He thinks, he's a millionaire. Until an accountant looks through all his papers. Everything he owns: {$456,604|four hundred and fifty-six thousand dollars}. All of his bills: {$469,546|four hundred and sixty-nine thousand}. The greatest defenseman of all time has less than nothing.", "chapter": "Less than nothing", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "papers", 0.5]], "items": [
+     ["orw", {"x": -420, "s": 1.08, "pose": [[0, "hips"], ["until", "shrug"]], "face": [[0, "smug"], ["until", "worry"]]}],
+     ["group", {"x": 420, "y": -40, "s": 1.3, "to": "accountant", "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}], ["bill", {"x": -14, "y": -414, "s": 0.9}]]}],
+     ["acc", {"x": 480, "s": 1.04, "pose": "read", "face": "worry", "at": "accountant", "pop": 1, "flip": 1}],
+     ["paper", {"x": 160, "y": -900, "w": 260, "h": 300, "rows": 4, "at": "papers", "pop": 1}],
+     ["paper", {"x": 860, "y": -880, "w": 260, "h": 300, "rows": 4, "at": "papers+.2", "pop": 1}]]},
+    {"at": "everything", "bg": {"place": "plain", "cols": ["#8E8AA0", "#3E3A50"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "456,604", 0.4], ["cc0:error-buzz-soft", "469,546", 0.5]], "items": [
+     ["stage", {"x": 0, "y": -60, "w": 1900, "h": 900, "col": "#F4F6FB"}],
+     ["text", {"s": "HAS", "x": -480, "y": -760, "px": 150, "col": "#2F9A6A", "sw": 0, "pop": 0}],
+     ["text", {"s": "$456,604", "x": -480, "y": -520, "px": 185, "col": "#2F9A6A", "sw": 0, "pop": 0, "at": "456,604"}],
+     ["text", {"s": "OWES", "x": 480, "y": -760, "px": 150, "col": "#C2322B", "sw": 0, "pop": 0}],
+     ["text", {"s": "$469,546", "x": 480, "y": -520, "px": 185, "col": "#C2322B", "sw": 0, "pop": 0, "at": "469,546"}],
+     ["stage", {"x": 0, "y": -180, "w": 12, "h": 640, "col": "#8E8AA0"}]]},
+    {"at": "the", "bg": {"place": "dark", "col": "#C8262E"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "hit": "less", "snd": [["cc0:downlifter-2s", "less", 0.5]], "items": [
+     ["orw", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["less", "shrug"]], "face": [[0, "sad"], ["less", "shock"]]}],
+     ["text", {"s": "-$12,942", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "less"}]]}]},
+  {"type": "toon", "narration": "On April 1st, {1980|nineteen eighty}, he leaves his agent. And it's no joke. He even has to fight for his money from Chicago. In the end, he gets about a third of it. He does commercials. He gives advice to other teams. He starts all over again.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "leaves", 0.6]], "items": [
+     ["door", {"x": 640, "y": 0, "s": 1.15, "open": "leaves", "in": "#FFE7A8"}],
+     ["orw", {"x": [[0, -100], ["end", 560]], "s": 1.08, "pose": "walk", "face": "angry"}],
+     ["eag", {"x": -640, "s": 1.06, "pose": [[0, "stand"], ["joke", "shrug"]], "face": [[0, "flat"], ["joke", "shock"]]}],
+     ["text", {"s": "APRIL 1, 1980", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "1980"}]]},
+    {"at": "he#2", "bg": {"place": "room", "wall": "#6B4326", "floor": "#432A18", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:impact-wood-light", "fight", 0.6], ["cc0:coin-clink", "third", 0.5]], "items": [
+     ["ors", {"x": -360, "s": 1.08, "pose": "point", "face": "focus"}],
+     ["wir", {"x": 420, "s": 1.06, "pose": "cross", "face": "angry", "flip": 1}],
+     ["text", {"s": "1/3", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "third"}]]},
+    {"at": "he#4", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "commercials", 0.4], ["cc0:pop-2", "starts", 0.4]], "items": [
+     ["ors", {"x": -300, "s": 1.08, "pose": [[0, "hold"], ["starts", "hips"]], "face": "happy"}],
+     ["tv", {"x": 520, "y": -420, "s": 0.85, "w": 640, "h": 460, "view": {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -640, 0.95], "items": [["ors", {"x": 0, "s": 1.3, "pose": "point", "face": "happy", "y": 130}]]}}],
+     ["text", {"s": "FROM ZERO", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "starts"}]]}]},
+  {"type": "toon", "narration": "And one day, he hears about that offer. The piece of the Bruins. That everybody could read about, except him. He says: I never knew. And he never speaks to Eagleson again.", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -600, 0.94], "hit": "bruins", "snd": [["cc0:page-turn", "offer", 0.5], ["cc0:stinger-serious-low", "bruins", 0.5]], "items": [
+     ["orw", {"x": -360, "s": 1.08, "pose": [[0, "read"], ["bruins", "omg"]], "face": [[0, "flat"], ["bruins", "shock"]]}],
+     ["paper", {"x": 420, "y": -560, "w": 640, "h": 680, "top": "TORONTO", "head": "18.6%", "px": 190, "rows": 3, "at": "offer", "pop": 1}]]},
+    {"at": "he#2", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [0, -600, 0.93], "hit": "speaks", "snd": [["cc0:dry-thud", "speaks", 0.6]], "items": [
+     ["orw", {"x": -620, "s": 1.08, "pose": "cross", "face": "sad", "flip": 1}],
+     ["eag", {"x": 620, "s": 1.08, "pose": "stand", "face": "flat"}],
+     ["phone", {"x": 0, "y": -330, "s": 1.2}],
+     ["cross", {"x": 0, "y": -330, "size": 260, "at": "speaks", "pop": 1}]]}]},
+  {"type": "toon", "narration": "June {1990|nineteen ninety}. A party. The Bruins champions of {1970|nineteen seventy} meet again. And a local reporter's there, too. Russ Conway. He hears the old players complain. About their pensions. And he thinks: something's wrong here.", "chapter": "Sixteen hundred phone calls", "shots": [
+    {"bg": {"place": "room", "wall": "#7A2E36", "floor": "#3E161C", "panels": 1}, "cam": [0, -560, 0.93], "snd": [["cc0:success-3", 0.3, 0.3], ["crowd", "meet", 0.3]], "items": [
+     ["ol1", {"x": -760, "s": 1.02, "pose": "cheer", "face": "happy"}],
+     ["ol2", {"x": -300, "s": 1.02, "pose": "arms", "face": "happy"}],
+     ["ol3", {"x": 220, "s": 1.02, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["confetti", {}],
+     ["text", {"s": "20 YEARS LATER", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "1970"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#7A2E36", "floor": "#3E161C", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "russ", 0.4]], "items": [
+     ["con", {"x": -380, "s": 1.08, "pose": [[0, "hold"], ["conway", "hips"]], "face": "happy"}],
+     ["ol1", {"x": 420, "s": 1.04, "pose": "hold", "face": "flat", "flip": 1}],
+     ["text", {"s": "RUSS CONWAY", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "russ"}]]},
+    {"at": "he", "bg": {"place": "room", "wall": "#7A2E36", "floor": "#3E161C", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "pensions", 0.4]], "items": [
+     ["ol1", {"x": -700, "s": 1.02, "pose": "shrug", "face": "worry"}],
+     ["ol3", {"x": -120, "s": 1.02, "pose": "cross", "face": "angry"}],
+     ["con", {"x": 560, "s": 1.06, "pose": "hold", "face": "worry", "flip": 1}],
+     ["bubble", {"s": "MY PENSION?!", "x": -420, "y": -1070, "px": 140, "pop": 1, "at": "pensions"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#7A2E36", "floor": "#3E161C", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:question", "wrong", 0.5]], "items": [
+     ["con", {"x": 0, "s": 1.9, "pose": [[0, "stand"], ["thinks", "think"]], "face": [[0, "flat"], ["wrong", "focus"]], "y": 760}],
+     ["text", {"s": "HMM...", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "wrong"}]]}]},
+  {"type": "toon", "narration": "So he picks up the phone. He makes more than sixteen hundred calls. Two hundred interviews. For fifteen months. And it turns out: Eagleson's the agent of the players. The boss of their union. And the organizer of the Canada Cup. He's sitting on every side of the table, at the same time.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.93], "snd": [["ring", "phone", 0.5], ["ring", "sixteen", 0.4], ["cc0:typing-clicks-3s", "interviews", 0.4]], "items": [
+     ["con", {"x": -20, "s": 1.06, "pose": [[0, "phone"], ["months", "read"]], "face": "focus"}],
+     ["table", {"x": 0, "y": 90, "w": 860, "h": 270, "col": "#8A5A34"}],
+     ["phone", {"x": -1000, "y": -560, "s": 0.62, "ring": 1, "at": "sixteen", "pop": 1}],
+     ["phone", {"x": -600, "y": -330, "s": 0.62, "ring": 1, "at": "sixteen+0.18", "pop": 1}],
+     ["phone", {"x": -200, "y": -560, "s": 0.62, "ring": 1, "at": "sixteen+0.36", "pop": 1}],
+     ["phone", {"x": 200, "y": -330, "s": 0.62, "ring": 1, "at": "sixteen+0.54", "pop": 1}],
+     ["phone", {"x": 600, "y": -560, "s": 0.62, "ring": 1, "at": "sixteen+0.72", "pop": 1}],
+     ["phone", {"x": 1000, "y": -330, "s": 0.62, "ring": 1, "at": "sixteen+0.90", "pop": 1}],
+     ["text", {"s": "1,600 CALLS", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "sixteen"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "agent", 0.4], ["cc0:pop-1", "union", 0.4], ["cc0:pop-2", "organizer", 0.4]], "items": [
+     ["table", {"x": 0, "y": 60, "w": 2100, "h": 300, "col": "#8A5A34"}],
+     ["eag", {"x": -760, "s": 1.0, "pose": "point", "face": "smug"}],
+     ["eag2", {"x": 0, "s": 1.0, "pose": "cross", "face": "smug", "at": "boss", "pop": 1}],
+     ["eag3", {"x": 760, "s": 1.0, "pose": "hold", "face": "smug", "at": "organizer", "pop": 1, "flip": 1}],
+     ["table", {"x": 0, "y": 60, "w": 2100, "h": 300, "col": "#8A5A34"}],
+     ["text", {"s": "AGENT", "x": -760, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "agent"}],
+     ["text", {"s": "UNION", "x": 0, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "union"}],
+     ["text", {"s": "CANADA CUP", "x": 760, "y": -1090, "px": 125, "col": "cap", "pop": 1, "at": "organizer"}]]},
+    {"at": "he's", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "sitting", 0.5], ["cc0:stinger-pizzicato-short", "table", 0.5]], "items": [
+     ["eag", {"x": -620, "s": 1.06, "pose": "hold", "face": "smug"}],
+     ["eag2", {"x": 620, "s": 1.06, "pose": "hold", "face": "smug", "flip": 1}],
+     ["table", {"x": 0, "y": 60, "w": 900, "h": 280, "col": "#8A5A34"}],
+     ["paper", {"x": 0, "y": -340, "w": 420, "h": 230, "head": "DEAL!", "px": 130, "rows": 0}],
+     ["text", {"s": "HIM + HIM + HIM", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "every"}]]}]},
+  {"type": "toon", "narration": "And what about the money? He's lent more than three million dollars of the players' money to friends and partners. Injured players say, they had to fight for their insurance. And from the Canada Cup, he's put money in his own pocket.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.93], "hit": "three", "snd": [["cc0:cash-register-cha-ching", "three", 0.5]], "items": [
+     ["eag", {"x": -560, "s": 1.08, "pose": "toss", "face": "smug"}],
+     ["group", {"x": -100, "y": -60, "s": 1.1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}]]}],
+     ["fr1", {"x": 420, "s": 1.0, "pose": "hold", "face": "happy", "flip": 1}],
+     ["fr2", {"x": 800, "s": 1.0, "pose": "hold", "face": "happy", "flip": 1}],
+     ["text", {"s": "$3,000,000", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "three"}]]},
+    {"at": "injured", "bg": {"place": "room", "wall": "#8FC4C0", "floor": "#4E827E"}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "insurance", 0.5]], "items": [
+     ["inj", {"x": -360, "s": 1.05, "pose": [[0, "grab"], ["fight", "yell"]], "face": "hurt"}],
+     ["eag", {"x": 480, "s": 1.06, "pose": "shrug", "face": "flat", "flip": 1}],
+     ["paper", {"x": 80, "y": -620, "w": 380, "h": 440, "head": "NO", "px": 200, "rows": 1, "at": "insurance", "pop": 1}]]},
+    {"at": "and#3", "bg": {"place": "rink"}, "cam": [0, -600, 0.94], "hit": "pocket", "snd": [["cc0:coin-clink", "pocket", 0.6]], "items": [
+     ["eag", {"x": 0, "s": 1.12, "pose": [[0, "stand"], ["pocket", "hold"]], "face": [[0, "flat"], ["pocket", "smug"]]}],
+     ["trophy", {"x": -660, "y": -100, "s": 1.4}],
+     ["group", {"x": 560, "y": -60, "s": 1.2, "to": "pocket", "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}]]}],
+     ["text", {"s": "CANADA CUP $$$", "x": 0, "y": -1090, "px": 175, "col": "bad", "pop": 1, "at": "pocket"}]]}]},
+  {"type": "toon", "narration": "And then, the FBI comes. {34|Thirty-four} charges. And in January {1998|nineteen ninety-eight}, he's standing in front of a judge in Boston. He says: guilty. One day later, in Toronto: guilty again. Eighteen months in prison. Six of them, he really has to serve. He's not allowed to be a lawyer any more. And Canada takes back his medal.", "chapter": "Guilty", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.95], "hit": "34", "snd": [["cc0:stamp-thud", "34", 0.6]], "items": [
+     ["fbi", {"x": -420, "s": 1.08, "pose": "point", "face": "angry"}],
+     ["eao", {"x": 440, "s": 1.06, "pose": "omg", "face": "shock", "flip": 1}],
+     ["text", {"s": "34 CHARGES", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "34"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#6B4326", "floor": "#432A18", "panels": 1}, "cam": [0, -600, 0.94], "hit": "guilty", "snd": [["cc0:dry-thud", "guilty", 0.7]], "items": [
+     ["jud", {"x": -560, "s": 1.06, "pose": "stand", "face": "angry", "y": -60}],
+     ["stage", {"x": -560, "y": 60, "w": 760, "h": 300, "col": "#5A3418"}],
+     ["eao", {"x": 440, "s": 1.06, "pose": [[0, "stand"], ["guilty", "cover"]], "face": "sad", "flip": 1}],
+     ["text", {"s": "GUILTY.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "guilty"}]]},
+    {"at": "one", "bg": {"place": "dark", "col": "#C8262E"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "hit": "guilty#2", "snd": [["cc0:dry-thud", "guilty#2", 0.7]], "items": [
+     ["eao", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "sad"], ["guilty#2", "worry"]], "y": 760}],
+     ["text", {"s": "GUILTY. AGAIN.", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "guilty#2"}]]},
+    {"at": "eighteen", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.95], "hit": "eighteen", "snd": [["clank", "eighteen", 0.6]], "items": [
+     ["eao", {"x": 0, "s": 1.08, "pose": "stand", "face": "sad"}],
+     ["stage", {"x": -1050, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["stage", {"x": -750, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["stage", {"x": -450, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["stage", {"x": -150, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["stage", {"x": 150, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["stage", {"x": 450, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["stage", {"x": 750, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["stage", {"x": 1050, "y": 0, "w": 44, "h": 1400, "col": "#3A3E4E"}],
+     ["text", {"s": "18 MONTHS", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "eighteen"}]]},
+    {"at": "he's#2", "bg": {"place": "plain", "cols": ["#8E8AA0", "#3E3A50"]}, "cam": [0, -600, 0.93], "snd": [["cc0:paper-rip", "lawyer", 0.6], ["cc0:whoosh-soft", "takes", 0.5]], "items": [
+     ["group", {"x": 0, "y": [[0, -260], ["takes", -260], ["end", -1500]], "items": [["stage", {"x": 0, "y": -260, "w": 120, "h": 260, "col": "#C8262E"}], ["patch", {"x": 0, "y": -190, "w": 150, "h": 150, "col": "#F0C84A"}], ["patch", {"x": 0, "y": -190, "w": 105, "h": 105, "col": "#F4F6FB"}], ["text", {"s": "CANADA", "x": 0, "y": -168, "px": 58, "col": "#C8262E", "sw": 0, "pop": 0}]]}],
+     ["eao", {"x": -720, "s": 1.04, "pose": "shrug", "face": "sad"}],
+     ["paper", {"x": 720, "y": -520, "w": 440, "h": 520, "top": "LAWYER", "head": "NO", "px": 190, "rows": 1}]]}]},
+  {"type": "toon", "narration": "But one thing's still there. His picture, in the Hockey Hall of Fame. So the player Brad Park says: either he goes, or I go. And eighteen others join him. Gordie Howe. Bobby Hull. And Bobby Orr. The best players in history want to walk out of their own Hall of Fame. And six days before the vote, Eagleson gives up.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#8A6A44", "panels": 1}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:stinger-serious-low", "picture", 0.5]], "items": [
+     ["group", {"x": 0, "y": -40, "s": 1.35, "items": [["stage", {"x": 0, "y": 0, "w": 520, "h": 680, "col": "#6B4326"}], ["stage", {"x": 0, "y": -160, "w": 430, "h": 470, "col": "#D8E4F0"}], ["eag", {"x": 0, "s": 0.62, "pose": "stand", "face": "smug", "y": -160}], ["stage", {"x": 0, "y": -20, "w": 430, "h": 150, "col": "#C9A24A"}], ["text", {"s": "EAGLESON", "x": 0, "y": -66, "px": 68, "col": "#2B2530", "sw": 0, "pop": 0}]]}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#8A6A44", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "either", 0.6]], "items": [
+     ["group", {"x": 420, "y": -40, "s": 1.2, "items": [["stage", {"x": 0, "y": 0, "w": 520, "h": 680, "col": "#6B4326"}], ["stage", {"x": 0, "y": -160, "w": 430, "h": 470, "col": "#D8E4F0"}], ["eag", {"x": 0, "s": 0.62, "pose": "stand", "face": "smug", "y": -160}], ["stage", {"x": 0, "y": -20, "w": 430, "h": 150, "col": "#C9A24A"}], ["text", {"s": "EAGLESON", "x": 0, "y": -66, "px": 68, "col": "#2B2530", "sw": 0, "pop": 0}]]}],
+     ["par", {"x": -480, "s": 1.06, "pose": [[0, "cross"], ["either", "point"]], "face": "angry"}],
+     ["bubble", {"s": "HIM OR ME!", "x": -540, "y": -1070, "px": 145, "pop": 1, "at": "either"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#8A6A44", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "gordie", 0.4], ["cc0:pop-1", "bobby", 0.4], ["cc0:pop-2", "bobby#2", 0.5]], "items": [
+     ["text", {"s": "+18", "x": 0, "y": -470, "px": 520, "col": "cap", "pop": 1, "at": "eighteen", "to": "gordie"}],
+     ["how", {"x": -720, "s": 1.04, "pose": "cross", "face": "angry", "at": "gordie", "pop": 1}],
+     ["hul", {"x": -20, "s": 1.04, "pose": "cross", "face": "angry", "at": "bobby", "pop": 1}],
+     ["oro", {"x": 680, "s": 1.06, "pose": "cross", "face": "angry", "at": "bobby#2", "pop": 1}],
+     ["text", {"s": "HOWE", "x": -720, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "gordie"}],
+     ["text", {"s": "HULL", "x": -20, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "bobby"}],
+     ["text", {"s": "ORR", "x": 680, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "bobby#2"}]]},
+    {"at": "the#3", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#8A6A44", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "walk", 0.6]], "items": [
+     ["door", {"x": 820, "y": 0, "s": 1.1, "open": "walk", "in": "#FFE7A8"}],
+     ["how", {"x": [[0, -560], ["end", -260]], "s": 1.02, "pose": "walk", "face": "angry"}],
+     ["hul", {"x": [[0, -120], ["end", 180]], "s": 1.02, "pose": "walk", "face": "angry"}],
+     ["oro", {"x": [[0, 320], ["end", 620]], "s": 1.04, "pose": "walk", "face": "angry"}],
+     ["text", {"s": "BYE, HALL OF FAME!", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "walk"}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#8A6A44", "panels": 1}, "cam": [0, -600, 0.93], "hit": "gives", "snd": [["cc0:clock-tick", "six", 0.5], ["cc0:downlifter-2s", "gives", 0.5], ["crowd", "gives+.6", 0.6]], "items": [
+     ["group", {"x": 0, "y": [[0, -40], ["gives", -40], ["gives+.5", 1200]], "s": 1.3, "items": [["stage", {"x": 0, "y": 0, "w": 520, "h": 680, "col": "#6B4326"}], ["stage", {"x": 0, "y": -160, "w": 430, "h": 470, "col": "#D8E4F0"}], ["eag", {"x": 0, "s": 0.62, "pose": "stand", "face": "smug", "y": -160}], ["stage", {"x": 0, "y": -20, "w": 430, "h": 150, "col": "#C9A24A"}], ["text", {"s": "EAGLESON", "x": 0, "y": -66, "px": 68, "col": "#2B2530", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "6 DAYS LEFT", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "six", "to": "gives"}],
+     ["text", {"s": "GONE!", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "gives"}]]}]},
+  {"type": "toon", "narration": "And Bobby Orr? He gets a new job. He becomes an agent. For young hockey players. And his company has one special rule: it doesn't touch the players' money. He tells the kids: it's your money. Not anybody else's. And my big mistake was, not paying attention.", "chapter": "A lucky guy", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "agent", 0.5]], "items": [
+     ["oro", {"x": -360, "s": 1.08, "pose": [[0, "stand"], ["agent", "hips"]], "face": "happy"}],
+     ["yo1", {"x": 320, "s": 0.98, "pose": "stand", "face": "happy", "flip": 1}],
+     ["yo2", {"x": 760, "s": 0.98, "pose": "stand", "face": "happy", "flip": 1}],
+     ["text", {"s": "AGENT: BOBBY ORR", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "agent"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -600, 0.94], "hit": "doesn't", "snd": [["cc0:stamp-thud", "doesn't", 0.5]], "items": [
+     ["oro", {"x": -520, "s": 1.08, "pose": "cross", "face": "focus"}],
+     ["group", {"x": 420, "y": -40, "s": 1.3, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}], ["bill", {"x": -14, "y": -414, "s": 0.9}]]}],
+     ["cross", {"x": 420, "y": -420, "size": 300, "at": "doesn't", "pop": 1}],
+     ["text", {"s": "HANDS OFF!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "doesn't"}]]},
+    {"at": "he#3", "bg": {"place": "room", "wall": "#5A5648", "floor": "#33302A", "lockers": "#8A7A3A"}, "cam": [0, -600, 0.95], "snd": [["cc0:page-turn", "your", 0.5], ["cc0:pop-2", "attention", 0.4]], "items": [
+     ["oro", {"x": -380, "s": 1.08, "pose": "point", "face": "focus"}],
+     ["yo1", {"x": 300, "s": 0.98, "pose": "read", "face": "focus", "flip": 1}],
+     ["yo2", {"x": 760, "s": 0.98, "pose": "hold", "face": "focus", "flip": 1}],
+     ["bubble", {"s": "READ IT!", "x": -440, "y": -1070, "px": 165, "pop": 1, "at": "attention"}]]}]},
+  {"type": "toon", "narration": "And do you remember the pass, before the flying goal? It came from Derek Sanderson. Eight years after that goal, Sanderson drinks. Way too much. So Bobby brings him to a hospital. And he pays for it. Again and again. In the same year, his own career's ending. Sanderson says: he never left me.", "shots": [
+    {"bg": {"place": "rink"}, "cam": [0, -600, 0.94], "snd": [["puck", 0.2, 0.6], ["crowd", "goal", 0.4]], "items": [
+     ["san", {"x": -420, "s": 1.06, "pose": [[0, "shoot"], ["sanderson", "cheer"]], "face": "happy"}],
+     ["orr", {"x": 420, "s": 1.08, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["ball", {"kind": "puck", "size": 44, "fly": [0.2, 1.0, [-240, -30], [400, -30], 20]}],
+     ["text", {"s": "1970", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "pass"}]]},
+    {"at": "eight", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-calm-pad", 0.1, 0.5]], "items": [
+     ["sas", {"x": 0, "s": 1.06, "pose": [[0, "stand"], ["way", "cover"]], "face": "sad"}],
+     ["text", {"s": "1978", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "eight"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#8FC4C0", "floor": "#4E827E"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "hospital", 0.35]], "items": [
+     ["orw", {"x": -260, "s": 1.08, "pose": "point", "face": "flat"}],
+     ["sas", {"x": 220, "s": 1.04, "pose": "stand", "face": "sad"}],
+     ["door", {"x": 760, "y": 0, "s": 1.1, "open": "hospital", "in": "#F4F6FB"}],
+     ["text", {"s": "HOSPITAL", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "hospital"}]]},
+    {"at": "in", "bg": {"place": "dark", "col": "#F5B921"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:stinger-win-strings", "never", 0.4]], "items": [
+     ["orw", {"x": -240, "s": 1.12, "pose": "stand", "face": "happy"}],
+     ["sas", {"x": 260, "s": 1.08, "pose": "stand", "face": "happy", "flip": 1}],
+     ["text", {"s": "HE NEVER LEFT ME", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "And the eighteen and a half percent? Forbes says, the Bruins are worth {$2.9 billion|two point nine billion dollars} now. So his piece would be worth more than five hundred million. Is he angry about that? No. He says, his life's a lot better than Eagleson's. I'm a lucky guy.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -560, 0.94], "snd": [["cc0:cash-register-cha-ching", "2.9 billion", 0.4]], "items": [
+     ["group", {"x": 0, "y": -20, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 470, "col": "#8A8496"}], ["stage", {"x": 0, "y": -470, "w": 1380, "h": 60, "col": "#26232F"}], ["stage", {"x": 0, "y": -500, "w": 760, "h": 190, "col": "#26232F"}], ["text", {"s": "BRUINS", "x": 0, "y": -545, "px": 150, "col": "#F5B921", "sw": 0, "pop": 0}], ["stage", {"x": -520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": -320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 0, "y": 0, "w": 240, "h": 300, "col": "#5A4030"}]]}],
+     ["text", {"s": "$2,900,000,000", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "2.9 billion"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -560, 0.94], "hit": "five", "snd": [["cc0:cash-register-cha-ching", "five", 0.5]], "items": [
+     ["group", {"x": 0, "y": -330, "items": [["stage", {"x": 0, "y": 0, "w": 1700, "h": 260, "col": "#26232F"}], ["stage", {"x": -692.75, "y": 0, "w": 314.5, "h": 260, "col": "#F5B921"}]]}],
+     ["text", {"s": "$536,000,000", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "five"}]]},
+    {"at": "is", "bg": {"place": "plain", "cols": ["#7FC4EE", "#1D4F8A"]}, "cam": [0, -600, 0.95], "hit": "lucky", "snd": [["cc0:pop-2", "no", 0.4], ["cc0:success-bell", "lucky", 0.4]], "items": [
+     ["oro", {"x": 0, "s": 1.12, "pose": [[0, "shrug"], ["lucky", "hips"]], "face": [[0, "flat"], ["lucky", "happy"]]}],
+     ["text", {"s": "ANGRY? NO.", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "no", "to": "lucky"}],
+     ["text", {"s": "A LUCKY GUY", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "lucky"}]]}]},
+  {"type": "toon", "narration": "He never got a piece of the Bruins. But if you go to their arena in Boston today, there's somebody flying in front of it. With both arms up. In bronze. What would you have done? Write it in the comments. And if somebody ever tells you: just sign here, I'll take care of the rest. Then read the newspaper first.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -560, 0.94], "snd": [["cc0:pop-1", "boston", 0.3]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 470, "col": "#8A8496"}], ["stage", {"x": 0, "y": -470, "w": 1380, "h": 60, "col": "#26232F"}], ["stage", {"x": 0, "y": -500, "w": 760, "h": 190, "col": "#26232F"}], ["text", {"s": "BRUINS", "x": 0, "y": -545, "px": 150, "col": "#F5B921", "sw": 0, "pop": 0}], ["stage", {"x": -520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": -320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 320, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 520, "y": -150, "w": 150, "h": 190, "col": "#FFE7A8"}], ["stage", {"x": 0, "y": 0, "w": 240, "h": 300, "col": "#5A4030"}]]}],
+     ["text", {"s": "BOSTON", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "boston"}]]},
+    {"at": "there's", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [[0, [0, -520, 0.86]], ["end", [0, -520, 1.0], "lin"]], "snd": [["cc0:stinger-win-brass", "flying", 0.5]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 1000, "h": 300, "col": "#6A7080"}],
+     ["stage", {"x": 0, "y": -210, "w": 1080, "h": 50, "col": "#8A90A0"}],
+     ["text", {"s": "NUMBER 4", "x": 0, "y": -40, "px": 130, "col": "#F4F6FB", "sw": 0, "pop": 0}],
+     ["group", {"x": 60, "y": -540, "s": 1.0, "r": -78, "items": [["sta", {"x": 0, "s": 1, "pose": "cheer", "face": "yell", "y": 320}]]}]]},
+    {"at": "what", "bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "done", 0.4], ["cc0:keyboard-typing-1s", "write", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SIGN|OR READ?", "x": 460, "y": -930, "px": 180, "pop": 1, "tail": -1, "at": "done"}]]},
+    {"at": "and", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "hit": "newspaper", "snd": [["cc0:pencil-write", "sign", 0.4], ["cc0:page-turn", "newspaper", 0.6]], "items": [
+     ["eag", {"x": -560, "s": 1.06, "pose": [[0, "hold"], ["newspaper", "omg"]], "face": [[0, "smug"], ["newspaper", "shock"]]}],
+     ["paper", {"x": 420, "y": -560, "w": 900, "h": 860, "top": "NEWS", "head": "READ|ME!", "px": 300, "rows": 3, "at": "newspaper", "pop": 1}],
+     ["text", {"s": "SIGN HERE...", "x": -520, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "sign", "to": "newspaper"}]]}]}
+ ]
+}
