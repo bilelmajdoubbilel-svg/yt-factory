@@ -1,0 +1,84 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-soda-s1",
+ "title": "This NBA Coach Spilled His Drink. It Cost $50,000. #shorts",
+ "summary": "November 2013: Brooklyn Nets coach Jason Kidd had no time-outs left, told his own player 'Hit me' and spilled his drink on the court to stop the game. The NBA fined him $50,000. The last shot missed.",
+ "tags": ["jason kidd", "brooklyn nets", "los angeles lakers", "nba fines", "soda", "funny nba", "nba coach", "basketball stories"],
+ "sources": [
+  "8.3 seconds left, no time-outs, 'Hit me', the $50,000 fine, 'It's about trying to win' (NPR): https://www.npr.org/sections/thetwo-way/2013/11/30/247925614/jason-kidd-says-he-spilled-his-drink-in-an-attempt-to-win",
+  "'Sweaty palms', the play drawn up during the cleaning, two Lakers in the huddle, Paul Pierce's miss, 99-94 (ESPN): https://www.espn.com/nba/story/_/id/10050958/jason-kidd-brooklyn-nets-fined-50000-intentionally-dropping-cup-sidelines"
+ ],
+ "thumbnail": {"words": [["$50,000", "yellow"], ["FOR SODA?!", "white"]], "colors": ["#C2322B", "#26060C"], "items": [["kidd", {"x": 0, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "kidd": {"base": "suit", "c1": "#4A5468", "leg": "#26232F", "skin": 3, "hat": "bald"},
+  "ty": {"base": "bk-white", "num": "10", "numc": "#26232F", "skin": 4, "hairc": 1},
+  "pp": {"base": "bk-white", "num": "34", "numc": "#26232F", "skin": 4, "hat": "bald"},
+  "lal": {"base": "bk-gold", "num": "20", "numc": "#5A2D91", "skin": 0, "hairc": 3},
+  "lal2": {"base": "bk-gold", "num": "7", "numc": "#5A2D91", "skin": 4, "hairc": 1},
+  "wk": {"base": "worker", "skin": 1},
+  "as": {"base": "suit", "c1": "#26232F", "hairc": 4},
+  "rep": {"base": "man", "c1": "#8E6BFF", "skin": 0, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This coach dropped his drink on the court. On purpose. It cost him fifty thousand dollars.", "shots": [
+    {"bg": {"place": "arena"}, "hit": ["court", "fifty"], "snd": [["cc0:impact-soft-3", "court", 0.6], ["cc0:cash-register-cha-ching", "fifty", 0.6]], "items": [
+     ["patch", {"x": 60, "y": -8, "w": 300, "h": 26, "col": "#8A4A22", "at": "court", "pop": 1}],
+     ["kidd", {"x": -160, "s": 1, "pose": [[0, "hold"], ["court", "omg"], ["purpose", "shrug"]], "face": [[0, "flat"], ["court", "shock"], ["purpose", "smug"]]}],
+     ["group", {"x": -10, "y": -430, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 124, "h": 50, "col": "#C2322B"}], ["stage", {"x": 0, "y": -170, "w": 136, "h": 22, "col": "#C9D3E2"}]], "to": "dropped"}],
+     ["group", {"x": 0, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 124, "h": 50, "col": "#C2322B"}], ["stage", {"x": 0, "y": -170, "w": 136, "h": 22, "col": "#C9D3E2"}]], "at": "dropped", "fly": ["dropped", "court", [-10, -430], [90, -60], 60], "spin": 2}],
+     ["text", {"s": "OOPS!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "court", "to": "fifty"}],
+     ["text", {"s": "-$50,000", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "fifty"}]]}]},
+  {"type": "toon", "narration": "November {2013|twenty thirteen}. Brooklyn against the Lakers. Eight seconds left. Brooklyn is behind. Coach Jason Kidd needs a break. But he has no time-outs.", "shots": [
+    {"bg": {"place": "arena"}, "hit": "no", "snd": [["cc0:clock-tick", "eight", 0.6], ["cc0:error-buzz-soft", "no", 0.5]], "items": [
+     ["board", {"x": 0, "y": -900, "w": 900, "h": 400, "label": "8 SECONDS LEFT", "v": "94 : 96", "to": "coach"}],
+     ["ty", {"x": -240, "s": 0.84, "pose": "hips", "face": "tired", "to": "coach"}],
+     ["lal", {"x": 240, "s": 0.84, "flip": 1, "pose": "cross", "face": "smug", "to": "coach"}],
+     ["kidd", {"x": 0, "s": 1.02, "at": "coach", "pose": [["coach", "point"], ["but", "omg"]], "face": [["coach", "yell"], ["but", "shock"]]}],
+     ["text", {"s": "TIME-OUTS: 0", "x": 0, "y": -1110, "px": 140, "col": "bad", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "Then, he has an idea. He's holding a soda. And he tells his own player: hit me.", "shots": [
+    {"bg": {"place": "arena"}, "hit": "hit", "snd": [["cc0:success-3", "idea", 0.5]], "items": [
+     ["kidd", {"x": -190, "s": 1.02, "pose": [[0, "think"], ["holding", "hold"]], "face": [[0, "focus"], ["holding", "smug"]]}],
+     ["group", {"x": -40, "y": -440, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 124, "h": 50, "col": "#C2322B"}], ["stage", {"x": 0, "y": -170, "w": 136, "h": 22, "col": "#C9D3E2"}]], "at": "holding"}],
+     ["ty", {"x": 260, "s": 1, "flip": 1, "pose": [[0, "hips"], ["hit", "eyes"]], "face": [[0, "flat"], ["hit", "shock"]]}],
+     ["bubble", {"s": "HIT ME.", "x": -90, "y": -1110, "px": 150, "pop": 1, "at": "hit"}]]}]},
+  {"type": "toon", "narration": "The player walks into him. Splash! Ice everywhere. The game stops. Somebody has to clean the floor.", "shots": [
+    {"bg": {"place": "arena"}, "hit": ["splash", "stops"], "snd": [["cc0:impact-soft-3", "splash", 0.7], ["whistle", "stops", 0.6]], "items": [
+     ["ty", {"x": [["start", 560], ["him", 20], ["splash", 60]], "s": 0.98, "flip": 1, "pose": [["start", "walk"], ["splash", "omg"]], "face": [[0, "flat"], ["splash", "shock"]], "to": "game"}],
+     ["kidd", {"x": -240, "s": 1, "pose": [["start", "hold"], ["splash", "omg"]], "face": [[0, "focus"], ["splash", "shock"]]}],
+     ["group", {"x": -90, "y": -440, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 124, "h": 50, "col": "#C2322B"}], ["stage", {"x": 0, "y": -170, "w": 136, "h": 22, "col": "#C9D3E2"}]], "to": "splash"}],
+     ["group", {"x": 0, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 124, "h": 50, "col": "#C2322B"}], ["stage", {"x": 0, "y": -170, "w": 136, "h": 22, "col": "#C9D3E2"}]], "at": "splash", "fly": ["splash", "ice", [-90, -440], [-20, -60], 150], "spin": 2}],
+     ["patch", {"x": -10, "y": -8, "w": 360, "h": 28, "col": "#8A4A22", "at": "ice", "pop": 1}],
+     ["patch", {"x": -190, "y": -12, "w": 16, "h": 16, "col": "#DCEBF7", "at": "ice", "pop": 1}],
+     ["patch", {"x": -90, "y": -20, "w": 16, "h": 16, "col": "#DCEBF7", "at": "ice", "pop": 1}],
+     ["patch", {"x": 60, "y": -10, "w": 16, "h": 16, "col": "#DCEBF7", "at": "ice", "pop": 1}],
+     ["patch", {"x": 180, "y": -22, "w": 16, "h": 16, "col": "#DCEBF7", "at": "ice", "pop": 1}],
+     ["patch", {"x": 250, "y": -8, "w": 16, "h": 16, "col": "#DCEBF7", "at": "ice", "pop": 1}],
+     ["wk", {"x": [["game", 760], ["clean", 230]], "s": 0.95, "flip": 1, "at": "game", "pose": [["game", "run"], ["clean", "scrub"]], "face": "worry"}],
+     ["text", {"s": "SPLASH!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "splash", "to": "game"}],
+     ["text", {"s": "STOP!", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "stops"}]]}]},
+  {"type": "toon", "narration": "And while they clean, the coaches draw a new plan. And two Lakers players stand right there. And listen.", "shots": [
+    {"bg": {"place": "arena"}, "snd": [["cc0:pencil-write", "draw", 0.5], ["cc0:question", "two", 0.5]], "items": [
+     ["as", {"x": -300, "y": 0, "s": 0.92, "pose": "point", "face": "yell"}],
+     ["pp", {"x": -40, "y": -30, "s": 0.9, "flip": 1, "pose": [[0, "think"]], "face": "focus"}],
+     ["lal", {"x": 230, "y": 0, "s": 0.9, "flip": 1, "at": "two", "pop": 1, "pose": "hips", "face": "smug"}],
+     ["lal2", {"x": 420, "y": -30, "s": 0.86, "flip": 1, "at": "two+.15", "pop": 1, "pose": "think", "face": "happy"}],
+     ["sign", {"x": -190, "y": -1000, "s": "SECRET PLAN", "px": 80, "post": 0}],
+     ["text", {"s": "HELLO?", "x": 240, "y": -1130, "px": 130, "col": "cap", "pop": 1, "at": "listen"}]]}]},
+  {"type": "toon", "narration": "After the game, he explains the drink: sweaty hands. But there's a video. Fifty thousand dollars!", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "hit": ["video", "fifty"], "snd": [["cc0:switch-1", "video", 0.6], ["cc0:cash-register-cha-ching", "fifty", 0.6]], "items": [
+     ["rep", {"x": 300, "y": 20, "s": 0.88, "flip": 1, "pose": "hold", "face": "focus"}],
+     ["kidd", {"x": -170, "s": 1.02, "pose": [[0, "stand"], ["sweaty", "shrug"], ["fifty", "cover"]], "face": [[0, "flat"], ["sweaty", "shy"], ["fifty", "sad"]]}],
+     ["bubble", {"s": "SWEATY HANDS", "x": -60, "y": -1110, "px": 104, "pop": 1, "at": "sweaty", "to": "but"}],
+     ["text", {"s": "VIDEO: HIT ME", "x": 0, "y": -1110, "px": 130, "col": "cap", "pop": 1, "at": "video", "to": "fifty"}],
+     ["text", {"s": "-$50,000", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "fifty"}]]}]},
+  {"type": "toon", "narration": "And the new plan? They missed. The most expensive soda in basketball. Because...", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "missed", "snd": [["cc0:dry-thud", "missed", 0.6]], "items": [
+     ["hoop", {"hit": "missed"}],
+     ["pp", {"x": -150, "s": 0.96, "pose": [["start", "shoot"], ["missed", "cover"]], "face": [[0, "focus"], ["missed", "sad"]]}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "fly": [["start", "missed", [-70, -900], [560, -1110], 160], ["missed", "missed+.6", [560, -1110], [250, -100], 150]]}],
+     ["group", {"x": 190, "y": 0, "s": 1.2, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 124, "h": 50, "col": "#C2322B"}], ["stage", {"x": 0, "y": -170, "w": 136, "h": 22, "col": "#C9D3E2"}]], "at": "soda", "pop": 1}],
+     ["text", {"s": "MISSED!", "x": 0, "y": -1290, "px": 180, "col": "bad", "pop": 1, "at": "missed"}]]}]}
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-lin-s1",
+ "title": "He Slept on a Couch. Then He Outscored KOBE. #shorts",
+ "summary": "February 2012: Jeremy Lin had been waived by two NBA teams and slept on his brother's couch, and one night on teammate Landry Fields's couch. The next evening he scored 25 points. Six days later he scored 38 against Kobe Bryant's Lakers.",
+ "tags": ["jeremy lin", "linsanity", "kobe bryant", "new york knicks", "lakers", "harvard", "nba history", "basketball stories"],
+ "sources": [
+  "Waived by Golden State on 9 December and by Houston on Christmas Eve, his brother's couch, Landry Fields's couch on 3 February, 25, 28, 23 and 38 points, Kobe's 34, back to his brother's couch (Sports Illustrated Vault): https://vault.si.com/vault/2012/02/20/from-couch-to-clutch",
+  "From Harvard to undrafted (Fadeaway World): https://fadeawayworld.net/jeremy-lin-story-from-harvard-to-undrafted-rookie-to-the-linsanity"
+ ],
+ "thumbnail": {"words": [["ON A COUCH", "white"], ["38 POINTS?!", "yellow"]], "colors": ["#F08A24", "#1D2F7A"], "items": [["lin", {"x": -130, "pose": "omg", "face": "scream"}], ["kobe", {"x": 200, "y": 20, "flip": true, "pose": "stand", "face": "shock"}]]},
+ "cast": {
+  "lin": {"base": "bk-blue", "num": "17", "skin": 1, "hairc": 1},
+  "lp": {"base": "man", "c1": "#2F6FD0", "leg": "#5A6B8A", "skin": 1, "hairc": 1},
+  "kobe": {"base": "bk-gold", "num": "24", "numc": "#5A2D91", "skin": 4, "hairc": 1},
+  "bro": {"base": "man2", "c1": "#3E8E5E", "skin": 1, "hairc": 1},
+  "mate": {"base": "man", "c1": "#F08A24", "leg": "#26232F", "skin": 4, "hairc": 1},
+  "boss": {"base": "suit", "c1": "#26232F", "hairc": 2},
+  "fan": {"base": "man", "c1": "#2F6FD0", "skin": 0},
+  "fan2": {"base": "woman", "c1": "#F08A24", "skin": 3}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "One night, he sleeps on a friend's couch. One week later, he outscores Kobe Bryant.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A6B8A", "floor": "#3A2E26", "window": -300}, "snd": [["cc0:stinger-pizzicato-short", 0.1, 0.5]], "items": [
+     ["sofa", {"x": 0, "y": -20, "s": 1.15, "col": "#8A5A34"}],
+     ["lp", {"x": -40, "y": -190, "s": 0.86, "pose": "lie", "face": "sleep"}],
+     ["text", {"s": "Z Z Z", "x": 170, "y": -1110, "px": 200, "col": "cream", "pop": 1}]]},
+    {"at": "one#2", "bg": {"place": "arena", "flash": 1}, "hit": "kobe", "snd": [["crowd", "outscores", 0.6]], "items": [
+     ["lin", {"x": -190, "s": 1, "pose": [[0, "lift"], ["kobe", "cheer"]], "face": "yell"}],
+     ["kobe", {"x": 230, "s": 0.98, "flip": 1, "pose": [[0, "hips"], ["kobe", "shrug"]], "face": [[0, "focus"], ["kobe", "shock"]]}],
+     ["text", {"s": "38", "x": -200, "y": -1130, "px": 260, "col": "good", "pop": 1, "at": "outscores"}],
+     ["text", {"s": "34", "x": 230, "y": -1130, "px": 260, "col": "bad", "pop": 1, "at": "kobe"}]]}]},
+  {"type": "toon", "narration": "{2012|Twenty twelve}. Jeremy Lin comes from Harvard. Nobody drafts him. In December, one team lets him go. Then another one. On Christmas Eve.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "hit": ["go", "another"], "snd": [["cc0:dry-thud", "go", 0.6], ["cc0:dry-thud", "another", 0.6]], "items": [
+     ["lp", {"x": -170, "s": 1, "pose": [[0, "hips"], ["nobody", "shrug"], ["go", "sad"], ["christmas", "cover"]], "face": [[0, "happy"], ["nobody", "worry"], ["go", "sad"]]}],
+     ["boss", {"x": 240, "s": 0.95, "flip": 1, "at": "december", "pop": 1, "pose": "point", "face": "flat"}],
+     ["text", {"s": "HARVARD", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "harvard", "to": "december"}],
+     ["sign", {"x": 0, "y": -1080, "s": "BYE #1", "px": 100, "post": 0, "at": "go", "to": "another"}],
+     ["sign", {"x": 0, "y": -1080, "s": "BYE #2", "px": 100, "post": 0, "at": "another"}],
+     ["snow", {}]]}]},
+  {"type": "toon", "narration": "New York takes him. But he almost never plays. And he has no apartment. He sleeps on his brother's couch.", "shots": [
+    {"bg": {"place": "arena"}, "snd": [["cc0:clock-tick", "never", 0.5]], "items": [
+     ["lin", {"x": 0, "y": -10, "s": 1, "pose": "sit", "face": [[0, "happy"], ["never", "tired"]]}],
+     ["stage", {"x": 0, "y": 0, "w": 900, "h": 150, "col": "#5A3A22"}],
+     ["text", {"s": "BENCH", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "never"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#5A6B8A", "floor": "#3A2E26", "window": -300}, "cam": [30, -640, 0.9], "items": [
+     ["sofa", {"x": -60, "y": -20, "s": 1.1, "col": "#8A5A34"}],
+     ["lp", {"x": -80, "y": -180, "s": 0.84, "pose": "lie", "face": "sleep"}],
+     ["bro", {"x": 360, "y": 30, "s": 0.9, "flip": 1, "pose": "shrug", "face": "smug"}]]}]},
+  {"type": "toon", "narration": "Then, on Friday, his brother says: sorry. Friends are coming. So a teammate gives him his couch.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A6B8A", "floor": "#3A2E26", "window": -300}, "items": [
+     ["bro", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "hips"], ["sorry", "shrug"]], "face": "shy"}],
+     ["lp", {"x": -220, "s": 1, "pose": [[0, "stand"], ["sorry", "omg"]], "face": [[0, "flat"], ["sorry", "shock"]]}],
+     ["text", {"s": "FRIDAY", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "to": "sorry"}],
+     ["bubble", {"s": "SORRY!", "x": 100, "y": -1110, "px": 130, "pop": 1, "at": "sorry", "tail": 1}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#8E5A2A"}, "items": [
+     ["sofa", {"x": -60, "y": -20, "s": 1.1, "col": "#2F6FD0"}],
+     ["lp", {"x": -80, "y": -180, "s": 0.84, "pose": "lie", "face": "happy"}],
+     ["mate", {"x": 370, "y": 30, "s": 0.95, "flip": 1, "pose": "up", "face": "happy"}]]}]},
+  {"type": "toon", "narration": "Saturday. The Knicks need somebody. Lin goes in. Twenty-five points. Monday: twenty-eight. Wednesday: twenty-three.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [180, -700, 0.84], "hit": ["twenty-five", "twenty-eight", "twenty-three"], "snd": [["crowd", "twenty-five", 0.4], ["crowd", "twenty-eight", 0.5], ["crowd", "twenty-three", 0.6]], "items": [
+     ["hoop", {"swish": "monday"}],
+     ["lin", {"x": -170, "s": 0.98, "pose": [["start", "stand"], ["goes", "shoot"], ["monday", "up"], ["wednesday", "cheer"]], "face": [[0, "worry"], ["goes", "focus"], ["monday", "yell"]]}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "goes", "fly": ["goes", "monday", [-90, -900], [620, -1085], 160]}],
+     ["num", {"v": [["twenty-five", 25], ["twenty-eight", 28], ["twenty-three", 23]], "fmt": "#", "x": -150, "y": -1230, "px": 260, "hold": 1, "col": "good", "at": "twenty-five"}]]}]},
+  {"type": "toon", "narration": "Friday. Kobe comes to New York. Kobe scores thirty-four. The guy from the couch? Thirty-eight. The city goes crazy.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "hit": ["thirty-four", "thirty-eight"], "snd": [["crowd", "thirty-eight", 0.8]], "items": [
+     ["kobe", {"x": 220, "s": 1, "flip": 1, "pose": [[0, "cross"], ["scores", "shoot"], ["thirty-eight", "omg"]], "face": [[0, "smug"], ["scores", "focus"], ["thirty-eight", "shock"]]}],
+     ["lin", {"x": -200, "s": 1, "at": "guy", "pop": 1, "pose": [["guy", "shrug"], ["thirty-eight", "arms"]], "face": [["guy", "smug"], ["thirty-eight", "yell"]]}],
+     ["text", {"s": "34", "x": 230, "y": -1130, "px": 270, "col": "cap", "pop": 1, "at": "thirty-four"}],
+     ["text", {"s": "38", "x": -200, "y": -1130, "px": 270, "col": "good", "pop": 1, "at": "thirty-eight"}],
+     ["confetti", {"at": "city"}]]}]},
+  {"type": "toon", "narration": "And where did he sleep, after his first big game? Back on his brother's couch. Because...", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "items": [
+     ["lin", {"x": 0, "s": 1.03, "pose": [[0, "think"], ["back", "shrug"]], "face": "smug"}],
+     ["fan", {"x": -340, "y": 40, "s": 0.8, "pose": "cheer", "face": "yell"}],
+     ["fan2", {"x": 340, "y": 40, "s": 0.8, "flip": 1, "pose": "cheer", "face": "yell"}],
+     ["text", {"s": "HOTEL?", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "to": "back"}]]},
+    {"at": "back", "bg": {"place": "room", "wall": "#5A6B8A", "floor": "#3A2E26", "window": -300}, "items": [
+     ["sofa", {"x": 0, "y": -20, "s": 1.15, "col": "#8A5A34"}],
+     ["lp", {"x": -40, "y": -190, "s": 0.86, "pose": "lie", "face": "happy"}],
+     ["text", {"s": "Z Z Z", "x": 170, "y": -1110, "px": 200, "col": "cream", "pop": 1}]]}]}
+ ]
+}

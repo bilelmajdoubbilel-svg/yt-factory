@@ -1,0 +1,77 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-fifty-s1",
+ "title": "50 Points. Then He Ordered EXACTLY 50 Pieces of Chicken. #shorts",
+ "summary": "20 July 2021: Giannis Antetokounmpo scored 50 points and the Milwaukee Bucks won their first title in 50 years. The next morning he took both trophies to a drive-thru and ordered exactly 50 pieces of chicken.",
+ "tags": ["giannis antetokounmpo", "milwaukee bucks", "nba finals 2021", "50 points", "chicken nuggets", "funny nba", "nba history", "basketball stories"],
+ "sources": [
+  "50 points in Game 6, 105-98, one of two free throws at the end, the first title since 1971, both trophies at the drive-thru (NBA.com): https://www.nba.com/news/giannis-antetokounmpo-orders-50-piece-nuggets-at-chick-fil-a-to-celebrate-performance",
+  "'Not 51, not 49', 'These trophies are not leaving my sight' (CBS Sports): https://www.cbssports.com/nba/news/look-giannis-antetokounmpo-orders-exactly-50-chicken-minis-at-chick-fil-a-after-nba-championship-win"
+ ],
+ "thumbnail": {"words": [["50 POINTS", "white"], ["50 PIECES", "yellow"]], "colors": ["#2F9A6A", "#0A2A1E"], "items": [["gia", {"x": 0, "y": 40, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "gia": {"base": "bk-white", "num": "34", "numc": "#2E7A4A", "skin": 4, "hairc": 1, "s": 1.12},
+  "gc": {"base": "man", "c1": "#2E7A4A", "leg": "#26232F", "skin": 4, "hairc": 1, "s": 1.08},
+  "sun": {"base": "bk-white", "c1": "#5A2D91", "leg": "#5A2D91", "num": "1", "numc": "#F08A24", "skin": 3, "hairc": 1},
+  "girl": {"base": "woman", "c1": "#C2322B", "skin": 1},
+  "fan": {"base": "man", "c1": "#2E7A4A", "skin": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He scores fifty points. Then he drives to a restaurant, and orders fifty pieces of chicken. Exactly fifty.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "hit": "fifty", "snd": [["crowd", 0.1, 0.6]], "items": [
+     ["gia", {"x": 0, "s": 1, "pose": [[0, "cheer"]], "face": "yell"}],
+     ["text", {"s": "50 POINTS", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "fifty"}],
+     ["confetti", {}]]},
+    {"at": "then", "bg": {"place": "street", "time": "day"}, "hit": "exactly", "snd": [["cc0:whoosh-medium-1s", "then", 0.5], ["cc0:success-bell", "fifty#2", 0.5]], "items": [
+     ["car", {"x": [["then", -900], ["restaurant", -80]], "y": 0, "s": 1.15, "col": "#2E7A4A"}],
+     ["stage", {"x": 420, "y": 0, "w": 330, "h": 900, "col": "#C2322B"}],
+     ["stage", {"x": 420, "y": -300, "w": 220, "h": 300, "col": "#FFE9A0"}],
+     ["text", {"s": "50 PIECES", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "fifty#2"}]]}]},
+  {"type": "toon", "narration": "July {2021|twenty twenty-one}. Game six of the Finals. Milwaukee hasn't won a title for... fifty years.", "shots": [
+    {"bg": {"place": "arena"}, "hit": "fifty", "snd": [["cc0:clock-tick", "hasn't", 0.5]], "items": [
+     ["fan", {"x": -230, "s": 0.95, "pose": [[0, "stand"], ["fifty", "cover"]], "face": [[0, "worry"], ["fifty", "sad"]]}],
+     ["trophy", {"x": 230, "y": -20, "s": 1.2, "sil": 1}],
+     ["text", {"s": "?", "x": 230, "y": -560, "px": 260, "col": "bad", "pop": 1}],
+     ["num", {"v": [["hasn't", 0], ["fifty", 50]], "fmt": "# YEARS", "x": 0, "y": -1110, "px": 170, "at": "hasn't"}]]}]},
+  {"type": "toon", "narration": "But they have Giannis. He scores, and scores, and scores. Ten seconds left. He has forty-nine points. Two free throws.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "snd": [["crowd", "scores#2", 0.4], ["cc0:clock-tick", "ten", 0.6]], "items": [
+     ["hoop", {"swish": "scores#2"}],
+     ["gia", {"x": -150, "s": 0.95, "pose": [["start", "hips"], ["scores", "shoot"], ["scores#2", "up"], ["scores#3", "shoot"], ["ten", "hold"]], "face": [[0, "smug"], ["scores", "focus"], ["ten", "worry"]]}],
+     ["sun", {"x": 180, "y": 20, "s": 0.86, "flip": 1, "pose": [[0, "arms"], ["ten", "hips"]], "face": [[0, "shock"], ["ten", "smug"]]}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "scores", "to": "scores#3", "fly": ["scores", "scores#2", [-60, -960], [620, -1085], 130]}],
+     ["num", {"v": [["scores", 20], ["ten", 49]], "fmt": "#", "x": 0, "y": -1290, "px": 230, "at": "scores"}]]}]},
+  {"type": "toon", "narration": "The first one goes in. Fifty! The second one doesn't. And Milwaukee, is champion.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [300, -700, 0.82], "hit": ["fifty", "champion"], "snd": [["crowd", "fifty", 0.6], ["crowd", "champion", 0.9]], "items": [
+     ["hoop", {"swish": "in"}],
+     ["gia", {"x": -150, "s": 0.95, "pose": [["start", "shoot"], ["in", "up"], ["second", "shoot"], ["milwaukee", "cheer"]], "face": [[0, "focus"], ["fifty", "yell"], ["second", "focus"], ["milwaukee", "yell"]]}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "fly": ["start", "in", [-60, -960], [620, -1085], 130], "to": "fifty"}],
+     ["text", {"s": "50!", "x": 0, "y": -1290, "px": 260, "col": "good", "pop": 1, "at": "fifty"}],
+     ["confetti", {"at": "milwaukee"}],
+     ["trophy", {"x": 330, "y": -20, "s": 1, "at": "champion", "pop": 1}]]}]},
+  {"type": "toon", "narration": "The next morning, he puts one trophy in the car. And then the other trophy. And he drives to the window.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "snd": [["cc0:impact-soft-1", "one", 0.6], ["cc0:impact-soft-2", "other", 0.6]], "items": [
+     ["trophy", {"x": -120, "y": -400, "s": 0.62, "at": "one", "drop": 1}],
+     ["trophy", {"x": 60, "y": -400, "s": 0.62, "at": "other", "drop": 1}],
+     ["car", {"x": 0, "y": 0, "s": 1.25, "col": "#2E7A4A"}],
+     ["gc", {"x": -430, "y": 20, "s": 0.9, "pose": [[0, "point"], ["and#2", "arms"]], "face": "happy"}],
+     ["text", {"s": "GOOD MORNING", "x": 0, "y": -1110, "px": 125, "col": "cap", "pop": 1, "to": "and"}]]}]},
+  {"type": "toon", "narration": "He says: I want fifty. Not fifty-one. Not forty-nine. Fifty!", "shots": [
+    {"bg": {"place": "room", "wall": "#C2322B", "floor": "#7A1319", "panels": 1}, "hit": ["fifty-one", "forty-nine", "fifty#2"], "snd": [["cc0:error-buzz-soft", "fifty-one", 0.4], ["cc0:error-buzz-soft", "forty-nine", 0.4], ["cc0:success-bell", "fifty#2", 0.6]], "items": [
+     ["girl", {"x": 240, "y": -40, "s": 0.94, "flip": 1, "pose": [[0, "stand"], ["not", "omg"]], "face": [[0, "happy"], ["not", "shock"]]}],
+     ["table", {"x": 250, "y": 20, "w": 420, "h": 320}],
+     ["gc", {"x": -210, "s": 1, "pose": [[0, "point"], ["not", "up"], ["not#2", "up"], ["fifty#2", "cheer"]], "face": [[0, "happy"], ["not", "focus"], ["fifty#2", "yell"]]}],
+     ["text", {"s": "51", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "not", "to": "not#2"}],
+     ["cross", {"x": 0, "y": -1200, "size": 190, "at": "fifty-one", "to": "not#2"}],
+     ["text", {"s": "49", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "not#2", "to": "fifty#2"}],
+     ["cross", {"x": 0, "y": -1200, "size": 190, "at": "forty-nine", "to": "fifty#2"}],
+     ["text", {"s": "50!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "fifty#2"}]]}]},
+  {"type": "toon", "narration": "Fifty years. Fifty points. Fifty pieces of chicken. And it all happened, because...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "snd": [["cc0:pop-1", "fifty", 0.5], ["cc0:pop-2", "fifty#2", 0.5], ["cc0:pop-1", "fifty#3", 0.5]], "items": [
+     ["text", {"s": "50 YEARS", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "fifty"}],
+     ["text", {"s": "50 POINTS", "x": 0, "y": -950, "px": 150, "col": "cap", "pop": 1, "at": "fifty#2"}],
+     ["text", {"s": "50 PIECES", "x": 0, "y": -790, "px": 150, "col": "good", "pop": 1, "at": "fifty#3"}],
+     ["gc", {"x": 0, "y": 20, "s": 0.64, "pose": [[0, "hips"], ["chicken", "arms"]], "face": "smug"}]]}]}
+ ]
+}

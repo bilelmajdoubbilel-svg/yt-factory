@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-donkey-s1",
+ "title": "He Had to Kiss a DONKEY Because of Yao Ming #shorts",
+ "summary": "November 2002: Charles Barkley said on TV that rookie Yao Ming would not score 19 points in a game, and that he would kiss Kenny Smith's behind if he did. Three days later Yao made all nine of his shots and scored 20. Barkley kissed a donkey instead.",
+ "tags": ["charles barkley", "yao ming", "kenny smith", "inside the nba", "houston rockets", "funny nba", "nba bets", "basketball stories"],
+ "sources": [
+  "The bet, 3.3 points in the first six games, 20 points on 9-for-9 at the Lakers (ESPN): https://www.espn.com/nba/news/2002/1119/1463436.html",
+  "Three nights later, 'I still lose if I win' (ESPN): https://www.espn.com/nba/columns/misc/1463585.html",
+  "The donkey on national TV, 'I'm a man of my word', the Hall of Fame (Yardbarker): https://www.yardbarker.com/nba/articles/when_charles_barkley_kissed_a_donkey_on_tv_after_losing_a_bet_over_yao_ming/s1_17667_42427104"
+ ],
+ "thumbnail": {"words": [["KISS", "white"], ["THE DONKEY?!", "yellow"]], "colors": ["#3FA8FF", "#0E2A5A"], "items": [["chuck", {"x": 0, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "chuck": {"base": "suit", "c1": "#5A4A8A", "leg": "#26232F", "skin": 4, "hat": "bald", "fat": 0.5},
+  "ken": {"base": "suit", "c1": "#3E4A60", "leg": "#26232F", "skin": 4, "hairc": 1},
+  "yao": {"base": "bk-red", "num": "11", "skin": 1, "hairc": 1, "s": 1.22},
+  "lal": {"base": "bk-gold", "num": "8", "numc": "#5A2D91", "skin": 4, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Charles Barkley had to kiss a donkey's butt. On live T.V. Because of this man.", "shots": [
+    {"bg": {"place": "room", "wall": "#24406E", "floor": "#142444"}, "hit": "butt", "snd": [["cc0:stinger-pizzicato-short", 0.1, 0.5]], "items": [
+     ["group", {"x": -130, "y": 0, "s": 1, "items": [["stage", {"x": -150, "y": 0, "w": 46, "h": 210, "col": "#7C7068"}], ["stage", {"x": -80, "y": 0, "w": 46, "h": 210, "col": "#7C7068"}], ["stage", {"x": 110, "y": 0, "w": 46, "h": 210, "col": "#9A8F86"}], ["stage", {"x": 175, "y": 0, "w": 46, "h": 210, "col": "#9A8F86"}], ["patch", {"x": 0, "y": -300, "w": 250, "h": 125, "col": "#9A8F86"}], ["patch", {"x": 165, "y": -300, "w": 120, "h": 118, "col": "#9A8F86"}], ["group", {"x": -250, "y": -430, "s": 1, "items": [["patch", {"x": 0, "y": 40, "w": 75, "h": 130, "col": "#9A8F86", "r": 0.5}], ["patch", {"x": -75, "y": -60, "w": 115, "h": 72, "col": "#9A8F86"}], ["patch", {"x": -160, "y": -30, "w": 58, "h": 52, "col": "#D9CFC4"}], ["patch", {"x": -175, "y": -40, "w": 8, "h": 10, "col": "#26232F"}], ["patch", {"x": -90, "y": -90, "w": 20, "h": 24, "col": "#F4F6FB"}], ["patch", {"x": -95, "y": -88, "w": 9, "h": 11, "col": "#26232F"}], ["patch", {"x": -20, "y": -190, "w": 28, "h": 100, "col": "#9A8F86", "r": 0.15}], ["patch", {"x": 40, "y": -180, "w": 28, "h": 100, "col": "#7C7068", "r": 0.4}], ["patch", {"x": -18, "y": -185, "w": 13, "h": 68, "col": "#D9A7A0", "r": 0.15}]]}], ["stage", {"x": 300, "y": -230, "w": 20, "h": 150, "col": "#7C7068"}], ["patch", {"x": 300, "y": -215, "w": 24, "h": 40, "col": "#26232F"}]]}],
+     ["chuck", {"x": 330, "s": 0.95, "flip": 1, "pose": [[0, "omg"], ["butt", "cover"]], "face": [[0, "shock"], ["butt", "hurt"]]}],
+     ["text", {"s": "LIVE", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "live"}]]},
+    {"at": "because", "bg": {"place": "arena", "flash": 1}, "items": [
+     ["yao", {"x": 0, "s": 0.93, "pose": "hips", "face": "happy"}],
+     ["text", {"s": "THIS MAN", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1}]]}]},
+  {"type": "toon", "narration": "{2002|Two thousand two}. Yao Ming comes from China. He's seven foot six! But in his first games, he only scores about three points.", "shots": [
+    {"bg": {"place": "arena"}, "hit": "seven", "items": [
+     ["yao", {"x": -120, "s": 0.93, "pose": [[0, "wave"], ["but", "sad"]], "face": [[0, "happy"], ["but", "worry"]]}],
+     ["lal", {"x": 260, "s": 0.86, "flip": 1, "pose": [[0, "omg"], ["but", "cross"]], "face": [[0, "shock"], ["but", "smug"]]}],
+     ["arrow", {"a": [-440, -40], "b": [-440, -1000], "bend": 0, "w": 24, "col": "cap", "at": "seven", "to": "but"}],
+     ["text", {"s": "7 FT 6", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "seven", "to": "but"}],
+     ["text", {"s": "3 POINTS", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "Barkley laughs. He tells his colleague, Kenny Smith: if he ever scores nineteen, I'll kiss your butt!", "shots": [
+    {"bg": {"place": "room", "wall": "#24406E", "floor": "#142444"}, "hit": "kiss", "snd": [["cc0:question", "kiss", 0.5]], "items": [
+     ["chuck", {"x": -210, "s": 1, "pose": [[0, "cheer"], ["if", "point"]], "face": [[0, "happy"], ["if", "smug"]]}],
+     ["ken", {"x": 220, "s": 0.98, "flip": 1, "pose": [[0, "stand"], ["kiss", "omg"]], "face": [[0, "happy"], ["kiss", "shock"]]}],
+     ["bubble", {"s": "IF HE SCORES 19...", "x": -60, "y": -1110, "px": 90, "pop": 1, "at": "if"}]]}]},
+  {"type": "toon", "narration": "Three days later. The Lakers. Yao shoots. In. He shoots. In. Nine shots, nine baskets. Twenty points!", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [300, -700, 0.82], "hit": "twenty", "snd": [["cc0:pop-1", "in", 0.5], ["cc0:pop-2", "in#2", 0.5], ["crowd", "twenty", 0.8]], "items": [
+     ["hoop", {"swish": "nine"}],
+     ["yao", {"x": -170, "s": 0.9, "pose": [["start", "hips"], ["shoots", "shoot"], ["he", "dip"], ["shoots#2", "shoot"], ["twenty", "cheer"]], "face": [[0, "focus"], ["twenty", "yell"]]}],
+     ["lal", {"x": 170, "y": 20, "s": 0.86, "flip": 1, "pose": [[0, "arms"], ["nine", "omg"]], "face": "shock"}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "shoots", "to": "he", "fly": ["shoots", "in", [-80, -1000], [620, -1085], 110]}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "shoots#2", "fly": ["shoots#2", "in#2", [-80, -1000], [620, -1085], 110], "to": "nine#2"}],
+     ["num", {"v": [["nine", 9], ["twenty", 20]], "fmt": "#", "x": -20, "y": -1290, "px": 230, "hold": 1, "col": "good", "at": "nine"}]]}]},
+  {"type": "toon", "narration": "Barkley has to pay. But Kenny doesn't want that kiss! So somebody else comes into the studio.", "shots": [
+    {"bg": {"place": "room", "wall": "#24406E", "floor": "#142444"}, "snd": [["cc0:question", "else", 0.5]], "items": [
+     ["ken", {"x": -250, "s": 0.98, "pose": [[0, "point"], ["but", "cross"], ["somebody", "wave"]], "face": [[0, "happy"], ["but", "worry"], ["somebody", "smug"]]}],
+     ["chuck", {"x": 250, "s": 1, "flip": 1, "pose": [[0, "cover"], ["somebody", "omg"]], "face": [[0, "sad"], ["somebody", "shock"]]}],
+     ["bubble", {"s": "NO, THANKS!", "x": -130, "y": -1110, "px": 110, "pop": 1, "at": "but", "to": "somebody"}],
+     ["text", {"s": "WHO?", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "else"}]]}]},
+  {"type": "toon", "narration": "A donkey. And Barkley says: I'm a man of my word. He bends down. And...", "shots": [
+    {"bg": {"place": "room", "wall": "#24406E", "floor": "#142444"}, "snd": [["cc0:whoosh-medium-1s", 0.1, 0.5]], "items": [
+     ["group", {"x": [[0, -900], ["and", -130]], "y": 0, "s": 1, "items": [["stage", {"x": -150, "y": 0, "w": 46, "h": 210, "col": "#7C7068"}], ["stage", {"x": -80, "y": 0, "w": 46, "h": 210, "col": "#7C7068"}], ["stage", {"x": 110, "y": 0, "w": 46, "h": 210, "col": "#9A8F86"}], ["stage", {"x": 175, "y": 0, "w": 46, "h": 210, "col": "#9A8F86"}], ["patch", {"x": 0, "y": -300, "w": 250, "h": 125, "col": "#9A8F86"}], ["patch", {"x": 165, "y": -300, "w": 120, "h": 118, "col": "#9A8F86"}], ["group", {"x": -250, "y": -430, "s": 1, "items": [["patch", {"x": 0, "y": 40, "w": 75, "h": 130, "col": "#9A8F86", "r": 0.5}], ["patch", {"x": -75, "y": -60, "w": 115, "h": 72, "col": "#9A8F86"}], ["patch", {"x": -160, "y": -30, "w": 58, "h": 52, "col": "#D9CFC4"}], ["patch", {"x": -175, "y": -40, "w": 8, "h": 10, "col": "#26232F"}], ["patch", {"x": -90, "y": -90, "w": 20, "h": 24, "col": "#F4F6FB"}], ["patch", {"x": -95, "y": -88, "w": 9, "h": 11, "col": "#26232F"}], ["patch", {"x": -20, "y": -190, "w": 28, "h": 100, "col": "#9A8F86", "r": 0.15}], ["patch", {"x": 40, "y": -180, "w": 28, "h": 100, "col": "#7C7068", "r": 0.4}], ["patch", {"x": -18, "y": -185, "w": 13, "h": 68, "col": "#D9A7A0", "r": 0.15}]]}], ["stage", {"x": 300, "y": -230, "w": 20, "h": 150, "col": "#7C7068"}], ["patch", {"x": 300, "y": -215, "w": 24, "h": 40, "col": "#26232F"}]]}],
+     ["chuck", {"x": 340, "s": 0.95, "flip": 1, "pose": [[0, "omg"], ["man", "up"], ["bends", "crouch"]], "face": [[0, "shock"], ["man", "flat"], ["bends", "hurt"]]}],
+     ["text", {"s": "OH NO...", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "bends"}]]}]},
+  {"type": "toon", "narration": "Yao Ming goes to the Hall of Fame. So never laugh at the new guy. Remember:", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "snd": [["crowd", 0.1, 0.5]], "items": [
+     ["yao", {"x": 0, "s": 0.95, "pose": [[0, "arms"], ["never", "cross"]], "face": [[0, "happy"], ["never", "smug"]]}],
+     ["trophy", {"x": -370, "y": -60, "s": 0.9}],
+     ["text", {"s": "HALL OF FAME", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "hall"}],
+     ["confetti", {}]]}]}
+ ]
+}
