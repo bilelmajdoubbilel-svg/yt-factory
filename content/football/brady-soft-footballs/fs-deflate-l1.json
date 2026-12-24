@@ -1,0 +1,536 @@
+{
+ "format": "long",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-deflate-l1",
+ "title": "Tom Brady Was Banned for Soft Footballs. Was It the Cold?",
+ "summary": "In January 2015, eleven footballs of the New England Patriots had a little less air than allowed. It cost Tom Brady four games and his team a million dollars. The true story of the bathroom, the man who called himself the Deflator, the worst drawing in sports, and the numbers that nobody can find.",
+ "intro_chapter": "A little bit of air",
+ "tags": ["deflategate", "tom brady", "tom brady suspension", "new england patriots", "bill belichick", "roger goodell", "ideal gas law", "super bowl", "wells report", "the deflator", "nfl scandal", "nfl history", "football stories", "sports documentary"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 3, "mood": "vintage"}, {"scene": 8, "mood": "tension"}, {"scene": 11, "mood": "cold"}, {"scene": 18, "mood": "bright"}, {"scene": 20, "mood": "cold"}, {"scene": 24, "mood": "tension"}, {"scene": 26, "mood": "drive"}],
+ "sources": [
+  "The game, the interception, the halftime numbers on both gauges, the punishments, the courts and the dates (Wikipedia, with the documents): https://en.wikipedia.org/wiki/Deflategate",
+  "The report: 243 pages, 11 Patriots balls and 4 Colts balls, one minute and forty seconds (NFL.com, 2015): https://www.nfl.com/news/key-takeaways-from-ted-wells-report-0ap3000000491524",
+  "'More probable than not' (Sports Illustrated, 2015): https://www.si.com/nfl/2015/05/06/deflategate-wells-report-patriots-deflated-footballs-tom-brady",
+  "The text messages: the balloon, the rugby Sunday, the deflator (CBS News, 2015): https://www.cbsnews.com/philadelphia/news/deflate-gate-nfl-report-highlights-revealing-texts-between-patriots-employees/",
+  "The team's answer: losing weight, and 'in fact, it is' (ESPN via ABC7, 2015): https://abc7chicago.com/post/patriots-issue-rebuttal-to-wells-report-say-conclusions-incomplete/722253/",
+  "Tom Brady's press conference: 12.5, nobody touches the balls, 'I don't believe so' (Patriots.com, 2015): https://www.patriots.com/news/patriots-quotes-1-22-bill-belichick-tom-brady-and-more-221721",
+  "Ten years later: scandal or comedy, the first false report, the abandoned experiment (American Football International): https://www.americanfootballinternational.com/?p=185784",
+  "The drawing, Lurch and the apology (NPR, 2015): https://www.npr.org/sections/thetwo-way/2015/08/13/432064785/tom-bradys-courtroom-sketch-spawns-internet-gold",
+  "John Leonard of MIT: 71 degrees, 48 degrees, 11.32 and 11.49 (Sports Illustrated, 2016): https://www.si.com/nfl/2016/10/04/tom-brady-deflategate-ideal-gas-law",
+  "The bucket of cold water (Boston.com, 2015): https://www.boston.com/sports/new-england-patriots/2015/11/06/at-deflategate-class-scientists-let-the-air-out-of-the-nfl",
+  "Other experiments, the two gauges and the 47.7 degrees (Science News, 2015): https://www.sciencenews.org/?p=39206",
+  "The league's experts answer (Exponent): https://exponent.com/article/science-deflategate",
+  "'I don't know what happened to the data' (ProFootballTalk, 2022): https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/roger-goodell-i-dont-know-what-happened-to-the-data-from-2015-air-pressure-spot-checks",
+  "The book Playmakers on the deleted numbers, from an unnamed source (ProFootballTalk, 2022): https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/from-playmakers-nfl-general-counsel-jeff-pash-ordered-expungement-of-2015-air-pressure-measurements",
+  "The boos at the trophy ceremony (FOX Sports, 2017): https://www.foxsports.com/stories/nfl/roger-goodell-aggressively-booed-by-crowd-at-super-bowl-li-trophy-presentation"
+ ],
+ "thumbnail": {"words": [["PSSST...", "white"], ["4 GAMES!", "yellow"]], "colors": ["#C2322B", "#3A0A12"], "items": [["tom", {"x": 82, "s": 1, "pose": "hold", "face": "shy", "flip": 1}]], "back": [["ball", {"kind": "football", "x": -20, "y": -470, "size": 110}]]},
+ "cast": {
+  "tom": {"base": "fb-white", "leg": "#1B2A5E", "sock": "#F4F6FB", "hatc": "#C9D3E2", "hats": "#C2322B", "numc": "#2F62D8", "num": "12", "skin": 0, "hat": "", "hairc": 0},
+  "tomt": {"base": "man", "c1": "#8E95A8", "leg": "#1B2A5E", "skin": 0, "hairc": 0},
+  "toms": {"base": "suit", "c1": "#26305A", "leg": "#1A2140", "tie": "#5A6B9A", "skin": 0, "hairc": 0},
+  "ne1": {"base": "fb-white", "leg": "#1B2A5E", "sock": "#F4F6FB", "hatc": "#C9D3E2", "hats": "#C2322B", "numc": "#2F62D8", "num": "61", "skin": 4},
+  "ne2": {"base": "fb-white", "leg": "#1B2A5E", "sock": "#F4F6FB", "hatc": "#C9D3E2", "hats": "#C2322B", "numc": "#2F62D8", "num": "77", "skin": 1},
+  "blo": {"base": "fb-white", "leg": "#1B2A5E", "sock": "#F4F6FB", "hatc": "#C9D3E2", "hats": "#C2322B", "numc": "#2F62D8", "num": "29", "skin": 4},
+  "co1": {"base": "fb-blue", "c1": "#1D4FC2", "leg": "#F4F6FB", "sock": "#1D4FC2", "hatc": "#F4F6FB", "hats": "#1D4FC2", "numc": "#F4F6FB", "num": "98", "skin": 4},
+  "co2": {"base": "fb-blue", "c1": "#1D4FC2", "leg": "#F4F6FB", "sock": "#1D4FC2", "hatc": "#F4F6FB", "hats": "#1D4FC2", "numc": "#F4F6FB", "num": "90", "skin": 1},
+  "dqw": {"base": "fb-blue", "c1": "#1D4FC2", "leg": "#F4F6FB", "sock": "#1D4FC2", "hatc": "#F4F6FB", "hats": "#1D4FC2", "numc": "#F4F6FB", "num": "52", "skin": 4, "hat": "", "hairc": 1},
+  "eqi": {"base": "man", "c1": "#1D4FC2", "leg": "#26232F", "skin": 1, "hat": "cap", "hatc": "#1D4FC2", "hairc": 0},
+  "lea": {"base": "suit", "c1": "#3A3E4E", "leg": "#26232F", "tie": "#C2322B", "skin": 1, "hairc": 1},
+  "of1": {"base": "bk-ref", "skin": 1, "hat": "cap", "hatc": "#26232F", "hairc": 5},
+  "of2": {"base": "bk-ref", "skin": 4, "hat": "cap", "hatc": "#26232F", "hairc": 1},
+  "jou": {"base": "suit", "c1": "#5A5F70", "leg": "#3A3E4E", "tie": "#2F9A6A", "skin": 0, "hairc": 5},
+  "law": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#C2322B", "skin": 3, "hairc": 5, "glasses": 1},
+  "hel": {"base": "man", "c1": "#3A5AA8", "leg": "#26232F", "skin": 0, "hairc": 5, "hat": "cap", "hatc": "#26305A"},
+  "goo": {"base": "suit", "c1": "#22305E", "leg": "#17203F", "tie": "#C2322B", "skin": 0, "hairc": "#B8875A"},
+  "ju1": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 0, "hairc": 5, "glasses": 1},
+  "ju2": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 2, "hairc": 1},
+  "ju3": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 0, "hairc": 5},
+  "ju4": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 1, "hat": "bald"},
+  "art": {"base": "woman", "c1": "#8A4A9A", "leg": "#3A2A4A", "skin": 0, "hat": "long", "hairc": 2, "glasses": 1},
+  "skb": {"base": "man", "c1": "#8E8A7A", "leg": "#5A5648", "skin": "#EBD2AE", "hairc": "#7A6A52"},
+  "pro": {"base": "man", "c1": "#7A5A3A", "leg": "#3A3E4E", "skin": 0, "hairc": 5, "glasses": 1},
+  "sci": {"base": "man", "c1": "#F4F6FB", "leg": "#4A6A8A", "skin": 1, "hairc": 0, "beard": 1, "glasses": 1},
+  "exp": {"base": "suit", "c1": "#4A5A4E", "leg": "#2E3A32", "tie": "#FFD23A", "skin": 1, "hairc": 1, "glasses": 1},
+  "but": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#26232F", "skin": "#D8CFC0", "hairc": 1},
+  "col": {"base": "suit", "c1": "#1D4FC2", "leg": "#26232F", "tie": "#F4F6FB", "skin": 1, "hairc": 5},
+  "neig2": {"base": "man", "c1": "#C2322B", "leg": "#3A4A66", "skin": 4, "hairc": 1},
+  "neig": {"base": "man", "c1": "#E0803A", "leg": "#3A4A66", "skin": 1, "hat": "toque", "hatc": "#C2322B", "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A football loses a little bit of air. You can't see it. You can hardly feel it. And because of that, Tom Brady isn't allowed to play. His team has to pay a million dollars. And more than a year later, judges in New York are still arguing, about the air in a ball.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [[0, [0, -520, 0.92]], ["end", [0, -520, 1.02], "lin"]], "snd": [["cc0:downlifter-2s", "air", 0.5]], "items": [
+     ["group", {"x": 0, "y": -430, "s": [[0, 1.05], ["end", 0.88]], "items": [["ball", {"kind": "football", "size": 300, "x": 0, "y": 0}]]}],
+     ["text", {"s": "PSSSST...", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "air"}]]},
+    {"at": "and", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.95], "hit": "isn't", "snd": [["cc0:stamp-thud", "isn't", 0.6]], "items": [
+     ["tom", {"x": 0, "s": 1.12, "pose": [[0, "hips"], ["isn't", "shrug"]], "face": [[0, "flat"], ["isn't", "shock"]]}],
+     ["text", {"s": "BANNED", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "isn't"}]]},
+    {"at": "his", "bg": {"place": "plain", "cols": ["#FF9A33", "#C24A08"]}, "cam": [0, -560, 0.94], "hit": "million", "snd": [["cc0:cash-register-cha-ching", "million", 0.6]], "items": [
+     ["group", {"x": -520, "y": -20, "s": 1.35, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}]]}],
+     ["group", {"x": 0, "y": -20, "s": 1.35, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}], ["bill", {"x": -14, "y": -414, "s": 0.9}], ["bill", {"x": 14, "y": -460, "s": 0.9}]]}],
+     ["group", {"x": 520, "y": -20, "s": 1.35, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}]]}],
+     ["text", {"s": "$1,000,000", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "million"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-wood-light", "judges", 0.8]], "items": [
+     ["ju1", {"x": -560, "s": 1.08, "pose": "point", "face": "angry"}],
+     ["ju2", {"x": 560, "s": 1.08, "pose": "point", "face": "yell", "flip": 1}],
+     ["ball", {"kind": "football", "size": 120, "x": [[0, -20], ["end", 20]], "y": -420, "at": 0}],
+     ["stage", {"x": 0, "y": 20, "w": 420, "h": 300, "col": "#5E3A20"}],
+     ["text", {"s": "ABOUT AIR!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "air#2"}]]}]},
+  {"type": "toon", "narration": "So, what happened to that air? Did somebody let it out? In a bathroom? In one minute and forty seconds? Or was the thief somebody else? Somebody, you can't ban. The weather.", "shots": [
+    {"bg": {"place": "room", "wall": "#A8D4DC", "floor": "#5E8E98"}, "cam": [0, -580, 0.93], "hit": "bathroom", "snd": [["cc0:question", "happened", 0.4], ["cc0:clock-tick", "one", 0.6]], "items": [
+     ["group", {"x": -420, "y": 0, "s": 1.1, "items": [["stage", {"x": 0, "y": -260, "w": 240, "h": 250, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -505, "w": 270, "h": 34, "col": "#E0E6F0"}], ["patch", {"x": 0, "y": -250, "w": 170, "h": 56, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -256, "w": 130, "h": 34, "col": "#BFE0F0"}], ["stage", {"x": 0, "y": 0, "w": 170, "h": 220, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": 0, "w": 230, "h": 40, "col": "#E0E6F0"}]]}],
+     ["group", {"x": 300, "y": 0, "s": 1.05, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#26305A"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}],
+     ["group", {"x": 520, "y": -720, "at": "one", "pop": 1, "items": [["stage", {"x": 0, "y": 18, "w": 690, "h": 294, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 250, "col": "#101426"}], ["text", {"s": "1:40", "x": 0, "y": -42, "px": 215, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "IN A BATHROOM?", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "bathroom"}]]},
+    {"at": "or", "bg": {"place": "plain", "cols": ["#8FD0F0", "#2F6A9A"]}, "cam": [0, -560, 0.93], "hit": "weather", "snd": [["cc0:swell-soft-3s", "thief", 0.4], ["cc0:stinger-pizzicato-short", "weather", 0.5]], "items": [
+     ["snow", {}],
+     ["group", {"x": -420, "y": -40, "s": 1, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 260, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#2F6FD0"}], ["text", {"s": "48°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["ball", {"kind": "football", "size": 200, "x": 380, "y": -420}],
+     ["text", {"s": "THE WEATHER?", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "weather"}]]}]},
+  {"type": "toon", "narration": "This is Deflategate. The most expensive air in the history of sports. There's a secret nickname in it. A broken phone. The most embarrassing drawing of Tom Brady, ever. And at the end, there's a list of numbers, that nobody can find anymore.", "shots": [
+    {"bg": {"place": "dark", "col": "#4A6AC8"}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-serious-low", "nickname", 0.45]], "items": [
+     ["hel", {"x": 0, "s": 1.12, "pose": "cross", "face": "flat", "sil": true}],
+     ["text", {"s": "A SECRET NAME", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "nickname"}]]},
+    {"at": "a#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -500, 0.95], "snd": [["clank", "broken", 0.6]], "items": [
+     ["group", {"x": 0, "y": -420, "s": 3.0, "r": -8, "at": 0, "pop": 1, "items": [["stage", {"x": 0, "y": 110, "w": 150, "h": 240, "col": "#26232F"}], ["stage", {"x": 0, "y": 92, "w": 122, "h": 200, "col": "#8FE8FF"}], ["patch", {"x": 10, "y": -20, "w": 3, "h": 44, "col": "#26232F", "r": 38}], ["patch", {"x": -22, "y": -24, "w": 3, "h": 40, "col": "#26232F", "r": -42}], ["patch", {"x": 6, "y": -66, "w": 3, "h": 34, "col": "#26232F", "r": 8}], ["patch", {"x": -30, "y": 10, "w": 3, "h": 30, "col": "#26232F", "r": 70}], ["patch", {"x": 32, "y": 12, "w": 3, "h": 30, "col": "#26232F", "r": -70}], ["patch", {"x": 0, "y": 40, "w": 3, "h": 36, "col": "#26232F", "r": 14}]]}]]},
+    {"at": "the#3", "bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [[0, [0, -560, 0.9]], ["end", [0, -560, 1.05], "lin"]], "snd": [["cc0:pencil-write", "drawing", 0.6]], "items": [
+     ["group", {"x": 0, "y": -60, "s": 1.0, "items": [["stage", {"x": 0, "y": 60, "w": 820, "h": 860, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 20, "w": 750, "h": 790, "col": "#F0E2C0"}], ["skb", {"x": 0, "y": 20, "s": 1.0, "pose": "sad", "face": "hurt"}], ["patch", {"x": 0, "y": -90, "w": 1, "h": 1, "col": "#F0E2C0"}]]}],
+     ["text", {"s": "IS THAT HIM?", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "brady"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -560, 0.93], "snd": [["cc0:question", "nobody", 0.5]], "items": [
+     ["paper", {"x": 0, "y": -540, "w": 1000, "h": 900, "head": "THE NUMBERS", "rows": 0}],
+     ["text", {"s": "?", "x": 0, "y": -280, "px": 460, "col": "bad", "pop": 1, "at": "nobody"}]]}]},
+  {"type": "toon", "narration": "{January 18th|January eighteenth}, {2015|twenty fifteen}. It's cold, and it's raining. New England plays against Indianapolis. Whoever wins, goes to the Super Bowl. In the second quarter, Tom Brady throws the ball. To the wrong man. He's called D'Qwell Jackson. He's just caught a ball from Tom Brady! That one, he wants to keep. As a souvenir.", "chapter": "A souvenir from Tom Brady", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "cam": [0, -560, 0.94], "snd": [["crowd", 0.1, 0.5]], "items": [
+     ["rain", {}],
+     ["ne1", {"x": -620, "s": 1.0, "pose": "crouch", "face": "focus"}],
+     ["ne2", {"x": -300, "s": 1.0, "pose": "crouch", "face": "focus"}],
+     ["co1", {"x": 300, "s": 1.0, "pose": "crouch", "face": "focus", "flip": 1}],
+     ["co2", {"x": 620, "s": 1.0, "pose": "crouch", "face": "focus", "flip": 1}],
+     ["text", {"s": "JANUARY 18, 2015", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "whoever", "bg": {"place": "plain", "cols": ["#FF9A33", "#C24A08"]}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -560, 1.02], "lin"]], "snd": [["cc0:success-1", "super", 0.4]], "items": [
+     ["trophy", {"x": 0, "y": -60, "s": 1.6}],
+     ["text", {"s": "WINNER: SUPER BOWL", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "super"}]]},
+    {"at": "in", "bg": {"place": "gridiron", "time": "night"}, "cam": [0, -600, 0.93], "hit": "wrong", "snd": [["cc0:whoosh-short", "throws", 0.6], ["crowd", "wrong", 0.6]], "items": [
+     ["rain", {}],
+     ["tom", {"x": -620, "s": 1.08, "pose": [[0, "windup"], ["throws", "throw"]], "face": "focus"}],
+     ["dqw", {"x": 560, "s": 1.08, "pose": [[0, "run"], ["wrong", "hold"]], "face": [[0, "focus"], ["wrong", "happy"]], "flip": 1}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "at": "throws", "fly": ["throws", "wrong", [-520, -800], [500, -560], 160]}],
+     ["text", {"s": "WRONG MAN!", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "wrong"}]]},
+    {"at": "he's#2", "bg": {"place": "gridiron", "time": "night"}, "cam": [0, -600, 0.95], "snd": [["cc0:success-1", "caught", 0.4]], "items": [
+     ["dqw", {"x": 0, "s": 1.02, "pose": [[0, "hold"], ["keep", "cheer"]], "face": "happy"}],
+     ["ball", {"kind": "football", "size": 70, "x": 155, "y": -505, "to": "keep"}],
+     ["ball", {"kind": "football", "size": 70, "x": 120, "y": -900, "at": "keep"}],
+     ["text", {"s": "A SOUVENIR", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "souvenir"}]]}]},
+  {"type": "toon", "narration": "He gives it to the man, who looks after the equipment. And that man thinks: this ball's soft. Too soft. The Colts had already had a bad feeling, before the game. So they tell the league. And the league says: at half time, we'll measure.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "cam": [0, -600, 0.95], "hit": "too", "snd": [["cc0:pop-2", "soft", 0.4]], "items": [
+     ["dqw", {"x": -420, "s": 1.06, "pose": "hold", "face": "happy"}],
+     ["eqi", {"x": 420, "s": 1.06, "pose": [[0, "hold"], ["thinks", "think"]], "face": [[0, "flat"], ["thinks", "worry"]], "flip": 1}],
+     ["ball", {"kind": "football", "size": 80, "x": 0, "y": -560, "to": "thinks"}],
+     ["ball", {"kind": "football", "size": 80, "x": 250, "y": -560, "at": "thinks"}],
+     ["text", {"s": "TOO SOFT!", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "too"}]]},
+    {"at": "the#3", "bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "bad", 0.4]], "items": [
+     ["co1", {"x": -460, "s": 1.05, "pose": "cross", "face": "angry"}],
+     ["col", {"x": 420, "s": 1.08, "pose": [[0, "think"], ["tell", "phone"]], "face": [[0, "worry"], ["tell", "focus"]], "flip": 1}],
+     ["text", {"s": "A BAD FEELING", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "bad"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.95], "hit": "measure", "snd": [["ring", 0.1, 0.4]], "items": [
+     ["lea", {"x": 0, "s": 1.12, "pose": [[0, "phone"], ["measure", "point"]], "face": "focus"}],
+     ["table", {"x": 0, "y": 70, "w": 760, "h": 290, "col": "#8A5A34"}],
+     ["text", {"s": "WE'LL MEASURE.", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "measure"}]]}]},
+  {"type": "toon", "narration": "You've got to know, a football needs a certain pressure. Between {12.5|twelve point five}, and {13.5|thirteen point five}. And here's the crazy thing: every team brings its own balls. So every quarterback gets them, the way he likes them. And Brady likes them soft. Exactly {12.5|twelve point five}. For me, he says, that's the perfect grip.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -560, 0.93], "snd": [["cc0:pop-1", "12.5", 0.5], ["cc0:pop-1", "13.5", 0.5]], "items": [
+     ["group", {"x": -420, "y": -60, "s": 1.35, "at": "12.5", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F9A6A"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "12.5", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 420, "y": -60, "s": 1.35, "at": "13.5", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#C2322B"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "13.5", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["ball", {"kind": "football", "size": 230, "x": 0, "y": -430, "to": "12.5"}],
+     ["text", {"s": "THE RULE", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "pressure"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [0, -520, 0.94], "snd": [["cc0:question", "crazy", 0.4]], "items": [
+     ["group", {"x": -480, "y": 0, "s": 1.05, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#26305A"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}],
+     ["group", {"x": 480, "y": 0, "s": 1.05, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#1D4FC2"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}],
+     ["text", {"s": "BRING YOUR OWN!", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "own"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-2", "likes", 0.4]], "items": [
+     ["ne1", {"x": -560, "s": 1.02, "pose": "hold", "face": "happy"}],
+     ["co2", {"x": 560, "s": 1.02, "pose": "hold", "face": "happy", "flip": 1}],
+     ["ball", {"kind": "football", "size": 80, "x": -400, "y": -520}],
+     ["ball", {"kind": "football", "size": 60, "x": 400, "y": -520}],
+     ["text", {"s": "SOFT? HARD?", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "likes"}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [0, -600, 0.94], "hit": "12.5#2", "items": [
+     ["tom", {"x": 0, "s": 1.14, "pose": [[0, "hold"], ["perfect", "hips"]], "face": [[0, "happy"], ["perfect", "smug"]]}],
+     ["ball", {"kind": "football", "size": 76, "x": 180, "y": -560, "to": "perfect"}],
+     ["group", {"x": 700, "y": -20, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F9A6A"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "12.5", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["bubble", {"s": "PERFECT GRIP.", "x": 0, "y": -1110, "px": 160, "pop": 1, "at": "perfect"}]]}]},
+  {"type": "toon", "narration": "So, half time. Two officials are standing in the referees' room, with two pressure gauges. They test eleven balls from New England. And all eleven are too soft. Then they test the balls from Indianapolis. But they only manage four. Because time's running out. And here's the best part. The two gauges don't even show the same number.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A6472", "floor": "#343A44", "lockers": "#7A8494"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "gauges", 0.5]], "items": [
+     ["of1", {"x": -460, "s": 1.08, "pose": "hold", "face": "focus"}],
+     ["of2", {"x": 460, "s": 1.08, "pose": "hold", "face": "focus", "flip": 1}],
+     ["table", {"x": 0, "y": 60, "w": 700, "h": 300, "col": "#8A5A34"}],
+     ["ball", {"kind": "football", "size": 58, "x": -220, "y": -300}],
+     ["ball", {"kind": "football", "size": 58, "x": -70, "y": -300}],
+     ["ball", {"kind": "football", "size": 58, "x": 80, "y": -300}],
+     ["ball", {"kind": "football", "size": 58, "x": 230, "y": -300}],
+     ["text", {"s": "HALF TIME", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "they", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.93], "hit": "all", "snd": [["cc0:error-buzz-soft", "all", 0.5]], "items": [
+     ["group", {"x": 0, "y": -300, "items": [["stage", {"x": 0, "y": 18, "w": 1300, "h": 604, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 1250, "h": 560, "col": "#101426"}], ["text", {"s": "TOO SOFT", "x": 0, "y": -430, "px": 110, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "0/11", "x": 0, "y": -120, "px": 330, "col": "#FFD23A", "sw": 0, "pop": 0, "to": "all"}], ["text", {"s": "11/11", "x": 0, "y": -120, "px": 330, "col": "#FF5A4A", "sw": 0, "pop": 0, "at": "all"}]]}],
+     ["text", {"s": "NEW ENGLAND", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "new"}]]},
+    {"at": "then", "bg": {"place": "room", "wall": "#5A6472", "floor": "#343A44", "lockers": "#7A8494"}, "cam": [0, -600, 0.93], "snd": [["cc0:clock-tick", "time's", 0.7], ["whistle", "running", 0.4]], "items": [
+     ["of1", {"x": -560, "s": 1.08, "pose": [[0, "hold"], ["running", "omg"]], "face": [[0, "focus"], ["running", "yell"]]}],
+     ["board", {"x": 300, "y": -600, "w": 900, "h": 520, "label": "COLTS", "v": "4"}],
+     ["text", {"s": "TIME'S UP!", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "running"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -560, 0.93], "hit": "same", "snd": [["cc0:question", "best", 0.4]], "items": [
+     ["group", {"x": -420, "y": -60, "s": 1.35, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#C2322B"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "11.5", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 420, "y": -60, "s": 1.35, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "11.1", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "NOT THE SAME!", "x": 0, "y": -1090, "px": 190, "col": "bad", "pop": 1, "at": "same"}]]}]},
+  {"type": "toon", "narration": "So they pump up the balls again. The second half begins. With perfect balls. And New England? Just keeps on scoring. Twenty-eight more points. It ends forty-five to seven. So it wasn't because of the soft balls. But nobody cares about that anymore.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A6472", "floor": "#343A44", "lockers": "#7A8494"}, "cam": [0, -580, 0.94], "snd": [["cc0:whoosh-soft", "pump", 0.6]], "items": [
+     ["of1", {"x": -300, "s": 1.1, "pose": "push", "face": "focus"}],
+     ["group", {"x": 260, "y": -330, "s": [[0, 0.8], ["again", 1.05]], "items": [["ball", {"kind": "football", "size": 180, "x": 0, "y": 0}]]}],
+     ["text", {"s": "PUMP!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "pump"}]]},
+    {"at": "the#2", "bg": {"place": "gridiron", "flash": 1}, "cam": [0, -600, 0.93], "snd": [["crowd", "scoring", 0.8]], "items": [
+     ["tom", {"x": -560, "s": 1.06, "pose": "cheer", "face": "yell"}],
+     ["blo", {"x": 560, "s": 1.06, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["group", {"x": 0, "y": -560, "items": [["stage", {"x": 0, "y": 18, "w": 750, "h": 444, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 700, "h": 400, "col": "#101426"}], ["text", {"s": "NEW ENGLAND", "x": 0, "y": -300, "px": 84, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "17-7", "x": 0, "y": -70, "px": 230, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["confetti", {}]]},
+    {"at": "it", "bg": {"place": "gridiron", "flash": 1}, "cam": [0, -600, 0.93], "hit": 0.05, "snd": [["cc0:stinger-win-brass", 0.05, 0.45]], "items": [
+     ["group", {"x": 0, "y": -420, "items": [["stage", {"x": 0, "y": 18, "w": 1150, "h": 564, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 1100, "h": 520, "col": "#101426"}], ["text", {"s": "45-7", "x": 0, "y": -110, "px": 380, "col": "#7CF29A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "EASY WIN", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "but", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "items": [
+     ["neig2", {"x": -420, "s": 1.05, "pose": "phone", "face": "yell"}],
+     ["art", {"x": 420, "s": 1.05, "pose": "think", "face": "shock", "flip": 1}],
+     ["group", {"x": 0, "y": -420, "s": [[0, 1], ["end", 0.9]], "items": [["ball", {"kind": "football", "size": 110, "x": 0, "y": 0}]]}],
+     ["text", {"s": "NOBODY CARES", "x": 0, "y": -1090, "px": 185, "col": "bad", "pop": 1, "at": "cares"}]]}]},
+  {"type": "toon", "narration": "Two days later, the whole country's talking about it. A famous reporter writes, that eleven of the twelve balls were far too soft. By two whole pounds. That's wrong. The real numbers come out, months later. But by then, the story's got a name. Deflategate.", "chapter": "Eleven soft balls", "shots": [
+    {"bg": {"place": "room", "wall": "#24406E", "floor": "#142444"}, "cam": [0, -560, 0.93], "snd": [["cc0:keyboard-typing-1s", "talking", 0.5]], "items": [
+     ["tv", {"x": -820, "y": -420, "s": 0.75, "view": {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "items": [["ball", {"kind": "football", "size": 240, "x": 0, "y": -560}]]}}],
+     ["tv", {"x": 0, "y": -420, "s": 0.75, "view": {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "items": [["ball", {"kind": "football", "size": 240, "x": 0, "y": -560}]]}}],
+     ["tv", {"x": 820, "y": -420, "s": 0.75, "view": {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "items": [["ball", {"kind": "football", "size": 240, "x": 0, "y": -560}]]}}],
+     ["text", {"s": "2 DAYS LATER", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "a", "bg": {"place": "room", "wall": "#2B3A6E", "floor": "#161E40"}, "cam": [0, -600, 0.92], "snd": [["cc0:pop-1", "eleven", 0.4]], "items": [
+     ["jou", {"x": -560, "s": 1.06, "pose": "phone", "face": "yell"}],
+     ["group", {"x": 360, "y": -420, "at": "eleven", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1345.0, "h": 365.0, "col": "#2F6FD0"}], ["text", {"s": "11 OF 12 BALLS", "x": 0, "y": -225.0, "px": 125, "col": "#FFFFFF", "sw": 0, "pop": 0}], ["text", {"s": "2 POUNDS UNDER", "x": 0, "y": -77.5, "px": 125, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "BREAKING!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "writes"}]]},
+    {"at": "that's", "bg": {"place": "room", "wall": "#2B3A6E", "floor": "#161E40"}, "cam": [0, -600, 0.94], "hit": "wrong", "snd": [["cc0:error-buzz-soft", "wrong", 0.6]], "items": [
+     ["group", {"x": 0, "y": -330, "items": [["stage", {"x": 0, "y": 0, "w": 1737.0, "h": 459.4, "col": "#2F6FD0"}], ["text", {"s": "11 OF 12 BALLS", "x": 0, "y": -274.59999999999997, "px": 165, "col": "#FFFFFF", "sw": 0, "pop": 0}], ["text", {"s": "2 POUNDS UNDER", "x": 0, "y": -79.89999999999998, "px": 165, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["cross", {"x": 0, "y": -540, "size": 360, "at": "wrong"}],
+     ["text", {"s": "WRONG!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "wrong"}]]},
+    {"at": "but", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -560, 0.94], "hit": "deflategate", "snd": [["cc0:stinger-hit-short", "deflategate", 0.6]], "items": [
+     ["group", {"x": 0, "y": -420, "s": [[0, 1.05], ["end", 0.88]], "items": [["ball", {"kind": "football", "size": 270, "x": 0, "y": 0}]]}],
+     ["text", {"s": "DEFLATEGATE", "x": 0, "y": -1090, "px": 235, "col": "cap", "pop": 1, "at": "deflategate"}]]}]},
+  {"type": "toon", "narration": "And Tom Brady? He stands in front of the cameras, and explains, how he loves his balls. He picks them himself, before the game. And after that, nobody's allowed to touch them. No rubbing. No air in. No air out. To me, he says, they're perfect. Then a reporter asks: are you a cheater? And Brady says: I don't believe so.", "shots": [
+    {"bg": {"place": "room", "wall": "#2B3A6E", "floor": "#161E40"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "cameras", 0.4]], "items": [
+     ["tomt", {"x": 0, "s": 1.12, "pose": "hold", "face": "happy"}],
+     ["table", {"x": 0, "y": 70, "w": 900, "h": 290, "col": "#8A5A34"}],
+     ["ball", {"kind": "football", "size": 70, "x": -240, "y": -300}],
+     ["ball", {"kind": "football", "size": 70, "x": 240, "y": -300}],
+     ["camera", {"x": -900, "y": -100, "s": 1.0}],
+     ["camera", {"x": 900, "y": -100, "s": 1.0}],
+     ["text", {"s": "TOM BRADY", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "tom", "to": "he"}]]},
+    {"at": "he#3", "bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "picks", 0.4]], "items": [
+     ["tomt", {"x": -420, "s": 1.1, "pose": "point", "face": "focus"}],
+     ["group", {"x": 420, "y": 0, "s": 1.15, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#26305A"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}],
+     ["text", {"s": "THIS ONE!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "picks"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -560, 0.95], "hit": "touch", "snd": [["cc0:error-buzz-soft", "touch", 0.4]], "items": [
+     ["ball", {"kind": "football", "size": 240, "x": 0, "y": -460}],
+     ["text", {"s": "DO NOT TOUCH!", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "touch"}]]},
+    {"at": "to#2", "bg": {"place": "dark", "col": "#FFC24A"}, "cam": [[0, [0, -560, 0.94]], ["end", [0, -560, 1.05], "lin"]], "snd": [["cc0:success-bell", "perfect", 0.4]], "items": [
+     ["ball", {"kind": "football", "size": 230, "x": 0, "y": -420}],
+     ["text", {"s": "PERFECT.", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "perfect"}]]},
+    {"at": "then", "bg": {"place": "room", "wall": "#2B3A6E", "floor": "#161E40"}, "cam": [0, -600, 0.95], "hit": "believe", "snd": [["cc0:question", "cheater", 0.5]], "items": [
+     ["tomt", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["believe", "shrug"]], "face": [[0, "shock"], ["believe", "shy"]]}],
+     ["table", {"x": 0, "y": 70, "w": 900, "h": 290, "col": "#8A5A34"}],
+     ["bubble", {"s": "A CHEATER?", "x": -520, "y": -1100, "px": 135, "pop": 1, "tail": -1, "at": "cheater", "to": "brady"}],
+     ["bubble", {"s": "I DON'T BELIEVE SO.", "x": 80, "y": -1110, "px": 135, "pop": 1, "at": "believe"}]]}]},
+  {"type": "toon", "narration": "Quick stop. If you like stories like this one, subscribe. It's free. And nobody checks the pressure.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.4], ["cc0:pop-2", "pressure", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1010, "px": 190, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["group", {"x": 560, "y": -60, "s": 0.95, "at": "pressure", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F9A6A"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "OK", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "Now the league hires a lawyer. He investigates for months. And he finds a video. It's from before the game. A helper of the team picks up the bags, with the balls. And on the way to the field, he disappears. Into a bathroom. With twenty-four footballs. One minute and forty seconds later, he comes out again.", "chapter": "The man called the Deflator", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:page-turn", "investigates", 0.5]], "items": [
+     ["law", {"x": 0, "s": 1.12, "pose": "read", "face": "focus"}],
+     ["table", {"x": 0, "y": 70, "w": 900, "h": 290, "col": "#8A5A34"}],
+     ["paper", {"x": -330, "y": -420, "w": 230, "h": 300, "rows": 5}],
+     ["paper", {"x": 330, "y": -420, "w": 230, "h": 300, "rows": 5}],
+     ["text", {"s": "THE LAWYER", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "lawyer"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -560, 1.05], "lin"]], "snd": [["cc0:switch-1", "video", 0.5]], "items": [
+     ["tv", {"x": 0, "y": -400, "s": 1.12, "view": {"bg": {"place": "room", "wall": "#8A94A8", "floor": "#4A5468"}, "items": [["hel", {"x": -260, "s": 1.0, "pose": "hold", "face": "flat", "y": -130}], ["group", {"x": 200, "y": -130, "s": 0.85, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#26305A"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}]]}}],
+     ["text", {"s": "ON VIDEO", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "video"}]]},
+    {"at": "a#3", "bg": {"place": "room", "wall": "#8A94A8", "floor": "#4A5468"}, "cam": [0, -580, 0.93], "snd": [["cc0:clock-tick", "helper", 0.4]], "items": [
+     ["door", {"x": 720, "y": 0, "s": 1.15}],
+     ["hel", {"x": [[0, -900], ["end", 480]], "s": 1.06, "pose": "walk", "face": "flat"}],
+     ["group", {"x": [[0, -740], ["end", 640]], "y": -40, "s": 0.6, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#26305A"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}],
+     ["text", {"s": "GONE!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "disappears"}]]},
+    {"at": "into", "bg": {"place": "room", "wall": "#8A94A8", "floor": "#4A5468"}, "cam": [[0, [0, -560, 0.93]], ["end", [0, -560, 1.03], "lin"]], "hit": "one", "snd": [["cc0:clock-tick", "one", 0.7], ["cc0:clock-tick", "forty", 0.7]], "items": [
+     ["door", {"x": 0, "y": 0, "s": 1.3}],
+     ["group", {"x": 640, "y": -640, "at": "one", "pop": 1, "items": [["stage", {"x": 0, "y": 18, "w": 690, "h": 294, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 250, "col": "#101426"}], ["text", {"s": "1:40", "x": 0, "y": -42, "px": 215, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["sign", {"x": -620, "y": -330, "s": "WC", "px": 190, "post": 330}],
+     ["text", {"s": "24 FOOTBALLS", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "twenty-four", "to": "one"}]]}]},
+  {"type": "toon", "narration": "What do you do in a bathroom, for one minute and forty seconds? With twenty-four footballs? The lawyer says: that's enough time, to let out some air. The team says: that's how long it takes, to go to the bathroom.", "shots": [
+    {"bg": {"place": "room", "wall": "#A8D4DC", "floor": "#5E8E98"}, "cam": [0, -580, 0.94], "snd": [["cc0:question", "minute", 0.5]], "items": [
+     ["group", {"x": -460, "y": 0, "s": 1.15, "items": [["stage", {"x": 0, "y": -260, "w": 240, "h": 250, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -505, "w": 270, "h": 34, "col": "#E0E6F0"}], ["patch", {"x": 0, "y": -250, "w": 170, "h": 56, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -256, "w": 130, "h": 34, "col": "#BFE0F0"}], ["stage", {"x": 0, "y": 0, "w": 170, "h": 220, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": 0, "w": 230, "h": 40, "col": "#E0E6F0"}]]}],
+     ["hel", {"x": 60, "s": 1.08, "pose": "shrug", "face": "flat"}],
+     ["group", {"x": 620, "y": 0, "s": 0.95, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#26305A"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}],
+     ["text", {"s": "1:40?", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "minute"}]]},
+    {"at": "the", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "air", 0.4]], "items": [
+     ["law", {"x": -420, "s": 1.08, "pose": "point", "face": "angry"}],
+     ["group", {"x": 420, "y": -430, "s": [[0, 1], ["air", 1], ["end", 0.72]], "items": [["ball", {"kind": "football", "size": 190, "x": 0, "y": 0}]]}],
+     ["text", {"s": "PSSST!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "air"}]]},
+    {"at": "the#2", "bg": {"place": "room", "wall": "#A8D4DC", "floor": "#5E8E98"}, "cam": [[0, [0, -560, 0.93]], ["end", [0, -560, 1.05], "lin"]], "snd": [["cc0:pop-2", "takes", 0.4]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1.3, "items": [["stage", {"x": 0, "y": -260, "w": 240, "h": 250, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -505, "w": 270, "h": 34, "col": "#E0E6F0"}], ["patch", {"x": 0, "y": -250, "w": 170, "h": 56, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -256, "w": 130, "h": 34, "col": "#BFE0F0"}], ["stage", {"x": 0, "y": 0, "w": 170, "h": 220, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": 0, "w": 230, "h": 40, "col": "#E0E6F0"}]]}],
+     ["text", {"s": "OR JUST THIS?", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "takes"}]]}]},
+  {"type": "toon", "narration": "And then, he finds text messages. The helper's angry, because Brady's complained about the balls. I'll make the next one into a balloon, he writes. And another time: new shoes, or it'll be a rugby Sunday. And in one message, eight months before that game, he gives himself a name. The Deflator.", "shots": [
+    {"at": "the", "bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [0, -600, 0.94], "snd": [["cc0:error-buzz-soft", "complained", 0.35]], "items": [
+     ["tom", {"x": -440, "s": 1.1, "pose": "yell", "face": "angry"}],
+     ["hel", {"x": 440, "s": 1.06, "pose": "hold", "face": "angry", "flip": 1}],
+     ["ball", {"kind": "football", "size": 70, "x": 280, "y": -540}],
+     ["text", {"s": "TOO HARD!", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "complained"}]]},
+    {"at": "i'll", "bg": {"place": "plain", "cols": ["#24397E", "#0B1236"]}, "cam": [0, -600, 0.93], "snd": [["cc0:keyboard-typing-1s", 0.1, 0.5], ["cc0:pop-1", "balloon", 0.5]], "items": [
+     ["hel", {"x": -640, "s": 1.06, "pose": "phone", "face": "angry"}],
+     ["group", {"x": 340, "y": -420, "at": "balloon", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1236.5, "h": 412.2, "col": "#2F6FD0"}], ["text", {"s": "NEXT BALL =", "x": 0, "y": -249.79999999999998, "px": 145, "col": "#FFFFFF", "sw": 0, "pop": 0}], ["text", {"s": "A BALLOON!", "x": 0, "y": -78.69999999999999, "px": 145, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#24397E", "#0B1236"]}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-2", "new", 0.5]], "items": [
+     ["hel", {"x": -640, "s": 1.06, "pose": "phone", "face": "happy"}],
+     ["group", {"x": 360, "y": -600, "at": "new", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1212.0, "h": 376.8, "col": "#2F6FD0"}], ["text", {"s": "NEW SHOES OR", "x": 0, "y": -231.2, "px": 130, "col": "#FFFFFF", "sw": 0, "pop": 0}], ["text", {"s": "RUGBY SUNDAY", "x": 0, "y": -77.79999999999998, "px": 130, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["sneaker", {"x": 360, "y": -170, "s": 1.2, "at": "shoes", "pop": 1}]]},
+    {"at": "and#3", "bg": {"place": "dark", "col": "#C24A3A"}, "cam": [[0, [0, -600, 0.92]], ["end", [0, -600, 1.05], "lin"]], "hit": "deflator", "snd": [["cc0:stinger-serious-low", "gives", 0.5], ["cc0:stinger-hit-short", "deflator", 0.5]], "items": [
+     ["hel", {"x": 0, "s": 1.12, "pose": "hips", "face": "flat", "sil": true}],
+     ["text", {"s": "\"THE DEFLATOR\"", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "deflator"}]]}]},
+  {"type": "toon", "narration": "That sounds like a confession. Right? But the team has an explanation. It's about his weight, they say. He was trying to lose a few pounds. Deflate: lose weight. Really. The team put that in writing.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:success-2", "confession", 0.4]], "items": [
+     ["law", {"x": 0, "s": 1.12, "pose": [[0, "read"], ["confession", "point"]], "face": [[0, "focus"], ["confession", "smug"]]}],
+     ["text", {"s": "A CONFESSION?", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "confession"}]]},
+    {"at": "but", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -600, 0.93], "snd": [["cc0:stinger-pizzicato-short", "weight", 0.5]], "items": [
+     ["hel", {"x": 0, "s": 1.12, "pose": [[0, "run"], ["pounds", "hips"]], "face": [[0, "tired"], ["pounds", "happy"]]}],
+     ["text", {"s": "A DIET!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "weight"}]]},
+    {"at": "deflate", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.93], "hit": "lose#2", "snd": [["cc0:page-turn", 0.1, 0.5]], "items": [
+     ["law", {"x": -560, "s": 1.08, "pose": [[0, "read"], ["really", "omg"]], "face": [[0, "focus"], ["really", "shock"]]}],
+     ["paper", {"x": 420, "y": -520, "w": 760, "h": 760, "head": "DEFLATE =", "rows": 0, "pop": 1}],
+     ["text", {"s": "LOSE", "x": 420, "y": -480, "px": 150, "col": "#2F9A6A", "sw": 0, "pop": 0, "at": "lose#2"}],
+     ["text", {"s": "WEIGHT", "x": 420, "y": -290, "px": 150, "col": "#2F9A6A", "sw": 0, "pop": 0, "at": "weight#2"}],
+     ["text", {"s": "REALLY.", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "really"}]]}]},
+  {"type": "toon", "narration": "And then, there's the phone. The lawyer wants to see Brady's messages. And Brady says: that phone doesn't exist anymore. It's been destroyed. With almost ten thousand messages on it. It was broken, says Brady. And he wanted his private things to stay private. The league doesn't buy it.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "messages", 0.4]], "items": [
+     ["law", {"x": -460, "s": 1.08, "pose": "hold", "face": "focus"}],
+     ["tomt", {"x": 460, "s": 1.1, "pose": [[0, "stand"], ["phone#2", "shrug"]], "face": [[0, "flat"], ["phone#2", "shy"]], "flip": 1}],
+     ["text", {"s": "YOUR PHONE?", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "wants", "to": "and#2"}]]},
+    {"at": "it's", "bg": {"place": "dark", "col": "#5A6EA8"}, "cam": [0, -560, 0.95], "hit": "destroyed", "snd": [["clank", "destroyed", 0.7]], "items": [
+     ["group", {"x": 0, "y": -420, "s": 3.1, "r": 10, "items": [["stage", {"x": 0, "y": 110, "w": 150, "h": 240, "col": "#26232F"}], ["stage", {"x": 0, "y": 92, "w": 122, "h": 200, "col": "#8FE8FF"}], ["patch", {"x": 10, "y": -20, "w": 3, "h": 44, "col": "#26232F", "r": 38}], ["patch", {"x": -22, "y": -24, "w": 3, "h": 40, "col": "#26232F", "r": -42}], ["patch", {"x": 6, "y": -66, "w": 3, "h": 34, "col": "#26232F", "r": 8}], ["patch", {"x": -30, "y": 10, "w": 3, "h": 30, "col": "#26232F", "r": 70}], ["patch", {"x": 32, "y": 12, "w": 3, "h": 30, "col": "#26232F", "r": -70}], ["patch", {"x": 0, "y": 40, "w": 3, "h": 36, "col": "#26232F", "r": 14}]]}],
+     ["text", {"s": "10,000 MESSAGES", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "ten"}]]},
+    {"at": "it#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.96], "snd": [["cc0:pop-1", "private", 0.4]], "items": [
+     ["tomt", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["private", "shy"]], "y": 760}],
+     ["text", {"s": "PRIVATE!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "private"}]]},
+    {"at": "the#3", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.95], "items": [
+     ["goo", {"x": 0, "s": 1.12, "pose": [[0, "cross"], ["buy", "think"]], "face": [[0, "focus"], ["buy", "flat"]]}],
+     ["text", {"s": "HMMM...", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "buy"}]]}]},
+  {"type": "toon", "narration": "In May, the report comes out. Two hundred and forty-three pages. And the most important words in it are these. More probable than not. More probable than not, that the helpers did it. And that Brady was at least generally aware of it. So: not proven. Just probable.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -560, 0.94], "hit": "two", "snd": [["cc0:dry-thud", "out", 0.6]], "items": [
+     ["paper", {"x": 0, "y": -490, "w": 980, "h": 840, "head": "THE REPORT", "rows": 7}],
+     ["text", {"s": "243 PAGES", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "two"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#FF9A33", "#C24A08"]}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -560, 1.0], "lin"]], "hit": "more", "snd": [["cc0:stamp-thud", "more", 0.5]], "items": [
+     ["law", {"x": 0, "s": 1.12, "pose": "read", "face": "focus", "to": "more"}],
+     ["text", {"s": "MORE PROBABLE", "x": 0, "y": -700, "px": 230, "col": "#FFFFFF", "sw": 0, "pop": 0, "at": "more"}],
+     ["text", {"s": "THAN NOT", "x": 0, "y": -440, "px": 230, "col": "#FFFFFF", "sw": 0, "pop": 0, "at": "than"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "hit": "probable#3", "snd": [["cc0:question", "probable#3", 0.5]], "items": [
+     ["hel", {"x": -440, "s": 1.06, "pose": "shrug", "face": "shy"}],
+     ["tom", {"x": 440, "s": 1.1, "pose": "shrug", "face": "worry", "flip": 1}],
+     ["text", {"s": "PROBABLY?", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "probable#3"}]]}]},
+  {"type": "toon", "narration": "The punishment? Four games without Brady. A million dollars. And two draft picks, gone. For air.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.93], "hit": "four", "snd": [["cc0:stamp-thud", "four", 0.6]], "items": [
+     ["tom", {"x": -560, "s": 1.08, "pose": [[0, "stand"], ["four", "sad"]], "face": [[0, "flat"], ["four", "sad"]]}],
+     ["calendar", {"x": -40, "y": -470, "s": 0.72, "top": "GAME", "big": "1", "at": "four+0.00", "pop": 1}],
+     ["calendar", {"x": 290, "y": -470, "s": 0.72, "top": "GAME", "big": "2", "at": "four+0.15", "pop": 1}],
+     ["calendar", {"x": 620, "y": -470, "s": 0.72, "top": "GAME", "big": "3", "at": "four+0.30", "pop": 1}],
+     ["calendar", {"x": 950, "y": -470, "s": 0.72, "top": "GAME", "big": "4", "at": "four+0.45", "pop": 1}],
+     ["text", {"s": "4 GAMES", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "four"}]]},
+    {"at": "a", "bg": {"place": "plain", "cols": ["#FF9A33", "#C24A08"]}, "cam": [0, -560, 0.94], "hit": "for", "snd": [["cc0:cash-register-cha-ching", "million", 0.6], ["cc0:error-buzz-soft", "gone", 0.4]], "items": [
+     ["group", {"x": -420, "y": -20, "s": 1.35, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}]]}],
+     ["paper", {"x": 420, "y": -480, "w": 560, "h": 460, "head": "2 PICKS", "rows": 3, "at": "two", "pop": 1}],
+     ["cross", {"x": 420, "y": -400, "size": 190, "at": "gone"}],
+     ["text", {"s": "$1,000,000", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "million", "to": "for"}],
+     ["text", {"s": "FOR AIR!", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "for"}]]}]},
+  {"type": "toon", "narration": "But Brady doesn't give up. He goes to court, in New York. No cameras are allowed in there. So an artist draws him. And that drawing... well. It looks, as if somebody had let the air out of Tom Brady, too. People compare him to Lurch, the butler from The Addams Family. And the artist says sorry. I didn't make him look pretty enough.", "chapter": "The worst drawing of Tom Brady", "shots": [
+    {"bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-wood-light", "court", 0.8]], "items": [
+     ["toms", {"x": -360, "s": 1.1, "pose": "cross", "face": "focus"}],
+     ["ju1", {"x": 560, "s": 1.05, "pose": "hold", "face": "focus", "flip": 1}],
+     ["table", {"x": 560, "y": 70, "w": 560, "h": 330, "col": "#8A5A34"}],
+     ["text", {"s": "NEW YORK", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "new"}]]},
+    {"at": "no", "bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [0, -580, 0.93], "snd": [["cc0:pencil-write", "draws", 0.7]], "items": [
+     ["art", {"x": -560, "s": 1.05, "pose": [[0, "read"], ["drawing", "hold"]], "face": "focus"}],
+     ["paper", {"x": 420, "y": -540, "w": 700, "h": 860, "head": "", "rows": 0}],
+     ["text", {"s": "NO CAMERAS", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "cameras", "to": "so"}]]},
+    {"at": "it", "bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [[0, [0, -540, 0.92]], ["end", [0, -620, 1.15], "lin"]], "snd": [["cc0:downlifter-2s", "air", 0.5]], "items": [
+     ["group", {"x": 0, "y": -60, "s": 1.05, "items": [["stage", {"x": 0, "y": 60, "w": 820, "h": 860, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 20, "w": 750, "h": 790, "col": "#F0E2C0"}], ["skb", {"x": 0, "y": 20, "s": 1.0, "pose": "sad", "face": "hurt"}], ["patch", {"x": 0, "y": -90, "w": 1, "h": 1, "col": "#F0E2C0"}]]}]]},
+    {"at": "people", "bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["cc0:stinger-serious-low", "lurch", 0.45]], "items": [
+     ["group", {"x": -460, "y": -60, "s": 0.9, "items": [["stage", {"x": 0, "y": 60, "w": 820, "h": 860, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 20, "w": 750, "h": 790, "col": "#F0E2C0"}], ["skb", {"x": 0, "y": 20, "s": 1.0, "pose": "sad", "face": "hurt"}], ["patch", {"x": 0, "y": -90, "w": 1, "h": 1, "col": "#F0E2C0"}]]}],
+     ["but", {"x": 480, "s": 1.12, "pose": "stand", "face": "sad"}],
+     ["text", {"s": "LURCH?", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "lurch"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.93], "hit": "sorry", "snd": [["cc0:pop-2", "sorry", 0.4]], "items": [
+     ["art", {"x": -420, "s": 1.1, "pose": [[0, "cover"], ["pretty", "shrug"]], "face": "shy"}],
+     ["group", {"x": 500, "y": -140, "s": 0.72, "items": [["stage", {"x": 0, "y": 60, "w": 820, "h": 860, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 20, "w": 750, "h": 790, "col": "#F0E2C0"}], ["skb", {"x": 0, "y": 20, "s": 1.0, "pose": "sad", "face": "hurt"}], ["patch", {"x": 0, "y": -90, "w": 1, "h": 1, "col": "#F0E2C0"}]]}],
+     ["bubble", {"s": "SORRY!", "x": -420, "y": -1110, "px": 180, "pop": 1, "at": "sorry"}]]}]},
+  {"type": "toon", "narration": "The judge sides with Brady. The ban's gone! He plays a whole season. But then, three other judges say: no. The ban's back. Two votes to one. And in the summer of {2016|twenty sixteen}, a year and a half after that game, Brady gives up. Four games.", "shots": [
+    {"bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [0, -600, 0.94], "hit": "gone", "snd": [["cc0:impact-wood-light", "gone", 0.9], ["cc0:success-2", "gone+.2", 0.4]], "items": [
+     ["ju1", {"x": -460, "s": 1.06, "pose": [[0, "hold"], ["gone", "point"]], "face": "focus"}],
+     ["toms", {"x": 420, "s": 1.1, "pose": [[0, "stand"], ["gone", "cheer"]], "face": [[0, "worry"], ["gone", "yell"]], "flip": 1}],
+     ["table", {"x": -460, "y": 70, "w": 560, "h": 330, "col": "#8A5A34"}],
+     ["text", {"s": "BAN: GONE!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "gone"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#7A5232", "floor": "#46301C", "panels": 1}, "cam": [0, -600, 0.93], "hit": "back", "snd": [["cc0:impact-wood-light", "no", 0.9]], "items": [
+     ["ju2", {"x": -620, "s": 1.05, "pose": [[0, "stand"], ["no", "point"]], "face": "angry"}],
+     ["ju3", {"x": 0, "s": 1.05, "pose": [[0, "stand"], ["no", "point"]], "face": "angry"}],
+     ["ju4", {"x": 620, "s": 1.05, "pose": [[0, "stand"], ["no", "shrug"]], "face": "worry", "flip": 1}],
+     ["text", {"s": "BAN: BACK!", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "back", "to": "two"}],
+     ["text", {"s": "2-1", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "two"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#5A6EA8"}, "cam": [[0, [0, -600, 0.96]], ["end", [0, -600, 1.06], "lin"]], "snd": [["cc0:stinger-serious-low", "gives", 0.4]], "items": [
+     ["toms", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "tired"], ["gives", "sad"]], "y": 760}],
+     ["text", {"s": "OK. 4 GAMES.", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "four"}]]}]},
+  {"type": "toon", "narration": "But what about the air? Do it yourself. Take a ball, and pump it up in a warm room. Seventy-one degrees. Then carry it outside, into the cold. Forty-eight degrees. Now the air inside gets cold, too. And cold air pushes less. That's why your car's tires are soft on a cold morning. And nobody let anything out.", "chapter": "The thief you can't ban", "shots": [
+    {"bg": {"place": "room", "wall": "#D8884A", "floor": "#8A4E22"}, "cam": [0, -560, 0.93], "snd": [["cc0:whoosh-soft", "pump", 0.6]], "items": [
+     ["group", {"x": -620, "y": -40, "s": 1, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 460, "col": "#E8483A"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#E8483A"}], ["text", {"s": "71°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 260, "y": -420, "s": [[0, 0.65], ["pump", 0.65], ["warm", 1]], "items": [["ball", {"kind": "football", "size": 230, "x": 0, "y": 0}]]}],
+     ["text", {"s": "WARM ROOM", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "warm"}]]},
+    {"at": "then", "bg": {"place": "plain", "cols": ["#8FD0F0", "#2F6A9A"]}, "cam": [0, -560, 0.93], "hit": "less", "snd": [["cc0:swell-soft-3s", "cold", 0.35], ["cc0:downlifter-2s", "less", 0.4]], "items": [
+     ["snow", {}],
+     ["group", {"x": -620, "y": -40, "s": 1, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 260, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#2F6FD0"}], ["text", {"s": "48°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 260, "y": -420, "s": [[0, 1], ["less", 0.86]], "items": [["ball", {"kind": "football", "size": 230, "x": 0, "y": 0}]]}],
+     ["text", {"s": "COLD FIELD", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "cold", "to": "now"}],
+     ["text", {"s": "LESS PRESSURE", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "less"}]]},
+    {"at": "that's", "bg": {"place": "street", "time": "day"}, "cam": [0, -540, 0.94], "items": [
+     ["car", {"x": 60, "y": 0, "s": 1.5}],
+     ["neig", {"x": -760, "s": 1.0, "pose": [[0, "think"], ["nobody", "shrug"]], "face": [[0, "worry"], ["nobody", "flat"]]}],
+     ["text", {"s": "COLD TIRES", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "tires"}]]}]},
+  {"type": "toon", "narration": "A professor from MIT does the math. A ball that starts at {12.5|twelve point five}, should be down to {11.3|eleven point three} at half time. Only because of the cold. And what did the officials measure, with one of their gauges? {11.5|Eleven point five}, on average. So there was even a little more air in it, than there should've been.", "shots": [
+    {"bg": {"place": "room", "wall": "#3E8A8A", "floor": "#1E4A4A"}, "cam": [0, -600, 0.92], "snd": [["cc0:pencil-write", "math", 0.6]], "items": [
+     ["pro", {"x": -600, "s": 1.06, "pose": "point", "face": "happy"}],
+     ["stage", {"x": 360, "y": -300, "w": 1100, "h": 700, "col": "#2B4A3A"}],
+     ["text", {"s": "12.5", "x": 360, "y": -560, "px": 300, "col": "#F4F6FB", "sw": 0, "pop": 0, "at": "12.5"}],
+     ["text", {"s": "MIT DOES THE MATH", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "mit"}]]},
+    {"at": "should", "bg": {"place": "plain", "cols": ["#8FD0F0", "#2F6A9A"]}, "cam": [0, -560, 0.93], "hit": "11.3", "snd": [["cc0:success-1", "11.3", 0.4]], "items": [
+     ["snow", {}],
+     ["group", {"x": -420, "y": -60, "s": 1.35, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F9A6A"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "12.5", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["arrow", {"a": [-160, -500], "b": [160, -500], "w": 26, "col": "#FFD23A"}],
+     ["group", {"x": 420, "y": -60, "s": 1.35, "at": "11.3", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "11.3", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "JUST THE COLD!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "cold"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.92], "hit": "11.5", "snd": [["cc0:question", "measure", 0.4], ["cc0:pop-1", "11.5", 0.5]], "items": [
+     ["board", {"x": -480, "y": -560, "w": 800, "h": 520, "label": "MATH", "v": "11.3"}],
+     ["board", {"x": 480, "y": -560, "w": 800, "h": 520, "label": "MEASURED", "v": "11.5", "at": "11.5", "pop": 1}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -600, 0.93], "snd": [["cc0:success-2", "more", 0.4]], "items": [
+     ["pro", {"x": -520, "s": 1.08, "pose": "arms", "face": "happy"}],
+     ["group", {"x": 420, "y": -430, "s": [[0, 0.9], ["end", 1.05]], "items": [["ball", {"kind": "football", "size": 210, "x": 0, "y": 0}]]}],
+     ["text", {"s": "MORE AIR!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "more"}]]}]},
+  {"type": "toon", "narration": "Another scientist puts a ball into a bucket of cold water. After about fifteen minutes, it's down from {12.5|twelve point five}, to {11|eleven}. And he hasn't even touched the valve.", "shots": [
+    {"bg": {"place": "room", "wall": "#3E8A8A", "floor": "#1E4A4A"}, "cam": [0, -580, 0.93], "hit": "bucket+.4", "snd": [["cc0:whoosh-soft", "bucket", 0.6]], "items": [
+     ["sci", {"x": -420, "s": 1.1, "pose": "hold", "face": "focus"}],
+     ["bucket", {"x": 360, "y": 0, "s": 2.2}],
+     ["group", {"x": 360, "y": [[0, -900], ["bucket", -900], ["bucket+.4", -420]], "s": 1, "items": [["ball", {"kind": "football", "size": 120, "x": 0, "y": 0}]]}],
+     ["text", {"s": "SPLASH!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "water"}]]},
+    {"at": "after", "bg": {"place": "plain", "cols": ["#8FD0F0", "#2F6A9A"]}, "cam": [0, -560, 0.93], "hit": "11", "snd": [["cc0:clock-tick", 0.1, 0.6], ["cc0:pop-2", "11", 0.5]], "items": [
+     ["group", {"x": -420, "y": -60, "s": 1.35, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F9A6A"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "12.5", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 420, "y": -60, "s": 1.35, "at": "11", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "11", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["arrow", {"a": [-160, -500], "b": [160, -500], "w": 26, "col": "#FFD23A"}],
+     ["text", {"s": "15 MINUTES", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": 0.1}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#3E8A8A", "floor": "#1E4A4A"}, "cam": [0, -600, 0.95], "items": [
+     ["sci", {"x": 0, "s": 1.14, "pose": "shrug", "face": "smug"}],
+     ["bucket", {"x": 560, "y": 0, "s": 1.6}],
+     ["text", {"s": "NO TOUCHING!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "touched"}]]}]},
+  {"type": "toon", "narration": "The experts of the league say: it isn't that simple. In the warm room, the balls get harder again, while you're measuring them. The cold alone can't explain it all. So who's right? There'd be an easy way to find out. Just measure. At other games. In every kind of weather.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:question", "simple", 0.35]], "items": [
+     ["exp", {"x": 0, "s": 1.12, "pose": [[0, "hold"], ["simple", "shrug"]], "face": "focus"}],
+     ["table", {"x": 0, "y": 70, "w": 900, "h": 290, "col": "#8A5A34"}],
+     ["ball", {"kind": "football", "size": 62, "x": -280, "y": -310}],
+     ["ball", {"kind": "football", "size": 62, "x": 280, "y": -310}],
+     ["text", {"s": "NOT THAT SIMPLE", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "isn't"}]]},
+    {"at": "in", "bg": {"place": "room", "wall": "#D8884A", "floor": "#8A4E22"}, "cam": [0, -560, 0.93], "snd": [["cc0:swell-soft-3s", 0.1, 0.35]], "items": [
+     ["group", {"x": -620, "y": -40, "s": 1, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 460, "col": "#E8483A"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#E8483A"}], ["text", {"s": "71°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 260, "y": -420, "s": [[0, 0.85], ["end", 1.08]], "items": [["ball", {"kind": "football", "size": 220, "x": 0, "y": 0}]]}],
+     ["text", {"s": "HARDER AGAIN", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "harder"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "right", 0.4]], "items": [
+     ["exp", {"x": -420, "s": 1.1, "pose": "cross", "face": "focus"}],
+     ["pro", {"x": 420, "s": 1.08, "pose": "cross", "face": "angry", "flip": 1}],
+     ["text", {"s": "WHO IS RIGHT?", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "right"}]]},
+    {"at": "there'd", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -560, 0.93], "hit": "just", "snd": [["cc0:pop-1", "games", 0.4], ["cc0:pop-1", "weather", 0.4]], "items": [
+     ["group", {"x": -720, "y": 0, "at": "measure", "pop": 1, "items": [["group", {"x": 0, "y": -40, "s": 0.85, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 160, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#2F6FD0"}], ["text", {"s": "20°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}]]}],
+     ["group", {"x": 0, "y": 0, "at": "games", "pop": 1, "items": [["group", {"x": 0, "y": -40, "s": 0.85, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 320, "col": "#F0B429"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#F0B429"}], ["text", {"s": "55°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}]]}],
+     ["group", {"x": 720, "y": 0, "at": "weather", "pop": 1, "items": [["group", {"x": 0, "y": -40, "s": 0.85, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 500, "col": "#E8483A"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#E8483A"}], ["text", {"s": "90°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}]]}],
+     ["ball", {"kind": "football", "size": 220, "x": 0, "y": -430, "to": "measure"}],
+     ["text", {"s": "JUST MEASURE!", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "just"}]]}]},
+  {"type": "toon", "narration": "And that's exactly, what the league does. In the {2015|twenty fifteen} season, it checks balls at half time. In the cold. And in the heat. So now, we'll finally find out, who was right. The season ends. And the league says... nothing.", "chapter": "The numbers nobody can find", "shots": [
+    {"bg": {"place": "room", "wall": "#5A6472", "floor": "#343A44", "lockers": "#7A8494"}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "checks", 0.5]], "items": [
+     ["of1", {"x": -420, "s": 1.08, "pose": "hold", "face": "focus"}],
+     ["of2", {"x": 460, "s": 1.08, "pose": "read", "face": "focus", "flip": 1}],
+     ["table", {"x": 0, "y": 60, "w": 520, "h": 300, "col": "#8A5A34"}],
+     ["ball", {"kind": "football", "size": 70, "x": 0, "y": -310}],
+     ["group", {"x": -860, "y": -20, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 150, "col": "#8E95A8"}], ["patch", {"x": 0, "y": -330, "w": 200, "h": 200, "col": "#C2322B"}], ["patch", {"x": 0, "y": -330, "w": 172, "h": 172, "col": "#F4F6FB"}], ["patch", {"x": -135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 0, "y": -466, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 96, "y": -425, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 135, "y": -330, "w": 9, "h": 9, "col": "#26232F"}], ["text", {"s": "?", "x": 0, "y": -285, "px": 130, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "2015 SEASON", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "2015"}]]},
+    {"at": "in#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", 0.1, 0.4], ["cc0:pop-2", "heat", 0.4]], "items": [
+     ["split", {"a": {"bg": {"place": "plain", "cols": ["#8FD0F0", "#2F6A9A"]}, "items": [["snow", {}], ["group", {"x": 0, "y": -40, "s": 0.95, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 140, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#2F6FD0"}], ["text", {"s": "20°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}]]}, "b": {"bg": {"place": "plain", "cols": ["#FFB060", "#C24A1A"]}, "items": [["group", {"x": 0, "y": -40, "s": 0.95, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 520, "col": "#E8483A"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#E8483A"}], ["text", {"s": "95°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}]]}}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#2B3A6E", "floor": "#161E40"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.05], "lin"]], "hit": "nothing", "snd": [["cc0:swell-soft-3s", "finally", 0.4], ["cc0:dry-thud", "nothing", 0.6]], "items": [
+     ["goo", {"x": 0, "s": 1.12, "pose": [[0, "hold"], ["nothing", "cross"]], "face": [[0, "happy"], ["nothing", "flat"]]}],
+     ["table", {"x": 0, "y": 70, "w": 900, "h": 290, "col": "#8A5A34"}],
+     ["text", {"s": "SO...?", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "finally", "to": "nothing"}],
+     ["text", {"s": "NOTHING.", "x": 0, "y": -1090, "px": 235, "col": "bad", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "Years later, somebody asks the boss of the league about it. I don't know, what happened to the data, he says. To be honest with you. And a reporter writes in his book, what a source told him: the numbers were deleted. And on cold days, he writes, the balls got soft. All by themselves. The league never answered his questions about that.", "shots": [
+    {"bg": {"place": "room", "wall": "#2B3A6E", "floor": "#161E40"}, "cam": [0, -600, 0.95], "hit": "don't", "snd": [["cc0:question", "happened", 0.4]], "items": [
+     ["goo", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["don't", "shrug"]], "face": [[0, "flat"], ["don't", "shy"]]}],
+     ["table", {"x": 0, "y": 70, "w": 900, "h": 290, "col": "#8A5A34"}],
+     ["bubble", {"s": "I DON'T KNOW.", "x": 0, "y": -1110, "px": 165, "pop": 1, "at": "don't"}]]},
+    {"at": "to#2", "bg": {"place": "dark", "col": "#5A6EA8"}, "cam": [0, -600, 0.96], "snd": [["cc0:pop-1", "honest", 0.4]], "items": [
+     ["goo", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["honest", "shy"]], "y": 760}],
+     ["text", {"s": "HONESTLY!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "honest"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:page-turn", "book", 0.5]], "items": [
+     ["jou", {"x": -420, "s": 1.1, "pose": "read", "face": "focus"}],
+     ["book", {"x": 440, "y": -300, "s": 0.75}],
+     ["text", {"s": "A BOOK SAYS...", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "book"}]]},
+    {"at": "the#4", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -580, 0.92], "hit": "deleted", "snd": [["cc0:paper-crumple", "deleted", 0.7]], "items": [
+     ["paper", {"x": 0, "y": -480, "w": 1080, "h": 800, "head": "THE NUMBERS", "rows": 0}],
+     ["text", {"s": "11.4", "x": 0, "y": -560, "px": 170, "col": "#2B2530", "sw": 0, "pop": 0, "to": "deleted"}],
+     ["text", {"s": "11.2", "x": 0, "y": -370, "px": 170, "col": "#2B2530", "sw": 0, "pop": 0, "to": "deleted"}],
+     ["text", {"s": "11.6", "x": 0, "y": -180, "px": 170, "col": "#2B2530", "sw": 0, "pop": 0, "to": "deleted"}],
+     ["text", {"s": "DELETED?", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "deleted"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8FD0F0", "#2F6A9A"]}, "cam": [[0, [0, -560, 0.93]], ["end", [0, -560, 1.03], "lin"]], "snd": [["cc0:downlifter-2s", "soft", 0.4]], "items": [
+     ["snow", {}],
+     ["group", {"x": 0, "y": -420, "s": [[0, 1], ["end", 0.82]], "items": [["ball", {"kind": "football", "size": 260, "x": 0, "y": 0}]]}],
+     ["text", {"s": "ALL BY ITSELF", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "all"}]]},
+    {"at": "the#6", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -560, 0.94], "snd": [["ring", 0.1, 0.5]], "items": [
+     ["phone", {"x": 0, "y": -420, "s": 1.1, "ring": 1}],
+     ["text", {"s": "NO ANSWER", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "answered"}]]}]},
+  {"type": "toon", "narration": "And Brady? He sits out his four games. Then he comes back. He wins eleven of the next twelve. And in February {2017|twenty seventeen}, he's in the Super Bowl. Three to twenty-eight behind. You might know, how that ended.", "chapter": "Guess who brings the trophy", "shots": [
+    {"bg": {"place": "room", "wall": "#8A94A8", "floor": "#4A5468"}, "cam": [0, -600, 0.95], "snd": [["cc0:clock-tick", "four", 0.6]], "items": [
+     ["stage", {"x": 0, "y": 20, "w": 1100, "h": 220, "col": "#8A5A34"}],
+     ["tomt", {"x": 0, "s": 1.05, "pose": "sit", "face": "tired", "y": -10}],
+     ["text", {"s": "GAME 1... 2... 3... 4", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "four"}]]},
+    {"at": "then", "bg": {"place": "gridiron", "flash": 1}, "cam": [0, -600, 0.95], "hit": "eleven", "snd": [["crowd", "wins", 0.7]], "items": [
+     ["tom", {"x": 0, "s": 1.14, "pose": [[0, "run"], ["wins", "throw"], ["twelve", "cheer"]], "face": [[0, "focus"], ["twelve", "yell"]]}],
+     ["text", {"s": "11 WINS", "x": 0, "y": -1090, "px": 225, "col": "good", "pop": 1, "at": "eleven"}]]},
+    {"at": "and#2", "bg": {"place": "gridiron", "flash": 1}, "cam": [0, -600, 0.93], "hit": "ended", "snd": [["cc0:dry-thud", "behind", 0.5], ["cc0:stinger-win-brass", "ended", 0.5]], "items": [
+     ["tom", {"x": -520, "s": 1.08, "pose": [[0, "sad"], ["ended", "cheer"]], "face": [[0, "worry"], ["ended", "yell"]]}],
+     ["group", {"x": 340, "y": -560, "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 484, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 440, "col": "#101426"}], ["text", {"s": "3-28", "x": 0, "y": -90, "px": 300, "col": "#FF5A4A", "sw": 0, "pop": 0, "to": "ended"}], ["text", {"s": "34-28", "x": 0, "y": -90, "px": 270, "col": "#7CF29A", "sw": 0, "pop": 0, "at": "ended"}]]}]]}]},
+  {"type": "toon", "narration": "And then, somebody has to hand over the trophy. And who has to do it? The boss of the league. The man, who banned him. The fans boo, and boo, and boo. And Tom Brady? He's the best player of the game. And he just smiles.", "shots": [
+    {"bg": {"place": "gridiron", "flash": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-pizzicato-short", "who", 0.45]], "items": [
+     ["goo", {"x": -300, "s": 1.1, "pose": "hold", "face": "shy"}],
+     ["trophy", {"x": 180, "y": -100, "s": 1.1}],
+     ["confetti", {}]]},
+    {"at": "the#3", "bg": {"place": "gridiron", "flash": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-2", "banned", 0.4]], "items": [
+     ["goo", {"x": -420, "s": 1.1, "pose": "hold", "face": "shy"}],
+     ["tom", {"x": 420, "s": 1.12, "pose": "cross", "face": [[0, "flat"], ["banned", "smug"]], "flip": 1}],
+     ["trophy", {"x": -140, "y": -420, "s": 0.6}],
+     ["confetti", {}],
+     ["text", {"s": "AWKWARD...", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "banned"}]]},
+    {"at": "the#5", "bg": {"place": "gridiron", "flash": 1}, "cam": [0, -600, 0.93], "hit": "boo", "snd": [["crowd", "boo", 0.9]], "items": [
+     ["crowd", {"x": 0, "y": -30, "n": 9, "gap": 270, "pose": "yell", "face": "yell"}],
+     ["text", {"s": "BOOOOO!", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "boo"}]]},
+    {"at": "tom", "bg": {"place": "gridiron", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:stinger-win-strings", "tom", 0.4]], "items": [
+     ["tom", {"x": 0, "s": 1.14, "pose": "hips", "face": [[0, "flat"], ["smiles", "smug"]]}],
+     ["confetti", {}],
+     ["text", {"s": "TOM BRADY", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "tom"}]]}]},
+  {"type": "toon", "narration": "So, what do you think? Was it the helper, in the bathroom? Or was it just the cold? Write it in the comments. And if your ball's flat tomorrow morning? Look at the thermometer first. Before you ban anybody.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.93], "snd": [["cc0:question", "think", 0.4]], "items": [
+     ["hel", {"x": -560, "s": 1.08, "pose": "shrug", "face": "shy"}],
+     ["group", {"x": -170, "y": 0, "s": 0.7, "items": [["ball", {"kind": "football", "size": 64, "x": -150, "y": -300}], ["ball", {"kind": "football", "size": 64, "x": 10, "y": -330}], ["ball", {"kind": "football", "size": 64, "x": 160, "y": -296}], ["stage", {"x": 0, "y": 0, "w": 540, "h": 300, "col": "#26305A"}], ["stage", {"x": 0, "y": -250, "w": 540, "h": 40, "col": "#5A6B9A"}], ["stage", {"x": -150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}], ["stage", {"x": 150, "y": -60, "w": 26, "h": 170, "col": "#5A6B9A"}]]}],
+     ["group", {"x": 620, "y": -60, "s": 0.95, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 220, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#2F6FD0"}], ["text", {"s": "48°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "OR", "x": 160, "y": -420, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}],
+     ["text", {"s": "WHO DID IT?", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "think"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#8FD0F0", "#2F6A9A"]}, "cam": [0, -580, 0.94], "hit": "thermometer", "snd": [["cc0:success-bell", "thermometer", 0.5]], "items": [
+     ["snow", {}],
+     ["neig", {"x": -420, "s": 1.08, "pose": [[0, "hold"], ["look", "point"]], "face": [[0, "sad"], ["look", "happy"]]}],
+     ["ball", {"kind": "football", "size": 72, "x": -180, "y": -560}],
+     ["group", {"x": 480, "y": -60, "s": 1, "items": [["stage", {"x": 0, "y": -80, "w": 110, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -110, "w": 44, "h": 170, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -60, "w": 92, "h": 92, "col": "#2F6FD0"}], ["text", {"s": "31°F", "x": 0, "y": -740, "px": 150, "col": "#FFFFFF", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "AHA!", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "thermometer"}]]}]}
+ ]
+}
