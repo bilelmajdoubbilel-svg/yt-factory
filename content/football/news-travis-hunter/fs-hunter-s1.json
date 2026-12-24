@@ -5,82 +5,1036 @@
  "id": "fs-hunter-s1",
  "title": "He Catches Touchdowns AND Stops Them. Same Guy. #shorts",
  "summary": "Travis Hunter of the Jacksonville Jaguars has five interceptions and a touchdown catch in the 2026 NFL season. The only other player to do that in one season in the Super Bowl era is Deion Sanders in 1993. In October he became the first player since 2002 with a touchdown catch and an interception in the same game.",
- "tags": ["travis hunter", "jacksonville jaguars", "nfl news", "deion sanders", "nfl", "two way player", "interception", "football stories"],
+ "tags": [
+  "travis hunter",
+  "jacksonville jaguars",
+  "nfl news",
+  "deion sanders",
+  "nfl",
+  "two way player",
+  "interception",
+  "football stories"
+ ],
  "sources": [
   "Five interceptions and a touchdown catch in one season, only Deion Sanders in 1993 before him (Pro Football Hall of Fame): https://www.profootballhof.com/news/extra-points-from-nfl-week-15-games",
   "A touchdown catch and an interception in the same game against Houston on 18 October 2026, first since 2002 (Yahoo Sports): https://sports.yahoo.com/articles/travis-hunter-first-player-since-173758567.html",
   "The fifth interception sealed the win against Houston and the AFC South title (Yahoo Sports): https://sports.yahoo.com/nfl/articles/travis-hunter-shines-jaguars-clinch-225805630.html",
   "Nearly 1,400 snaps in 2024, seven games and knee surgery in his first NFL year (Wikipedia): https://en.wikipedia.org/wiki/Travis_Hunter"
  ],
- "thumbnail": {"words": [["HE DOES", "white"], ["BOTH?!", "yellow"]], "colors": ["#12A3AE", "#062A33"], "items": [["ball", {"kind": "football", "x": 185, "y": -560, "size": 80}], ["trav", {"x": -60, "pose": "omg", "face": "yell"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "HE DOES",
+    "white"
+   ],
+   [
+    "BOTH?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#12A3AE",
+   "#062A33"
+  ],
+  "items": [
+   [
+    "ball",
+    {
+     "kind": "football",
+     "x": 185,
+     "y": -560,
+     "size": 80
+    }
+   ],
+   [
+    "trav",
+    {
+     "x": -60,
+     "pose": "omg",
+     "face": "yell"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "trav": {"base": "fb-green", "c1": "#0E7C86", "num": "12", "numc": "#fff", "hatc": "#1C1A26", "hats": "#C99A2E", "leg": "#1C1A26", "sock": "#0E7C86", "skin": 4, "hairc": 1},
-  "col": {"base": "fb-gold", "c1": "#26232F", "num": "12", "numc": "#D9A92E", "hatc": "#D9A92E", "hats": "#26232F", "leg": "#D9A92E", "skin": 4},
-  "hou": {"base": "fb-blue", "c1": "#14233F", "num": "7", "hatc": "#14233F", "hats": "#C2322B", "leg": "#F4F6FB", "skin": 4},
-  "hou2": {"base": "fb-blue", "c1": "#14233F", "num": "80", "hatc": "#14233F", "hats": "#C2322B", "leg": "#F4F6FB", "skin": 0},
-  "deion": {"base": "fb-black", "c1": "#26232F", "num": "21", "hatc": "#26232F", "hats": "#C2322B", "leg": "#C9D3E2", "skin": 4},
-  "man3": {"base": "man", "c1": "#6B7A90", "hairc": 2},
-  "doc": {"base": "doctor"}
+  "trav": {
+   "base": "fb-green",
+   "c1": "#0E7C86",
+   "num": "12",
+   "numc": "#fff",
+   "hatc": "#1C1A26",
+   "hats": "#C99A2E",
+   "leg": "#1C1A26",
+   "sock": "#0E7C86",
+   "skin": 4,
+   "hairc": 1
+  },
+  "col": {
+   "base": "fb-gold",
+   "c1": "#26232F",
+   "num": "12",
+   "numc": "#D9A92E",
+   "hatc": "#D9A92E",
+   "hats": "#26232F",
+   "leg": "#D9A92E",
+   "skin": 4
+  },
+  "hou": {
+   "base": "fb-blue",
+   "c1": "#14233F",
+   "num": "7",
+   "hatc": "#14233F",
+   "hats": "#C2322B",
+   "leg": "#F4F6FB",
+   "skin": 4
+  },
+  "hou2": {
+   "base": "fb-blue",
+   "c1": "#14233F",
+   "num": "80",
+   "hatc": "#14233F",
+   "hats": "#C2322B",
+   "leg": "#F4F6FB",
+   "skin": 0
+  },
+  "deion": {
+   "base": "fb-black",
+   "c1": "#26232F",
+   "num": "21",
+   "hatc": "#26232F",
+   "hats": "#C2322B",
+   "leg": "#C9D3E2",
+   "skin": 4
+  },
+  "man3": {
+   "base": "man",
+   "c1": "#6B7A90",
+   "hairc": 2
+  },
+  "doc": {
+   "base": "doctor"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Football has two jobs. Catch the ball. Or, stop the man who catches it. Travis Hunter, does both.", "shots": [
-    {"hit": ["catch", "both"], "snd": [["cc0:pop-1", "catch", 0.5], ["cc0:pop-2", "stop", 0.5]], "bg": "gridiron night", "items": [
-     ["trav", {"x": -230, "s": 0.95, "at": 0, "pose": [[0, "stand"], ["catch", "lift"]], "face": [[0, "flat"], ["catch", "yell"]]}],
-     ["trav", {"x": 230, "s": 0.95, "flip": 1, "at": 0, "pose": [[0, "stand"], ["stop", "push"]], "face": [[0, "flat"], ["stop", "angry"]]}],
-     ["text", {"s": "2 JOBS", "y": -1110, "px": 210, "col": "cap", "pop": 1, "to": "catch"}],
-     ["text", {"s": "CATCH", "y": -1110, "px": 140, "col": "good", "pop": 1, "x": -240, "at": "catch"}],
-     ["text", {"s": "STOP", "y": -1110, "px": 140, "col": "bad", "pop": 1, "x": 250, "at": "stop"}],
-     ["text", {"s": "SAME GUY", "y": -930, "px": 170, "col": "cap", "pop": 1, "at": "both"}],
-     ["ball", {"kind": "football", "x": -226, "y": -840, "size": 40, "at": "catch", "to": "stop"}]]}]},
-  {"type": "toon", "narration": "In college, he played almost fourteen hundred snaps in one season. Nobody else came close.", "shots": [
-    {"bg": "gridiron day", "items": [
-     ["col", {"x": [[0, -260], ["end", 200]], "s": 1, "pose": "run", "face": [[0, "yell"], ["nobody", "smug"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["man3", {"x": [[0, -520], ["end", -330]], "y": 30, "s": 0.85, "pose": [[0, "run"], ["nobody", "down"]], "face": "tired"}],
-     ["num", {"v": [["fourteen", 0], ["season", 1400]], "fmt": "~# SNAPS", "y": -1110, "px": 150, "col": "good", "at": "fourteen"}]]}]},
-  {"type": "toon", "narration": "Then, the NFL. Year one? Seven games. Then, knee surgery.", "shots": [
-    {"bg": "gridiron night", "items": [
-     ["trav", {"x": 0, "s": 1.02, "pose": [[0, "run"], ["seven", "stand"]], "face": [[0, "happy"], ["seven", "flat"]]}],
-     ["text", {"s": "7 GAMES", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "seven"}]]},
-    {"at": "then#2", "hit": "knee", "snd": [["cc0:error-buzz-soft", "knee", 0.5]], "bg": {"place": "room", "wall": "#BFD8E8", "floor": "#7A93A8"}, "items": [
-     ["bed", {"x": 60, "y": 20}],
-     ["trav", {"x": 80, "y": -190, "s": 0.8, "hat": 0, "pose": "lie", "face": "sad"}],
-     ["doc", {"x": -330, "y": 20, "s": 0.9, "pose": "read", "face": "worry"}],
-     ["text", {"s": "OUCH", "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "knee"}]]}]},
-  {"type": "toon", "narration": "So he comes back, as a thief. October, against Houston. He catches a touchdown. Then he steals the ball, in the end zone.", "shots": [
-    {"bg": "gridiron night", "items": [
-     ["trav", {"x": 0, "s": 1.02, "pose": [[0, "walk"], ["thief", "cross"]], "face": [[0, "focus"], ["thief", "smug"]]}],
-     ["text", {"s": "HE'S BACK", "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "back", "to": "thief"}],
-     ["text", {"s": "BALL THIEF", "y": -1110, "px": 160, "col": "bad", "pop": 1, "at": "thief"}]]},
-    {"at": "october", "snd": [["crowd", "touchdown", 0.6]], "hit": "touchdown", "bg": "gridiron night", "items": [
-     ["trav", {"x": -60, "s": 1, "pose": [["start", "up"], ["touchdown", "cheer"]], "face": [["start", "focus"], ["touchdown", "yell"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["hou2", {"x": 290, "y": -20, "s": 0.9, "flip": 1, "pose": [["start", "run"], ["touchdown", "sad"]], "face": "worry"}],
-     ["text", {"s": "TOUCHDOWN!", "y": -1110, "px": 150, "col": "good", "pop": 1, "at": "touchdown"}]]},
-    {"at": "then", "hit": "steals", "snd": [["cc0:whoosh-short", "steals", 0.7]], "bg": "gridiron night", "items": [
-     ["hou2", {"x": 230, "s": 0.95, "flip": 1, "pose": [["start", "up"], ["steals", "omg"]], "face": [["start", "happy"], ["steals", "shock"]]}],
-     ["trav", {"x": [["start", -520], ["steals", -90]], "s": 1, "pose": [["start", "run"], ["steals", "grab"], ["end", "hold"]], "face": [["start", "focus"], ["steals", "yell"]]}],
-     ["ball", {"kind": "football", "size": 42, "trail": 1, "spin": 6, "fly": ["start", "steals", [600, -1000], [60, -600], 60], "to": "steals+.05"}],
-     ["text", {"s": "STOLEN!", "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "steals"}]]}]},
-  {"type": "toon", "narration": "A touchdown catch and a steal, in one game? Nobody did that since {2002|two thousand two}.", "shots": [
-    {"hit": "2002", "bg": "plain", "items": [
-     ["calendar", {"x": -210, "y": -620, "top": "LAST TIME", "big": "2002", "at": "2002", "pop": 1}],
-     ["trav", {"x": 200, "s": 1, "flip": 1, "pose": [[0, "hips"], ["nobody", "arms"]], "face": [[0, "smug"], ["nobody", "happy"]]}],
-     ["check", {"x": -300, "y": -640, "size": 90, "at": "touchdown", "to": "2002"}],
-     ["check", {"x": -90, "y": -640, "size": 90, "at": "steal", "to": "2002"}],
-     ["text", {"s": "TD + STEAL", "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "touchdown"}]]}]},
-  {"type": "toon", "narration": "Then December. Houston, again. He steals number five. It wins the game. And the division.", "shots": [
-    {"hit": ["steals", "wins"], "snd": [["crowd", "wins", 0.6]], "bg": "gridiron night", "items": [
-     ["hou", {"x": 250, "s": 0.95, "flip": 1, "pose": [[0, "cock"], ["steals", "omg"], ["wins", "cover"]], "face": [[0, "focus"], ["steals", "shock"], ["wins", "sad"]]}],
-     ["trav", {"x": -200, "s": 1, "pose": [[0, "stand"], ["steals", "up"], ["wins", "cheer"]], "face": [[0, "focus"], ["steals", "yell"]]}],
-     ["ball", {"kind": "football", "size": 42, "trail": 1, "spin": 6, "fly": ["again", "steals", [230, -700], [-120, -800], 160], "at": "again", "to": "steals+.6"}],
-     ["text", {"s": "AGAIN?!", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "again", "to": "number"}],
-     ["text", {"s": "No. 5", "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "number"}],
-     ["confetti", {"at": "wins"}]]}]},
-  {"type": "toon", "narration": "Five steals and a touchdown catch, in one season. In the Super Bowl era, only one other man did that. Deion Sanders. So yes...", "shots": [
-    {"hit": "deion", "bg": "gridiron night", "items": [
-     ["trav", {"x": -210, "s": 0.96, "pose": [[0, "hips"], ["only", "think"], ["deion", "wave"]], "face": [[0, "smug"], ["only", "flat"], ["deion", "happy"]]}],
-     ["deion", {"x": 210, "s": 0.96, "flip": 1, "at": "deion", "pop": 1, "pose": "cross", "face": "smug"}],
-     ["text", {"s": "5 + 1", "y": -1110, "px": 230, "col": "good", "pop": 1, "to": "only"}],
-     ["text", {"s": "ONLY 1 OTHER", "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "only", "to": "deion"}],
-     ["text", {"s": "DEION, 1993", "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "deion"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Football has two jobs. Catch the ball. Or, stop the man who catches it. Travis Hunter, does both.",
+   "shots": [
+    {
+     "hit": [
+      "catch",
+      "both"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "catch",
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "stop",
+       0.5
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "trav",
+       {
+        "x": -230,
+        "s": 0.95,
+        "at": 0,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "catch",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "catch",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "trav",
+       {
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "at": 0,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "stop",
+          "push"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "stop",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 JOBS",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "to": "catch"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CATCH",
+        "y": -1110,
+        "px": 140,
+        "col": "good",
+        "pop": 1,
+        "x": -240,
+        "at": "catch"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOP",
+        "y": -1110,
+        "px": 140,
+        "col": "bad",
+        "pop": 1,
+        "x": 250,
+        "at": "stop"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAME GUY",
+        "y": -930,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "both"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "x": -226,
+        "y": -840,
+        "size": 40,
+        "at": "catch",
+        "to": "stop"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In college, he played almost fourteen hundred snaps in one season. Nobody else came close.",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "items": [
+      [
+       "col",
+       {
+        "x": [
+         [
+          0,
+          -260
+         ],
+         [
+          "end",
+          200
+         ]
+        ],
+        "s": 1,
+        "pose": "run",
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "nobody",
+          "smug"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "man3",
+       {
+        "x": [
+         [
+          0,
+          -520
+         ],
+         [
+          "end",
+          -330
+         ]
+        ],
+        "y": 30,
+        "s": 0.85,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "nobody",
+          "down"
+         ]
+        ],
+        "face": "tired"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "fourteen",
+          0
+         ],
+         [
+          "season",
+          1400
+         ]
+        ],
+        "fmt": "~# SNAPS",
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "at": "fourteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, the NFL. Year one? Seven games. Then, knee surgery.",
+   "shots": [
+    {
+     "bg": "gridiron night",
+     "items": [
+      [
+       "trav",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "seven",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "seven",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 GAMES",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "seven"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then#2",
+     "hit": "knee",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "knee",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#BFD8E8",
+      "floor": "#7A93A8"
+     },
+     "items": [
+      [
+       "bed",
+       {
+        "x": 60,
+        "y": 20
+       }
+      ],
+      [
+       "trav",
+       {
+        "x": 80,
+        "y": -190,
+        "s": 0.8,
+        "hat": 0,
+        "pose": "lie",
+        "face": "sad"
+       }
+      ],
+      [
+       "doc",
+       {
+        "x": -330,
+        "y": 20,
+        "s": 0.9,
+        "pose": "read",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUCH",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "knee"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he comes back, as a thief. October, against Houston. He catches a touchdown. Then he steals the ball, in the end zone.",
+   "shots": [
+    {
+     "bg": "gridiron night",
+     "items": [
+      [
+       "trav",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "thief",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "thief",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE'S BACK",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "back",
+        "to": "thief"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BALL THIEF",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "thief"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "october",
+     "snd": [
+      [
+       "crowd",
+       "touchdown",
+       0.6
+      ]
+     ],
+     "hit": "touchdown",
+     "bg": "gridiron night",
+     "items": [
+      [
+       "trav",
+       {
+        "x": -60,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "up"
+         ],
+         [
+          "touchdown",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "touchdown",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "hou2",
+       {
+        "x": 290,
+        "y": -20,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "run"
+         ],
+         [
+          "touchdown",
+          "sad"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOUCHDOWN!",
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "touchdown"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then",
+     "hit": "steals",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "steals",
+       0.7
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "hou2",
+       {
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "up"
+         ],
+         [
+          "steals",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "happy"
+         ],
+         [
+          "steals",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "trav",
+       {
+        "x": [
+         [
+          "start",
+          -520
+         ],
+         [
+          "steals",
+          -90
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "run"
+         ],
+         [
+          "steals",
+          "grab"
+         ],
+         [
+          "end",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "steals",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 42,
+        "trail": 1,
+        "spin": 6,
+        "fly": [
+         "start",
+         "steals",
+         [
+          600,
+          -1000
+         ],
+         [
+          60,
+          -600
+         ],
+         60
+        ],
+        "to": "steals+.05"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOLEN!",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "steals"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A touchdown catch and a steal, in one game? Nobody did that since {2002|two thousand two}.",
+   "shots": [
+    {
+     "hit": "2002",
+     "bg": "plain",
+     "items": [
+      [
+       "calendar",
+       {
+        "x": -210,
+        "y": -620,
+        "top": "LAST TIME",
+        "big": "2002",
+        "at": "2002",
+        "pop": 1
+       }
+      ],
+      [
+       "trav",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "nobody",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "nobody",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "check",
+       {
+        "x": -300,
+        "y": -640,
+        "size": 90,
+        "at": "touchdown",
+        "to": "2002"
+       }
+      ],
+      [
+       "check",
+       {
+        "x": -90,
+        "y": -640,
+        "size": 90,
+        "at": "steal",
+        "to": "2002"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TD + STEAL",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "touchdown"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then December. Houston, again. He steals number five. It wins the game. And the division.",
+   "shots": [
+    {
+     "hit": [
+      "steals",
+      "wins"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.6
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "hou",
+       {
+        "x": 250,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "steals",
+          "omg"
+         ],
+         [
+          "wins",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "steals",
+          "shock"
+         ],
+         [
+          "wins",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "trav",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "steals",
+          "up"
+         ],
+         [
+          "wins",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "steals",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 42,
+        "trail": 1,
+        "spin": 6,
+        "fly": [
+         "again",
+         "steals",
+         [
+          230,
+          -700
+         ],
+         [
+          -120,
+          -800
+         ],
+         160
+        ],
+        "at": "again",
+        "to": "steals+.6"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN?!",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "again",
+        "to": "number"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "No. 5",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "number"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "wins"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Five steals and a touchdown catch, in one season. In the Super Bowl era, only one other man did that. Deion Sanders. So yes...",
+   "shots": [
+    {
+     "hit": "deion",
+     "bg": "gridiron night",
+     "items": [
+      [
+       "trav",
+       {
+        "x": -210,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "only",
+          "think"
+         ],
+         [
+          "deion",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "only",
+          "flat"
+         ],
+         [
+          "deion",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "deion",
+       {
+        "x": 210,
+        "s": 0.96,
+        "flip": 1,
+        "at": "deion",
+        "pop": 1,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 + 1",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "to": "only"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY 1 OTHER",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "only",
+        "to": "deion"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DEION, 1993",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "deion"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-hunter-s1.narrator.mp3",
+  "words": "fs-hunter-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
