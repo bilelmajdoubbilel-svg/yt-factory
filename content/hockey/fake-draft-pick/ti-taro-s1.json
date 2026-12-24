@@ -5,74 +5,851 @@
  "id": "ti-taro-s1",
  "title": "This NHL Draft Pick Did Not Exist #shorts",
  "summary": "In 1974 the Buffalo Sabres drafted Taro Tsujimoto of the Tokyo Katanas with pick 183. He was invented by general manager Punch Imlach, who was tired of the long draft by phone. The NHL now lists the pick as an invalid claim.",
- "tags": ["taro tsujimoto", "buffalo sabres", "nhl draft", "punch imlach", "nhl", "hockey stories", "fake player", "hockey history"],
+ "tags": [
+  "taro tsujimoto",
+  "buffalo sabres",
+  "nhl draft",
+  "punch imlach",
+  "nhl",
+  "hockey stories",
+  "fake player",
+  "hockey history"
+ ],
  "sources": [
   "The invented pick, round 11, number 183, the draft by phone over three days, the name from a grocery, the Tokyo Katanas, the chant, the 2011 card (Wikipedia): https://en.wikipedia.org/wiki/Taro_Tsujimoto",
   "Nobody knew it was a joke until training camp; the league made the pick invalid (The Hockey Writers): https://thehockeywriters.com/taro-tsujimoto-drafted/"
  ],
- "thumbnail": {"words": [["WHO IS", "white"], ["THIS?!", "yellow"]], "colors": ["#2F6FD0", "#0B1A44"], "items": [["taro", {"x": 0, "pose": "arms", "face": "smug"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHO IS",
+    "white"
+   ],
+   [
+    "THIS?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#0B1A44"
+  ],
+  "items": [
+   [
+    "taro",
+    {
+     "x": 0,
+     "pose": "arms",
+     "face": "smug"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "taro": {"base": "hk-blue", "c1": "#1D3F8F", "band": "#F2B632", "cuff": "#F2B632", "leg": "#1D3F8F", "hat": null, "hatc": "#1D3F8F", "num": "74", "skin": 1, "hairc": 1},
-  "boss": {"base": "suit", "c1": "#5A4630", "leg": "#4A3A2A", "tie": "#F2B632", "hat": "fedora", "hatc": "#4A3A2A", "fat": 1},
-  "nhl": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "glasses": 1, "hairc": 5},
-  "rep": {"base": "man", "c1": "#6CB07A"},
-  "rep2": {"base": "woman"},
-  "shop": {"base": "man2", "c1": "#F4F6FB", "apron": 1, "skin": 1, "hairc": 1},
-  "fan": {"base": "man", "c1": "#1D3F8F"},
-  "fan2": {"base": "woman", "c1": "#F2B632"}
+  "taro": {
+   "base": "hk-blue",
+   "c1": "#1D3F8F",
+   "band": "#F2B632",
+   "cuff": "#F2B632",
+   "leg": "#1D3F8F",
+   "hat": null,
+   "hatc": "#1D3F8F",
+   "num": "74",
+   "skin": 1,
+   "hairc": 1
+  },
+  "boss": {
+   "base": "suit",
+   "c1": "#5A4630",
+   "leg": "#4A3A2A",
+   "tie": "#F2B632",
+   "hat": "fedora",
+   "hatc": "#4A3A2A",
+   "fat": 1
+  },
+  "nhl": {
+   "base": "suit",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "glasses": 1,
+   "hairc": 5
+  },
+  "rep": {
+   "base": "man",
+   "c1": "#6CB07A"
+  },
+  "rep2": {
+   "base": "woman"
+  },
+  "shop": {
+   "base": "man2",
+   "c1": "#F4F6FB",
+   "apron": 1,
+   "skin": 1,
+   "hairc": 1
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#1D3F8F"
+  },
+  "fan2": {
+   "base": "woman",
+   "c1": "#F2B632"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "In {1974|nineteen seventy-four}, an NHL team drafted a player, who did not exist.", "shots": [
-    {"hit": "exist", "snd": [["crowd", "drafted", 0.4], ["cc0:glitch-soft-1", "exist", 0.7]], "bg": "rink", "items": [
-     ["taro", {"x": 0, "s": 1.08, "pose": [[0, "hips"], ["player", "arms"]], "face": [[0, "smug"], ["player", "happy"]], "to": "exist"}],
-     ["taro", {"x": 0, "s": 1.08, "sil": 1, "pose": "arms", "at": "exist"}],
-     ["text", {"s": "?", "y": -700, "px": 360, "col": "cream", "pop": 1, "at": "exist"}],
-     ["text", {"s": "DRAFTED!", "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "drafted", "to": "exist"}],
-     ["text", {"s": "NOT REAL", "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "exist"}]]}]},
-  {"type": "toon", "narration": "The draft was by phone. Twenty-five rounds. Three days. And the boss in Buffalo, was bored.", "shots": [
-    {"snd": [["ring", 0.05, 0.4]], "bg": {"place": "room", "wall": "#5F6F4A", "floor": "#4A3A2A"}, "items": [
-     ["table", {"x": 170, "y": 20, "w": 560, "h": 300}],
-     ["phone", {"x": 200, "y": -330, "s": 1.05, "ring": 1}],
-     ["boss", {"x": -230, "s": 1, "pose": [[0, "phone"], ["three", "think"], ["bored", "cover"]], "face": [[0, "flat"], ["three", "tired"], ["bored", "sleep"]]}],
-     ["num", {"v": [["twenty-five", 1], ["rounds", 25]], "fmt": "ROUND #", "y": -1110, "px": 170, "col": "cap", "at": "twenty-five", "to": "three"}],
-     ["text", {"s": "3 DAYS", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "three", "to": "bored"}],
-     ["text", {"s": "ZZZ...", "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "bored"}]]}]},
-  {"type": "toon", "narration": "So he picks Taro Tsujimoto. Of the Tokyo Katanas. The NHL says: okay. And writes it down.", "shots": [
-    {"bg": "plain", "items": [
-     ["taro", {"x": 0, "s": 1, "pose": [[0, "slap"], ["tokyo", "arms"]], "face": [[0, "smug"], ["tokyo", "happy"]]}],
-     ["text", {"s": "TARO TSUJIMOTO", "y": -1110, "px": 112, "col": "cap", "pop": 1, "at": "taro", "to": "tokyo"}],
-     ["text", {"s": "TOKYO KATANAS", "y": -1110, "px": 116, "col": "good", "pop": 1, "at": "tokyo"}]]},
-    {"at": "the#2", "hit": "writes", "snd": [["cc0:pencil-write", "writes", 0.8]], "bg": {"place": "room", "wall": "#23406B", "floor": "#16294A"}, "items": [
-     ["paper", {"x": 170, "y": -640, "w": 520, "h": 560, "top": "NHL DRAFT", "head": "No. 183", "px": 120, "rows": 3}],
-     ["text", {"s": "TARO T.", "x": 170, "y": -520, "px": 88, "col": "ink", "sw": 0, "at": "writes", "pop": 1}],
-     ["nhl", {"x": -230, "s": 0.98, "pose": [["start", "read"], ["okay", "hold"], ["writes", "point"]], "face": [["start", "focus"], ["okay", "flat"]]}]]}]},
-  {"type": "toon", "narration": "But there is no Taro. They borrowed the name, from a grocery store.", "shots": [
-    {"hit": "no", "bg": {"place": "street", "time": "day"}, "items": [
-     ["sign", {"x": 215, "y": -340, "s": "TSUJIMOTO'S|GROCERY", "px": 70, "post": 360}],
-     ["shop", {"x": -150, "s": 0.92, "pose": [[0, "stand"], ["borrowed", "wave"]], "face": [[0, "flat"], ["borrowed", "happy"]]}],
-     ["taro", {"x": -380, "s": 0.76, "sil": 1, "pose": "shrug", "to": "borrowed"}],
-     ["cross", {"x": -380, "y": -400, "size": 130, "at": "no", "to": "borrowed"}],
-     ["text", {"s": "NO TARO", "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": 0.3, "to": "borrowed"}],
-     ["text", {"s": "OH, HELLO", "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "borrowed"}]]}]},
-  {"type": "toon", "narration": "Reporters ask: when can we meet him? The boss says: training camp. So camp opens. And, no Taro.", "shots": [
-    {"hit": "no", "snd": [["cc0:question", "when", 0.5], ["cc0:dry-thud", "no", 0.6]], "bg": {"place": "room", "wall": "#1F3F8A", "floor": "#0F2050", "lockers": "#2F5FC2"}, "items": [
-     ["rep", {"x": -330, "s": 0.86, "pose": [[0, "up"], ["camp#2", "point"], ["no", "shrug"]], "face": [[0, "happy"], ["no", "flat"]]}],
-     ["rep2", {"x": -110, "y": 20, "s": 0.86, "pose": [[0, "hold"], ["camp#2", "think"], ["no", "shrug"]], "face": [[0, "happy"], ["no", "shy"]]}],
-     ["boss", {"x": 250, "s": 0.95, "flip": 1, "pose": [[0, "wave"], ["no", "cover"]], "face": [[0, "happy"], ["no", "worry"]]}],
-     ["bubble", {"s": "SOON!", "x": 60, "y": -1110, "px": 130, "pop": 1, "at": "training", "to": "opens", "tail": 1}],
-     ["text", {"s": "NO TARO", "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "no"}]]}]},
-  {"type": "toon", "narration": "He had to admit it. The NHL did not laugh. Today, their book says: pick {183|one eighty-three}. Invalid claim.", "shots": [
-    {"hit": "invalid", "snd": [["cc0:stamp-thud", "invalid", 0.8]], "bg": {"place": "room", "wall": "#23406B", "floor": "#16294A"}, "items": [
-     ["paper", {"x": 160, "y": -660, "w": 560, "h": 560, "top": "NHL DRAFT 1974", "head": "No. 183", "px": 120, "rows": 3}],
-     ["stamp", {"s": "INVALID", "x": 700, "y": 830, "px": 96, "at": "invalid"}],
-     ["nhl", {"x": -240, "s": 1, "pose": [[0, "cross"], ["today", "point"]], "face": [[0, "angry"], ["today", "flat"]]}]]}]},
-  {"type": "toon", "narration": "But the fans loved him. They chanted: we want Taro! He even got a hockey card. Not bad for a man, who...", "shots": [
-    {"snd": [["crowd", "we", 0.7], ["cc0:success-1", "card", 0.5]], "bg": "rink", "items": [
-     ["crowd", {"x": 0, "y": -60, "n": 6, "gap": 190}],
-     ["bubble", {"s": "WE WANT|TARO!", "x": -40, "y": -1110, "px": 130, "pop": 1, "at": "we", "to": "he"}],
-     ["confetti", {}],
-     ["paper", {"x": 0, "y": -700, "w": 460, "h": 620, "top": "HOCKEY CARD", "head": "", "rows": 0, "at": "card", "pop": 1}],
-     ["taro", {"x": 0, "y": -470, "s": 0.5, "at": "card", "pop": 1, "pose": "slap", "face": "smug"}],
-     ["text", {"s": "TARO", "y": -1080, "px": 130, "col": "cap", "pop": 1, "at": "card"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "In {1974|nineteen seventy-four}, an NHL team drafted a player, who did not exist.",
+   "shots": [
+    {
+     "hit": "exist",
+     "snd": [
+      [
+       "crowd",
+       "drafted",
+       0.4
+      ],
+      [
+       "cc0:glitch-soft-1",
+       "exist",
+       0.7
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "taro",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "player",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "player",
+          "happy"
+         ]
+        ],
+        "to": "exist"
+       }
+      ],
+      [
+       "taro",
+       {
+        "x": 0,
+        "s": 1.08,
+        "sil": 1,
+        "pose": "arms",
+        "at": "exist"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "y": -700,
+        "px": 360,
+        "col": "cream",
+        "pop": 1,
+        "at": "exist"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DRAFTED!",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "drafted",
+        "to": "exist"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT REAL",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "exist"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The draft was by phone. Twenty-five rounds. Three days. And the boss in Buffalo, was bored.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "ring",
+       0.05,
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5F6F4A",
+      "floor": "#4A3A2A"
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 170,
+        "y": 20,
+        "w": 560,
+        "h": 300
+       }
+      ],
+      [
+       "phone",
+       {
+        "x": 200,
+        "y": -330,
+        "s": 1.05,
+        "ring": 1
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "three",
+          "think"
+         ],
+         [
+          "bored",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "three",
+          "tired"
+         ],
+         [
+          "bored",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "twenty-five",
+          1
+         ],
+         [
+          "rounds",
+          25
+         ]
+        ],
+        "fmt": "ROUND #",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "at": "twenty-five",
+        "to": "three"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 DAYS",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "three",
+        "to": "bored"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ZZZ...",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "bored"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he picks Taro Tsujimoto. Of the Tokyo Katanas. The NHL says: okay. And writes it down.",
+   "shots": [
+    {
+     "bg": "plain",
+     "items": [
+      [
+       "taro",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "slap"
+         ],
+         [
+          "tokyo",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "tokyo",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TARO TSUJIMOTO",
+        "y": -1110,
+        "px": 112,
+        "col": "cap",
+        "pop": 1,
+        "at": "taro",
+        "to": "tokyo"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOKYO KATANAS",
+        "y": -1110,
+        "px": 116,
+        "col": "good",
+        "pop": 1,
+        "at": "tokyo"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "the#2",
+     "hit": "writes",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "writes",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#23406B",
+      "floor": "#16294A"
+     },
+     "items": [
+      [
+       "paper",
+       {
+        "x": 170,
+        "y": -640,
+        "w": 520,
+        "h": 560,
+        "top": "NHL DRAFT",
+        "head": "No. 183",
+        "px": 120,
+        "rows": 3
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TARO T.",
+        "x": 170,
+        "y": -520,
+        "px": 88,
+        "col": "ink",
+        "sw": 0,
+        "at": "writes",
+        "pop": 1
+       }
+      ],
+      [
+       "nhl",
+       {
+        "x": -230,
+        "s": 0.98,
+        "pose": [
+         [
+          "start",
+          "read"
+         ],
+         [
+          "okay",
+          "hold"
+         ],
+         [
+          "writes",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "okay",
+          "flat"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But there is no Taro. They borrowed the name, from a grocery store.",
+   "shots": [
+    {
+     "hit": "no",
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "sign",
+       {
+        "x": 215,
+        "y": -340,
+        "s": "TSUJIMOTO'S|GROCERY",
+        "px": 70,
+        "post": 360
+       }
+      ],
+      [
+       "shop",
+       {
+        "x": -150,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "borrowed",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "borrowed",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "taro",
+       {
+        "x": -380,
+        "s": 0.76,
+        "sil": 1,
+        "pose": "shrug",
+        "to": "borrowed"
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": -380,
+        "y": -400,
+        "size": 130,
+        "at": "no",
+        "to": "borrowed"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO TARO",
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": 0.3,
+        "to": "borrowed"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH, HELLO",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "borrowed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Reporters ask: when can we meet him? The boss says: training camp. So camp opens. And, no Taro.",
+   "shots": [
+    {
+     "hit": "no",
+     "snd": [
+      [
+       "cc0:question",
+       "when",
+       0.5
+      ],
+      [
+       "cc0:dry-thud",
+       "no",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#1F3F8A",
+      "floor": "#0F2050",
+      "lockers": "#2F5FC2"
+     },
+     "items": [
+      [
+       "rep",
+       {
+        "x": -330,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "camp#2",
+          "point"
+         ],
+         [
+          "no",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "rep2",
+       {
+        "x": -110,
+        "y": 20,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "camp#2",
+          "think"
+         ],
+         [
+          "no",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 250,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "no",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "SOON!",
+        "x": 60,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "at": "training",
+        "to": "opens",
+        "tail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO TARO",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He had to admit it. The NHL did not laugh. Today, their book says: pick {183|one eighty-three}. Invalid claim.",
+   "shots": [
+    {
+     "hit": "invalid",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "invalid",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#23406B",
+      "floor": "#16294A"
+     },
+     "items": [
+      [
+       "paper",
+       {
+        "x": 160,
+        "y": -660,
+        "w": 560,
+        "h": 560,
+        "top": "NHL DRAFT 1974",
+        "head": "No. 183",
+        "px": 120,
+        "rows": 3
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "INVALID",
+        "x": 700,
+        "y": 830,
+        "px": 96,
+        "at": "invalid"
+       }
+      ],
+      [
+       "nhl",
+       {
+        "x": -240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "today",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "today",
+          "flat"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the fans loved him. They chanted: we want Taro! He even got a hockey card. Not bad for a man, who...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       "we",
+       0.7
+      ],
+      [
+       "cc0:success-1",
+       "card",
+       0.5
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": -60,
+        "n": 6,
+        "gap": 190
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WE WANT|TARO!",
+        "x": -40,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "at": "we",
+        "to": "he"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -700,
+        "w": 460,
+        "h": 620,
+        "top": "HOCKEY CARD",
+        "head": "",
+        "rows": 0,
+        "at": "card",
+        "pop": 1
+       }
+      ],
+      [
+       "taro",
+       {
+        "x": 0,
+        "y": -470,
+        "s": 0.5,
+        "at": "card",
+        "pop": 1,
+        "pose": "slap",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TARO",
+        "y": -1080,
+        "px": 130,
+        "col": "cap",
+        "pop": 1,
+        "at": "card"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-taro-s1.narrator.mp3",
+  "words": "ti-taro-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

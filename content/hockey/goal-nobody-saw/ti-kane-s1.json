@@ -5,65 +5,737 @@
  "id": "ti-kane-s1",
  "title": "He Won the Stanley Cup and Nobody Believed Him #shorts",
  "summary": "Patrick Kane's overtime goal won Chicago the 2010 Stanley Cup, but almost nobody saw the puck go in. He celebrated alone while teammates, his goalie and the officials tried to work out what happened. Video showed the puck in the back of the net.",
- "tags": ["patrick kane", "chicago blackhawks", "stanley cup", "2010 stanley cup final", "nhl", "overtime goal", "hockey stories", "hockey history"],
+ "tags": [
+  "patrick kane",
+  "chicago blackhawks",
+  "stanley cup",
+  "2010 stanley cup final",
+  "nhl",
+  "overtime goal",
+  "hockey stories",
+  "hockey history"
+ ],
  "sources": [
   "4:10 of overtime, first Cup since 1961, the back pad of the net, 'Is it in?', the bad dreams (NHL.com): https://www.nhl.com/blackhawks/news/2010-rewind-inside-the-game-winner-316640920",
   "A teammate went back to play, Kane threw the gloves off, the officials used the video (ESPN): https://www.espn.com/nhl/story/_/id/29284774"
  ],
- "thumbnail": {"words": [["IS IT", "white"], ["IN?!", "yellow"]], "colors": ["#D2342C", "#2A0410"], "items": [["kane", {"x": -150, "pose": "cheer", "face": "scream"}], ["ref", {"x": 190, "y": 10, "flip": true, "pose": "think", "face": "worry"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "IS IT",
+    "white"
+   ],
+   [
+    "IN?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#D2342C",
+   "#2A0410"
+  ],
+  "items": [
+   [
+    "kane",
+    {
+     "x": -150,
+     "pose": "cheer",
+     "face": "scream"
+    }
+   ],
+   [
+    "ref",
+    {
+     "x": 190,
+     "y": 10,
+     "flip": true,
+     "pose": "think",
+     "face": "worry"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "kane": {"base": "hk-red", "c1": "#C8262E", "band": "#26232F", "num": "88", "leg": "#26232F", "hairc": 2, "skin": 0},
-  "mate": {"base": "hk-red", "band": "#26232F", "num": "7", "leg": "#26232F", "hat": "hockey", "hatc": "#26232F", "skin": 0},
-  "mate2": {"base": "hk-red", "band": "#26232F", "num": "24", "leg": "#26232F", "hat": "hockey", "hatc": "#26232F", "skin": 3},
-  "gk": {"base": "goalie-red", "num": "31", "hat": "mask"},
-  "phg": {"base": "goalie-red", "c1": "#F08A3A", "num": "49", "hat": "mask"},
-  "ref": {"base": "ref"}
+  "kane": {
+   "base": "hk-red",
+   "c1": "#C8262E",
+   "band": "#26232F",
+   "num": "88",
+   "leg": "#26232F",
+   "hairc": 2,
+   "skin": 0
+  },
+  "mate": {
+   "base": "hk-red",
+   "band": "#26232F",
+   "num": "7",
+   "leg": "#26232F",
+   "hat": "hockey",
+   "hatc": "#26232F",
+   "skin": 0
+  },
+  "mate2": {
+   "base": "hk-red",
+   "band": "#26232F",
+   "num": "24",
+   "leg": "#26232F",
+   "hat": "hockey",
+   "hatc": "#26232F",
+   "skin": 3
+  },
+  "gk": {
+   "base": "goalie-red",
+   "num": "31",
+   "hat": "mask"
+  },
+  "phg": {
+   "base": "goalie-red",
+   "c1": "#F08A3A",
+   "num": "49",
+   "hat": "mask"
+  },
+  "ref": {
+   "base": "ref"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He just won the Stanley Cup. And he's the only one, who knows it.", "shots": [
-    {"hit": "only", "snd": [["cc0:question", "only", 0.6]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["kane", {"x": [[0, -320], ["only", 60]], "s": 1.02, "pose": [[0, "run"], ["only", "cheer"]], "face": "yell"}],
-     ["mate", {"x": -330, "s": 0.84, "at": "only", "pop": 1, "pose": "shrug", "face": "worry"}],
-     ["ref", {"x": 350, "s": 0.84, "flip": 1, "at": "only", "pop": 1, "pose": "think", "face": "flat"}],
-     ["text", {"s": "WE WON!", "y": -1110, "px": 190, "col": "good", "pop": 1, "to": "only"}],
-     ["text", {"s": "...HUH?", "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "only"}]]}]},
-  {"type": "toon", "narration": "{2010|Twenty ten}. Overtime. The next goal wins everything. Chicago has waited forty-nine years.", "shots": [
-    {"hit": "forty-nine", "bg": {"place": "rink", "time": "night"}, "items": [
-     ["kane", {"x": -200, "s": 0.97, "pose": [[0, "skate"], ["chicago", "sad"]], "face": [[0, "focus"], ["chicago", "tired"]]}],
-     ["phg", {"x": 250, "s": 0.88, "flip": 1, "pose": "goalie", "face": "focus"}],
-     ["text", {"s": "OVERTIME", "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "overtime", "to": "forty-nine"}],
-     ["text", {"s": "49 YEARS", "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "forty-nine"}]]}]},
-  {"type": "toon", "narration": "Patrick Kane shoots, from a crazy angle. And the puck, is gone. No light. No whistle. Where is it?", "shots": [
-    {"hit": "gone", "snd": [["puck", "shoots", 0.8]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["goal", {"x": 230, "y": -30, "w": 560, "h": 440}],
-     ["phg", {"x": 210, "s": 0.86, "flip": 1, "pose": [[0, "goalie"], ["gone", "crouch"], ["where", "shrug"]], "face": [[0, "focus"], ["where", "worry"]]}],
-     ["kane", {"x": -270, "s": 0.95, "pose": [[0, "windup"], ["shoots", "slap"], ["puck", "stand"]], "face": [[0, "focus"], ["puck", "shock"]], "hold": ["stick", {}, "both"]}],
-     ["ball", {"kind": "puck", "size": 34, "trail": 1, "fly": ["shoots", "crazy", [-130, -30], [150, -90], 10], "at": "shoots", "to": "puck"}],
-     ["text", {"s": "WHERE?!", "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "where"}]]}]},
-  {"type": "toon", "narration": "Kane throws off his gloves, and runs. Across the ice. Alone. Screaming.", "shots": [
-    {"snd": [["skate", "runs", 0.5]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["kane", {"x": [[0, -420], ["screaming", 240]], "s": 1, "pose": [[0, "run"], ["screaming", "cheer"]], "face": "yell"}],
-     ["parcel", {"x": -300, "y": 0, "s": 0.01}],
-     ["text", {"s": "AAAAH!", "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "screaming"}]]}]},
-  {"type": "toon", "narration": "His friends just stare. One goes back to defend. His own goalie asks: is it in? Is it in?", "shots": [
-    {"hit": "is", "bg": {"place": "rink", "time": "night"}, "items": [
-     ["mate", {"x": -300, "s": 0.9, "pose": [[0, "stand"], ["one", "skate"]], "face": [[0, "worry"], ["one", "focus"]]}],
-     ["mate2", {"x": -60, "s": 0.88, "pose": "shrug", "face": "shock"}],
-     ["gk", {"x": 260, "s": 0.92, "flip": 1, "pose": [[0, "goalie"], ["is", "stand"]], "face": "worry"}],
-     ["bubble", {"s": "IS IT IN?", "x": 90, "y": -1110, "px": 130, "pop": 1, "at": "is", "tail": 1}]]}]},
-  {"type": "toon", "narration": "They check the video. The puck was hidden, in the pad, at the back of the net. He was right. Chicago, champions!", "shots": [
-    {"hit": "hidden", "snd": [["cc0:countdown-beeps-3-2-1", 0.1, 0.4], ["cc0:success-1", "hidden", 0.6]], "bg": "plain", "items": [
-     ["board", {"x": 0, "y": -700, "w": 820, "h": 520, "label": "VIDEO REPLAY", "v": [[0, "..."], ["hidden", "IN!"]]}],
-     ["ref", {"x": 0, "y": 40, "s": 0.62, "pose": [[0, "think"], ["right", "up"]], "face": [[0, "focus"], ["right", "yell"]]}]]},
-    {"at": "chicago", "hit": "champions", "snd": [["crowd", "chicago", 0.7]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["kane", {"x": 0, "s": 0.88, "pose": "lift", "face": "yell"}],
-     ["cup", {"x": 14, "y": -752, "s": 0.6}],
-     ["confetti", {}],
-     ["text", {"s": "CHAMPIONS", "y": -1190, "px": 140, "col": "good", "pop": 1}]]}]},
-  {"type": "toon", "narration": "And later, he had bad dreams. That it never went in. Imagine that. You win the Stanley Cup. And...", "shots": [
-    {"bg": {"place": "room", "wall": "#23305E", "floor": "#141D3A"}, "items": [
-     ["bed", {"x": 40, "y": 20}],
-     ["kane", {"x": 60, "y": -190, "s": 0.8, "pose": "lie", "face": [[0, "sleep"], ["never", "shock"]]}],
-     ["thought", {"x": 60, "y": -840, "w": 620, "h": 360, "at": "dreams", "items": [["text", {"s": "NO GOAL", "y": 30, "px": 110, "col": "bad"}]]}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He just won the Stanley Cup. And he's the only one, who knows it.",
+   "shots": [
+    {
+     "hit": "only",
+     "snd": [
+      [
+       "cc0:question",
+       "only",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "kane",
+       {
+        "x": [
+         [
+          0,
+          -320
+         ],
+         [
+          "only",
+          60
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "only",
+          "cheer"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "mate",
+       {
+        "x": -330,
+        "s": 0.84,
+        "at": "only",
+        "pop": 1,
+        "pose": "shrug",
+        "face": "worry"
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 350,
+        "s": 0.84,
+        "flip": 1,
+        "at": "only",
+        "pop": 1,
+        "pose": "think",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WE WON!",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "to": "only"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...HUH?",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "only"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{2010|Twenty ten}. Overtime. The next goal wins everything. Chicago has waited forty-nine years.",
+   "shots": [
+    {
+     "hit": "forty-nine",
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "kane",
+       {
+        "x": -200,
+        "s": 0.97,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "chicago",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "chicago",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "phg",
+       {
+        "x": 250,
+        "s": 0.88,
+        "flip": 1,
+        "pose": "goalie",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OVERTIME",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "overtime",
+        "to": "forty-nine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "49 YEARS",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty-nine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Patrick Kane shoots, from a crazy angle. And the puck, is gone. No light. No whistle. Where is it?",
+   "shots": [
+    {
+     "hit": "gone",
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 230,
+        "y": -30,
+        "w": 560,
+        "h": 440
+       }
+      ],
+      [
+       "phg",
+       {
+        "x": 210,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "gone",
+          "crouch"
+         ],
+         [
+          "where",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "where",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "kane",
+       {
+        "x": -270,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "shoots",
+          "slap"
+         ],
+         [
+          "puck",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "puck",
+          "shock"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 34,
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "crazy",
+         [
+          -130,
+          -30
+         ],
+         [
+          150,
+          -90
+         ],
+         10
+        ],
+        "at": "shoots",
+        "to": "puck"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHERE?!",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "where"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Kane throws off his gloves, and runs. Across the ice. Alone. Screaming.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "skate",
+       "runs",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "kane",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "screaming",
+          240
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "screaming",
+          "cheer"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "parcel",
+       {
+        "x": -300,
+        "y": 0,
+        "s": 0.01
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AAAAH!",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "screaming"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His friends just stare. One goes back to defend. His own goalie asks: is it in? Is it in?",
+   "shots": [
+    {
+     "hit": "is",
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "mate",
+       {
+        "x": -300,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "one",
+          "skate"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "one",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "mate2",
+       {
+        "x": -60,
+        "s": 0.88,
+        "pose": "shrug",
+        "face": "shock"
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 260,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "is",
+          "stand"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "IS IT IN?",
+        "x": 90,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "at": "is",
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They check the video. The puck was hidden, in the pad, at the back of the net. He was right. Chicago, champions!",
+   "shots": [
+    {
+     "hit": "hidden",
+     "snd": [
+      [
+       "cc0:countdown-beeps-3-2-1",
+       0.1,
+       0.4
+      ],
+      [
+       "cc0:success-1",
+       "hidden",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "board",
+       {
+        "x": 0,
+        "y": -700,
+        "w": 820,
+        "h": 520,
+        "label": "VIDEO REPLAY",
+        "v": [
+         [
+          0,
+          "..."
+         ],
+         [
+          "hidden",
+          "IN!"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 0,
+        "y": 40,
+        "s": 0.62,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "right",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "right",
+          "yell"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "at": "chicago",
+     "hit": "champions",
+     "snd": [
+      [
+       "crowd",
+       "chicago",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "kane",
+       {
+        "x": 0,
+        "s": 0.88,
+        "pose": "lift",
+        "face": "yell"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 14,
+        "y": -752,
+        "s": 0.6
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS",
+        "y": -1190,
+        "px": 140,
+        "col": "good",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And later, he had bad dreams. That it never went in. Imagine that. You win the Stanley Cup. And...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#23305E",
+      "floor": "#141D3A"
+     },
+     "items": [
+      [
+       "bed",
+       {
+        "x": 40,
+        "y": 20
+       }
+      ],
+      [
+       "kane",
+       {
+        "x": 60,
+        "y": -190,
+        "s": 0.8,
+        "pose": "lie",
+        "face": [
+         [
+          0,
+          "sleep"
+         ],
+         [
+          "never",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "thought",
+       {
+        "x": 60,
+        "y": -840,
+        "w": 620,
+        "h": 360,
+        "at": "dreams",
+        "items": [
+         [
+          "text",
+          {
+           "s": "NO GOAL",
+           "y": 30,
+           "px": 110,
+           "col": "bad"
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-kane-s1.narrator.mp3",
+  "words": "ti-kane-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

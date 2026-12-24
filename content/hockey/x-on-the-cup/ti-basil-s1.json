@@ -5,71 +5,756 @@
  "id": "ti-basil-s1",
  "title": "Why Is a Name Crossed Out on the Stanley Cup? #shorts",
  "summary": "After Edmonton's 1984 title, owner Peter Pocklington had his father Basil's name engraved on the Stanley Cup. He had nothing to do with the team, and the name was covered with X's.",
- "tags": ["stanley cup", "edmonton oilers", "wayne gretzky", "peter pocklington", "nhl", "hockey stories", "hockey history", "trophy"],
+ "tags": [
+  "stanley cup",
+  "edmonton oilers",
+  "wayne gretzky",
+  "peter pocklington",
+  "nhl",
+  "hockey stories",
+  "hockey history",
+  "trophy"
+ ],
  "sources": [
   "Basil Pocklington had nothing to do with the championship, the name was chiseled over with X's, Peter blamed a mix-up (AP on NBC Sports): https://www.nbcsports.com/nhl/news/hurricanes-owner-tom-dundon-is-getting-stanley-cup-engraving-criticism-hes-not-the-first-to-do-it",
   "How the name got on the list, and 'Dad was quite annoyed' (Oilersnation): https://oilersnation.com/news/edmonton-oilers-peter-pocklington-basil-stanley-cup-engraving-controversy"
  ],
- "thumbnail": {"words": [["WHO IS", "white"], ["XXXXX?", "red"]], "colors": ["#F08A3A", "#4A1A05"], "items": [["cup", {"x": 170, "y": -180, "s": 1.15}], ["gre", {"x": -130, "pose": "think", "face": "worry"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHO IS",
+    "white"
+   ],
+   [
+    "XXXXX?",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#F08A3A",
+   "#4A1A05"
+  ],
+  "items": [
+   [
+    "cup",
+    {
+     "x": 170,
+     "y": -180,
+     "s": 1.15
+    }
+   ],
+   [
+    "gre",
+    {
+     "x": -130,
+     "pose": "think",
+     "face": "worry"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "gre": {"base": "hk-white", "c1": "#F4F6FB", "band": "#F08A3A", "cuff": "#1D4FA3", "num": "99", "numc": "#1D4FA3", "leg": "#1D4FA3", "hairc": 4},
-  "own": {"base": "suit", "c1": "#5A6B8A", "leg": "#3A4560", "tie": "#F08A3A", "hairc": 1, "beard": 1},
-  "dad": {"base": "man", "c1": "#8A6A4A", "leg": "#4A3A30", "hairc": 5, "glasses": 1, "skin": 0},
-  "eng": {"base": "worker", "c1": "#4A6B5A"},
-  "fan": {"base": "man", "c1": "#1D4FA3"},
-  "fan2": {"base": "woman", "c1": "#F08A3A"}
+  "gre": {
+   "base": "hk-white",
+   "c1": "#F4F6FB",
+   "band": "#F08A3A",
+   "cuff": "#1D4FA3",
+   "num": "99",
+   "numc": "#1D4FA3",
+   "leg": "#1D4FA3",
+   "hairc": 4
+  },
+  "own": {
+   "base": "suit",
+   "c1": "#5A6B8A",
+   "leg": "#3A4560",
+   "tie": "#F08A3A",
+   "hairc": 1,
+   "beard": 1
+  },
+  "dad": {
+   "base": "man",
+   "c1": "#8A6A4A",
+   "leg": "#4A3A30",
+   "hairc": 5,
+   "glasses": 1,
+   "skin": 0
+  },
+  "eng": {
+   "base": "worker",
+   "c1": "#4A6B5A"
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#1D4FA3"
+  },
+  "fan2": {
+   "base": "woman",
+   "c1": "#F08A3A"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Look closely at the Stanley Cup. One name, is crossed out. Just X's.", "shots": [
-    {"hit": "crossed", "snd": [["cc0:stamp-thud", "crossed", 0.8]], "bg": "plain", "items": [
-     ["glow", {"x": 0, "y": -520, "size": 700, "col": "160,200,255"}],
-     ["cup", {"x": 0, "y": 30, "s": 1.75}],
-     ["text", {"s": "BASIL P.", "y": -190, "px": 70, "col": "ink", "sw": 0}],
-     ["text", {"s": "XXXXXXXX", "y": -184, "px": 78, "col": "#D2342C", "sw": 6, "at": "crossed", "pop": 1}],
-     ["text", {"s": "WHY?!", "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "just"}]]}]},
-  {"type": "toon", "narration": "When you win it, they put your name on it. Forever. Players. Coaches. Bosses.", "shots": [
-    {"snd": [["cc0:bell-ding", "name", 0.5]], "bg": "rink", "items": [
-     ["cup", {"x": 0, "y": 0, "s": 1.15}],
-     ["gre", {"x": -280, "s": 0.85, "pose": [[0, "stand"], ["name", "up"]], "face": [[0, "happy"], ["forever", "yell"]]}],
-     ["own", {"x": 290, "s": 0.85, "flip": 1, "at": "bosses", "pop": 1, "pose": "hips", "face": "smug"}],
-     ["text", {"s": "FOREVER", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "forever"}]]}]},
-  {"type": "toon", "narration": "{1984|Nineteen eighty-four}. Edmonton wins. Wayne Gretzky's first Cup. And the owner sends the list of names.", "shots": [
-    {"snd": [["crowd", 0.05, 0.6], ["cc0:paper-handle-1", "list", 0.6]], "bg": "rink", "items": [
-     ["gre", {"x": -150, "s": 0.95, "pose": [[0, "arms"], ["cup", "lift"]], "face": "yell"}],
-     ["cup", {"x": -130, "y": -770, "s": 0.6, "at": 0}],
-     ["confetti", {"to": "owner"}],
-     ["own", {"x": 280, "s": 0.92, "flip": 1, "at": "owner", "slide": "r", "pose": "read", "face": "smug"}],
-     ["paper", {"x": 250, "y": -820, "w": 320, "h": 300, "top": "NAMES", "rows": 5, "at": "list", "pop": 1}],
-     ["text", {"s": "1984", "y": -1110, "px": 210, "col": "cap", "pop": 1, "to": "owner"}]]}]},
-  {"type": "toon", "narration": "And next to the stars, there's a name nobody knows. Basil. Who is Basil? A goalie? A coach?", "shots": [
-    {"hit": "basil", "snd": [["cc0:question", "who", 0.6]], "bg": "plain", "items": [
-     ["paper", {"x": 0, "y": -600, "w": 760, "h": 700, "top": "1984 CHAMPIONS", "head": "", "rows": 0}],
-     ["text", {"s": "GRETZKY", "y": -740, "px": 88, "col": "ink", "sw": 0, "at": 0.05, "pop": 1}],
-     ["text", {"s": "MESSIER", "y": -620, "px": 88, "col": "ink", "sw": 0, "at": 0.3, "pop": 1}],
-     ["text", {"s": "KURRI", "y": -500, "px": 88, "col": "ink", "sw": 0, "at": 0.6, "pop": 1}],
-     ["text", {"s": "BASIL ???", "y": -360, "px": 88, "col": "#D2342C", "sw": 0, "at": "basil", "pop": 1}],
-     ["text", {"s": "WHO?!", "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "who"}]]}]},
-  {"type": "toon", "narration": "No. Basil is the owner's dad.", "shots": [
-    {"hit": "dad", "snd": [["cc0:pop-2", "basil", 0.6]], "bg": "rink", "items": [
-     ["dad", {"x": -160, "s": 1, "at": "basil", "pop": 1, "pose": [["basil", "stand"], ["dad", "wave"]], "face": [["basil", "flat"], ["dad", "happy"]]}],
-     ["own", {"x": 220, "s": 0.95, "flip": 1, "pose": [[0, "hips"], ["dad", "shrug"]], "face": [[0, "smug"], ["dad", "shy"]]}],
-     ["text", {"s": "HI, DAD!", "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "dad"}]]}]},
-  {"type": "toon", "narration": "He had nothing to do with the team. But you can't erase a trophy. So they hammer over his name. X. X. X. X.", "shots": [
-    {"hit": ["x", "x#2", "x#3", "x#4"], "snd": [["cc0:impact-wood-light", "x", 0.8], ["cc0:impact-wood-light", "x#2", 0.8], ["cc0:impact-wood-light", "x#3", 0.8], ["cc0:impact-wood-light", "x#4", 0.8]], "bg": {"place": "factory"}, "items": [
-     ["cup", {"x": 130, "y": 0, "s": 1.5}],
-     ["text", {"s": "BASIL P.", "x": 130, "y": -170, "px": 60, "col": "ink", "sw": 0}],
-     ["eng", {"x": -290, "s": 0.95, "pose": [[0, "think"], ["hammer", "swing"], ["x", "push"]], "face": [[0, "flat"], ["hammer", "focus"]]}],
-     ["text", {"s": "X", "x": 25, "y": -164, "px": 100, "col": "#D2342C", "sw": 6, "at": "x", "pop": 1}],
-     ["text", {"s": "X", "x": 95, "y": -164, "px": 100, "col": "#D2342C", "sw": 6, "at": "x#2", "pop": 1}],
-     ["text", {"s": "X", "x": 165, "y": -164, "px": 100, "col": "#D2342C", "sw": 6, "at": "x#3", "pop": 1}],
-     ["text", {"s": "X", "x": 235, "y": -164, "px": 100, "col": "#D2342C", "sw": 6, "at": "x#4", "pop": 1}],
-     ["text", {"s": "OOPS", "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "can't", "to": "so"}]]}]},
-  {"type": "toon", "narration": "The owner blamed a mix-up. And his dad was quite annoyed. So if you ever meet the Cup? Find Gretzky. Then, look closely...", "shots": [
-    {"bg": "rink", "items": [
-     ["cup", {"x": 60, "y": 0, "s": 1.3}],
-     ["fan", {"x": -280, "s": 0.9, "pose": [[0, "think"], ["meet", "read"], ["find", "point"]], "face": [[0, "flat"], ["find", "focus"], ["look", "shock"]]}],
-     ["dad", {"x": 320, "s": 0.85, "flip": 1, "pose": "cross", "face": "angry", "to": "meet"}],
-     ["text", {"s": "XXXXXXXX", "x": 60, "y": -148, "px": 56, "col": "#D2342C", "sw": 5}],
-     ["text", {"s": "SORRY, DAD", "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "dad", "to": "so"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Look closely at the Stanley Cup. One name, is crossed out. Just X's.",
+   "shots": [
+    {
+     "hit": "crossed",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "crossed",
+       0.8
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -520,
+        "size": 700,
+        "col": "160,200,255"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 0,
+        "y": 30,
+        "s": 1.75
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BASIL P.",
+        "y": -190,
+        "px": 70,
+        "col": "ink",
+        "sw": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "XXXXXXXX",
+        "y": -184,
+        "px": 78,
+        "col": "#D2342C",
+        "sw": 6,
+        "at": "crossed",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHY?!",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "just"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "When you win it, they put your name on it. Forever. Players. Coaches. Bosses.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:bell-ding",
+       "name",
+       0.5
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "cup",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "gre",
+       {
+        "x": -280,
+        "s": 0.85,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "name",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "forever",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "own",
+       {
+        "x": 290,
+        "s": 0.85,
+        "flip": 1,
+        "at": "bosses",
+        "pop": 1,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOREVER",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "forever"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1984|Nineteen eighty-four}. Edmonton wins. Wayne Gretzky's first Cup. And the owner sends the list of names.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       0.05,
+       0.6
+      ],
+      [
+       "cc0:paper-handle-1",
+       "list",
+       0.6
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "gre",
+       {
+        "x": -150,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "cup",
+          "lift"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": -130,
+        "y": -770,
+        "s": 0.6,
+        "at": 0
+       }
+      ],
+      [
+       "confetti",
+       {
+        "to": "owner"
+       }
+      ],
+      [
+       "own",
+       {
+        "x": 280,
+        "s": 0.92,
+        "flip": 1,
+        "at": "owner",
+        "slide": "r",
+        "pose": "read",
+        "face": "smug"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 250,
+        "y": -820,
+        "w": 320,
+        "h": 300,
+        "top": "NAMES",
+        "rows": 5,
+        "at": "list",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1984",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "to": "owner"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And next to the stars, there's a name nobody knows. Basil. Who is Basil? A goalie? A coach?",
+   "shots": [
+    {
+     "hit": "basil",
+     "snd": [
+      [
+       "cc0:question",
+       "who",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -600,
+        "w": 760,
+        "h": 700,
+        "top": "1984 CHAMPIONS",
+        "head": "",
+        "rows": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GRETZKY",
+        "y": -740,
+        "px": 88,
+        "col": "ink",
+        "sw": 0,
+        "at": 0.05,
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MESSIER",
+        "y": -620,
+        "px": 88,
+        "col": "ink",
+        "sw": 0,
+        "at": 0.3,
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KURRI",
+        "y": -500,
+        "px": 88,
+        "col": "ink",
+        "sw": 0,
+        "at": 0.6,
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BASIL ???",
+        "y": -360,
+        "px": 88,
+        "col": "#D2342C",
+        "sw": 0,
+        "at": "basil",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO?!",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "who"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "No. Basil is the owner's dad.",
+   "shots": [
+    {
+     "hit": "dad",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "basil",
+       0.6
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "dad",
+       {
+        "x": -160,
+        "s": 1,
+        "at": "basil",
+        "pop": 1,
+        "pose": [
+         [
+          "basil",
+          "stand"
+         ],
+         [
+          "dad",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          "basil",
+          "flat"
+         ],
+         [
+          "dad",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "own",
+       {
+        "x": 220,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "dad",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "dad",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HI, DAD!",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "dad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He had nothing to do with the team. But you can't erase a trophy. So they hammer over his name. X. X. X. X.",
+   "shots": [
+    {
+     "hit": [
+      "x",
+      "x#2",
+      "x#3",
+      "x#4"
+     ],
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "x",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "x#2",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "x#3",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "x#4",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "factory"
+     },
+     "items": [
+      [
+       "cup",
+       {
+        "x": 130,
+        "y": 0,
+        "s": 1.5
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BASIL P.",
+        "x": 130,
+        "y": -170,
+        "px": 60,
+        "col": "ink",
+        "sw": 0
+       }
+      ],
+      [
+       "eng",
+       {
+        "x": -290,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "hammer",
+          "swing"
+         ],
+         [
+          "x",
+          "push"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "hammer",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X",
+        "x": 25,
+        "y": -164,
+        "px": 100,
+        "col": "#D2342C",
+        "sw": 6,
+        "at": "x",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X",
+        "x": 95,
+        "y": -164,
+        "px": 100,
+        "col": "#D2342C",
+        "sw": 6,
+        "at": "x#2",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X",
+        "x": 165,
+        "y": -164,
+        "px": 100,
+        "col": "#D2342C",
+        "sw": 6,
+        "at": "x#3",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X",
+        "x": 235,
+        "y": -164,
+        "px": 100,
+        "col": "#D2342C",
+        "sw": 6,
+        "at": "x#4",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "can't",
+        "to": "so"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The owner blamed a mix-up. And his dad was quite annoyed. So if you ever meet the Cup? Find Gretzky. Then, look closely...",
+   "shots": [
+    {
+     "bg": "rink",
+     "items": [
+      [
+       "cup",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.3
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": -280,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "meet",
+          "read"
+         ],
+         [
+          "find",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "find",
+          "focus"
+         ],
+         [
+          "look",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "dad",
+       {
+        "x": 320,
+        "s": 0.85,
+        "flip": 1,
+        "pose": "cross",
+        "face": "angry",
+        "to": "meet"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "XXXXXXXX",
+        "x": 60,
+        "y": -148,
+        "px": 56,
+        "col": "#D2342C",
+        "sw": 5
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SORRY, DAD",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "dad",
+        "to": "so"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-basil-s1.narrator.mp3",
+  "words": "ti-basil-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

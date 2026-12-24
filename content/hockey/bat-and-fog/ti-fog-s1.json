@@ -5,66 +5,860 @@
  "id": "ti-fog-s1",
  "title": "A Bat, Then Fog: The Strangest Stanley Cup Final #shorts",
  "summary": "Game 3 of the 1975 Stanley Cup Final in Buffalo, 20 May 1975: Jim Lorentz killed a bat with his stick, then warm air over the ice filled the arena with fog. Rene Robert scored in overtime from a shot goalie Bernie Parent saw too late. Philadelphia won the series.",
- "tags": ["stanley cup", "buffalo sabres", "philadelphia flyers", "fog game", "jim lorentz", "nhl", "hockey stories", "hockey history"],
+ "tags": [
+  "stanley cup",
+  "buffalo sabres",
+  "philadelphia flyers",
+  "fog game",
+  "jim lorentz",
+  "nhl",
+  "hockey stories",
+  "hockey history"
+ ],
  "sources": [
   "The bat, Batman, more than 80 degrees and no air conditioning, the stoppages, Robert in overtime, Parent's words (The Hockey News): https://thehockeynews.com/nhl/buffalo-sabres/latest-news/this-day-in-sabres-history-batman-and-the-fog-game",
   "The bat, the fog, the Flyers won the series 4-2 (ESPN): https://www.espn.com/blog/sportscenter/post/_/id/54936/this-day-in-sports-the-fog-the-bat-the-stanley-cup-and-the-broad-street-bullies"
  ],
- "thumbnail": {"words": [["BAT ON", "white"], ["THE ICE!", "yellow"]], "colors": ["#5A4FBF", "#120B33"], "items": [["jim", {"x": -140, "y": 10, "pose": "omg", "face": "scream"}], ["flybat", {"x": 205, "y": -640, "s": 0.72}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "BAT ON",
+    "white"
+   ],
+   [
+    "THE ICE!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#5A4FBF",
+   "#120B33"
+  ],
+  "items": [
+   [
+    "jim",
+    {
+     "x": -140,
+     "y": 10,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "flybat",
+    {
+     "x": 205,
+     "y": -640,
+     "s": 0.72
+    }
+   ]
+  ]
+ },
  "cast": {
-  "jim": {"base": "hk-blue", "c1": "#1D3F8F", "band": "#F2B632", "cuff": "#F2B632", "leg": "#1D3F8F", "hat": "hockey", "hatc": "#1D3F8F", "num": "8", "skin": 0, "hairc": 3},
-  "rene": {"base": "hk-blue", "c1": "#1D3F8F", "band": "#F2B632", "cuff": "#F2B632", "leg": "#1D3F8F", "hat": "hockey", "hatc": "#1D3F8F", "num": "14", "skin": 0, "hairc": 1},
-  "phi": {"base": "hk-white", "c1": "#F08A3A", "band": "#26232F", "num": "16", "skin": 0},
-  "par": {"base": "goalie-red", "c1": "#F08A3A", "num": "1", "hat": "mask"},
-  "ref": {"base": "ref"}
+  "jim": {
+   "base": "hk-blue",
+   "c1": "#1D3F8F",
+   "band": "#F2B632",
+   "cuff": "#F2B632",
+   "leg": "#1D3F8F",
+   "hat": "hockey",
+   "hatc": "#1D3F8F",
+   "num": "8",
+   "skin": 0,
+   "hairc": 3
+  },
+  "rene": {
+   "base": "hk-blue",
+   "c1": "#1D3F8F",
+   "band": "#F2B632",
+   "cuff": "#F2B632",
+   "leg": "#1D3F8F",
+   "hat": "hockey",
+   "hatc": "#1D3F8F",
+   "num": "14",
+   "skin": 0,
+   "hairc": 1
+  },
+  "phi": {
+   "base": "hk-white",
+   "c1": "#F08A3A",
+   "band": "#26232F",
+   "num": "16",
+   "skin": 0
+  },
+  "par": {
+   "base": "goalie-red",
+   "c1": "#F08A3A",
+   "num": "1",
+   "hat": "mask"
+  },
+  "ref": {
+   "base": "ref"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Stanley Cup Final. And there's a bat, flying over the ice. A real bat.", "shots": [
-    {"hit": "bat", "snd": [["cc0:whoosh-short", "bat", 0.7]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["flybat", {"x": [[0, -420], [1.4, 300], ["real", 0]], "y": [[0, -900], [1.4, -1050], ["real", -900]], "s": 1.25, "bob": 40}],
-     ["jim", {"x": -220, "s": 0.92, "pose": [[0, "crouch"], ["bat", "omg"]], "face": [[0, "focus"], ["bat", "shock"]]}],
-     ["phi", {"x": 230, "s": 0.92, "flip": 1, "pose": [[0, "crouch"], ["bat", "cover"]], "face": [[0, "angry"], ["bat", "worry"]]}],
-     ["text", {"s": "A BAT?!", "y": -1130, "px": 190, "col": "cap", "pop": 1, "at": "real"}]]}]},
-  {"type": "toon", "narration": "{1975|Nineteen seventy-five}. Buffalo against Philadelphia. Jim Lorentz swings his stick. One hit. Dead bat.", "shots": [
-    {"hit": "one", "snd": [["crack", "one", 0.8], ["cc0:dry-thud", "dead", 0.5]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["jim", {"x": -130, "s": 1.02, "pose": [[0, "windup"], ["swings", "swing"]], "face": [[0, "focus"], ["swings", "yell"]], "hold": ["stick", {}, "both"]}],
-     ["flybat", {"x": [["buffalo", 400], ["one", 150]], "y": [["buffalo", -900], ["one", -640]], "s": 1, "to": "one"}],
-     ["flybat", {"x": [["one", 150], ["dead", 300]], "y": [["one", -640], ["dead", -40]], "s": 1, "dead": 1, "spin": 5, "at": "one"}],
-     ["text", {"s": "1975", "y": -1110, "px": 220, "col": "cap", "pop": 1, "to": "swings"}],
-     ["text", {"s": "BONK!", "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "one"}]]}]},
-  {"type": "toon", "narration": "His new nickname? Batman. But now, it gets weird.", "shots": [
-    {"hit": "batman", "snd": [["cc0:stinger-hit-short", "batman", 0.6]], "bg": "dark", "items": [
-     ["glow", {"x": 0, "y": -700, "size": 620, "col": "255,220,80"}],
-     ["jim", {"x": 0, "s": 1.05, "pose": [[0, "stand"], ["batman", "hips"], ["weird", "think"]], "face": [[0, "flat"], ["batman", "smug"], ["weird", "worry"]]}],
-     ["text", {"s": "BATMAN", "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "batman"}]]}]},
-  {"type": "toon", "narration": "It's May. It's over eighty degrees inside. No air conditioning. Hot air. Cold ice. You get, fog.", "shots": [
-    {"hit": "fog", "snd": [["cc0:whoosh-soft", "cold", 0.6]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["jim", {"x": -220, "s": 0.95, "pose": [[0, "stand"], ["hot", "cover"]], "face": [[0, "tired"], ["fog", "shock"]]}],
-     ["phi", {"x": 230, "s": 0.95, "flip": 1, "pose": "sad", "face": "tired"}],
-     ["text", {"s": "80°+", "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "eighty", "to": "cold"}],
-     ["fog", {"at": "cold"}],
-     ["text", {"s": "FOG", "y": -1110, "px": 240, "col": "cream", "pop": 1, "at": "fog"}]]}]},
-  {"type": "toon", "narration": "So much fog, they have to stop the game. Again. And again. The players can't see the puck.", "shots": [
-    {"hit": "stop", "snd": [["whistle", "stop", 0.6]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["ref", {"x": 0, "s": 0.98, "pose": [[0, "walk"], ["stop", "up"], ["puck", "shrug"]], "face": [[0, "worry"], ["stop", "yell"], ["puck", "flat"]]}],
-     ["phi", {"x": -320, "s": 0.88, "pose": "think", "face": "worry"}],
-     ["jim", {"x": 320, "s": 0.88, "flip": 1, "pose": "crouch", "face": "worry"}],
-     ["fog", {}],
-     ["text", {"s": "STOP!", "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "stop", "to": "players"}],
-     ["text", {"s": "WHERE?!", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "players"}]]}]},
-  {"type": "toon", "narration": "Overtime. Rene Robert shoots, into the cloud. The goalie sees it, too late. Goal! Buffalo wins.", "shots": [
-    {"hit": "goal", "snd": [["puck", "shoots", 0.8], ["crowd", "goal", 0.7]], "bg": {"place": "rink", "time": "night"}, "items": [
-     ["goal", {"x": 250, "y": -30, "w": 520, "h": 420}],
-     ["par", {"x": 230, "s": 0.85, "flip": 1, "pose": [[0, "goalie"], ["late", "omg"], ["goal", "kneel"]], "face": [[0, "focus"], ["late", "shock"]]}],
-     ["rene", {"x": -250, "s": 0.95, "pose": [[0, "windup"], ["shoots", "slap"], ["goal", "arms"]], "face": [[0, "focus"], ["goal", "yell"]], "hold": ["stick", {}, "both"]}],
-     ["ball", {"kind": "puck", "size": 32, "trail": 1, "fly": ["shoots", "late", [-100, -30], [330, -250], 80], "at": "shoots"}],
-     ["fog", {}],
-     ["text", {"s": "OVERTIME", "y": -1110, "px": 160, "col": "cap", "pop": 1, "to": "shoots"}],
-     ["text", {"s": "GOAL!", "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "goal"}]]}]},
-  {"type": "toon", "narration": "They lost the final, in the end. But nobody talks about that. They talk about the night, when...", "shots": [
-    {"bg": {"place": "rink", "time": "night"}, "items": [
-     ["fog", {}],
-     ["jim", {"x": -150, "s": 1, "pose": [[0, "sad"], ["nobody", "shrug"], ["night", "point"]], "face": [[0, "sad"], ["nobody", "shy"], ["night", "shock"]]}],
-     ["flybat", {"x": [["night", 420], ["end", 200]], "y": [["night", -1050], ["end", -900]], "s": 1.1, "at": "night", "bob": 30}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Stanley Cup Final. And there's a bat, flying over the ice. A real bat.",
+   "shots": [
+    {
+     "hit": "bat",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "bat",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "flybat",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          1.4,
+          300
+         ],
+         [
+          "real",
+          0
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -900
+         ],
+         [
+          1.4,
+          -1050
+         ],
+         [
+          "real",
+          -900
+         ]
+        ],
+        "s": 1.25,
+        "bob": 40
+       }
+      ],
+      [
+       "jim",
+       {
+        "x": -220,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "bat",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "bat",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "phi",
+       {
+        "x": 230,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "bat",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "bat",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A BAT?!",
+        "y": -1130,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "real"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1975|Nineteen seventy-five}. Buffalo against Philadelphia. Jim Lorentz swings his stick. One hit. Dead bat.",
+   "shots": [
+    {
+     "hit": "one",
+     "snd": [
+      [
+       "crack",
+       "one",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "dead",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "jim",
+       {
+        "x": -130,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "swings",
+          "swing"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "swings",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "flybat",
+       {
+        "x": [
+         [
+          "buffalo",
+          400
+         ],
+         [
+          "one",
+          150
+         ]
+        ],
+        "y": [
+         [
+          "buffalo",
+          -900
+         ],
+         [
+          "one",
+          -640
+         ]
+        ],
+        "s": 1,
+        "to": "one"
+       }
+      ],
+      [
+       "flybat",
+       {
+        "x": [
+         [
+          "one",
+          150
+         ],
+         [
+          "dead",
+          300
+         ]
+        ],
+        "y": [
+         [
+          "one",
+          -640
+         ],
+         [
+          "dead",
+          -40
+         ]
+        ],
+        "s": 1,
+        "dead": 1,
+        "spin": 5,
+        "at": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1975",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "swings"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BONK!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His new nickname? Batman. But now, it gets weird.",
+   "shots": [
+    {
+     "hit": "batman",
+     "snd": [
+      [
+       "cc0:stinger-hit-short",
+       "batman",
+       0.6
+      ]
+     ],
+     "bg": "dark",
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -700,
+        "size": 620,
+        "col": "255,220,80"
+       }
+      ],
+      [
+       "jim",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "batman",
+          "hips"
+         ],
+         [
+          "weird",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "batman",
+          "smug"
+         ],
+         [
+          "weird",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BATMAN",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "batman"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's May. It's over eighty degrees inside. No air conditioning. Hot air. Cold ice. You get, fog.",
+   "shots": [
+    {
+     "hit": "fog",
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "cold",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "jim",
+       {
+        "x": -220,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hot",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "fog",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "phi",
+       {
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "sad",
+        "face": "tired"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "80°+",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "eighty",
+        "to": "cold"
+       }
+      ],
+      [
+       "fog",
+       {
+        "at": "cold"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOG",
+        "y": -1110,
+        "px": 240,
+        "col": "cream",
+        "pop": 1,
+        "at": "fog"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So much fog, they have to stop the game. Again. And again. The players can't see the puck.",
+   "shots": [
+    {
+     "hit": "stop",
+     "snd": [
+      [
+       "whistle",
+       "stop",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ref",
+       {
+        "x": 0,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "stop",
+          "up"
+         ],
+         [
+          "puck",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "stop",
+          "yell"
+         ],
+         [
+          "puck",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "phi",
+       {
+        "x": -320,
+        "s": 0.88,
+        "pose": "think",
+        "face": "worry"
+       }
+      ],
+      [
+       "jim",
+       {
+        "x": 320,
+        "s": 0.88,
+        "flip": 1,
+        "pose": "crouch",
+        "face": "worry"
+       }
+      ],
+      [
+       "fog",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "STOP!",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "stop",
+        "to": "players"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHERE?!",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "players"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Overtime. Rene Robert shoots, into the cloud. The goalie sees it, too late. Goal! Buffalo wins.",
+   "shots": [
+    {
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.8
+      ],
+      [
+       "crowd",
+       "goal",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 250,
+        "y": -30,
+        "w": 520,
+        "h": 420
+       }
+      ],
+      [
+       "par",
+       {
+        "x": 230,
+        "s": 0.85,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "late",
+          "omg"
+         ],
+         [
+          "goal",
+          "kneel"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "late",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "rene",
+       {
+        "x": -250,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "shoots",
+          "slap"
+         ],
+         [
+          "goal",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 32,
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "late",
+         [
+          -100,
+          -30
+         ],
+         [
+          330,
+          -250
+         ],
+         80
+        ],
+        "at": "shoots"
+       }
+      ],
+      [
+       "fog",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "OVERTIME",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "to": "shoots"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "goal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They lost the final, in the end. But nobody talks about that. They talk about the night, when...",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fog",
+       {}
+      ],
+      [
+       "jim",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ],
+         [
+          "night",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "nobody",
+          "shy"
+         ],
+         [
+          "night",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "flybat",
+       {
+        "x": [
+         [
+          "night",
+          420
+         ],
+         [
+          "end",
+          200
+         ]
+        ],
+        "y": [
+         [
+          "night",
+          -1050
+         ],
+         [
+          "end",
+          -900
+         ]
+        ],
+        "s": 1.1,
+        "at": "night",
+        "bob": 30
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-fog-s1.narrator.mp3",
+  "words": "ti-fog-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
