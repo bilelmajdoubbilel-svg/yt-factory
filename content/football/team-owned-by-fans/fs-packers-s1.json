@@ -1,0 +1,764 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-packers-s1",
+ "title": "500,000 Normal People Own This NFL Team #shorts",
+ "summary": "The Green Bay Packers have no billionaire owner. Since 1923 the team has sold shares to fans six times, and 538,967 people hold stock. A share cost 300 dollars in the last sale. It pays no dividend and can hardly be sold.",
+ "tags": [
+  "green bay packers",
+  "packers stock",
+  "nfl owners",
+  "nfl",
+  "football stories",
+  "nfl history",
+  "lambeau field",
+  "packers fans"
+ ],
+ "sources": [
+  "538,967 stockholders, six sales from 1923, no dividend, a community-owned team (Packers.com): https://www.packers.com/shareholders",
+  "300 dollars a share, no profit, transfers are severely restricted (Packers.com): https://www.packers.com/news/packers-stock-sale-underway-300-shares-to-support-lambeau-field-projects"
+ ],
+ "cast": {
+  "pac": {
+   "base": "fb-green",
+   "c1": "#1F4A38",
+   "hatc": "#E8B32A",
+   "hats": "#1F4A38",
+   "leg": "#E8B32A",
+   "sock": "#1F4A38",
+   "numc": "#fff",
+   "num": "12",
+   "skin": 0
+  },
+  "rich": {
+   "base": "suit",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "fat": 1,
+   "tie": "#E8B32A"
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#E8B32A",
+   "leg": "#1F4A38"
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#1F4A38"
+  },
+  "f3": {
+   "base": "man2",
+   "c1": "#1F4A38",
+   "skin": 3
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "HE OWNS",
+    "white"
+   ],
+   [
+    "AN NFL TEAM",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F7A4A",
+   "#0A2A18"
+  ],
+  "items": [
+   [
+    "f1",
+    {
+     "x": -140,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ],
+   [
+    "pac",
+    {
+     "x": 180,
+     "y": 10,
+     "flip": true,
+     "pose": "shrug",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Normal people, own this NFL team. No billionaire. Just fans. And a share cost, three hundred dollars.",
+   "shots": [
+    {
+     "hit": [
+      "no",
+      "just"
+     ],
+     "snd": [
+      [
+       "cc0:error-2",
+       "no",
+       0.5
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "share",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "gridiron",
+      "time": "night",
+      "snow": 1
+     },
+     "items": [
+      [
+       "rich",
+       {
+        "x": 0,
+        "s": 1,
+        "to": "just",
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "no",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -480,
+        "size": 280,
+        "at": "no",
+        "to": "just"
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -280,
+        "s": 0.88,
+        "at": "just",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 0,
+        "s": 0.88,
+        "at": "just",
+        "pop": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": 280,
+        "s": 0.88,
+        "at": "just",
+        "pop": 1,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO OWNER?",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "just"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "share",
+          0
+         ],
+         [
+          "hundred",
+          300
+         ]
+        ],
+        "fmt": "$#",
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "at": "share"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The Green Bay Packers. The smallest city in the league. A hundred years ago, they were broke.",
+   "shots": [
+    {
+     "hit": "broke",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "broke",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "gridiron",
+      "time": "night",
+      "snow": 1
+     },
+     "items": [
+      [
+       "pac",
+       {
+        "x": -150,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "broke",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "broke",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GREEN BAY",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "to": "smallest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SMALLEST CITY",
+        "y": -1110,
+        "px": 135,
+        "col": "cap",
+        "pop": 1,
+        "at": "smallest",
+        "to": "a"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$0",
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "broke"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So in {1923|nineteen twenty-three}, they asked the town: do you want to buy us? And the town, said yes.",
+   "shots": [
+    {
+     "hit": "yes",
+     "snd": [
+      [
+       "crowd",
+       "yes",
+       0.6
+      ],
+      [
+       "cc0:coins-handful-1",
+       "yes",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "sign",
+       {
+        "x": 250,
+        "y": -300,
+        "s": "TEAM|FOR SALE",
+        "px": 76,
+        "post": 320
+       }
+      ],
+      [
+       "pac",
+       {
+        "x": -330,
+        "s": 0.84,
+        "hat": "leather",
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "yes",
+          "arms"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -70,
+        "y": 20,
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "yes",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "yes",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1923",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "1923",
+        "to": "do"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YES!",
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "yes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, the team has more than five hundred thousand owners. All of them, bosses.",
+   "shots": [
+    {
+     "hit": "bosses",
+     "snd": [
+      [
+       "crowd",
+       "owners",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "gridiron",
+      "time": "night",
+      "snow": 1
+     },
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": -190,
+        "n": 8,
+        "gap": 140,
+        "s": 0.8
+       }
+      ],
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": -30,
+        "n": 6,
+        "gap": 190
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1000
+         ],
+         [
+          "owners",
+          538967
+         ]
+        ],
+        "fmt": "#",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "to": "bosses"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL BOSSES",
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "bosses"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But here's the catch. No profit. You can't really sell it. You get, a piece of paper.",
+   "shots": [
+    {
+     "hit": "paper",
+     "snd": [
+      [
+       "cc0:error-2",
+       "profit",
+       0.5
+      ],
+      [
+       "cc0:error-2",
+       "sell",
+       0.5
+      ],
+      [
+       "cc0:paper-handle-1",
+       "paper",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#1F4A38",
+      "floor": "#123026"
+     },
+     "items": [
+      [
+       "f1",
+       {
+        "x": -220,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "no",
+          "shrug"
+         ],
+         [
+          "paper",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "worry"
+         ],
+         [
+          "paper",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -640,
+        "w": 460,
+        "h": 400,
+        "top": "GREEN BAY",
+        "head": "OWNER",
+        "px": 88,
+        "rows": 2,
+        "at": "paper",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$0 PROFIT",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "profit",
+        "to": "you"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAN'T SELL",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "sell",
+        "to": "you#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And people love it. Because no rich man can ever move this team. No other NFL team, is like that.",
+   "shots": [
+    {
+     "hit": "ever",
+     "bg": {
+      "place": "gridiron",
+      "time": "night",
+      "snow": 1
+     },
+     "items": [
+      [
+       "rich",
+       {
+        "x": [
+         [
+          0,
+          150
+         ],
+         [
+          "ever",
+          480
+         ]
+        ],
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "ever",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "ever",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": -300,
+        "s": 0.9,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": -90,
+        "s": 0.88,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "no#2",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER MOVING",
+        "y": -1110,
+        "px": 135,
+        "col": "good",
+        "pop": 1,
+        "at": "ever"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the next time you see a fan in Green Bay, say: hello, boss. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night",
+      "snow": 1
+     },
+     "items": [
+      [
+       "f1",
+       {
+        "x": 170,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hello",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "hello",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "pac",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hello",
+          "hips"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "HELLO,|BOSS!",
+        "x": -100,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "at": "hello",
+        "tail": -1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

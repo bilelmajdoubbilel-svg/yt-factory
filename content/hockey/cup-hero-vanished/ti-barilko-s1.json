@@ -1,0 +1,951 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-barilko-s1",
+ "title": "He Won the Stanley Cup, Then Vanished for 11 Years #shorts",
+ "summary": "Bill Barilko scored the overtime goal that won Toronto the 1951 Stanley Cup. Four months later his plane disappeared on a fishing trip. Toronto did not win again until April 1962, and the wreck was found weeks later. His number 5 is retired.",
+ "tags": [
+  "bill barilko",
+  "toronto maple leafs",
+  "stanley cup",
+  "nhl",
+  "hockey stories",
+  "hockey history",
+  "toronto curse",
+  "missing plane"
+ ],
+ "sources": [
+  "The goal on 21 April 1951, the flight on 26 August, 38 planes and two months of search, the wreck found in June 1962, number 5 retired (Wikipedia): https://en.wikipedia.org/wiki/Bill_Barilko",
+  "Toronto won the Cup in April 1962, the first since 1951 (NHL.com): https://nhl.com/news/1961-62-toronto-maple-leafs-stanley-cup-champions/c-300413224"
+ ],
+ "cast": {
+  "bil": {
+   "base": "hk-blue",
+   "num": "5",
+   "skin": 0,
+   "hairc": 3
+  },
+  "bilc": {
+   "base": "man",
+   "c1": "#8A6A4A",
+   "skin": 0,
+   "hairc": 3
+  },
+  "mate": {
+   "base": "hk-blue",
+   "num": "10",
+   "skin": 0,
+   "hairc": 1
+  },
+  "gk": {
+   "base": "goalie-red",
+   "num": "1"
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#1D3F8F",
+   "hat": "fedora",
+   "hatc": "#4A3A2A"
+  },
+  "cop": {
+   "base": "cop"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WHERE",
+    "white"
+   ],
+   [
+    "IS HE?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#071026"
+  ],
+  "items": [
+   [
+    "bil",
+    {
+     "x": -140,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "cup",
+    {
+     "x": 200,
+     "y": -330,
+     "s": 0.72
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He won the Stanley Cup. Then he disappeared. And his team was cursed.",
+   "shots": [
+    {
+     "hit": "disappeared",
+     "snd": [
+      [
+       "crowd",
+       0.05,
+       0.6
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "disappeared",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "bil",
+       {
+        "x": -20,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "lift"
+         ],
+         [
+          "disappeared",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "disappeared",
+          "flat"
+         ]
+        ],
+        "to": "disappeared+.3"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": -6,
+        "y": -786,
+        "s": 0.55,
+        "to": "disappeared"
+       }
+      ],
+      [
+       "bil",
+       {
+        "x": -20,
+        "s": 0.92,
+        "sil": 1,
+        "at": "disappeared+.3"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "disappeared"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1951|Nineteen fifty-one}. The final. Overtime. Bill Barilko dives forward, and shoots. Goal! Toronto wins the Cup.",
+   "shots": [
+    {
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.7
+      ],
+      [
+       "crowd",
+       "goal",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 290,
+        "y": -20,
+        "w": 420,
+        "h": 380
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 280,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "goal",
+          "kneel"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bil",
+       {
+        "x": [
+         [
+          0,
+          -360
+         ],
+         [
+          "dives",
+          -180
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "dives",
+          "swing"
+         ],
+         [
+          "goal",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 32,
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "goal",
+         [
+          -30,
+          -60
+         ],
+         [
+          330,
+          -240
+         ],
+         70
+        ],
+        "at": "shoots",
+        "to": "toronto"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1951",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "overtime"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OVERTIME",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "overtime",
+        "to": "goal"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "goal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Four months later, he goes fishing. In a small plane. It never comes back.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       "in",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "river",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "plane",
+       {
+        "x": [
+         [
+          0,
+          -500
+         ],
+         [
+          "never",
+          200
+         ],
+         [
+          "end",
+          620
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -760
+         ],
+         [
+          "never",
+          -900
+         ],
+         [
+          "end",
+          -1000
+         ]
+        ],
+        "s": 0.8,
+        "trail": 1
+       }
+      ],
+      [
+       "bilc",
+       {
+        "x": -200,
+        "s": 0.9,
+        "to": "in",
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4 MONTHS LATER",
+        "y": -1110,
+        "px": 125,
+        "col": "cap",
+        "pop": 1,
+        "to": "in"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER BACK",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Thirty-eight planes search, for two months. They find nothing. A hero, just gone.",
+   "shots": [
+    {
+     "hit": "nothing",
+     "bg": {
+      "place": "plain"
+     },
+     "items": [
+      [
+       "tree",
+       {
+        "x": -380,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "tree",
+       {
+        "x": 380,
+        "y": 10,
+        "s": 1.1
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          0,
+          -700
+         ],
+         [
+          "end",
+          150
+         ]
+        ],
+        "y": -900,
+        "s": 0.42
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          0,
+          -440
+         ],
+         [
+          "end",
+          410
+         ]
+        ],
+        "y": -770,
+        "s": 0.42
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          0,
+          -180
+         ],
+         [
+          "end",
+          670
+         ]
+        ],
+        "y": -640,
+        "s": 0.42
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          0,
+          80
+         ],
+         [
+          "end",
+          930
+         ]
+        ],
+        "y": -900,
+        "s": 0.42
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          0,
+          340
+         ],
+         [
+          "end",
+          1190
+         ]
+        ],
+        "y": -770,
+        "s": 0.42
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 0,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "nothing",
+          "shrug"
+         ],
+         [
+          "hero",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "nothing",
+          "worry"
+         ],
+         [
+          "hero",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ],
+         [
+          "planes",
+          38
+         ]
+        ],
+        "fmt": "# PLANES",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "to": "they"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And now it gets creepy. Toronto stops winning. One year. Five years. Ten years. No Cup.",
+   "shots": [
+    {
+     "hit": [
+      "one",
+      "five",
+      "ten"
+     ],
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "one",
+       0.5
+      ],
+      [
+       "cc0:dry-thud",
+       "five",
+       0.6
+      ],
+      [
+       "cc0:dry-thud",
+       "ten",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "mate",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "stops",
+          "sad"
+         ],
+         [
+          "no",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "stops",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 240,
+        "y": -280,
+        "size": 190,
+        "at": "no"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "one",
+          1
+         ],
+         [
+          "five",
+          5
+         ],
+         [
+          "ten",
+          10
+         ]
+        ],
+        "fmt": "# YEARS",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "hold": 1,
+        "at": "one",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO CUP",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, April {1962|nineteen sixty-two}. Toronto finally wins it again. And just weeks later, someone finds a plane, in the forest.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "mate",
+       {
+        "x": 0,
+        "s": 0.92,
+        "pose": "lift",
+        "face": "yell"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 14,
+        "y": -786,
+        "s": 0.55
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "1962",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "1962"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "hit": "plane",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "plane",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "river",
+      "time": "dusk"
+     },
+     "items": [
+      [
+       "tree",
+       {
+        "x": -420,
+        "y": -40,
+        "s": 1
+       }
+      ],
+      [
+       "tree",
+       {
+        "x": 420,
+        "y": -30,
+        "s": 1
+       }
+      ],
+      [
+       "tree",
+       {
+        "x": -260,
+        "y": 20,
+        "s": 1
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": 70,
+        "y": -170,
+        "s": 0.95,
+        "r": 24
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": -190,
+        "s": 0.8,
+        "pose": [
+         [
+          "start",
+          "walk"
+         ],
+         [
+          "plane",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "flat"
+         ],
+         [
+          "plane",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOUND",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "finds"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It was him. Eleven years after the goal. Nobody in Toronto will ever wear his number five again. Because...",
+   "shots": [
+    {
+     "bg": "dark",
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -800,
+        "size": 560,
+        "col": "160,200,255"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 0,
+        "y": -640,
+        "s": "BARILKO|5",
+        "px": 170,
+        "post": 0,
+        "col": "#1D3F8F",
+        "tc": "#fff"
+       }
+      ],
+      [
+       "mate",
+       {
+        "x": -300,
+        "s": 0.75,
+        "pose": "up",
+        "face": "sad"
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 300,
+        "s": 0.75,
+        "flip": 1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RETIRED: 5",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "number"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,924 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-garo-s1",
+ "title": "The Worst Pass in Super Bowl History Was Thrown by a KICKER #shorts",
+ "summary": "In Super Bowl VII, 14 January 1973, unbeaten Miami led Washington 14-0 with about two minutes left when Garo Yepremian's field goal was blocked. He picked up the ball, tried to pass, and batted it to Mike Bass, who scored. Miami held on to finish 17-0.",
+ "tags": [
+  "garo yepremian",
+  "miami dolphins",
+  "super bowl vii",
+  "perfect season",
+  "super bowl",
+  "nfl",
+  "football stories",
+  "nfl history"
+ ],
+ "sources": [
+  "The block by Brundige, the batted ball, Mike Bass's touchdown, the goat quote (Wikipedia): https://en.wikipedia.org/wiki/Garo_Yepremian",
+  "The 14-7 final, the 17-0 season, the only one (Wikipedia): https://en.wikipedia.org/wiki/Super_Bowl_VII"
+ ],
+ "cast": {
+  "gar": {
+   "base": "fb-white",
+   "num": "1",
+   "skin": 0,
+   "hairc": 0,
+   "legs": "pants"
+  },
+  "mia": {
+   "base": "fb-white",
+   "num": "39",
+   "skin": 4,
+   "hairc": 0,
+   "legs": "pants"
+  },
+  "was": {
+   "base": "fb-red",
+   "c1": "#7A1319",
+   "hatc": "#7A1319",
+   "hats": "#F2B632",
+   "leg": "#F2B632",
+   "num": "41",
+   "skin": 4
+  },
+  "was2": {
+   "base": "fb-red",
+   "c1": "#7A1319",
+   "hatc": "#7A1319",
+   "hats": "#F2B632",
+   "leg": "#F2B632",
+   "num": "77",
+   "skin": 0,
+   "fat": 1
+  },
+  "coa": {
+   "base": "coach",
+   "c1": "#1FA39A",
+   "hatc": "#F4F6FB"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WORST PASS",
+    "white"
+   ],
+   [
+    "EVER?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1FA39A",
+   "#06302D"
+  ],
+  "items": [
+   [
+    "gar",
+    {
+     "x": -90,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "football",
+     "x": 210,
+     "y": -800,
+     "size": 100,
+     "spin": 0
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This is the worst pass, in Super Bowl history. And it was thrown, by a kicker.",
+   "shots": [
+    {
+     "hit": "pass",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "pass",
+       0.6
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "gar",
+       {
+        "x": -100,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "pass",
+          "throw"
+         ],
+         [
+          "kicker",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "pass",
+          "worry"
+         ],
+         [
+          "kicker",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 44,
+        "trail": 1,
+        "spin": 9,
+        "fly": [
+         "pass",
+         "history",
+         [
+          40,
+          -640
+         ],
+         [
+          -140,
+          -840
+         ],
+         260
+        ],
+        "at": "pass",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORST PASS",
+        "y": -1110,
+        "px": 155,
+        "col": "bad",
+        "pop": 1,
+        "at": "worst",
+        "to": "thrown"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A KICKER?!",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "kicker"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1973|Nineteen seventy-three}. Miami has won, every single game. Two minutes left. They lead, fourteen to nothing.",
+   "shots": [
+    {
+     "bg": "gridiron night",
+     "items": [
+      [
+       "mia",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "lead",
+          "cheer"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "coa",
+       {
+        "x": 220,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "lead",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "lead",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "every",
+          0
+         ],
+         [
+          "game",
+          16
+         ]
+        ],
+        "fmt": "#-0",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "at": "every",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 - 0",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "fourteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2:00",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "fourteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Their kicker is Garo Yepremian. One easy kick, and it's over. He kicks. Blocked!",
+   "shots": [
+    {
+     "hit": "blocked",
+     "snd": [
+      [
+       "kick",
+       "kicks",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "blocked",
+       0.8
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "was2",
+       {
+        "x": 250,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "blocked",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "blocked",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "gar",
+       {
+        "x": -200,
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "one",
+          "kickback"
+         ],
+         [
+          "kicks",
+          "kick"
+         ],
+         [
+          "blocked",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "one",
+          "focus"
+         ],
+         [
+          "blocked",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 40,
+        "trail": 1,
+        "spin": 6,
+        "fly": [
+         "kicks",
+         "blocked",
+         [
+          -90,
+          -40
+         ],
+         [
+          240,
+          -760
+         ],
+         10
+        ],
+        "at": "kicks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GARO",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "garo",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLOCKED!",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "blocked"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The ball comes back to him. Just fall on it, Garo. Garo, does not fall on it.",
+   "shots": [
+    {
+     "hit": "not",
+     "bg": "gridiron night",
+     "items": [
+      [
+       "gar",
+       {
+        "x": -40,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "just",
+          "hold"
+         ],
+         [
+          "not",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "not",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "coa",
+       {
+        "x": 330,
+        "y": -60,
+        "s": 0.72,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "not",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "not",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "FALL ON IT!",
+        "x": 120,
+        "y": -1110,
+        "px": 120,
+        "pop": 1,
+        "at": "fall",
+        "to": "does",
+        "tail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOPE",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "not"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He tries to throw it. It slips. He hits it, like a volleyball. Straight, to the other team. Touchdown!",
+   "shots": [
+    {
+     "hit": [
+      "hits",
+      "touchdown"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "slips",
+       0.6
+      ],
+      [
+       "cc0:dry-thud",
+       "hits",
+       0.7
+      ],
+      [
+       "crowd",
+       "touchdown",
+       0.8
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "gar",
+       {
+        "x": -240,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "slips",
+          "throw"
+         ],
+         [
+          "hits",
+          "up"
+         ],
+         [
+          "other",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "slips",
+          "shock"
+         ],
+         [
+          "other",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 44,
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         [
+          "slips",
+          "hits",
+          [
+           -120,
+           -640
+          ],
+          [
+           -90,
+           -860
+          ],
+          120
+         ],
+         [
+          "hits",
+          "other",
+          [
+           -90,
+           -860
+          ],
+          [
+           200,
+           -700
+          ],
+          160
+         ]
+        ],
+        "at": "slips",
+        "to": "touchdown"
+       }
+      ],
+      [
+       "was",
+       {
+        "x": [
+         [
+          "other",
+          210
+         ],
+         [
+          "touchdown",
+          210
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "straight",
+          "up"
+         ],
+         [
+          "touchdown",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "straight",
+          "shock"
+         ],
+         [
+          "touchdown",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "slips",
+        "to": "other"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOUCHDOWN!",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "touchdown"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fourteen to seven. A whole perfect season, about to die. Because of a kicker. But Miami holds on. Barely.",
+   "shots": [
+    {
+     "hit": "barely",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "about",
+       0.5
+      ],
+      [
+       "crowd",
+       "barely",
+       0.7
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "gar",
+       {
+        "x": 0,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "kneel"
+         ],
+         [
+          "holds",
+          "eyes"
+         ],
+         [
+          "barely",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "holds",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "coa",
+       {
+        "x": -300,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "barely",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "barely",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "mia",
+       {
+        "x": 300,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "barely",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "barely",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 - 7",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "to": "holds"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "17 - 0",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "barely"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Still the only perfect season, in the NFL. And Garo joked: finally, the goat is in the winners' room. After...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:pop-2",
+       "goat",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "gar",
+       {
+        "x": -190,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "goat",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "goat",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "goat",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1,
+        "at": "goat",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PERFECT",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "to": "garo"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

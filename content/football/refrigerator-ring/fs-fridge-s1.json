@@ -1,0 +1,853 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-fridge-s1",
+ "title": "His Super Bowl Ring Was So Big a Coin Fit Through It #shorts",
+ "summary": "William 'The Refrigerator' Perry, a 335-pound defender, scored for Chicago in Super Bowl XX and is the heaviest player to score a Super Bowl touchdown. His ring is size 25; the average man's is 10 to 12. It sold for more than 200,000 dollars in 2015.",
+ "tags": [
+  "william perry",
+  "refrigerator perry",
+  "chicago bears",
+  "super bowl xx",
+  "1985 bears",
+  "nfl",
+  "football stories",
+  "super bowl ring"
+ ],
+ "sources": [
+  "The nickname, the wasted draft pick, 335 pounds, the heaviest scorer, size 25 (Wikipedia): https://en.wikipedia.org/wiki/William_Perry_(American_football)",
+  "The ring, the coin-sized opening, the auction (ESPN): https://www.espn.com/nfl/story/_/id/13342007/william-refrigerator-perry-super-bowl-ring-being-sold-auction"
+ ],
+ "cast": {
+  "fri": {
+   "base": "fb-blue",
+   "c1": "#16213F",
+   "hatc": "#16213F",
+   "hats": "#E0672A",
+   "leg": "#F4F6FB",
+   "sock": "#E0672A",
+   "numc": "#F4F6FB",
+   "num": "72",
+   "skin": 4,
+   "fat": 1
+  },
+  "fris": {
+   "base": "man",
+   "c1": "#E0672A",
+   "skin": 4,
+   "fat": 1,
+   "hairc": 1
+  },
+  "pal": {
+   "base": "man",
+   "c1": "#6CB07A",
+   "skin": 0
+  },
+  "coa": {
+   "base": "coach",
+   "c1": "#16213F",
+   "hatc": "#E0672A",
+   "hairc": 5
+  },
+  "ne": {
+   "base": "fb-red",
+   "num": "55",
+   "skin": 0
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#16213F"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "THE FRIDGE",
+    "white"
+   ],
+   [
+    "SCORED?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#E0672A",
+   "#16213F"
+  ],
+  "items": [
+   [
+    "fri",
+    {
+     "x": -110,
+     "s": 1.1,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ],
+   [
+    "fridge",
+    {
+     "x": 225,
+     "y": -290,
+     "s": 0.85
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This football player's ring, was so big, a coin could fit through it. They called him: the Refrigerator.",
+   "shots": [
+    {
+     "hit": "refrigerator",
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "fit",
+       0.7
+      ],
+      [
+       "cc0:dry-thud",
+       "refrigerator",
+       0.6
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "fri",
+       {
+        "x": -150,
+        "s": 1.15,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "refrigerator",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "refrigerator",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 250,
+        "y": -640,
+        "s": 1.2,
+        "to": "they"
+       }
+      ],
+      [
+       "coin",
+       {
+        "x": 250,
+        "y": [
+         [
+          0,
+          -1000
+         ],
+         [
+          "coin",
+          -960
+         ],
+         [
+          "it",
+          -640
+         ],
+         [
+          "they",
+          -300
+         ]
+        ],
+        "size": 64,
+        "at": "coin",
+        "to": "they"
+       }
+      ],
+      [
+       "fridge",
+       {
+        "x": 290,
+        "y": 0,
+        "s": 0.95,
+        "at": "refrigerator",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RING SIZE 25",
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "to": "they"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FRIDGE",
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "refrigerator"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "William Perry. In college, he walks into an elevator. A friend can't get in. Man, you're as big as a refrigerator!",
+   "shots": [
+    {
+     "hit": "friend",
+     "snd": [
+      [
+       "cc0:bell-ding",
+       "elevator",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#7A6A8A",
+      "floor": "#4A3E58"
+     },
+     "items": [
+      [
+       "stage",
+       {
+        "x": 150,
+        "y": 0,
+        "w": 520,
+        "h": 980,
+        "col": "#8E9BB2",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "fris",
+       {
+        "x": 150,
+        "y": -10,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "big",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "big",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "pal",
+       {
+        "x": -300,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "friend",
+          "push"
+         ],
+         [
+          "big",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "friend",
+          "worry"
+         ],
+         [
+          "big",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WILLIAM PERRY",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "pop": 1,
+        "to": "friend"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO ROOM!",
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "friend"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Chicago drafts him. One of his own coaches says: a wasted pick.",
+   "shots": [
+    {
+     "hit": "wasted",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "wasted",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "fri",
+       {
+        "x": -170,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "wasted",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "wasted",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "coa",
+       {
+        "x": 240,
+        "s": 0.98,
+        "flip": 1,
+        "at": "one",
+        "slide": "r",
+        "pose": [
+         [
+          "one",
+          "cross"
+         ],
+         [
+          "wasted",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          "one",
+          "flat"
+         ],
+         [
+          "wasted",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1985",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WASTED?!",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "wasted"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the head coach has a crazy idea. Give him, the ball. Three hundred and thirty-five pounds!",
+   "shots": [
+    {
+     "hit": "ball",
+     "snd": [
+      [
+       "boom",
+       "three",
+       0.5
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "ball",
+          "hold"
+         ],
+         [
+          "three",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "ball",
+          "shock"
+         ],
+         [
+          "three",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE BALL?!",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "ball",
+        "to": "three"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "x": 130,
+        "y": -560,
+        "size": 46,
+        "at": "ball",
+        "to": "three"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "three",
+          0
+         ],
+         [
+          "pounds",
+          335
+         ]
+        ],
+        "fmt": "# LBS",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Super Bowl. One yard to go. Who can stop, a refrigerator? Nobody. Touchdown!",
+   "shots": [
+    {
+     "hit": [
+      "nobody",
+      "touchdown"
+     ],
+     "snd": [
+      [
+       "boom",
+       "nobody",
+       0.8
+      ],
+      [
+       "crowd",
+       "touchdown",
+       0.8
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "ne",
+       {
+        "x": [
+         [
+          "stop",
+          250
+         ],
+         [
+          "nobody",
+          420
+         ]
+        ],
+        "y": 0,
+        "s": 0.9,
+        "flip": 1,
+        "r": [
+         [
+          "stop",
+          0
+         ],
+         [
+          "nobody",
+          50
+         ]
+        ],
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "stop",
+          "push"
+         ],
+         [
+          "nobody",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "nobody",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "fri",
+       {
+        "x": [
+         [
+          0,
+          -280
+         ],
+         [
+          "stop",
+          -60
+         ],
+         [
+          "touchdown",
+          60
+         ]
+        ],
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "one",
+          "run"
+         ],
+         [
+          "touchdown",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "stop",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SUPER BOWL",
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 YARD",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOUCHDOWN!",
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "touchdown"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "touchdown"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The heaviest man, to ever score in a Super Bowl. And his ring? Size twenty-five. A normal man? Ten.",
+   "shots": [
+    {
+     "hit": [
+      "ring",
+      "ten"
+     ],
+     "snd": [
+      [
+       "cc0:success-bell",
+       "ring",
+       0.6
+      ],
+      [
+       "cc0:pop-1",
+       "ten",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "ring",
+       {
+        "x": -190,
+        "y": -560,
+        "s": 1.7,
+        "at": "ring",
+        "pop": 1
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 260,
+        "y": -560,
+        "s": 0.72,
+        "at": "normal",
+        "pop": 1
+       }
+      ],
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.15,
+        "to": "and",
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HEAVIEST EVER",
+        "y": -1110,
+        "px": 130,
+        "col": "good",
+        "pop": 1,
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "25",
+        "y": -150,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "x": -190,
+        "at": "twenty-five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10",
+        "y": -260,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "x": 260,
+        "at": "ten"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Years later, somebody paid more than two hundred thousand dollars for it. Of course. Because...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "thousand",
+       0.7
+      ]
+     ],
+     "bg": "dark",
+     "items": [
+      [
+       "ring",
+       {
+        "x": 0,
+        "y": -560,
+        "s": 1.8
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "thousand",
+          200000
+         ]
+        ],
+        "fmt": "$#+",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "at": "paid"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

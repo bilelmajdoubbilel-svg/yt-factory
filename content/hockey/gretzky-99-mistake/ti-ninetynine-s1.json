@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-ninetynine-s1",
+ "title": "Gretzky's 99 Was a Mistake #shorts",
+ "summary": "As a junior in Sault Ste. Marie in 1977, Wayne Gretzky wanted number 9 for his hero Gordie Howe, but teammate Brian Gualazzi already wore it. Coach Muzz MacPherson suggested wearing two nines. The NHL retired 99 for every team in 2000.",
+ "tags": ["wayne gretzky", "99", "gordie howe", "nhl", "retired numbers", "hockey stories", "hockey history", "edmonton oilers"],
+ "sources": [
+  "Wanted 9 for Howe, Brian Gualazzi had it, the coach suggested 99, the only player over 200 points in a season, four times, retired league-wide (Wikipedia): https://en.wikipedia.org/wiki/Wayne_Gretzky",
+  "Other numbers first, then two nines (Wikipedia, Murray MacPherson): https://en.wikipedia.org/wiki/Murray_MacPherson",
+  "The coach's idea, 'wear two' (Sports Illustrated): https://www.si.com/nhl/2011/08/31/31stories-behind-nhl-players-numbers"
+ ],
+ "thumbnail": {"words": [["WHY", "white"], ["99?!", "yellow"]], "colors": ["#F08A3A", "#12245C"], "items": [["oil", {"x": 0, "pose": "shrug", "face": "shock"}]]},
+ "cast": {
+  "gre": {"base": "hk-white", "c1": "#D2342C", "band": "#F4F6FB", "num": "99", "numc": "#fff", "leg": "#D2342C", "hairc": 4, "skin": 0},
+  "kid": {"base": "hk-white", "c1": "#D2342C", "band": "#F4F6FB", "num": "", "leg": "#D2342C", "hairc": 4, "skin": 0},
+  "how": {"base": "hk-red", "num": "9", "skin": 0, "hairc": 2},
+  "bri": {"base": "hk-white", "c1": "#D2342C", "band": "#F4F6FB", "num": "9", "numc": "#fff", "leg": "#D2342C", "hairc": 1},
+  "coa": {"base": "coach", "hairc": 5},
+  "oil": {"base": "hk-white", "band": "#F08A3A", "cuff": "#1D4FA3", "num": "99", "numc": "#1D4FA3", "leg": "#1D4FA3", "hairc": 4, "skin": 0},
+  "nhl": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The most famous number in hockey, was a mistake. Wayne Gretzky never wanted ninety-nine.", "shots": [
+    {"hit": "mistake", "snd": [["cc0:glitch-soft-1", "mistake", 0.6]], "bg": {"place": "rink", "time": "night"}, "items": [
+     ["oil", {"x": 0, "s": 1.1, "pose": [[0, "hips"], ["mistake", "shrug"], ["never", "cross"]], "face": [[0, "smug"], ["mistake", "shy"], ["never", "flat"]]}],
+     ["text", {"s": "99", "y": -1110, "px": 300, "col": "cap", "pop": 1, "to": "mistake"}],
+     ["text", {"s": "A MISTAKE?!", "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "mistake"}]]}]},
+  {"type": "toon", "narration": "His hero was Gordie Howe. And Gordie wore nine. So Wayne wanted nine. Only nine.", "shots": [
+    {"hit": "wanted", "bg": {"place": "room", "wall": "#23406B", "floor": "#16294A"}, "items": [
+     ["kid", {"x": -200, "s": 0.92, "pose": [[0, "think"], ["wanted", "cheer"]], "face": [[0, "happy"], ["wanted", "yell"]]}],
+     ["paper", {"x": 200, "y": -640, "w": 440, "h": 780, "rows": 0}],
+     ["how", {"x": 200, "y": -330, "s": 0.62, "pose": "slap", "face": "focus"}],
+     ["text", {"s": "HERO", "y": -1110, "px": 190, "col": "cap", "pop": 1, "to": "wore"}],
+     ["text", {"s": "9!", "y": -1110, "px": 260, "col": "good", "pop": 1, "x": -190, "at": "wanted"}]]}]},
+  {"type": "toon", "narration": "At sixteen, he joins a new team. But a guy named Brian, already has it.", "shots": [
+    {"hit": "already", "snd": [["cc0:error-2", "already", 0.6]], "bg": {"place": "room", "wall": "#23305E", "floor": "#141D3A", "lockers": "#3A4F93"}, "items": [
+     ["kid", {"x": -200, "s": 0.95, "pose": [[0, "wave"], ["guy", "omg"], ["already", "sad"]], "face": [[0, "happy"], ["guy", "shock"], ["already", "sad"]]}],
+     ["bri", {"x": 200, "s": 1, "flip": 1, "at": "guy", "slide": "r", "pose": [["guy", "stand"], ["already", "hips"]], "face": [["guy", "flat"], ["already", "smug"]]}],
+     ["text", {"s": "AGE 16", "y": -1110, "px": 180, "col": "cap", "pop": 1, "to": "guy"}],
+     ["text", {"s": "TAKEN", "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "already"}]]}]},
+  {"type": "toon", "narration": "He plays with other numbers. It feels wrong. So his coach says: you can't have one nine? Take two.", "shots": [
+    {"hit": ["nine", "two"], "snd": [["cc0:pop-1", "nine", 0.6], ["cc0:pop-2", "two", 0.7]], "bg": {"place": "room", "wall": "#23305E", "floor": "#141D3A", "lockers": "#3A4F93"}, "items": [
+     ["kid", {"num": "14", "x": -210, "s": 0.96, "pose": [[0, "shrug"], ["wrong", "sad"], ["two", "omg"]], "face": [[0, "flat"], ["wrong", "sad"], ["two", "happy"]]}],
+     ["coa", {"x": 220, "s": 1, "flip": 1, "pose": [[0, "cross"], ["coach", "point"]], "face": [[0, "flat"], ["coach", "happy"]]}],
+     ["text", {"s": "9", "y": -1110, "px": 300, "col": "cap", "pop": 1, "x": -130, "at": "nine", "to": "two"}],
+     ["text", {"s": "9 9", "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "two"}]]}]},
+  {"type": "toon", "narration": "Ninety-nine. It looked silly. Then he became the best ever. {200|Two hundred} points in a season? He did it four times. Everybody else? Zero.", "shots": [
+    {"hit": ["four", "zero"], "snd": [["crowd", "four", 0.6], ["cc0:dry-thud", "zero", 0.6]], "bg": {"place": "rink", "time": "night"}, "items": [
+     ["gre", {"x": 0, "s": 1.02, "pose": [[0, "stand"], ["then", "cheer"]], "face": [[0, "shy"], ["then", "yell"]], "to": "200"}],
+     ["oil", {"x": 0, "s": 1.02, "at": "200", "pose": [["200", "slap"], ["four", "arms"], ["zero", "hips"]], "face": [["200", "focus"], ["four", "yell"], ["zero", "smug"]]}],
+     ["text", {"s": "SILLY?", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "silly", "to": "then"}],
+     ["text", {"s": "200 POINTS", "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "200", "to": "four"}],
+     ["text", {"s": "x4", "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "four", "to": "everybody"}],
+     ["text", {"s": "0", "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "zero"}]]}]},
+  {"type": "toon", "narration": "When he quit, the NHL locked it. No team, can ever use ninety-nine again. Forever.", "shots": [
+    {"hit": "forever", "snd": [["cc0:stamp-thud", "forever", 0.8]], "bg": {"place": "rink", "time": "night"}, "items": [
+     ["nhl", {"x": -220, "s": 0.95, "pose": [[0, "stand"], ["no", "up"]], "face": [[0, "flat"], ["no", "yell"]]}],
+     ["sign", {"x": 200, "y": -560, "s": "99", "px": 330, "post": 0, "col": "#F4F6FB"}],
+     ["stage", {"x": 200, "y": 0, "w": 300, "h": 480, "col": "#1D4FA3", "s": "NHL", "px": 90}],
+     ["stamp", {"s": "LOCKED", "at": "forever", "x": 735, "y": 720, "px": 100}],
+     ["text", {"s": "NOBODY", "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "So thank you, Brian. If you had said yes, he'd be just another nine. And we'd never know, that...", "shots": [
+    {"bg": {"place": "room", "wall": "#23305E", "floor": "#141D3A", "lockers": "#3A4F93"}, "items": [
+     ["bri", {"x": -190, "s": 1, "pose": [[0, "wave"], ["nine", "shrug"]], "face": [[0, "happy"], ["nine", "shy"]]}],
+     ["oil", {"x": 200, "s": 1, "flip": 1, "pose": [[0, "point"], ["nine", "stand"]], "face": "happy"}],
+     ["text", {"s": "THANKS, BRIAN", "y": -1110, "px": 125, "col": "good", "pop": 1, "at": "brian"}]]}]}
+ ]
+}

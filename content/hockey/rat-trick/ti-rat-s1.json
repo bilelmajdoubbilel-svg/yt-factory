@@ -1,0 +1,1373 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-rat-s1",
+ "title": "Why Hockey Fans Throw RATS on the Ice #shorts",
+ "summary": "Before the Florida Panthers' first home game of 1995-96, Scott Mellanby killed a rat in the locker room with his stick, then scored twice with it. Goalie John Vanbiesbrouck called it a rat trick, fans threw plastic rats, thousands of them in the playoffs, and the NHL changed its rule.",
+ "tags": [
+  "florida panthers",
+  "rat trick",
+  "scott mellanby",
+  "nhl",
+  "plastic rats",
+  "hockey stories",
+  "hockey fans",
+  "hockey history"
+ ],
+ "sources": [
+  "The rat, the two goals, 'rat trick', one rat, then hundreds, about 3,000 in the playoffs, 40 attendants dressed as exterminators, the rule before 1996-97, fans throw them after games today (Wikipedia): https://en.wikipedia.org/wiki/Rat_trick"
+ ],
+ "cast": {
+  "mel": {
+   "base": "hk-red",
+   "band": "#F2B632",
+   "cuff": "#1D2F5F",
+   "leg": "#1D2F5F",
+   "hat": "hockey",
+   "hatc": "#1D2F5F",
+   "num": "27",
+   "skin": 0,
+   "hairc": 1
+  },
+  "mate": {
+   "base": "hk-red",
+   "band": "#F2B632",
+   "cuff": "#1D2F5F",
+   "leg": "#1D2F5F",
+   "hat": "hockey",
+   "hatc": "#1D2F5F",
+   "num": "5",
+   "skin": 0
+  },
+  "gk": {
+   "base": "goalie-red",
+   "num": "34",
+   "hat": "mask"
+  },
+  "opp": {
+   "base": "goalie-blue",
+   "num": "1",
+   "hat": "mask"
+  },
+  "ext": {
+   "base": "worker",
+   "c1": "#F4F6FB",
+   "leg": "#E6EAF2",
+   "hat": "cap",
+   "hatc": "#D2342C"
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#D2342C"
+  },
+  "fan2": {
+   "base": "woman",
+   "c1": "#F2B632"
+  },
+  "nhl": {
+   "base": "suit",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "glasses": 1,
+   "hairc": 5
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "RATS ON",
+    "white"
+   ],
+   [
+    "THE ICE!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#C8262E",
+   "#1D0A2F"
+  ],
+  "items": [
+   [
+    "mel",
+    {
+     "x": -150,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "rat",
+    {
+     "x": 215,
+     "y": -560,
+     "s": 1.05,
+     "flip": true
+    }
+   ],
+   [
+    "rat",
+    {
+     "x": 215,
+     "y": -380,
+     "s": 1.05,
+     "flip": true
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Why are hockey fans throwing rats on the ice? Because of one player. And one very unlucky rat.",
+   "shots": [
+    {
+     "hit": "rats",
+     "snd": [
+      [
+       "cc0:drop-item",
+       "rats",
+       0.6
+      ],
+      [
+       "crowd",
+       0.05,
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "mel",
+       {
+        "x": -210,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "one",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "one",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          -100
+         ],
+         [
+          1.1,
+          40
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.1,
+          10
+         ]
+        ],
+        "s": 0.55,
+        "spin": 3,
+        "at": 0.0
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          300
+         ],
+         [
+          1.35,
+          330
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.35,
+          30
+         ]
+        ],
+        "s": 0.55,
+        "spin": 3,
+        "at": 0.18
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          200
+         ],
+         [
+          1.6,
+          180
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.6,
+          -10
+         ]
+        ],
+        "s": 0.55,
+        "spin": 3,
+        "at": 0.36
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          420
+         ],
+         [
+          1.85,
+          400
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.85,
+          60
+         ]
+        ],
+        "s": 0.55,
+        "spin": 3,
+        "at": 0.54
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RATS?!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "rats"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1995|Nineteen ninety-five}. Florida. In the locker room, a rat runs at Scott Mellanby.",
+   "shots": [
+    {
+     "hit": "rat",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "rat",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#23305E",
+      "floor": "#141D3A",
+      "lockers": "#3A4F93"
+     },
+     "items": [
+      [
+       "mel",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "rat",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "rat",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          "a",
+          480
+         ],
+         [
+          "mellanby",
+          60
+         ]
+        ],
+        "y": 0,
+        "s": 1,
+        "flip": 1,
+        "at": "a",
+        "bob": 14
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1995",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "in"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EEEK!",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "rat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He grabs his stick. Slap shot. Rat hits the wall. The rat is dead.",
+   "shots": [
+    {
+     "hit": "wall",
+     "snd": [
+      [
+       "puck",
+       "shot",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "wall",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#23305E",
+      "floor": "#141D3A",
+      "lockers": "#3A4F93"
+     },
+     "items": [
+      [
+       "mel",
+       {
+        "x": -230,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "slap",
+          "slap"
+         ],
+         [
+          "wall",
+          "swing"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "slap",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          "start",
+          60
+         ],
+         [
+          "shot",
+          60
+         ],
+         [
+          "wall",
+          390
+         ]
+        ],
+        "y": [
+         [
+          "start",
+          0
+         ],
+         [
+          "shot",
+          0
+         ],
+         [
+          "wall",
+          -560
+         ]
+        ],
+        "s": 0.95,
+        "flip": 1,
+        "to": "wall"
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 390,
+        "y": [
+         [
+          "wall",
+          -560
+         ],
+         [
+          "the#2",
+          -10
+         ]
+        ],
+        "s": 0.95,
+        "dead": 1,
+        "at": "wall"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SPLAT!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "wall"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then he goes out, with the same stick. And scores two goals. His goalie says: three goals is a hat trick. This, is a rat trick.",
+   "shots": [
+    {
+     "hit": "two",
+     "snd": [
+      [
+       "puck",
+       "scores",
+       0.7
+      ],
+      [
+       "crowd",
+       "two",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 290,
+        "y": -20,
+        "w": 420,
+        "h": 380
+       }
+      ],
+      [
+       "opp",
+       {
+        "x": 280,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "two",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "mel",
+       {
+        "x": -200,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "scores",
+          "slap"
+         ],
+         [
+          "two",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "scores",
+          1
+         ],
+         [
+          "two",
+          2
+         ]
+        ],
+        "fmt": "# GOALS",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "at": "two"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "his",
+     "hit": "this",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "this",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#23305E",
+      "floor": "#141D3A",
+      "lockers": "#3A4F93"
+     },
+     "items": [
+      [
+       "gk",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "hold"
+         ],
+         [
+          "this",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "happy"
+         ],
+         [
+          "this",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1,
+        "dead": 1,
+        "at": "this",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RAT TRICK",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "this"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The story gets out. And fans start throwing plastic rats. {10|Ten}. Then hundreds. In the playoffs? Thousands!",
+   "shots": [
+    {
+     "hit": "thousands",
+     "snd": [
+      [
+       "cc0:drop-item",
+       "plastic",
+       0.6
+      ],
+      [
+       "cc0:drop-item",
+       "10",
+       0.6
+      ],
+      [
+       "crowd",
+       "thousands",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fan",
+       {
+        "x": -300,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "fans",
+          "throw"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "fans",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "fan2",
+       {
+        "x": 300,
+        "s": 0.84,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "then",
+          "throw"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 0,
+        "y": [
+         [
+          "plastic",
+          -1300
+         ],
+         [
+          "plastic+.6",
+          20
+         ]
+        ],
+        "s": 0.5,
+        "at": "plastic",
+        "r": 10
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": -140,
+        "y": [
+         [
+          "10",
+          -1300
+         ],
+         [
+          "10+.6",
+          50
+         ]
+        ],
+        "s": 0.5,
+        "at": "10",
+        "r": -20
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 130,
+        "y": [
+         [
+          "10",
+          -1300
+         ],
+         [
+          "10+.6",
+          60
+         ]
+        ],
+        "s": 0.5,
+        "at": "10",
+        "r": 30
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": -40,
+        "y": [
+         [
+          "hundreds",
+          -1300
+         ],
+         [
+          "hundreds+.6",
+          90
+         ]
+        ],
+        "s": 0.5,
+        "at": "hundreds",
+        "r": 0
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 210,
+        "y": [
+         [
+          "hundreds",
+          -1300
+         ],
+         [
+          "hundreds+.6",
+          100
+         ]
+        ],
+        "s": 0.5,
+        "at": "hundreds",
+        "r": 15
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": -230,
+        "y": [
+         [
+          "hundreds",
+          -1300
+         ],
+         [
+          "hundreds+.6",
+          110
+         ]
+        ],
+        "s": 0.5,
+        "at": "hundreds",
+        "r": -8
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 60,
+        "y": [
+         [
+          "hundreds",
+          -1300
+         ],
+         [
+          "hundreds+.6",
+          -30
+         ]
+        ],
+        "s": 0.5,
+        "at": "hundreds",
+        "r": 40
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": -90,
+        "y": [
+         [
+          "thousands",
+          -1300
+         ],
+         [
+          "thousands+.6",
+          -110
+         ]
+        ],
+        "s": 0.5,
+        "at": "thousands",
+        "r": 0
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 70,
+        "y": [
+         [
+          "thousands",
+          -1300
+         ],
+         [
+          "thousands+.6",
+          -150
+         ]
+        ],
+        "s": 0.5,
+        "at": "thousands",
+        "r": 20
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": -10,
+        "y": [
+         [
+          "thousands",
+          -1300
+         ],
+         [
+          "thousands+.6",
+          -230
+         ]
+        ],
+        "s": 0.5,
+        "at": "thousands",
+        "r": -15
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 150,
+        "y": [
+         [
+          "thousands",
+          -1300
+         ],
+         [
+          "thousands+.6",
+          -90
+         ]
+        ],
+        "s": 0.5,
+        "at": "thousands",
+        "r": 5
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": -170,
+        "y": [
+         [
+          "thousands",
+          -1300
+         ],
+         [
+          "thousands+.6",
+          -60
+         ]
+        ],
+        "s": 0.5,
+        "at": "thousands",
+        "r": 30
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "plastic",
+          1
+         ],
+         [
+          "10",
+          10
+         ],
+         [
+          "hundreds",
+          300
+         ],
+         [
+          "thousands+.5",
+          3000
+         ]
+        ],
+        "fmt": "# RATS",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "at": "plastic"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Forty workers clean the ice. Dressed, as pest control. So the NHL says: stop.",
+   "shots": [
+    {
+     "hit": "stop",
+     "snd": [
+      [
+       "whistle",
+       "stop",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ext",
+       {
+        "x": -300,
+        "s": 0.85,
+        "pose": "scrub",
+        "face": "tired"
+       }
+      ],
+      [
+       "ext",
+       {
+        "x": -60,
+        "y": 20,
+        "s": 0.85,
+        "at": "dressed",
+        "pop": 1,
+        "pose": "push",
+        "face": "focus"
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": -160,
+        "y": 70,
+        "s": 0.5,
+        "r": 0
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 60,
+        "y": 90,
+        "s": 0.5,
+        "r": 12
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 180,
+        "y": 60,
+        "s": 0.5,
+        "r": -10
+       }
+      ],
+      [
+       "nhl",
+       {
+        "x": 270,
+        "s": 0.95,
+        "flip": 1,
+        "at": "so",
+        "slide": "r",
+        "pose": [
+         [
+          "so",
+          "cross"
+         ],
+         [
+          "stop",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          "so",
+          "flat"
+         ],
+         [
+          "stop",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MORE RATS",
+        "y": -1110,
+        "px": 130,
+        "col": "bad",
+        "pop": 1,
+        "at": "stop"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          40
+         ]
+        ],
+        "fmt": "# CLEANERS",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "to": "dressed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But fans still do it, after the last whistle. So now you know...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "whistle",
+       "whistle",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "mel",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "now",
+          "shrug"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          -320
+         ],
+         [
+          1.0,
+          -320
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.0,
+          20
+         ]
+        ],
+        "s": 0.55,
+        "at": 0.0
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          320
+         ],
+         [
+          1.3,
+          320
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.3,
+          40
+         ]
+        ],
+        "s": 0.55,
+        "at": 0.3
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          -220
+         ],
+         [
+          1.6,
+          -220
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.6,
+          90
+         ]
+        ],
+        "s": 0.55,
+        "at": 0.6
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          210
+         ],
+         [
+          1.9,
+          210
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          1.9,
+          100
+         ]
+        ],
+        "s": 0.55,
+        "at": 0.8999999999999999
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          -390
+         ],
+         [
+          2.2,
+          -390
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          2.2,
+          110
+         ]
+        ],
+        "s": 0.55,
+        "at": 1.2
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          0,
+          390
+         ],
+         [
+          2.5,
+          390
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1300
+         ],
+         [
+          2.5,
+          -20
+         ]
+        ],
+        "s": 0.55,
+        "at": 1.5
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

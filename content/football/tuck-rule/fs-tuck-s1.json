@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-tuck-s1",
+ "title": "A Rule Nobody Knew Saved Tom Brady #shorts",
+ "summary": "On 19 January 2002 in the snow, Charles Woodson hit Tom Brady, the ball came loose and Oakland recovered. The referee ruled an incomplete pass because of the tuck rule. New England tied it with a 45-yard kick, won in overtime, then won the Super Bowl. The rule was abolished in 2013.",
+ "tags": ["tom brady", "tuck rule", "new england patriots", "raiders", "snow bowl", "nfl playoffs", "nfl", "football stories"],
+ "sources": [
+  "The play, the 45-yard kick with 27 seconds left, the overtime win, the referee never given another Raiders game (CBS Boston): https://www.cbsnews.com/amp/boston/news/20th-birthday-patriots-raiders-snow-bowl-tuck-rule-game/",
+  "The rule and its end in 2013 (Wikipedia): https://en.wikipedia.org/wiki/Tuck_rule_(American_football)"
+ ],
+ "thumbnail": {"words": [["BRADY WAS", "white"], ["SAVED?!", "yellow"]], "colors": ["#3A6FA8", "#0A1A33"], "items": [["bra", {"x": -150, "pose": "omg", "face": "scream"}], ["ref", {"x": 190, "y": 10, "flip": true, "pose": "point", "face": "yell"}]]},
+ "cast": {
+  "bra": {"base": "fb-blue", "c1": "#1D2F5F", "hatc": "#C9D3E2", "hats": "#C2322B", "leg": "#C9D3E2", "sock": "#1D2F5F", "num": "12", "skin": 0},
+  "kic": {"base": "fb-blue", "c1": "#1D2F5F", "hatc": "#C9D3E2", "hats": "#C2322B", "leg": "#C9D3E2", "sock": "#1D2F5F", "num": "4", "skin": 0},
+  "woo": {"base": "fb-black", "c1": "#F4F6FB", "numc": "#26232F", "hatc": "#C9D3E2", "hats": "#26232F", "leg": "#C9D3E2", "sock": "#26232F", "num": "24", "skin": 4},
+  "r2": {"base": "fb-black", "c1": "#F4F6FB", "numc": "#26232F", "hatc": "#C9D3E2", "hats": "#26232F", "leg": "#C9D3E2", "sock": "#26232F", "num": "58", "skin": 4, "fat": 1},
+  "ref": {"base": "ref"},
+  "f1": {"base": "man", "c1": "#26232F"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Tom Brady lost the ball. The game was over. Then a referee, opened a rule book.", "shots": [
+    {"hit": "opened", "snd": [["cc0:page-turn", "opened", 0.7]], "bg": {"place": "gridiron", "time": "night", "snow": 1}, "items": [
+     ["bra", {"x": -190, "s": 1, "pose": [[0, "cover"], ["opened", "shrug"]], "face": [[0, "hurt"], ["opened", "shock"]]}],
+     ["ref", {"x": 220, "s": 1, "flip": 1, "at": "referee", "slide": "r", "pose": [["referee", "read"], ["opened", "up"]], "face": [["referee", "focus"], ["opened", "yell"]]}],
+     ["snow", {}],
+     ["text", {"s": "GAME OVER", "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "over", "to": "then"}],
+     ["text", {"s": "WAIT...", "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "rule"}]]}]},
+  {"type": "toon", "narration": "January, {2002|two thousand two}. A snow storm. New England against the Raiders. Two minutes left. Brady is losing, by three.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night", "snow": 1}, "items": [
+     ["bra", {"x": -210, "s": 0.98, "pose": [[0, "shiver"], ["losing", "cock"]], "face": [[0, "worry"], ["losing", "focus"]]}],
+     ["woo", {"x": 220, "s": 1.02, "flip": 1, "pose": [[0, "hips"], ["two", "crouch"]], "face": [[0, "smug"], ["two", "angry"]]}],
+     ["snow", {}],
+     ["text", {"s": "2002", "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "2002", "to": "two"}],
+     ["text", {"s": "10 - 13", "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "losing"}]]}]},
+  {"type": "toon", "narration": "Charles Woodson hits him. The ball flies out. The Raiders jump on it. They're celebrating!", "shots": [
+    {"hit": "hits", "snd": [["boom", "hits", 0.8], ["crowd", "celebrating", 0.6]], "bg": {"place": "gridiron", "time": "night", "snow": 1}, "items": [
+     ["bra", {"x": [[0, -120], ["hits", -230]], "s": 1, "pose": [[0, "cock"], ["hits", "omg"], ["jump", "kneel"]], "face": [[0, "focus"], ["hits", "shock"], ["jump", "sad"]]}],
+     ["woo", {"x": [[0, 420], ["hits", 60]], "s": 1.02, "flip": 1, "pose": [[0, "run"], ["hits", "push"], ["celebrating", "arms"]], "face": [[0, "angry"], ["celebrating", "yell"]]}],
+     ["r2", {"x": 330, "s": 1, "flip": 1, "at": "jump", "pop": 1, "pose": [["jump", "hold"], ["celebrating", "cheer"]], "face": "yell", "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
+     ["ball", {"kind": "football", "size": 42, "spin": 8, "trail": 1, "fly": ["hits", "jump", [-60, -600], [260, -60], 200], "at": "hits", "to": "jump"}],
+     ["snow", {}],
+     ["text", {"s": "BOOM!", "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "hits", "to": "jump"}],
+     ["text", {"s": "RAIDERS WIN!", "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "they're"}]]}]},
+  {"type": "toon", "narration": "But the referee checks the video. And finds a tiny rule. If his arm was moving to tuck the ball? It's a pass.", "shots": [
+    {"hit": "pass", "snd": [["cc0:page-turn", "tiny", 0.7], ["cc0:stinger-hit-short", "pass", 0.6]], "bg": {"place": "room", "wall": "#23406B", "floor": "#16294A"}, "items": [
+     ["book", {"x": 205, "y": -560, "s": 0.55, "rows": 4}],
+     ["ref", {"x": -250, "s": 0.96, "pose": [[0, "eyes"], ["tiny", "read"], ["pass", "up"]], "face": [[0, "focus"], ["pass", "yell"]]}],
+     ["text", {"s": "THE TUCK RULE", "y": -1110, "px": 128, "col": "cap", "pop": 1, "at": "tiny", "to": "it's"}],
+     ["text", {"s": "A PASS?!", "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "pass"}]]}]},
+  {"type": "toon", "narration": "New England keeps the ball! Then, a kick. Forty-five yards. It's good! Overtime. And they win.", "shots": [
+    {"hit": ["good", "win"], "snd": [["kick", "kick", 0.8], ["crowd", "good", 0.6], ["crowd", "win", 0.8]], "bg": {"place": "gridiron", "time": "night", "snow": 1}, "items": [
+     ["posts", {"x": 230, "y": -40, "s": 0.75}],
+     ["kic", {"x": -220, "s": 0.98, "pose": [[0, "cheer"], ["then", "kickback"], ["kick", "kick"], ["good", "arms"]], "face": [[0, "happy"], ["then", "focus"], ["good", "yell"]]}],
+     ["ball", {"kind": "football", "size": 36, "trail": 1, "spin": 6, "fly": ["kick", "good", [-100, -40], [230, -800], 260], "at": "kick"}],
+     ["snow", {}],
+     ["text", {"s": "45 YARDS", "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "forty-five", "to": "good"}],
+     ["text", {"s": "GOOD!", "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "good", "to": "and"}],
+     ["text", {"s": "16 - 13", "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "win"}]]}]},
+  {"type": "toon", "narration": "Two weeks later, Brady wins his first Super Bowl. And Raiders fans, never forget.", "shots": [
+    {"hit": "never", "snd": [["crowd", 0.05, 0.7]], "bg": "gridiron night", "items": [
+     ["bra", {"x": -170, "s": 1, "pose": "lift", "face": "yell"}],
+     ["trophy", {"x": -158, "y": -870, "s": 0.38}],
+     ["f1", {"x": 250, "s": 0.92, "flip": 1, "pose": [[0, "sad"], ["never", "cross"]], "face": [[0, "sad"], ["never", "angry"]]}],
+     ["confetti", {"to": "and"}],
+     ["text", {"s": "RING No. 1", "y": -1110, "px": 160, "col": "good", "pop": 1, "to": "and"}]]}]},
+  {"type": "toon", "narration": "That referee never worked a Raiders game again. And the rule? It was deleted, in {2013|twenty thirteen}. Too late, because...", "shots": [
+    {"hit": "deleted", "snd": [["cc0:paper-rip", "deleted", 0.7]], "bg": {"place": "room", "wall": "#23406B", "floor": "#16294A"}, "items": [
+     ["ref", {"x": -220, "s": 1, "pose": [[0, "wave"], ["rule", "shrug"]], "face": [[0, "shy"], ["rule", "flat"]]}],
+     ["book", {"x": 205, "y": -560, "s": 0.55, "rows": 4}],
+     ["cross", {"x": 205, "y": -560, "size": 200, "at": "deleted"}],
+     ["text", {"s": "DELETED", "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "deleted"}]]}]}
+ ]
+}

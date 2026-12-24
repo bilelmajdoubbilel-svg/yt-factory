@@ -1,0 +1,751 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-belichick-s1",
+ "title": "He Quit an NFL Team on a Napkin After 1 Day #shorts",
+ "summary": "In January 2000, Bill Belichick was named head coach of the New York Jets and resigned one day later with a note: 'I resign as HC of the NYJ.' New England gave the Jets a first-round pick to hire him and he won six Super Bowls there.",
+ "tags": [
+  "bill belichick",
+  "new york jets",
+  "new england patriots",
+  "hc of the nyj",
+  "nfl",
+  "football stories",
+  "nfl history",
+  "super bowl"
+ ],
+ "sources": [
+  "The one-day job, the note on a napkin, the first-round pick (CBS Sports): https://www.cbssports.com/nfl/news/remember-when-bill-belichick-quit-as-hc-of-the-nyj-after-one-day"
+ ],
+ "cast": {
+  "bel": {
+   "base": "coach",
+   "c1": "#6B7280",
+   "leg": "#3A4560",
+   "hat": 0,
+   "hairc": 1,
+   "fat": 0,
+   "skin": 0
+  },
+  "boss": {
+   "base": "suit",
+   "c1": "#1E5A3E",
+   "leg": "#17432F",
+   "tie": "#F4F6FB"
+  },
+  "kraft": {
+   "base": "suit",
+   "c1": "#1D2F5F",
+   "leg": "#16244A",
+   "tie": "#C2322B",
+   "hairc": 5
+  },
+  "rep": {
+   "base": "man",
+   "c1": "#8A6A4A"
+  },
+  "rep2": {
+   "base": "woman"
+  },
+  "jet": {
+   "base": "fb-green",
+   "num": "28"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "QUIT IN",
+    "white"
+   ],
+   [
+    "1 DAY",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1E7A4A",
+   "#06210F"
+  ],
+  "items": [
+   [
+    "bel",
+    {
+     "x": -120,
+     "pose": "hold",
+     "face": "smug"
+    }
+   ],
+   [
+    "paper",
+    {
+     "x": 165,
+     "y": -520,
+     "w": 270,
+     "h": 250,
+     "head": "I QUIT",
+     "px": 70,
+     "rows": 1
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "The coach with the most Super Bowls ever, quit a job after one day. And he quit it, on a napkin.",
+   "shots": [
+    {
+     "hit": "napkin",
+     "snd": [
+      [
+       "cc0:paper-crumple",
+       "napkin",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#3F5F4A",
+      "floor": "#3A2E24"
+     },
+     "items": [
+      [
+       "bel",
+       {
+        "x": -190,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "quit",
+          "point"
+         ],
+         [
+          "napkin",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "quit",
+          "angry"
+         ],
+         [
+          "napkin",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 210,
+        "y": -640,
+        "w": 360,
+        "h": 360,
+        "head": "I QUIT",
+        "px": 96,
+        "rows": 2,
+        "at": "napkin",
+        "pop": 1
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ]
+        ],
+        "fmt": "# DAY",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "at": "one",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A NAPKIN?!",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "napkin"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January, {2000|two thousand}. The New York Jets have a new head coach. Bill Belichick. Big press conference. Everybody is happy.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       "big",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#1E5A3E",
+      "floor": "#123A28"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": 250,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "bel",
+       {
+        "x": -60,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "everybody",
+          "think"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "rep",
+       {
+        "x": -330,
+        "y": 40,
+        "s": 0.8,
+        "pose": "up",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WELCOME!",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "big"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEW COACH",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "new#2",
+        "to": "big"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He walks in with a piece of paper. On it: I resign, as HC, of the NYJ.",
+   "shots": [
+    {
+     "hit": "i",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "i",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#1E5A3E",
+      "floor": "#123A28"
+     },
+     "items": [
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -660,
+        "w": 780,
+        "h": 560,
+        "rows": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I RESIGN",
+        "y": -760,
+        "px": 84,
+        "col": "ink",
+        "sw": 0,
+        "at": "i",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AS HC",
+        "y": -630,
+        "px": 84,
+        "col": "ink",
+        "sw": 0,
+        "at": "as",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OF THE NYJ",
+        "y": -500,
+        "px": 84,
+        "col": "ink",
+        "sw": 0,
+        "at": "of#2",
+        "pop": 1
+       }
+      ],
+      [
+       "bel",
+       {
+        "x": 0,
+        "y": 40,
+        "s": 0.52,
+        "pose": "read",
+        "face": "flat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That's the letter. He had the job, for one single day. The Jets cannot believe it.",
+   "shots": [
+    {
+     "hit": "one",
+     "snd": [
+      [
+       "cc0:question",
+       0.1,
+       0.4
+      ],
+      [
+       "cc0:dry-thud",
+       "one",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#1E5A3E",
+      "floor": "#123A28"
+     },
+     "items": [
+      [
+       "bel",
+       {
+        "x": [
+         [
+          0,
+          -140
+         ],
+         [
+          "cannot",
+          -160
+         ],
+         [
+          "end",
+          -480
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "cannot",
+          "walk"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "cannot",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "cannot",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REALLY?",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "to": "he"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "one",
+          1
+         ]
+        ],
+        "fmt": "# DAY",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Why? New England wanted him too. But the Jets said: he's ours. So New England paid. With a first-round pick.",
+   "shots": [
+    {
+     "hit": "paid",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "paid",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "bel",
+       {
+        "x": 0,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "paid",
+          "stand"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "kraft",
+       {
+        "x": -320,
+        "s": 0.88,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "jets",
+          "cross"
+         ],
+         [
+          "paid",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "jets",
+          "worry"
+         ],
+         [
+          "paid",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 320,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "ours",
+          "push"
+         ],
+         [
+          "paid",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "paid",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE'S OURS!",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "he's",
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1st ROUND PICK",
+        "y": -1110,
+        "px": 130,
+        "col": "good",
+        "pop": 1,
+        "at": "first-round"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A draft pick, for a coach? Crazy. Then he won. Six Super Bowls. With New England.",
+   "shots": [
+    {
+     "hit": "six",
+     "snd": [
+      [
+       "crowd",
+       "six",
+       0.8
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "bel",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "six",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "six",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 15,
+        "y": -890,
+        "s": 0.4,
+        "at": "six",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "six"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "won",
+          0
+         ],
+         [
+          "bowls",
+          6
+         ]
+        ],
+        "fmt": "# TITLES",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the Jets? Zero, since that day. So careful with napkins. Because...",
+   "shots": [
+    {
+     "hit": "zero",
+     "bg": "gridiron day",
+     "items": [
+      [
+       "jet",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "careful",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "careful",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ]
+        ],
+        "fmt": "# TITLES",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "at": "zero"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 230,
+        "y": -620,
+        "w": 320,
+        "h": 320,
+        "head": "I QUIT",
+        "px": 84,
+        "rows": 2,
+        "at": "napkins",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

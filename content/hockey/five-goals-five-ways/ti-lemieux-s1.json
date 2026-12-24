@@ -1,0 +1,911 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-lemieux-s1",
+ "title": "5 Goals, 5 Different Ways, 1 Night #shorts",
+ "summary": "On 31 December 1988, Mario Lemieux scored five goals for Pittsburgh against New Jersey in five different ways: at even strength, shorthanded, on the power play, on a penalty shot, and into an empty net with one second left. Fans later voted it the greatest NHL moment.",
+ "tags": [
+  "mario lemieux",
+  "pittsburgh penguins",
+  "five goals",
+  "nhl records",
+  "nhl",
+  "hockey stories",
+  "hockey history",
+  "greatest nhl moment"
+ ],
+ "sources": [
+  "Every goal with its time, one second left on the last, the only player to do it, voted the greatest moment (NHL.com): https://www.nhl.com/news/mario-lemieux-five-goal-game-is-greatest-nhl-moment-294046120"
+ ],
+ "cast": {
+  "mar": {
+   "base": "hk-white",
+   "c1": "#26232F",
+   "band": "#F5C431",
+   "cuff": "#F5C431",
+   "num": "66",
+   "numc": "#F5C431",
+   "leg": "#26232F",
+   "skin": 0,
+   "hairc": 1
+  },
+  "gk": {
+   "base": "goalie-red",
+   "num": "1",
+   "hat": "mask"
+  },
+  "nj": {
+   "base": "hk-red",
+   "band": "#2F8F5B",
+   "num": "5",
+   "skin": 0
+  },
+  "ref": {
+   "base": "ref"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "5 WAYS",
+    "white"
+   ],
+   [
+    "1 NIGHT",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#F5B921",
+   "#3A2600"
+  ],
+  "items": [
+   [
+    "mar",
+    {
+     "x": 0,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "There are five ways, to score in hockey. This man did all five. In one night.",
+   "shots": [
+    {
+     "hit": "all",
+     "snd": [
+      [
+       "crowd",
+       "all",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "mar",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "all",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "all",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          5
+         ]
+        ],
+        "fmt": "# WAYS",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "to": "all"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL FIVE",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "all"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "New Year's Eve, {1988|nineteen eighty-eight}. Mario Lemieux. Four minutes in: goal. Normal. Number one.",
+   "shots": [
+    {
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "in",
+       0.7
+      ],
+      [
+       "crowd",
+       "goal",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 290,
+        "y": -20,
+        "w": 420,
+        "h": 380
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 280,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "goal",
+          "kneel"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": -210,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "four",
+          "slap"
+         ],
+         [
+          "goal",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "happy"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 32,
+        "trail": 1,
+        "fly": [
+         "in",
+         "goal",
+         [
+          -90,
+          -30
+         ],
+         [
+          330,
+          -200
+         ],
+         50
+        ],
+        "at": "in",
+        "to": "normal"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DEC 31, 1988",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "pop": 1,
+        "to": "four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1. EVEN",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "normal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then Pittsburgh has a man in the penalty box. He scores anyway. Two. Then the other team does. He scores again. Three.",
+   "shots": [
+    {
+     "hit": "two",
+     "snd": [
+      [
+       "crowd",
+       "anyway",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "nj",
+       {
+        "x": 230,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "anyway",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "anyway",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": -190,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "anyway",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "anyway",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2. ONE MAN LESS",
+        "y": -1110,
+        "px": 112,
+        "col": "good",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then#2",
+     "hit": "three",
+     "snd": [
+      [
+       "puck",
+       "he#2",
+       0.6
+      ],
+      [
+       "crowd",
+       "again",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "nj",
+       {
+        "x": 250,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "crouch"
+         ],
+         [
+          "again",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "worry"
+         ],
+         [
+          "again",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "slap"
+         ],
+         [
+          "again",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "again",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3. ONE MAN MORE",
+        "y": -1110,
+        "px": 112,
+        "col": "good",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And that's just the first period. In the second: a penalty shot. Him, against the goalie. Four.",
+   "shots": [
+    {
+     "hit": "four",
+     "snd": [
+      [
+       "whistle",
+       "penalty",
+       0.5
+      ],
+      [
+       "crowd",
+       "four",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 290,
+        "y": -20,
+        "w": 420,
+        "h": 380
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 270,
+        "s": 0.85,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "four",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "four",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": -20,
+        "y": -40,
+        "s": 0.62,
+        "to": "him",
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "penalty",
+          "point"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "him",
+          -300
+         ],
+         [
+          "goalie",
+          -60
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "him",
+          "skate"
+         ],
+         [
+          "four",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "him",
+          "focus"
+         ],
+         [
+          "four",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PENALTY SHOT",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "pop": 1,
+        "at": "penalty",
+        "to": "four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4!",
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "four"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One way left. The empty net. But the clock is dying. Ten seconds. Five. He shoots, from far away...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "ten",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "five",
+       0.6
+      ],
+      [
+       "puck",
+       "far",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 300,
+        "y": -60,
+        "w": 360,
+        "h": 320
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": -240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "shoots",
+          "slap"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "shoots",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "stick",
+         {},
+         "both"
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          20
+         ],
+         [
+          "ten",
+          10
+         ],
+         [
+          "five",
+          5
+         ],
+         [
+          "end",
+          1
+         ]
+        ],
+        "fmt": "# SEC",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "at": "clock"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EMPTY NET",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "empty",
+        "to": "clock"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 34,
+        "trail": 1,
+        "fly": [
+         "far",
+         "end",
+         [
+          -120,
+          -30
+         ],
+         [
+          180,
+          -110
+         ],
+         160
+        ],
+        "at": "far"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In! One second left. Five goals. Five ways. Nobody else has ever done it.",
+   "shots": [
+    {
+     "hit": [
+      "in",
+      "five"
+     ],
+     "snd": [
+      [
+       "crowd",
+       0.05,
+       0.8
+      ],
+      [
+       "cc0:stinger-fanfare-short",
+       "five#2",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "mar",
+       {
+        "x": 0,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "nobody",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "nobody",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ]
+        ],
+        "fmt": "0:0#",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 / 5",
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later, the NHL asked its fans, for the greatest moment ever. They picked this night. Because...",
+   "shots": [
+    {
+     "hit": "picked",
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "trophy",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "picked",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "picked",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "No. 1 MOMENT",
+        "y": -1110,
+        "px": 140,
+        "col": "good",
+        "pop": 1,
+        "at": "picked"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

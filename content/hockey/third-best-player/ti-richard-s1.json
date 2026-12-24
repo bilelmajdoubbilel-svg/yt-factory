@@ -1,0 +1,890 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-richard-s1",
+ "title": "They Called Him the 3rd Best Player. The Crowd Went Crazy. #shorts",
+ "summary": "On 23 March 1944, Maurice Richard scored all five Montreal goals in a 5-1 playoff win over Toronto. When he was announced as the third star the crowd jeered, until he was named the second star and the first star too.",
+ "tags": [
+  "maurice richard",
+  "montreal canadiens",
+  "toronto maple leafs",
+  "three stars",
+  "nhl",
+  "hockey stories",
+  "hockey history",
+  "rocket richard"
+ ],
+ "sources": [
+  "No shot in the first period, goals 17 seconds apart, five goals, the jeers at the third star, then all three stars (NHL.com): https://www.nhl.com/news/maurice-richard-scored-five-times-in-playoff-game-307449854"
+ ],
+ "cast": {
+  "roc": {
+   "base": "hk-red",
+   "band": "#1D3F8F",
+   "num": "9",
+   "leg": "#1D3F8F",
+   "skin": 0,
+   "hairc": 1
+  },
+  "tor": {
+   "base": "hk-blue",
+   "num": "19",
+   "skin": 0,
+   "hairc": 3
+  },
+  "gk": {
+   "base": "goalie-blue",
+   "num": "1"
+  },
+  "ann": {
+   "base": "suit",
+   "c1": "#4A3A2A",
+   "leg": "#3A2E24",
+   "hairc": 5,
+   "glasses": 1
+  },
+  "f1": {
+   "base": "man",
+   "hat": "fedora",
+   "hatc": "#4A3A2A",
+   "c1": "#8A6A4A"
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#6B3FA0"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "3RD BEST?",
+    "white"
+   ],
+   [
+    "REALLY?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#C8262E",
+   "#1A1040"
+  ],
+  "items": [
+   [
+    "roc",
+    {
+     "x": -150,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   [
+    "f1",
+    {
+     "x": 200,
+     "y": 20,
+     "flip": true,
+     "pose": "omg",
+     "face": "angry"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "After every hockey game, they name the three best players. One night, the third best was Maurice Richard. And people were furious.",
+   "shots": [
+    {
+     "hit": "furious",
+     "snd": [
+      [
+       "crowd",
+       "furious",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ann",
+       {
+        "x": 250,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "third",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "third",
+          "yell"
+         ]
+        ],
+        "to": "and"
+       }
+      ],
+      [
+       "roc",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "richard",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "richard",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": 330,
+        "s": 0.9,
+        "flip": 1,
+        "at": "and",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3RD STAR?!",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "third"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Rewind. {1944|Nineteen forty-four}. Playoffs. Montreal, Toronto. First period? He doesn't even get a shot.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:whoosh-reverse-1s",
+       0.05,
+       0.5
+      ],
+      [
+       "cc0:error-2",
+       "even",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "tor",
+       {
+        "x": 170,
+        "s": 0.94,
+        "flip": 1,
+        "pose": "grab",
+        "face": "angry"
+       }
+      ],
+      [
+       "roc",
+       {
+        "x": -170,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "even",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "even",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1944",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "1944",
+        "to": "first"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ]
+        ],
+        "fmt": "# SHOTS",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "at": "even"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One player follows him everywhere. Then, second period. Goal! {17|Seventeen} seconds later. Goal! Then a third.",
+   "shots": [
+    {
+     "hit": [
+      "goal",
+      "goal#2",
+      "third"
+     ],
+     "snd": [
+      [
+       "puck",
+       "second",
+       0.6
+      ],
+      [
+       "crowd",
+       "goal",
+       0.5
+      ],
+      [
+       "crowd",
+       "goal#2",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 280,
+        "y": -20,
+        "w": 420,
+        "h": 380
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 280,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "goal",
+          "kneel"
+         ],
+         [
+          "17",
+          "goalie"
+         ],
+         [
+          "goal#2",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal#2",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "tor",
+       {
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "then",
+          -400
+         ]
+        ],
+        "s": 0.85,
+        "pose": "skate",
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "goal",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "roc",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "second",
+          "slap"
+         ],
+         [
+          "goal",
+          "cheer"
+         ],
+         [
+          "17",
+          "slap"
+         ],
+         [
+          "goal#2",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "goal",
+          1
+         ],
+         [
+          "goal#2",
+          2
+         ],
+         [
+          "third",
+          3
+         ]
+        ],
+        "fmt": "#",
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "hold": 1,
+        "at": "goal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Third period. Four. And five. Final score: five to one. He scored, all five.",
+   "shots": [
+    {
+     "hit": [
+      "five",
+      "all"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "five",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "board",
+       {
+        "x": 0,
+        "y": -820,
+        "w": 760,
+        "h": 420,
+        "label": "FINAL",
+        "v": [
+         [
+          0,
+          "?"
+         ],
+         [
+          "final",
+          "5 - 1"
+         ]
+        ]
+       }
+      ],
+      [
+       "roc",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.72,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "all",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "all",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "four",
+          4
+         ],
+         [
+          "five",
+          5
+         ]
+        ],
+        "fmt": "#",
+        "y": -1130,
+        "px": 200,
+        "col": "good",
+        "hold": 1,
+        "at": "four",
+        "to": "final"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL 5!",
+        "y": -1130,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "all"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the man says: third star, Maurice Richard. The crowd boos. Third?!",
+   "shots": [
+    {
+     "hit": "boos",
+     "snd": [
+      [
+       "crowd",
+       "boos",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ann",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "star",
+          "yell"
+         ],
+         [
+          "boos",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "boos",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": 170,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "boos",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "boos",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 370,
+        "s": 0.82,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "boos",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "boos",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3RD STAR",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "third",
+        "to": "crowd"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOOO!",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "boos"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Wait. Second star: Maurice Richard. First star? Maurice Richard! All three!",
+   "shots": [
+    {
+     "hit": [
+      "second",
+      "first",
+      "all"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "second",
+       0.6
+      ],
+      [
+       "cc0:pop-2",
+       "first",
+       0.6
+      ],
+      [
+       "crowd",
+       "all",
+       0.8
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "roc",
+       {
+        "num": "9",
+        "x": -300,
+        "y": 20,
+        "s": 0.72,
+        "pose": "hips",
+        "face": "smug",
+        "at": 0
+       }
+      ],
+      [
+       "roc",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 0.72,
+        "at": "second",
+        "pop": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "roc",
+       {
+        "x": 300,
+        "y": 20,
+        "s": 0.72,
+        "at": "first",
+        "pop": 1,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3",
+        "y": -800,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "x": -300,
+        "at": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2",
+        "y": -800,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "second"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1",
+        "y": -800,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "x": 300,
+        "at": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL 3!",
+        "y": -1130,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "all"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The boos turned into cheers. So if someone says, you're the third best? Smile, because...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       0.05,
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": -60,
+        "n": 6,
+        "gap": 190
+       }
+      ],
+      [
+       "roc",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "third",
+          "shrug"
+         ],
+         [
+          "smile",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "third",
+          "flat"
+         ],
+         [
+          "smile",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "to": "so"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-thegoal-s1",
+ "title": "The Best Goal Ever Was Scored Lying Down #shorts",
+ "summary": "On 16 January 2006 in Phoenix, rookie Alex Ovechkin was knocked down by Paul Mara, slid on his back facing away from the net, and hooked the puck past Brian Boucher with one hand. Opposing coach Wayne Gretzky called it pretty sweet. Ovechkin called it luck.",
+ "tags": [
+  "alex ovechkin",
+  "washington capitals",
+  "the goal",
+  "wayne gretzky",
+  "nhl",
+  "greatest goals",
+  "hockey stories",
+  "hockey history"
+ ],
+ "sources": [
+  "The goal, the date, Mara, Boucher, the 6-1 final, Gretzky's 'pretty sweet', 'just luck' (NHL.com): https://www.nhl.com/news/alex-ovechkin-still-unsure-how-he-scored-the-goal-285608274",
+  "Knocked down by Paul Mara, on his back, facing away from the net, one hand on the stick (Wikipedia): https://en.wikipedia.org/wiki/Alexander_Ovechkin"
+ ],
+ "cast": {
+  "ovi": {
+   "base": "hk-red",
+   "band": "#1D2F5F",
+   "num": "8",
+   "leg": "#1D2F5F",
+   "hat": "hockey",
+   "hatc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1,
+   "beard": 1
+  },
+  "pho": {
+   "base": "hk-maroon",
+   "num": "23",
+   "skin": 0,
+   "hat": "hockey",
+   "hatc": "#4A1020"
+  },
+  "gk": {
+   "base": "goalie-maroon",
+   "num": "33",
+   "hat": "mask"
+  },
+  "gre": {
+   "base": "suit",
+   "c1": "#26232F",
+   "hairc": 4
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#D2342C"
+  },
+  "fan2": {
+   "base": "woman"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "HOW DID",
+    "white"
+   ],
+   [
+    "HE SCORE?",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#D2342C",
+   "#0F1B45"
+  ],
+  "items": [
+   [
+    "ovi",
+    {
+     "x": 60,
+     "y": -480,
+     "s": 0.72,
+     "pose": "lie",
+     "face": "scream"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "puck",
+     "x": 170,
+     "y": -330,
+     "size": 64
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He's on his back. He can't even see the net. And he's about to score, the best goal ever.",
+   "shots": [
+    {
+     "hit": "back",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "back",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 300,
+        "y": -30,
+        "w": 380,
+        "h": 340
+       }
+      ],
+      [
+       "ovi",
+       {
+        "x": [
+         [
+          0,
+          -260
+         ],
+         [
+          "back",
+          -60
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "back",
+          -20
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "back",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "back",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAN'T SEE",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "even",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT...",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "and"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January, {2006|two thousand six}. Alex Ovechkin is a rookie. His team is winning, by a lot. He could relax.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "skate",
+       0.1,
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ovi",
+       {
+        "x": -120,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "relax",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "relax",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "board",
+       {
+        "x": 250,
+        "y": -860,
+        "w": 420,
+        "h": 260,
+        "label": "WASHINGTON",
+        "v": [
+         [
+          0,
+          "5-1"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ROOKIE",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "rookie"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Instead, he attacks. One against one. The defender hits him. Down he goes. End of story.",
+   "shots": [
+    {
+     "hit": "hits",
+     "snd": [
+      [
+       "boom",
+       "hits",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ovi",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "hits",
+          -80
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "down",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "down",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "pho",
+       {
+        "x": 190,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "hits",
+          "push"
+         ],
+         [
+          "end",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "hits",
+          "angry"
+         ],
+         [
+          "end",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 vs 1",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "hits"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE END?",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "end"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "No. He slides on his back. His head is facing the wrong way. One hand on the stick. And, he hooks it.",
+   "shots": [
+    {
+     "hit": "hooks",
+     "snd": [
+      [
+       "skate",
+       "slides",
+       0.5
+      ],
+      [
+       "puck",
+       "hooks",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 320,
+        "y": -30,
+        "w": 360,
+        "h": 340
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 330,
+        "s": 0.74,
+        "flip": 1,
+        "pose": "goalie",
+        "face": "worry"
+       }
+      ],
+      [
+       "ovi",
+       {
+        "x": [
+         [
+          0,
+          -260
+         ],
+         [
+          "hooks",
+          -40
+         ]
+        ],
+        "y": -10,
+        "s": 1.02,
+        "pose": "lie",
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "wrong",
+          "shock"
+         ],
+         [
+          "hooks",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 36,
+        "x": 20,
+        "y": -30,
+        "fly": [
+         "hooks",
+         "end",
+         [
+          60,
+          -26
+         ],
+         [
+          300,
+          -60
+         ],
+         10
+        ],
+        "trail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WRONG WAY",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "wrong",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 HAND",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "and"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's in! The goalie can't believe it. Nobody can. And this is not even his home arena.",
+   "shots": [
+    {
+     "hit": "in",
+     "snd": [
+      [
+       "crowd",
+       "in",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "gk",
+       {
+        "x": -260,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "kneel"
+         ],
+         [
+          "believe",
+          "shrug"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "pho",
+       {
+        "x": 50,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "nobody",
+          "cover"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "ovi",
+       {
+        "x": 320,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!!!",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOW?!",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The other coach is Wayne Gretzky. The greatest ever. He has seen everything. He called it: pretty sweet.",
+   "shots": [
+    {
+     "hit": "pretty",
+     "snd": [
+      [
+       "cc0:success-1",
+       "pretty",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "gre",
+       {
+        "x": -150,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "pretty",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "pretty",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ovi",
+       {
+        "x": 270,
+        "s": 0.85,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "pretty",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "pretty",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GRETZKY!",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "wayne",
+        "to": "he#2"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "PRETTY|SWEET.",
+        "x": -60,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "at": "pretty",
+        "tail": -1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And Ovechkin? He called it luck. Sure. Try it. Lie down, look away, one hand. Remember...",
+   "shots": [
+    {
+     "hit": "lie",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "lie",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ovi",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "try",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "try",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": [
+         [
+          "lie",
+          230
+         ]
+        ],
+        "y": 0,
+        "s": 0.8,
+        "at": "try",
+        "pose": [
+         [
+          "try",
+          "stand"
+         ],
+         [
+          "lie",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          "try",
+          "happy"
+         ],
+         [
+          "lie",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LUCK?",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "luck"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

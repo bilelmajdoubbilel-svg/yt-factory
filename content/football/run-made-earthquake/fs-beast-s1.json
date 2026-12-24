@@ -1,0 +1,838 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-beast-s1",
+ "title": "This NFL Run Caused a Real Earthquake #shorts",
+ "summary": "On 8 January 2011, Marshawn Lynch broke nine tackles on a 67-yard touchdown for the 7-9 Seahawks against the defending champion Saints. The crowd's celebration registered at a nearby seismic station, about a magnitude 2. It became the Beast Quake.",
+ "tags": [
+  "marshawn lynch",
+  "beast quake",
+  "seattle seahawks",
+  "new orleans saints",
+  "nfl playoffs",
+  "nfl",
+  "football stories",
+  "nfl history"
+ ],
+ "sources": [
+  "67 yards, nine broken tackles, 7-9 Seattle against the defending champions, magnitude 2, 41-36 (Wikipedia): https://en.wikipedia.org/wiki/Beast_Quake",
+  "The seismic network's own page on the run (Pacific Northwest Seismic Network): https://pnsn.org/blog/n-yo-seismic-network-marshawn-lynch-shakes-the-pnsn"
+ ],
+ "cast": {
+  "mar": {
+   "base": "fb-blue",
+   "c1": "#14305E",
+   "hatc": "#14305E",
+   "hats": "#7CC242",
+   "leg": "#14305E",
+   "sock": "#7CC242",
+   "num": "24",
+   "numc": "#fff",
+   "skin": 4
+  },
+  "q": {
+   "base": "fb-blue",
+   "c1": "#14305E",
+   "hatc": "#14305E",
+   "hats": "#7CC242",
+   "leg": "#14305E",
+   "sock": "#7CC242",
+   "num": "8",
+   "numc": "#fff",
+   "skin": 0
+  },
+  "a": {
+   "base": "fb-gold",
+   "c1": "#F4F6FB",
+   "numc": "#1C1A26",
+   "skin": 4,
+   "num": "55"
+  },
+  "b": {
+   "base": "fb-gold",
+   "c1": "#F4F6FB",
+   "numc": "#1C1A26",
+   "skin": 2,
+   "num": "22"
+  },
+  "c": {
+   "base": "fb-gold",
+   "c1": "#F4F6FB",
+   "numc": "#1C1A26",
+   "skin": 3,
+   "num": "41"
+  },
+  "sci": {
+   "base": "doctor",
+   "glasses": 1
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#7CC242"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "HE MADE AN",
+    "white"
+   ],
+   [
+    "EARTHQUAKE",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F6F3A",
+   "#0A1A3A"
+  ],
+  "items": [
+   [
+    "mar",
+    {
+     "x": 0,
+     "pose": "run",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "One football run, was so crazy, it made an earthquake. A real one.",
+   "shots": [
+    {
+     "hit": [
+      "earthquake",
+      "real"
+     ],
+     "snd": [
+      [
+       "boom",
+       "earthquake",
+       0.9
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "mar",
+       {
+        "x": 0,
+        "s": 1.1,
+        "pose": "run",
+        "face": "yell",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ],
+        "shake": [
+         "earthquake",
+         26,
+         1.2
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EARTHQUAKE!",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "earthquake"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Seattle, January {2011|twenty eleven}. The Seahawks have more losses, than wins. And they play the champions.",
+   "shots": [
+    {
+     "bg": "gridiron night",
+     "items": [
+      [
+       "mar",
+       {
+        "x": -210,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "champions",
+          "crouch"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "champions",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "a",
+       {
+        "x": 210,
+        "s": 1.05,
+        "flip": 1,
+        "at": "they",
+        "slide": "r",
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2011",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "more"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 WINS 9 LOSSES",
+        "y": -1110,
+        "px": 118,
+        "col": "bad",
+        "pop": 1,
+        "at": "more",
+        "to": "they"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "VS CHAMPIONS",
+        "y": -1110,
+        "px": 135,
+        "col": "cap",
+        "pop": 1,
+        "at": "champions"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Marshawn Lynch gets the ball. One tackle: broken. Two. Three. He throws a man, to the ground.",
+   "shots": [
+    {
+     "hit": [
+      "broken",
+      "two",
+      "three",
+      "man"
+     ],
+     "snd": [
+      [
+       "boom",
+       "broken",
+       0.4
+      ],
+      [
+       "boom",
+       "two",
+       0.4
+      ],
+      [
+       "boom",
+       "three",
+       0.4
+      ],
+      [
+       "cc0:dry-thud",
+       "man",
+       0.8
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "mar",
+       {
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "end",
+          60
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "throws",
+          "push"
+         ],
+         [
+          "ground",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "broken",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "a",
+       {
+        "x": [
+         [
+          0,
+          60
+         ],
+         [
+          "broken",
+          60
+         ],
+         [
+          "two",
+          -420
+         ]
+        ],
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "broken",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "broken",
+          "hurt"
+         ]
+        ],
+        "to": "throws"
+       }
+      ],
+      [
+       "b",
+       {
+        "x": 300,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "two",
+          "grab"
+         ],
+         [
+          "three",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "three",
+          "shock"
+         ]
+        ],
+        "to": "throws"
+       }
+      ],
+      [
+       "c",
+       {
+        "x": 240,
+        "s": 0.95,
+        "flip": 1,
+        "at": "throws",
+        "pose": [
+         [
+          "throws",
+          "grab"
+         ],
+         [
+          "man",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          "throws",
+          "angry"
+         ],
+         [
+          "man",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "broken",
+          1
+         ],
+         [
+          "two",
+          2
+         ],
+         [
+          "three",
+          3
+         ]
+        ],
+        "fmt": "#",
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "hold": 1,
+        "at": "broken",
+        "to": "he"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GET OFF ME!",
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "throws"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nine broken tackles. Sixty-seven yards. Touchdown! And the stadium, explodes.",
+   "shots": [
+    {
+     "hit": [
+      "touchdown",
+      "explodes"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "touchdown",
+       0.8
+      ],
+      [
+       "crowd",
+       "explodes",
+       0.9
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "mar",
+       {
+        "x": [
+         [
+          0,
+          -300
+         ],
+         [
+          "touchdown",
+          0
+         ]
+        ],
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "touchdown",
+          "arms"
+         ]
+        ],
+        "face": "yell",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          3
+         ],
+         [
+          "tackles",
+          9
+         ]
+        ],
+        "fmt": "# TACKLES",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "to": "sixty-seven"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "sixty-seven",
+          0
+         ],
+         [
+          "yards",
+          67
+         ]
+        ],
+        "fmt": "# YARDS",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "at": "sixty-seven",
+        "to": "touchdown"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOUCHDOWN!",
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "touchdown"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "touchdown"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The fans jump so hard, that the ground shakes. And a machine for earthquakes, near the stadium, sees it.",
+   "shots": [
+    {
+     "hit": "ground",
+     "snd": [
+      [
+       "boom",
+       "ground",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#23406B",
+      "floor": "#16294A"
+     },
+     "items": [
+      [
+       "sci",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "ground",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "ground",
+          "shock"
+         ]
+        ],
+        "shake": [
+         "ground",
+         14,
+         1.6
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -640,
+        "w": 480,
+        "h": 460,
+        "top": "EARTHQUAKE MACHINE",
+        "rows": 0,
+        "shake": [
+         "ground",
+         14,
+         1.6
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "/\\/\\/\\/\\",
+        "x": 200,
+        "y": -590,
+        "px": 110,
+        "col": "#D2342C",
+        "sw": 0,
+        "at": "ground",
+        "pop": 1,
+        "shake": [
+         "ground",
+         14,
+         1.6
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": ".........",
+        "x": 200,
+        "y": -600,
+        "px": 110,
+        "col": "ink",
+        "sw": 0,
+        "to": "ground"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Magnitude two. From people, jumping. They called it: the Beast Quake.",
+   "shots": [
+    {
+     "hit": [
+      "two",
+      "beast"
+     ],
+     "snd": [
+      [
+       "boom",
+       "two",
+       0.8
+      ],
+      [
+       "crowd",
+       "beast",
+       0.7
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": -60,
+        "n": 6,
+        "gap": 190,
+        "shake": [
+         "magnitude",
+         12,
+         3
+        ]
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": 0,
+        "y": 60,
+        "s": 0.82,
+        "at": "beast",
+        "pop": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "two",
+          2
+         ]
+        ],
+        "fmt": "#.0 QUAKE",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "to": "they"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BEAST QUAKE",
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "beast"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Forty-one to thirty-six. They beat the champions. So can one man, move the earth? Yes, because...",
+   "shots": [
+    {
+     "bg": "gridiron night",
+     "items": [
+      [
+       "a",
+       {
+        "x": 250,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "mar",
+       {
+        "x": -160,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "can",
+          "shrug"
+         ],
+         [
+          "yes",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "can",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "41 - 36",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "to": "so"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

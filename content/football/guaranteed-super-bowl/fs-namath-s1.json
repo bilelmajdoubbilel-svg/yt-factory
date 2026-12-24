@@ -1,0 +1,749 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-namath-s1",
+ "title": "He Guaranteed a Super Bowl Win. Everyone Laughed. #shorts",
+ "summary": "Three days before Super Bowl III, Joe Namath answered a Colts fan with 'We're gonna win the game. I guarantee it.' The Colts were 13-1 and favored by about 18 points. The Jets won 16-7 on 12 January 1969 and Namath was the MVP.",
+ "tags": [
+  "joe namath",
+  "super bowl iii",
+  "new york jets",
+  "baltimore colts",
+  "super bowl",
+  "nfl",
+  "football stories",
+  "nfl history"
+ ],
+ "sources": [
+  "The guarantee three days before, the heckler, the 18-point spread, 13-1 Colts, 16-7, the finger, MVP without a touchdown pass (Wikipedia): https://en.wikipedia.org/wiki/Super_Bowl_III",
+  "The front page and coach Weeb Ewbank's anger (Pro Football Hall of Fame): https://www.profootballhof.com/news/he-guaranteed-it/"
+ ],
+ "cast": {
+  "joe": {
+   "base": "fb-white",
+   "c1": "#F4F6FB",
+   "numc": "#1E7A4A",
+   "hatc": "#F4F6FB",
+   "hats": "#1E7A4A",
+   "leg": "#F4F6FB",
+   "sock": "#1E7A4A",
+   "num": "12",
+   "skin": 0,
+   "hairc": 1
+  },
+  "joes": {
+   "base": "suit",
+   "c1": "#E9E2D0",
+   "leg": "#E9E2D0",
+   "tie": "#1E7A4A",
+   "hairc": 1
+  },
+  "colt": {
+   "base": "fb-blue",
+   "c1": "#1F4FA0",
+   "hatc": "#F4F6FB",
+   "hats": "#1F4FA0",
+   "leg": "#F4F6FB",
+   "num": "82",
+   "skin": 3
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#1F4FA0",
+   "fat": 1
+  },
+  "coa": {
+   "base": "coach",
+   "c1": "#1E7A4A",
+   "hatc": "#1E7A4A",
+   "hairc": 5
+  },
+  "rep": {
+   "base": "man2",
+   "c1": "#8A6A4A",
+   "hat": "fedora",
+   "hatc": "#4A3A2A"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "I GUARANTEE",
+    "white"
+   ],
+   [
+    "WE WIN!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1E8A54",
+   "#062415"
+  ],
+  "items": [
+   [
+    "joe",
+    {
+     "x": 0,
+     "pose": "point",
+     "face": "smug"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Three days before the Super Bowl, he said: we will win. I guarantee it. And everyone, laughed.",
+   "shots": [
+    {
+     "hit": [
+      "guarantee",
+      "laughed"
+     ],
+     "snd": [
+      [
+       "cc0:stinger-hit-short",
+       "guarantee",
+       0.5
+      ],
+      [
+       "crowd",
+       "laughed",
+       0.4
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A2E4A",
+      "floor": "#33182A"
+     },
+     "items": [
+      [
+       "joes",
+       {
+        "x": -150,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "guarantee",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "guarantee",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 270,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "laughed",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "laughed",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "I GUARANTEE|IT!",
+        "x": -60,
+        "y": -1110,
+        "px": 118,
+        "pop": 1,
+        "at": "guarantee",
+        "to": "and",
+        "tail": -1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA HA!",
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "laughed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January, {1969|nineteen sixty-nine}. Joe Namath and the Jets. Against Baltimore. They lost one game, all season.",
+   "shots": [
+    {
+     "hit": "one",
+     "bg": "gridiron day",
+     "items": [
+      [
+       "joe",
+       {
+        "x": -220,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "against",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "against",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "colt",
+       {
+        "x": 200,
+        "s": 1.1,
+        "flip": 1,
+        "at": "against",
+        "slide": "r",
+        "pose": "cross",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1969",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "1969",
+        "to": "against"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "13 WINS 1 LOSS",
+        "y": -1110,
+        "px": 125,
+        "col": "bad",
+        "pop": 1,
+        "at": "they"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The experts say: the Jets lose by eighteen. Then, at a dinner, a Colts fan makes fun of him. And Joe, snaps.",
+   "shots": [
+    {
+     "hit": "snaps",
+     "bg": {
+      "place": "room",
+      "wall": "#5A2E4A",
+      "floor": "#33182A"
+     },
+     "items": [
+      [
+       "fan",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "at": "dinner",
+        "slide": "r",
+        "pose": [
+         [
+          "dinner",
+          "point"
+         ],
+         [
+          "snaps",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "dinner",
+          "happy"
+         ],
+         [
+          "snaps",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "joes",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "fun",
+          "cross"
+         ],
+         [
+          "snaps",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "fun",
+          "angry"
+         ],
+         [
+          "snaps",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOSE BY 18",
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "lose",
+        "to": "dinner"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH YEAH?!",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "snaps"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The next day, it's on the front page. His own coach, is furious.",
+   "shots": [
+    {
+     "hit": "furious",
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       0.1,
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "paper",
+       {
+        "x": 190,
+        "y": -660,
+        "w": 500,
+        "h": 460,
+        "top": "THE NEWS",
+        "head": "NAMATH:|I GUARANTEE|IT!",
+        "px": 60,
+        "rows": 2
+       }
+      ],
+      [
+       "coa",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "coach",
+          "cover"
+         ],
+         [
+          "furious",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "coach",
+          "angry"
+         ],
+         [
+          "furious",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH NO",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "coach"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Game day. The Jets score first. Then again. And again. Baltimore can't believe it.",
+   "shots": [
+    {
+     "hit": [
+      "first",
+      "again",
+      "again#2"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "first",
+       0.4
+      ],
+      [
+       "crowd",
+       "again",
+       0.5
+      ],
+      [
+       "crowd",
+       "again#2",
+       0.6
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "joe",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "first",
+          "throw"
+         ],
+         [
+          "again",
+          "cock"
+         ],
+         [
+          "again#2",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "again#2",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "colt",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "first",
+          "think"
+         ],
+         [
+          "again#2",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "first",
+          "worry"
+         ],
+         [
+          "again#2",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "first",
+          7
+         ],
+         [
+          "again",
+          10
+         ],
+         [
+          "again#2",
+          16
+         ]
+        ],
+        "fmt": "# - 0",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "hold": 1,
+        "at": "first"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Sixteen to seven. One of the biggest shocks in football. And Joe runs off the field, one finger in the air.",
+   "shots": [
+    {
+     "hit": "finger",
+     "snd": [
+      [
+       "crowd",
+       0.05,
+       0.7
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "joe",
+       {
+        "x": [
+         [
+          0,
+          -250
+         ],
+         [
+          "end",
+          220
+         ]
+        ],
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "runs",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "runs",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "16 - 7",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "to": "runs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "No. 1",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "finger"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "to": "runs"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He was the best player of the game. Without throwing one touchdown. So careful when you laugh, because...",
+   "shots": [
+    {
+     "bg": "gridiron day",
+     "items": [
+      [
+       "joe",
+       {
+        "x": -160,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "laugh",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": 230,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "careful",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "careful",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MVP",
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "best",
+        "to": "careful"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

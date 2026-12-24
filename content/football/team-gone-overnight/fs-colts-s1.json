@@ -1,0 +1,938 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-colts-s1",
+ "title": "An NFL Team Escaped in the Middle of the Night #shorts",
+ "summary": "On the night of 28 March 1984 the Baltimore Colts were packed into 15 moving trucks and driven to Indianapolis, before Maryland could use a new law to take the team. The trucks took different routes and Indiana police met them. The band hid its uniforms in a cemetery.",
+ "tags": [
+  "baltimore colts",
+  "indianapolis colts",
+  "nfl relocation",
+  "robert irsay",
+  "nfl",
+  "football stories",
+  "nfl history",
+  "moving trucks"
+ ],
+ "sources": [
+  "The law, the 15 trucks at about 10 pm, the separate routes, the Indiana police escort, the band's uniforms in a cemetery (Wikipedia): https://en.wikipedia.org/wiki/Baltimore_Colts_relocation_controversy"
+ ],
+ "cast": {
+  "own": {
+   "base": "suit",
+   "c1": "#1D2F5F",
+   "leg": "#16244A",
+   "fat": 1,
+   "hairc": 1
+  },
+  "col": {
+   "base": "fb-white",
+   "sock": "#1F4FA0",
+   "c1": "#1F4FA0",
+   "numc": "#fff",
+   "hatc": "#F4F6FB",
+   "hats": "#1F4FA0",
+   "leg": "#F4F6FB",
+   "num": "19",
+   "skin": 0
+  },
+  "mov": {
+   "base": "worker",
+   "c1": "#1E7A4A",
+   "leg": "#1E5A3E"
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#1F4FA0"
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#1F4FA0"
+  },
+  "cop": {
+   "base": "cop"
+  },
+  "law": {
+   "base": "suit",
+   "c1": "#5A4630",
+   "leg": "#3A2E24",
+   "hairc": 5,
+   "glasses": 1
+  },
+  "drum": {
+   "base": "man2",
+   "c1": "#1F4FA0",
+   "hat": "cap",
+   "hatc": "#F4F6FB"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WHERE IS",
+    "white"
+   ],
+   [
+    "OUR TEAM?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F5FD0",
+   "#0A1440"
+  ],
+  "items": [
+   [
+    "f1",
+    {
+     "x": -140,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "truck",
+    {
+     "x": 190,
+     "y": -360,
+     "s": 0.42,
+     "flip": true
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "One morning, a whole city woke up. And its NFL team, was gone.",
+   "shots": [
+    {
+     "hit": "gone",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "gone",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "f1",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "gone",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "gone",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 210,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "gone",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "gone",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOOD MORNING!",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "pop": 1,
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE?!",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Baltimore, {1984|nineteen eighty-four}. The Colts want a new stadium. The state plans a law, to just take the team.",
+   "shots": [
+    {
+     "hit": "take",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "take",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A4630",
+      "floor": "#3A2A1E"
+     },
+     "items": [
+      [
+       "own",
+       {
+        "x": -200,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "take",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "take",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "law",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "take",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "take",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1984",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "1984",
+        "to": "state"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A NEW LAW",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "law",
+        "to": "take"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OURS NOW!",
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "take"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The owner panics. He has to run. Tonight. At ten in the evening, fifteen trucks arrive.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "ring",
+       "run",
+       0.3
+      ],
+      [
+       "cc0:whoosh-long-2s",
+       "fifteen",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "road",
+      "time": "night"
+     },
+     "items": [
+      [
+       "truck",
+       {
+        "x": [
+         [
+          "fifteen",
+          760
+         ],
+         [
+          "arrive",
+          170
+         ]
+        ],
+        "y": 10,
+        "s": [
+         [
+          0,
+          0.72
+         ]
+        ],
+        "flip": 1,
+        "at": "fifteen",
+        "lights": 1
+       }
+      ],
+      [
+       "own",
+       {
+        "x": -300,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "run",
+          "phone"
+         ],
+         [
+          "fifteen",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "fifteen",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "snow",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "TONIGHT",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "tonight",
+        "to": "fifteen"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "fifteen",
+          1
+         ],
+         [
+          "trucks",
+          15
+         ]
+        ],
+        "fmt": "# TRUCKS",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "at": "fifteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They pack everything. Helmets. Desks. Trophies. And then, they drive away in different directions, so nobody can stop them.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:drop-item",
+       "helmets",
+       0.6
+      ],
+      [
+       "cc0:drop-item",
+       "desks",
+       0.6
+      ],
+      [
+       "cc0:drop-item",
+       "trophies",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "factory"
+     },
+     "items": [
+      [
+       "mov",
+       {
+        "x": -250,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "desks",
+          "lift"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "mov",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 0.95,
+        "num": "",
+        "pose": [
+         [
+          0,
+          "lift"
+         ],
+         [
+          "trophies",
+          "hold"
+         ]
+        ],
+        "face": "tired"
+       }
+      ],
+      [
+       "parcel",
+       {
+        "x": -160,
+        "y": -430,
+        "s": 0.62
+       }
+      ],
+      [
+       "col",
+       {
+        "x": 280,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELMETS",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "helmets",
+        "to": "desks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DESKS",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "desks",
+        "to": "trophies"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TROPHIES",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "trophies",
+        "to": "and"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": {
+      "place": "road",
+      "time": "night"
+     },
+     "items": [
+      [
+       "truck",
+       {
+        "x": [
+         [
+          "start",
+          -120
+         ],
+         [
+          "end",
+          -900
+         ]
+        ],
+        "y": -60,
+        "s": [
+         [
+          0,
+          0.5
+         ]
+        ],
+        "flip": 1
+       }
+      ],
+      [
+       "truck",
+       {
+        "x": [
+         [
+          "start",
+          60
+         ],
+         [
+          "end",
+          900
+         ]
+        ],
+        "y": 40,
+        "s": [
+         [
+          0,
+          0.6
+         ]
+        ],
+        "lights": 1
+       }
+      ],
+      [
+       "snow",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "SPLIT UP!",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "different"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At the border of Indiana, the police are waiting. Not to stop them. To protect them. Welcome to Indianapolis!",
+   "shots": [
+    {
+     "hit": "police",
+     "snd": [
+      [
+       "whistle",
+       "police",
+       0.4
+      ],
+      [
+       "crowd",
+       "welcome",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "road",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "cop",
+       {
+        "x": -240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "protect",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "protect",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "truck",
+       {
+        "x": [
+         [
+          0,
+          700
+         ],
+         [
+          "waiting",
+          220
+         ]
+        ],
+        "y": 20,
+        "s": [
+         [
+          0,
+          0.68
+         ]
+        ],
+        "flip": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "POLICE?!",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "police",
+        "to": "protect"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WELCOME!",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "welcome"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Even the marching band ran. They hid their uniforms. In a cemetery.",
+   "shots": [
+    {
+     "hit": "cemetery",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "cemetery",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#23305E",
+       "#0B1030"
+      ]
+     },
+     "items": [
+      [
+       "drum",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hid",
+          "walk"
+         ],
+         [
+          "cemetery",
+          "shiver"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "hid",
+          "focus"
+         ],
+         [
+          "cemetery",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 150,
+        "y": 10,
+        "w": 150,
+        "h": 190,
+        "col": "#7C869A",
+        "s": "RIP",
+        "px": 54,
+        "at": "cemetery",
+        "pop": 1
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 340,
+        "y": 10,
+        "w": 150,
+        "h": 190,
+        "col": "#7C869A",
+        "s": "RIP",
+        "px": 54,
+        "at": "cemetery",
+        "pop": 1
+       }
+      ],
+      [
+       "tree",
+       {
+        "x": -400,
+        "y": 0,
+        "s": 1,
+        "at": "cemetery"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHHH...",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "hid",
+        "to": "cemetery"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CEMETERY?!",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "cemetery"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Baltimore waited twelve years for another team. So hug your team tonight. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "dusk"
+     },
+     "items": [
+      [
+       "f1",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "hug",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "hug",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 200,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "hug",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "hug",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "years",
+          12
+         ]
+        ],
+        "fmt": "# YEARS",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "to": "hug"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

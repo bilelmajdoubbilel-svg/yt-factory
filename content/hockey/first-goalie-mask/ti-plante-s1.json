@@ -1,0 +1,886 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-plante-s1",
+ "title": "Goalies Played With NO MASK Until This Night #shorts",
+ "summary": "On 1 November 1959 in New York, a shot by Andy Bathgate cut Jacques Plante's face. After seven stitches he refused to return without his mask. Montreal won, went unbeaten in 11 games with him in it, lost the one game he tried without, and the mask stayed.",
+ "tags": [
+  "jacques plante",
+  "goalie mask",
+  "montreal canadiens",
+  "new york rangers",
+  "nhl",
+  "hockey stories",
+  "hockey history",
+  "goalie"
+ ],
+ "sources": [
+  "Bathgate aimed for the head, seven stitches, the backup from TV, the win, 10-0-1, the loss without it (NHL.com): https://www.nhl.com/news/jacques-plante-becomes-first-goalie-to-wear-mask-290431748"
+ ],
+ "cast": {
+  "pla": {
+   "base": "goalie-red",
+   "num": "1",
+   "skin": 0,
+   "hairc": 1
+  },
+  "plam": {
+   "base": "goalie-red",
+   "num": "1",
+   "hat": "mask",
+   "skin": 0
+  },
+  "coa": {
+   "base": "suit-brown",
+   "hairc": 5,
+   "fat": 1,
+   "hat": "fedora",
+   "hatc": "#3A2E24"
+  },
+  "ran": {
+   "base": "hk-blue",
+   "num": "9",
+   "skin": 0,
+   "hairc": 3
+  },
+  "doc": {
+   "base": "doctor"
+  },
+  "tv": {
+   "base": "man",
+   "c1": "#8A6A4A",
+   "glasses": 1,
+   "fat": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "NO MASK",
+    "white"
+   ],
+   [
+    "?!?!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#3E8FD0",
+   "#0A1A3A"
+  ],
+  "items": [
+   [
+    "pla",
+    {
+     "x": -110,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "puck",
+     "x": 190,
+     "y": -560,
+     "size": 80
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "For decades, hockey goalies had no mask. A frozen puck. Straight at the face. And they just, took it.",
+   "shots": [
+    {
+     "hit": "face",
+     "snd": [
+      [
+       "puck",
+       "straight",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "face",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 60,
+        "y": -60,
+        "w": 620,
+        "h": 440
+       }
+      ],
+      [
+       "pla",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "straight",
+          "omg"
+         ],
+         [
+          "took",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "straight",
+          "shock"
+         ],
+         [
+          "took",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 44,
+        "trail": 1,
+        "fly": [
+         "straight",
+         "face",
+         [
+          -520,
+          -200
+         ],
+         [
+          -10,
+          -690
+         ],
+         40
+        ],
+        "at": "straight",
+        "to": "face"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MASK?!",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUCH",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "took"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "New York, {1959|nineteen fifty-nine}. Andy Bathgate shoots at Jacques Plante. And he admits it: he was aiming, for the head.",
+   "shots": [
+    {
+     "hit": "head",
+     "snd": [
+      [
+       "puck",
+       "aiming",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "head",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "pla",
+       {
+        "x": 250,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "head",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "head",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ran",
+       {
+        "x": -220,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "shoots",
+          "slap"
+         ],
+         [
+          "he",
+          "stand"
+         ],
+         [
+          "head",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "he",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 34,
+        "trail": 1,
+        "fly": [
+         "aiming",
+         "head",
+         [
+          -110,
+          -60
+         ],
+         [
+          240,
+          -620
+         ],
+         50
+        ],
+        "at": "aiming",
+        "to": "head+.1"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1959",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "1959",
+        "to": "he"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ON PURPOSE!",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "aiming"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Seven stitches. The coach says: go back in. Plante says: okay. But only, with my mask.",
+   "shots": [
+    {
+     "hit": "mask",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "mask",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#9FC2B4",
+      "floor": "#5E7F74"
+     },
+     "items": [
+      [
+       "pla",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "plante",
+          "stand"
+         ],
+         [
+          "only",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "only",
+          "angry"
+         ]
+        ],
+        "to": "mask"
+       }
+      ],
+      [
+       "plam",
+       {
+        "x": -190,
+        "s": 1,
+        "at": "mask",
+        "pose": "hips"
+       }
+      ],
+      [
+       "doc",
+       {
+        "x": 60,
+        "s": 0.82,
+        "to": "the",
+        "flip": 1,
+        "pose": "grab",
+        "face": "focus"
+       }
+      ],
+      [
+       "coa",
+       {
+        "x": 240,
+        "s": 0.98,
+        "flip": 1,
+        "at": "the",
+        "slide": "r",
+        "pose": [
+         [
+          "the",
+          "point"
+         ],
+         [
+          "only",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          "the",
+          "yell"
+         ],
+         [
+          "only",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ],
+         [
+          "stitches",
+          7
+         ]
+        ],
+        "fmt": "# STITCHES",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "to": "the"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WITH A MASK",
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "only"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The coach hates it. But his only backup goalie? Is a guy, from the TV crew.",
+   "shots": [
+    {
+     "hit": "guy",
+     "snd": [
+      [
+       "cc0:question",
+       "backup",
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "guy",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#23305E",
+      "floor": "#141D3A",
+      "lockers": "#3A4F93"
+     },
+     "items": [
+      [
+       "coa",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "only",
+          "think"
+         ],
+         [
+          "guy",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "only",
+          "worry"
+         ],
+         [
+          "guy",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "tv",
+       {
+        "x": 220,
+        "s": 0.95,
+        "flip": 1,
+        "at": "guy",
+        "pop": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO WAY!",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "hates",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BACKUP:",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "backup",
+        "to": "guy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TV GUY",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "guy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the coach says yes. Plante looks like a ghost. And he wins. And wins. Eleven games, no loss.",
+   "shots": [
+    {
+     "hit": [
+      "wins",
+      "no"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.5
+      ],
+      [
+       "crowd",
+       "no",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 60,
+        "y": -60,
+        "w": 620,
+        "h": 440
+       }
+      ],
+      [
+       "plam",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "ghost",
+          "goalie"
+         ],
+         [
+          "wins",
+          "cheer"
+         ],
+         [
+          "no",
+          "arms"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "wins",
+          1
+         ],
+         [
+          "wins#2",
+          5
+         ],
+         [
+          "no",
+          11
+         ]
+        ],
+        "fmt": "# GAMES",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "at": "wins",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 LOSSES",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the coach says: try one without it. They lose. The mask comes back. For good.",
+   "shots": [
+    {
+     "hit": [
+      "lose",
+      "mask"
+     ],
+     "snd": [
+      [
+       "cc0:error-3",
+       "lose",
+       0.6
+      ],
+      [
+       "cc0:success-1",
+       "mask",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "coa",
+       {
+        "x": 270,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "lose",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "lose",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "pla",
+       {
+        "x": -170,
+        "s": 1,
+        "at": 0,
+        "to": "mask",
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "lose",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "lose",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "plam",
+       {
+        "x": -170,
+        "s": 1,
+        "at": "mask",
+        "pop": 1,
+        "pose": [
+         [
+          "mask",
+          "stand"
+         ],
+         [
+          "good",
+          "arms"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOST",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "lose",
+        "to": "the#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOREVER",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "good"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, every goalie in the world wears one. So next time you see a mask? Remember, that...",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "time": "night"
+     },
+     "items": [
+      [
+       "plam",
+       {
+        "num": "1",
+        "x": -300,
+        "y": 20,
+        "s": 0.7,
+        "at": 0,
+        "pop": 1,
+        "pose": "goalie"
+       }
+      ],
+      [
+       "plam",
+       {
+        "num": "30",
+        "x": 0,
+        "y": 40,
+        "s": 0.7,
+        "at": "every",
+        "pop": 1,
+        "pose": "goalie",
+        "c1": "#1D3F8F"
+       }
+      ],
+      [
+       "plam",
+       {
+        "num": "31",
+        "x": 300,
+        "y": 20,
+        "s": 0.7,
+        "at": "goalie",
+        "pop": 1,
+        "pose": "goalie",
+        "c1": "#2F8F5B"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERY GOALIE",
+        "y": -1110,
+        "px": 135,
+        "col": "good",
+        "pop": 1,
+        "at": "every"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

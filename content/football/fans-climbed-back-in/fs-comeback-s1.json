@@ -1,0 +1,948 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-comeback-s1",
+ "title": "Fans Left at 35-3. Then Climbed the Fence to Get Back In. #shorts",
+ "summary": "On 3 January 1993 Buffalo trailed Houston 35-3 in the playoffs with backup quarterback Frank Reich. They scored four touchdowns in about seven minutes and won 41-38 in overtime. Fans who had left climbed the fences to get back in. Reich had led a similar comeback in college.",
+ "tags": [
+  "frank reich",
+  "buffalo bills",
+  "the comeback",
+  "houston oilers",
+  "nfl playoffs",
+  "nfl",
+  "football stories",
+  "nfl history"
+ ],
+ "sources": [
+  "35-3, four touchdowns in 6:52, 41-38 in overtime, fans climbing the fences, Reich's college comeback from 31-0 against Miami in 1984 (Wikipedia): https://en.wikipedia.org/wiki/The_Comeback_(American_football)"
+ ],
+ "cast": {
+  "rei": {
+   "base": "fb-blue",
+   "c1": "#1F4FA0",
+   "hatc": "#F4F6FB",
+   "hats": "#C2322B",
+   "leg": "#F4F6FB",
+   "num": "14",
+   "skin": 0
+  },
+  "rec": {
+   "base": "fb-blue",
+   "c1": "#1F4FA0",
+   "hatc": "#F4F6FB",
+   "hats": "#C2322B",
+   "leg": "#F4F6FB",
+   "num": "80",
+   "skin": 4
+  },
+  "moon": {
+   "base": "fb-white",
+   "c1": "#8EC8EE",
+   "numc": "#C2322B",
+   "hatc": "#F4F6FB",
+   "hats": "#8EC8EE",
+   "leg": "#F4F6FB",
+   "sock": "#C2322B",
+   "num": "1",
+   "skin": 4
+  },
+  "h2": {
+   "base": "fb-white",
+   "c1": "#8EC8EE",
+   "numc": "#C2322B",
+   "hatc": "#F4F6FB",
+   "hats": "#8EC8EE",
+   "leg": "#F4F6FB",
+   "sock": "#C2322B",
+   "num": "81",
+   "skin": 4
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#1F4FA0"
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#C2322B"
+  },
+  "f3": {
+   "base": "man2",
+   "c1": "#1F4FA0"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "35-3?!",
+    "red"
+   ],
+   [
+    "HE WON!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#0B1840"
+  ],
+  "items": [
+   [
+    "rei",
+    {
+     "x": 0,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Down thirty-five to three. The fans leave the stadium. Then they climb the fence, to get back in.",
+   "shots": [
+    {
+     "hit": "climb",
+     "snd": [
+      [
+       "cc0:whoosh-reverse-1s",
+       "then",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "f1",
+       {
+        "x": [
+         [
+          0,
+          -60
+         ],
+         [
+          "leave",
+          -380
+         ],
+         [
+          "then",
+          -380
+         ],
+         [
+          "climb",
+          -150
+         ]
+        ],
+        "s": 0.95,
+        "flip": 0,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "leave",
+          "walk"
+         ],
+         [
+          "climb",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "climb",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": [
+         [
+          0,
+          150
+         ],
+         [
+          "leave",
+          -160
+         ],
+         [
+          "climb",
+          210
+         ]
+        ],
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "leave",
+          "walk"
+         ],
+         [
+          "climb",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "climb",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "fence",
+       {
+        "x": 0,
+        "y": -10,
+        "w": 1300,
+        "h": 360,
+        "at": "climb"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "35 - 3",
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "to": "leave"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "leave",
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT, WHAT?!",
+        "y": -1110,
+        "px": 145,
+        "col": "good",
+        "pop": 1,
+        "at": "climb"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January {1993|nineteen ninety-three}. The playoffs. Houston is destroying Buffalo. The star is hurt. So the backup plays. Frank Reich.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:question",
+       "backup",
+       0.5
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "moon",
+       {
+        "x": 250,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "star",
+          "hips"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "rei",
+       {
+        "x": -180,
+        "s": 1,
+        "at": "backup",
+        "slide": "l",
+        "pose": [
+         [
+          "backup",
+          "stand"
+         ],
+         [
+          "frank",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          "backup",
+          "worry"
+         ],
+         [
+          "frank",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "rec",
+       {
+        "x": -180,
+        "s": 1,
+        "to": "backup",
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1993",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "houston"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BACKUP",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "backup"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then it starts. Touchdown. Touchdown. Touchdown. Touchdown. Four, in seven minutes.",
+   "shots": [
+    {
+     "hit": [
+      "touchdown",
+      "touchdown#2",
+      "touchdown#3",
+      "touchdown#4"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "touchdown",
+       0.4
+      ],
+      [
+       "crowd",
+       "touchdown#2",
+       0.5
+      ],
+      [
+       "crowd",
+       "touchdown#3",
+       0.6
+      ],
+      [
+       "crowd",
+       "touchdown#4",
+       0.8
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "rei",
+       {
+        "x": -250,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "cock"
+         ],
+         [
+          "touchdown",
+          "throw"
+         ],
+         [
+          "touchdown#2",
+          "cock"
+         ],
+         [
+          "touchdown#3",
+          "throw"
+         ],
+         [
+          "touchdown#4",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "touchdown#4",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "rec",
+       {
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "touchdown",
+          "cheer"
+         ],
+         [
+          "touchdown#2",
+          "up"
+         ],
+         [
+          "touchdown#3",
+          "cheer"
+         ],
+         [
+          "touchdown#4",
+          "arms"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          3
+         ],
+         [
+          "touchdown",
+          10
+         ],
+         [
+          "touchdown#2",
+          17
+         ],
+         [
+          "touchdown#3",
+          24
+         ],
+         [
+          "touchdown#4",
+          31
+         ]
+        ],
+        "fmt": "35 - #",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "hold": 1,
+        "to": "four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 MINUTES",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "seven"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Outside, the fans hear the noise. They run back. And they climb the fences.",
+   "shots": [
+    {
+     "hit": "climb",
+     "snd": [
+      [
+       "crowd",
+       "noise",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "f1",
+       {
+        "x": [
+         [
+          0,
+          -300
+         ],
+         [
+          "run",
+          -80
+         ]
+        ],
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "noise",
+          "omg"
+         ],
+         [
+          "run",
+          "run"
+         ],
+         [
+          "climb",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "noise",
+          "shock"
+         ],
+         [
+          "climb",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": [
+         [
+          0,
+          -80
+         ],
+         [
+          "run",
+          220
+         ]
+        ],
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "noise",
+          "shrug"
+         ],
+         [
+          "run",
+          "run"
+         ],
+         [
+          "climb",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "noise",
+          "shock"
+         ],
+         [
+          "climb",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "fence",
+       {
+        "x": 0,
+        "y": -10,
+        "w": 1300,
+        "h": 360
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YEAAAH!",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "noise",
+        "to": "climb"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LET US IN!",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "climb"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Overtime. Buffalo kicks it. Good! Forty-one to thirty-eight. The biggest comeback, in playoff history.",
+   "shots": [
+    {
+     "hit": "good",
+     "snd": [
+      [
+       "kick",
+       "kicks",
+       0.8
+      ],
+      [
+       "crowd",
+       "good",
+       0.8
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "posts",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.8
+       }
+      ],
+      [
+       "rei",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "good",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "good",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 36,
+        "trail": 1,
+        "spin": 6,
+        "fly": [
+         "kicks",
+         "good",
+         [
+          -60,
+          -40
+         ],
+         [
+          230,
+          -820
+         ],
+         200
+        ],
+        "at": "kicks"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "good"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OVERTIME",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "to": "kicks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "41 - 38",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "forty-one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the crazy part? In college, he was the backup too. Losing thirty-one to nothing, against Miami. And he won.",
+   "shots": [
+    {
+     "hit": "won",
+     "snd": [
+      [
+       "crowd",
+       "won",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "gridiron",
+      "time": "dusk"
+     },
+     "items": [
+      [
+       "rei",
+       {
+        "c1": "#C2322B",
+        "hatc": "#C2322B",
+        "hats": "#F1E7CF",
+        "x": -60,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "losing",
+          "sad"
+         ],
+         [
+          "won",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "losing",
+          "worry"
+         ],
+         [
+          "won",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BACKUP, AGAIN",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "pop": 1,
+        "at": "backup",
+        "to": "losing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "31 - 0",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "losing",
+        "to": "and#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE WON!",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "won"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So if you're losing, by a lot? Don't leave. Ask the fans, who were...",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "f1",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "ask",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "ask",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 200,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "ask",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "ask",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DON'T LEAVE",
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "don't"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

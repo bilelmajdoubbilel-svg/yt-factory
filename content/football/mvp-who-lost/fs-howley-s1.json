@@ -1,0 +1,997 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-howley-s1",
+ "title": "He Won Super Bowl MVP. And LOST the Super Bowl. #shorts",
+ "summary": "Chuck Howley of Dallas was named MVP of Super Bowl V on 17 January 1971, a 16-13 loss to Baltimore with a record 11 turnovers. He refused the award at first and gave the station wagon to his wife. He is still the only Super Bowl MVP from a losing team.",
+ "tags": [
+  "chuck howley",
+  "super bowl v",
+  "super bowl mvp",
+  "dallas cowboys",
+  "baltimore colts",
+  "nfl",
+  "football stories",
+  "nfl history"
+ ],
+ "sources": [
+  "The Blunder Bowl, 11 turnovers, the last-seconds field goal, Bob Lilly's helmet, Howley's refusal, the station wagon, the only losing MVP (Wikipedia): https://en.wikipedia.org/wiki/Super_Bowl_V"
+ ],
+ "cast": {
+  "how": {
+   "base": "fb-white",
+   "c1": "#F4F6FB",
+   "numc": "#1D2F5F",
+   "hatc": "#C9D3E2",
+   "hats": "#1D2F5F",
+   "leg": "#C9D3E2",
+   "sock": "#1D2F5F",
+   "num": "54",
+   "skin": 0
+  },
+  "lil": {
+   "base": "fb-white",
+   "c1": "#F4F6FB",
+   "numc": "#1D2F5F",
+   "hatc": "#C9D3E2",
+   "hats": "#1D2F5F",
+   "leg": "#C9D3E2",
+   "sock": "#1D2F5F",
+   "num": "74",
+   "skin": 0,
+   "fat": 1
+  },
+  "b1": {
+   "base": "fb-blue",
+   "c1": "#1F4FA0",
+   "hatc": "#F4F6FB",
+   "hats": "#1F4FA0",
+   "leg": "#F4F6FB",
+   "num": "80",
+   "skin": 0
+  },
+  "b2": {
+   "base": "fb-blue",
+   "c1": "#1F4FA0",
+   "hatc": "#F4F6FB",
+   "hats": "#1F4FA0",
+   "leg": "#F4F6FB",
+   "num": "19",
+   "skin": 4
+  },
+  "ann": {
+   "base": "suit",
+   "c1": "#4A3A2A",
+   "leg": "#3A2E24",
+   "hairc": 5
+  },
+  "wife": {
+   "base": "woman",
+   "c1": "#E8879A"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "MVP?",
+    "yellow"
+   ],
+   [
+    "BUT HE LOST",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#3A6FD0",
+   "#0B1840"
+  ],
+  "items": [
+   [
+    "how",
+    {
+     "x": -120,
+     "pose": "cross",
+     "face": "angry"
+    }
+   ],
+   [
+    "trophy",
+    {
+     "x": 200,
+     "y": -300,
+     "s": 0.8
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He was the best player in the Super Bowl. And he lost. So he said: no thanks.",
+   "shots": [
+    {
+     "hit": [
+      "lost",
+      "no"
+     ],
+     "snd": [
+      [
+       "cc0:error-2",
+       "lost",
+       0.5
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "ann",
+       {
+        "x": 250,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "no",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 140,
+        "y": -420,
+        "s": 0.5,
+        "to": "no"
+       }
+      ],
+      [
+       "how",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "lost",
+          "sad"
+         ],
+         [
+          "no",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "lost",
+          "sad"
+         ],
+         [
+          "no",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MVP!",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "to": "lost"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE LOST",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "lost",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO THANKS",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January, {1971|nineteen seventy-one}. Super Bowl five. It's so bad, people call it: the Blunder Bowl.",
+   "shots": [
+    {
+     "hit": "blunder",
+     "snd": [
+      [
+       "cc0:drop-item",
+       "bad",
+       0.6
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "how",
+       {
+        "num": "22",
+        "x": -220,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "bad",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "bad",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": 220,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "bad",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "bad",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 44,
+        "spin": 8,
+        "fly": [
+         "so",
+         "people",
+         [
+          0,
+          -620
+         ],
+         [
+          0,
+          -40
+         ],
+         120
+        ],
+        "at": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1971",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "1971",
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLUNDER BOWL",
+        "y": -1110,
+        "px": 132,
+        "col": "bad",
+        "pop": 1,
+        "at": "blunder"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fumble. Interception. Fumble. Interception. Eleven times, somebody loses the ball. Still the record.",
+   "shots": [
+    {
+     "hit": [
+      "fumble",
+      "interception",
+      "fumble#2",
+      "interception#2",
+      "eleven"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "fumble",
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "interception",
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "fumble#2",
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "interception#2",
+       0.5
+      ],
+      [
+       "cc0:dry-thud",
+       "eleven",
+       0.7
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "b2",
+       {
+        "x": -230,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "fumble",
+          "omg"
+         ],
+         [
+          "interception",
+          "cock"
+         ],
+         [
+          "fumble#2",
+          "cover"
+         ],
+         [
+          "interception#2",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "fumble",
+          "shock"
+         ],
+         [
+          "interception#2",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "how",
+       {
+        "num": "22",
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "interception",
+          "up"
+         ],
+         [
+          "fumble#2",
+          "omg"
+         ],
+         [
+          "interception#2",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fumble#2",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 44,
+        "spin": 10,
+        "trail": 1,
+        "fly": [
+         [
+          "fumble",
+          "interception",
+          [
+           -120,
+           -420
+          ],
+          [
+           120,
+           -60
+          ],
+          240
+         ],
+         [
+          "interception",
+          "fumble#2",
+          [
+           -160,
+           -640
+          ],
+          [
+           170,
+           -820
+          ],
+          200
+         ],
+         [
+          "fumble#2",
+          "interception#2",
+          [
+           160,
+           -420
+          ],
+          [
+           -120,
+           -60
+          ],
+          240
+         ],
+         [
+          "interception#2",
+          "eleven",
+          [
+           170,
+           -640
+          ],
+          [
+           -160,
+           -820
+          ],
+          200
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "fumble",
+          1
+         ],
+         [
+          "interception",
+          2
+         ],
+         [
+          "fumble#2",
+          3
+         ],
+         [
+          "interception#2",
+          4
+         ],
+         [
+          "eleven",
+          11
+         ]
+        ],
+        "fmt": "#",
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "hold": 1,
+        "at": "fumble"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Baltimore wins, with a kick, in the last seconds. One Dallas player, throws his helmet, across the field.",
+   "shots": [
+    {
+     "hit": [
+      "last",
+      "throws"
+     ],
+     "snd": [
+      [
+       "kick",
+       "kick",
+       0.7
+      ],
+      [
+       "crowd",
+       "last",
+       0.6
+      ],
+      [
+       "cc0:whoosh-short",
+       "throws",
+       0.7
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "posts",
+       {
+        "x": 230,
+        "y": -40,
+        "s": 0.75,
+        "to": "one"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 36,
+        "trail": 1,
+        "spin": 6,
+        "fly": [
+         "kick",
+         "last",
+         [
+          -60,
+          -40
+         ],
+         [
+          230,
+          -820
+         ],
+         200
+        ],
+        "at": "kick",
+        "to": "one"
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": -220,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "last",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "last",
+          "yell"
+         ]
+        ],
+        "to": "one"
+       }
+      ],
+      [
+       "lil",
+       {
+        "x": -170,
+        "s": 1.05,
+        "at": "one",
+        "hat": 0,
+        "pose": [
+         [
+          "one",
+          "cock"
+         ],
+         [
+          "throws",
+          "throw"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 1,
+        "x": 0,
+        "y": 0,
+        "at": "end"
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.01
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "16 - 13",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "wins",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AAARGH!",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "throws"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now they choose the best player. Chuck Howley. From Dallas. The team that lost!",
+   "shots": [
+    {
+     "hit": "lost",
+     "snd": [
+      [
+       "cc0:question",
+       "lost",
+       0.5
+      ]
+     ],
+     "bg": "gridiron day",
+     "items": [
+      [
+       "ann",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "chuck",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "chuck",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "how",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "at": "chuck",
+        "pop": 1,
+        "pose": [
+         [
+          "chuck",
+          "stand"
+         ],
+         [
+          "lost",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "chuck",
+          "flat"
+         ],
+         [
+          "lost",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHUCK HOWLEY",
+        "y": -1110,
+        "px": 130,
+        "col": "cap",
+        "pop": 1,
+        "at": "chuck",
+        "to": "team"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE LOSERS?!",
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "lost"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He says no. It means nothing, if we lost. The prize is a family car. He gives it to his wife.",
+   "shots": [
+    {
+     "hit": "wife",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "car",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "car",
+       {
+        "x": 120,
+        "y": 0,
+        "s": 1.1,
+        "at": "car",
+        "pop": 1
+       }
+      ],
+      [
+       "how",
+       {
+        "x": -240,
+        "s": 0.98,
+        "hat": 0,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "gives",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "gives",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "wife",
+       {
+        "x": 330,
+        "y": 20,
+        "s": 0.88,
+        "flip": 1,
+        "at": "wife",
+        "pop": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "to": "prize"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CAR",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "car",
+        "to": "gives"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL YOURS!",
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "wife"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "More than fifty years later, he's still the only one. The best player, on the losing team. That's why...",
+   "shots": [
+    {
+     "bg": "dark",
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -600,
+        "size": 560,
+        "col": "255,220,140"
+       }
+      ],
+      [
+       "how",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "losing",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "losing",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE ONLY ONE",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "only"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
