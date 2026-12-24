@@ -5,80 +5,989 @@
  "id": "fs-hubbard-s1",
  "title": "A Canadian Just Broke an 81-Year-Old NFL Record #shorts",
  "summary": "On 20 December 2026 Chuba Hubbard of the Carolina Panthers scored his 19th touchdown of the season, the most ever in one season by an NFL player born outside the United States. The old record, 18, was set in 1945 by Steve Van Buren of the Philadelphia Eagles, who was born in Honduras.",
- "tags": ["chuba hubbard", "carolina panthers", "nfl news", "nfl records", "steve van buren", "philadelphia eagles", "football news", "nfl stories"],
+ "tags": [
+  "chuba hubbard",
+  "carolina panthers",
+  "nfl news",
+  "nfl records",
+  "steve van buren",
+  "philadelphia eagles",
+  "football news",
+  "nfl stories"
+ ],
  "sources": [
   "19 touchdowns in 14 games, two against Cincinnati on 20 December 2026, the old record of 18 from 1945 (3DownNation): https://3downnation.com/2026/12/20/chuba-hubbard-breaks-81-year-old-nfl-record-for-touchdowns-by-non-american/",
   "Steve Van Buren born in La Ceiba, Honduras, ten games in 1945 (Wikipedia): https://en.wikipedia.org/wiki/Steve_Van_Buren",
   "The snow of the 1948 final: back to bed, the coach's call, the bus, the trolley and the subway, the only touchdown in a 7-0 win (History.com): https://www.history.com/articles/nfl-championship-blizzard-bowl-game-1948"
  ],
- "thumbnail": {"words": [["81 YEARS", "white"], ["BROKEN!", "yellow"]], "colors": ["#2FA0DC", "#0A1A3A"], "items": [["hub", {"x": 0, "pose": "arms", "face": "yell"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "81 YEARS",
+    "white"
+   ],
+   [
+    "BROKEN!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2FA0DC",
+   "#0A1A3A"
+  ],
+  "items": [
+   [
+    "hub",
+    {
+     "x": 0,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "hub": {"base": "fb-blue", "c1": "#2FA0DC", "hatc": "#26232F", "hats": "#2FA0DC", "leg": "#26232F", "sock": "#2FA0DC", "numc": "#fff", "num": "30", "skin": 4, "hairc": 1},
-  "van": {"base": "old-green", "num": "15", "skin": 0, "hairc": 1},
-  "vanp": {"base": "man", "c1": "#F0E6D0", "leg": "#7A9AC8", "skin": 0, "hairc": 1},
-  "coach": {"base": "suit-brown", "stache": 1},
-  "ben": {"base": "fb-black", "c1": "#FF7A2A", "num": "", "hatc": "#FF7A2A", "hats": "#26232F", "leg": "#26232F", "skin": 3},
-  "mod": {"base": "fb-red", "num": "", "skin": 3},
-  "kid": {"base": "kid", "c1": "#C8262E", "skin": 4, "hairc": 1, "hat": "toque", "hatc": "#C8262E", "hats": "#fff"}
+  "hub": {
+   "base": "fb-blue",
+   "c1": "#2FA0DC",
+   "hatc": "#26232F",
+   "hats": "#2FA0DC",
+   "leg": "#26232F",
+   "sock": "#2FA0DC",
+   "numc": "#fff",
+   "num": "30",
+   "skin": 4,
+   "hairc": 1
+  },
+  "van": {
+   "base": "old-green",
+   "num": "15",
+   "skin": 0,
+   "hairc": 1
+  },
+  "vanp": {
+   "base": "man",
+   "c1": "#F0E6D0",
+   "leg": "#7A9AC8",
+   "skin": 0,
+   "hairc": 1
+  },
+  "coach": {
+   "base": "suit-brown",
+   "stache": 1
+  },
+  "ben": {
+   "base": "fb-black",
+   "c1": "#FF7A2A",
+   "num": "",
+   "hatc": "#FF7A2A",
+   "hats": "#26232F",
+   "leg": "#26232F",
+   "skin": 3
+  },
+  "mod": {
+   "base": "fb-red",
+   "num": "",
+   "skin": 3
+  },
+  "kid": {
+   "base": "kid",
+   "c1": "#C8262E",
+   "skin": 4,
+   "hairc": 1,
+   "hat": "toque",
+   "hatc": "#C8262E",
+   "hats": "#fff"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This NFL record was older than the Super Bowl. And a Canadian just broke it.", "shots": [
-    {"hit": "broke", "snd": [["cc0:whoosh-short", 0.05, 0.5], ["cc0:impact-soft-1", "broke", 0.8], ["crowd", "broke", 0.5]], "bg": "gridiron night", "items": [
-     ["hub", {"x": [[0, -560], ["super", -120], ["broke", 0]], "s": 1.04, "pose": [[0, "run"], ["broke", "cheer"]], "face": [[0, "focus"], ["broke", "yell"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["board", {"x": 0, "y": -1040, "w": 640, "h": 280, "label": "SINCE", "v": "1945", "to": "canadian"}],
-     ["text", {"s": "BROKEN!", "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "broke"}]]}]},
-  {"type": "toon", "narration": "{1945|Nineteen forty-five}. Steve Van Buren, of the Eagles, scores eighteen touchdowns. He was born in Honduras. And for {81|eighty-one} years, no player born outside America beat him.", "shots": [
-    {"bg": {"place": "gridiron", "time": "grey"}, "items": [
-     ["static", {"to": "1945+.3"}],
-     ["van", {"x": [[0, -420], ["scores", -40]], "s": 1, "pose": [[0, "run"], ["eighteen", "arms"]], "face": [[0, "focus"], ["eighteen", "yell"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["text", {"s": "1945", "y": -1110, "px": 230, "col": "cap", "pop": 1, "to": "scores"}],
-     ["num", {"v": [["scores", 0], ["touchdowns", 18]], "fmt": "# TOUCHDOWNS", "y": -1110, "px": 122, "col": "good", "at": "scores"}]]},
-    {"at": "he", "snd": [["cc0:clock-tick", "81", 0.6]], "bg": {"place": "plain"}, "items": [
-     ["van", {"x": 0, "s": 1, "pose": [["start", "hips"], ["81", "cross"]], "face": [["start", "happy"], ["81", "smug"]]}],
-     ["mod", {"x": -340, "s": 0.82, "at": "81", "pop": 1, "pose": [["81", "run"], ["outside", "sad"]], "face": "sad"}],
-     ["mod", {"x": 340, "s": 0.82, "flip": 1, "at": "81", "pop": 1, "pose": [["81", "run"], ["outside", "cover"]], "face": "hurt"}],
-     ["text", {"s": "BORN IN HONDURAS", "y": -1110, "px": 108, "col": "cap", "pop": 1, "to": "81"}],
-     ["text", {"s": "81 YEARS", "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "81"}]]}]},
-  {"type": "toon", "narration": "Before the final of {1948|nineteen forty-eight}, he wakes up. He sees a snowstorm. So he goes back to bed. Then his coach calls.", "shots": [
-    {"bg": {"place": "room", "wall": "#5A6B9A", "floor": "#33406A", "window": -300}, "items": [
-     ["snow", {"at": "snowstorm"}],
-     ["vanp", {"x": 0, "s": 0.95, "to": "back", "pose": [[0, "stand"], ["snowstorm", "eyes"]], "face": [[0, "tired"], ["snowstorm", "shock"]]}],
-     ["bed", {"x": 40, "y": 20}],
-     ["vanp", {"x": 0, "y": -150, "s": 0.85, "at": "back", "pose": "lie", "face": "sleep"}],
-     ["text", {"s": "THE FINAL", "y": -1110, "px": 170, "col": "cap", "pop": 1, "to": "snowstorm"}],
-     ["text", {"s": "NOPE.", "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "back"}]]},
-    {"at": "then", "snd": [["ring", 0.02, 0.6]], "bg": "plain", "items": [
-     ["coach", {"x": 210, "s": 0.98, "flip": 1, "pose": "phone", "face": "yell"}],
-     ["vanp", {"x": -210, "s": 0.98, "pose": "phone", "face": "scream"}],
-     ["text", {"s": "GET. HERE. NOW!", "y": -1110, "px": 122, "col": "bad", "pop": 1}]]}]},
-  {"type": "toon", "narration": "He takes a bus, a trolley, and the subway. And he scores the only touchdown of the game.", "shots": [
-    {"snd": [["cc0:pop-1", "trolley", 0.5], ["cc0:pop-1", "subway", 0.5]], "bg": {"place": "street", "time": "grey", "snow": 1}, "items": [
-     ["snow", {}],
-     ["truck", {"x": 170, "y": 0, "s": 0.7, "label": "BUS", "to": "trolley"}],
-     ["truck", {"x": 170, "y": 0, "s": 0.7, "label": "TROLLEY", "at": "trolley", "to": "subway", "pop": 1}],
-     ["truck", {"x": 170, "y": 0, "s": 0.7, "label": "SUBWAY", "at": "subway", "pop": 1}],
-     ["vanp", {"x": -280, "s": 0.95, "pose": "run", "face": "focus"}],
-     ["text", {"s": "HURRY!", "y": -1110, "px": 190, "col": "bad", "pop": 1}]]},
-    {"at": "and#2", "hit": "only", "snd": [["crowd", "only", 0.6]], "bg": {"place": "gridiron", "time": "grey", "snow": 1}, "items": [
-     ["snow", {}],
-     ["van", {"x": [["start", -420], ["only", 0]], "s": 1, "pose": [["start", "run"], ["only", "cheer"]], "face": [["start", "focus"], ["only", "yell"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["text", {"s": "7-0!", "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "only"}]]}]},
-  {"type": "toon", "narration": "Now, December {2026|twenty twenty-six}. Chuba Hubbard, from Sherwood Park, in Canada. He runs for Carolina. And against Cincinnati, he scores twice. Eighteen... Nineteen!", "shots": [
-    {"bg": {"place": "street", "time": "day", "snow": 1}, "items": [
-     ["hub", {"x": 0, "s": 1, "pose": [[0, "hips"], ["canada", "wave"]], "face": "happy"}],
-     ["text", {"s": "CHUBA HUBBARD", "y": -1110, "px": 118, "col": "cap", "pop": 1, "to": "canada"}],
-     ["text", {"s": "CANADA!", "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "canada"}]]},
-    {"at": "he", "hit": "nineteen", "snd": [["cc0:pop-1", "eighteen", 0.6], ["crowd", "nineteen", 0.7]], "bg": "gridiron night", "items": [
-     ["ben", {"x": [["start", 300], ["nineteen", 420]], "y": -20, "s": 0.9, "flip": 1, "pose": [["start", "push"], ["twice", "dive"], ["nineteen", "sad"]], "face": [["start", "angry"], ["nineteen", "sad"]]}],
-     ["hub", {"x": [["start", -420], ["twice", -60]], "s": 1.02, "pose": [["start", "run"], ["nineteen", "lift"]], "face": [["start", "focus"], ["nineteen", "yell"]], "hold": ["ball", {"kind": "football", "size": 42}, "F"]}],
-     ["num", {"v": [["start", 17], ["eighteen", 18], ["nineteen", 19]], "fmt": "# TOUCHDOWNS", "y": -1110, "px": 122, "col": "good", "hold": 1, "at": "start"}],
-     ["confetti", {"at": "nineteen"}]]}]},
-  {"type": "toon", "narration": "Hubbard needed fourteen games for that. Van Buren? Ten. So who is better? Because...", "shots": [
-    {"snd": [["cc0:question", "better", 0.5]], "bg": "gridiron night", "items": [
-     ["hub", {"x": -220, "s": 0.97, "pose": [[0, "arms"], ["ten", "think"]], "face": [[0, "smug"], ["ten", "worry"]]}],
-     ["van", {"x": 220, "s": 0.97, "flip": 1, "at": "van", "pop": 1, "pose": [["van", "cross"], ["better", "shrug"]], "face": "smug"}],
-     ["text", {"s": "14 GAMES", "y": -1110, "px": 150, "col": "cap", "pop": 1, "to": "van"}],
-     ["text", {"s": "10 GAMES!", "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "ten", "to": "better"}],
-     ["text", {"s": "WHO?", "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "better"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This NFL record was older than the Super Bowl. And a Canadian just broke it.",
+   "shots": [
+    {
+     "hit": "broke",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.05,
+       0.5
+      ],
+      [
+       "cc0:impact-soft-1",
+       "broke",
+       0.8
+      ],
+      [
+       "crowd",
+       "broke",
+       0.5
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "hub",
+       {
+        "x": [
+         [
+          0,
+          -560
+         ],
+         [
+          "super",
+          -120
+         ],
+         [
+          "broke",
+          0
+         ]
+        ],
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "broke",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "broke",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "board",
+       {
+        "x": 0,
+        "y": -1040,
+        "w": 640,
+        "h": 280,
+        "label": "SINCE",
+        "v": "1945",
+        "to": "canadian"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKEN!",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "broke"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1945|Nineteen forty-five}. Steve Van Buren, of the Eagles, scores eighteen touchdowns. He was born in Honduras. And for {81|eighty-one} years, no player born outside America beat him.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "grey"
+     },
+     "items": [
+      [
+       "static",
+       {
+        "to": "1945+.3"
+       }
+      ],
+      [
+       "van",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "scores",
+          -40
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "eighteen",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "eighteen",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1945",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "to": "scores"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "scores",
+          0
+         ],
+         [
+          "touchdowns",
+          18
+         ]
+        ],
+        "fmt": "# TOUCHDOWNS",
+        "y": -1110,
+        "px": 122,
+        "col": "good",
+        "at": "scores"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "he",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "81",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "plain"
+     },
+     "items": [
+      [
+       "van",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "hips"
+         ],
+         [
+          "81",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "happy"
+         ],
+         [
+          "81",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "mod",
+       {
+        "x": -340,
+        "s": 0.82,
+        "at": "81",
+        "pop": 1,
+        "pose": [
+         [
+          "81",
+          "run"
+         ],
+         [
+          "outside",
+          "sad"
+         ]
+        ],
+        "face": "sad"
+       }
+      ],
+      [
+       "mod",
+       {
+        "x": 340,
+        "s": 0.82,
+        "flip": 1,
+        "at": "81",
+        "pop": 1,
+        "pose": [
+         [
+          "81",
+          "run"
+         ],
+         [
+          "outside",
+          "cover"
+         ]
+        ],
+        "face": "hurt"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BORN IN HONDURAS",
+        "y": -1110,
+        "px": 108,
+        "col": "cap",
+        "pop": 1,
+        "to": "81"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "81 YEARS",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "81"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Before the final of {1948|nineteen forty-eight}, he wakes up. He sees a snowstorm. So he goes back to bed. Then his coach calls.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6B9A",
+      "floor": "#33406A",
+      "window": -300
+     },
+     "items": [
+      [
+       "snow",
+       {
+        "at": "snowstorm"
+       }
+      ],
+      [
+       "vanp",
+       {
+        "x": 0,
+        "s": 0.95,
+        "to": "back",
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "snowstorm",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "snowstorm",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bed",
+       {
+        "x": 40,
+        "y": 20
+       }
+      ],
+      [
+       "vanp",
+       {
+        "x": 0,
+        "y": -150,
+        "s": 0.85,
+        "at": "back",
+        "pose": "lie",
+        "face": "sleep"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FINAL",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "to": "snowstorm"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOPE.",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "back"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then",
+     "snd": [
+      [
+       "ring",
+       0.02,
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "coach",
+       {
+        "x": 210,
+        "s": 0.98,
+        "flip": 1,
+        "pose": "phone",
+        "face": "yell"
+       }
+      ],
+      [
+       "vanp",
+       {
+        "x": -210,
+        "s": 0.98,
+        "pose": "phone",
+        "face": "scream"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GET. HERE. NOW!",
+        "y": -1110,
+        "px": 122,
+        "col": "bad",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He takes a bus, a trolley, and the subway. And he scores the only touchdown of the game.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:pop-1",
+       "trolley",
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "subway",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "street",
+      "time": "grey",
+      "snow": 1
+     },
+     "items": [
+      [
+       "snow",
+       {}
+      ],
+      [
+       "truck",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 0.7,
+        "label": "BUS",
+        "to": "trolley"
+       }
+      ],
+      [
+       "truck",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 0.7,
+        "label": "TROLLEY",
+        "at": "trolley",
+        "to": "subway",
+        "pop": 1
+       }
+      ],
+      [
+       "truck",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 0.7,
+        "label": "SUBWAY",
+        "at": "subway",
+        "pop": 1
+       }
+      ],
+      [
+       "vanp",
+       {
+        "x": -280,
+        "s": 0.95,
+        "pose": "run",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HURRY!",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and#2",
+     "hit": "only",
+     "snd": [
+      [
+       "crowd",
+       "only",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "gridiron",
+      "time": "grey",
+      "snow": 1
+     },
+     "items": [
+      [
+       "snow",
+       {}
+      ],
+      [
+       "van",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "only",
+          0
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "run"
+         ],
+         [
+          "only",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "only",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7-0!",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "only"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now, December {2026|twenty twenty-six}. Chuba Hubbard, from Sherwood Park, in Canada. He runs for Carolina. And against Cincinnati, he scores twice. Eighteen... Nineteen!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day",
+      "snow": 1
+     },
+     "items": [
+      [
+       "hub",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "canada",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHUBA HUBBARD",
+        "y": -1110,
+        "px": 118,
+        "col": "cap",
+        "pop": 1,
+        "to": "canada"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CANADA!",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "canada"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "he",
+     "hit": "nineteen",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "eighteen",
+       0.6
+      ],
+      [
+       "crowd",
+       "nineteen",
+       0.7
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "ben",
+       {
+        "x": [
+         [
+          "start",
+          300
+         ],
+         [
+          "nineteen",
+          420
+         ]
+        ],
+        "y": -20,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          "start",
+          "push"
+         ],
+         [
+          "twice",
+          "dive"
+         ],
+         [
+          "nineteen",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "angry"
+         ],
+         [
+          "nineteen",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "hub",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "twice",
+          -60
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          "start",
+          "run"
+         ],
+         [
+          "nineteen",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "nineteen",
+          "yell"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "start",
+          17
+         ],
+         [
+          "eighteen",
+          18
+         ],
+         [
+          "nineteen",
+          19
+         ]
+        ],
+        "fmt": "# TOUCHDOWNS",
+        "y": -1110,
+        "px": 122,
+        "col": "good",
+        "hold": 1,
+        "at": "start"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "nineteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Hubbard needed fourteen games for that. Van Buren? Ten. So who is better? Because...",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:question",
+       "better",
+       0.5
+      ]
+     ],
+     "bg": "gridiron night",
+     "items": [
+      [
+       "hub",
+       {
+        "x": -220,
+        "s": 0.97,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "ten",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "ten",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "van",
+       {
+        "x": 220,
+        "s": 0.97,
+        "flip": 1,
+        "at": "van",
+        "pop": 1,
+        "pose": [
+         [
+          "van",
+          "cross"
+         ],
+         [
+          "better",
+          "shrug"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 GAMES",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "to": "van"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 GAMES!",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "better"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO?",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "better"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-hubbard-s1.narrator.mp3",
+  "words": "fs-hubbard-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
