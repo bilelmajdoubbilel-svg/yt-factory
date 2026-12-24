@@ -1,0 +1,626 @@
+{
+ "format": "long",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-berg-l1",
+ "title": "This MLB Catcher Carried a Gun to Stop Hitler's Atomic Bomb",
+ "summary": "Moe Berg was a backup catcher who could not hit. In 1944 he sat in the second row of a lecture in Zurich, with a pistol in his pocket and an order. This is the whole true story, and the famous part that isn't true.",
+ "intro_chapter": "The man in the second row",
+ "tags": ["moe berg", "baseball spy", "the catcher was a spy", "werner heisenberg", "boston red sox", "oss", "cia", "babe ruth japan 1934", "atomic bomb", "baseball history", "world war 2 stories", "mlb stories"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 4, "mood": "vintage"}, {"scene": 11, "mood": "bright"}, {"scene": 17, "mood": "drive"}, {"scene": 22, "mood": "cold"}, {"scene": 27, "mood": "tension"}, {"scene": 33, "mood": "cold"}, {"scene": 39, "mood": "vintage"}],
+ "sources": [
+  "The lecture of 18 December 1944, about 20 people, the second row, two and a half hours, the freezing hall, the coat offered to Carl von Weizsaecker, the notes ('Nazi', 'if they knew what I'm thinking', 'I am uncertain what to do'), the dinner ('it would have been so good if we had won'), the walk to the hotel, the 'boring Zurich' question (Deadspin, book excerpt): https://deadspin.com/when-the-allies-wanted-a-german-nuclear-scientist-dead-1836046748/",
+  "The pistol and the cyanide capsule, 42 years old and posing as a Swiss physics student, 'hors de combat', rusty German and no physics training, the gun that slipped out on the Atlantic crossing, flowers, the 23 seconds of film, shown to officials in the summer of 1942, 'the medal embarrasses me' (Smithsonian Magazine): https://www.smithsonianmag.com/history/the-baseball-player-turned-spy-who-went-undercover-to-assassinate-the-nazis-top-nuclear-scientist-180982813/",
+  "Orders to shoot Heisenberg, in the lecture hall if necessary; the Italian physicists who said Germany would need at least a decade (Atomic Heritage Foundation, National Museum of Nuclear Science): https://ahf.nuclearmuseum.org/ahf/profile/morris-moe-berg-1/",
+  "'Nothing spelled out, but Heisenberg must be rendered hors de combat' (Engineering and Science, Caltech): https://calteches.library.caltech.edu/3742/1/Books.pdf",
+  "A sloppy spy who dropped his gun at the wrong moments (NOVA, PBS): https://www.pbs.org/wgbh/nova/venona/dece_berg.html",
+  "15 seasons, 6 home runs, .243, 'Runt Wolfe' at seven years old, 'he can't hit in any of them', the raid of 18 April 1942 before the film was shown, the finger on the lips, 17 years with his brother, the card at the CIA (Wikipedia, Moe Berg): https://en.wikipedia.org/wiki/Moe_Berg",
+  "The languages at Princeton, newspapers nobody could touch, new copies even in snowstorms, the eviction papers, why he said no to the medal, the last words (SABR biography): https://sabr.org/bioproj/person/Moe-Berg",
+  "'I would rather be a ballplayer than a bank president or a judge', the 117 games without an error, 'he can't hit in any of them' (National Baseball Hall of Fame): https://baseballhall.org/discover/short-stops/moe-bergs-life-in-baseball",
+  "The lost grave near Jerusalem, the pistol and the poison, the medal he refused (Sports Illustrated, 1992): https://vault.si.com/vault/1992/03/23/scholar-lawyer-catcher-spy-moe-berg-baseballs-renaissance-man-of-the-20s-and-30s-was-a-us-atomic-spy-in-world-war-ii",
+  "Japan 1934: nearly half a million people, the black kimono, the hidden camera, the top of the hospital tower, no proof that anybody sent him (SABR, Robert K. Fitts): https://sabr.org/journal/article/murder-espionage-and-baseball-the-1934-all-american-tour-of-japan/",
+  "'Berg was never ordered to photograph Tokyo', his pictures were not used for Doolittle's raid (Snopes, quoting Nicholas Dawidoff): https://www.snopes.com/fact-check/baseball-player-moe-berg-spy/",
+  "The OSS, forerunner of the CIA, and Switzerland (CIA): https://www.cia.gov/stories/story/moe-berg-baseball-player",
+  "Heisenberg, born in December 1901, Nobel Prize for 1932 for quantum mechanics (Nobel Prize): https://www.nobelprize.org/prizes/physics/1932/heisenberg/biographical/",
+  "Germany 'had not come close to developing a bomb' (Atomic Heritage Foundation): https://ahf.nuclearmuseum.org/ahf/history/german-atomic-bomb-project/"
+ ],
+ "thumbnail": {"words": [["A CATCHER", "white"], ["WITH A GUN?!", "yellow"]], "colors": ["#2F8AD0", "#0A1E4A"], "items": [["moeb", {"x": -60, "s": 1, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "moe": {"base": "suit", "c1": "#5E6678", "leg": "#4A5162", "tie": "#17151F", "skin": 0, "hairc": 0, "hat": "fedora", "hatc": "#4A5162"},
+  "moeo": {"base": "suit", "c1": "#F4F6FB", "leg": "#4A5162", "tie": "#17151F", "skin": 0, "hairc": 5, "suit": 0},
+  "moeb": {"base": "bb-white", "num": "22", "hatc": "#1C2F5E", "hats": "#C2322B", "cuff": "#C2322B", "sock": "#C2322B", "hairc": 0, "skin": 0},
+  "moek": {"base": "man", "c1": "#26232F", "leg": "#26232F", "cuff": "#F4F6FB", "band": "#8A8698", "skin": 0, "hairc": 0},
+  "moey": {"base": "man", "c1": "#F08A1E", "leg": "#3A3E4E", "skin": 0, "hairc": 0},
+  "kidm": {"base": "kid", "c1": "#F4F6FB", "leg": "#3A4A66", "skin": 0, "hairc": 0, "hat": "flat"},
+  "law": {"base": "suit", "c1": "#5E6678", "leg": "#4A5162", "tie": "#17151F", "skin": 0, "hairc": 0, "glasses": 1},
+  "hei": {"base": "suit", "c1": "#6B4E36", "leg": "#54402E", "tie": "#2F6B45", "skin": 0, "hairc": 3},
+  "wei": {"base": "suit", "c1": "#3E4A60", "leg": "#2C3452", "tie": "#8A2A2A", "skin": 0, "hairc": 0},
+  "prof": {"base": "suit", "c1": "#5A5668", "tie": "#C9A24A", "hairc": 5, "glasses": 1},
+  "prof2": {"base": "suit", "c1": "#4A3A30", "tie": "#2F6FD0", "hat": "bald", "skin": 1},
+  "stu": {"base": "man", "c1": "#3FA7A0", "skin": 0, "hairc": 3},
+  "stu2": {"base": "woman", "c1": "#C98A3A", "skin": 0},
+  "sol": {"base": "guard", "c1": "#5E6B3E", "leg": "#4A5432", "hat": "cap", "hatc": "#5E6B3E", "skin": 1},
+  "agt": {"base": "suit", "c1": "#26232F", "leg": "#1C1A26", "tie": "#26232F", "hat": "fedora", "hatc": "#1C1A26", "glasses": 1, "skin": 1},
+  "agt2": {"base": "suit", "c1": "#26232F", "leg": "#1C1A26", "tie": "#26232F", "hat": "fedora", "hatc": "#1C1A26", "skin": 3},
+  "gen": {"base": "suit", "c1": "#6B7A44", "leg": "#54603A", "tie": "#C9BFA8", "hat": "police", "fat": 1, "skin": 0},
+  "tm": {"base": "bb-white", "num": "7", "skin": 1, "hairc": 1},
+  "tm2": {"base": "bb-white", "num": "14", "skin": 0, "hairc": 3},
+  "cas": {"base": "bb-grey", "hatc": "#1C2F5E", "num": "37", "hairc": 5, "skin": 0},
+  "ruth": {"base": "bb-grey", "num": "3", "fat": 1, "hatc": "#1C2F5E", "k": 1.04, "skin": 0},
+  "lou": {"base": "bb-grey", "num": "4", "hatc": "#1C2F5E", "skin": 0, "hairc": 0},
+  "ban": {"base": "suit", "c1": "#2F6B45", "leg": "#26232F", "tie": "#FFD23A", "fat": 1},
+  "jud": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#F4F6FB", "hairc": 5, "glasses": 1},
+  "lan": {"base": "suit", "c1": "#4A3A5E", "leg": "#33283F", "tie": "#C2322B", "hairc": 5},
+  "jf": {"base": "woman", "c1": "#F0608A", "skin": 1, "hat": "bun", "hairc": 1},
+  "jm": {"base": "man", "c1": "#3FA7A0", "skin": 1, "hairc": 1},
+  "jm2": {"base": "man", "c1": "#F0B429", "skin": 1, "hairc": 1, "glasses": 1},
+  "nur": {"base": "woman", "c1": "#F4F6FB", "leg": "#C9D3E2", "hat": "bun", "skin": 1, "hairc": 1},
+  "man1": {"base": "suit-brown"},
+  "pil": {"base": "man", "c1": "#8A5A34", "leg": "#6B7A44", "hat": "leather", "skin": 0},
+  "pil2": {"base": "man", "c1": "#8A5A34", "leg": "#6B7A44", "hat": "leather", "skin": 1},
+  "sci": {"base": "doctor", "skin": 0, "hairc": 0},
+  "sci2": {"base": "doctor", "skin": 1, "hairc": 5},
+  "ita": {"base": "suit", "c1": "#2F5F8A", "leg": "#24486A", "tie": "#FFD23A", "skin": 1, "hairc": 1, "stache": 1},
+  "swi": {"base": "suit", "c1": "#8A2A2A", "leg": "#5E1E1E", "tie": "#F4F6FB", "hairc": 5, "glasses": 1},
+  "gou": {"base": "suit", "c1": "#4E6B8A", "leg": "#3A5068", "tie": "#26232F", "hairc": 0, "glasses": 1, "fat": 0.6},
+  "fdr": {"base": "suit", "c1": "#26304E", "leg": "#26304E", "tie": "#2F6FD0", "hairc": 5, "glasses": 1},
+  "bro": {"base": "doctor", "skin": 0, "hairc": 5},
+  "sis": {"base": "woman", "c1": "#4A4658", "leg": "#3A3648", "hat": "bun", "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "December {1944|nineteen forty-four}. Switzerland. A man sits down in the second row of a cold classroom. He has a notebook. He has a pistol. And he has a pill full of poison, for himself.", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [0, -600, 0.93], "items": [
+     ["group", {"x": 620, "y": -560, "items": [["stage", {"x": 0, "y": 16, "w": 1040, "h": 516, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 480, "col": "#24513F"}], ["text", {"s": "S = 1 + iT", "x": 0, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S-MATRIX", "x": 0, "y": -140, "px": 110, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["table", {"x": -700, "y": 0, "w": 420, "h": 250, "col": "#8A5A34"}],
+     ["table", {"x": -120, "y": 0, "w": 420, "h": 250, "col": "#8A5A34"}],
+     ["moe", {"x": [[0, -1150], ["sits", -420]], "s": 1, "pose": [[0, "walk"], ["sits", "sit"]], "face": "focus"}],
+     ["text", {"s": "DECEMBER 1944", "x": -440, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "december", "to": "sits"}]]},
+    {"at": "he", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [0, -620, 0.92], "snd": [["cc0:pop-1", 0.1, 0.4], ["cc0:switch-1", "pistol", 0.6], ["cc0:stinger-serious-low", "pill", 0.4]], "items": [
+     ["paper", {"x": -820, "y": -560, "w": 420, "h": 520, "top": "NOTES", "head": "...", "px": 120, "rows": 3, "at": 0.05, "pop": 1}],
+     ["group", {"x": 0, "y": -560, "s": 1.6, "at": "pistol", "pop": 1, "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}],
+     ["group", {"x": 820, "y": -560, "s": 1.7, "at": "pill", "pop": 1, "items": [["patch", {"x": -44, "y": 0, "w": 130, "h": 84, "col": "#F4F6FB"}], ["patch", {"x": 44, "y": 0, "w": 130, "h": 84, "col": "#C2322B"}], ["patch", {"x": 50, "y": -18, "w": 70, "h": 20, "col": "#F08A7A"}]]}],
+     ["text", {"s": "NOTEBOOK", "x": -820, "y": -1000, "px": 120, "col": "cap", "pop": 1, "at": "notebook"}],
+     ["text", {"s": "PISTOL", "x": 0, "y": -1000, "px": 150, "col": "cap", "pop": 1, "at": "pistol"}],
+     ["text", {"s": "POISON", "x": 820, "y": -1000, "px": 150, "col": "bad", "pop": 1, "at": "pill"}]]}]},
+  {"type": "toon", "narration": "At the blackboard stands one of the greatest scientists in the world. And the man has an order. If this scientist is building an atomic bomb for Hitler, shoot him. Right here. In front of everybody.", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [[0, [0, -600, 0.93]], ["end", [160, -640, 1.1], "lin"]], "items": [
+     ["group", {"x": 620, "y": -560, "items": [["stage", {"x": 0, "y": 16, "w": 1040, "h": 516, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 480, "col": "#24513F"}], ["text", {"s": "S = 1 + iT", "x": 0, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S-MATRIX", "x": 0, "y": -140, "px": 110, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["hei", {"x": 240, "s": 1, "pose": [[0, "point"], ["scientists", "hips"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "GENIUS", "x": -560, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "greatest"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -620, 0.95], "items": [
+     ["moe", {"x": -560, "s": 1.05, "pose": [[0, "sit"], ["order", "think"]], "face": [[0, "focus"], ["order", "worry"]]}],
+     ["thought", {"x": 440, "y": -760, "w": 900, "h": 620, "at": "order", "pop": 1, "items": [["group", {"x": -40, "y": 0, "s": 0.95, "items": [["stage", {"x": 205, "y": 50, "w": 150, "h": 100, "col": "#3A3E4E"}], ["stage", {"x": 285, "y": 125, "w": 60, "h": 250, "col": "#C2322B"}], ["patch", {"x": 0, "y": 0, "w": 250, "h": 140, "col": "#5A5F72"}], ["patch", {"x": -90, "y": -40, "w": 70, "h": 26, "col": "#A8AFC2"}]]}]]}],
+     ["text", {"s": "THE BOMB", "x": 440, "y": -1100, "px": 150, "col": "bad", "pop": 1, "at": "bomb"}]]},
+    {"at": "shoot", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -620, 1]], ["end", [0, -640, 1.25], "lin"]], "snd": [["cc0:stinger-serious-low", "shoot", 0.5]], "items": [
+     ["moe", {"x": 0, "s": 1.05, "pose": "sit", "face": [[0, "worry"], ["everybody", "shock"]]}],
+     ["text", {"s": "SHOOT HIM.", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "shoot"}]]}]},
+  {"type": "toon", "narration": "So who do you send for a job like that? A soldier? A trained killer? No. America sent a backup catcher. From the Boston Red Sox.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E8AA0", "#3E3A50"]}, "cam": [0, -620, 0.95], "snd": [["cc0:pop-1", "soldier", 0.4], ["cc0:pop-1", "killer", 0.4], ["cc0:error-buzz-soft", "no", 0.4]], "items": [
+     ["sol", {"x": -760, "s": 1, "pose": [[0, "hips"], ["trained", "stand"]], "face": "angry", "at": "soldier", "pop": 1}],
+     ["agt", {"x": -120, "s": 1, "pose": "cross", "face": "smug", "at": "killer", "pop": 1}],
+     ["text", {"s": "X", "x": -760, "y": -330, "px": 420, "col": "bad", "pop": 1, "at": "no"}],
+     ["text", {"s": "X", "x": -120, "y": -330, "px": 420, "col": "bad", "pop": 1, "at": "no"}],
+     ["moeb", {"x": 640, "s": 1, "pose": "crouch", "face": "flat", "sil": true}],
+     ["text", {"s": "?", "x": 640, "y": -1050, "px": 300, "col": "cap", "pop": 1, "at": 0.1}]]},
+    {"at": "america", "bg": {"place": "diamond", "flash": 1}, "cam": [0, -600, 0.98], "hit": "catcher", "snd": [["cc0:stinger-sax-short", "catcher", 0.4]], "items": [
+     ["moeb", {"x": 0, "s": 1.06, "pose": [[0, "crouch"], ["catcher", "hips"]], "face": [[0, "focus"], ["catcher", "happy"]]}],
+     ["text", {"s": "A CATCHER?!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "catcher"}]]}]},
+  {"type": "toon", "narration": "This is the strangest true story in baseball. There is a black kimono. A secret camera. A gun that keeps falling out. And a walk in the dark, with one last chance to shoot. And the most famous thing about him, is probably not true.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -620, 0.92], "snd": [["cc0:pop-1", "kimono", 0.4], ["cc0:pop-1", "camera", 0.4], ["cc0:dry-thud", "falling+.5", 0.6]], "items": [
+     ["moeb", {"x": 0, "s": 1.04, "pose": [[0, "shrug"], ["strangest", "arms"]], "face": "smug", "to": "kimono"}],
+     ["moek", {"x": -820, "s": 0.95, "pose": "hips", "face": "smug", "at": "kimono", "pop": 1}],
+     ["group", {"x": 0, "y": -430, "s": 1.7, "at": "camera", "pop": 1, "items": [["patch", {"x": -60, "y": -130, "w": 120, "h": 120, "col": "#2B2838"}], ["patch", {"x": -60, "y": -130, "w": 46, "h": 46, "col": "#C9D3E2"}], ["patch", {"x": 60, "y": -120, "w": 100, "h": 100, "col": "#2B2838"}], ["patch", {"x": 60, "y": -120, "w": 38, "h": 38, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": 60, "w": 230, "h": 140, "col": "#4A4658"}], ["stage", {"x": 150, "y": 26, "w": 80, "h": 76, "col": "#2B2838"}]]}],
+     ["group", {"x": [["gun", 820]], "y": [["gun", -760], ["falling", -760], ["falling+.5", -60]], "s": 1.3, "r": [["gun", 0], ["falling", 0], ["falling+.5", 70]], "at": "gun", "pop": 1, "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}],
+     ["text", {"s": "KIMONO", "x": -820, "y": -1090, "px": 130, "col": "cap", "pop": 1, "at": "kimono"}],
+     ["text", {"s": "CAMERA", "x": 0, "y": -1090, "px": 130, "col": "cap", "pop": 1, "at": "camera"}],
+     ["text", {"s": "OOPS", "x": 820, "y": -1090, "px": 130, "col": "bad", "pop": 1, "at": "falling"}]]},
+    {"at": "and", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.95], "items": [
+     ["hei", {"x": [[0, -300], ["end", 300]], "s": 0.98, "pose": "walk", "face": "flat"}],
+     ["moe", {"x": [[0, -700], ["end", -100]], "s": 1, "pose": "walk", "face": [[0, "focus"], ["last", "worry"]]}],
+     ["snow", {}],
+     ["text", {"s": "LAST CHANCE", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "last"}]]},
+    {"at": "and#2", "bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "famous", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["text", {"s": "TRUE?", "x": 520, "y": -900, "px": 260, "col": "cap", "pop": 1, "at": "famous", "to": "not"}],
+     ["text", {"s": "NOT TRUE!", "x": 520, "y": -900, "px": 210, "col": "bad", "pop": 1, "at": "not"}]]}]},
+  {"type": "toon", "narration": "His name was Moe Berg. And he loved baseball. When he was seven, he played for a church team in New Jersey. Under a false name. Runt Wolfe. So yes, he had a cover name before he had a mustache.", "chapter": "The smartest man in baseball", "shots": [
+    {"bg": {"place": "diamond"}, "cam": [0, -620, 0.97], "snd": [["cc0:stinger-sax-short", "moe", 0.35]], "items": [
+     ["moeb", {"x": 0, "s": 1.04, "pose": [[0, "hips"], ["loved", "toss"]], "face": "smug"}],
+     ["text", {"s": "MOE BERG", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "moe"}]]},
+    {"at": "when", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [100, -560, 1], "items": [
+     ["kidm", {"x": -160, "s": 0.85, "pose": "bat", "face": [[0, "focus"], ["false", "smug"]]}],
+     ["house", {"x": 820, "s": 1.5, "col": "#F4F6FB"}],
+     ["stage", {"x": 820, "y": -520, "w": 26, "h": 170, "col": "#6B4E36"}],
+     ["stage", {"x": 820, "y": -610, "w": 110, "h": 26, "col": "#6B4E36"}],
+     ["bubble", {"s": "\"RUNT WOLFE\"", "x": -60, "y": -1010, "px": 150, "pop": 1, "tail": -1, "at": "runt"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -620, 0.95], "items": [
+     ["kidm", {"x": -340, "s": 0.95, "pose": [[0, "hips"], ["mustache", "shrug"]], "face": "smug"}],
+     ["moe", {"x": 420, "s": 1, "pose": [[0, "cross"], ["mustache", "point"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "ALREADY A SPY", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "cover"}]]}]},
+  {"type": "toon", "narration": "In school he learns Latin. Greek. French. Spanish. Italian. German. And even Sanskrit. With his degree from Princeton, he can be anything he wants. And he says: I would rather be a ballplayer, than a bank president or a judge.", "shots": [
+    {"bg": {"place": "room", "wall": "#3E5A7A", "floor": "#24364A", "window": 1}, "cam": [0, -620, 0.93], "snd": [["cc0:pop-1", "latin", 0.35], ["cc0:pop-1", "greek", 0.35], ["cc0:pop-1", "french", 0.35], ["cc0:pop-1", "spanish", 0.35], ["cc0:pop-1", "italian", 0.35], ["cc0:pop-1", "german", 0.35], ["cc0:success-bell", "sanskrit", 0.4]], "items": [
+     ["moey", {"x": 0, "s": 1, "pose": [[0, "hold"], ["sanskrit", "up"]], "face": [[0, "focus"], ["sanskrit", "yell"]]}],
+     ["text", {"s": "LATIN", "x": -880, "y": -1050, "px": 120, "col": "cap", "pop": 1, "at": "latin"}],
+     ["text", {"s": "GREEK", "x": -880, "y": -800, "px": 120, "col": "good", "pop": 1, "at": "greek"}],
+     ["text", {"s": "FRENCH", "x": -880, "y": -550, "px": 120, "col": "cream", "pop": 1, "at": "french"}],
+     ["text", {"s": "SPANISH", "x": 880, "y": -1050, "px": 120, "col": "cap", "pop": 1, "at": "spanish"}],
+     ["text", {"s": "ITALIAN", "x": 880, "y": -800, "px": 120, "col": "good", "pop": 1, "at": "italian"}],
+     ["text", {"s": "GERMAN", "x": 880, "y": -550, "px": 120, "col": "cream", "pop": 1, "at": "german"}],
+     ["text", {"s": "SANSKRIT?!", "x": 0, "y": -1100, "px": 120, "col": "bad", "pop": 1, "at": "sanskrit?!"}]]},
+    {"at": "with", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "items": [
+     ["moey", {"x": 0, "s": 1.02, "pose": [[0, "hips"], ["wants", "shrug"]], "face": "smug"}],
+     ["ban", {"x": -760, "s": 0.95, "pose": "wave", "face": "happy"}],
+     ["jud", {"x": 760, "s": 0.95, "pose": "wave", "face": "happy", "flip": 1}],
+     ["text", {"s": "BANK?", "x": -760, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "anything"}],
+     ["text", {"s": "COURT?", "x": 760, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "anything+.4"}]]},
+    {"at": "and#2", "bg": {"place": "diamond"}, "cam": [0, -620, 0.96], "snd": [["crowd", "ballplayer", 0.4]], "items": [
+     ["moey", {"x": 0, "s": 1.05, "pose": [[0, "hips"], ["ballplayer", "cheer"]], "face": [[0, "smug"], ["ballplayer", "yell"]]}],
+     ["text", {"s": "BALLPLAYER!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "ballplayer"}]]}]},
+  {"type": "toon", "narration": "There is one little problem. He can't really hit. He plays {15|fifteen} seasons in the major leagues. And he hits {6|six} home runs. Not six per year. Six.", "shots": [
+    {"bg": {"place": "diamond"}, "cam": [0, -620, 0.95], "snd": [["cc0:whoosh-short", "hit", 0.6]], "items": [
+     ["moeb", {"x": -200, "s": 1.02, "pose": [[0, "bat"], ["hit", "swing"]], "face": [[0, "focus"], ["hit", "shock"]]}],
+     ["ball", {"kind": "baseball", "size": 40, "at": 0.3, "fly": ["problem", "hit+.6", [1300, -560], [-1200, -520], 60]}],
+     ["text", {"s": "WHOOSH", "x": 460, "y": -1060, "px": 190, "col": "cap", "pop": 1, "at": "hit"}]]},
+    {"at": "he#2", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "15", 0.4], ["cc0:error-buzz-soft", "6", 0.35]], "items": [
+     ["board", {"x": -560, "y": -760, "w": 800, "h": 560, "label": "SEASONS", "v": [[0, 1], ["15", 15]], "col": "led"}],
+     ["board", {"x": 560, "y": -760, "w": 800, "h": 560, "label": "HOME RUNS", "v": [[0, 0], ["6", 6]], "col": "bad", "at": "home"}],
+     ["moeb", {"x": 0, "s": 0.8, "pose": [[0, "stand"], ["six", "shrug"]], "face": [[0, "flat"], ["six", "shy"]]}]]}]},
+  {"type": "toon", "narration": "One day, a teammate hears that Moe speaks seven languages. And he says: yeah, I know. And he can't hit in any of them.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4630", "floor": "#33261A", "lockers": "#7A5A3A"}, "cam": [0, -620, 0.96], "items": [
+     ["tm", {"x": -420, "s": 1, "pose": [[0, "cross"], ["languages", "think"]], "face": [[0, "flat"], ["languages", "smug"]]}],
+     ["tm2", {"x": 320, "s": 0.98, "pose": "point", "face": "shock", "flip": 1}],
+     ["bubble", {"s": "SEVEN LANGUAGES!", "x": 240, "y": -1080, "px": 130, "pop": 1, "at": "seven"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#5A4630", "floor": "#33261A", "lockers": "#7A5A3A"}, "cam": [[0, [0, -640, 1]], ["end", [0, -680, 1.15], "lin"]], "snd": [["cc0:stinger-sax-short", "them", 0.4]], "items": [
+     ["tm", {"x": 0, "s": 1.08, "pose": [[0, "cross"], ["can't", "shrug"]], "face": [[0, "flat"], ["can't", "smug"]]}],
+     ["text", {"s": "CAN'T HIT IN|ANY OF THEM", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "can't"}]]}]},
+  {"type": "toon", "narration": "But behind the plate, he is good. {117|A hundred and seventeen} games in a row, without a single error. And in the off season, he becomes a real lawyer. And then he goes back, to sit on the bench.", "shots": [
+    {"bg": {"place": "diamond"}, "cam": [60, -600, 0.95], "snd": [["cc0:dry-thud", "good", 0.6]], "items": [
+     ["moeb", {"x": -100, "s": 1.05, "pose": "crouch", "face": "focus"}],
+     ["mitt", {"x": 150, "y": -420, "s": 1}],
+     ["ball", {"kind": "baseball", "size": 40, "at": 0.3, "to": "good+.2", "fly": [0.3, "good", [1300, -700], [170, -440], 90]}],
+     ["board", {"x": 640, "y": -880, "w": 900, "h": 460, "label": "NO ERRORS", "v": [[0, 1], ["117", 117]], "at": "117", "col": "good"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "items": [
+     ["law", {"x": -260, "s": 1.02, "pose": [[0, "read"], ["lawyer+.4", "arms"]], "face": [[0, "focus"], ["lawyer+.4", "smug"]]}],
+     ["book", {"x": 430, "y": -430, "s": 0.62, "rows": 5}],
+     ["text", {"s": "LAWYER!", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "lawyer"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#5A4630", "floor": "#33261A", "lockers": "#7A5A3A"}, "cam": [0, -600, 0.98], "items": [
+     ["stage", {"x": 0, "y": -20, "w": 1500, "h": 210, "col": "#8A5A34"}],
+     ["moeb", {"x": 0, "s": 1, "pose": "sit", "face": "happy", "y": -10}],
+     ["tm", {"x": -460, "s": 0.98, "pose": "sit", "face": "tired", "y": -10}],
+     ["tm2", {"x": 460, "s": 0.98, "pose": "sit", "face": "sleep", "y": -10, "flip": 1}],
+     ["text", {"s": "BENCH.", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "bench"}]]}]},
+  {"type": "toon", "narration": "And then there are the newspapers. He buys a big pile, every day. And nobody can touch them, before he has read them. If you do, he goes out and buys new ones. Even in a snowstorm.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4630", "floor": "#33261A", "lockers": "#7A5A3A"}, "cam": [0, -600, 0.97], "snd": [["cc0:paper-handle-1", "pile", 0.4], ["cc0:error-1", "touch", 0.4]], "items": [
+     ["moe", {"x": -240, "s": 1, "pose": [[0, "hold"], ["touch", "yell"]], "face": [[0, "happy"], ["touch", "angry"]]}],
+     ["group", {"x": 120, "y": 0, "s": 1.1, "items": [["stage", {"x": 8, "y": 0, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -46, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -92, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -138, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -184, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -230, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -276, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -322, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -368, "w": 330, "h": 42, "col": "#D6CFBC"}]]}],
+     ["tm", {"x": [[0, 900], ["touch", 430]], "s": 0.98, "pose": [[0, "walk"], ["touch", "omg"]], "face": [[0, "happy"], ["touch", "scream"]], "flip": 1}],
+     ["text", {"s": "DON'T TOUCH!", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "touch"}]]},
+    {"at": "if", "bg": {"place": "street", "time": "night"}, "cam": [0, -580, 0.95], "items": [
+     ["snow", {}],
+     ["moe", {"x": [[0, -1000], ["end", 200]], "s": 1, "pose": "walk", "face": "focus"}],
+     ["house", {"x": 700, "s": 1.7, "lit": 1}],
+     ["sign", {"x": 620, "y": -20, "s": "NEWS", "px": 130, "post": 220}],
+     ["text", {"s": "BRB.", "x": -300, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "snowstorm"}]]}]},
+  {"type": "toon", "narration": "If you want more stories like this one, subscribe. It's free. And I promise I will never touch your newspaper.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1010, "px": 190, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["group", {"x": 520, "y": -60, "s": 1.2, "items": [["stage", {"x": 8, "y": 0, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -46, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -92, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -138, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -184, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -230, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -276, "w": 330, "h": 42, "col": "#D6CFBC"}]]}],
+     ["moe", {"x": 980, "s": 0.85, "pose": "cross", "face": "angry", "at": "touch", "slide": "r", "flip": 1}]]}]},
+  {"type": "toon", "narration": "Now we go back to {1934|nineteen thirty-four}. A team of American stars sails to Japan. Babe Ruth. Lou Gehrig. Half a million people come out on the streets of Tokyo, just to see them. And between those giants, stands Moe. A backup catcher.", "chapter": "The man in the black kimono", "shots": [
+    {"bg": {"place": "sea"}, "cam": [0, -560, 0.92], "snd": [["cc0:sweep-long", 0.2, 0.3]], "items": [
+     ["stage", {"x": [[0, -500], ["end", 300]], "y": -60, "w": 1300, "h": 210, "col": "#26232F"}],
+     ["stage", {"x": [[0, -480], ["end", 320]], "y": -270, "w": 900, "h": 150, "col": "#F4F6FB"}],
+     ["stage", {"x": [[0, -640], ["end", 160]], "y": -420, "w": 130, "h": 230, "col": "#C2322B"}],
+     ["stage", {"x": [[0, -380], ["end", 420]], "y": -420, "w": 130, "h": 230, "col": "#C2322B"}],
+     ["text", {"s": "TO JAPAN!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "japan"}]]},
+    {"at": "babe", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.93], "snd": [["crowd", "half", 0.5]], "items": [
+     ["ruth", {"x": -300, "s": 1.08, "pose": "wave", "face": "happy"}],
+     ["lou", {"x": 300, "s": 1.04, "pose": "wave", "face": "happy", "flip": 1}],
+     ["jf", {"x": -1000, "s": 0.72, "pose": "cheer", "face": "yell", "at": "half", "pop": 1}],
+     ["jm", {"x": -700, "s": 0.72, "pose": "cheer", "face": "yell", "at": "half", "pop": 1}],
+     ["jm2", {"x": 720, "s": 0.72, "pose": "cheer", "face": "yell", "at": "half", "pop": 1}],
+     ["jf", {"x": 1010, "s": 0.72, "pose": "cheer", "face": "yell", "at": "half", "pop": 1}],
+     ["confetti", {}],
+     ["text", {"s": "500,000 FANS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "half"}]]},
+    {"at": "and", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.98], "items": [
+     ["ruth", {"x": -420, "s": 1.12, "pose": "arms", "face": "smug"}],
+     ["lou", {"x": 420, "s": 1.1, "pose": "arms", "face": "smug", "flip": 1}],
+     ["moeb", {"x": 0, "s": 0.82, "pose": [[0, "stand"], ["backup", "wave"]], "face": [[0, "flat"], ["backup", "shy"]]}],
+     ["text", {"s": "AND... MOE", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "moe"}]]}]},
+  {"type": "toon", "narration": "On November {29|twenty-ninth}, the team plays in another city. But Moe says he feels sick. He stays in Tokyo. And when everybody is gone, he puts on a black kimono. And he buys flowers.", "shots": [
+    {"bg": {"place": "room", "wall": "#3E5A7A", "floor": "#24364A", "window": 1}, "cam": [80, -560, 0.98], "items": [
+     ["bed", {"x": -300, "y": 0, "s": 1.15}],
+     ["moeb", {"x": -90, "s": 0.95, "pose": "lie", "face": "hurt", "y": -215}],
+     ["ruth", {"x": 720, "s": 1.05, "pose": "think", "face": "worry", "flip": 1}],
+     ["bubble", {"s": "COUGH. COUGH.", "x": -200, "y": -930, "px": 130, "pop": 1, "at": "sick"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#24364A", "window": 1}, "cam": [[0, [0, -620, 0.98]], ["end", [0, -640, 1.1], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "kimono", 0.45]], "items": [
+     ["moek", {"x": 0, "s": 1.05, "pose": [[0, "shrug"], ["kimono", "hips"], ["flowers", "hold"]], "face": "smug"}],
+     ["group", {"x": 150, "y": -420, "s": 1.2, "at": "flowers", "pop": 1, "items": [["group", {"x": -50, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}], ["group", {"x": 50, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 10, "s": 0.95, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}]]}],
+     ["text", {"s": "ALL BETTER!", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "gone"}]]}]},
+  {"type": "toon", "narration": "He walks into a big hospital, to visit the daughter of the American ambassador. She just had a baby. How sweet! He takes the elevator. And he goes right past her floor.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -560, 0.93], "items": [
+     ["group", {"x": 420, "y": 0, "s": 1.05, "items": [["stage", {"x": 0, "y": 0, "w": 520, "h": 940, "col": "#E6E1D2"}], ["stage", {"x": 0, "y": -940, "w": 240, "h": 150, "col": "#D2CBB8"}], ["stage", {"x": -150, "y": -130, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -50, "y": -130, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -130, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -130, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -150, "y": -260, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -260, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -260, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 150, "y": -260, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -150, "y": -390, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -390, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 50, "y": -390, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -390, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -150, "y": -520, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -50, "y": -520, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -520, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -520, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -150, "y": -650, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -650, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -650, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 150, "y": -650, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -150, "y": -780, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -780, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 50, "y": -780, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -780, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 0, "y": 0, "w": 130, "h": 110, "col": "#5E4A36"}]]}],
+     ["moek", {"x": [[0, -1100], ["end", -120]], "s": 0.72, "pose": "walk", "face": "smug"}],
+     ["text", {"s": "HOSPITAL", "x": -500, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "hospital"}]]},
+    {"at": "to", "bg": {"place": "room", "wall": "#A8C4CC", "floor": "#6B8790"}, "cam": [0, -620, 0.96], "items": [
+     ["nur", {"x": 420, "s": 0.98, "pose": [[0, "hips"], ["sweet", "cheer"]], "face": [[0, "flat"], ["sweet", "happy"]], "flip": 1}],
+     ["moek", {"x": -300, "s": 1, "pose": "hold", "face": "happy"}],
+     ["group", {"x": -150, "y": -400, "s": 1.1, "items": [["group", {"x": -50, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}], ["group", {"x": 50, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 10, "s": 0.95, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}]]}],
+     ["bubble", {"s": "I BRING FLOWERS!", "x": -260, "y": -1080, "px": 125, "pop": 1, "at": "daughter", "to": "sweet"}],
+     ["text", {"s": "AWW.", "x": 560, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "sweet"}]]},
+    {"at": "he#2", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [60, -600, 0.95], "snd": [["cc0:bell-ding", "elevator", 0.4], ["cc0:bell-ding", "floor", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 620, "h": 1050, "col": "#7C8296"}],
+     ["stage", {"x": 0, "y": 0, "w": 520, "h": 940, "col": "#C9D3E2"}],
+     ["moek", {"x": 0, "s": 0.92, "pose": "hold", "face": [[0, "happy"], ["past", "smug"]]}],
+     ["group", {"x": 130, "y": -370, "s": 1, "items": [["group", {"x": -50, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}], ["group", {"x": 50, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F0608A"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 10, "s": 0.95, "items": [["stage", {"x": 0, "y": 0, "w": 12, "h": 120, "col": "#2F8A4A"}], ["patch", {"x": -34, "y": -130, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 34, "y": -130, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -168, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -98, "w": 54, "h": 54, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -132, "w": 40, "h": 40, "col": "#FFD23A"}]]}]]}],
+     ["board", {"x": 780, "y": -760, "w": 620, "h": 460, "label": "FLOOR", "v": [[0, 1], ["elevator", 2], ["past", 5], ["floor", 8]]}]]}]},
+  {"type": "toon", "narration": "He never even meets her. He goes up, all the way to the roof. And from under his clothes, he pulls out a movie camera.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7FC4EE", "#2F6FA8"]}, "cam": [0, -760, 0.95], "items": [
+     ["group", {"x": 0, "y": 60, "items": [["stage", {"x": -1250, "y": 0, "w": 180, "h": 300, "col": "#4E5B78"}], ["stage", {"x": -1060, "y": 0, "w": 180, "h": 430, "col": "#5E6B8A"}], ["stage", {"x": -870, "y": 0, "w": 180, "h": 260, "col": "#46536E"}], ["stage", {"x": -680, "y": 0, "w": 180, "h": 520, "col": "#54617E"}], ["stage", {"x": -490, "y": 0, "w": 180, "h": 350, "col": "#4A5774"}], ["stage", {"x": -300, "y": 0, "w": 180, "h": 240, "col": "#5E6B8A"}], ["stage", {"x": -110, "y": 0, "w": 180, "h": 460, "col": "#46536E"}], ["stage", {"x": 80, "y": 0, "w": 180, "h": 320, "col": "#54617E"}], ["stage", {"x": 270, "y": 0, "w": 180, "h": 560, "col": "#4E5B78"}], ["stage", {"x": 460, "y": 0, "w": 180, "h": 280, "col": "#5E6B8A"}], ["stage", {"x": 650, "y": 0, "w": 180, "h": 410, "col": "#46536E"}], ["stage", {"x": 840, "y": 0, "w": 180, "h": 330, "col": "#54617E"}], ["stage", {"x": 1030, "y": 0, "w": 180, "h": 480, "col": "#4A5774"}], ["stage", {"x": 1220, "y": 0, "w": 180, "h": 260, "col": "#5E6B8A"}]]}],
+     ["stage", {"x": 0, "y": 80, "w": 1500, "h": 420, "col": "#D2CBB8"}],
+     ["moek", {"x": [[0, -600], ["roof", 0]], "s": 1, "pose": [[0, "walk"], ["roof", "eyes"], ["camera", "hold"]], "face": [[0, "focus"], ["roof", "smug"]], "y": -330}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#7FC4EE", "#2F6FA8"]}, "cam": [40, -760, 1.05], "snd": [["cc0:stinger-pizzicato-short", "pulls", 0.45]], "items": [
+     ["group", {"x": 0, "y": 60, "items": [["stage", {"x": -1250, "y": 0, "w": 180, "h": 300, "col": "#4E5B78"}], ["stage", {"x": -1060, "y": 0, "w": 180, "h": 430, "col": "#5E6B8A"}], ["stage", {"x": -870, "y": 0, "w": 180, "h": 260, "col": "#46536E"}], ["stage", {"x": -680, "y": 0, "w": 180, "h": 520, "col": "#54617E"}], ["stage", {"x": -490, "y": 0, "w": 180, "h": 350, "col": "#4A5774"}], ["stage", {"x": -300, "y": 0, "w": 180, "h": 240, "col": "#5E6B8A"}], ["stage", {"x": -110, "y": 0, "w": 180, "h": 460, "col": "#46536E"}], ["stage", {"x": 80, "y": 0, "w": 180, "h": 320, "col": "#54617E"}], ["stage", {"x": 270, "y": 0, "w": 180, "h": 560, "col": "#4E5B78"}], ["stage", {"x": 460, "y": 0, "w": 180, "h": 280, "col": "#5E6B8A"}], ["stage", {"x": 650, "y": 0, "w": 180, "h": 410, "col": "#46536E"}], ["stage", {"x": 840, "y": 0, "w": 180, "h": 330, "col": "#54617E"}], ["stage", {"x": 1030, "y": 0, "w": 180, "h": 480, "col": "#4A5774"}], ["stage", {"x": 1220, "y": 0, "w": 180, "h": 260, "col": "#5E6B8A"}]]}],
+     ["stage", {"x": 0, "y": 80, "w": 1500, "h": 420, "col": "#D2CBB8"}],
+     ["moek", {"x": -120, "s": 1.05, "pose": [[0, "eyes"], ["camera", "hold"]], "face": [[0, "worry"], ["camera", "smug"]], "y": -330}],
+     ["group", {"x": 170, "y": -740, "s": 1, "at": "camera", "pop": 1, "items": [["patch", {"x": -60, "y": -130, "w": 120, "h": 120, "col": "#2B2838"}], ["patch", {"x": -60, "y": -130, "w": 46, "h": 46, "col": "#C9D3E2"}], ["patch", {"x": 60, "y": -120, "w": 100, "h": 100, "col": "#2B2838"}], ["patch", {"x": 60, "y": -120, "w": 38, "h": 38, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": 60, "w": 230, "h": 140, "col": "#4A4658"}], ["stage", {"x": 150, "y": 26, "w": 80, "h": 76, "col": "#2B2838"}]]}],
+     ["text", {"s": "SNEAKY.", "x": 720, "y": -1130, "px": 170, "col": "cap", "pop": 1, "at": "pulls"}]]}]},
+  {"type": "toon", "narration": "He films the harbor. The factories. The whole city. For {23|twenty-three} seconds. Then he hides the camera, and walks out. As if nothing happened.", "shots": [
+    {"bg": {"place": "dark", "col": "#26232F"}, "cam": [[0, [-160, -640, 1.02]], ["end", [120, -640, 1.02], "lin"]], "snd": [["cc0:typing-clicks-3s", 0.3, 0.3]], "items": [
+     ["stage", {"x": 0, "y": -160, "w": 2100, "h": 960, "col": "#8FB4C8"}],
+     ["group", {"x": 30, "y": -160, "s": 0.72, "items": [["group", {"x": 0, "y": 0, "items": [["stage", {"x": -1250, "y": 0, "w": 180, "h": 300, "col": "#4E5B78"}], ["stage", {"x": -1060, "y": 0, "w": 180, "h": 430, "col": "#5E6B8A"}], ["stage", {"x": -870, "y": 0, "w": 180, "h": 260, "col": "#46536E"}], ["stage", {"x": -680, "y": 0, "w": 180, "h": 520, "col": "#54617E"}], ["stage", {"x": -490, "y": 0, "w": 180, "h": 350, "col": "#4A5774"}], ["stage", {"x": -300, "y": 0, "w": 180, "h": 240, "col": "#5E6B8A"}], ["stage", {"x": -110, "y": 0, "w": 180, "h": 460, "col": "#46536E"}], ["stage", {"x": 80, "y": 0, "w": 180, "h": 320, "col": "#54617E"}], ["stage", {"x": 270, "y": 0, "w": 180, "h": 560, "col": "#4E5B78"}], ["stage", {"x": 460, "y": 0, "w": 180, "h": 280, "col": "#5E6B8A"}], ["stage", {"x": 650, "y": 0, "w": 180, "h": 410, "col": "#46536E"}], ["stage", {"x": 840, "y": 0, "w": 180, "h": 330, "col": "#54617E"}], ["stage", {"x": 1030, "y": 0, "w": 180, "h": 480, "col": "#4A5774"}], ["stage", {"x": 1220, "y": 0, "w": 180, "h": 260, "col": "#5E6B8A"}]]}]]}],
+     ["stage", {"x": 0, "y": -160, "w": 2100, "h": 26, "col": "#26232F"}],
+     ["text", {"s": "REC", "x": -800, "y": -980, "px": 110, "col": "bad", "pop": 0}],
+     ["board", {"x": 700, "y": -960, "w": 560, "h": 300, "label": "SECONDS", "v": [[0, 1], ["23", 1], ["end", 23]], "at": "23", "col": "led"}]]},
+    {"at": "then", "bg": {"place": "street", "time": "day"}, "cam": [0, -580, 0.95], "items": [
+     ["group", {"x": -620, "y": 0, "s": 1.05, "items": [["stage", {"x": 0, "y": 0, "w": 520, "h": 940, "col": "#E6E1D2"}], ["stage", {"x": 0, "y": -940, "w": 240, "h": 150, "col": "#D2CBB8"}], ["stage", {"x": -150, "y": -130, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -50, "y": -130, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -130, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -130, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -150, "y": -260, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -260, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -260, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 150, "y": -260, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -150, "y": -390, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -390, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 50, "y": -390, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -390, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -150, "y": -520, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -50, "y": -520, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -520, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -520, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": -150, "y": -650, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -650, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 50, "y": -650, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 150, "y": -650, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -150, "y": -780, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": -50, "y": -780, "w": 54, "h": 74, "col": "#7FA0B4"}], ["stage", {"x": 50, "y": -780, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 150, "y": -780, "w": 54, "h": 74, "col": "#FFE08A"}], ["stage", {"x": 0, "y": 0, "w": 130, "h": 110, "col": "#5E4A36"}]]}],
+     ["moek", {"x": [[0, -500], ["end", 700]], "s": 0.98, "pose": "walk", "face": [[0, "flat"], ["nothing", "smug"]]}],
+     ["text", {"s": "LA LA LA...", "x": 300, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "Who ordered that? Here is the weird part. As far as anybody can prove, nobody did. It was his own idea.", "shots": [
+    {"bg": {"place": "dark", "col": "#8E6BFF"}, "cam": [0, -620, 0.95], "snd": [["cc0:question", "who", 0.4]], "items": [
+     ["agt", {"x": -560, "s": 1, "pose": [[0, "stand"], ["nobody", "shrug"]], "face": "flat"}],
+     ["gen", {"x": 560, "s": 1, "pose": [[0, "stand"], ["nobody", "shrug"]], "face": "flat", "flip": 1}],
+     ["text", {"s": "WHO?", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "who", "to": "nobody"}],
+     ["text", {"s": "NOT US.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "nobody"}]]},
+    {"at": "it", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -640, 1], "items": [
+     ["moek", {"x": 0, "s": 1.05, "pose": [[0, "hold"], ["own", "shrug"]], "face": "smug"}],
+     ["group", {"x": 200, "y": -430, "s": 1, "items": [["patch", {"x": -60, "y": -130, "w": 120, "h": 120, "col": "#2B2838"}], ["patch", {"x": -60, "y": -130, "w": 46, "h": 46, "col": "#C9D3E2"}], ["patch", {"x": 60, "y": -120, "w": 100, "h": 100, "col": "#2B2838"}], ["patch", {"x": 60, "y": -120, "w": 38, "h": 38, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": 60, "w": 230, "h": 140, "col": "#4A4658"}], ["stage", {"x": 150, "y": 26, "w": 80, "h": 76, "col": "#2B2838"}]]}],
+     ["text", {"s": "MY IDEA!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "own"}]]}]},
+  {"type": "toon", "narration": "Seven years later, America is at war with Japan. And Moe still has a film of Tokyo.", "chapter": "The famous part that isn't true", "shots": [
+    {"bg": {"place": "plain", "cols": ["#E0483A", "#3E0A10"]}, "cam": [0, -620, 0.95], "snd": [["cc0:stinger-serious-low", "war", 0.45]], "items": [
+     ["paper", {"x": -420, "y": -590, "w": 860, "h": 960, "top": "EXTRA!", "head": "WAR", "px": 330, "rows": 3}],
+     ["man1", {"x": 620, "s": 1, "pose": [[0, "read"], ["war", "omg"]], "face": [[0, "worry"], ["war", "shock"]], "flip": 1}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#24364A", "window": 1}, "cam": [0, -620, 0.96], "items": [
+     ["moe", {"x": -260, "s": 1.02, "pose": [[0, "think"], ["film", "hold"]], "face": [[0, "worry"], ["film", "focus"]]}],
+     ["group", {"x": 360, "y": -430, "s": 1.5, "at": "film", "pop": 1, "items": [["patch", {"x": 0, "y": 0, "w": 260, "h": 260, "col": "#4A4658"}], ["patch", {"x": 0, "y": 0, "w": 200, "h": 200, "col": "#6B6880"}], ["patch", {"x": 0, "y": -66, "w": 40, "h": 40, "col": "#26232F"}], ["patch", {"x": 63, "y": -20, "w": 40, "h": 40, "col": "#26232F"}], ["patch", {"x": 39, "y": 56, "w": 40, "h": 40, "col": "#26232F"}], ["patch", {"x": -39, "y": 56, "w": 40, "h": 40, "col": "#26232F"}], ["patch", {"x": -63, "y": -20, "w": 40, "h": 40, "col": "#26232F"}], ["patch", {"x": 0, "y": 0, "w": 30, "h": 30, "col": "#26232F"}]]}],
+     ["text", {"s": "TOKYO, 1934", "x": 360, "y": -880, "px": 140, "col": "cap", "pop": 1, "at": "film"}]]}]},
+  {"type": "toon", "narration": "Now comes the legend. You will find it everywhere. In April {1942|nineteen forty-two}, American bombers attack Tokyo. The Doolittle raid. And people say: the pilots used Moe's secret film, to find their targets. Wow!", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "items": [
+     ["host", {"x": -440, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["text", {"s": "THE LEGEND", "x": 520, "y": -900, "px": 210, "col": "cap", "pop": 1, "at": "legend"}]]},
+    {"at": "in", "bg": {"place": "plain", "cols": ["#7FA0D8", "#24407A"]}, "cam": [0, -580, 0.92], "snd": [["cc0:sweep-long", "bombers", 0.35]], "items": [
+     ["group", {"x": 0, "y": 60, "items": [["stage", {"x": -1250, "y": 0, "w": 180, "h": 300, "col": "#4E5B78"}], ["stage", {"x": -1060, "y": 0, "w": 180, "h": 430, "col": "#5E6B8A"}], ["stage", {"x": -870, "y": 0, "w": 180, "h": 260, "col": "#46536E"}], ["stage", {"x": -680, "y": 0, "w": 180, "h": 520, "col": "#54617E"}], ["stage", {"x": -490, "y": 0, "w": 180, "h": 350, "col": "#4A5774"}], ["stage", {"x": -300, "y": 0, "w": 180, "h": 240, "col": "#5E6B8A"}], ["stage", {"x": -110, "y": 0, "w": 180, "h": 460, "col": "#46536E"}], ["stage", {"x": 80, "y": 0, "w": 180, "h": 320, "col": "#54617E"}], ["stage", {"x": 270, "y": 0, "w": 180, "h": 560, "col": "#4E5B78"}], ["stage", {"x": 460, "y": 0, "w": 180, "h": 280, "col": "#5E6B8A"}], ["stage", {"x": 650, "y": 0, "w": 180, "h": 410, "col": "#46536E"}], ["stage", {"x": 840, "y": 0, "w": 180, "h": 330, "col": "#54617E"}], ["stage", {"x": 1030, "y": 0, "w": 180, "h": 480, "col": "#4A5774"}], ["stage", {"x": 1220, "y": 0, "w": 180, "h": 260, "col": "#5E6B8A"}]]}],
+     ["plane", {"x": [[0, -1700], ["end", 900]], "y": -900, "s": 0.75}],
+     ["plane", {"x": [[0, -2120], ["end", 480]], "y": -790, "s": 0.75}],
+     ["plane", {"x": [[0, -2540], ["end", 60]], "y": -680, "s": 0.75}],
+     ["text", {"s": "APRIL 1942", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "april"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.96], "items": [
+     ["pil", {"x": -560, "s": 1, "pose": [[0, "point"], ["wow", "cheer"]], "face": [[0, "focus"], ["wow", "yell"]]}],
+     ["pil2", {"x": 620, "s": 0.98, "pose": [[0, "think"], ["wow", "cheer"]], "face": [[0, "focus"], ["wow", "yell"]], "flip": 1}],
+     ["stage", {"x": 0, "y": -330, "w": 720, "h": 480, "col": "#F4F6FB"}],
+     ["group", {"x": 20, "y": -330, "s": 0.26, "items": [["group", {"x": 0, "y": 0, "items": [["stage", {"x": -1250, "y": 0, "w": 180, "h": 300, "col": "#4E5B78"}], ["stage", {"x": -1060, "y": 0, "w": 180, "h": 430, "col": "#5E6B8A"}], ["stage", {"x": -870, "y": 0, "w": 180, "h": 260, "col": "#46536E"}], ["stage", {"x": -680, "y": 0, "w": 180, "h": 520, "col": "#54617E"}], ["stage", {"x": -490, "y": 0, "w": 180, "h": 350, "col": "#4A5774"}], ["stage", {"x": -300, "y": 0, "w": 180, "h": 240, "col": "#5E6B8A"}], ["stage", {"x": -110, "y": 0, "w": 180, "h": 460, "col": "#46536E"}], ["stage", {"x": 80, "y": 0, "w": 180, "h": 320, "col": "#54617E"}], ["stage", {"x": 270, "y": 0, "w": 180, "h": 560, "col": "#4E5B78"}], ["stage", {"x": 460, "y": 0, "w": 180, "h": 280, "col": "#5E6B8A"}], ["stage", {"x": 650, "y": 0, "w": 180, "h": 410, "col": "#46536E"}], ["stage", {"x": 840, "y": 0, "w": 180, "h": 330, "col": "#54617E"}], ["stage", {"x": 1030, "y": 0, "w": 180, "h": 480, "col": "#4A5774"}], ["stage", {"x": 1220, "y": 0, "w": 180, "h": 260, "col": "#5E6B8A"}]]}]]}],
+     ["text", {"s": "MOE'S FILM", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "moe's"}]]}]},
+  {"type": "toon", "narration": "But look at the dates. The raid was in April. Moe showed his film to the army, in the summer. So the most famous thing he ever did, never happened.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E8AA0", "#3E3A50"]}, "cam": [0, -620, 0.95], "snd": [["cc0:page-turn", "april", 0.5], ["cc0:page-turn", "moe", 0.5]], "items": [
+     ["calendar", {"x": -480, "y": -480, "s": 1.65, "top": "APRIL", "big": "18"}],
+     ["calendar", {"x": 480, "y": -480, "s": 1.65, "top": "LATER", "big": "'42", "at": "moe", "pop": 1}],
+     ["text", {"s": "RAID", "x": -480, "y": -1050, "px": 170, "col": "bad", "pop": 1, "at": "raid"}],
+     ["text", {"s": "FILM", "x": 480, "y": -1050, "px": 170, "col": "cap", "pop": 1, "at": "film"}]]},
+    {"at": "so", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -640, 1]], ["end", [0, -680, 1.12], "lin"]], "snd": [["cc0:stamp-thud", "never", 0.7]], "items": [
+     ["moe", {"x": 0, "s": 1.04, "pose": [[0, "stand"], ["never", "shrug"]], "face": [[0, "flat"], ["never", "shy"]]}],
+     ["text", {"s": "FALSE!", "x": 0, "y": -1090, "px": 280, "col": "bad", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "But don't leave. The true part is much crazier. Moe quits baseball, to help his country. And in {1943|nineteen forty-three}, he joins a brand new secret service. The father of the CIA.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "items": [
+     ["host", {"x": -440, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["text", {"s": "WAIT!", "x": 480, "y": -900, "px": 300, "col": "cap", "pop": 1, "at": "don't"}]]},
+    {"at": "moe", "bg": {"place": "diamond"}, "cam": [0, -620, 0.96], "items": [
+     ["moeb", {"x": -300, "s": 1, "pose": [[0, "hips"], ["quits", "wave"], ["country", "up"]], "face": [[0, "flat"], ["quits", "happy"], ["country", "focus"]]}],
+     ["mitt", {"x": 260, "y": -70, "s": 1.2}],
+     ["text", {"s": "BYE, BASEBALL", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "quits"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [0, -620, 0.96], "snd": [["cc0:stinger-hit-short", "secret", 0.4]], "items": [
+     ["agt", {"x": -460, "s": 1, "pose": [[0, "cross"], ["secret", "point"]], "face": "smug"}],
+     ["moe", {"x": 360, "s": 1.02, "pose": [[0, "stand"], ["father", "hips"]], "face": [[0, "worry"], ["father", "smug"]], "flip": 1}],
+     ["text", {"s": "SECRET SERVICE", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "secret"}]]}]},
+  {"type": "toon", "narration": "And as a spy, he's a bit of a mess. They give him a gun. He puts it in his jacket. And on the way across the ocean, it falls out. And again. And again.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.96], "items": [
+     ["agt", {"x": -460, "s": 1, "pose": [[0, "hold"], ["puts", "cross"]], "face": "flat"}],
+     ["moe", {"x": 360, "s": 1.02, "pose": [[0, "stand"], ["gun", "hold"], ["jacket", "hips"]], "face": [[0, "happy"], ["gun", "shock"], ["jacket", "smug"]], "flip": 1}],
+     ["group", {"x": [[0, -250], ["gun+.6", 200]], "y": -480, "s": 0.8, "at": "gun", "to": "jacket", "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}],
+     ["text", {"s": "FOR YOU.", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "gun", "to": "jacket"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#8E95A8", "floor": "#4A4E5E", "window": 1}, "cam": [60, -600, 0.98], "snd": [["cc0:dry-thud", "falls+.35", 0.7], ["cc0:dry-thud", "again+.35", 0.7], ["cc0:dry-thud", "again#2+.35", 0.7]], "items": [
+     ["moe", {"x": -160, "s": 1.02, "pose": [[0, "sit"], ["falls", "omg"], ["again", "grab"], ["again#2", "cover"]], "face": [[0, "smug"], ["falls", "shock"], ["again", "worry"], ["again#2", "hurt"]]}],
+     ["man1", {"x": 560, "s": 1, "pose": [[0, "sit"], ["falls", "omg"]], "face": [[0, "sleep"], ["falls", "scream"]], "flip": 1}],
+     ["group", {"x": 200, "y": [[0, -420], ["falls", -420], ["falls+.35", -60], ["again", -420], ["again+.35", -60], ["again#2", -420], ["again#2+.35", -60]], "s": 0.8, "r": [[0, 0], ["falls", 0], ["falls+.35", 60], ["again", 0], ["again+.35", 60], ["again#2", 0], ["again#2+.35", 60]], "at": "falls", "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}],
+     ["text", {"s": "CLONK.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "falls"}]]}]},
+  {"type": "toon", "narration": "But right now, America is afraid of one thing. The atomic bomb. American scientists are building it, in secret. And they think: what if Germany is faster?", "chapter": "The man who could build the bomb", "shots": [
+    {"bg": {"place": "factory"}, "cam": [0, -600, 0.94], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 420, "h": 260, "col": "#6B7080"}],
+     ["group", {"x": 0, "y": -360, "s": 1.3, "items": [["stage", {"x": 205, "y": 50, "w": 150, "h": 100, "col": "#3A3E4E"}], ["stage", {"x": 285, "y": 125, "w": 60, "h": 250, "col": "#C2322B"}], ["patch", {"x": 0, "y": 0, "w": 250, "h": 140, "col": "#5A5F72"}], ["patch", {"x": -90, "y": -40, "w": 70, "h": 26, "col": "#A8AFC2"}]]}],
+     ["sci", {"x": -620, "s": 1, "pose": [[0, "point"], ["secret", "eyes"]], "face": [[0, "focus"], ["secret", "worry"]]}],
+     ["sci2", {"x": 620, "s": 0.98, "pose": [[0, "point"], ["secret", "eyes"]], "face": "worry", "flip": 1}],
+     ["text", {"s": "TOP SECRET", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "secret"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#E0483A", "#6A1010"]}, "cam": [0, -600, 0.93], "snd": [["cc0:clock-tick", "germany", 0.5], ["cc0:clock-tick", "germany+.4", 0.5]], "items": [
+     ["text", {"s": "WHO IS FIRST?", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "and"}],
+     ["sci", {"x": [[0, -1000], ["end", -300]], "s": 0.95, "pose": "run", "face": "worry"}],
+     ["hei", {"x": [[0, -300], ["end", 620]], "s": 0.98, "pose": "run", "face": "smug"}]]}]},
+  {"type": "toon", "narration": "Because Germany has Werner Heisenberg. He has a Nobel Prize. If one man on Earth can build this bomb for Hitler, it's him.", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [0, -620, 0.95], "snd": [["cc0:success-bell", "nobel", 0.4]], "items": [
+     ["group", {"x": 620, "y": -560, "items": [["stage", {"x": 0, "y": 16, "w": 1040, "h": 516, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 480, "col": "#24513F"}], ["text", {"s": "S = 1 + iT", "x": 0, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S-MATRIX", "x": 0, "y": -140, "px": 110, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["hei", {"x": -420, "s": 1.04, "pose": [[0, "hips"], ["nobel", "hold"]], "face": "smug"}],
+     ["patch", {"x": -270, "y": -470, "w": 130, "h": 130, "col": "#FFC23A", "at": "nobel", "pop": 1}],
+     ["patch", {"x": -270, "y": -470, "w": 92, "h": 92, "col": "#F0A81E", "at": "nobel"}],
+     ["text", {"s": "NOBEL PRIZE", "x": -480, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "nobel"}]]},
+    {"at": "if", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -620, 0.95]], ["end", [0, -700, 1.2], "lin"]], "snd": [["cc0:stinger-serious-low", "him", 0.45]], "items": [
+     ["hei", {"x": 0, "s": 1.06, "pose": "cross", "face": "flat"}],
+     ["text", {"s": "HIM.", "x": 0, "y": -1090, "px": 280, "col": "bad", "pop": 1, "at": "him"}]]}]},
+  {"type": "toon", "narration": "So Moe goes to Italy, and he asks the scientists there. They tell him: Germany needs at least ten more years. But would you bet a whole war, on a guess?", "shots": [
+    {"bg": {"place": "street", "time": "dusk"}, "cam": [0, -620, 0.95], "items": [
+     ["moe", {"x": -320, "s": 1, "pose": [[0, "walk"], ["asks", "point"], ["ten", "think"]], "face": "focus"}],
+     ["ita", {"x": 360, "s": 0.98, "pose": [[0, "think"], ["ten", "shrug"]], "face": [[0, "worry"], ["ten", "happy"]], "flip": 1}],
+     ["bubble", {"s": "TEN YEARS!", "x": 420, "y": -1080, "px": 160, "pop": 1, "at": "ten"}]]},
+    {"at": "but", "bg": {"place": "plain", "cols": ["#8E8AA0", "#3E3A50"]}, "cam": [0, -640, 0.98], "snd": [["cc0:question", "guess", 0.4]], "items": [
+     ["gen", {"x": 0, "s": 1.05, "pose": [[0, "think"], ["guess", "shrug"]], "face": [[0, "worry"], ["guess", "angry"]]}],
+     ["text", {"s": "A GUESS?!", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "guess"}]]}]},
+  {"type": "toon", "narration": "Then comes the news. Heisenberg is leaving Germany, for a few days. He will give a talk in Zurich. In Switzerland. Where there is no war. And where a stranger can just walk in.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "snd": [["ring", 0.1, 0.3]], "items": [
+     ["agt", {"x": -380, "s": 1, "pose": [[0, "phone"], ["leaving", "omg"]], "face": [[0, "focus"], ["leaving", "yell"]]}],
+     ["paper", {"x": 480, "y": -600, "w": 700, "h": 820, "top": "LECTURE", "head": "ZURICH|DEC. 18", "px": 130, "rows": 2, "at": "talk", "pop": 1}],
+     ["text", {"s": "HE IS COMING OUT!", "x": 0, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "leaving", "to": "talk"}]]},
+    {"at": "in#2", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.95], "items": [
+     ["snow", {}],
+     ["swi", {"x": -420, "s": 0.95, "pose": "wave", "face": "happy"}],
+     ["door", {"x": 300, "y": 0, "s": 1.05, "col": "#7A4A2E"}],
+     ["moe", {"x": [[0, 1200], ["end", 620]], "s": 0.98, "pose": "walk", "face": "focus", "flip": 1}],
+     ["text", {"s": "NO WAR HERE", "x": 0, "y": -1090, "px": 190, "col": "good", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "In Paris, Moe gets his orders. And they sound very polite. If Heisenberg is close to the bomb, make him: hors de combat. French, for out of the fight. And everybody knows what that means.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "items": [
+     ["gou", {"x": -420, "s": 1, "pose": [[0, "hold"], ["polite", "shrug"], ["make", "point"]], "face": [[0, "worry"], ["make", "flat"]]}],
+     ["moe", {"x": 420, "s": 1.02, "pose": [[0, "stand"], ["make", "think"]], "face": [[0, "focus"], ["make", "worry"]], "flip": 1}],
+     ["text", {"s": "PARIS", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "paris", "to": "make"}],
+     ["bubble", {"s": "\"HORS DE COMBAT\"", "x": -300, "y": -1080, "px": 150, "pop": 1, "tail": -1, "at": "hors"}]]},
+    {"at": "french", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -620, 0.95]], ["end", [0, -640, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "out", 0.5]], "items": [
+     ["moe", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["fight", "think"]], "face": [[0, "worry"], ["everybody", "shock"]]}],
+     ["text", {"s": "OUT OF THE FIGHT", "x": 0, "y": -1090, "px": 170, "col": "bad", "pop": 1, "at": "out"}]]}]},
+  {"type": "toon", "narration": "December {18|eighteenth}. It's freezing in that room. There are only about twenty people. Professors. Students. And one catcher, who says that he is a student from Switzerland. He is {42|forty-two} years old.", "chapter": "Twenty people in a cold room", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [-100, -600, 0.95], "items": [
+     ["group", {"x": 620, "y": -560, "items": [["stage", {"x": 0, "y": 16, "w": 1040, "h": 516, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 480, "col": "#24513F"}], ["text", {"s": "S = 1 + iT", "x": 0, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S-MATRIX", "x": 0, "y": -140, "px": 110, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["prof", {"x": -1050, "s": 0.8, "pose": "sit", "face": "flat", "y": 20}],
+     ["prof2", {"x": -760, "s": 0.8, "pose": "sit", "face": "flat", "y": 20}],
+     ["stu", {"x": -180, "s": 0.8, "pose": "sit", "face": "flat", "y": 20}],
+     ["stu2", {"x": 120, "s": 0.8, "pose": "sit", "face": "flat", "y": 20}],
+     ["moe", {"x": -470, "s": 0.88, "pose": "sit", "face": [[0, "focus"], ["catcher", "shy"]], "y": 20}],
+     ["text", {"s": "20 PEOPLE", "x": -600, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "twenty"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -620, 0.95], "snd": [["cc0:stinger-sax-short", "42", 0.4]], "items": [
+     ["stu", {"x": -520, "s": 0.98, "pose": "hold", "face": "happy"}],
+     ["moe", {"x": 0, "s": 1.04, "pose": [[0, "hold"], ["42", "shrug"]], "face": [[0, "happy"], ["42", "shy"]]}],
+     ["stu2", {"x": 520, "s": 0.98, "pose": "think", "face": "worry", "flip": 1}],
+     ["text", {"s": "STUDENT, 42", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "42"}]]}]},
+  {"type": "toon", "narration": "Heisenberg starts to talk. And now Moe has a new problem. It's all math. His German is rusty. He has never studied physics. And he has to decide, if this man can live, from a talk that he does not understand.", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [0, -620, 0.93], "snd": [["cc0:pencil-write", 0.3, 0.4]], "items": [
+     ["group", {"x": 0, "y": -480, "at": 0, "items": [["stage", {"x": 0, "y": 16, "w": 2040, "h": 596, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 2000, "h": 560, "col": "#24513F"}], ["text", {"s": "SS* = 1", "x": -300, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S = 1 + iT", "x": 560, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "X = ???", "x": -300, "y": -130, "px": 130, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["hei", {"x": -820, "s": 0.95, "pose": "point", "face": "yell"}],
+     ["moe", {"x": 620, "s": 0.95, "pose": [[0, "sit"], ["math", "grab"]], "face": [[0, "focus"], ["math", "shock"]], "flip": 1}],
+     ["bubble", {"s": "UH...", "x": 960, "y": -1100, "px": 130, "pop": 1, "at": "math"}]]},
+    {"at": "he", "bg": {"place": "dark", "col": "#8E6BFF"}, "cam": [[0, [0, -640, 0.96]], ["end", [0, -700, 1.15], "lin"]], "items": [
+     ["moe", {"x": 0, "s": 1.08, "pose": [[0, "think"], ["decide", "grab"], ["understand", "cover"]], "face": [[0, "worry"], ["decide", "shock"], ["understand", "hurt"]]}],
+     ["text", {"s": "?", "x": -700, "y": -900, "px": 230, "col": "cap", "pop": 1, "at": 0.1}],
+     ["text", {"s": "?", "x": 720, "y": -980, "px": 230, "col": "cap", "pop": 1, "at": 0.4}],
+     ["text", {"s": "?", "x": -900, "y": -480, "px": 230, "col": "cap", "pop": 1, "at": 0.7}],
+     ["text", {"s": "?", "x": 900, "y": -520, "px": 230, "col": "cap", "pop": 1, "at": 1.0}]]}]},
+  {"type": "toon", "narration": "The man in front of him is shivering. And Moe is a polite spy. He offers him his coat. The man says no, very coldly. He's another top scientist from Germany. And in his notebook, Moe writes one word. Nazi.", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [0, -620, 0.96], "items": [
+     ["wei", {"x": 300, "s": 0.98, "pose": "shiver", "face": "hurt"}],
+     ["moe", {"x": -300, "s": 1, "pose": [[0, "sit"], ["offers", "hold"]], "face": [[0, "worry"], ["offers", "happy"]]}],
+     ["group", {"x": -110, "y": -330, "s": 1, "at": "offers", "pop": 1, "items": [["stage", {"x": -80, "y": -30, "w": 60, "h": 230, "col": "#8A6A4A", "r": -14}], ["stage", {"x": 80, "y": -30, "w": 60, "h": 230, "col": "#8A6A4A", "r": 14}], ["stage", {"x": 0, "y": 0, "w": 160, "h": 290, "col": "#9C7A56"}], ["stage", {"x": 0, "y": 0, "w": 8, "h": 280, "col": "#5E4630"}]]}],
+     ["text", {"s": "BRRR...", "x": 300, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "shivering"}]]},
+    {"at": "the#2", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -620, 0.97], "snd": [["cc0:error-buzz-soft", "no", 0.35]], "items": [
+     ["wei", {"x": 240, "s": 1.06, "pose": "cross", "face": "angry", "flip": 1}],
+     ["moe", {"x": -420, "s": 1, "pose": [[0, "hold"], ["no", "shrug"]], "face": [[0, "happy"], ["no", "shy"]]}],
+     ["text", {"s": "NEIN.", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "no"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -560, 0.98]], ["end", [0, -560, 1.12], "lin"]], "snd": [["cc0:pencil-write", "writes", 0.6]], "items": [
+     ["stage", {"x": 0, "y": -120, "w": 1150, "h": 880, "col": "#F7F1DF"}],
+     ["stage", {"x": -480, "y": -120, "w": 10, "h": 880, "col": "#E0A0A0"}],
+     ["stage", {"x": 0, "y": -250, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -380, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -510, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -640, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -770, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -900, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["text", {"s": "\"NAZI.\"", "x": 40, "y": -560, "px": 240, "col": "ink", "sw": 0, "at": "nazi", "pop": 1}]]}]},
+  {"type": "toon", "narration": "One hour goes by. Then two. Heisenberg is happy. Finally, somebody who really listens! And Moe writes: if they only knew, what I'm thinking.", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [0, -620, 0.95], "snd": [["cc0:clock-tick", "hour", 0.5], ["cc0:clock-tick", "two", 0.5]], "items": [
+     ["clock", {"x": 60, "y": -760, "size": 300, "min": [[0, 0], ["two+.5", 120]], "hour": 4}],
+     ["hei", {"x": -560, "s": 1, "pose": [[0, "point"], ["happy", "cheer"]], "face": [[0, "yell"], ["happy", "happy"]]}],
+     ["moe", {"x": 560, "s": 0.98, "pose": [[0, "sit"], ["listens", "wave"]], "face": [[0, "focus"], ["listens", "shy"]], "flip": 1}],
+     ["bubble", {"s": "MY BIGGEST FAN!", "x": -560, "y": -1110, "px": 115, "pop": 1, "at": "finally"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -560, 0.98]], ["end", [0, -560, 1.12], "lin"]], "snd": [["cc0:pencil-write", "writes", 0.6]], "items": [
+     ["stage", {"x": 0, "y": -120, "w": 1150, "h": 880, "col": "#F7F1DF"}],
+     ["stage", {"x": -480, "y": -120, "w": 10, "h": 880, "col": "#E0A0A0"}],
+     ["stage", {"x": 0, "y": -250, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -380, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -510, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -640, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -770, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": 0, "y": -900, "w": 1100, "h": 6, "col": "#C9D3E2"}],
+     ["text", {"s": "IF THEY KNEW|WHAT I'M THINKING", "x": 60, "y": -660, "px": 84, "col": "ink", "sw": 0, "at": "if", "pop": 1}]]}]},
+  {"type": "toon", "narration": "And then he writes maybe the best joke of the whole war. Heisenberg is famous for one big idea. The uncertainty principle. And Moe writes: as I listen, I am uncertain, what to do.", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [0, -620, 0.95], "items": [
+     ["group", {"x": 620, "y": -560, "items": [["stage", {"x": 0, "y": 16, "w": 1040, "h": 516, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 480, "col": "#24513F"}], ["text", {"s": "S = 1 + iT", "x": 0, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S-MATRIX", "x": 0, "y": -140, "px": 110, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["hei", {"x": -300, "s": 1.02, "pose": [[0, "hips"], ["uncertainty", "up"]], "face": "smug"}],
+     ["text", {"s": "UNCERTAINTY", "x": -440, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "uncertainty"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [0, -600, 0.98], "snd": [["cc0:pencil-write", "writes", 0.6], ["cc0:stinger-sax-short", "do", 0.4]], "items": [
+     ["moe", {"x": 700, "s": 1, "pose": [[0, "sit"], ["uncertain", "shrug"]], "face": [[0, "focus"], ["uncertain", "smug"]], "flip": 1}],
+     ["stage", {"x": -300, "y": -120, "w": 1250, "h": 880, "col": "#F7F1DF"}],
+     ["stage", {"x": -300, "y": -250, "w": 1200, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": -300, "y": -380, "w": 1200, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": -300, "y": -510, "w": 1200, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": -300, "y": -640, "w": 1200, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": -300, "y": -770, "w": 1200, "h": 6, "col": "#C9D3E2"}],
+     ["stage", {"x": -300, "y": -900, "w": 1200, "h": 6, "col": "#C9D3E2"}],
+     ["text", {"s": "I AM UNCERTAIN|WHAT TO DO", "x": -300, "y": -660, "px": 112, "col": "ink", "sw": 0, "at": "uncertain", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Two and a half hours. And not one word about a bomb. The gun stays in his pocket. And then everybody gets up. And Heisenberg is still alive.", "shots": [
+    {"bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -620, 0.95]], ["end", [40, -640, 1.02], "lin"]], "snd": [["cc0:clock-tick", 0.4, 0.5], ["cc0:clock-tick", 1.2, 0.5], ["cc0:clock-tick", 2.0, 0.5]], "items": [
+     ["moe", {"x": 0, "s": 1.08, "pose": [[0, "sit"], ["gun", "think"]], "face": "worry"}],
+     ["thought", {"x": 640, "y": -860, "w": 620, "h": 440, "at": "pocket", "pop": 1, "items": [["group", {"x": 0, "y": 0, "s": 0.85, "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}]]}],
+     ["text", {"s": "2.5 HOURS", "x": -420, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": 0.1}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [0, -620, 0.94], "items": [
+     ["group", {"x": 620, "y": -560, "items": [["stage", {"x": 0, "y": 16, "w": 1040, "h": 516, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 480, "col": "#24513F"}], ["text", {"s": "S = 1 + iT", "x": 0, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S-MATRIX", "x": 0, "y": -140, "px": 110, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["hei", {"x": 300, "s": 1.02, "pose": [[0, "hips"], ["alive", "wave"]], "face": "happy", "flip": 1}],
+     ["prof", {"x": -820, "s": 0.92, "pose": "cheer", "face": "happy"}],
+     ["stu", {"x": -480, "s": 0.92, "pose": "cheer", "face": "happy"}],
+     ["moe", {"x": -120, "s": 0.98, "pose": [[0, "cheer"], ["alive", "cover"]], "face": [[0, "shy"], ["alive", "tired"]]}],
+     ["text", {"s": "PHEW.", "x": -520, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "alive"}]]}]},
+  {"type": "toon", "narration": "But it's not over. A few days later, there is a dinner for Heisenberg. And guess who is invited. Somebody says: Germany has lost the war. And Heisenberg answers: but it would have been so good, if we had won.", "chapter": "One last chance", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "items": [
+     ["table", {"x": 0, "y": 30, "w": 1500, "h": 300, "col": "#8A5A34"}],
+     ["swi", {"x": -720, "s": 0.95, "pose": [[0, "hold"], ["guess", "point"]], "face": "happy"}],
+     ["hei", {"x": -240, "s": 0.98, "pose": "stand", "face": "happy"}],
+     ["moe", {"x": 420, "s": 1, "pose": [[0, "stand"], ["invited", "wave"]], "face": [[0, "focus"], ["invited", "smug"]], "flip": 1}],
+     ["mug", {"x": 0, "y": -300, "s": 0.8}],
+     ["text", {"s": "OH, HI!", "x": 420, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "invited"}]]},
+    {"at": "somebody", "bg": {"place": "dark", "col": "#8E6BFF"}, "cam": [60, -660, 0.92], "items": [
+     ["hei", {"x": -120, "s": 1.08, "pose": [[0, "hold"], ["good", "shrug"]], "face": [[0, "flat"], ["good", "sad"]]}],
+     ["moe", {"x": 640, "s": 0.98, "pose": [[0, "stand"], ["good", "think"]], "face": [[0, "focus"], ["good", "shock"]], "flip": 1}],
+     ["bubble", {"s": "...SO GOOD,|IF WE HAD WON.", "x": -420, "y": -1130, "px": 108, "pop": 1, "tail": 1, "at": "but#2"}]]}]},
+  {"type": "toon", "narration": "Think about that. Does a man talk like this, when he has an atomic bomb at home? No. This is a man, who knows that it's over.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -640, 0.96], "items": [
+     ["moe", {"x": -300, "s": 1.05, "pose": [[0, "think"], ["no", "up"]], "face": [[0, "focus"], ["no", "happy"]]}],
+     ["thought", {"x": 520, "y": -780, "w": 820, "h": 560, "at": 0.2, "pop": 1, "items": [["group", {"x": -30, "y": 20, "s": 0.9, "items": [["stage", {"x": 205, "y": 50, "w": 150, "h": 100, "col": "#3A3E4E"}], ["stage", {"x": 285, "y": 125, "w": 60, "h": 250, "col": "#C2322B"}], ["patch", {"x": 0, "y": 0, "w": 250, "h": 140, "col": "#5A5F72"}], ["patch", {"x": -90, "y": -40, "w": 70, "h": 26, "col": "#A8AFC2"}]]}]]}],
+     ["text", {"s": "?", "x": 940, "y": -1000, "px": 240, "col": "cap", "pop": 1, "at": "bomb"}]]},
+    {"at": "no", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -620, 0.96]], ["end", [0, -650, 1.08], "lin"]], "snd": [["cc0:bell-ding", 0.1, 0.4]], "items": [
+     ["hei", {"x": 0, "s": 1.06, "pose": [[0, "stand"], ["over", "sad"]], "face": [[0, "flat"], ["over", "sad"]]}],
+     ["text", {"s": "NO BOMB.", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": 0.1, "to": "knows"}],
+     ["text", {"s": "IT'S OVER.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "knows"}]]}]},
+  {"type": "toon", "narration": "Then Heisenberg takes his coat. And Moe walks with him. Two men, on a dark street. One of them has a loaded gun. And the other one has no idea.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [[0, [-100, -600, 0.93]], ["end", [60, -620, 1], "lin"]], "items": [
+     ["snow", {}],
+     ["hei", {"x": [[0, -200], ["end", 420]], "s": 1, "pose": "walk", "face": "happy"}],
+     ["moe", {"x": [[0, -620], ["end", 0]], "s": 1.02, "pose": "walk", "face": "focus"}]]},
+    {"at": "one", "bg": {"place": "street", "time": "night"}, "cam": [40, -660, 0.95], "snd": [["cc0:swell-soft-3s", "loaded", 0.45]], "items": [
+     ["snow", {}],
+     ["hei", {"x": 520, "s": 1.08, "pose": "walk", "face": "happy"}],
+     ["moe", {"x": -420, "s": 1.08, "pose": [[0, "walk"], ["loaded", "think"]], "face": [[0, "flat"], ["loaded", "worry"]]}],
+     ["thought", {"x": -20, "y": -960, "w": 520, "h": 370, "at": "loaded", "pop": 1, "items": [["group", {"x": 0, "y": -10, "s": 0.75, "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}]]}],
+     ["bubble", {"s": "LA LA LA", "x": 720, "y": -1110, "px": 110, "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "Moe asks him question after question. He even sets a trap. He says: Zurich is so boring! I would give anything, to be in Germany right now! Heisenberg doesn't agree. But he gives nothing away.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [0, -620, 0.96], "items": [
+     ["snow", {}],
+     ["moe", {"x": -360, "s": 1.02, "pose": [[0, "walk"], ["trap", "point"], ["boring", "shrug"]], "face": [[0, "flat"], ["trap", "smug"], ["boring", "tired"]]}],
+     ["hei", {"x": 360, "s": 1, "pose": "walk", "face": "flat"}],
+     ["bubble", {"s": "SO BORING HERE!", "x": -300, "y": -1080, "px": 130, "pop": 1, "tail": -1, "at": "boring"}]]},
+    {"at": "i", "bg": {"place": "street", "time": "night"}, "cam": [[0, [0, -620, 0.96]], ["end", [0, -660, 1.04], "lin"]], "items": [
+     ["snow", {}],
+     ["moe", {"x": -200, "s": 1.08, "pose": "arms", "face": "smug"}],
+     ["hei", {"x": 460, "s": 1.02, "pose": "stand", "face": "shock", "flip": 1}],
+     ["text", {"s": "IT'S A TRAP", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "germany"}]]},
+    {"at": "heisenberg", "bg": {"place": "street", "time": "night"}, "cam": [60, -640, 1], "items": [
+     ["snow", {}],
+     ["hei", {"x": 160, "s": 1.08, "pose": [[0, "think"], ["nothing", "cross"]], "face": [[0, "worry"], ["nothing", "flat"]], "flip": 1}],
+     ["moe", {"x": -440, "s": 1.02, "pose": "think", "face": "focus"}],
+     ["text", {"s": "NOTHING.", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "And then they reach the hotel. This is it. The last chance. No witnesses. And Moe says... good night.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [[0, [0, -600, 0.94]], ["good", [-40, -640, 1.1]]], "snd": [["cc0:swell-soft-3s", "last", 0.5], ["cc0:stinger-outro-soft", "good", 0.4]], "items": [
+     ["snow", {}],
+     ["house", {"x": 700, "s": 2.1, "col": "#8A4A3A", "lit": 1}],
+     ["text", {"s": "HOTEL", "x": 700, "y": -900, "px": 130, "col": "cream", "pop": 0}],
+     ["hei", {"x": 300, "s": 1, "pose": [[0, "hips"], ["good", "wave"]], "face": [[0, "flat"], ["good", "happy"]], "flip": 1}],
+     ["moe", {"x": -300, "s": 1.04, "pose": [[0, "think"], ["good", "wave"]], "face": [[0, "worry"], ["good", "smug"]]}],
+     ["text", {"s": "LAST CHANCE", "x": 0, "y": -1090, "px": 190, "col": "bad", "pop": 1, "at": "last", "to": "good"}],
+     ["bubble", {"s": "GOOD NIGHT.", "x": -260, "y": -1080, "px": 160, "pop": 1, "tail": -1, "at": "good"}]]}]},
+  {"type": "toon", "narration": "And he was right. After the war, it turned out, that Germany was nowhere near a bomb. If Moe had pulled that trigger, a man would have died, for a bomb that did not exist.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -620, 0.96], "snd": [["cc0:stinger-win-piano", "right", 0.4]], "items": [
+     ["moe", {"x": -420, "s": 1.04, "pose": [[0, "stand"], ["right", "up"]], "face": [[0, "tired"], ["right", "happy"]]}],
+     ["text", {"s": "HE WAS RIGHT", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "right"}],
+     ["group", {"x": 480, "y": -460, "s": 1.4, "items": [["stage", {"x": 205, "y": 50, "w": 150, "h": 100, "col": "#3A3E4E"}], ["stage", {"x": 285, "y": 125, "w": 60, "h": 250, "col": "#C2322B"}], ["patch", {"x": 0, "y": 0, "w": 250, "h": 140, "col": "#5A5F72"}], ["patch", {"x": -90, "y": -40, "w": 70, "h": 26, "col": "#A8AFC2"}]]}],
+     ["text", {"s": "X", "x": 480, "y": -280, "px": 520, "col": "bad", "pop": 1, "at": "nowhere"}]]},
+    {"at": "if", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [0, -620, 0.96], "snd": [["cc0:stinger-serious-low", "exist", 0.4]], "items": [
+     ["hei", {"x": 300, "s": 1, "pose": "stand", "face": "flat", "flip": 1}],
+     ["group", {"x": -420, "y": -560, "s": 1.5, "at": "trigger", "pop": 1, "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}],
+     ["text", {"s": "FOR NOTHING.", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "exist"}]]}]},
+  {"type": "toon", "narration": "After the war, they want to give him the Medal of Freedom. And he says no. The story goes, that he couldn't tell his friends what it was for.", "chapter": "How did the Mets do today?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -620, 0.95], "items": [
+     ["gen", {"x": -420, "s": 1, "pose": [[0, "hold"], ["no", "shrug"]], "face": [[0, "happy"], ["no", "shock"]]}],
+     ["group", {"x": [[0, -220], ["no", -220]], "y": -500, "s": 0.95, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 130, "col": "#C2322B"}], ["patch", {"x": 0, "y": 40, "w": 120, "h": 120, "col": "#FFC23A"}], ["patch", {"x": 0, "y": 40, "w": 84, "h": 84, "col": "#F0A81E"}]]}],
+     ["moe", {"x": 420, "s": 1.02, "pose": [[0, "stand"], ["no", "cross"]], "face": [[0, "worry"], ["no", "flat"]], "flip": 1}],
+     ["text", {"s": "NO, THANKS.", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "no"}]]},
+    {"at": "the#3", "bg": {"place": "room", "wall": "#5A4630", "floor": "#33261A", "lockers": "#7A5A3A"}, "cam": [0, -620, 0.95], "items": [
+     ["tm", {"x": -640, "s": 0.98, "pose": "point", "face": "happy"}],
+     ["cas", {"x": -180, "s": 1, "pose": "think", "face": "worry"}],
+     ["moe", {"x": 480, "s": 1.02, "pose": [[0, "stand"], ["for", "shrug"]], "face": [[0, "worry"], ["for", "shy"]], "flip": 1}],
+     ["bubble", {"s": "WHAT DID YOU DO?!", "x": -400, "y": -1090, "px": 125, "pop": 1, "at": "friends"}]]}]},
+  {"type": "toon", "narration": "And then? No team. No real job. For seventeen years, he lives at his brother's house, with his piles of newspapers. Until the brother throws him out.", "shots": [
+    {"bg": {"place": "diamond", "empty": 1, "time": "grey"}, "cam": [0, -620, 0.95], "items": [
+     ["moe", {"x": 0, "s": 1.02, "pose": [[0, "stand"], ["job", "shrug"]], "face": [[0, "flat"], ["job", "sad"]]}],
+     ["text", {"s": "NO TEAM.", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "team", "to": "no#2"}],
+     ["text", {"s": "NO JOB.", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "no#2"}]]},
+    {"at": "for", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#24364A", "window": 1}, "cam": [0, -600, 0.94], "items": [
+     ["stage", {"x": -30, "y": -10, "w": 460, "h": 210, "col": "#7A3A4A"}],
+     ["moe", {"x": 0, "s": 1, "pose": "sit", "face": "flat", "y": 0}],
+     ["group", {"x": -900, "y": 0, "s": 1, "items": [["stage", {"x": 8, "y": 0, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -46, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -92, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -138, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -184, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -230, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -276, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -322, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -368, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -414, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -460, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -506, "w": 330, "h": 42, "col": "#EDE8DA"}]]}],
+     ["group", {"x": -540, "y": 0, "s": 1, "items": [["stage", {"x": 8, "y": 0, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -46, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -92, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -138, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -184, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -230, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -276, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -322, "w": 330, "h": 42, "col": "#EDE8DA"}]]}],
+     ["group", {"x": 540, "y": 0, "s": 1, "items": [["stage", {"x": 8, "y": 0, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -46, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -92, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -138, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -184, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -230, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -276, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -322, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -368, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -414, "w": 330, "h": 42, "col": "#EDE8DA"}]]}],
+     ["group", {"x": 920, "y": 0, "s": 1, "items": [["stage", {"x": 8, "y": 0, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -46, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -92, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -138, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -184, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -230, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -276, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -322, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -368, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -414, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -460, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -506, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -552, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -598, "w": 330, "h": 42, "col": "#EDE8DA"}]]}],
+     ["board", {"x": 0, "y": -1000, "w": 640, "h": 320, "label": "YEARS", "v": [[0, 1], ["seventeen", 17]], "at": "seventeen", "col": "led"}]]},
+    {"at": "until", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#24364A", "window": 1}, "cam": [0, -620, 0.96], "snd": [["cc0:paper-handle-2", "throws", 0.5]], "items": [
+     ["bro", {"x": -420, "s": 1, "pose": [[0, "cross"], ["throws", "point"]], "face": [[0, "tired"], ["throws", "angry"]]}],
+     ["moe", {"x": 420, "s": 1, "pose": [[0, "read"], ["throws", "omg"]], "face": [[0, "flat"], ["throws", "shock"]], "flip": 1}],
+     ["group", {"x": 780, "y": 0, "s": 1, "items": [["stage", {"x": 8, "y": 0, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -46, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -92, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -138, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -184, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -230, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -276, "w": 330, "h": 42, "col": "#D6CFBC"}], ["stage", {"x": -8, "y": -322, "w": 330, "h": 42, "col": "#EDE8DA"}], ["stage", {"x": 8, "y": -368, "w": 330, "h": 42, "col": "#D6CFBC"}]]}],
+     ["paper", {"x": -160, "y": -560, "w": 300, "h": 360, "top": "NOTICE", "head": "OUT!", "px": 90, "rows": 1, "at": "throws", "pop": 1}]]}]},
+  {"type": "toon", "narration": "And when people asked about his job, he just put one finger on his lips. As if he was still a spy.", "shots": [
+    {"bg": {"place": "street", "time": "dusk"}, "cam": [[0, [60, -620, 0.96]], ["end", [-100, -680, 1.12], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "finger", 0.4]], "items": [
+     ["man1", {"x": 480, "s": 0.98, "pose": [[0, "point"], ["finger", "think"]], "face": [[0, "happy"], ["finger", "shock"]], "flip": 1}],
+     ["moe", {"x": -200, "s": 1.05, "pose": [[0, "stand"], ["finger", "think"]], "face": [[0, "flat"], ["finger", "smug"]]}],
+     ["bubble", {"s": "SO, YOUR JOB?", "x": 480, "y": -1080, "px": 130, "pop": 1, "at": "asked", "to": "finger"}],
+     ["text", {"s": "SHHH...", "x": -200, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "finger"}]]}]},
+  {"type": "toon", "narration": "In {1972|nineteen seventy-two}, he dies, after a fall at home. A nurse says, that his last words were: how did the Mets do today? They won.", "shots": [
+    {"bg": {"place": "room", "wall": "#A8C4CC", "floor": "#6B8790"}, "cam": [80, -560, 0.98], "snd": [["cc0:stinger-calm-pad", "last", 0.4]], "items": [
+     ["bed", {"x": -160, "y": 0, "s": 1.2}],
+     ["moeo", {"x": 30, "s": 0.95, "pose": "lie", "face": [[0, "tired"], ["how", "happy"]], "y": -225}],
+     ["nur", {"x": 680, "s": 0.98, "pose": [[0, "hold"], ["won", "hips"]], "face": [[0, "sad"], ["won", "happy"]], "flip": 1}]]},
+    {"at": "how", "bg": {"place": "room", "wall": "#A8C4CC", "floor": "#6B8790"}, "cam": [[0, [-60, -290, 1.3]], ["end", [-60, -300, 1.42], "lin"]], "items": [
+     ["bed", {"x": -160, "y": 0, "s": 1.2}],
+     ["moeo", {"x": 30, "s": 0.95, "pose": "lie", "face": "happy", "y": -225}],
+     ["bubble", {"s": "HOW DID THE METS DO?", "x": -60, "y": -740, "px": 95, "pop": 1, "tail": -1, "at": "how"}]]}]},
+  {"type": "toon", "narration": "His sister took his ashes to Israel. And today, nobody can say exactly where he is. The last secret of Moe Berg. And his baseball card? You can see it at the CIA.", "shots": [
+    {"bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0, "time": "dusk"}, "cam": [0, -580, 0.95], "items": [
+     ["sis", {"x": -300, "s": 0.98, "pose": "hold", "face": "sad"}],
+     ["stage", {"x": -150, "y": -400, "w": 90, "h": 120, "col": "#6B7080"}],
+     ["tree", {"x": -1000, "s": 1.3}],
+     ["tree", {"x": 800, "s": 1.3}],
+     ["tree", {"x": 1080, "s": 1.3}],
+     ["text", {"s": "WHERE?", "x": 300, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "nobody"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:stinger-sax-short", "cia", 0.4]], "items": [
+     ["stage", {"x": 0, "y": -150, "w": 760, "h": 900, "col": "#FFC23A"}],
+     ["stage", {"x": 0, "y": -180, "w": 690, "h": 840, "col": "#F7F1DF"}],
+     ["stage", {"x": 0, "y": -330, "w": 600, "h": 640, "col": "#7FC4EE"}],
+     ["moeb", {"x": 0, "s": 0.66, "pose": "hips", "face": "smug", "y": -332}],
+     ["text", {"s": "MOE BERG", "x": 0, "y": -225, "px": 90, "col": "ink", "sw": 0, "pop": 0}],
+     ["agt", {"x": -860, "s": 0.98, "pose": "cross", "face": "flat"}],
+     ["agt2", {"x": 860, "s": 0.98, "pose": "cross", "face": "flat", "flip": 1}]]}]},
+  {"type": "toon", "narration": "A catcher who could not hit. And the best thing he ever did, was a shot that he never fired. So now you tell me. You're in that room. You don't understand one word. And there is a gun in your pocket. What do you do?", "shots": [
+    {"bg": {"place": "diamond", "time": "dusk"}, "cam": [0, -620, 0.97], "items": [
+     ["moeb", {"x": 0, "s": 1.05, "pose": [[0, "bat"], ["best", "hips"]], "face": [[0, "worry"], ["best", "happy"]]}],
+     ["text", {"s": "NEVER FIRED", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "fired"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#4E5B74", "floor": "#2B3240"}, "cam": [[0, [0, -600, 0.93]], ["end", [-120, -620, 1.06], "lin"]], "snd": [["cc0:clock-tick", "understand", 0.5]], "items": [
+     ["group", {"x": 620, "y": -560, "items": [["stage", {"x": 0, "y": 16, "w": 1040, "h": 516, "col": "#8A5A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 480, "col": "#24513F"}], ["text", {"s": "S = 1 + iT", "x": 0, "y": -330, "px": 150, "col": "#EAF4EC", "sw": 0, "pop": 0}], ["text", {"s": "S-MATRIX", "x": 0, "y": -140, "px": 110, "col": "#EAF4EC", "sw": 0, "pop": 0}]]}],
+     ["hei", {"x": 300, "s": 1, "pose": "point", "face": "yell", "flip": 1}],
+     ["table", {"x": -700, "y": 0, "w": 420, "h": 250, "col": "#8A5A34"}],
+     ["moe", {"x": -420, "s": 1.02, "pose": "sit", "face": "worry"}],
+     ["text", {"s": "YOU.", "x": -560, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "tell"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -620, 0.95]], ["end", [0, -640, 1.04], "lin"]], "snd": [["cc0:clock-tick", "gun", 0.5], ["cc0:clock-tick", "pocket", 0.5], ["cc0:question", "what", 0.4]], "items": [
+     ["moe", {"x": -480, "s": 1.06, "pose": "sit", "face": "shock"}],
+     ["group", {"x": 420, "y": -480, "s": 1.8, "at": "gun", "pop": 1, "items": [["stage", {"x": -78, "y": 130, "w": 74, "h": 170, "col": "#3A2C22", "r": 12}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 78, "col": "#2B2838"}], ["stage", {"x": 0, "y": -46, "w": 300, "h": 20, "col": "#5A5668"}], ["stage", {"x": -6, "y": 30, "w": 14, "h": 40, "col": "#5A5668", "r": -10}], ["stage", {"x": 10, "y": 62, "w": 110, "h": 14, "col": "#2B2838"}], ["stage", {"x": 58, "y": 62, "w": 14, "h": 70, "col": "#2B2838"}]]}],
+     ["text", {"s": "WHAT DO YOU DO?", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "what"}]]}]}
+ ]
+}
