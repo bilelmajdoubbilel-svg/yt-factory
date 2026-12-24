@@ -1,0 +1,654 @@
+{
+ "format": "long",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-dream-l1",
+ "title": "The Dream Team Lost One Game. The Coach Hid the Score.",
+ "summary": "In June 1992, Michael Jordan, Magic Johnson and Larry Bird lost to eight college kids. The coach had the score taken down before the reporters came in. The true story of the Dream Team's only defeat, the tape in a garage, the best game nobody ever saw, and a coach who maybe wanted to lose.",
+ "intro_chapter": "The score that vanished",
+ "tags": ["dream team", "1992 dream team", "michael jordan", "magic johnson", "larry bird", "chuck daly", "grant hill", "chris webber", "1992 olympics", "toni kukoc", "basketball history", "nba history", "basketball stories", "sports documentary"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 3, "mood": "vintage"}, {"scene": 6, "mood": "bright"}, {"scene": 9, "mood": "drive"}, {"scene": 14, "mood": "tension"}, {"scene": 18, "mood": "cold"}, {"scene": 20, "mood": "drive"}, {"scene": 24, "mood": "bright"}, {"scene": 28, "mood": "vintage"}],
+ "sources": [
+  "June 24, 1992 in La Jolla, 62-54, 'threw the game', the vote of April 7, 1989 (56-13, the USA against), Isiah Thomas, Laettner over O'Neal, Angola and 46-1, all the scores (Wikipedia): https://en.wikipedia.org/wiki/1992_Dream_Team",
+  "'Grant, you got Jordan', the score taken down before the press came in, 'I was just in awe', 102-55, Jordan on the bench (Yahoo Sports): https://uk.sports.yahoo.com/news/just-awe-grant-hill-beating-113046678.html",
+  "Hurley, Houston's threes, Webber, 'I'm not buying it', 'we couldn't get the ball over half-court' (CBS Sports): https://www.cbssports.com/nba/news/watch-grant-hill-recalls-beating-the-dream-team-in-a-scrimmage",
+  "Bobby Hurley: the school bus, two minutes to warm up, twelve points ahead, Daly's timeout (Arizona Sports): https://arizonasports.com/ncaa/arizona-state/arizona-state-basketball/bobby-hurley-talks-beating-dream-team-watching-the-last-dance",
+  "Coach K: Daly 'threw the game' (Fox Sports, 2012): https://www.foxsports.com/stories/olympics/did-dream-team-throw-a-scrimmage",
+  "One surviving tape in a box in a garage, and the kids who 'had no clue' (Awful Announcing): https://awfulannouncing.com/hbo/we-beat-dream-team-director-basketball-upset.html",
+  "Rodney Rogers, Larry Bird and '84 (Boston.com): https://www.boston.com/sports/boston-celtics/2021/06/30/larry-bird-trash-talk-rodney-rogers-jamal-mashburn-1992-dream-team-practice/",
+  "The Monte Carlo scrimmage: the locked gym, one cameraman, 40-36, the song on the bus (Sports Illustrated, 2012): https://vault.si.com/vault/2012/07/02/the-greatest-game-nobody-ever-saw",
+  "'There's a new sheriff in town' (Bleacher Report): https://bleacherreport.com/articles/2890049-magic-michael-jordan-said-theres-a-new-sheriff-in-town-after-famous-practice",
+  "Borislav Stankovic: ten years of meat control in Belgrade, 31-27 and 56-13 (Wikipedia): https://en.wikipedia.org/wiki/Borislav_Stankovic",
+  "Zero timeouts, 43.8 points, 23 and 113 international players (Chicago Sun-Times, 2017): https://chicago.suntimes.com/2017/7/27/18357928/25-facts-to-celebrate-the-dream-team-25-years-later",
+  "Arturas Karnisovas and his camera (Sports Illustrated): https://www.si.com/nba/bulls/onsi/old-school/arturas-karnisovas-took-pictures-of-the-dream-team-with-his-team-losing",
+  "Toni Kukoc: four points, 'I've never seen that kind of defense before' (NBC Sports): https://nbcsports.com/olympics/news/toni-kukoc-michael-jordan-scottie-pippen-dream-team",
+  "The Reebok jackets and the flag (CBS Sports): https://www.cbssports.com/nba/news/the-last-dance-how-michael-jordan-dream-team-spurned-reebok-at-gold-medal-stand-in-1992-olympics"
+ ],
+ "thumbnail": {"words": [["BEATEN", "white"], ["BY KIDS", "yellow"]], "colors": ["#2F56B8", "#101A44"], "items": [["mj", {"x": 84, "s": 1, "pose": "omg", "face": "shock"}]], "back": []},
+ "cast": {
+  "mj": {"base": "bk-white", "num": "9", "trim": "#22305E", "numc": "#22305E", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mjw": {"base": "bk-white", "num": "9", "trim": "#22305E", "numc": "#22305E", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mjs": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#C2322B", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mjb": {"base": "bk-red", "num": "23", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mjg": {"base": "man", "c1": "#22305E", "leg": "#22305E", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mag": {"base": "bk-white", "num": "15", "trim": "#22305E", "numc": "#22305E", "skin": 4, "hairc": 1, "k": 1.03},
+  "mab": {"base": "bk-blue", "num": "15", "skin": 4, "hairc": 1, "k": 1.03},
+  "mas": {"base": "suit", "c1": "#3A3E5A", "leg": "#2A2E46", "tie": "#FFD23A", "skin": 4, "hairc": 1, "k": 1.03},
+  "mgg": {"base": "man", "c1": "#22305E", "leg": "#22305E", "skin": 4, "hairc": 1, "k": 1.03},
+  "bir": {"base": "bk-white", "num": "7", "trim": "#22305E", "numc": "#22305E", "skin": 0, "hairc": 4, "stache": 1, "k": 1.03},
+  "bis": {"base": "man", "c1": "#2F7A4A", "leg": "#4A4E5E", "skin": 0, "hairc": 4, "stache": 1, "k": 1.03},
+  "bar": {"base": "bk-white", "num": "14", "trim": "#22305E", "numc": "#22305E", "skin": 4, "hat": "bald", "hairc": "#7A4A30", "fat": 0.25},
+  "bag": {"base": "man", "c1": "#22305E", "leg": "#22305E", "skin": 4, "hat": "bald", "hairc": "#7A4A30", "fat": 0.25},
+  "ewi": {"base": "bk-white", "num": "6", "trim": "#22305E", "numc": "#22305E", "skin": 5, "hairc": 1, "k": 1.04},
+  "mal": {"base": "bk-white", "num": "11", "trim": "#22305E", "numc": "#22305E", "skin": 4, "hairc": 1, "stache": 1},
+  "pip": {"base": "bk-white", "num": "8", "trim": "#22305E", "numc": "#22305E", "skin": 4, "hairc": 1, "k": 1.02},
+  "pis": {"base": "suit", "c1": "#5A5F70", "leg": "#3E4250", "tie": "#C2322B", "skin": 4, "hairc": 1, "k": 1.02},
+  "pib": {"base": "bk-red", "num": "33", "skin": 4, "hairc": 1, "k": 1.02},
+  "dal": {"base": "man", "c1": "#F4F6FB", "leg": "#22305E", "skin": 0, "hairc": 1},
+  "das": {"base": "suit", "c1": "#22305E", "leg": "#1A2648", "tie": "#C2322B", "skin": 0, "hairc": 1},
+  "kry": {"base": "suit", "c1": "#26304E", "leg": "#1E263E", "tie": "#2F6FD0", "skin": 0, "hairc": 1},
+  "rwi": {"base": "man", "c1": "#2F7AC0", "leg": "#3A3E4E", "skin": 0, "hairc": 5},
+  "hil": {"base": "bk-red", "num": "10", "trim": "#F4F6FB", "skin": 4, "hairc": 1},
+  "his": {"base": "suit", "c1": "#5A3EA8", "leg": "#3A2870", "tie": "#FFD23A", "skin": 4, "hairc": 1},
+  "web": {"base": "bk-red", "num": "4", "trim": "#F4F6FB", "skin": 4, "hat": "bald", "hairc": "#7A4A30", "k": 1.02},
+  "pen": {"base": "bk-red", "num": "5", "trim": "#F4F6FB", "skin": 4, "hairc": 1},
+  "hur": {"base": "bk-red", "num": "8", "trim": "#F4F6FB", "skin": 0, "hairc": 0},
+  "hou": {"base": "bk-red", "num": "20", "trim": "#F4F6FB", "skin": 5, "hairc": 1},
+  "rog": {"base": "bk-red", "num": "54", "trim": "#F4F6FB", "skin": 4, "hairc": 1, "fat": 0.2},
+  "rod": {"base": "man", "c1": "#C2322B", "leg": "#3A3E4E", "skin": 4, "hairc": 1, "fat": 0.2},
+  "re1": {"base": "suit-brown", "skin": 0, "hairc": 1},
+  "re2": {"base": "woman", "c1": "#3FA7A0", "skin": 3, "hat": "long", "hairc": 1},
+  "re3": {"base": "man", "c1": "#5A7AA8", "leg": "#3A3E4E", "skin": 0, "hairc": 5, "glasses": 1},
+  "re4": {"base": "man", "c1": "#F0B429", "leg": "#3A3E4E", "skin": 3, "hairc": 1},
+  "us1": {"base": "bk-white", "num": "10", "trim": "#22305E", "numc": "#22305E", "skin": 4, "hairc": 1},
+  "us2": {"base": "bk-white", "num": "13", "trim": "#22305E", "numc": "#22305E", "skin": 0, "hairc": 3},
+  "sov": {"base": "bk-red", "num": "11", "trim": "#FFD23A", "skin": 0, "hairc": 3, "k": 1.06},
+  "stk": {"base": "suit", "c1": "#4A4E62", "leg": "#33364A", "tie": "#2F6FD0", "skin": 0, "hairc": 5, "glasses": 1},
+  "stm": {"base": "man", "c1": "#F4F6FB", "leg": "#F4F6FB", "skin": 0, "hairc": 1, "glasses": 1},
+  "lae": {"base": "bk-white", "num": "4", "trim": "#22305E", "numc": "#22305E", "skin": 0, "hairc": 3},
+  "sha": {"base": "bk-blue", "num": "33", "trim": "#FFD23A", "skin": 5, "hat": "bald", "hairc": "#6B3E26", "fat": 0.3},
+  "isi": {"base": "bk-blue", "num": "11", "trim": "#C2322B", "skin": 4, "hairc": 1, "k": 0.95},
+  "jan": {"base": "man", "c1": "#5A7A5A", "leg": "#3A4A3A", "skin": 0, "hat": "cap", "hatc": "#3A4A3A", "hairc": 5},
+  "cu1": {"base": "bk-red", "num": "5", "trim": "#2F6FD0", "skin": 4, "hairc": 1},
+  "cu2": {"base": "bk-red", "num": "9", "trim": "#2F6FD0", "skin": 3, "hairc": 0},
+  "cu3": {"base": "bk-red", "num": "12", "trim": "#2F6FD0", "skin": 2, "hairc": 1},
+  "cuc": {"base": "man", "c1": "#2F6FD0", "leg": "#3A3E4E", "skin": 2, "hairc": 5, "stache": 1},
+  "cam": {"base": "man", "c1": "#5A5F70", "leg": "#3A3E4E", "skin": 0, "hat": "cap", "hatc": "#22305E", "hairc": 0},
+  "ref": {"base": "bk-ref", "skin": 0, "hairc": 1},
+  "she": {"base": "man", "c1": "#B9854A", "leg": "#4A6A9A", "skin": 5, "hat": "fedora", "hatc": "#8A5A34", "hairc": 1},
+  "ang": {"base": "bk-red", "num": "12", "trim": "#26232F", "skin": 5, "hairc": 1},
+  "ltb": {"base": "bk-green", "num": "9", "trim": "#FFD23A", "skin": 0, "hairc": 4},
+  "kar": {"base": "bk-green", "num": "8", "trim": "#FFD23A", "skin": 0, "hairc": 3},
+  "kas": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#C2322B", "skin": 0, "hairc": 5},
+  "kuk": {"base": "bk-red", "num": "7", "trim": "#F4F6FB", "skin": 0, "hairc": 3, "k": 1.03},
+  "kub": {"base": "bk-red", "num": "7", "skin": 0, "hairc": 3, "k": 1.03},
+  "kra": {"base": "suit", "c1": "#6B5A3A", "leg": "#4A3E28", "tie": "#C2322B", "skin": 0, "hairc": 5, "fat": 0.55, "k": 0.92},
+  "w0": {"base": "bk-blue", "num": "1", "skin": 0, "hairc": 4},
+  "w1": {"base": "bk-green", "num": "2", "skin": 5, "hairc": 1},
+  "w2": {"base": "bk-red", "num": "3", "skin": 1, "hairc": 1},
+  "w3": {"base": "bk-white", "num": "4", "skin": 3, "hairc": 0},
+  "w4": {"base": "bk-blue", "num": "5", "skin": 2, "hairc": 1},
+  "w5": {"base": "bk-green", "num": "23", "skin": 1, "hairc": 3},
+  "mov": {"base": "man", "c1": "#5A3EA8", "leg": "#3A3E4E", "skin": 0, "hairc": 1, "glasses": 1},
+  "kid": {"base": "man", "c1": "#F0B429", "leg": "#3A4A6A", "skin": 0, "hairc": 3}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Summer {1992|nineteen ninety-two}. A gym in California. On one side: Michael Jordan. Magic Johnson. Larry Bird. The best basketball team of all time. And on the other side: eight college kids. They came on a school bus. They play. And the kids win.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["boom", 0.3, 0.6], ["boom", "gym", 0.5]], "items": [
+     ["ewi", {"x": -900, "s": 1.12, "pose": "hips", "face": "smug"}],
+     ["mj", {"x": -300, "s": 1.08, "pose": "dip", "face": "focus"}],
+     ["ball", {"kind": "hoops", "size": 54, "x": -190, "y": -60}],
+     ["bar", {"x": 260, "s": 1.08, "pose": "cross", "face": "smug"}],
+     ["pip", {"x": 800, "s": 1.08, "pose": "hips", "face": "happy", "flip": 1}],
+     ["text", {"s": "SUMMER 1992", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "1992"}]]},
+    {"at": "on", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-soft-1", "michael", 0.5], ["cc0:impact-soft-2", "magic", 0.5], ["cc0:impact-soft-3", "larry", 0.5]], "items": [
+     ["mj", {"x": -620, "s": 1.08, "pose": "hips", "face": "smug"}],
+     ["mag", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["magic", "arms"]], "face": "happy"}],
+     ["bir", {"x": 620, "s": 1.1, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "JORDAN", "x": -620, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "michael"}],
+     ["text", {"s": "MAGIC", "x": 0, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "magic"}],
+     ["text", {"s": "BIRD", "x": 620, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "larry"}]]},
+    {"at": "and", "bg": {"place": "road", "time": "day"}, "cam": [0, -540, 0.94], "snd": [["cc0:whoosh-long-2s", "eight", 0.4]], "items": [
+     ["bus", {"x": [[0, -900], ["end", 260]], "y": 0, "s": 1.3, "col": "#F5B921", "stripe": "#26232F"}],
+     ["text", {"s": "8 COLLEGE KIDS", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "eight"}]]},
+    {"at": "they#2", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -560, 0.93], "hit": "win", "snd": [["whistle", "play", 0.4], ["crowd", "win", 0.4]], "items": [
+     ["group", {"x": 0, "y": -280, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "54", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "62", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["hil", {"x": -780, "s": 0.98, "pose": "cheer", "face": "yell", "at": "kids#2", "pop": 1}],
+     ["web", {"x": 780, "s": 1.0, "pose": "cheer", "face": "yell", "at": "kids#2", "pop": 1, "flip": 1}]]}]},
+  {"type": "toon", "narration": "And the coach of the superstars? He has the score taken down. Quickly. Because outside the door, the reporters are waiting. When they walk in, the scoreboard's empty. And for twenty years, almost nobody gets to see, what happened in there.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -560, 0.94], "hit": "taken", "snd": [["cc0:switch-1", "taken+.5", 0.7]], "items": [
+     ["group", {"x": 0, "y": -320, "s": 1, "to": "taken+.5", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "54", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "62", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -320, "s": 1, "at": "taken+.5", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["dal", {"x": -840, "s": 1.04, "pose": [[0, "omg"], ["taken", "point"]], "face": [[0, "shock"], ["taken", "yell"]]}]]},
+    {"at": "because", "bg": {"place": "room", "wall": "#3A5A8A", "floor": "#22344E", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-wood-light", "outside", 0.4], ["cc0:question", "empty", 0.5]], "items": [
+     ["door", {"x": 620, "y": 0, "s": 1.15, "open": "walk", "in": "#FFE7A8"}],
+     ["re1", {"x": -600, "s": 1.02, "pose": "hold", "face": "flat"}],
+     ["re2", {"x": -160, "s": 1.0, "pose": "think", "face": "flat"}],
+     ["re3", {"x": 240, "s": 1.02, "pose": "read", "face": "flat"}],
+     ["text", {"s": "PRESS", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "reporters"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#C8262E"}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -560, 1.0], "lin"]], "snd": [["cc0:clock-tick", "twenty", 0.5], ["cc0:stinger-serious-low", "see", 0.5]], "items": [
+     ["group", {"x": 0, "y": -440, "s": 1.2, "at": "see", "pop": 1, "items": [["stage", {"x": 0, "y": 160, "w": 640, "h": 340, "col": "#26232F"}], ["stage", {"x": 0, "y": 40, "w": 500, "h": 110, "col": "#F4F6FB"}], ["text", {"s": "JUNE 1992", "x": 0, "y": 10, "px": 84, "col": "#26232F", "sw": 0, "pop": 0}], ["patch", {"x": -130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": 130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": -130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}], ["patch", {"x": 130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}]]}],
+     ["text", {"s": "20 YEARS", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "twenty"}]]}]},
+  {"type": "toon", "narration": "This is the story of the only game, the Dream Team ever lost. About a secret in a cardboard box. And about a coach, who maybe wanted to lose.", "shots": [
+    {"bg": {"place": "room", "wall": "#8A8F98", "floor": "#5A5F66"}, "cam": [0, -520, 0.95], "snd": [["cc0:pop-1", "secret", 0.4]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 420, "col": "#C99A5A"}], ["stage", {"x": 0, "y": -400, "w": 820, "h": 60, "col": "#B08040"}], ["text", {"s": "OLD STUFF", "x": 0, "y": -170, "px": 120, "col": "#6B4326", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -540, "s": 0.8, "at": "secret", "pop": 1, "items": [["stage", {"x": 0, "y": 160, "w": 640, "h": 340, "col": "#26232F"}], ["stage", {"x": 0, "y": 40, "w": 500, "h": 110, "col": "#F4F6FB"}], ["text", {"s": "JUNE 1992", "x": 0, "y": 10, "px": 84, "col": "#26232F", "sw": 0, "pop": 0}], ["patch", {"x": -130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": 130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": -130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}], ["patch", {"x": 130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}]]}],
+     ["text", {"s": "THE ONLY LOSS", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "only", "to": "secret"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "hit": "wanted", "snd": [["cc0:stinger-hit-short", "wanted", 0.5]], "items": [
+     ["dal", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["wanted", "smug"]], "y": 760}],
+     ["text", {"s": "ON PURPOSE?", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "wanted"}]]}]},
+  {"type": "toon", "narration": "Four years earlier. The Olympics in {1988|nineteen eighty-eight}. America sends college players, like always. Because NBA stars aren't allowed. And then, they lose to the Soviet Union. Only bronze! The country's in shock.", "chapter": "Only bronze", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:error-buzz-soft", "aren't", 0.5]], "items": [
+     ["us1", {"x": -520, "s": 1.02, "pose": "hips", "face": "focus"}],
+     ["us2", {"x": 0, "s": 1.02, "pose": "dip", "face": "focus"}],
+     ["mjs", {"x": 640, "s": 1.06, "pose": "stand", "face": "sad", "flip": 1}],
+     ["cross", {"x": 640, "y": -480, "size": 230, "at": "aren't", "pop": 1}],
+     ["text", {"s": "1988: COLLEGE ONLY", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "1988"}]]},
+    {"at": "and", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["crowd", "lose", 0.6]], "items": [
+     ["us1", {"x": -520, "s": 1.02, "pose": [[0, "run"], ["lose", "cover"]], "face": [[0, "focus"], ["lose", "sad"]]}],
+     ["sov", {"x": 440, "s": 1.1, "pose": [[0, "run"], ["lose", "cheer"]], "face": [[0, "flat"], ["lose", "yell"]], "flip": 1}],
+     ["text", {"s": "LOST!", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "lose"}]]},
+    {"at": "only", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [0, -600, 0.94], "hit": "bronze", "snd": [["cc0:downlifter-2s", "bronze", 0.5]], "items": [
+     ["group", {"x": 0, "y": -160, "s": 1.7, "items": [["stage", {"x": 0, "y": -260, "w": 90, "h": 260, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -180, "w": 150, "h": 150, "col": "#B9793A"}], ["patch", {"x": 0, "y": -180, "w": 112, "h": 112, "col": "#FFF1C8"}], ["text", {"s": "3", "x": 0, "y": -132, "px": 140, "col": "#6B4326", "sw": 0, "pop": 0}]]}],
+     ["us1", {"x": -760, "s": 1.0, "pose": "stand", "face": "sad"}],
+     ["us2", {"x": 760, "s": 1.0, "pose": "cover", "face": "sad", "flip": 1}],
+     ["text", {"s": "ONLY BRONZE", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "bronze"}]]}]},
+  {"type": "toon", "narration": "But somebody in Europe has a plan. Borislav Stankovic. The boss of world basketball. And guess, what he did before that? He was a meat inspector in Belgrade. For ten years, he checked other people's steaks. And now he wants the NBA stars at the Olympics.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "borislav", 0.4]], "items": [
+     ["stk", {"x": 0, "s": 1.12, "pose": [[0, "hips"], ["boss", "arms"]], "face": "smug"}],
+     ["ball", {"kind": "hoops", "size": 110, "x": 560, "y": -480, "at": "basketball", "pop": 1}],
+     ["text", {"s": "B. STANKOVIC", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "borislav"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#DCE6EA", "floor": "#9AB0B8"}, "cam": [0, -600, 0.94], "hit": "meat", "snd": [["cc0:stinger-pizzicato-short", "meat", 0.5]], "items": [
+     ["group", {"x": -820, "y": -1180, "items": [["stage", {"x": 0, "y": 130, "w": 14, "h": 130, "col": "#8A94A8"}], ["patch", {"x": 0, "y": 260, "w": 95, "h": 150, "col": "#C24A4A"}], ["patch", {"x": 20, "y": 250, "w": 42, "h": 90, "col": "#F2B8A8"}]]}],
+     ["group", {"x": -440, "y": -1180, "items": [["stage", {"x": 0, "y": 130, "w": 14, "h": 130, "col": "#8A94A8"}], ["patch", {"x": 0, "y": 260, "w": 95, "h": 150, "col": "#C24A4A"}], ["patch", {"x": 20, "y": 250, "w": 42, "h": 90, "col": "#F2B8A8"}]]}],
+     ["group", {"x": 440, "y": -1180, "items": [["stage", {"x": 0, "y": 130, "w": 14, "h": 130, "col": "#8A94A8"}], ["patch", {"x": 0, "y": 260, "w": 95, "h": 150, "col": "#C24A4A"}], ["patch", {"x": 20, "y": 250, "w": 42, "h": 90, "col": "#F2B8A8"}]]}],
+     ["group", {"x": 820, "y": -1180, "items": [["stage", {"x": 0, "y": 130, "w": 14, "h": 130, "col": "#8A94A8"}], ["patch", {"x": 0, "y": 260, "w": 95, "h": 150, "col": "#C24A4A"}], ["patch", {"x": 20, "y": 250, "w": 42, "h": 90, "col": "#F2B8A8"}]]}],
+     ["stm", {"x": 0, "s": 1.06, "pose": [[0, "read"], ["steaks", "think"]], "face": [[0, "focus"], ["steaks", "happy"]]}],
+     ["text", {"s": "MEAT INSPECTOR", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "meat"}]]},
+    {"at": "for", "bg": {"place": "room", "wall": "#DCE6EA", "floor": "#9AB0B8"}, "cam": [0, -560, 0.95], "snd": [["cc0:pop-2", "steaks", 0.4]], "items": [
+     ["table", {"x": 0, "y": 60, "w": 1100, "h": 300, "col": "#8A5A34"}],
+     ["patch", {"x": 0, "y": -300, "w": 330, "h": 70, "col": "#E4EAF4"}],
+     ["patch", {"x": 0, "y": -330, "w": 230, "h": 75, "col": "#C24A4A"}],
+     ["patch", {"x": 40, "y": -340, "w": 70, "h": 34, "col": "#F2B8A8"}],
+     ["stm", {"x": -760, "s": 1.06, "pose": "point", "face": "focus"}],
+     ["bubble", {"s": "GOOD STEAK.", "x": -560, "y": -1070, "px": 135, "pop": 1, "at": "steaks"}]]},
+    {"at": "now", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-2", "nba", 0.4]], "items": [
+     ["stk", {"x": -500, "s": 1.08, "pose": "point", "face": "focus"}],
+     ["group", {"x": 420, "y": -160, "s": 1.5, "items": [["stage", {"x": 0, "y": -260, "w": 90, "h": 260, "col": "#2F6FD0"}], ["patch", {"x": 0, "y": -180, "w": 150, "h": 150, "col": "#F0C84A"}], ["patch", {"x": 0, "y": -180, "w": 112, "h": 112, "col": "#FFF1C8"}], ["text", {"s": "1", "x": 0, "y": -132, "px": 140, "col": "#6B4326", "sw": 0, "pop": 0}]]}],
+     ["ball", {"kind": "hoops", "size": 150, "x": 800, "y": -430}],
+     ["text", {"s": "NBA + OLYMPICS", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "nba"}]]}]},
+  {"type": "toon", "narration": "At the first vote, he loses. Thirty-one to twenty-seven. Three years later, they vote again. This time, he wins. {56|Fifty-six} to {13|thirteen}. And now guess, who votes against it. The USA! America doesn't even want the Dream Team.", "shots": [
+    {"bg": {"place": "room", "wall": "#3A5A8A", "floor": "#22344E", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stamp-thud", "thirty-one", 0.5]], "items": [
+     ["stk", {"x": -560, "s": 1.06, "pose": [[0, "hold"], ["loses", "cover"]], "face": [[0, "flat"], ["loses", "sad"]]}],
+     ["text", {"s": "27", "x": 160, "y": -500, "px": 300, "col": "#6CE08A", "sw": 0, "pop": 0, "at": "twenty-seven"}],
+     ["text", {"s": "31", "x": 620, "y": -500, "px": 300, "col": "#FF6A5A", "sw": 0, "pop": 0, "at": "thirty-one"}],
+     ["text", {"s": "YES", "x": 160, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": 0}],
+     ["text", {"s": "NO", "x": 620, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "this", "bg": {"place": "room", "wall": "#3A5A8A", "floor": "#22344E", "panels": 1}, "cam": [0, -600, 0.94], "hit": "56", "snd": [["cc0:success-2", "56", 0.4]], "items": [
+     ["stk", {"x": -560, "s": 1.06, "pose": "cheer", "face": "happy"}],
+     ["text", {"s": "56", "x": 160, "y": -500, "px": 300, "col": "#6CE08A", "sw": 0, "pop": 0, "at": "56"}],
+     ["text", {"s": "13", "x": 620, "y": -500, "px": 300, "col": "#FF6A5A", "sw": 0, "pop": 0, "at": "13"}],
+     ["text", {"s": "YES", "x": 160, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": 0}],
+     ["text", {"s": "NO", "x": 620, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.93], "hit": "usa", "snd": [["cc0:question", "guess", 0.4], ["cc0:stinger-hit-short", "usa", 0.6]], "items": [
+     ["text", {"s": "WHO?", "x": 0, "y": -1090, "px": 280, "col": "cap", "pop": 1, "at": "guess", "to": "usa"}],
+     ["host", {"x": 0, "y": 40, "size": 700, "to": "usa"}],
+     ["group", {"x": 0, "y": -160, "s": 1.7, "at": "usa", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": 0, "y": -60, "w": 620, "h": 60, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -120, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": 0, "y": -180, "w": 620, "h": 60, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -240, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": 0, "y": -300, "w": 620, "h": 60, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -360, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": -190, "y": -180, "w": 240, "h": 240, "col": "#2F4F9A"}], ["patch", {"x": -270, "y": -380, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -270, "y": -310, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -270, "y": -240, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -190, "y": -380, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -190, "y": -310, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -190, "y": -240, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -110, "y": -380, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -110, "y": -310, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -110, "y": -240, "w": 12, "h": 12, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "\"NO!\"", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "usa"}]]}]},
+  {"type": "toon", "narration": "But now it's happening. Twelve places. Jordan's in. Bird's in, even though his back hurts so much, that he'll quit right after the summer. And Magic Johnson's in. He'd retired, because he has HIV. Many people thought, they'd never see him play again. But he wants it one more time.", "chapter": "Twelve places", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -560, 0.9], "snd": [["cc0:pop-1", "twelve", 0.4], ["cc0:pop-2", "jordan's", 0.4]], "items": [
+     ["shirt", {"x": -900, "y": -420, "s": 0.62, "num": "4", "numc": "#22305E", "col": "#F4F6FB", "at": "happening", "pop": 1}],
+     ["shirt", {"x": -540, "y": -420, "s": 0.62, "num": "5", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.07", "pop": 1}],
+     ["shirt", {"x": -180, "y": -420, "s": 0.62, "num": "6", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.14", "pop": 1}],
+     ["shirt", {"x": 180, "y": -420, "s": 0.62, "num": "7", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.21", "pop": 1}],
+     ["shirt", {"x": 540, "y": -420, "s": 0.62, "num": "8", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.28", "pop": 1}],
+     ["shirt", {"x": 900, "y": -420, "s": 0.62, "num": "9", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.35", "pop": 1}],
+     ["shirt", {"x": -900, "y": 20, "s": 0.62, "num": "10", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.42", "pop": 1}],
+     ["shirt", {"x": -540, "y": 20, "s": 0.62, "num": "11", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.49", "pop": 1}],
+     ["shirt", {"x": -180, "y": 20, "s": 0.62, "num": "12", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.56", "pop": 1}],
+     ["shirt", {"x": 180, "y": 20, "s": 0.62, "num": "13", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.63", "pop": 1}],
+     ["shirt", {"x": 540, "y": 20, "s": 0.62, "num": "14", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.70", "pop": 1}],
+     ["shirt", {"x": 900, "y": 20, "s": 0.62, "num": "15", "numc": "#22305E", "col": "#F4F6FB", "at": "happening+0.77", "pop": 1}],
+     ["text", {"s": "12 PLACES", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "twelve"}]]},
+    {"at": "bird's", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.96], "snd": [["cc0:dry-thud", "hurts", 0.5]], "items": [
+     ["bir", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["hurts", "grab"]], "face": [[0, "smug"], ["hurts", "hurt"]]}],
+     ["text", {"s": "LARRY BIRD, 35", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "bird's"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-calm-pad", "retired", 0.5]], "items": [
+     ["mas", {"x": 0, "s": 1.1, "pose": "stand", "face": "sad"}],
+     ["table", {"x": 0, "y": 80, "w": 800, "h": 270, "col": "#8A5A34"}],
+     ["text", {"s": "MAGIC JOHNSON", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "magic"}]]},
+    {"at": "but#2", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.95], "snd": [["crowd", "wants", 0.6], ["cc0:stinger-win-strings", "one", 0.3]], "items": [
+     ["mag", {"x": 0, "s": 1.1, "pose": [[0, "hips"], ["wants", "cheer"]], "face": "happy"}],
+     ["text", {"s": "ONE MORE TIME!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "one"}]]}]},
+  {"type": "toon", "narration": "One place is for a college player. And they don't pick Shaquille O'Neal. They pick Christian Laettner. And one star's missing. Isiah Thomas. Because Michael Jordan doesn't want him there? Jordan says no. People fight about that to this day.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -620, 0.9], "snd": [["cc0:question", "shaquille", 0.4], ["cc0:pop-2", "laettner", 0.5]], "items": [
+     ["lae", {"x": -420, "s": 1.08, "pose": [[0, "stand"], ["laettner", "cheer"]], "face": [[0, "shy"], ["laettner", "happy"]]}],
+     ["sha", {"x": 460, "s": 1.24, "pose": [[0, "hips"], ["laettner", "shrug"]], "face": [[0, "smug"], ["laettner", "sad"]], "flip": 1}],
+     ["text", {"s": "SHAQ?", "x": 460, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "shaquille", "to": "pick#2"}],
+     ["text", {"s": "LAETTNER!", "x": -420, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "laettner"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-serious-low", "isiah", 0.4]], "items": [
+     ["isi", {"x": -420, "s": 1.02, "pose": [[0, "cross"], ["jordan", "shrug"]], "face": "sad"}],
+     ["mj", {"x": 440, "s": 1.08, "pose": [[0, "stand"], ["no", "shrug"]], "face": [[0, "flat"], ["no", "worry"]], "flip": 1}],
+     ["text", {"s": "ISIAH THOMAS?", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "isiah"}]]},
+    {"at": "people", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "people", 0.4], ["cc0:pop-2", "fight", 0.4]], "items": [
+     ["w1", {"x": -520, "s": 1.0, "pose": "yell", "face": "angry"}],
+     ["w3", {"x": 0, "s": 1.0, "pose": "arms", "face": "yell"}],
+     ["w0", {"x": 520, "s": 1.0, "pose": "yell", "face": "angry", "flip": 1}],
+     ["bubble", {"s": "YES!", "x": -520, "y": -1060, "px": 160, "pop": 1, "at": "people"}],
+     ["bubble", {"s": "NO!", "x": 520, "y": -1060, "px": 160, "pop": 1, "at": "fight", "tail": -1}]]}]},
+  {"type": "toon", "narration": "Quick stop. If you like stories like this one, subscribe. It's free. And you'll never be erased from the scoreboard. I promise.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.4], ["cc0:pop-2", "scoreboard", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1010, "px": 190, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["group", {"x": 560, "y": -200, "s": 0.62, "at": "scoreboard", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "YOU", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BOREDOM", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "June {1992|nineteen ninety-two}. The Dream Team's training near San Diego. And they need somebody to practice against. So they call the best college players in the country. Chris Webber. Grant Hill. Penny Hardaway. And little Bobby Hurley.", "chapter": "Eight kids on a school bus", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["boom", 0.4, 0.4], ["boom", "training", 0.4]], "items": [
+     ["mj", {"x": -700, "s": 1.04, "pose": "dip", "face": "focus"}],
+     ["mag", {"x": -200, "s": 1.06, "pose": "run", "face": "happy"}],
+     ["bar", {"x": 320, "s": 1.08, "pose": "run", "face": "yell"}],
+     ["ewi", {"x": 800, "s": 1.12, "pose": "hips", "face": "focus", "flip": 1}],
+     ["text", {"s": "SAN DIEGO, 1992", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "diego"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.95], "snd": [["ring", 0.1, 0.5]], "items": [
+     ["das", {"x": 0, "s": 1.04, "pose": "phone", "face": "focus"}],
+     ["table", {"x": 0, "y": 80, "w": 800, "h": 270, "col": "#8A5A34"}],
+     ["bubble", {"s": "WE NEED KIDS.", "x": 60, "y": -1080, "px": 140, "pop": 1, "at": "somebody"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "chris", 0.4], ["cc0:pop-1", "grant", 0.4], ["cc0:pop-1", "penny", 0.4], ["cc0:pop-2", "bobby", 0.5]], "items": [
+     ["web", {"x": -760, "s": 1.1, "pose": "cross", "face": "smug", "at": "chris", "pop": 1}],
+     ["hil", {"x": -260, "s": 1.04, "pose": "hips", "face": "happy", "at": "grant", "pop": 1}],
+     ["pen", {"x": 240, "s": 1.04, "pose": "stand", "face": "smug", "at": "penny", "pop": 1}],
+     ["hur", {"x": 760, "s": 0.88, "pose": "hips", "face": "focus", "at": "little", "pop": 1, "flip": 1}],
+     ["text", {"s": "WEBBER", "x": -760, "y": -1090, "px": 125, "col": "cap", "pop": 1, "at": "chris"}],
+     ["text", {"s": "HILL", "x": -260, "y": -1090, "px": 125, "col": "cap", "pop": 1, "at": "grant"}],
+     ["text", {"s": "PENNY", "x": 240, "y": -1090, "px": 125, "col": "cap", "pop": 1, "at": "penny"}],
+     ["text", {"s": "HURLEY", "x": 760, "y": -1090, "px": 125, "col": "cap", "pop": 1, "at": "bobby"}]]}]},
+  {"type": "toon", "narration": "The superstars have a luxury bus. The kids come on a school bus. They think, it's just practice. But an hour before, somebody tells them: there's going to be a real game. With referees. And a clock. Then they get two minutes to warm up.", "shots": [
+    {"bg": {"place": "road", "time": "day"}, "cam": [0, -560, 0.86], "snd": [["cc0:pop-1", "luxury", 0.4], ["cc0:pop-2", "school", 0.4]], "items": [
+     ["bus", {"x": -680, "y": 0, "s": 0.8, "col": "#F5B921", "stripe": "#26232F"}],
+     ["bus", {"x": 620, "y": 0, "s": 1.25, "col": "#26232F", "stripe": "#F0C84A"}],
+     ["text", {"s": "SCHOOL BUS", "x": -600, "y": -1090, "px": 130, "col": "cap", "pop": 1, "at": "school"}],
+     ["text", {"s": "LUXURY BUS", "x": 560, "y": -1090, "px": 130, "col": "cap", "pop": 1, "at": "luxury"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.93], "hit": "real", "snd": [["whistle", "referees", 0.5], ["cc0:clock-tick", "clock", 0.5]], "items": [
+     ["rwi", {"x": -620, "s": 1.06, "pose": [[0, "hold"], ["real", "point"]], "face": "focus"}],
+     ["hil", {"x": 60, "s": 1.0, "pose": [[0, "stand"], ["real", "omg"]], "face": [[0, "happy"], ["real", "shock"]], "flip": 1}],
+     ["hur", {"x": 460, "s": 0.86, "pose": [[0, "stand"], ["real", "omg"]], "face": [[0, "happy"], ["real", "shock"]], "flip": 1}],
+     ["hou", {"x": 860, "s": 1.0, "pose": [[0, "stand"], ["real", "omg"]], "face": [[0, "happy"], ["real", "shock"]], "flip": 1}],
+     ["text", {"s": "A REAL GAME", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "real"}]]},
+    {"at": "then", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "two", 0.6], ["cc0:clock-tick", "minutes", 0.6]], "items": [
+     ["hil", {"x": -560, "s": 1.02, "pose": "run", "face": "worry"}],
+     ["hur", {"x": 0, "s": 0.88, "pose": "run", "face": "worry"}],
+     ["hou", {"x": 540, "s": 1.02, "pose": "dip", "face": "worry"}],
+     ["text", {"s": "2 MINUTES!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "two"}]]}]},
+  {"type": "toon", "narration": "In the locker room, their coach hands out the jobs. And he says: Grant, you've got Jordan. The kid's nineteen. He's supposed to guard the best player on the planet.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.95], "hit": "jordan", "snd": [["cc0:dry-thud", "jordan", 0.6]], "items": [
+     ["rwi", {"x": -420, "s": 0.98, "pose": "point", "face": "focus"}],
+     ["hil", {"x": 420, "s": 1.0, "pose": [[0, "stand"], ["jordan", "omg"]], "face": [[0, "flat"], ["jordan", "shock"]], "flip": 1}],
+     ["bubble", {"s": "YOU'VE GOT|JORDAN", "x": -520, "y": -1030, "px": 125, "pop": 1, "at": "you've"}]]},
+    {"at": "kid's", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "guard", 0.5]], "items": [
+     ["hil", {"x": -380, "s": 1.0, "pose": "stand", "face": "worry"}],
+     ["mj", {"x": 400, "s": 1.2, "pose": "hips", "face": "smug", "flip": 1}],
+     ["text", {"s": "GOOD LUCK.", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "planet"}]]}]},
+  {"type": "toon", "narration": "And then, it starts. Bobby Hurley just runs past everybody. Allan Houston makes one three after another. And nobody can stop Chris Webber. The Dream Team smiles. Then they stop smiling. The kids are twelve points ahead! And Chuck Daly, the coach of the superstars, has to call a timeout. Remember that timeout.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["whistle", "starts", 0.6], ["boom", "runs", 0.5], ["boom", "past", 0.5]], "items": [
+     ["ewi", {"x": 500, "s": 1.12, "pose": [[0, "goalie"], ["runs", "omg"]], "face": [[0, "focus"], ["runs", "shock"]], "flip": 1}],
+     ["mag", {"x": -40, "s": 1.06, "pose": [[0, "goalie"], ["runs", "omg"]], "face": [[0, "focus"], ["runs", "shock"]], "flip": 1}],
+     ["hur", {"x": [[0, -950], ["runs", -800], ["end", 1000]], "s": 0.88, "pose": "run", "face": "yell"}],
+     ["ball", {"kind": "hoops", "size": 54, "x": [[0, -880], ["runs", -730], ["end", 1070]], "y": -120}],
+     ["text", {"s": "HURLEY!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "hurley"}]]},
+    {"at": "allan", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["swish", "makes+.8", 0.7], ["swish", "another", 0.6]], "items": [
+     ["hou", {"x": -560, "s": 1.04, "pose": [[0, "windup"], ["makes", "shoot"]], "face": "focus"}],
+     ["group", {"x": 60, "y": 0, "s": 1, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "at": "makes", "fly": ["makes", "makes+.8", [-480, -760], [460, -1040], 240]}],
+     ["text", {"s": "3 + 3 + 3", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "three"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["boom", "stop", 0.6]], "items": [
+     ["web", {"x": 0, "s": 1.14, "pose": "hold", "face": "yell"}],
+     ["mal", {"x": -520, "s": 1.1, "pose": "push", "face": "angry"}],
+     ["bar", {"x": 540, "s": 1.08, "pose": "push", "face": "angry", "flip": 1}],
+     ["text", {"s": "CHRIS WEBBER", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "chris"}]]},
+    {"at": "the", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.94], "hit": "twelve", "snd": [["cc0:downlifter-2s", "stop#2", 0.5], ["cc0:error-buzz-soft", "twelve", 0.5]], "items": [
+     ["mag", {"x": -600, "s": 1.06, "pose": [[0, "arms"], ["stop#2", "stand"]], "face": [[0, "happy"], ["stop#2", "shock"]]}],
+     ["mj", {"x": 0, "s": 1.08, "pose": [[0, "hips"], ["stop#2", "cross"]], "face": [[0, "smug"], ["stop#2", "angry"]]}],
+     ["bir", {"x": 600, "s": 1.08, "pose": [[0, "arms"], ["stop#2", "grab"]], "face": [[0, "happy"], ["stop#2", "worry"]], "flip": 1}],
+     ["text", {"s": "-12", "x": 0, "y": -1090, "px": 270, "col": "bad", "pop": 1, "at": "twelve"}]]},
+    {"at": "chuck", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.96], "hit": "timeout", "snd": [["whistle", "timeout", 0.8]], "items": [
+     ["dal", {"x": 0, "s": 1.1, "pose": "yell", "face": "angry"}],
+     ["text", {"s": "TIMEOUT!", "x": 0, "y": -1090, "px": 270, "col": "cap", "pop": 1, "at": "timeout"}]]}]},
+  {"type": "toon", "narration": "It doesn't help. Sixty-two to fifty-four. For the kids! The greatest team of all time has lost. To boys, who still have homework.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [[0, [0, -520, 0.92]], ["end", [0, -520, 1.02], "lin"]], "hit": "kids", "snd": [["cc0:impact-soft-1", "sixty-two", 0.7], ["crowd", "kids", 0.6]], "items": [
+     ["group", {"x": 0, "y": -240, "s": 1.1, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "54", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "62", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]},
+    {"at": "the", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:success-3", "boys", 0.4]], "items": [
+     ["mj", {"x": -520, "s": 1.06, "pose": "cross", "face": "angry"}],
+     ["hil", {"x": 240, "s": 1.02, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["hur", {"x": 700, "s": 0.88, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["mug", {"x": 470, "y": -520, "s": 0.01}],
+     ["text", {"s": "KIDS WIN!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "boys"}]]}]},
+  {"type": "toon", "narration": "And now, there's a problem. The reporters are in front of the door. If they see that, it's the biggest story in the world. So Daly has the score taken down. And only then, the door opens. Later, a newspaper writes: they lost by eight. But where's the proof? There's only one tape. And it disappears.", "chapter": "Wipe it off", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -560, 0.94], "snd": [["cc0:stinger-serious-low", "problem", 0.5]], "items": [
+     ["group", {"x": 0, "y": -320, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "54", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "62", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["dal", {"x": -840, "s": 1.04, "pose": [[0, "stand"], ["problem", "omg"]], "face": [[0, "flat"], ["problem", "shock"]]}]]},
+    {"at": "the", "bg": {"place": "room", "wall": "#3A5A8A", "floor": "#22344E", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["cc0:impact-wood-light", "door", 0.5], ["cc0:impact-wood-light", "see", 0.5]], "items": [
+     ["door", {"x": 0, "y": 0, "s": 1.2}],
+     ["re1", {"x": -820, "s": 1.02, "pose": "hold", "face": "flat"}],
+     ["re2", {"x": -420, "s": 1.0, "pose": "think", "face": "flat"}],
+     ["re3", {"x": 480, "s": 1.02, "pose": "read", "face": "flat", "flip": 1}],
+     ["re4", {"x": 880, "s": 1.0, "pose": "hold", "face": "flat", "flip": 1}],
+     ["text", {"s": "THE PRESS", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "reporters"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -560, 0.93], "hit": "taken", "snd": [["cc0:switch-1", "taken+.4", 0.7], ["cc0:dry-thud", "door#2", 0.5]], "items": [
+     ["group", {"x": 0, "y": -320, "s": 1, "to": "taken+.4", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "54", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "62", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -320, "s": 1, "at": "taken+.4", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["dal", {"x": -820, "s": 1.04, "pose": "point", "face": "yell"}],
+     ["jan", {"x": 820, "s": 1.0, "pose": "lift", "face": "worry", "flip": 1}]]},
+    {"at": "later", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:page-turn", "newspaper", 0.5], ["cc0:question", "proof", 0.5]], "items": [
+     ["paper", {"x": 0, "y": -430, "w": 1060, "h": 780, "top": "LOS ANGELES", "head": "STARS LOSE|BY 8?", "px": 200, "rows": 3}],
+     ["text", {"s": "PROOF?", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "proof"}]]},
+    {"at": "there's#2", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [0, -560, 0.95], "snd": [["cc0:pop-1", "one", 0.4], ["cc0:whoosh-soft", "disappears", 0.6]], "items": [
+     ["group", {"x": 0, "y": [[0, -440], ["disappears", -440], ["end", 900]], "s": 1.25, "items": [["stage", {"x": 0, "y": 160, "w": 640, "h": 340, "col": "#26232F"}], ["stage", {"x": 0, "y": 40, "w": 500, "h": 110, "col": "#F4F6FB"}], ["text", {"s": "JUNE 1992", "x": 0, "y": 10, "px": 84, "col": "#26232F", "sw": 0, "pop": 0}], ["patch", {"x": -130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": 130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": -130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}], ["patch", {"x": 130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}]]}],
+     ["text", {"s": "THE ONLY TAPE", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "one", "to": "disappears"}],
+     ["text", {"s": "GONE.", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "disappears+.5"}]]}]},
+  {"type": "toon", "narration": "That evening, everybody's in the same hotel. And the kids are feeling great. A little too great. One of them, Rodney Rogers, sees Larry Bird. And he says to him: Larry, you haven't made a jump shot since {1984|eighty-four}! Bird hears it. And Magic Johnson hears it, too. Uh-oh.", "shots": [
+    {"bg": {"place": "room", "wall": "#B98A4A", "floor": "#5E3A22", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["cc0:success-3", "great", 0.35]], "items": [
+     ["hur", {"x": -780, "s": 0.88, "pose": "cheer", "face": "happy"}],
+     ["web", {"x": -300, "s": 1.1, "pose": "arms", "face": "happy"}],
+     ["hou", {"x": 240, "s": 1.02, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["hil", {"x": 720, "s": 1.02, "pose": "arms", "face": "happy", "flip": 1}],
+     ["confetti", {}],
+     ["text", {"s": "WE BEAT THEM!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "great"}]]},
+    {"at": "one", "bg": {"place": "room", "wall": "#B98A4A", "floor": "#5E3A22", "panels": 1}, "cam": [0, -600, 0.95], "hit": "1984", "snd": [["cc0:pop-2", "haven't", 0.5]], "items": [
+     ["rod", {"x": -420, "s": 1.0, "pose": [[0, "stand"], ["haven't", "point"]], "face": [[0, "happy"], ["haven't", "yell"]]}],
+     ["bis", {"x": 440, "s": 1.04, "pose": "stand", "face": "flat", "flip": 1}],
+     ["bubble", {"s": "NO JUMP SHOT|SINCE '84!", "x": -520, "y": -1030, "px": 120, "pop": 1, "at": "haven't"}]]},
+    {"at": "bird#2", "bg": {"place": "dark", "col": "#2F9A6A"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.12], "lin"]], "snd": [["cc0:stinger-serious-low", "hears", 0.6]], "items": [
+     ["bis", {"x": 0, "s": 1.9, "pose": "stand", "face": "focus", "y": 760}],
+     ["text", {"s": "UH-OH.", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "uh-oh"}]]}]},
+  {"type": "toon", "narration": "The next day, they play again. And now the superstars are awake. Grant Hill says: we couldn't even get the ball over half court. Magic Johnson keeps passing to Larry Bird. And Bird tells Rogers every time, what he's about to do. Then he does it. And scores. Again, and again, and again.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["whistle", "again", 0.6]], "items": [
+     ["mj", {"x": -520, "s": 1.08, "pose": "goalie", "face": "angry"}],
+     ["pip", {"x": 40, "s": 1.08, "pose": "goalie", "face": "angry"}],
+     ["hil", {"x": 640, "s": 1.0, "pose": "stand", "face": "worry", "flip": 1}],
+     ["text", {"s": "DAY 2", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "next"}]]},
+    {"at": "grant", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["boom", "couldn't", 0.6]], "items": [
+     ["hil", {"x": -200, "s": 1.02, "pose": [[0, "dip"], ["couldn't", "grab"]], "face": [[0, "worry"], ["couldn't", "scream"]]}],
+     ["mj", {"x": -560, "s": 1.08, "pose": "push", "face": "angry"}],
+     ["pip", {"x": 260, "s": 1.08, "pose": "push", "face": "angry", "flip": 1}],
+     ["ewi", {"x": 700, "s": 1.12, "pose": "goalie", "face": "focus", "flip": 1}],
+     ["text", {"s": "NO WAY OUT", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "half"}]]},
+    {"at": "magic", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["boom", "passing", 0.5], ["cc0:pop-1", "tells", 0.4]], "items": [
+     ["mag", {"x": -700, "s": 1.08, "pose": [[0, "hold"], ["passing", "push"]], "face": "happy"}],
+     ["bir", {"x": 60, "s": 1.1, "pose": [[0, "stand"], ["tells", "point"]], "face": "smug"}],
+     ["rog", {"x": 640, "s": 1.06, "pose": "goalie", "face": "worry", "flip": 1}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "at": "passing", "fly": ["passing", "larry", [-600, -520], [0, -520], 120]}],
+     ["bubble", {"s": "LEFT, THEN IN.", "x": 100, "y": -1100, "px": 125, "pop": 1, "at": "tells", "tail": -1}]]},
+    {"at": "then", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.93], "hit": "scores", "snd": [["swish", "scores", 0.7], ["swish", "again#3", 0.6], ["swish", "again#4", 0.6]], "items": [
+     ["bir", {"x": -420, "s": 1.1, "pose": [[0, "windup"], ["does", "shoot"]], "face": "focus"}],
+     ["rog", {"x": 100, "s": 1.06, "pose": "omg", "face": "shock", "flip": 1}],
+     ["group", {"x": 160, "y": 0, "s": 1, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "at": "does", "fly": ["does", "scores", [-330, -780], [560, -1040], 260]}],
+     ["text", {"s": "AGAIN!", "x": -420, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "again#2"}]]}]},
+  {"type": "toon", "narration": "Final score: a hundred and two, to fifty-five. And on his way out, Larry Bird stops next to Rogers one last time. He says: well, young fella. Did that look like {1984|eighty-four}?", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -520, 0.95], "hit": "two", "snd": [["cc0:impact-soft-1", "two", 0.7], ["crowd", "fifty-five", 0.5]], "items": [
+     ["group", {"x": 0, "y": -240, "s": 1.1, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "102", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "55", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "1984", "snd": [["cc0:stinger-pizzicato-short", "1984", 0.6]], "items": [
+     ["bir", {"x": -380, "s": 1.04, "pose": [[0, "walk"], ["stops", "hips"]], "face": "smug"}],
+     ["rog", {"x": 440, "s": 1.02, "pose": "cover", "face": "sad", "flip": 1}],
+     ["bubble", {"s": "LOOK LIKE|'84?", "x": -460, "y": -1030, "px": 125, "pop": 1, "at": "look"}]]}]},
+  {"type": "toon", "narration": "But one question's left. How could they lose at all? Twenty years later, the assistant coach says something incredible. Mike Krzyzewski. He says: Chuck Daly threw that game. He lost on purpose. And one theory says: that's why he left Michael Jordan on the bench so long.", "chapter": "On purpose?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.95], "snd": [["cc0:question", "how", 0.5]], "items": [
+     ["dal", {"x": 0, "s": 1.12, "pose": [[0, "think"], ["lose", "shrug"]], "face": [[0, "flat"], ["lose", "smug"]]}],
+     ["text", {"s": "BUT HOW?!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "how"}]]},
+    {"at": "twenty", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "mike", 0.4]], "items": [
+     ["kry", {"x": 0, "s": 1.1, "pose": "hold", "face": "flat"}],
+     ["table", {"x": 0, "y": 80, "w": 800, "h": 270, "col": "#8A5A34"}],
+     ["text", {"s": "COACH K", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "mike"}]]},
+    {"at": "he", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "hit": "purpose", "snd": [["cc0:stinger-hit-short", "threw", 0.5]], "items": [
+     ["kry", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["purpose", "focus"]], "y": 760}],
+     ["text", {"s": "ON PURPOSE!", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "purpose"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -560, 0.96], "snd": [["cc0:clock-tick", "bench", 0.5]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 900, "h": 190, "col": "#8A5A34"}],
+     ["mj", {"x": 0, "s": 1.06, "pose": "sit", "face": "angry", "y": -10}],
+     ["text", {"s": "NOT TODAY?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "bench"}]]}]},
+  {"type": "toon", "narration": "Why? So the superstars learn something: you can be beaten. Grant Hill doesn't believe it. He says: I love Coach K. But I'm not buying that. And Chuck Daly? We can't ask him any more. He took the answer with him.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.93], "hit": "beaten", "snd": [["cc0:dry-thud", "beaten", 0.5]], "items": [
+     ["dal", {"x": -620, "s": 1.06, "pose": "point", "face": "focus"}],
+     ["mj", {"x": 160, "s": 1.04, "pose": "stand", "face": "worry", "flip": 1}],
+     ["mag", {"x": 560, "s": 1.06, "pose": "think", "face": "worry", "flip": 1}],
+     ["bar", {"x": 940, "s": 1.04, "pose": "stand", "face": "shy", "flip": 1}],
+     ["text", {"s": "YOU CAN BE BEATEN", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "beaten"}]]},
+    {"at": "grant", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-2", "not", 0.4]], "items": [
+     ["his", {"x": 0, "s": 1.1, "pose": [[0, "shrug"], ["not", "cross"]], "face": [[0, "happy"], ["not", "smug"]]}],
+     ["text", {"s": "I'M NOT BUYING IT", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "not"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#F0B429"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:stinger-calm-pad", "ask", 0.5]], "items": [
+     ["dal", {"x": 0, "s": 1.1, "pose": "hips", "face": "smug"}],
+     ["text", {"s": "???", "x": 0, "y": -1090, "px": 290, "col": "cap", "pop": 1, "at": "ask"}]]}]},
+  {"type": "toon", "narration": "Then it gets serious. Before the Olympics, there's a tournament in Oregon. The first opponent's Cuba. But before the game, the Cubans have one wish. A photo with everybody! Then they lose by {79|seventy-nine} points. And their coach is happy anyway. He says: now we can take a beautiful photo home.", "chapter": "The best game nobody saw", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["crowd", "tournament", 0.4]], "items": [
+     ["mj", {"x": -560, "s": 1.06, "pose": "hips", "face": "smug"}],
+     ["mag", {"x": 0, "s": 1.08, "pose": "arms", "face": "happy"}],
+     ["cu1", {"x": 620, "s": 1.0, "pose": "stand", "face": "shy", "flip": 1}],
+     ["text", {"s": "FIRST OPPONENT: CUBA", "x": 0, "y": -1090, "px": 155, "col": "cap", "pop": 1, "at": "cuba"}]]},
+    {"at": "but", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.93], "snd": [["cc0:switch-1", "photo", 0.7], ["cc0:switch-1", "everybody", 0.7]], "items": [
+     ["cu1", {"x": -800, "s": 1.0, "pose": "cheer", "face": "happy"}],
+     ["mag", {"x": -400, "s": 1.06, "pose": "arms", "face": "happy"}],
+     ["cu2", {"x": 0, "s": 1.0, "pose": "cheer", "face": "happy"}],
+     ["mj", {"x": 400, "s": 1.06, "pose": "hips", "face": "smug", "flip": 1}],
+     ["cu3", {"x": 800, "s": 1.0, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["text", {"s": "PHOTO FIRST!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "photo"}]]},
+    {"at": "then#2", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "hit": "79", "snd": [["cc0:downlifter-2s", "79", 0.5]], "items": [
+     ["cu1", {"x": -460, "s": 1.0, "pose": "cover", "face": "tired"}],
+     ["bar", {"x": 400, "s": 1.1, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["text", {"s": "-79", "x": 0, "y": -1090, "px": 330, "col": "bad", "pop": 1, "at": "79"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-win-strings", "happy", 0.4]], "items": [
+     ["cuc", {"x": -380, "s": 1.06, "pose": "hold", "face": "happy"}],
+     ["group", {"x": 420, "y": -480, "s": 1, "items": [["stage", {"x": 0, "y": 300, "w": 900, "h": 620, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": 220, "w": 820, "h": 500, "col": "#4E8ED0"}], ["cu2", {"x": -230, "s": 0.42, "pose": "cheer", "face": "happy", "y": 210}], ["mag", {"x": 0, "s": 0.45, "pose": "arms", "face": "happy", "y": 210}], ["mj", {"x": 230, "s": 0.45, "pose": "hips", "face": "smug", "y": 210}]]}],
+     ["text", {"s": "BEST. DAY. EVER.", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "happy"}]]}]},
+  {"type": "toon", "narration": "One month later. Monte Carlo. The team's getting ready for the Olympics. With casinos, beaches, and dinner with a prince. Reporters ask Daly: do the players have to be in bed at a certain time? He says: no. Because then I'd have to stick to it, too.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7FC4EE", "#1D4F8A"]}, "cam": [0, -560, 0.93], "snd": [["cc0:stinger-sax-short", "monte", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 40, "w": 2600, "h": 260, "col": "#2F8FC8"}],
+     ["stage", {"x": -560, "y": -180, "w": 420, "h": 640, "col": "#F2D8B0"}],
+     ["stage", {"x": -60, "y": -180, "w": 380, "h": 820, "col": "#F4E8D0"}],
+     ["stage", {"x": 440, "y": -180, "w": 460, "h": 560, "col": "#E8C49A"}],
+     ["stage", {"x": -680, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -680, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -560, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -560, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -440, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -440, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -160, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -160, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -60, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": -60, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 40, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 40, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 320, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 320, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 440, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 440, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 560, "y": -300, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["stage", {"x": 560, "y": -470, "w": 60, "h": 90, "col": "#4E6E8E"}],
+     ["text", {"s": "MONTE CARLO", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "monte"}]]},
+    {"at": "reporters", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.95], "snd": [["cc0:question", "bed", 0.4]], "items": [
+     ["re1", {"x": -420, "s": 1.02, "pose": "hold", "face": "flat"}],
+     ["das", {"x": 420, "s": 1.06, "pose": "think", "face": "flat", "flip": 1}],
+     ["bubble", {"s": "BED TIME?", "x": -420, "y": -1070, "px": 145, "pop": 1, "at": "bed"}]]},
+    {"at": "he", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-2", 0.1, 0.4], ["cc0:stinger-sax-short", "stick", 0.3]], "items": [
+     ["das", {"x": 0, "s": 1.08, "pose": "shrug", "face": "happy"}],
+     ["text", {"s": "NO!", "x": 0, "y": -1090, "px": 270, "col": "cap", "pop": 1, "at": 0}]]}]},
+  {"type": "toon", "narration": "But one morning, he locks the gym. No fans. No reporters. Just one single camera. And he splits up his team. Magic Johnson against Michael Jordan. Magic gets a lead. And he talks, and talks, and talks. That's a mistake.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "hit": "locks", "snd": [["cc0:dry-thud", "locks", 0.7], ["cc0:switch-1", "camera", 0.4]], "items": [
+     ["door", {"x": -560, "y": 0, "s": 1.15}],
+     ["cross", {"x": -560, "y": -330, "size": 240, "at": "no", "pop": 1}],
+     ["dal", {"x": 120, "s": 1.06, "pose": "cross", "face": "smug"}],
+     ["cam", {"x": 720, "s": 1.0, "pose": "hold", "face": "focus", "flip": 1}],
+     ["camera", {"x": 560, "y": -520, "s": 0.8}],
+     ["text", {"s": "LOCKED!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "locks"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "magic", 0.4], ["cc0:pop-2", "jordan", 0.4]], "items": [
+     ["mab", {"x": -460, "s": 1.1, "pose": "hips", "face": "smug"}],
+     ["mjw", {"x": 460, "s": 1.08, "pose": "hips", "face": "smug", "flip": 1}],
+     ["text", {"s": "MAGIC", "x": -460, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "magic"}],
+     ["text", {"s": "JORDAN", "x": 460, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "jordan"}]]},
+    {"at": "magic#2", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "hit": "mistake", "snd": [["boom", "lead", 0.4], ["cc0:stinger-serious-low", "mistake", 0.6]], "items": [
+     ["mab", {"x": -460, "s": 1.1, "pose": [[0, "hips"], ["talks", "yell"]], "face": [[0, "smug"], ["talks", "happy"]]}],
+     ["mjw", {"x": 460, "s": 1.08, "pose": "cross", "face": "angry", "flip": 1}],
+     ["bubble", {"s": "BLA BLA BLA!", "x": -480, "y": -1080, "px": 140, "pop": 1, "at": "talks"}]]}]},
+  {"type": "toon", "narration": "Now Jordan's angry. He takes over the game. He even tells the referee, what to whistle. Forty to thirty-six. For Jordan! Then he says to Magic and Bird: guys, there's a new sheriff in town. Magic's furious for hours. And Jordan sings on the bus. He says, it's the best game, he was ever in. And there were no fans at all.", "shots": [
+    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["boom", "takes", 0.6], ["swish", "game", 0.6]], "items": [
+     ["group", {"x": 100, "y": 0, "s": 1, "items": [["hoop", {}]]}],
+     ["mjw", {"x": [[0, -900], ["takes", -700], ["end", 330]], "s": 1.08, "pose": [[0, "run"], ["takes+1.1", "shoot"]], "face": "angry", "y": [[0, 0], ["takes+.8", 0], ["takes+1.4", -160], ["end", -160]]}],
+     ["mab", {"x": -420, "s": 1.06, "pose": "omg", "face": "shock"}],
+     ["text", {"s": "NOW HE'S ANGRY", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "angry"}]]},
+    {"at": "he#2", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.95], "hit": "forty", "snd": [["whistle", "whistle", 0.7], ["cc0:success-2", "jordan", 0.4]], "items": [
+     ["mjw", {"x": -340, "s": 1.08, "pose": "point", "face": "angry"}],
+     ["ref", {"x": 420, "s": 1.04, "pose": "hold", "face": "worry", "flip": 1}],
+     ["text", {"s": "40 : 36", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "forty"}]]},
+    {"at": "then", "bg": {"place": "road", "time": "day"}, "cam": [0, -600, 0.96], "hit": "sheriff", "snd": [["cc0:stinger-win-brass", "sheriff", 0.5]], "items": [
+     ["she", {"x": 0, "s": 1.12, "pose": [[0, "hips"], ["sheriff", "arms"]], "face": "smug"}],
+     ["text", {"s": "THE NEW SHERIFF", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "sheriff"}]]},
+    {"at": "magic's", "bg": {"place": "room", "wall": "#3A4A6A", "floor": "#22304A"}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-2", "sings", 0.4]], "items": [
+     ["stage", {"x": -1000, "y": -560, "w": 360, "h": 300, "col": "#8FC4E8"}],
+     ["stage", {"x": -500, "y": -560, "w": 360, "h": 300, "col": "#8FC4E8"}],
+     ["stage", {"x": 0, "y": -560, "w": 360, "h": 300, "col": "#8FC4E8"}],
+     ["stage", {"x": 500, "y": -560, "w": 360, "h": 300, "col": "#8FC4E8"}],
+     ["stage", {"x": 1000, "y": -560, "w": 360, "h": 300, "col": "#8FC4E8"}],
+     ["mab", {"x": -480, "s": 1.06, "pose": "cross", "face": "angry"}],
+     ["mjw", {"x": 420, "s": 1.06, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["bubble", {"s": "LA LA LA!", "x": 430, "y": -1090, "px": 150, "pop": 1, "at": "sings", "tail": -1}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.93], "snd": [["cc0:stinger-pizzicato-short", "fans", 0.5]], "items": [
+     ["mjw", {"x": 0, "s": 1.08, "pose": "hips", "face": "happy"}],
+     ["text", {"s": "FANS: 0", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "fans"}]]}]},
+  {"type": "toon", "narration": "And then, Barcelona. The other athletes sleep in the Olympic village. The Dream Team has its own hotel. And in front of it, the streets are full. Chuck Daly says: it's like Elvis and the Beatles put together.", "chapter": "Zero timeouts", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -580, 0.9], "snd": [["cc0:pop-1", "barcelona", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 900, "h": 1050, "col": "#E8C49A"}],
+     ["stage", {"x": 0, "y": -1010, "w": 980, "h": 70, "col": "#B9854A"}],
+     ["text", {"s": "HOTEL", "x": 0, "y": -850, "px": 170, "col": "#22305E", "sw": 0, "pop": 0}],
+     ["stage", {"x": -300, "y": -420, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": -300, "y": -620, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": -100, "y": -420, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": -100, "y": -620, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": 100, "y": -420, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": 100, "y": -620, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": 300, "y": -420, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": 300, "y": -620, "w": 110, "h": 150, "col": "#4E6E8E"}],
+     ["stage", {"x": 0, "y": 0, "w": 200, "h": 280, "col": "#6B4326"}],
+     ["text", {"s": "BARCELONA", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "barcelona"}]]},
+    {"at": "and#2", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "hit": "elvis", "snd": [["crowd", "streets", 0.7]], "items": [
+     ["w0", {"x": -880, "s": 0.95, "pose": "cheer", "face": "yell"}],
+     ["w1", {"x": -440, "s": 0.95, "pose": "cheer", "face": "yell"}],
+     ["w2", {"x": 0, "s": 0.95, "pose": "cheer", "face": "yell"}],
+     ["w3", {"x": 440, "s": 0.95, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["w4", {"x": 880, "s": 0.95, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["das", {"x": 0, "s": 0.01, "pose": "stand", "face": "flat"}],
+     ["text", {"s": "ELVIS + BEATLES", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "elvis"}]]}]},
+  {"type": "toon", "narration": "The first opponent's Angola. {116|A hundred and sixteen} to {48|forty-eight}. At one point, the Dream Team scores {46|forty-six} points. And Angola? One. But the opponents aren't sad. They want photos! A player from Lithuania's sitting on the bench. His team's {45|forty-five} points behind. And he's taking pictures of his idols. Years later, he runs the Chicago Bulls.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.94], "hit": "116", "snd": [["crowd", "116", 0.7]], "items": [
+     ["ang", {"x": -420, "s": 1.02, "pose": [[0, "stand"], ["48", "cover"]], "face": "shock"}],
+     ["bar", {"x": 440, "s": 1.02, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["text", {"s": "116 : 48", "x": 0, "y": -1090, "px": 270, "col": "cap", "pop": 1, "at": "116"}]]},
+    {"at": "at", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.94], "hit": "46", "snd": [["cc0:impact-soft-1", "46", 0.6], ["cc0:pop-1", "one#2", 0.5]], "items": [
+     ["bar", {"x": -420, "s": 0.62, "pose": "cheer", "face": "yell"}],
+     ["mal", {"x": -100, "s": 0.6, "pose": "cheer", "face": "happy"}],
+     ["ang", {"x": 420, "s": 0.58, "pose": "cover", "face": "sad", "flip": 1}],
+     ["text", {"s": "46", "x": -400, "y": -640, "px": 460, "col": "#F4F6FB", "sw": 0, "pop": 0, "at": "46"}],
+     ["text", {"s": ":", "x": 0, "y": -660, "px": 360, "col": "#F4F6FB", "sw": 0, "pop": 0, "at": "46"}],
+     ["text", {"s": "1", "x": 400, "y": -640, "px": 460, "col": "#F4F6FB", "sw": 0, "pop": 0, "at": "one#2"}]]},
+    {"at": "but", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "photos", 0.6]], "items": [
+     ["ang", {"x": -760, "s": 1.0, "pose": "cheer", "face": "happy"}],
+     ["ltb", {"x": -300, "s": 1.04, "pose": "cheer", "face": "happy"}],
+     ["mag", {"x": 180, "s": 1.08, "pose": "arms", "face": "happy", "flip": 1}],
+     ["mj", {"x": 660, "s": 1.06, "pose": "hips", "face": "smug", "flip": 1}],
+     ["text", {"s": "SAY CHEESE!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "photos"}]]},
+    {"at": "a", "bg": {"place": "arena", "flash": 1}, "cam": [0, -560, 0.95], "snd": [["cc0:switch-1", "pictures", 0.6], ["cc0:switch-1", "idols", 0.6]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 900, "h": 190, "col": "#8A5A34"}],
+     ["kar", {"x": 0, "s": 1.04, "pose": "sit", "face": "happy", "y": -10}],
+     ["camera", {"x": 230, "y": -430, "s": 0.8}],
+     ["text", {"s": "-45, BUT HAPPY", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "45"}]]},
+    {"at": "years", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "hit": "chicago", "snd": [["cc0:success-1", "chicago", 0.4]], "items": [
+     ["kas", {"x": 0, "s": 1.1, "pose": "hips", "face": "smug"}],
+     ["table", {"x": 0, "y": 80, "w": 800, "h": 270, "col": "#8A5A34"}],
+     ["text", {"s": "BOSS OF THE BULLS", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "chicago"}]]}]},
+  {"type": "toon", "narration": "Only for one man, it's really no fun. Toni Kukoc from Croatia. He's the best player in Europe. And the boss of the Chicago Bulls wants him. He even asks Jordan to call him. That annoys Jordan and Pippen. So they chase him over the whole court. Kukoc makes four points. He says: I've never seen that kind of defense before. Later, the three of them win three titles together.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "toni", 0.4]], "items": [
+     ["kuk", {"x": 0, "s": 1.14, "pose": "hips", "face": "happy"}],
+     ["text", {"s": "TONI KUKOC", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "toni"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "call", 0.4], ["cc0:stinger-serious-low", "annoys", 0.5]], "items": [
+     ["kra", {"x": -460, "s": 0.98, "pose": "arms", "face": "happy"}],
+     ["mjs", {"x": 300, "s": 1.08, "pose": "cross", "face": "angry", "flip": 1}],
+     ["pis", {"x": 760, "s": 1.08, "pose": "cross", "face": "angry", "flip": 1}],
+     ["bubble", {"s": "CALL TONI!", "x": -480, "y": -1040, "px": 140, "pop": 1, "at": "call"}]]},
+    {"at": "so", "bg": {"place": "arena"}, "cam": [0, -600, 0.93], "snd": [["cc0:whoosh-short", "chase", 0.6], ["crowd", "court", 0.5]], "items": [
+     ["kuk", {"x": [[0, -300], ["end", 500]], "s": 1.1, "pose": "run", "face": "scream"}],
+     ["mj", {"x": [[0, -650], ["end", 130]], "s": 1.08, "pose": "run", "face": "angry"}],
+     ["pip", {"x": [[0, -1000], ["end", -240]], "s": 1.1, "pose": "run", "face": "angry"}],
+     ["text", {"s": "RUN, TONI!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "chase"}]]},
+    {"at": "kukoc#2", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [0, -600, 0.95], "snd": [["cc0:downlifter-2s", "four", 0.4]], "items": [
+     ["kuk", {"x": 0, "s": 1.12, "pose": [[0, "grab"], ["i've", "omg"]], "face": [[0, "tired"], ["i've", "shock"]]}],
+     ["text", {"s": "4 POINTS", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "four"}]]},
+    {"at": "later", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.93], "hit": "titles", "snd": [["crowd", "titles", 0.7]], "items": [
+     ["kub", {"x": -560, "s": 1.1, "pose": "cheer", "face": "happy"}],
+     ["mjb", {"x": 0, "s": 1.08, "pose": "cheer", "face": "happy"}],
+     ["pib", {"x": 560, "s": 1.1, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["confetti", {}],
+     ["text", {"s": "3 TITLES", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "titles"}]]}]},
+  {"type": "toon", "narration": "Eight games. Eight wins. By almost forty-four points, on average. And do you remember the timeout from California? In all of Barcelona, Chuck Daly doesn't call a single one. Zero! Then gold. And even there, there's one more trick. Their jackets are from Reebok. But Jordan's with Nike. So he covers the logo. With the American flag.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "hit": "eight#2", "snd": [["cc0:success-2", "eight#2", 0.4]], "items": [
+     ["text", {"s": "8 : 0", "x": 0, "y": -420, "px": 500, "col": "#F4F6FB", "sw": 0, "pop": 0, "at": "eight#2"}],
+     ["trophy", {"x": -800, "y": -120, "s": 1.0}],
+     ["trophy", {"x": 800, "y": -120, "s": 1.0}],
+     ["text", {"s": "+44 PER GAME", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "forty-four"}]]},
+    {"at": "and", "bg": {"place": "arena"}, "cam": [0, -600, 0.95], "hit": "zero", "snd": [["cc0:clock-tick", "timeout", 0.5], ["cc0:stinger-hit-short", "zero", 0.6]], "items": [
+     ["das", {"x": 0, "s": 1.1, "pose": [[0, "cross"], ["zero", "arms"]], "face": "smug"}],
+     ["text", {"s": "TIMEOUTS: 0", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "zero"}]]},
+    {"at": "then", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.92], "hit": "gold", "snd": [["cc0:stinger-win-brass", "gold", 0.5]], "items": [
+     ["stage", {"x": -640, "y": 0, "w": 420, "h": 130, "col": "#F4F6FB"}],
+     ["stage", {"x": 0, "y": 0, "w": 420, "h": 200, "col": "#F4F6FB"}],
+     ["stage", {"x": 640, "y": 0, "w": 420, "h": 90, "col": "#F4F6FB"}],
+     ["bag", {"x": -640, "s": 0.9, "pose": "cheer", "face": "happy", "y": -130}],
+     ["mjg", {"x": 0, "s": 0.9, "pose": "hips", "face": "smug", "y": -200}],
+     ["mgg", {"x": 640, "s": 0.9, "pose": "arms", "face": "happy", "y": -90, "flip": 1}],
+     ["text", {"s": "GOLD!", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "gold", "to": "even"}],
+     ["text", {"s": "REEBOK?", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "reebok"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.95], "hit": "flag", "snd": [["cc0:whoosh-soft", "covers", 0.5], ["cc0:pop-2", "flag", 0.4]], "items": [
+     ["mjg", {"x": 0, "s": 1.12, "pose": "hips", "face": "smug"}],
+     ["group", {"x": -70, "y": -560, "s": 0.62, "r": -10, "at": "flag", "pop": 1, "items": [["group", {"x": 0, "y": 120, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": 0, "y": -60, "w": 620, "h": 60, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -120, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": 0, "y": -180, "w": 620, "h": 60, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -240, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": 0, "y": -300, "w": 620, "h": 60, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -360, "w": 620, "h": 60, "col": "#C2322B"}], ["stage", {"x": -190, "y": -180, "w": 240, "h": 240, "col": "#2F4F9A"}], ["patch", {"x": -270, "y": -380, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -270, "y": -310, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -270, "y": -240, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -190, "y": -380, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -190, "y": -310, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -190, "y": -240, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -110, "y": -380, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -110, "y": -310, "w": 12, "h": 12, "col": "#F4F6FB"}], ["patch", {"x": -110, "y": -240, "w": 12, "h": 12, "col": "#F4F6FB"}]]}]]}],
+     ["text", {"s": "LOGO? GONE.", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "covers"}]]}]},
+  {"type": "toon", "narration": "Back then, {23|twenty-three} players in the NBA came from other countries. Twenty-five years later, it's {113|a hundred and thirteen}. The meat inspector was right. Kids all over the world had seen the Dream Team. And picked up a ball.", "chapter": "The tape in the box", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "hit": "113", "snd": [["cc0:pop-1", "23", 0.4], ["cc0:success-2", "113", 0.4]], "items": [
+     ["w0", {"x": -760, "s": 0.98, "pose": "cheer", "face": "happy", "at": "113", "pop": 1}],
+     ["w1", {"x": -380, "s": 0.98, "pose": "cheer", "face": "happy", "at": "113+0.12", "pop": 1}],
+     ["w2", {"x": 0, "s": 0.98, "pose": "cheer", "face": "happy", "at": "113+0.24", "pop": 1}],
+     ["w3", {"x": 380, "s": 0.98, "pose": "cheer", "face": "happy", "at": "113+0.36", "pop": 1}],
+     ["w4", {"x": 760, "s": 0.98, "pose": "cheer", "face": "happy", "at": "113+0.48", "pop": 1}],
+     ["w5", {"x": 0, "s": 1.0, "pose": "hips", "face": "smug", "to": "113"}],
+     ["text", {"s": "23", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "23", "to": "113"}],
+     ["text", {"s": "113", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "113"}]]},
+    {"at": "the#2", "bg": {"place": "room", "wall": "#DCE6EA", "floor": "#9AB0B8"}, "cam": [0, -560, 0.95], "snd": [["cc0:stinger-win-strings", "right", 0.4], ["boom", "ball", 0.5]], "items": [
+     ["stm", {"x": -420, "s": 1.08, "pose": "arms", "face": "happy"}],
+     ["w0", {"x": 300, "s": 0.72, "pose": "dip", "face": "happy", "flip": 1}],
+     ["w3", {"x": 760, "s": 0.72, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["ball", {"kind": "hoops", "size": 60, "x": 180, "y": -60}],
+     ["text", {"s": "HE WAS RIGHT!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "right"}]]}]},
+  {"type": "toon", "narration": "And the tape? The only one, that's left, was in a box. In a garage. Until the people making a movie about the kids found it. And there they are again: eight kids, who play too well. And a coach, who's looking at his superstars. And somehow, he doesn't look surprised at all.", "shots": [
+    {"bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -560, 1.0], "lin"]], "snd": [["cc0:question", "tape", 0.4]], "items": [
+     ["group", {"x": 0, "y": -440, "s": 1.25, "items": [["stage", {"x": 0, "y": 160, "w": 640, "h": 340, "col": "#26232F"}], ["stage", {"x": 0, "y": 40, "w": 500, "h": 110, "col": "#F4F6FB"}], ["text", {"s": "JUNE 1992", "x": 0, "y": 10, "px": 84, "col": "#26232F", "sw": 0, "pop": 0}], ["patch", {"x": -130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": 130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": -130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}], ["patch", {"x": 130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}]]}],
+     ["text", {"s": "ONLY ONE LEFT", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "only"}]]},
+    {"at": "in", "bg": {"place": "room", "wall": "#8A8F98", "floor": "#5A5F66"}, "cam": [0, -560, 0.93], "hit": "found", "snd": [["cc0:success-1", "found", 0.5]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 760, "h": 420, "col": "#C99A5A"}],
+     ["stage", {"x": 0, "y": -400, "w": 820, "h": 60, "col": "#B08040"}],
+     ["text", {"s": "OLD STUFF", "x": 0, "y": -170, "px": 120, "col": "#6B4326", "sw": 0, "pop": 0}],
+     ["group", {"x": 0, "y": [[0, -300], ["found", -300], ["found+.6", -620], ["end", -640]], "s": 0.8, "at": "found", "items": [["stage", {"x": 0, "y": 160, "w": 640, "h": 340, "col": "#26232F"}], ["stage", {"x": 0, "y": 40, "w": 500, "h": 110, "col": "#F4F6FB"}], ["text", {"s": "JUNE 1992", "x": 0, "y": 10, "px": 84, "col": "#26232F", "sw": 0, "pop": 0}], ["patch", {"x": -130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": 130, "y": 95, "w": 48, "h": 48, "col": "#E4EAF4"}], ["patch", {"x": -130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}], ["patch", {"x": 130, "y": 95, "w": 18, "h": 18, "col": "#26232F"}]]}],
+     ["mov", {"x": -820, "s": 1.02, "pose": [[0, "think"], ["found", "omg"]], "face": [[0, "flat"], ["found", "happy"]]}],
+     ["text", {"s": "FOUND!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "found"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#24406E", "floor": "#142444"}, "cam": [[0, [0, -560, 0.93]], ["end", [0, -560, 1.02], "lin"]], "snd": [["cc0:switch-1", 0.1, 0.5]], "items": [
+     ["tv", {"x": 0, "y": -330, "s": 1.35, "w": 640, "h": 460, "view": {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -560, 0.9], "items": [["hur", {"x": -300, "s": 0.95, "pose": "run", "face": "yell"}], ["web", {"x": 250, "s": 1.15, "pose": "cheer", "face": "yell", "flip": 1}]]}}]]},
+    {"at": "and#3", "bg": {"place": "dark", "col": "#F0B429"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.05], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "somehow", 0.5]], "items": [
+     ["dal", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["somehow", "smug"]], "y": 760}],
+     ["text", {"s": "HMM...", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "somehow"}]]}]},
+  {"type": "toon", "narration": "So what do you think? Did Chuck Daly lose on purpose? Or were the kids really better, for one day? Write it in the comments. And if you're ever losing eight to nothing? Just take the scoreboard down.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "think", 0.4], ["cc0:pop-1", "purpose", 0.4], ["cc0:pop-2", "or", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["group", {"x": 520, "y": -150, "s": 0.72, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "DREAM TEAM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "COLLEGE KIDS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "54", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "62", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["bubble", {"s": "ON PURPOSE?", "x": 460, "y": -1010, "px": 165, "pop": 1, "tail": -1, "at": "purpose", "to": "or"}],
+     ["bubble", {"s": "KIDS BETTER?", "x": 460, "y": -1010, "px": 160, "pop": 1, "tail": -1, "at": "or"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -560, 0.94], "hit": "down", "snd": [["cc0:whoosh-soft", "down", 0.6], ["cc0:dry-thud", "down+.5", 0.7]], "items": [
+     ["group", {"x": 0, "y": [[0, -280], ["down", -280], ["down+.5", 1180], ["end", 1180]], "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "THEM", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "YOU", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "8", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["kid", {"x": 760, "s": 0.75, "pose": [[0, "stand"], ["down", "cheer"]], "face": [[0, "worry"], ["down", "happy"]], "flip": 1}],
+     ["text", {"s": "PROBLEM SOLVED", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "down"}]]}]}
+ ]
+}
