@@ -5,69 +5,897 @@
  "id": "ni-bird-s1",
  "title": "He Threw a Baseball and Hit a Flying Bird #shorts",
  "summary": "24 March 2001, spring training in Tucson: a fastball from Randy Johnson hit a dove flying across the plate. The pitch was ruled no pitch. Years later Johnson's photography company has a bird for a logo.",
- "tags": ["randy johnson", "baseball bird", "dove", "arizona diamondbacks", "mlb", "weird baseball", "baseball history", "baseball stories"],
+ "tags": [
+  "randy johnson",
+  "baseball bird",
+  "dove",
+  "arizona diamondbacks",
+  "mlb",
+  "weird baseball",
+  "baseball history",
+  "baseball stories"
+ ],
  "sources": [
   "24 March 2001, Tucson, the seventh inning, Calvin Murray, near 100 mph, no pitch, no rule for it, PETA, the bird logo (Cronkite News / Arizona PBS): https://cronkitenews.azpbs.org/2020/03/24/diamondbacks-randy-johnson-dove-incident/"
  ],
- "thumbnail": {"words": [["WHAT DID", "white"], ["I HIT?!", "yellow"]], "colors": ["#8E6BFF", "#1E0A4A"], "items": [["randy", {"x": -90, "pose": "omg", "face": "scream"}], ["bird", {"x": 165, "y": -520, "s": 0.85, "r": -12}], ["ball", {"kind": "base", "x": 205, "y": -310, "size": 58}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHAT DID",
+    "white"
+   ],
+   [
+    "I HIT?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8E6BFF",
+   "#1E0A4A"
+  ],
+  "items": [
+   [
+    "randy",
+    {
+     "x": -90,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "bird",
+    {
+     "x": 165,
+     "y": -520,
+     "s": 0.85,
+     "r": -12
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "base",
+     "x": 205,
+     "y": -310,
+     "size": 58
+    }
+   ]
+  ]
+ },
  "cast": {
-  "randy": {"base": "bb-white", "c1": "#5A3A8E", "num": "51", "numc": "#F0B429", "leg": "#E9EDF4", "skin": 0, "hairc": 0, "hat": "cap", "hatc": "#5A3A8E", "s": 1.12, "stache": 1},
-  "bat": {"base": "bb-grey", "c1": "#8A93A8", "hat": "cap", "hatc": "#26232F", "num": "9", "skin": 4, "hold": ["bat"]},
-  "cat": {"base": "bb-white", "hat": "mask", "gloveF": "mitt", "c1": "#5A3A8E", "skin": 3},
+  "randy": {
+   "base": "bb-white",
+   "c1": "#5A3A8E",
+   "num": "51",
+   "numc": "#F0B429",
+   "leg": "#E9EDF4",
+   "skin": 0,
+   "hairc": 0,
+   "hat": "cap",
+   "hatc": "#5A3A8E",
+   "s": 1.12,
+   "stache": 1
+  },
+  "bat": {
+   "base": "bb-grey",
+   "c1": "#8A93A8",
+   "hat": "cap",
+   "hatc": "#26232F",
+   "num": "9",
+   "skin": 4,
+   "hold": [
+    "bat"
+   ]
+  },
+  "cat": {
+   "base": "bb-white",
+   "hat": "mask",
+   "gloveF": "mitt",
+   "c1": "#5A3A8E",
+   "skin": 3
+  },
   "ump": "umpire"
  },
  "scenes": [
-  {"type": "toon", "narration": "Randy Johnson threw a baseball. And it hit a bird. A flying bird.", "shots": [
-    {"bg": "diamond", "hit": "bird", "snd": [["cc0:whoosh-short", "threw", 0.5], ["cc0:pop-1", "bird", 0.8]], "items": [
-     ["randy", {"x": -250, "s": 0.98, "pose": [[0, "windup"], ["threw", "throw", 0.1], ["bird", "omg"]], "face": [[0, "focus"], ["bird", "shock"]]}],
-     ["ball", {"kind": "base", "size": 40, "trail": 1, "at": "threw", "fly": ["threw", "bird", [-140, -560], [180, -600], 30], "to": "bird"}],
-     ["bird", {"flip": 1, "s": 1, "x": [[0, 620], ["bird", 190]], "y": -600, "to": "bird"}],
-     ["firework", {"x": 190, "y": -600, "at": "bird", "size": 300, "col": "#FFFFFF"}],
-     ["text", {"s": "POOF!", "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "bird"}]]}]},
-  {"type": "toon", "narration": "March {2001|two thousand one}. A practice game in Arizona. Johnson is almost seven feet tall. And he throws almost a hundred miles an hour.", "shots": [
-    {"bg": "diamond", "snd": [["crowd", 0.05, 0.3]], "items": [
-     ["randy", {"x": -120, "s": 1, "pose": [[0, "hips"], ["almost", "cross"]], "face": [[0, "flat"], ["almost", "angry"]]}],
-     ["bat", {"x": 270, "y": 20, "s": 0.86, "flip": 1, "pose": [[0, "bat"], ["almost", "shiver"]], "face": [[0, "focus"], ["almost", "worry"]]}],
-     ["text", {"s": "2001", "y": -1110, "px": 200, "col": "cap", "pop": 1, "to": "a"}],
-     ["text", {"s": "SO TALL", "y": -1120, "px": 150, "col": "cap", "pop": 1, "at": "almost", "to": "almost#2"}],
-     ["num", {"v": [["almost#2", 0], ["hour", 100]], "fmt": "≈# MPH", "y": -1110, "px": 160, "col": "bad", "at": "almost#2"}]]}]},
-  {"type": "toon", "narration": "Seventh inning. He throws. And a dove picks the worst moment, to fly by.", "shots": [
-    {"bg": "diamond", "items": [
-     ["cat", {"x": 150, "y": -10, "s": 0.92, "flip": 1, "pose": "crouch", "face": "flat"}],
-     ["bat", {"x": -250, "s": 1, "pose": "bat", "face": "focus"}],
-     ["bird", {"flip": 1, "s": 1, "x": [["dove", 620], ["end", 120]], "y": [["dove", -820], ["end", -620]], "at": "dove"}],
-     ["arrow", {"a": [330, -1010], "b": [200, -780], "at": "moment", "col": "bad"}],
-     ["text", {"s": "OH NO", "y": -1130, "px": 170, "col": "bad", "pop": 1, "at": "worst"}]]}]},
-  {"type": "toon", "narration": "Boom. No bird. Just feathers. The catcher looks at the umpire. The umpire, has no idea.", "shots": [
-    {"bg": "diamond", "hit": ["boom"], "snd": [["cc0:pop-1", "boom", 0.8]], "items": [
-     ["patch", {"x": -100, "y": [[0, -640], ["end", -320]], "w": 13, "h": 34, "col": "#FFFFFF", "r": 30}],
-     ["patch", {"x": 0, "y": [[0, -640], ["end", -160]], "w": 13, "h": 34, "col": "#FFFFFF", "r": -40}],
-     ["patch", {"x": 100, "y": [[0, -640], ["end", -380]], "w": 13, "h": 34, "col": "#FFFFFF", "r": 70}],
-     ["patch", {"x": 190, "y": [[0, -640], ["end", -120]], "w": 13, "h": 34, "col": "#FFFFFF", "r": 10}],
-     ["patch", {"x": 270, "y": [[0, -640], ["end", -260]], "w": 13, "h": 34, "col": "#FFFFFF", "r": -60}],
-     ["patch", {"x": -180, "y": [[0, -640], ["end", -80]], "w": 13, "h": 34, "col": "#FFFFFF", "r": 50}],
-     ["bat", {"x": -300, "s": 0.95, "hold": 0, "pose": [[0, "omg"], ["catcher", "shrug"]], "face": "shock"}],
-     ["cat", {"x": 20, "y": 30, "s": 0.92, "flip": 1, "pose": [[0, "crouch"], ["catcher", "shrug"]], "face": "shock", "hat": 0}],
-     ["ump", {"x": 320, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["idea", "shrug"]], "face": [[0, "shock"], ["idea", "worry"]]}],
-     ["text", {"s": "???", "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "idea"}],
-     ["firework", {"x": 60, "y": -640, "at": 0.05, "size": 340, "col": "#FFFFFF"}]]}]},
-  {"type": "toon", "narration": "There is no rule for this. So they call it, no pitch. It never happened.", "shots": [
-    {"bg": {"place": "room", "wall": "#4A3A2A"}, "hit": "no#2", "snd": [["cc0:error-buzz-soft", "no#2", 0.4]], "items": [
-     ["ump", {"x": -200, "s": 1, "pose": [[0, "read"], ["no#2", "arms"]], "face": [[0, "worry"], ["no#2", "yell"]]}],
-     ["paper", {"x": 200, "y": -680, "w": 420, "h": 480, "top": "RULE BOOK", "head": "BIRDS?", "px": 90, "rows": 4}],
-     ["cross", {"x": 200, "y": -680, "size": 140, "at": "no#2"}],
-     ["text", {"s": "NO PITCH", "y": -1120, "px": 160, "col": "bad", "pop": 1, "at": "no#2"}]]}]},
-  {"type": "toon", "narration": "Johnson isn't laughing. He wins the World Series that year. But people only ask about the bird.", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "snd": [["crowd", "world", 0.4]], "items": [
-     ["trophy", {"x": 20, "y": -860, "s": 0.55, "at": "world", "to": "but"}],
-     ["randy", {"x": 0, "s": 1, "pose": [[0, "cross"], ["world", "lift"], ["but", "cross"]], "face": [[0, "angry"], ["world", "happy"], ["but", "tired"]]}],
-     ["confetti", {"at": "world"}],
-     ["bubble", {"s": "THE BIRD?", "x": -170, "y": -1100, "px": 100, "pop": 1, "at": "people"}],
-     ["bubble", {"s": "THE BIRD?", "x": 210, "y": -960, "px": 80, "pop": 1, "at": "ask", "tail": 1}]]}]},
-  {"type": "toon", "narration": "Today, he's a photographer. And the logo of his company? A dead bird. Because one day...", "shots": [
-    {"bg": {"place": "room", "wall": "#3A2A5A"}, "hit": "dead", "items": [
-     ["randy", {"x": -200, "s": 1, "pose": [[0, "hips"], ["dead", "point"]], "face": [[0, "happy"], ["dead", "smug"]]}],
-     ["paper", {"x": 190, "y": -700, "w": 440, "h": 440, "top": "RANDY'S PHOTOS", "head": "", "rows": 0, "at": "logo", "pop": 1}],
-     ["bird", {"x": 190, "y": -640, "s": 1.25, "r": 180, "dead": 1, "at": "logo"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Randy Johnson threw a baseball. And it hit a bird. A flying bird.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "hit": "bird",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "threw",
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "bird",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "randy",
+       {
+        "x": -250,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "threw",
+          "throw",
+          0.1
+         ],
+         [
+          "bird",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "bird",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "base",
+        "size": 40,
+        "trail": 1,
+        "at": "threw",
+        "fly": [
+         "threw",
+         "bird",
+         [
+          -140,
+          -560
+         ],
+         [
+          180,
+          -600
+         ],
+         30
+        ],
+        "to": "bird"
+       }
+      ],
+      [
+       "bird",
+       {
+        "flip": 1,
+        "s": 1,
+        "x": [
+         [
+          0,
+          620
+         ],
+         [
+          "bird",
+          190
+         ]
+        ],
+        "y": -600,
+        "to": "bird"
+       }
+      ],
+      [
+       "firework",
+       {
+        "x": 190,
+        "y": -600,
+        "at": "bird",
+        "size": 300,
+        "col": "#FFFFFF"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "POOF!",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "bird"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "March {2001|two thousand one}. A practice game in Arizona. Johnson is almost seven feet tall. And he throws almost a hundred miles an hour.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "snd": [
+      [
+       "crowd",
+       0.05,
+       0.3
+      ]
+     ],
+     "items": [
+      [
+       "randy",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "almost",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "almost",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bat",
+       {
+        "x": 270,
+        "y": 20,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "almost",
+          "shiver"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "almost",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2001",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "to": "a"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO TALL",
+        "y": -1120,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "almost",
+        "to": "almost#2"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "almost#2",
+          0
+         ],
+         [
+          "hour",
+          100
+         ]
+        ],
+        "fmt": "≈# MPH",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "at": "almost#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Seventh inning. He throws. And a dove picks the worst moment, to fly by.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "items": [
+      [
+       "cat",
+       {
+        "x": 150,
+        "y": -10,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "crouch",
+        "face": "flat"
+       }
+      ],
+      [
+       "bat",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": "bat",
+        "face": "focus"
+       }
+      ],
+      [
+       "bird",
+       {
+        "flip": 1,
+        "s": 1,
+        "x": [
+         [
+          "dove",
+          620
+         ],
+         [
+          "end",
+          120
+         ]
+        ],
+        "y": [
+         [
+          "dove",
+          -820
+         ],
+         [
+          "end",
+          -620
+         ]
+        ],
+        "at": "dove"
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         330,
+         -1010
+        ],
+        "b": [
+         200,
+         -780
+        ],
+        "at": "moment",
+        "col": "bad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH NO",
+        "y": -1130,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "worst"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Boom. No bird. Just feathers. The catcher looks at the umpire. The umpire, has no idea.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "hit": [
+      "boom"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "boom",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": -100,
+        "y": [
+         [
+          0,
+          -640
+         ],
+         [
+          "end",
+          -320
+         ]
+        ],
+        "w": 13,
+        "h": 34,
+        "col": "#FFFFFF",
+        "r": 30
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": [
+         [
+          0,
+          -640
+         ],
+         [
+          "end",
+          -160
+         ]
+        ],
+        "w": 13,
+        "h": 34,
+        "col": "#FFFFFF",
+        "r": -40
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 100,
+        "y": [
+         [
+          0,
+          -640
+         ],
+         [
+          "end",
+          -380
+         ]
+        ],
+        "w": 13,
+        "h": 34,
+        "col": "#FFFFFF",
+        "r": 70
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 190,
+        "y": [
+         [
+          0,
+          -640
+         ],
+         [
+          "end",
+          -120
+         ]
+        ],
+        "w": 13,
+        "h": 34,
+        "col": "#FFFFFF",
+        "r": 10
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 270,
+        "y": [
+         [
+          0,
+          -640
+         ],
+         [
+          "end",
+          -260
+         ]
+        ],
+        "w": 13,
+        "h": 34,
+        "col": "#FFFFFF",
+        "r": -60
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": -180,
+        "y": [
+         [
+          0,
+          -640
+         ],
+         [
+          "end",
+          -80
+         ]
+        ],
+        "w": 13,
+        "h": 34,
+        "col": "#FFFFFF",
+        "r": 50
+       }
+      ],
+      [
+       "bat",
+       {
+        "x": -300,
+        "s": 0.95,
+        "hold": 0,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "catcher",
+          "shrug"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "cat",
+       {
+        "x": 20,
+        "y": 30,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "catcher",
+          "shrug"
+         ]
+        ],
+        "face": "shock",
+        "hat": 0
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 320,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "idea",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "idea",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "???",
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "idea"
+       }
+      ],
+      [
+       "firework",
+       {
+        "x": 60,
+        "y": -640,
+        "at": 0.05,
+        "size": 340,
+        "col": "#FFFFFF"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "There is no rule for this. So they call it, no pitch. It never happened.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A3A2A"
+     },
+     "hit": "no#2",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "no#2",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "ump",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "no#2",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "no#2",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -680,
+        "w": 420,
+        "h": 480,
+        "top": "RULE BOOK",
+        "head": "BIRDS?",
+        "px": 90,
+        "rows": 4
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 200,
+        "y": -680,
+        "size": 140,
+        "at": "no#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PITCH",
+        "y": -1120,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "no#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Johnson isn't laughing. He wins the World Series that year. But people only ask about the bird.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "crowd",
+       "world",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "trophy",
+       {
+        "x": 20,
+        "y": -860,
+        "s": 0.55,
+        "at": "world",
+        "to": "but"
+       }
+      ],
+      [
+       "randy",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "world",
+          "lift"
+         ],
+         [
+          "but",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "world",
+          "happy"
+         ],
+         [
+          "but",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "world"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "THE BIRD?",
+        "x": -170,
+        "y": -1100,
+        "px": 100,
+        "pop": 1,
+        "at": "people"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "THE BIRD?",
+        "x": 210,
+        "y": -960,
+        "px": 80,
+        "pop": 1,
+        "at": "ask",
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, he's a photographer. And the logo of his company? A dead bird. Because one day...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#3A2A5A"
+     },
+     "hit": "dead",
+     "items": [
+      [
+       "randy",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "dead",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "dead",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 190,
+        "y": -700,
+        "w": 440,
+        "h": 440,
+        "top": "RANDY'S PHOTOS",
+        "head": "",
+        "rows": 0,
+        "at": "logo",
+        "pop": 1
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": 190,
+        "y": -640,
+        "s": 1.25,
+        "r": 180,
+        "dead": 1,
+        "at": "logo"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-bird-s1.narrator.mp3",
+  "words": "ni-bird-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,66 +5,864 @@
  "id": "ni-ruthsale-s1",
  "title": "They Sold Babe Ruth. Then Waited 84 Years. #shorts",
  "summary": "On 5 January 1920 the sale of Babe Ruth to the New York Yankees was announced: $100,000 in four instalments, and later a $300,000 loan with Fenway Park as security. Boston did not win another World Series until 2004.",
- "tags": ["babe ruth", "boston red sox", "new york yankees", "curse of the bambino", "fenway park", "mlb", "baseball history", "baseball stories"],
+ "tags": [
+  "babe ruth",
+  "boston red sox",
+  "new york yankees",
+  "curse of the bambino",
+  "fenway park",
+  "mlb",
+  "baseball history",
+  "baseball stories"
+ ],
  "sources": [
   "Announced 5 January 1920, $100,000 in four instalments of $25,000, the $300,000 loan with Fenway Park as collateral, 29 homers in 1919, Boston's next title in 2004 (National Baseball Hall of Fame): https://baseballhall.org/discover/sale-of-ruth-to-yankees-shook-baseball-world"
  ],
- "thumbnail": {"words": [["SOLD?!", "red"]], "colors": ["#FF8A3A", "#6A1206"], "items": [["babe", {"x": -140, "pose": "omg", "face": "scream"}], ["bill", {"x": 190, "y": -420, "s": 1.3, "r": 10}], ["bill", {"x": 215, "y": -230, "s": 1.3, "r": -8}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "SOLD?!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#FF8A3A",
+   "#6A1206"
+  ],
+  "items": [
+   [
+    "babe",
+    {
+     "x": -140,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "bill",
+    {
+     "x": 190,
+     "y": -420,
+     "s": 1.3,
+     "r": 10
+    }
+   ],
+   [
+    "bill",
+    {
+     "x": 215,
+     "y": -230,
+     "s": 1.3,
+     "r": -8
+    }
+   ]
+  ]
+ },
  "cast": {
-  "babe": {"base": "bb-white", "c1": "#F6F3EA", "num": null, "fat": 1, "skin": 0, "hairc": 0, "hatc": "#B3202A"},
-  "yank": {"base": "bb-white", "num": "3", "fat": 1, "skin": 0, "hairc": 0, "hatc": "#1C2F5E", "hold": ["bat"]},
-  "boss": {"base": "suit", "c1": "#4A3A2A", "leg": "#4A3A2A", "tie": "#B3202A", "hairc": 1},
-  "ny": {"base": "suit", "c1": "#1C2F5E", "leg": "#1C2F5E", "tie": "#F4F6FB", "hairc": 4},
-  "fan": {"base": "man", "c1": "#B3202A", "skin": 0},
-  "fan2": {"base": "man2", "c1": "#B3202A", "skin": 4}
+  "babe": {
+   "base": "bb-white",
+   "c1": "#F6F3EA",
+   "num": null,
+   "fat": 1,
+   "skin": 0,
+   "hairc": 0,
+   "hatc": "#B3202A"
+  },
+  "yank": {
+   "base": "bb-white",
+   "num": "3",
+   "fat": 1,
+   "skin": 0,
+   "hairc": 0,
+   "hatc": "#1C2F5E",
+   "hold": [
+    "bat"
+   ]
+  },
+  "boss": {
+   "base": "suit",
+   "c1": "#4A3A2A",
+   "leg": "#4A3A2A",
+   "tie": "#B3202A",
+   "hairc": 1
+  },
+  "ny": {
+   "base": "suit",
+   "c1": "#1C2F5E",
+   "leg": "#1C2F5E",
+   "tie": "#F4F6FB",
+   "hairc": 4
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#B3202A",
+   "skin": 0
+  },
+  "fan2": {
+   "base": "man2",
+   "c1": "#B3202A",
+   "skin": 4
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "They sold the best player in baseball history. Then, they didn't win, for eighty-four years.", "shots": [
-    {"bg": {"place": "room", "wall": "#4A3A2A"}, "hit": "sold", "snd": [["cc0:stamp-thud", "sold", 0.7]], "items": [
-     ["babe", {"x": -180, "s": 1, "pose": [[0, "hips"], ["best", "shrug"]], "face": [[0, "smug"], ["best", "shock"]]}],
-     ["boss", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "hold"], ["then", "omg"]], "face": [[0, "happy"], ["then", "worry"]]}],
-     ["stamp", {"s": "SOLD", "at": "sold", "px": 190, "y": 420, "to": "then"}],
-     ["num", {"v": [["then", 0], ["years", 84]], "fmt": "# YEARS", "y": -1110, "px": 180, "col": "bad", "at": "then"}]]}]},
-  {"type": "toon", "narration": "January fifth, {1920|nineteen twenty}. Boston has Babe Ruth. He just hit {29|twenty-nine} home runs. A new record.", "shots": [
-    {"bg": "diamond", "hit": "home", "snd": [["crack", "home", 0.85]], "items": [
-     ["babe", {"x": -60, "s": 1.03, "hold": ["bat", {}], "pose": [[0, "bat"], ["home", "swing", 0.08]], "face": [[0, "focus"], ["home", "yell"]]}],
-     ["ball", {"size": 44, "spin": 9, "trail": 1, "at": "home", "fly": ["home", "record", [200, -560], [460, -1560], 90]}],
-     ["num", {"v": [["29", 0], ["runs", 29]], "fmt": "# HOMERS", "y": -1110, "px": 160, "at": "29"}],
-     ["text", {"s": "1920", "y": -1110, "px": 220, "col": "cap", "pop": 1, "to": "he"}]]}]},
-  {"type": "toon", "narration": "But the owner needs money. And New York has a lot of it. A hundred thousand dollars. Deal!", "shots": [
-    {"bg": {"place": "room", "wall": "#4A3A2A"}, "snd": [["cc0:cash-register-cha-ching", "dollars", 0.5]], "items": [
-     ["table", {"x": 0, "y": 30, "w": 620, "h": 270}],
-     ["boss", {"x": -270, "s": 1, "pose": [[0, "sad"], ["hundred", "grab"]], "face": [[0, "worry"], ["hundred", "happy"]]}],
-     ["ny", {"x": 280, "s": 1, "flip": 1, "pose": [[0, "cross"], ["hundred", "hold"]], "face": "smug"}],
-     ["bill", {"x": 0, "y": -330, "s": 1.4, "at": "hundred", "drop": 1}],
-     ["num", {"v": [["hundred", 0], ["dollars", 100000]], "fmt": "$#", "y": -1110, "px": 180, "col": "good", "at": "hundred"}]]}]},
-  {"type": "toon", "narration": "Boston also gets a loan. Three hundred thousand. And what if they don't pay? New York can take their stadium.", "shots": [
-    {"bg": {"place": "room", "wall": "#33506B"}, "hit": "stadium", "items": [
-     ["ny", {"x": -200, "s": 1, "pose": [[0, "hold"], ["stadium", "cheer"]], "face": [[0, "smug"], ["stadium", "yell"]]}],
-     ["boss", {"x": 250, "s": 1, "flip": 1, "pose": [[0, "think"], ["stadium", "cover"]], "face": [[0, "worry"], ["stadium", "sad"]]}],
-     ["num", {"v": [["three", 0], ["thousand", 300000]], "fmt": "$#", "y": -1110, "px": 170, "col": "good", "at": "three", "to": "stadium"}],
-     ["sign", {"x": 0, "y": -880, "s": "FENWAY|PARK", "px": 110, "post": 0, "at": "stadium", "pop": 1}]]}]},
-  {"type": "toon", "narration": "In New York, Ruth becomes a giant star. The Yankees start winning. And winning. And winning.", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "hit": ["star", "winning", "winning#2", "winning#3"], "snd": [["crack", "star", 0.8], ["crowd", "winning", 0.6]], "items": [
-     ["yank", {"x": 0, "s": 1.03, "hold": ["bat", {}], "pose": [[0, "bat"], ["star", "swing", 0.08], ["yankees", "cheer"]], "face": [[0, "smug"], ["star", "yell"], ["yankees", "happy"]]}],
-     ["trophy", {"x": -300, "y": -940, "s": 0.55, "at": "winning", "pop": 1}],
-     ["trophy", {"x": 0, "y": -940, "s": 0.55, "at": "winning#2", "pop": 1}],
-     ["trophy", {"x": 300, "y": -940, "s": 0.55, "at": "winning#3", "pop": 1}],
-     ["confetti", {"at": "winning"}]]}]},
-  {"type": "toon", "narration": "And Boston? One year. Ten years. Fifty years. Nothing. Fans call it a curse. The Curse of the Bambino.", "shots": [
-    {"bg": {"place": "diamond", "time": "grey"}, "hit": ["one", "ten", "fifty", "curse"], "items": [
-     ["fan", {"x": -200, "s": 1, "hairc": 0, "pose": [[0, "cheer"], ["ten", "cross"], ["fifty", "sit"], ["curse", "omg"]], "face": [[0, "happy"], ["ten", "worry"], ["fifty", "tired"], ["curse", "shock"]]}],
-     ["fan2", {"x": 210, "s": 1, "flip": 1, "pose": [[0, "hips"], ["ten", "shrug"], ["fifty", "cover"]], "face": [[0, "happy"], ["ten", "worry"], ["fifty", "sad"]]}],
-     ["num", {"v": [["one", 1], ["ten", 10], ["fifty", 50]], "hold": 1, "fmt": "# YEARS", "y": -1110, "px": 170, "col": "bad", "to": "fans"}],
-     ["text", {"s": "CURSED", "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "curse"}]]}]},
-  {"type": "toon", "narration": "They finally win again, in {2004|two thousand four}. So never sell your best player. Because...", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "snd": [["crowd", 0.1, 0.6]], "items": [
-     ["fan", {"x": -200, "s": 1, "hairc": 5, "pose": "cheer", "face": "yell"}],
-     ["fan2", {"x": 210, "s": 1, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["text", {"s": "2004", "y": -1110, "px": 230, "col": "good", "pop": 1}],
-     ["confetti", {}]]},
-    {"at": "so", "bg": {"place": "room", "wall": "#4A3A2A"}, "items": [
-     ["boss", {"x": 0, "s": 1.03, "pose": [["start", "shrug"]], "face": "shy"}],
-     ["paper", {"x": 280, "y": -640, "w": 300, "h": 330, "head": "OOPS", "px": 80, "rows": 3, "r": 5}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "They sold the best player in baseball history. Then, they didn't win, for eighty-four years.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A3A2A"
+     },
+     "hit": "sold",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "sold",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "babe",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "best",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "best",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "then",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "then",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "stamp",
+       {
+        "s": "SOLD",
+        "at": "sold",
+        "px": 190,
+        "y": 420,
+        "to": "then"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "then",
+          0
+         ],
+         [
+          "years",
+          84
+         ]
+        ],
+        "fmt": "# YEARS",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "at": "then"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January fifth, {1920|nineteen twenty}. Boston has Babe Ruth. He just hit {29|twenty-nine} home runs. A new record.",
+   "shots": [
+    {
+     "bg": "diamond",
+     "hit": "home",
+     "snd": [
+      [
+       "crack",
+       "home",
+       0.85
+      ]
+     ],
+     "items": [
+      [
+       "babe",
+       {
+        "x": -60,
+        "s": 1.03,
+        "hold": [
+         "bat",
+         {}
+        ],
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "home",
+          "swing",
+          0.08
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "home",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "size": 44,
+        "spin": 9,
+        "trail": 1,
+        "at": "home",
+        "fly": [
+         "home",
+         "record",
+         [
+          200,
+          -560
+         ],
+         [
+          460,
+          -1560
+         ],
+         90
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "29",
+          0
+         ],
+         [
+          "runs",
+          29
+         ]
+        ],
+        "fmt": "# HOMERS",
+        "y": -1110,
+        "px": 160,
+        "at": "29"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1920",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "he"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the owner needs money. And New York has a lot of it. A hundred thousand dollars. Deal!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A3A2A"
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "dollars",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 30,
+        "w": 620,
+        "h": 270
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": -270,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "hundred",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "hundred",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ny",
+       {
+        "x": 280,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "hundred",
+          "hold"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 0,
+        "y": -330,
+        "s": 1.4,
+        "at": "hundred",
+        "drop": 1
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "hundred",
+          0
+         ],
+         [
+          "dollars",
+          100000
+         ]
+        ],
+        "fmt": "$#",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "at": "hundred"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Boston also gets a loan. Three hundred thousand. And what if they don't pay? New York can take their stadium.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#33506B"
+     },
+     "hit": "stadium",
+     "items": [
+      [
+       "ny",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "stadium",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "stadium",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 250,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "stadium",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "stadium",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "three",
+          0
+         ],
+         [
+          "thousand",
+          300000
+         ]
+        ],
+        "fmt": "$#",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "at": "three",
+        "to": "stadium"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 0,
+        "y": -880,
+        "s": "FENWAY|PARK",
+        "px": 110,
+        "post": 0,
+        "at": "stadium",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In New York, Ruth becomes a giant star. The Yankees start winning. And winning. And winning.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": [
+      "star",
+      "winning",
+      "winning#2",
+      "winning#3"
+     ],
+     "snd": [
+      [
+       "crack",
+       "star",
+       0.8
+      ],
+      [
+       "crowd",
+       "winning",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "yank",
+       {
+        "x": 0,
+        "s": 1.03,
+        "hold": [
+         "bat",
+         {}
+        ],
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "star",
+          "swing",
+          0.08
+         ],
+         [
+          "yankees",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "star",
+          "yell"
+         ],
+         [
+          "yankees",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": -300,
+        "y": -940,
+        "s": 0.55,
+        "at": "winning",
+        "pop": 1
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 0,
+        "y": -940,
+        "s": 0.55,
+        "at": "winning#2",
+        "pop": 1
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 300,
+        "y": -940,
+        "s": 0.55,
+        "at": "winning#3",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "winning"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And Boston? One year. Ten years. Fifty years. Nothing. Fans call it a curse. The Curse of the Bambino.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "grey"
+     },
+     "hit": [
+      "one",
+      "ten",
+      "fifty",
+      "curse"
+     ],
+     "items": [
+      [
+       "fan",
+       {
+        "x": -200,
+        "s": 1,
+        "hairc": 0,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "ten",
+          "cross"
+         ],
+         [
+          "fifty",
+          "sit"
+         ],
+         [
+          "curse",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "ten",
+          "worry"
+         ],
+         [
+          "fifty",
+          "tired"
+         ],
+         [
+          "curse",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "fan2",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "ten",
+          "shrug"
+         ],
+         [
+          "fifty",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "ten",
+          "worry"
+         ],
+         [
+          "fifty",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "one",
+          1
+         ],
+         [
+          "ten",
+          10
+         ],
+         [
+          "fifty",
+          50
+         ]
+        ],
+        "hold": 1,
+        "fmt": "# YEARS",
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "to": "fans"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CURSED",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "curse"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They finally win again, in {2004|two thousand four}. So never sell your best player. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "fan",
+       {
+        "x": -200,
+        "s": 1,
+        "hairc": 5,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "fan2",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2004",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": {
+      "place": "room",
+      "wall": "#4A3A2A"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": 0,
+        "s": 1.03,
+        "pose": [
+         [
+          "start",
+          "shrug"
+         ]
+        ],
+        "face": "shy"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 280,
+        "y": -640,
+        "w": 300,
+        "h": 330,
+        "head": "OOPS",
+        "px": 80,
+        "rows": 3,
+        "r": 5
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-ruthsale-s1.narrator.mp3",
+  "words": "ni-ruthsale-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
