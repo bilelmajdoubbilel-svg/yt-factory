@@ -1,0 +1,931 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-beckham-s1",
+ "title": "Beckham's Most Famous Goal. In Another Man's BOOTS. #shorts",
+ "summary": "On 17 August 1996 David Beckham scored from the halfway line at Wimbledon in Adidas Predators made for Rangers' Charlie Miller, with 'Charlie' stitched on them, because they were the only pair that fitted him. The boots are still on display with Miller's name.",
+ "tags": [
+  "david beckham",
+  "manchester united",
+  "halfway line goal",
+  "wimbledon",
+  "charlie miller",
+  "premier league",
+  "football stories",
+  "soccer history"
+ ],
+ "sources": [
+  "The boots made for Miller, 'Charlie' on the tongue, the teammates, the England debut, Miller's joke (inkl): https://www.inkl.com/news/paul-gascoigne-s-inadvertent-role-in-david-beckham-s-famous-halfway-line-wonder-goal",
+  "The date and the boots on display with his name (Balls.ie): https://balls.ie/football/david-beckham-boots-wimbledon-goal-charlie-miller-305285"
+ ],
+ "cast": {
+  "bec": {
+   "base": "sc-red",
+   "num": "10",
+   "skin": 0,
+   "hairc": 4
+  },
+  "m2": {
+   "base": "sc-red",
+   "num": "6",
+   "skin": 0,
+   "hairc": 1
+  },
+  "m3": {
+   "base": "sc-red",
+   "num": "16",
+   "skin": 0,
+   "hairc": 0
+  },
+  "cha": {
+   "base": "sc-blue",
+   "num": "8",
+   "skin": 0,
+   "hairc": 3
+  },
+  "gk": {
+   "base": "keeper",
+   "num": "1",
+   "c1": "#F0B429",
+   "skin": 0,
+   "hairc": 1
+  },
+  "eng": {
+   "base": "sc-white",
+   "num": "7",
+   "leg": "#1B2A5A",
+   "skin": 0,
+   "hairc": 4
+  },
+  "rep": {
+   "base": "man",
+   "c1": "#26232F",
+   "skin": 0,
+   "glasses": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "NOT MY",
+    "white"
+   ],
+   [
+    "BOOTS!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#D8372E",
+   "#3E0608"
+  ],
+  "items": [
+   [
+    "bec",
+    {
+     "x": -150,
+     "s": 1,
+     "pose": "eyes",
+     "face": "worry"
+    }
+   ],
+   [
+    "boot",
+    {
+     "x": 140,
+     "y": -500,
+     "s": 1.4,
+     "col": "#2A2636"
+    }
+   ],
+   [
+    "text",
+    {
+     "s": "CHARLIE",
+     "x": 172,
+     "y": -385,
+     "px": 54,
+     "col": "cap"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This goal, made David Beckham famous. But on his boots, was the name, of another man.",
+   "shots": [
+    {
+     "hit": "name",
+     "snd": [
+      [
+       "kick",
+       0.05,
+       0.8
+      ],
+      [
+       "crowd",
+       "famous",
+       0.6
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "bec",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "famous",
+          "cheer"
+         ],
+         [
+          "boots",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "famous",
+          "yell"
+         ],
+         [
+          "boots",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "at": 0,
+        "to": "famous",
+        "trail": 1,
+        "fly": [
+         0.05,
+         "famous",
+         [
+          -60,
+          -40
+         ],
+         [
+          420,
+          -1000
+         ],
+         260
+        ]
+       }
+      ],
+      [
+       "boot",
+       {
+        "x": 210,
+        "y": -160,
+        "s": 1.5,
+        "col": "#2A2636",
+        "at": "boots",
+        "pop": 1
+       }
+      ],
+      [
+       "sign",
+       {
+        "s": "CHARLIE",
+        "x": 215,
+        "y": -480,
+        "px": 74,
+        "post": 0,
+        "w": 300,
+        "at": "name",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BECKHAM",
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "beckham",
+        "to": "boots"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHARLIE?!",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "name"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "August {1996|nineteen ninety-six}. Beckham needs new boots. Fast. But there's only one pair, that fits him.",
+   "shots": [
+    {
+     "hit": "only",
+     "bg": {
+      "place": "room",
+      "wall": "#5B6A86",
+      "floor": "#38425A",
+      "lockers": "#8593B0"
+     },
+     "items": [
+      [
+       "bec",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "fast",
+          "grab"
+         ],
+         [
+          "fits",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "fits",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "rep",
+       {
+        "x": 230,
+        "s": 0.98,
+        "flip": 1,
+        "at": "only",
+        "pop": 1,
+        "pose": "hold",
+        "face": "shy"
+       }
+      ],
+      [
+       "boot",
+       {
+        "x": 120,
+        "y": -520,
+        "s": 0.8,
+        "col": "#2A2636",
+        "at": "only",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1996",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "beckham"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO BOOTS!",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "needs",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 PAIR",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "only"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Made for Charlie Miller. A player in Scotland. His name is on them. Charlie. And the teammates? They laugh.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "grey"
+     },
+     "items": [
+      [
+       "cha",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "name",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "boot",
+       {
+        "x": 200,
+        "y": -160,
+        "s": 1.5,
+        "col": "#2A2636",
+        "at": "his",
+        "pop": 1
+       }
+      ],
+      [
+       "sign",
+       {
+        "s": "CHARLIE",
+        "x": 205,
+        "y": -480,
+        "px": 74,
+        "post": 0,
+        "w": 300,
+        "at": "charlie#2",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHARLIE MILLER",
+        "y": -1110,
+        "px": 122,
+        "col": "good",
+        "pop": 1,
+        "at": "charlie"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "hit": "laugh",
+     "bg": {
+      "place": "room",
+      "wall": "#5B6A86",
+      "floor": "#38425A",
+      "lockers": "#8593B0"
+     },
+     "items": [
+      [
+       "bec",
+       {
+        "x": -10,
+        "s": 1,
+        "pose": "shrug",
+        "face": "shy"
+       }
+      ],
+      [
+       "m2",
+       {
+        "x": -310,
+        "s": 0.94,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "m3",
+       {
+        "x": 320,
+        "s": 0.94,
+        "flip": 1,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA HA",
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, he gets the ball. At the halfway line. The goalkeeper, is too far out. So he shoots.",
+   "shots": [
+    {
+     "hit": "shoots",
+     "snd": [
+      [
+       "kick",
+       "shoots",
+       0.9
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "bec",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "halfway",
+          -160
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "goalkeeper",
+          "eyes"
+         ],
+         [
+          "so",
+          "windup"
+         ],
+         [
+          "shoots",
+          "kick"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goalkeeper",
+          "smug"
+         ],
+         [
+          "shoots",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "halfway",
+          -60
+         ]
+        ],
+        "y": -36,
+        "to": "shoots"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 38,
+        "spin": 8,
+        "at": "shoots",
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "end+.4",
+         [
+          -60,
+          -40
+         ],
+         [
+          620,
+          -1500
+         ],
+         60
+        ]
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 290,
+        "y": -150,
+        "s": 0.5,
+        "flip": 1,
+        "at": "goalkeeper",
+        "pop": 1,
+        "pose": "hips",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HALFWAY LINE",
+        "y": -1110,
+        "px": 135,
+        "col": "cap",
+        "pop": 1,
+        "at": "halfway",
+        "to": "goalkeeper"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO FAR OUT",
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "too",
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO WAY...",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "shoots"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The ball flies. And flies. And flies. Goal! From, the halfway line!",
+   "shots": [
+    {
+     "hit": "goal",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0.1,
+       0.5
+      ],
+      [
+       "crowd",
+       "goal",
+       0.9
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -150,
+        "w": 800,
+        "h": 470
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": [
+         [
+          0,
+          220
+         ],
+         [
+          "goal",
+          -20
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "goal",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "goal",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 44,
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         0,
+         "goal+.1",
+         [
+          -900,
+          -900
+         ],
+         [
+          260,
+          -470
+         ],
+         420
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "goal"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "goal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It changed my life, he said. Two weeks later, he plays for England. And Charlie? He joked: he could do that, in rubber boots.",
+   "shots": [
+    {
+     "bg": "pitch",
+     "items": [
+      [
+       "eng",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "england",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "england",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "cha",
+       {
+        "x": 210,
+        "s": 0.98,
+        "flip": 1,
+        "at": "charlie",
+        "pop": 1,
+        "pose": [
+         [
+          "charlie",
+          "shrug"
+         ],
+         [
+          "rubber",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          "charlie",
+          "smug"
+         ],
+         [
+          "rubber",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": 0,
+        "size": 2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ENGLAND!",
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "england",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IN RUBBER BOOTS",
+        "y": -1110,
+        "px": 118,
+        "col": "cap",
+        "pop": 1,
+        "at": "rubber"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The boots are on display today. With the wrong name. So if you ever lend someone your shoes? Watch out. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#38507E",
+      "floor": "#22304E"
+     },
+     "items": [
+      [
+       "cha",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "lend",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "lend",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 190,
+        "y": 0,
+        "w": 380,
+        "h": 330,
+        "col": "#8A5A34",
+        "s": "",
+        "px": 20
+       }
+      ],
+      [
+       "boot",
+       {
+        "x": 170,
+        "y": -345,
+        "s": 1.3,
+        "col": "#2A2636"
+       }
+      ],
+      [
+       "sign",
+       {
+        "s": "CHARLIE",
+        "x": 190,
+        "y": -90,
+        "px": 70,
+        "post": 0,
+        "w": 300
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WRONG NAME",
+        "y": -1110,
+        "px": 155,
+        "col": "bad",
+        "pop": 1,
+        "at": "wrong",
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WATCH OUT",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "watch"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

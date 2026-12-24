@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-ball-s1",
+ "title": "He Missed the Hand of God. Then He Took the BALL Home. #shorts",
+ "summary": "Tunisian referee Ali Bin Nasser did not see Diego Maradona's handball in 1986. He kept the match ball for 36 years, got a signed shirt from Maradona ('For Ali, my eternal friend') and sold the ball for 2.37 million dollars in 2022. It was sold again for 3.35 million in 2026.",
+ "tags": ["maradona", "hand of god", "world cup 1986", "argentina", "england", "referee", "football stories", "soccer history"],
+ "sources": [
+  "The two goals, the 36 years, the two sales (Smithsonian Magazine): https://www.smithsonianmag.com/smart-news/soccer-ball-used-for-diego-maradona-hand-of-god-world-cup-goal-sells-at-auction-180989392/",
+  "He did not see it and looked at his linesman (ITV News): https://itv.com/news/2022-11-15/hand-of-god-referee-defends-goal-decision-ahead-of-million-pound-auction",
+  "The visit and the shirt for Ali (SBS News): https://www.sbs.com.au/news/article/hugged-by-the-hands-of-god-infamous-ref-meets-maradona/z7plb9s18"
+ ],
+ "thumbnail": {"words": [["HAND?", "white"], ["I SAW NOTHING", "yellow"]], "colors": ["#3F9FDB", "#07284A"], "items": [["mar", {"x": -150, "s": 1, "pose": "up", "face": "yell"}], ["ref", {"x": 200, "s": 0.96, "flip": 1, "pose": "shrug", "face": "worry"}], ["ball", {"kind": "soccer", "size": 70, "spin": 0, "x": -10, "y": -860}]]},
+ "cast": {
+  "mar": {"base": "sc-blue", "c1": "#1D3A8A", "leg": "#26232F", "sock": "#1D3A8A", "cuff": "#fff", "num": "10", "numc": "#D9DEE8", "skin": 1, "hairc": 0},
+  "old": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 1, "hairc": 0, "fat": 0.8, "beard": 1},
+  "ref": {"base": "sc-ref", "skin": 2, "hairc": 0},
+  "refo": {"base": "suit", "skin": 2, "hairc": 5},
+  "line": {"base": "sc-ref", "skin": 0, "hairc": 3},
+  "eng": {"base": "sc-white", "num": "5", "leg": "#F4F6FB", "numc": "#D2342C", "skin": 0, "hairc": 3},
+  "eng2": {"base": "sc-white", "num": "6", "leg": "#F4F6FB", "numc": "#D2342C", "skin": 0, "hairc": 4},
+  "gk": {"base": "keeper", "num": "1", "c1": "#B9C2D0", "skin": 0, "hairc": 1},
+  "buy": {"base": "suit-brown", "glasses": 1, "skin": 0, "hairc": 2, "hat": null}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This referee made the most famous mistake, in World Cup history. And then, he took the ball home.", "shots": [
+    {"hit": "took", "bg": "pitch", "items": [
+     ["ref", {"x": -60, "s": 1.04, "pose": [[0, "up"], ["took", "hold"]], "face": [[0, "yell"], ["took", "smug"]]}],
+     ["ball", {"kind": "soccer", "size": 90, "spin": 0, "x": 60, "y": -560, "at": "took", "pop": 1}],
+     ["text", {"s": "OOPS!", "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "mistake", "to": "and"}],
+     ["text", {"s": "MINE NOW.", "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "took"}]]}]},
+  {"type": "toon", "narration": "{1986|Nineteen eighty-six}. Argentina, against England. Maradona jumps. And he punches it in, with his hand!", "shots": [
+    {"hit": "punches", "snd": [["cc0:impact-soft-1", "punches", 0.8], ["crowd", "hand", 0.6]], "bg": "pitch", "items": [
+     ["goal", {"x": 230, "y": -150, "w": 620, "h": 430}],
+     ["gk", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "keeper"], ["jumps", "lift"], ["hand", "cover"]], "face": [[0, "focus"], ["hand", "shock"]]}],
+     ["mar", {"x": [[0, -300], ["jumps", -40]], "y": [[0, 0], ["maradona", 0], ["jumps", -190], ["hand", -190], ["hand+.5", 0]], "s": 0.93, "pose": [[0, "run"], ["jumps", "up"], ["hand+.5", "cheer"]], "face": [[0, "focus"], ["punches", "yell"]]}],
+     ["ball", {"kind": "soccer", "size": 40, "spin": 8, "at": "jumps", "trail": 1, "fly": [["jumps", "punches", [-520, -1000], [60, -1090], 120], ["punches", "hand+.3", [60, -1090], [300, -300], 40]]}],
+     ["text", {"s": "1986", "y": -1110, "px": 220, "col": "cap", "pop": 1, "to": "argentina"}],
+     ["text", {"s": "WITH HIS HAND!", "y": -1110, "px": 125, "col": "bad", "pop": 1, "at": "hand"}]]}]},
+  {"type": "toon", "narration": "The referee, Ali Bin Nasser from Tunisia, didn't see it. He looks at his linesman. No flag. So: goal!", "shots": [
+    {"hit": "goal", "snd": [["whistle", "goal", 0.7], ["crowd", "goal", 0.6]], "bg": "pitch", "items": [
+     ["ref", {"x": -190, "s": 1.04, "pose": [[0, "eyes"], ["looks", "point"], ["goal", "up"]], "face": [[0, "worry"], ["goal", "yell"]]}],
+     ["line", {"x": 250, "s": 0.94, "flip": 1, "at": "looks", "pop": 1, "pose": [["looks", "stand"], ["no", "shrug"]], "face": "flat"}],
+     ["eng", {"x": 250, "s": 0.94, "flip": 1, "to": "looks", "pose": "yell", "face": "angry"}],
+     ["text", {"s": "DIDN'T SEE", "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "didn't", "to": "he"}],
+     ["text", {"s": "NO FLAG", "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "no", "to": "so"}],
+     ["text", {"s": "GOAL!", "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "goal"}]]}]},
+  {"type": "toon", "narration": "Four minutes later, Maradona runs past everyone. With the same ball! The goal, of the century.", "shots": [
+    {"hit": "goal", "snd": [["kick", "goal", 0.6], ["crowd", "goal", 0.8]], "bg": "pitch", "items": [
+     ["eng", {"x": [[0, -80], ["past", -80], ["same", -420]], "s": 0.94, "flip": 1, "pose": [[0, "grab"], ["past", "dive"]], "face": [[0, "focus"], ["past", "hurt"]]}],
+     ["eng2", {"x": [[0, 220], ["everyone", 220], ["goal", -300]], "s": 0.94, "flip": 1, "pose": [[0, "grab"], ["everyone", "dive"]], "face": [[0, "focus"], ["everyone", "shock"]]}],
+     ["mar", {"x": [[0, -420], ["same", 120]], "s": 0.93, "pose": [[0, "run"], ["goal", "cheer"]], "face": [[0, "focus"], ["goal", "yell"]]}],
+     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "x": [[0, -330], ["same", 220]], "y": -36}],
+     ["text", {"s": "SAME BALL!", "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "same", "to": "the#2"}],
+     ["text", {"s": "GOAL OF THE", "y": -1110, "px": 160, "col": "good", "pop": 1, "at": "goal", "to": "century"}],
+     ["text", {"s": "CENTURY!", "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "century"}]]}]},
+  {"type": "toon", "narration": "He keeps that ball, for thirty-six years. One day, Maradona even visits him. With a shirt. For Ali, my eternal friend.", "shots": [
+    {"hit": "visits", "bg": {"place": "room", "wall": "#7A5A8A", "floor": "#46344F"}, "items": [
+     ["refo", {"x": -210, "s": 1, "pose": [[0, "hold"], ["visits", "arms"]], "face": [[0, "smug"], ["visits", "happy"]]}],
+     ["ball", {"kind": "soccer", "size": 66, "spin": 0, "x": -120, "y": -530, "to": "visits"}],
+     ["old", {"x": 220, "s": 0.96, "flip": 1, "at": "visits", "slide": "r", "pose": [["visits", "arms"], ["shirt", "hold"]], "face": "happy"}],
+     ["num", {"v": [["keeps", 0], ["years", 36]], "fmt": "# YEARS", "y": -1110, "px": 185, "col": "cap", "at": "keeps", "to": "one"}],
+     ["text", {"s": "FOR ALI,", "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "for#2"}]]}]},
+  {"type": "toon", "narration": "Then he sells it. More than two million dollars! In {2026|twenty twenty-six}, sold again. For more than three.", "shots": [
+    {"hit": "two", "snd": [["cc0:cash-register-cha-ching", "dollars", 0.7], ["cc0:cash-register-cha-ching", "three", 0.7]], "bg": {"place": "room", "wall": "#2F5F52", "floor": "#1D3A33"}, "items": [
+     ["refo", {"x": -210, "s": 1, "pose": [[0, "hips"], ["two", "cheer"]], "face": [[0, "smug"], ["two", "yell"]], "to": "in"}],
+     ["stage", {"x": 190, "y": 0, "w": 280, "h": 330, "col": "#8A5A34", "s": "", "px": 20}],
+     ["buy", {"x": -190, "s": 1, "at": "in", "pop": 1, "pose": [["in", "cheer"]], "face": "yell"}],
+     ["ball", {"kind": "soccer", "size": 110, "spin": 0, "x": 190, "y": -480}],
+     ["text", {"s": "$2,370,000", "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "two", "to": "in"}],
+     ["text", {"s": "$3,350,000", "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "sold"}]]}]},
+  {"type": "toon", "narration": "So if you ever make a terrible mistake? Keep the ball. Remember...", "shots": [
+    {"bg": "pitch", "items": [
+     ["ref", {"x": -60, "s": 1.04, "pose": [[0, "shrug"], ["keep", "hold"]], "face": [[0, "worry"], ["keep", "smug"]]}],
+     ["ball", {"kind": "soccer", "size": 90, "spin": 0, "x": 60, "y": -560, "at": "keep", "pop": 1}],
+     ["text", {"s": "KEEP IT.", "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "keep"}]]}]}
+ ]
+}

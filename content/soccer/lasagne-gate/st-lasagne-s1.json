@@ -1,0 +1,879 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-lasagne-s1",
+ "title": "10 Players Got Sick. Everybody Blamed the LASAGNE. #shorts",
+ "summary": "On the last day of the 2005-06 season Tottenham needed to match Arsenal's result to reach the Champions League, but about ten players fell ill overnight. They lost 2-1 at West Ham and Arsenal took fourth place. Tests cleared the hotel's lasagne: it was a norovirus.",
+ "tags": [
+  "tottenham",
+  "arsenal",
+  "west ham",
+  "lasagne gate",
+  "premier league",
+  "champions league",
+  "football stories",
+  "soccer history"
+ ],
+ "sources": [
+  "The ten sick players, the request to move the game, the dressing room, the goals, the lab result (Sky Sports): https://www.skysports.com/football/news/11675/10860462/tottenhams-lasagne-gate-against-west-ham-remembered"
+ ],
+ "cast": {
+  "t1": {
+   "base": "sc-white",
+   "num": "10",
+   "skin": 4,
+   "hairc": 1
+  },
+  "t2": {
+   "base": "sc-white",
+   "num": "23",
+   "skin": 0,
+   "hairc": 2
+  },
+  "t3": {
+   "base": "sc-white",
+   "num": "5",
+   "skin": 5,
+   "hairc": 1
+  },
+  "wh": {
+   "base": "sc-red",
+   "c1": "#7A1F3A",
+   "leg": "#F4F6FB",
+   "sock": "#F4F6FB",
+   "sock2": "#7A1F3A",
+   "cuff": "#8FC7E8",
+   "num": "15",
+   "skin": 0
+  },
+  "ars": {
+   "base": "sc-red",
+   "num": "14",
+   "skin": 4,
+   "hairc": 1
+  },
+  "boss": {
+   "base": "suit",
+   "hairc": 0,
+   "fat": 0.4
+  },
+  "doc": "doctor"
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WHO MADE",
+    "white"
+   ],
+   [
+    "THIS?!",
+    "green"
+   ]
+  ],
+  "colors": [
+   "#D08A2E",
+   "#3E1E06"
+  ],
+  "items": [
+   [
+    "t1",
+    {
+     "x": -150,
+     "s": 1,
+     "pose": "cover",
+     "face": "hurt"
+    }
+   ],
+   [
+    "lasagne",
+    {
+     "x": 140,
+     "y": -330,
+     "s": 0.95,
+     "bad": 1
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "It's the night before, the biggest game of the year. And ten players, are sick. Everybody blames, the lasagne.",
+   "shots": [
+    {
+     "hit": "lasagne",
+     "bg": {
+      "place": "room",
+      "time": "night",
+      "wall": "#3E4766",
+      "floor": "#262C42"
+     },
+     "items": [
+      [
+       "t1",
+       {
+        "x": -240,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "scrub"
+         ],
+         [
+          "lasagne",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "lasagne",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 250,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "lasagne",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "lasagne",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "lasagne",
+       {
+        "x": 0,
+        "y": -90,
+        "s": 0.95,
+        "at": "lasagne",
+        "pop": 1,
+        "bad": 1
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "ten",
+          1
+         ],
+         [
+          "players",
+          10
+         ]
+        ],
+        "fmt": "# SICK",
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "at": "ten",
+        "to": "everybody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LASAGNE?!",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "lasagne"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "May {2006|two thousand and six}. Tottenham's last game. Do as well as Arsenal, and they play, in the Champions League.",
+   "shots": [
+    {
+     "bg": "pitch",
+     "items": [
+      [
+       "t1",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "champions",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "champions",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ars",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "at": "arsenal",
+        "pop": 1,
+        "pose": "cross",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2006",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "tottenham's"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOTTENHAM",
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "tottenham's",
+        "to": "do"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4th PLACE",
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "champions"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They beg: please, move the game! The answer? Don't play, and you can lose points. So they play.",
+   "shots": [
+    {
+     "hit": "lose",
+     "bg": {
+      "place": "room",
+      "wall": "#6E5638",
+      "floor": "#3E3022"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "answer",
+          "phone"
+         ],
+         [
+          "lose",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "lose",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 230,
+        "s": 0.94,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "scrub"
+         ],
+         [
+          "so",
+          "shrug"
+         ]
+        ],
+        "face": "hurt"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLEASE!",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "please",
+        "to": "the#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PLAY = MINUS",
+        "y": -1110,
+        "px": 118,
+        "col": "bad",
+        "pop": 1,
+        "at": "don't",
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OK. PLAY.",
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "so"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Before kick-off, players are throwing up, in the dressing room. Then they walk out. And run.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:drop-item",
+       "throwing",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5B6A86",
+      "floor": "#38425A",
+      "lockers": "#8593B0"
+     },
+     "items": [
+      [
+       "t1",
+       {
+        "x": -270,
+        "s": 0.96,
+        "pose": "scrub",
+        "face": "hurt"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 20,
+        "s": 0.96,
+        "pose": "scrub",
+        "face": "hurt"
+       }
+      ],
+      [
+       "t3",
+       {
+        "x": 300,
+        "s": 0.96,
+        "pose": "scrub",
+        "face": "hurt"
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": -130,
+        "y": 20,
+        "s": 0.8
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 165,
+        "y": 20,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLEURGH",
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "throwing"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then",
+     "bg": "pitch",
+     "items": [
+      [
+       "t1",
+       {
+        "x": [
+         [
+          "then",
+          -560
+         ],
+         [
+          "end",
+          -120
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          "then",
+          "walk"
+         ],
+         [
+          "run",
+          "run"
+         ]
+        ],
+        "face": "tired"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": [
+         [
+          "then",
+          -300
+         ],
+         [
+          "end",
+          240
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          "then",
+          "walk"
+         ],
+         [
+          "run",
+          "run"
+         ]
+        ],
+        "face": "hurt"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GO...",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "run"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "West Ham score. Tottenham score! But near the end? West Ham, again. And Arsenal, take their place.",
+   "shots": [
+    {
+     "hit": "again",
+     "snd": [
+      [
+       "kick",
+       "score",
+       0.5
+      ],
+      [
+       "kick",
+       "score#2",
+       0.5
+      ],
+      [
+       "kick",
+       "again",
+       0.6
+      ],
+      [
+       "crowd",
+       "again",
+       0.6
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -150,
+        "w": 760,
+        "h": 430
+       }
+      ],
+      [
+       "wh",
+       {
+        "x": -190,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "score",
+          "cheer"
+         ],
+         [
+          "tottenham",
+          "sad"
+         ],
+         [
+          "west#2",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "score",
+          "yell"
+         ],
+         [
+          "tottenham",
+          "sad"
+         ],
+         [
+          "west#2",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "t1",
+       {
+        "x": 190,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "score",
+          "sad"
+         ],
+         [
+          "tottenham",
+          "arms"
+         ],
+         [
+          "again",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "tottenham",
+          "yell"
+         ],
+         [
+          "again",
+          "hurt"
+         ]
+        ],
+        "to": "and"
+       }
+      ],
+      [
+       "ars",
+       {
+        "x": 190,
+        "s": 1,
+        "flip": 1,
+        "at": "and",
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 - 0",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "score",
+        "to": "tottenham"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 - 1",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "score#2",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 - 1",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "again"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So scientists test, the lasagne. Ten days later: innocent! It was, a virus.",
+   "shots": [
+    {
+     "hit": "innocent",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "innocent",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#9FC4CF",
+      "floor": "#5B7F8C"
+     },
+     "items": [
+      [
+       "doc",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "test",
+          "read"
+         ],
+         [
+          "innocent",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "innocent",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "lasagne",
+       {
+        "x": 200,
+        "y": -280,
+        "s": 0.85
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 200,
+        "y": 0,
+        "w": 420,
+        "h": 230,
+        "col": "#E6EEF2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TESTING...",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "test",
+        "to": "innocent"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "INNOCENT!",
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "innocent"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But fans still call it: lasagne-gate. So be careful, what you eat tonight. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "time": "night",
+      "wall": "#3E4766",
+      "floor": "#262C42"
+     },
+     "items": [
+      [
+       "t1",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "eat",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "eat",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "lasagne",
+       {
+        "x": 220,
+        "y": -60,
+        "s": 0.9
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LASAGNE-GATE",
+        "y": -1110,
+        "px": 135,
+        "col": "cap",
+        "pop": 1,
+        "at": "lasagne-gate"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

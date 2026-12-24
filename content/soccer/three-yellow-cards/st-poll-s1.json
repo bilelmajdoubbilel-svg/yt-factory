@@ -1,0 +1,950 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-poll-s1",
+ "title": "One Player Got THREE Yellow Cards. At the World Cup. #shorts",
+ "summary": "At the 2006 World Cup referee Graham Poll booked Croatia's Josip Simunic in the 61st and 90th minutes but noted the second card against Australia's number 3, so Simunic stayed on until a third yellow after the final whistle. Poll never refereed at a tournament again.",
+ "tags": [
+  "graham poll",
+  "world cup 2006",
+  "three yellow cards",
+  "croatia",
+  "australia",
+  "referee mistake",
+  "football stories",
+  "soccer history"
+ ],
+ "sources": [
+  "The three cards by minute (Wikipedia): https://en.wikipedia.org/wiki/List_of_2006_FIFA_World_Cup_controversies",
+  "The accent, the wrong column, the end of his tournaments, the quote (Wikipedia): https://en.wikipedia.org/wiki/Graham_Poll"
+ ],
+ "cast": {
+  "cro": {
+   "base": "sc-red",
+   "c1": "#F4F6FB",
+   "vstripes": [
+    "#D2342C",
+    60,
+    0.5
+   ],
+   "leg": "#F4F6FB",
+   "sock": "#2F6FD0",
+   "sock2": "#fff",
+   "num": "3",
+   "numc": "#1D3A7A",
+   "skin": 0,
+   "hairc": 0
+  },
+  "aus": {
+   "base": "sc-yellow",
+   "leg": "#2F7A4A",
+   "sock": "#FFD23A",
+   "sock2": "#2F7A4A",
+   "cuff": "#2F7A4A",
+   "numc": "#2F7A4A",
+   "num": "3",
+   "skin": 0,
+   "hairc": 4
+  },
+  "aus2": {
+   "base": "sc-yellow",
+   "leg": "#2F7A4A",
+   "sock": "#FFD23A",
+   "sock2": "#2F7A4A",
+   "cuff": "#2F7A4A",
+   "numc": "#2F7A4A",
+   "num": "10",
+   "skin": 0,
+   "hairc": 1
+  },
+  "ref": {
+   "base": "sc-ref",
+   "hairc": 3,
+   "skin": 0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "3 YELLOWS?",
+    "yellow"
+   ],
+   [
+    "HOW?!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2E8E4C",
+   "#062B16"
+  ],
+  "items": [
+   [
+    "ref",
+    {
+     "x": -150,
+     "s": 1,
+     "pose": "up",
+     "face": "worry"
+    }
+   ],
+   [
+    "cro",
+    {
+     "x": 195,
+     "s": 0.98,
+     "flip": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "card",
+    {
+     "x": 20,
+     "y": -380,
+     "s": 1.1,
+     "r": -10,
+     "col": "#FFD23A"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Two yellow cards, and you're out. Every kid knows it. This man got three. At the World Cup.",
+   "shots": [
+    {
+     "hit": "three",
+     "snd": [
+      [
+       "whistle",
+       "three",
+       0.5
+      ]
+     ],
+     "bg": "pitch night",
+     "items": [
+      [
+       "ref",
+       {
+        "x": -200,
+        "s": 1.02,
+        "pose": "up",
+        "face": "yell"
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -72,
+        "y": -915,
+        "s": 0.62,
+        "r": 8,
+        "col": "#FFD23A"
+       }
+      ],
+      [
+       "cro",
+       {
+        "x": 200,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "three",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "three",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": 0,
+        "size": 2
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "two",
+          1
+         ],
+         [
+          "cards",
+          2
+         ],
+         [
+          "three",
+          3
+         ]
+        ],
+        "fmt": "# YELLOWS",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "hold": 1,
+        "x": 60,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{2006|Two thousand and six}. Croatia, against Australia. The referee is Graham Poll. And he has, a very bad evening.",
+   "shots": [
+    {
+     "bg": "pitch night",
+     "items": [
+      [
+       "cro",
+       {
+        "x": -280,
+        "s": 0.94,
+        "pose": "hips",
+        "face": "flat"
+       }
+      ],
+      [
+       "aus2",
+       {
+        "x": 290,
+        "s": 0.94,
+        "flip": 1,
+        "pose": "hips",
+        "face": "flat"
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 0,
+        "s": 1,
+        "at": "referee",
+        "pop": 1,
+        "pose": [
+         [
+          "referee",
+          "hips"
+         ],
+         [
+          "bad",
+          "scrub"
+         ]
+        ],
+        "face": [
+         [
+          "referee",
+          "smug"
+         ],
+         [
+          "bad",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2006",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "croatia"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORLD CUP",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "croatia",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH OH.",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "bad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Minute sixty-one. Croatia's number three makes a foul. Yellow! Minute ninety. Another foul. Yellow! So, that's red?",
+   "shots": [
+    {
+     "snd": [
+      [
+       "whistle",
+       "foul",
+       0.5
+      ],
+      [
+       "whistle",
+       "foul#2",
+       0.5
+      ]
+     ],
+     "bg": "pitch night",
+     "items": [
+      [
+       "aus2",
+       {
+        "x": 300,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "foul",
+          "dive"
+         ],
+         [
+          "ninety",
+          "run"
+         ],
+         [
+          "foul#2",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "foul",
+          "hurt"
+         ],
+         [
+          "ninety",
+          "focus"
+         ],
+         [
+          "foul#2",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "cro",
+       {
+        "x": 30,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "yellow",
+          "shrug"
+         ],
+         [
+          "ninety",
+          "push"
+         ],
+         [
+          "yellow#2",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "yellow",
+          "flat"
+         ],
+         [
+          "ninety",
+          "angry"
+         ],
+         [
+          "yellow#2",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": -280,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "yellow",
+          "up"
+         ],
+         [
+          "ninety",
+          "run"
+         ],
+         [
+          "yellow#2",
+          "up"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -152,
+        "y": -915,
+        "s": 0.62,
+        "r": 8,
+        "col": "#FFD23A",
+        "at": "yellow",
+        "to": "minute#2"
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -152,
+        "y": -915,
+        "s": 0.62,
+        "r": 8,
+        "col": "#FFD23A",
+        "at": "yellow#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "61'",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "to": "yellow"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YELLOW 1",
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "yellow",
+        "to": "minute#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "90'",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "minute#2",
+        "to": "yellow#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YELLOW 2",
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "yellow#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "No. He hears an Australian accent. So he writes it down for number three. Of Australia!",
+   "shots": [
+    {
+     "hit": "of",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "writes",
+       0.7
+      ]
+     ],
+     "bg": "pitch night",
+     "items": [
+      [
+       "ref",
+       {
+        "x": -170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "writes",
+          "read"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "australia",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "cro",
+       {
+        "x": 220,
+        "s": 0.98,
+        "flip": 1,
+        "to": "so",
+        "pose": "shrug",
+        "face": "smug"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "G'DAY MATE",
+        "x": 110,
+        "y": -1110,
+        "px": 105,
+        "pop": 1,
+        "at": "hears",
+        "to": "so",
+        "tail": 1
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -600,
+        "w": 440,
+        "h": 500,
+        "at": "so",
+        "top": "AUSTRALIA",
+        "head": "No. 3",
+        "px": 110,
+        "rows": 2
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": 0,
+        "size": 2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WRONG TEAM!",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "of"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he plays on. The final whistle. He's angry. He pushes the referee. Yellow three! And now, finally: red.",
+   "shots": [
+    {
+     "hit": [
+      "pushes",
+      "red"
+     ],
+     "snd": [
+      [
+       "whistle",
+       "whistle",
+       0.7
+      ],
+      [
+       "whistle",
+       "red",
+       0.6
+      ]
+     ],
+     "bg": "pitch night",
+     "items": [
+      [
+       "cro",
+       {
+        "x": [
+         [
+          0,
+          320
+         ],
+         [
+          "angry",
+          90
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "angry",
+          "yell"
+         ],
+         [
+          "pushes",
+          "push"
+         ],
+         [
+          "yellow",
+          "shrug"
+         ],
+         [
+          "red",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "angry",
+          "angry"
+         ],
+         [
+          "red",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": [
+         [
+          0,
+          -200
+         ],
+         [
+          "pushes",
+          -250
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "pushes",
+          "omg"
+         ],
+         [
+          "yellow",
+          "up"
+         ],
+         [
+          "red",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "pushes",
+          "shock"
+         ],
+         [
+          "yellow",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -122,
+        "y": -915,
+        "s": 0.62,
+        "r": 8,
+        "col": "#FFD23A",
+        "at": "yellow",
+        "to": "red"
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -122,
+        "y": -915,
+        "s": 0.62,
+        "r": 8,
+        "col": "#E3342B",
+        "at": "red"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YELLOW 3?!",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "yellow",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RED.",
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "red"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Poll was sent home. He never did a big tournament again. He said: it was my error.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "grey"
+     },
+     "items": [
+      [
+       "ref",
+       {
+        "x": [
+         [
+          0,
+          -280
+         ],
+         [
+          "error",
+          0
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "error",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "error",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SENT HOME",
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "sent",
+        "to": "he#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MY ERROR",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "my"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So when you make a mistake at work? At least, the whole world isn't counting. One...",
+   "shots": [
+    {
+     "bg": "pitch night",
+     "items": [
+      [
+       "ref",
+       {
+        "x": -170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "one",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "one",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -42,
+        "y": -915,
+        "s": 0.62,
+        "r": 8,
+        "col": "#FFD23A",
+        "at": "one"
+       }
+      ],
+      [
+       "cro",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "at#2"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "one",
+          1
+         ]
+        ],
+        "fmt": "#",
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

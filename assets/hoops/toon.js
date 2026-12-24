@@ -119,7 +119,7 @@ HOOPS.story(K => {
     if (o.hstripes) for (let y = -20; y < 240; y += o.hstripes[1] || 50) { ctx.fillStyle = o.hstripes[0]; ctx.fillRect(-120, y, 240, (o.hstripes[1] || 50) * (o.hstripes[2] || .5)); }
     if (o.band) { ctx.fillStyle = o.band; ctx.fillRect(-120, 178, 240, 26); } if (o.sash) path('M-90,0 L80,210', null, o.sash, 40);
     ctx.fillStyle = 'rgba(20,8,40,.16)'; ctx.fill(new Path2D('M30,-40 L130,-40 L130,240 L40,240 C58,142 58,52 30,-40Z'));
-    if (o.suit) { path('M-18,-24 L14,120 L46,-24Z', '#FFFDF7', null); path('M8,-10 L20,-10 L26,90 L14,112 L2,90Z', o.tie || '#C2322B', INK, 5); path('M-24,-24 L12,130 L50,-24', null, shade(c1, .55), 12); path('M12,130 L12,240', null, shade(c1, .55), 7); }
+    if (o.suit) { path('M-18,-24 L14,120 L46,-24Z', '#FFFDF7', null); path('M8,-10 L20,-10 L26,90 L14,112 L2,90Z', o.tie || '#C2322B', INK, 5); path('M-24,-24 L12,130 L50,-24', null, shade(c1, .55), 12); path('M12,130 L12,240', null, shade(c1, .55), 7); } else if (o.tie) path('M4,-14 L24,-14 L22,4 L32,104 L14,126 L-4,104 L6,4Z', o.tie, INK, 6);
     else if (o.buttons) { path('M14,-10 L14,230', null, shade(c1, .7), 6); } else if (!pads) path('M-14,-20 C-4,28 38,26 44,-16', null, tr, 14);
     ctx.restore();
     const flipT = f => { ctx.save(); if (p.flip) ctx.scale(-1, 1); f(); ctx.restore(); };

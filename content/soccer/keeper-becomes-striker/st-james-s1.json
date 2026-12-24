@@ -1,0 +1,76 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-james-s1",
+ "title": "They Needed One Goal. So They Sent On the GOALKEEPER. #shorts",
+ "summary": "On 15 May 2005 Manchester City needed a win over Middlesbrough to reach the UEFA Cup. With two minutes left manager Stuart Pearce sent goalkeeper David James up front in a shirt printed 'James 1'. City won a late penalty, but Robbie Fowler's shot was saved.",
+ "tags": ["david james", "manchester city", "stuart pearce", "robbie fowler", "premier league", "middlesbrough", "football stories", "soccer history"],
+ "sources": [
+  "The date, the score, the printed shirt, his touches, the penalty, the manager's words (Planet Football): https://www.planetfootball.com/nostalgia/a-forensic-analysis-of-david-james-seven-minutes-at-centre-forward-for-man-city"
+ ],
+ "thumbnail": {"words": [["THE KEEPER?", "white"], ["UP FRONT?!", "yellow"]], "colors": ["#4FA7DE", "#082A48"], "items": [["str", {"x": -140, "s": 0.96, "pose": "shrug", "face": "shy"}], ["boss", {"x": 200, "s": 0.96, "flip": 1, "pose": "point", "face": "yell"}]]},
+ "cast": {
+  "jam": {"base": "keeper", "c1": "#F0B429", "num": "1", "skin": 3, "hairc": 1},
+  "str": {"base": "sc-blue", "c1": "#7FC4EC", "leg": "#F4F6FB", "sock": "#7FC4EC", "cuff": "#fff", "numc": "#1B2A5A", "skin": 3, "hairc": 1, "num": "1"},
+  "c2": {"base": "sc-blue", "c1": "#7FC4EC", "leg": "#F4F6FB", "sock": "#7FC4EC", "cuff": "#fff", "numc": "#1B2A5A", "skin": 0, "hairc": 0, "num": "9"},
+  "mid": {"base": "sc-red", "c1": "#C42A32", "leg": "#F4F6FB", "num": "6", "skin": 0, "hairc": 3},
+  "gk": {"base": "keeper", "num": "1", "c1": "#4FA556", "skin": 0, "hairc": 0},
+  "boss": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "hairc": 4, "skin": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Two minutes left. One goal, to reach Europe. So the manager sends on, a new striker. The goalkeeper.", "shots": [
+    {"hit": "goalkeeper", "bg": "pitch", "items": [
+     ["boss", {"x": -250, "s": 0.98, "pose": [[0, "yell"], ["sends", "point"]], "face": [[0, "worry"], ["sends", "yell"]]}],
+     ["jam", {"x": 150, "s": 1.08, "at": "goalkeeper", "pop": 1, "pose": [["goalkeeper", "shrug"]], "face": "shock"}],
+     ["text", {"s": "2 MIN LEFT", "y": -1110, "px": 165, "col": "cap", "pop": 1, "to": "one"}],
+     ["text", {"s": "1 GOAL!", "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "one", "to": "so"}],
+     ["text", {"s": "THE STRIKER:", "y": -1110, "px": 135, "col": "cap", "pop": 1, "at": "striker", "to": "the#2"}],
+     ["text", {"s": "THE KEEPER?!", "y": -1110, "px": 135, "col": "bad", "pop": 1, "at": "goalkeeper"}]]}]},
+  {"type": "toon", "narration": "Manchester City, {2005|two thousand and five}. The last day of the season. One all. Win, and they play in Europe.", "shots": [
+    {"bg": "pitch", "items": [
+     ["goal", {"x": 0, "y": -150, "w": 760, "h": 430}],
+     ["c2", {"x": -190, "s": 0.98, "pose": [[0, "hips"], ["win", "up"]], "face": [[0, "worry"], ["win", "happy"]]}],
+     ["mid", {"x": 200, "s": 0.98, "flip": 1, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "MAN CITY", "y": -1110, "px": 195, "col": "good", "pop": 1, "to": "the"}],
+     ["text", {"s": "LAST DAY", "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "last", "to": "one"}],
+     ["text", {"s": "1 - 1", "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "one", "to": "win"}],
+     ["text", {"s": "EUROPE!", "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "europe"}]]}]},
+  {"type": "toon", "narration": "So goalkeeper David James takes off his gloves. And there's a shirt, ready for him. James. Number one. They had planned it!", "shots": [
+    {"hit": "and", "bg": "pitch", "items": [
+     ["jam", {"x": -150, "s": 1.08, "to": "and", "pose": [[0, "hips"], ["takes", "scrub"]], "face": [[0, "flat"], ["takes", "focus"]]}],
+     ["str", {"x": -150, "s": 1.08, "at": "and", "pop": 1, "pose": [["and", "eyes"], ["number", "hips"]], "face": [["and", "shock"], ["number", "smug"]]}],
+     ["boss", {"x": 250, "s": 0.94, "flip": 1, "pose": [[0, "point"], ["planned", "shrug"]], "face": [[0, "yell"], ["planned", "smug"]]}],
+     ["text", {"s": "DAVID JAMES", "y": -1110, "px": 145, "col": "good", "pop": 1, "to": "takes"}],
+     ["text", {"s": "JAMES 1", "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "james#2", "to": "they"}],
+     ["text", {"s": "PLANNED?!", "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "planned"}]]}]},
+  {"type": "toon", "narration": "The ball comes. He misses it. Completely. Then he kicks at a man, instead.", "shots": [
+    {"hit": ["misses", "kicks"], "snd": [["cc0:whoosh-short", "misses", 0.7], ["cc0:whoosh-short", "kicks", 0.7]], "bg": "pitch", "items": [
+     ["str", {"x": -90, "s": 1.08, "pose": [[0, "run"], ["misses", "kick"], ["completely", "cover"], ["kicks", "kick"]], "face": [[0, "focus"], ["completely", "hurt"], ["kicks", "yell"]]}],
+     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "to": "completely", "trail": 1, "fly": [0, "completely", [-620, -900], [600, -60], 60]}],
+     ["mid", {"x": 230, "s": 0.96, "flip": 1, "pose": [[0, "hips"], ["kicks", "omg"]], "face": [[0, "smug"], ["kicks", "shock"]]}],
+     ["text", {"s": "MISSED!", "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "misses", "to": "then"}],
+     ["text", {"s": "OUCH?", "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "kicks"}]]}]},
+  {"type": "toon", "narration": "But then: handball! A penalty, for City! Robbie Fowler shoots... Saved.", "shots": [
+    {"hit": ["handball", "saved"], "snd": [["whistle", "handball", 0.7], ["kick", "shoots", 0.7]], "bg": "pitch", "items": [
+     ["goal", {"x": 60, "y": -150, "w": 800, "h": 470}],
+     ["gk", {"x": 100, "s": 0.96, "flip": 1, "pose": [[0, "keeper"], ["saved", "dive"]], "face": [[0, "focus"], ["saved", "yell"]]}],
+     ["c2", {"x": -280, "s": 0.96, "pose": [[0, "up"], ["penalty", "windup"], ["shoots", "kick"], ["saved", "cover"]], "face": [[0, "yell"], ["penalty", "focus"], ["saved", "hurt"]]}],
+     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "x": -190, "y": -36, "at": "penalty", "to": "shoots"}],
+     ["ball", {"kind": "soccer", "size": 38, "spin": 8, "at": "shoots", "trail": 1, "fly": ["shoots", "saved+.1", [-190, -40], [-60, -330], 50]}],
+     ["text", {"s": "HANDBALL!", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "handball", "to": "a"}],
+     ["text", {"s": "PENALTY!", "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "penalty", "to": "saved"}],
+     ["text", {"s": "SAVED.", "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "saved"}]]}]},
+  {"type": "toon", "narration": "No Europe. And his manager said, years later: he had the worst impact, of all time.", "shots": [
+    {"hit": "worst", "bg": "pitch", "items": [
+     ["str", {"x": 180, "s": 1.08, "flip": 1, "pose": [[0, "sad"], ["worst", "cover"]], "face": [[0, "sad"], ["worst", "hurt"]]}],
+     ["boss", {"x": -200, "s": 1, "pose": [[0, "cover"], ["years", "shrug"], ["worst", "point"]], "face": [[0, "sad"], ["years", "smug"]]}],
+     ["text", {"s": "NO EUROPE", "y": -1110, "px": 170, "col": "bad", "pop": 1, "to": "and"}],
+     ["text", {"s": "WORST. EVER.", "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "worst"}]]}]},
+  {"type": "toon", "narration": "But he tried. So if your boss gives you, a job that isn't yours? Say yes. Even with...", "shots": [
+    {"bg": "pitch", "items": [
+     ["str", {"x": -60, "s": 1.123, "pose": [[0, "hips"], ["yes", "up"]], "face": [[0, "shy"], ["yes", "smug"]]}],
+     ["text", {"s": "HE TRIED.", "y": -1110, "px": 185, "col": "good", "pop": 1, "to": "so"}],
+     ["text", {"s": "SAY YES!", "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "yes"}]]}]}
+ ]
+}
