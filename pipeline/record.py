@@ -123,7 +123,11 @@ def pending(only=None):
                 continue
             if (d.get("recording") or {}).get("audio") != f"{d['id']}.{own['name']}.mp3":
                 out.append((p, own["name"], float(own.get("tempo", 1.0))))
-    return out
+    due = {}
+    for q in (ROOT / "content").glob("*/queue.json"):
+        for item in json.loads(q.read_text()):
+            due[ROOT / item["script"]] = item.get("date") or "9999"
+    return sorted(out, key=lambda job: (due.get(job[0], "9999"), str(job[0])))   # what goes out first is read first
 
 
 def own_copy(name):
@@ -225,6 +229,7 @@ def main():
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--channel", help="with --pending: only this channel")
     ap.add_argument("--max", type=int, default=20, help="scripts per run")
+    ap.add_argument("--minutes", type=int, default=170, help="start no new script after this long")
     a = ap.parse_args()
     jobs = pending(a.channel) if a.pending else [(Path(a.script), a.voice, a.tempo)]
     if a.check:
@@ -232,8 +237,13 @@ def main():
         return
     if not jobs:
         return print("nothing to record")
-    st = Studio()
-    if not all([st.record(p, v, t, a.seed) for p, v, t in jobs[:a.max]]):
+    st, t0, done = Studio(), time.time(), []
+    for n, (p, v, t) in enumerate(jobs[:a.max]):
+        if n and time.time() - t0 > a.minutes * 60:   # the job is cut at 300 minutes and a long video takes about 90
+            print(f"out of time: {len(jobs) - n} left for the next run")
+            break
+        done.append(st.record(p, v, t, a.seed))
+    if not all(done):
         sys.exit("some scripts could not be read correctly (see above)")
 
 
