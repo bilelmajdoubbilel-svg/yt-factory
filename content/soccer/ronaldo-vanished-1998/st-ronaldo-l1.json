@@ -1,0 +1,570 @@
+{
+ "format": "long",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-ronaldo-l1",
+ "title": "The Day Ronaldo Vanished Before the World Cup Final",
+ "summary": "An hour before the 1998 World Cup final, the best player in the world was missing from the team sheet. Half an hour later, he was back. What happened behind the closed door of a hotel room, why a parliament asked about it, and why he was afraid to fall asleep before his next final.",
+ "intro_chapter": "The missing name",
+ "tags": ["ronaldo 1998", "world cup final 1998", "ronaldo nazario", "r9", "brazil france 1998", "ronaldo 2002", "zinedine zidane", "edmundo", "dida", "oliver kahn", "world cup history", "soccer stories", "football history", "football documentary"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 2, "mood": "bright"}, {"scene": 5, "mood": "cold"}, {"scene": 10, "mood": "tension"}, {"scene": 14, "mood": "drive"}, {"scene": 18, "mood": "vintage"}, {"scene": 21, "mood": "cold"}, {"scene": 24, "mood": "bright"}],
+ "sources": [
+  "Ronaldo in his own words: the bed, the garden, the test results, 'he had no choice' (FourFourTwo): https://www.fourfourtwo.com/features/what-really-happened-ronaldo-1998-world-cup-final-his-own-words",
+  "The day hour by hour, the two team sheets, the ankle, the doctors before the commission (The Irish Times): https://www.irishtimes.com/sport/soccer/international/world-cup-moments-mystery-surrounds-ronaldo-in-1998-1.3494639",
+  "Zagallo and the French fans, the silent bus, 'because we let in three goals' (Breaking The Lines): https://breakingthelines.com/historical-series/brazils-summer-of-1998-the-final-confusion-and-chaos/",
+  "'Maybe I affected the whole team' (SportsJOE): https://www.sportsjoe.ie/football/ronaldo-1998-world-cup-final-263652",
+  "The shouts in the hotel, the clinic, the congress (Bleacher Report): https://bleacherreport.com/articles/1887294-1998-world-cup-final-conspiracy-theories",
+  "Edmundo knocks on the doors (The Hard Tackle): https://thehardtackle.com/2014/tht-classic-clashes-the-1998-world-cup-final-and-what-really-happened-to-ronaldo/",
+  "The North Pole, the knee, the final of 2002 (The Ringer): https://www.theringer.com/2022/8/17/23302934/22-goals-ronaldo-2002-south-korea-japan-world-cup",
+  "Djorkaeff in Brazil's dressing room (FourFourTwo): https://www.fourfourtwo.com/person/player/i-went-into-brazils-dressing-room-before-the-1998-world-cup-final-to-check-ronaldo-was-ok-after-his-convulsions-i-told-him-dont-leave-me-out-there-playing-alone-youri-djorkaeff-recalls-the-troubled-build-up-to-the-france-vs-brazil-final",
+  "Ronaldo before the commission, January 2001 (The Irish Times): https://www.irishtimes.com/sport/ronaldo-insisted-on-playing-in-final-1.268936",
+  "The awards, the transfer records, the goals (Wikipedia): https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+  "The physiotherapist on the knee and ten hours a day (FourFourTwo): https://www.fourfourtwo.com/performance/training/ronaldos-kneecap-exploded-it-was-his-thigh",
+  "Two years of injuries (inkl): https://www.inkl.com/news/inside-ronaldo-s-two-years-of-injury-hell-and-how-brazil-megastar-returned-to-win-world-cup",
+  "'You will never play again', Dida, 'I felt complete' (FourFourTwo): https://www.fourfourtwo.com/features/ronaldos-2002-world-cup-redemption-according-him-moment-i-felt-complete",
+  "'I don't want to sleep': Ronaldo and Dida (442 Perfil, in Spanish): https://442.perfil.com/2019-05-14-669704-las-confesion-de-ronaldo-sobre-la-final-del-mundial-2002",
+  "The haircut that changed the subject (Sports Illustrated): https://www.si.com/soccer/2018/03/21/brazil-legend-ronaldo-reveals-reason-behind-his-strange-fifa-world-cup-final-haircut",
+  "Kahn: 'the only mistake I made in the seven matches' (Sports Illustrated, 2002): https://vault.si.com/vault/2002/07/08/ronaldo-2002-world-cup-final-brazil-germany",
+  "The 2002 final (Wikipedia): https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final"
+ ],
+ "thumbnail": {"words": [["WHERE", "yellow"], ["IS HE?", "white"]], "colors": ["#2F9A54", "#0A3A20"], "items": [["ron", {"x": 80, "s": 1, "pose": "shrug", "face": "worry"}]]},
+ "cast": {
+  "ron": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "9", "skin": 3, "hat": "bald"},
+  "rot": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 3, "hat": "bald"},
+  "rcr": {"base": "man", "c1": "#BFE0E8", "leg": "#8FB8C8", "skin": 3, "hat": "bald"},
+  "rgy": {"base": "man", "c1": "#26232F", "leg": "#3A4A66", "skin": 3, "hat": "bald"},
+  "rin": {"base": "sc-blue", "c1": "#1F3F9A", "leg": "#26232F", "sock": "#26232F", "sock2": "#1F3F9A", "cuff": "#26232F", "num": "9", "numc": "#F4F6FB", "vstripes": ["#26232F", 44, 0.9], "skin": 3, "hat": "bald"},
+  "ro2b": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "9", "skin": 3, "hat": "bald"},
+  "ro2": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "9", "skin": 3, "hat": "tuft", "hairc": "#8E5A34"},
+  "rh2": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 3, "hat": "tuft", "hairc": "#8E5A34"},
+  "rol2": {"base": "man", "c1": "#FFD23A", "leg": "#2F56B8", "skin": 3, "hat": "bald"},
+  "rin2": {"base": "sc-blue", "c1": "#1F3F9A", "leg": "#26232F", "sock": "#26232F", "sock2": "#1F3F9A", "cuff": "#26232F", "num": "10", "numc": "#F4F6FB", "vstripes": ["#26232F", 44, 0.9], "skin": 3, "hat": "bald"},
+  "rol": {"base": "suit", "c1": "#3E4A60", "leg": "#2E3648", "tie": "#2F9A6A", "skin": 3, "hairc": 1, "fat": 1.15},
+  "ros": {"base": "suit", "c1": "#26304E", "leg": "#1A2440", "tie": "#FFD23A", "skin": 3, "hairc": 1, "hat": "bald"},
+  "rca": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "6", "skin": 3, "hat": "bald", "k": 0.93},
+  "rcf": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 3, "hat": "bald", "k": 0.93},
+  "rct": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 3, "hat": "bald", "k": 0.93},
+  "edm": {"base": "man", "c1": "#2F56B8", "leg": "#26305E", "skin": 3, "hairc": 1},
+  "edt": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 3, "hairc": 1},
+  "edm2": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "21", "skin": 3, "hairc": 1},
+  "eds": {"base": "suit", "c1": "#5A4A7A", "leg": "#3A2E52", "tie": "#FFD23A", "skin": 3, "hairc": 1},
+  "dun": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "8", "skin": 0, "hairc": 3},
+  "dun2": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 0, "hairc": 3},
+  "ces": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 3, "hairc": 1},
+  "ces2": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "5", "skin": 3, "hairc": 1},
+  "leo": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 1, "hairc": 0},
+  "riv": {"base": "sc-yellow", "leg": "#2F56B8", "sock": "#F4F6FB", "sock2": "#2F9A54", "cuff": "#2F9A54", "numc": "#1F7A44", "num": "10", "skin": 3, "hairc": 1},
+  "dit": {"base": "man", "c1": "#2F9A6A", "leg": "#26305E", "skin": 4, "hat": "bald", "k": 1.05},
+  "did": {"base": "keeper", "c1": "#5A6BA8", "num": "12", "skin": 4, "hat": "bald", "k": 1.05},
+  "zag": {"base": "man", "c1": "#2F56B8", "leg": "#26232F", "skin": 1, "hairc": 5, "glasses": 1},
+  "zat": {"base": "man", "c1": "#C9D3E2", "leg": "#8FB8C8", "skin": 1, "hairc": 5},
+  "zas": {"base": "suit", "c1": "#3E4A60", "leg": "#2E3648", "tie": "#C2322B", "skin": 1, "hairc": 5, "glasses": 1},
+  "doc": {"base": "man", "c1": "#F4F6FB", "leg": "#3A4A66", "skin": 1, "hairc": 5, "stache": 1},
+  "doc2": {"base": "man", "c1": "#F4F6FB", "leg": "#3A4A66", "skin": 0, "hairc": 3, "glasses": 1},
+  "spe": {"base": "man", "c1": "#F4F6FB", "leg": "#3A3E4E", "skin": 1, "hairc": 5, "glasses": 1},
+  "dir": {"base": "suit", "c1": "#5E1E22", "leg": "#3A1216", "tie": "#FFD23A", "skin": 0, "hairc": 0, "stache": 1},
+  "med": {"base": "man", "c1": "#F4F6FB", "leg": "#26305E", "skin": 1, "hairc": 1, "glasses": 1},
+  "djo": {"base": "man", "c1": "#1F3F9A", "leg": "#26232F", "skin": 1, "hairc": 1},
+  "djo2": {"base": "sc-blue", "c1": "#1F3F9A", "leg": "#F4F6FB", "sock": "#C2322B", "sock2": "#F4F6FB", "cuff": "#C2322B", "numc": "#F4F6FB", "num": "6", "skin": 1, "hairc": 1},
+  "zid": {"base": "sc-blue", "c1": "#1F3F9A", "leg": "#F4F6FB", "sock": "#C2322B", "sock2": "#F4F6FB", "cuff": "#C2322B", "numc": "#F4F6FB", "num": "10", "skin": 1, "hairc": 1},
+  "fr1": {"base": "sc-blue", "c1": "#1F3F9A", "leg": "#F4F6FB", "sock": "#C2322B", "sock2": "#F4F6FB", "cuff": "#C2322B", "numc": "#F4F6FB", "num": "7", "skin": 0, "hairc": 0},
+  "kah": {"base": "keeper", "c1": "#8E95A8", "num": "1", "skin": 0, "hairc": 3},
+  "laz": {"base": "sc-blue", "c1": "#8FC8F0", "leg": "#F4F6FB", "sock": "#F4F6FB", "sock2": "#8FC8F0", "cuff": "#F4F6FB", "num": "4", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "ref": {"base": "sc-ref"},
+  "jo1": {"base": "man", "c1": "#5A6B8A", "leg": "#3E4450", "skin": 0, "hairc": 4, "glasses": 1},
+  "jo2": {"base": "woman", "c1": "#E0532E", "skin": 3, "hat": "bun", "hairc": 1},
+  "jo3": {"base": "man", "c1": "#7A5A8E", "leg": "#3E4450", "skin": 1, "hairc": 1, "stache": 1},
+  "fa1": {"base": "man", "c1": "#FFD23A", "leg": "#2F56B8", "skin": 3, "hairc": 1},
+  "fa2": {"base": "woman", "c1": "#FFD23A", "leg": "#2F9A54", "skin": 1, "hat": "long", "hairc": 0},
+  "po1": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#2F9A6A", "skin": 1, "hairc": 5, "glasses": 1},
+  "po2": {"base": "suit", "c1": "#4A3A2E", "leg": "#3A2C22", "tie": "#C2322B", "skin": 3, "hairc": 5, "stache": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Paris. Twelfth of July, {1998|nineteen ninety-eight}. In a little more than an hour, it's the final of the World Cup. And the journalists get a sheet of paper. It's the team of Brazil. Eleven names. They read it. And they read it again. Because one name is missing. Ronaldo. The best player in the world... isn't playing.", "shots": [
+    {"bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -560, 1.02], "lin"]], "snd": [["crowd", 0.05, 0.5]], "items": [
+     ["group", {"x": 0, "y": -60, "s": 1.55, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 64, "col": "#1F7A44"}], ["stage", {"x": 0, "y": -60, "w": 150, "h": 30, "col": "#FFE27A"}], ["stage", {"x": 0, "y": -88, "w": 96, "h": 250, "col": "#F5B62E"}], ["stage", {"x": -44, "y": -150, "w": 46, "h": 210, "col": "#FFC93A", "r": -14}], ["stage", {"x": 44, "y": -150, "w": 46, "h": 210, "col": "#E09A1E", "r": 14}], ["patch", {"x": 0, "y": -410, "w": 112, "h": 112, "col": "#FFD23A"}], ["patch", {"x": -26, "y": -436, "w": 46, "h": 38, "col": "#FFF0B0"}]]}],
+     ["text", {"s": "WORLD CUP FINAL", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "paper", 0.5], ["cc0:question", "again", 0.4]], "items": [
+     ["jo1", {"x": -620, "s": 1.06, "pose": [[0, "read"], ["again", "omg"]], "face": [[0, "focus"], ["again", "shock"]]}],
+     ["jo2", {"x": 620, "s": 1.04, "pose": [[0, "read"], ["again", "eyes"]], "face": [[0, "focus"], ["again", "shock"]], "flip": 1}],
+     ["group", {"x": 0, "y": -60, "s": 1.05, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 900, "col": "#FFFDF4"}], ["text", {"s": "BRAZIL", "x": 0, "y": -770, "px": 110, "col": "#1F7A44", "sw": 0, "pop": 0}], ["text", {"s": "TAFFAREL", "x": 0, "y": -680, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "CAFU", "x": 0, "y": -604, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ALDAIR", "x": 0, "y": -528, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ROBERTO CARLOS", "x": 0, "y": -452, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "DUNGA", "x": 0, "y": -376, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "RIVALDO", "x": 0, "y": -300, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "BEBETO", "x": 0, "y": -224, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["stage", {"x": 0, "y": -60, "w": 640, "h": 92, "col": "#FFD23A"}], ["text", {"s": "EDMUNDO", "x": 0, "y": -82, "px": 78, "col": "#C2322B", "sw": 0, "pop": 0}]]}]]},
+    {"at": "because", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.92]], ["end", [0, -600, 1.0], "lin"]], "hit": "isn't", "snd": [["cc0:stinger-serious-low", "ronaldo", 0.5], ["cc0:dry-thud", "isn't", 0.6]], "items": [
+     ["ron", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["isn't", "shrug"]], "face": [[0, "happy"], ["isn't", "sad"]], "sil": true, "to": "isn't"}],
+     ["ron", {"x": 0, "s": 1.1, "pose": "shrug", "face": "sad", "at": "isn't"}],
+     ["cross", {"x": 0, "y": -420, "size": 270, "at": "isn't"}],
+     ["text", {"s": "RONALDO?", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "ronaldo"}]]}]},
+  {"type": "toon", "narration": "Half an hour later, there's a new sheet. And now, he's on it again! What happened in between? There'll be a hundred rumours. There'll be an inquiry in parliament. But the real story begins in a hotel room, behind a closed door. And it only ends four years later, with a man, who's afraid to fall asleep.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -560, 0.94], "snd": [["cc0:paper-handle-1", "new", 0.6], ["cc0:question", "happened", 0.4]], "items": [
+     ["group", {"x": -420, "y": -60, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 900, "col": "#FFFDF4"}], ["text", {"s": "BRAZIL", "x": 0, "y": -770, "px": 110, "col": "#1F7A44", "sw": 0, "pop": 0}], ["text", {"s": "TAFFAREL", "x": 0, "y": -680, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "CAFU", "x": 0, "y": -604, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ALDAIR", "x": 0, "y": -528, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ROBERTO CARLOS", "x": 0, "y": -452, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "DUNGA", "x": 0, "y": -376, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "RIVALDO", "x": 0, "y": -300, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "BEBETO", "x": 0, "y": -224, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["stage", {"x": 0, "y": -60, "w": 640, "h": 92, "col": "#FFD23A"}], ["text", {"s": "EDMUNDO", "x": 0, "y": -82, "px": 78, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 420, "y": -60, "s": 1.0, "at": "new", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 900, "col": "#FFFDF4"}], ["text", {"s": "BRAZIL", "x": 0, "y": -770, "px": 110, "col": "#1F7A44", "sw": 0, "pop": 0}], ["text", {"s": "TAFFAREL", "x": 0, "y": -680, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "CAFU", "x": 0, "y": -604, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ALDAIR", "x": 0, "y": -528, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ROBERTO CARLOS", "x": 0, "y": -452, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "DUNGA", "x": 0, "y": -376, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "RIVALDO", "x": 0, "y": -300, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "BEBETO", "x": 0, "y": -224, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["stage", {"x": 0, "y": -60, "w": 640, "h": 92, "col": "#FFD23A"}], ["text", {"s": "RONALDO", "x": 0, "y": -82, "px": 78, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["arrow", {"a": [-60, -560], "b": [90, -560], "at": "new", "col": "bad", "w": 26}]]},
+    {"at": "there'll", "bg": {"place": "room", "wall": "#5A3E2A", "floor": "#3A2618", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "hundred", 0.4], ["cc0:pop-1", "rumours", 0.4]], "items": [
+     ["po1", {"x": -520, "s": 1.05, "pose": [[0, "stand"], ["inquiry", "point"]], "face": "focus"}],
+     ["po2", {"x": 520, "s": 1.05, "pose": [[0, "cross"], ["inquiry", "shrug"]], "face": "worry", "flip": 1}],
+     ["table", {"x": -520, "y": 70, "w": 520, "h": 260, "col": "#8A5A34"}],
+     ["table", {"x": 520, "y": 70, "w": 520, "h": 260, "col": "#8A5A34"}],
+     ["text", {"s": "?", "x": 0, "y": -820, "px": 260, "col": "cap", "pop": 1, "at": "hundred"}],
+     ["text", {"s": "?", "x": -260, "y": -1010, "px": 260, "col": "cap", "pop": 1, "at": "rumours"}],
+     ["text", {"s": "?", "x": 260, "y": -1010, "px": 260, "col": "cap", "pop": 1, "at": "rumours+.3"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [[0, [0, -560, 0.88]], ["end", [0, -520, 1.15], "lin"]], "snd": [["cc0:stinger-serious-low", "door", 0.45]], "items": [
+     ["door", {"x": 0, "y": 0, "s": 1.25}],
+     ["text", {"s": "DO NOT DISTURB", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "closed"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#3E4A7A", "floor": "#232B4E", "window": -820, "time": "night"}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -560, 1.02], "lin"]], "snd": [["cc0:clock-tick", "four", 0.6], ["cc0:clock-tick", "afraid", 0.6]], "items": [
+     ["bed", {"x": 0, "y": 0, "s": 1.3}],
+     ["rot", {"x": 0, "s": 1.05, "pose": "sit", "face": "scream", "y": -240}],
+     ["text", {"s": "4 YEARS LATER", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "four"}]]}]},
+  {"type": "toon", "narration": "To understand this day, you have to know, who he was. Ronaldo Nazario is twenty-one. He's already been named the best player in the world. Twice! He was already the most expensive player in the world. Twice! In Italy, they call him the Phenomenon.", "chapter": "The Phenomenon", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "twenty-one", 0.4]], "items": [
+     ["ron", {"x": 0, "s": 1.1, "pose": "hips", "face": "happy"}],
+     ["text", {"s": "21 YEARS OLD", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "twenty-one"}]]},
+    {"at": "he's", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "best", 0.4], ["cc0:success-1", "twice", 0.45]], "items": [
+     ["ron", {"x": 0, "s": 1.06, "pose": [[0, "hips"], ["twice", "cheer"]], "face": [[0, "smug"], ["twice", "yell"]]}],
+     ["trophy", {"x": -560, "y": 0, "s": 1.1, "at": "best", "pop": 1}],
+     ["trophy", {"x": 560, "y": 0, "s": 1.1, "at": "twice", "pop": 1}],
+     ["text", {"s": "BEST IN THE WORLD", "x": 0, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "best"}]]},
+    {"at": "he#2", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.94], "hit": "phenomenon", "snd": [["cc0:cash-register-cha-ching", "expensive", 0.45], ["cc0:stinger-hit-short", "phenomenon", 0.45]], "items": [
+     ["ron", {"x": 0, "s": 1.1, "pose": "cross", "face": "smug"}],
+     ["bill", {"x": -620, "y": -300, "s": 1.1, "at": "expensive", "pop": 1}],
+     ["bill", {"x": -640, "y": -480, "s": 1.1, "at": "expensive+.2", "pop": 1}],
+     ["bill", {"x": 620, "y": -300, "s": 1.1, "at": "twice#2", "pop": 1}],
+     ["bill", {"x": 640, "y": -480, "s": 1.1, "at": "twice#2+.2", "pop": 1}],
+     ["text", {"s": "THE PHENOMENON", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "phenomenon"}]]}]},
+  {"type": "toon", "narration": "At this World Cup, he scores four goals. And in the semi-final, he scores in the shootout, too. Brazil are the world champions. They have him. Everybody thinks: this final, that's his final.", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.93], "snd": [["kick", "four", 0.7], ["crowd", "four+.4", 0.6]], "items": [
+     ["goal", {"x": 760, "y": 0, "s": 1.05}],
+     ["ron", {"x": [[0, -900], ["four", -60]], "s": 1.05, "pose": [[0, "run"], ["four", "kick"], ["shootout", "cheer"]], "face": [[0, "focus"], ["four", "yell"]]}],
+     ["ball", {"kind": "soccer", "x": [[0, -820], ["four", 60], ["four+.5", 760], ["end", 780]], "y": [[0, -54], ["four", -54], ["four+.5", -300], ["end", -60]], "size": 56, "spin": 5}],
+     ["text", {"s": "4 GOALS", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "four"}]]},
+    {"at": "brazil", "bg": {"place": "pitch", "time": "dusk"}, "cam": [0, -600, 0.94], "snd": [["crowd", "brazil", 0.4], ["cc0:stinger-win-brass", "his", 0.35]], "items": [
+     ["ron", {"x": 0, "s": 1.1, "pose": [[0, "hips"], ["his", "cheer"]], "face": "happy"}],
+     ["dun", {"x": -520, "s": 1.0, "pose": "cross", "face": "focus"}],
+     ["rca", {"x": 520, "s": 0.95, "pose": "hips", "face": "happy", "flip": 1}],
+     ["text", {"s": "HIS FINAL", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "his"}]]}]},
+  {"type": "toon", "narration": "Quick stop. If you like stories like this one, subscribe. It's free. And you won't miss the next one, even if you fall asleep.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1010, "px": 190, "pop": 1, "tail": -1, "at": "subscribe"}]]},
+    {"at": "and", "bg": "plain", "cam": [0, -560, 0.95], "snd": [["cc0:pop-2", "fall", 0.4]], "items": [
+     ["bed", {"x": 0, "y": 20, "s": 1.25, "at": 0}],
+     ["text", {"s": "Z Z Z", "x": 260, "y": -620, "px": 230, "col": "cap", "pop": 1, "at": "asleep"}]]}]},
+  {"type": "toon", "narration": "Sunday, the day of the final. A hotel near Paris. The team eats lunch. Then they all go to their rooms. Ronaldo has a room with Roberto Carlos. He lies down. And later he'll say: the last thing I remember, was going to bed.", "chapter": "The closed door", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -560, 0.94], "snd": [["cc0:stinger-calm-pad", "hotel", 0.35]], "items": [
+     ["rot", {"x": -420, "s": 1.02, "pose": [[0, "sit"], ["go", "stand"]], "face": "happy", "y": -40}],
+     ["rcf", {"x": 0, "s": 0.96, "pose": [[0, "sit"], ["go", "stand"]], "face": "happy", "y": -40}],
+     ["dun2", {"x": 420, "s": 1.02, "pose": [[0, "sit"], ["go", "stand"]], "face": "flat", "y": -40, "flip": 1}],
+     ["table", {"x": 0, "y": 70, "w": 1300, "h": 250, "col": "#8A5A34"}],
+     ["text", {"s": "SUNDAY. LUNCH.", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "lunch"}]]},
+    {"at": "ronaldo", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -560, 0.93], "snd": [["cc0:clock-tick", "lies", 0.5]], "items": [
+     ["bed", {"x": -330, "y": 0, "s": 1.05}],
+     ["bed", {"x": 640, "y": 0, "s": 0.9}],
+     ["rot", {"x": -230, "s": 1.02, "pose": [[0, "sit"], ["lies", "lie"]], "face": "tired", "y": -225}],
+     ["rct", {"x": 640, "s": 0.95, "pose": "sit", "face": "flat", "y": -180}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -560, 0.92]], ["end", [0, -540, 1.06], "lin"]], "snd": [["cc0:downlifter-2s", "remember", 0.4]], "items": [
+     ["bed", {"x": 0, "y": 0, "s": 1.25}],
+     ["rot", {"x": 130, "s": 1.05, "pose": "lie", "face": "sleep", "y": -265}],
+     ["text", {"s": "LAST MEMORY", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "remember"}]]}]},
+  {"type": "toon", "narration": "What comes next, he only knows from the others. His body starts to shake. It's a convulsion. Roberto Carlos shouts for help! Edmundo comes running from the next room. When he sees it, he runs through the hotel, and knocks on every door.", "shots": [
+    {"bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [[0, [0, -560, 0.9]], ["shouts", [0, -560, 1.0]], ["end", [0, -560, 1.06], "lin"]], "hit": "shouts", "snd": [["cc0:stinger-serious-low", "convulsion", 0.5], ["cc0:dry-thud", "shouts", 0.7]], "items": [
+     ["door", {"x": 0, "y": 0, "s": 1.25}],
+     ["text", {"s": "HELP!!!", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "shouts"}]]},
+    {"at": "edmundo", "bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [0, -560, 0.92], "snd": [["cc0:impact-wood-light", "knocks", 0.8], ["cc0:impact-wood-light", "every", 0.8], ["cc0:impact-wood-light", "door", 0.8]], "items": [
+     ["door", {"x": -760, "y": 0, "s": 1.0}],
+     ["door", {"x": -180, "y": 0, "s": 1.0}],
+     ["door", {"x": 400, "y": 0, "s": 1.0}],
+     ["door", {"x": 980, "y": 0, "s": 1.0}],
+     ["edt", {"x": [[0, -1300], ["next", -900], ["knocks", 160], ["end", 700]], "s": 1.0, "pose": [[0, "run"], ["knocks", "cover"], ["every", "run"]], "face": "scream"}],
+     ["text", {"s": "KNOCK!", "x": -420, "y": -980, "px": 120, "col": "cap", "pop": 1, "at": "knocks"}],
+     ["text", {"s": "KNOCK!", "x": 260, "y": -1040, "px": 120, "col": "cap", "pop": 1, "at": "every"}],
+     ["text", {"s": "KNOCK!", "x": 820, "y": -960, "px": 120, "col": "cap", "pop": 1, "at": "door"}]]}]},
+  {"type": "toon", "narration": "The players run into the room. Two of them help him, until the doctors are there. Outside, the director of the hotel hears somebody shout: he's dead! He isn't dead. After a while, his body calms down. And he falls into a deep sleep.", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -560, 0.94], "snd": [["cc0:whoosh-medium-1s", "run", 0.5]], "items": [
+     ["edt", {"x": -620, "s": 1.0, "pose": [[0, "run"], ["two", "kneel"]], "face": "worry"}],
+     ["ces", {"x": -160, "s": 1.02, "pose": [[0, "run"], ["two", "kneel"]], "face": "focus"}],
+     ["rcf", {"x": 300, "s": 0.95, "pose": "omg", "face": "shock", "flip": 1}],
+     ["dun2", {"x": 700, "s": 1.0, "pose": "cover", "face": "worry", "flip": 1}],
+     ["text", {"s": "QUICK! A DOCTOR!", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "doctors"}]]},
+    {"at": "outside", "bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [0, -600, 0.94], "hit": "dead", "snd": [["cc0:stinger-hit-short", "dead", 0.5]], "items": [
+     ["dir", {"x": -400, "s": 1.06, "pose": [[0, "stand"], ["dead", "omg"]], "face": [[0, "worry"], ["dead", "scream"]]}],
+     ["door", {"x": 420, "y": 0, "s": 1.1}],
+     ["bubble", {"s": "HE'S DEAD!", "x": 440, "y": -1040, "px": 140, "pop": 1, "at": "dead"}]]},
+    {"at": "after", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [[0, [0, -520, 0.94]], ["end", [0, -500, 1.04], "lin"]], "snd": [["cc0:stinger-calm-pad", "calms", 0.4]], "items": [
+     ["bed", {"x": 0, "y": 0, "s": 1.25}],
+     ["rot", {"x": 130, "s": 1.05, "pose": "lie", "face": "sleep", "y": -265}],
+     ["text", {"s": "Z Z Z", "x": -330, "y": -720, "px": 170, "col": "cap", "pop": 1, "at": "sleep"}]]}]},
+  {"type": "toon", "narration": "And the coach? Mario Zagallo is a legend. He's won the World Cup as a player, and as a coach. He hears the noise. And he thinks, those are French fans. So he goes back to sleep. Only three hours later, somebody tells him, what has happened.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "player", 0.4], ["cc0:pop-1", "coach#2", 0.4]], "items": [
+     ["zag", {"x": 0, "s": 1.08, "pose": "hips", "face": "smug"}],
+     ["group", {"x": -560, "y": -20, "s": 1.0, "at": "player", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 64, "col": "#1F7A44"}], ["stage", {"x": 0, "y": -60, "w": 150, "h": 30, "col": "#FFE27A"}], ["stage", {"x": 0, "y": -88, "w": 96, "h": 250, "col": "#F5B62E"}], ["stage", {"x": -44, "y": -150, "w": 46, "h": 210, "col": "#FFC93A", "r": -14}], ["stage", {"x": 44, "y": -150, "w": 46, "h": 210, "col": "#E09A1E", "r": 14}], ["patch", {"x": 0, "y": -410, "w": 112, "h": 112, "col": "#FFD23A"}], ["patch", {"x": -26, "y": -436, "w": 46, "h": 38, "col": "#FFF0B0"}]]}],
+     ["group", {"x": 560, "y": -20, "s": 1.0, "at": "coach#2", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 64, "col": "#1F7A44"}], ["stage", {"x": 0, "y": -60, "w": 150, "h": 30, "col": "#FFE27A"}], ["stage", {"x": 0, "y": -88, "w": 96, "h": 250, "col": "#F5B62E"}], ["stage", {"x": -44, "y": -150, "w": 46, "h": 210, "col": "#FFC93A", "r": -14}], ["stage", {"x": 44, "y": -150, "w": 46, "h": 210, "col": "#E09A1E", "r": 14}], ["patch", {"x": 0, "y": -410, "w": 112, "h": 112, "col": "#FFD23A"}], ["patch", {"x": -26, "y": -436, "w": 46, "h": 38, "col": "#FFF0B0"}]]}],
+     ["text", {"s": "THE COACH", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "legend"}]]},
+    {"at": "hears", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -560, 0.94], "snd": [["cc0:impact-wood-light", "noise", 0.7]], "items": [
+     ["bed", {"x": 0, "y": 0, "s": 1.25}],
+     ["zat", {"x": 130, "s": 1.0, "pose": "lie", "face": [[0, "worry"], ["goes", "sleep"]], "y": -265}],
+     ["bubble", {"s": "FRENCH FANS...", "x": -160, "y": -900, "px": 130, "pop": 1, "at": "french"}]]},
+    {"at": "only", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -600, 0.95], "snd": [["cc0:clock-tick", "three", 0.6], ["cc0:clock-tick", "later", 0.6], ["cc0:dry-thud", "happened", 0.4]], "items": [
+     ["zat", {"x": -320, "s": 1.04, "pose": [[0, "stand"], ["happened", "omg"]], "face": [[0, "tired"], ["happened", "shock"]]}],
+     ["ces", {"x": 360, "s": 1.02, "pose": [[0, "arms"], ["tells", "shrug"]], "face": "worry", "flip": 1}],
+     ["text", {"s": "3 HOURS LATER", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "And Ronaldo wakes up. He feels fine. But something's strange. Everybody's looking at him. And nobody says a word. Then his friend Leonardo takes him for a walk in the garden. And there he tells him everything. And one more thing. You're not playing the final.", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "strange", 0.4], ["cc0:clock-tick", "nobody", 0.5]], "items": [
+     ["rot", {"x": 0, "s": 1.04, "pose": [[0, "stand"], ["strange", "shrug"]], "face": [[0, "happy"], ["strange", "worry"]]}],
+     ["edt", {"x": -620, "s": 1.0, "pose": "eyes", "face": "worry", "at": "looking"}],
+     ["dun2", {"x": 620, "s": 1.0, "pose": "eyes", "face": "worry", "at": "looking", "flip": 1}],
+     ["text", {"s": "WHAT?", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "nobody"}]]},
+    {"at": "then", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-calm-pad", "walk", 0.35]], "items": [
+     ["tree", {"x": -900, "y": -20, "s": 1.1}],
+     ["tree", {"x": 940, "y": -20, "s": 0.9}],
+     ["leo", {"x": -300, "s": 1.04, "pose": "walk", "face": "worry"}],
+     ["rot", {"x": 240, "s": 1.04, "pose": "walk", "face": "flat"}]]},
+    {"at": "and#3", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.95], "hit": "not", "snd": [["cc0:dry-thud", "not", 0.6]], "items": [
+     ["tree", {"x": -900, "y": -20, "s": 1.1}],
+     ["leo", {"x": -340, "s": 1.04, "pose": [[0, "stand"], ["not", "shrug"]], "face": "sad"}],
+     ["rot", {"x": 300, "s": 1.04, "pose": [[0, "stand"], ["you're", "omg"]], "face": [[0, "worry"], ["you're", "shock"]], "flip": 1}],
+     ["text", {"s": "NOT PLAYING.", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "not"}]]}]},
+  {"type": "toon", "narration": "He's driven to a clinic in Paris. The doctors look at his heart, and at his head. And they find nothing. Meanwhile, the coach goes to Edmundo. You're playing. In the final of the World Cup! And the team gets on the bus. Without Ronaldo. And in the whole bus, there's silence.", "chapter": "Two sheets of paper", "shots": [
+    {"bg": {"place": "room", "wall": "#BFE0E8", "floor": "#7FA8B4"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "heart", 0.4], ["cc0:pop-1", "head", 0.4], ["cc0:question", "nothing", 0.4]], "items": [
+     ["rot", {"x": -160, "s": 1.04, "pose": "sit", "face": "worry", "y": -60}],
+     ["table", {"x": -160, "y": 30, "w": 420, "h": 220, "col": "#8A5A34"}],
+     ["doc", {"x": 420, "s": 1.06, "pose": [[0, "hold"], ["nothing", "shrug"]], "face": [[0, "focus"], ["nothing", "shy"]], "flip": 1}],
+     ["text", {"s": "HEART: OK", "x": -560, "y": -1090, "px": 120, "col": "good", "pop": 1, "at": "heart"}],
+     ["text", {"s": "HEAD: OK", "x": 560, "y": -1090, "px": 120, "col": "good", "pop": 1, "at": "head"}]]},
+    {"at": "meanwhile", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -600, 0.95], "snd": [["cc0:success-1", "you're", 0.45]], "items": [
+     ["zag", {"x": -320, "s": 1.02, "pose": [[0, "stand"], ["you're", "point"]], "face": "focus"}],
+     ["edt", {"x": 340, "s": 1.04, "pose": [[0, "stand"], ["you're", "omg"], ["world", "cheer"]], "face": [[0, "worry"], ["you're", "shock"], ["world", "yell"]], "flip": 1}],
+     ["text", {"s": "YOU'RE PLAYING!", "x": 0, "y": -1090, "px": 175, "col": "good", "pop": 1, "at": "you're"}]]},
+    {"at": "and#3", "bg": {"place": "street", "time": "day"}, "cam": [0, -560, 0.92], "snd": [["cc0:downlifter-2s", "silence", 0.4]], "items": [
+     ["bus", {"x": [[0, -500], ["end", 420]], "y": 0, "s": 1.0, "col": "#FFD23A", "stripe": "#2F9A54", "label": "BRASIL"}],
+     ["text", {"s": "SILENCE", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "silence"}]]}]},
+  {"type": "toon", "narration": "{7:48|Seven forty-eight}. The first list goes out. Number twenty-one, Edmundo. The journalists are shouting into their phones. The official reason: his ankle hurts. All over the world, people are staring at their televisions.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.93], "snd": [["cc0:clock-tick", "first", 0.6], ["cc0:paper-handle-1", "list", 0.5]], "items": [
+     ["group", {"x": 0, "y": -60, "s": 1.05, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 900, "col": "#FFFDF4"}], ["text", {"s": "BRAZIL", "x": 0, "y": -770, "px": 110, "col": "#1F7A44", "sw": 0, "pop": 0}], ["text", {"s": "TAFFAREL", "x": 0, "y": -680, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "CAFU", "x": 0, "y": -604, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ALDAIR", "x": 0, "y": -528, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ROBERTO CARLOS", "x": 0, "y": -452, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "DUNGA", "x": 0, "y": -376, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "RIVALDO", "x": 0, "y": -300, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "BEBETO", "x": 0, "y": -224, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["stage", {"x": 0, "y": -60, "w": 640, "h": 92, "col": "#FFD23A"}], ["text", {"s": "EDMUNDO", "x": 0, "y": -82, "px": 78, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": -760, "y": -620, "at": 0, "s": 0.9, "items": [["stage", {"x": 0, "y": 18, "w": 690, "h": 294, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 250, "col": "#101426"}], ["text", {"s": "7:48", "x": 0, "y": -42, "px": 215, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["jo1", {"x": 740, "s": 1.04, "pose": [[0, "read"], ["shouting", "phone"]], "face": [[0, "focus"], ["shouting", "yell"]], "flip": 1}]]},
+    {"at": "the#2", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["ring", "phones", 0.5], ["cc0:question", "ankle", 0.4]], "items": [
+     ["jo1", {"x": -620, "s": 1.04, "pose": "phone", "face": "yell"}],
+     ["jo2", {"x": 0, "s": 1.02, "pose": "phone", "face": "scream"}],
+     ["jo3", {"x": 620, "s": 1.04, "pose": "phone", "face": "yell", "flip": 1}],
+     ["text", {"s": "HIS ANKLE?!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "ankle"}]]},
+    {"at": "all", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -560, 0.93], "snd": [["cc0:switch-1", "televisions", 0.4], ["cc0:stinger-hit-short", "staring", 0.4]], "items": [
+     ["tv", {"x": 0, "y": -420, "s": 1.15, "w": 760, "h": 500, "view": {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.95], "items": [["text", {"s": "RONALDO|OUT?!", "x": 0, "y": -640, "px": 190, "col": "cap", "pop": 1}]]}}],
+     ["fa1", {"x": -860, "s": 1.0, "pose": "omg", "face": "shock"}],
+     ["fa2", {"x": 860, "s": 1.0, "pose": "cover", "face": "hurt", "flip": 1}]]}]},
+  {"type": "toon", "narration": "And then, forty minutes before the game, the door of the dressing room opens. It's Ronaldo. In his hand, he has the results. I'm fine, he says. I don't feel anything. Here are the tests. I want to play. And the coach looks at him. How do you say no, to the best player in the world?", "shots": [
+    {"bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [[0, [0, -600, 0.92]], ["end", [0, -600, 1.0], "lin"]], "hit": "opens", "snd": [["cc0:clock-tick", "forty", 0.6], ["cc0:impact-wood-light", "opens", 0.8]], "items": [
+     ["door", {"x": 0, "y": 0, "s": 1.2, "open": "opens"}],
+     ["rot", {"x": 0, "s": 1.04, "pose": "hold", "face": "smug", "at": "opens+.3"}],
+     ["edm", {"x": -720, "s": 1.04, "pose": [[0, "sit"], ["it's", "omg"]], "face": [[0, "happy"], ["it's", "shock"]]}],
+     ["text", {"s": "40 MINUTES LEFT", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "forty", "to": "opens"}]]},
+    {"at": "in", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [0, -600, 0.95], "snd": [["cc0:paper-handle-1", "results", 0.5], ["cc0:pop-2", "want", 0.4]], "items": [
+     ["rot", {"x": -340, "s": 1.04, "pose": [[0, "hold"], ["want", "point"]], "face": [[0, "happy"], ["want", "focus"]]}],
+     ["paper", {"x": -20, "y": -560, "w": 300, "h": 380, "top": "CLINIC", "head": "OK", "px": 150, "rows": 3}],
+     ["zag", {"x": 420, "s": 1.02, "pose": [[0, "stand"], ["tests", "read"]], "face": "worry", "flip": 1}],
+     ["text", {"s": "I WANT TO PLAY.", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "want"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.05], "lin"]], "snd": [["cc0:clock-tick", "looks", 0.6], ["cc0:clock-tick", "how", 0.6], ["cc0:question", "no", 0.4]], "items": [
+     ["zag", {"x": 0, "s": 1.12, "pose": [[0, "think"], ["no", "cover"]], "face": [[0, "worry"], ["no", "hurt"]]}],
+     ["text", {"s": "YES?", "x": -600, "y": -760, "px": 230, "col": "good", "pop": 1, "at": "how"}],
+     ["text", {"s": "NO?", "x": 600, "y": -760, "px": 230, "col": "bad", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "He says yes. {8:18|Eight eighteen}. The second list. And Edmundo? For half an hour, he was a starter in a World Cup final. Now he sits down on the bench again. Later, the team doctor will explain it like this: imagine, I stop him, and Brazil loses. Then I'd have to go and live on the North Pole.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.93], "snd": [["cc0:clock-tick", "8:18", 0.6], ["cc0:paper-handle-1", "second", 0.6]], "items": [
+     ["group", {"x": 0, "y": -60, "s": 1.05, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 900, "col": "#FFFDF4"}], ["text", {"s": "BRAZIL", "x": 0, "y": -770, "px": 110, "col": "#1F7A44", "sw": 0, "pop": 0}], ["text", {"s": "TAFFAREL", "x": 0, "y": -680, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "CAFU", "x": 0, "y": -604, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ALDAIR", "x": 0, "y": -528, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ROBERTO CARLOS", "x": 0, "y": -452, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "DUNGA", "x": 0, "y": -376, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "RIVALDO", "x": 0, "y": -300, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "BEBETO", "x": 0, "y": -224, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["stage", {"x": 0, "y": -60, "w": 640, "h": 92, "col": "#FFD23A"}], ["text", {"s": "RONALDO", "x": 0, "y": -82, "px": 78, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": -760, "y": -620, "at": "8:18", "s": 0.9, "pop": 1, "items": [["stage", {"x": 0, "y": 18, "w": 690, "h": 294, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 250, "col": "#101426"}], ["text", {"s": "8:18", "x": 0, "y": -42, "px": 215, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["jo2", {"x": 740, "s": 1.02, "pose": [[0, "read"], ["second", "omg"]], "face": [[0, "focus"], ["second", "shock"]], "flip": 1}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [0, -600, 0.95], "snd": [["cc0:success-1", "starter", 0.35]], "items": [
+     ["edm", {"x": 0, "s": 1.06, "pose": "cheer", "face": "yell"}],
+     ["text", {"s": "30 MINUTES", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "half"}]]},
+    {"at": "now", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [0, -560, 0.95], "snd": [["cc0:dry-thud", "sits", 0.5]], "items": [
+     ["stage", {"x": 0, "y": 50, "w": 1000, "h": 150, "col": "#8A5A34"}],
+     ["edm", {"x": 0, "s": 1.06, "pose": [[0, "stand"], ["sits", "sit"]], "face": [[0, "shock"], ["sits", "sad"]], "y": -20}],
+     ["text", {"s": "BENCH.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "bench"}]]},
+    {"at": "later", "bg": {"place": "room", "wall": "#BFE0E8", "floor": "#7FA8B4"}, "cam": [0, -600, 0.95], "snd": [["cc0:question", "imagine", 0.4]], "items": [
+     ["doc", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["imagine", "shrug"]], "face": "worry"}],
+     ["text", {"s": "IMAGINE...", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "imagine"}]]},
+    {"at": "then", "bg": {"place": "plain", "cols": ["#DFF1FF", "#8FC8F0"]}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-pizzicato-short", "north", 0.45]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 2800, "h": 130, "col": "#FFFFFF"}],
+     ["snow", {}],
+     ["doc", {"x": 0, "s": 1.08, "pose": "shiver", "face": "scream"}],
+     ["text", {"s": "NORTH POLE", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "north"}]]}]},
+  {"type": "toon", "narration": "Then somebody comes into the dressing room, who doesn't belong there. It's Youri Djorkaeff. He plays for France! But in Milan, he and Ronaldo are teammates. He wants to see, if his friend's all right. And he says: don't leave me out there alone.", "chapter": "The final", "shots": [
+    {"bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [0, -600, 0.95], "snd": [["cc0:question", "belong", 0.4], ["cc0:pop-1", "france", 0.4]], "items": [
+     ["djo", {"x": [[0, -1200], ["dressing", -420]], "s": 1.02, "pose": [[0, "walk"], ["france", "wave"]], "face": "worry"}],
+     ["ron", {"x": 360, "s": 1.06, "pose": [[0, "sit"], ["france", "stand"]], "face": [[0, "tired"], ["france", "happy"]], "flip": 1}],
+     ["text", {"s": "AN OPPONENT!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "france"}]]},
+    {"at": "but", "bg": {"place": "dark", "col": "#8FC8F0"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "milan", 0.4]], "items": [
+     ["djo", {"x": -260, "s": 1.04, "pose": "hips", "face": "smug"}],
+     ["rin2", {"x": 260, "s": 1.06, "pose": "hips", "face": "happy", "flip": 1}],
+     ["text", {"s": "MILAN", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "milan"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:pop-2", "don't", 0.4]], "items": [
+     ["djo", {"x": -190, "s": 1.04, "pose": [[0, "hold"], ["alone", "grab"]], "face": "worry"}],
+     ["ron", {"x": 220, "s": 1.06, "pose": "stand", "face": "happy", "flip": 1}],
+     ["bubble", {"s": "DON'T LEAVE ME|ALONE OUT THERE.", "x": -190, "y": -1080, "px": 115, "pop": 1, "at": "don't"}]]}]},
+  {"type": "toon", "narration": "Nine o'clock. Kick-off. The team in yellow is there. But their heads aren't. How can you think about football, when you've seen your friend like that, a few hours ago? And Ronaldo? He's running. But it isn't him.", "shots": [
+    {"bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["whistle", 0.2, 0.5], ["crowd", "yellow", 0.4]], "items": [
+     ["dun", {"x": -660, "s": 1.02, "pose": "stand", "face": "worry"}],
+     ["rca", {"x": -220, "s": 0.95, "pose": "eyes", "face": "worry"}],
+     ["edm2", {"x": 220, "s": 1.0, "pose": "stand", "face": "worry"}],
+     ["ces2", {"x": 660, "s": 1.02, "pose": "think", "face": "worry", "flip": 1}],
+     ["text", {"s": "9:00", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "how", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:clock-tick", "think", 0.5], ["cc0:clock-tick", "hours", 0.5]], "items": [
+     ["rca", {"x": -420, "s": 1.0, "pose": "think", "face": "worry"}],
+     ["group", {"x": 0, "y": 0, "s": 1, "items": [["patch", {"x": -270, "y": -900, "w": 30, "h": 30, "col": "#F4F6FB"}], ["patch", {"x": -180, "y": -950, "w": 48, "h": 48, "col": "#F4F6FB"}], ["patch", {"x": 330, "y": -720, "w": 520, "h": 330, "col": "#F4F6FB"}], ["bed", {"x": 330, "y": -560, "s": 0.85}], ["rot", {"x": 420, "s": 0.72, "pose": "lie", "face": "sleep", "y": -740}]]}]]},
+    {"at": "and", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "isn't", 0.4]], "items": [
+     ["ron", {"x": [[0, -700], ["end", 400]], "s": 1.05, "pose": "walk", "face": "tired"}],
+     ["fr1", {"x": [[0, -300], ["end", 760]], "s": 1.03, "pose": "run", "face": "focus"}],
+     ["ball", {"kind": "soccer", "x": [[0, -180], ["end", 900]], "y": -54, "size": 52, "spin": 5}],
+     ["text", {"s": "A SHADOW", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "isn't"}]]}]},
+  {"type": "toon", "narration": "Corner for France. Zinedine Zidane jumps. Goal! One to nothing. And just before half time, again a corner. Again Zidane. Again with his head! Two to nothing. And now they know it, all of them. It's over.", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "cam": [0, -620, 0.92], "hit": "goal", "snd": [["cc0:whoosh-short", "corner", 0.4], ["cc0:impact-soft-2", "jumps", 0.6], ["crowd", "goal", 0.7]], "items": [
+     ["goal", {"x": 820, "y": 0, "s": 1.05}],
+     ["zid", {"x": [[0, -500], ["jumps", 200]], "s": 1.06, "pose": [[0, "run"], ["jumps", "up"], ["goal", "cheer"]], "face": [[0, "focus"], ["goal", "yell"]], "y": [[0, 0], ["zidane", 0], ["jumps", -200], ["goal", 0]]}],
+     ["dun", {"x": 480, "s": 1.0, "pose": [[0, "stand"], ["goal", "omg"]], "face": [[0, "worry"], ["goal", "shock"]], "flip": 1}],
+     ["ball", {"kind": "soccer", "x": [[0, -1300], ["jumps", 280], ["goal", 820], ["end", 840]], "y": [[0, -900], ["jumps", -1060], ["goal", -300], ["end", -60]], "size": 56, "spin": 6}],
+     ["text", {"s": "1-0", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "one"}]]},
+    {"at": "and", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -620, 0.92], "hit": "head", "snd": [["cc0:whoosh-short", "again", 0.4], ["cc0:impact-soft-2", "head", 0.6], ["crowd", "two", 0.7]], "items": [
+     ["goal", {"x": 820, "y": 0, "s": 1.05}],
+     ["zid", {"x": [[0, -500], ["head", 200]], "s": 1.06, "pose": [[0, "run"], ["head", "up"], ["two", "cheer"]], "face": [[0, "focus"], ["two", "yell"]], "y": [[0, 0], ["zidane#2", 0], ["head", -200], ["two", 0]]}],
+     ["rca", {"x": 480, "s": 0.95, "pose": [[0, "stand"], ["two", "cover"]], "face": [[0, "worry"], ["two", "hurt"]], "flip": 1}],
+     ["ball", {"kind": "soccer", "x": [[0, -1300], ["head", 280], ["two", 820], ["end", 840]], "y": [[0, -900], ["head", -1060], ["two", -300], ["end", -60]], "size": 56, "spin": 6}],
+     ["text", {"s": "2-0", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "two"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [0, -520, 0.96], "snd": [["cc0:stinger-serious-low", "over", 0.4]], "items": [
+     ["dun", {"x": -520, "s": 1.02, "pose": "sit", "face": "sad"}],
+     ["ron", {"x": 0, "s": 1.04, "pose": "sit", "face": "tired"}],
+     ["rca", {"x": 520, "s": 0.96, "pose": "sit", "face": "sad", "flip": 1}]]}]},
+  {"type": "toon", "narration": "At the end, it's three to nothing. France are the world champions. Ronaldo played for all ninety minutes. Edmundo got the last fifteen. And many years later, Ronaldo says: maybe I affected the whole team. Because that convulsion was certainly something very scary.", "shots": [
+    {"bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.93], "snd": [["crowd", 0.05, 0.7], ["cc0:stinger-win-brass", "champions", 0.35]], "items": [
+     ["group", {"x": 0, "y": -750, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#101426"}], ["text", {"s": "FRANCE", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BRAZIL", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": -265, "y": -45, "px": 180, "col": "#8FB8FF", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["zid", {"x": -760, "s": 1.05, "pose": "cheer", "face": "yell"}],
+     ["djo2", {"x": 760, "s": 1.0, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["confetti", {}]]},
+    {"at": "ronaldo", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "ninety", 0.4], ["cc0:pop-1", "fifteen", 0.4]], "items": [
+     ["ron", {"x": -300, "s": 1.05, "pose": "hips", "face": "sad"}],
+     ["edm2", {"x": 340, "s": 1.03, "pose": "shrug", "face": "sad", "flip": 1}],
+     ["text", {"s": "90 MIN", "x": -520, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "ninety"}],
+     ["text", {"s": "15 MIN", "x": 520, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "fifteen"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-calm-pad", "maybe", 0.4]], "items": [
+     ["rol", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["maybe", "shrug"]], "face": [[0, "flat"], ["maybe", "sad"]]}]]},
+    {"at": "because", "bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [[0, [0, -560, 0.9]], ["end", [0, -560, 1.08], "lin"]], "snd": [["cc0:stinger-serious-low", "scary", 0.4]], "items": [
+     ["door", {"x": 0, "y": 0, "s": 1.2}],
+     ["text", {"s": "VERY SCARY", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "scary"}]]}]},
+  {"type": "toon", "narration": "And now, the rumours begin. They sold the game! The sponsor made him play! Somebody poisoned him! Half the planet has a theory. None of them was ever proven. And in Brazil, it gets so big, that even the parliament wants to know.", "chapter": "A hundred rumours", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.92], "snd": [["cc0:pop-1", "sold", 0.4], ["cc0:pop-1", "sponsor", 0.4], ["cc0:pop-1", "poisoned", 0.4]], "items": [
+     ["fa1", {"x": -780, "s": 0.98, "pose": "point", "face": "yell", "at": 0}],
+     ["jo3", {"x": -260, "s": 0.98, "pose": "arms", "face": "yell", "at": 0}],
+     ["fa2", {"x": 260, "s": 0.98, "pose": "point", "face": "yell", "at": 0, "flip": 1}],
+     ["jo2", {"x": 780, "s": 0.98, "pose": "arms", "face": "yell", "at": 0, "flip": 1}],
+     ["bubble", {"s": "THEY SOLD IT!", "x": -760, "y": -960, "px": 105, "pop": 1, "at": "sold"}],
+     ["bubble", {"s": "THE SPONSOR!", "x": 60, "y": -1110, "px": 105, "pop": 1, "at": "sponsor"}],
+     ["bubble", {"s": "POISON!", "x": 780, "y": -960, "px": 115, "pop": 1, "at": "poisoned", "tail": -1}]]},
+    {"at": "half", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [0, -600, 0.95], "snd": [["cc0:stamp-thud", "proven", 0.5]], "items": [
+     ["jo1", {"x": -420, "s": 1.04, "pose": [[0, "point"], ["proven", "shrug"]], "face": [[0, "yell"], ["proven", "shy"]]}],
+     ["fa1", {"x": 420, "s": 1.0, "pose": [[0, "arms"], ["proven", "shrug"]], "face": [[0, "yell"], ["proven", "shy"]], "flip": 1}],
+     ["text", {"s": "NO PROOF", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "proven"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#5A3E2A", "floor": "#3A2618", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-hit-short", "parliament", 0.4]], "items": [
+     ["po1", {"x": 0, "s": 1.06, "pose": [[0, "stand"], ["parliament", "point"]], "face": "focus"}],
+     ["table", {"x": 0, "y": 70, "w": 900, "h": 270, "col": "#8A5A34"}],
+     ["text", {"s": "THE PARLIAMENT!", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "parliament"}]]}]},
+  {"type": "toon", "narration": "So the coach has to go there. And Edmundo. And Ronaldo, too. Serious men in suits ask serious questions. For example: who was supposed to mark Zidane? And Ronaldo asks back: will it really help? And why did Brazil lose? Because we let in three goals, he says. Because we lost.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A3E2A", "floor": "#3A2618", "panels": 1}, "cam": [0, -560, 0.94], "snd": [["cc0:pop-1", "coach", 0.35], ["cc0:pop-1", "edmundo", 0.35], ["cc0:pop-1", "ronaldo", 0.35]], "items": [
+     ["zas", {"x": -560, "s": 1.0, "pose": "sit", "face": "worry", "y": 10}],
+     ["eds", {"x": 0, "s": 1.0, "pose": "sit", "face": "shy", "y": 10}],
+     ["ros", {"x": 560, "s": 1.02, "pose": "sit", "face": "flat", "y": 10, "flip": 1}],
+     ["stage", {"x": 0, "y": 60, "w": 1700, "h": 190, "col": "#6B4326"}]]},
+    {"at": "for", "bg": {"place": "room", "wall": "#5A3E2A", "floor": "#3A2618", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "mark", 0.4], ["cc0:pop-2", "help", 0.4]], "items": [
+     ["po1", {"x": -560, "s": 1.05, "pose": [[0, "hold"], ["mark", "point"]], "face": "focus"}],
+     ["table", {"x": -560, "y": 70, "w": 520, "h": 260, "col": "#8A5A34"}],
+     ["ros", {"x": 420, "s": 1.06, "pose": [[0, "stand"], ["help", "shrug"]], "face": [[0, "flat"], ["help", "smug"]], "flip": 1}],
+     ["bubble", {"s": "WHO MARKS|ZIDANE?", "x": -560, "y": -1080, "px": 120, "pop": 1, "at": "mark", "to": "back"}],
+     ["bubble", {"s": "WILL IT|REALLY HELP?", "x": 380, "y": -1080, "px": 120, "pop": 1, "at": "help", "tail": -1}]]},
+    {"at": "and#4", "bg": {"place": "room", "wall": "#5A3E2A", "floor": "#3A2618", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "three", 0.4], ["cc0:stinger-pizzicato-short", "lost", 0.45]], "items": [
+     ["ros", {"x": -260, "s": 1.08, "pose": [[0, "cross"], ["three", "shrug"]], "face": [[0, "flat"], ["three", "smug"]]}],
+     ["po2", {"x": 480, "s": 1.05, "pose": [[0, "stand"], ["three", "think"]], "face": [[0, "focus"], ["three", "shy"]], "flip": 1}],
+     ["bubble", {"s": "BECAUSE WE LOST.", "x": -240, "y": -1090, "px": 125, "pop": 1, "at": "lost"}]]}]},
+  {"type": "toon", "narration": "Parliament finds no secret plan. And what was it really, in that hotel room? The doctors have many ideas. But to this day, nobody has one sure answer. One specialist says: letting him play, was a mistake. Because the danger's greatest, in the first twenty-four hours.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A3E2A", "floor": "#3A2618", "panels": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:page-turn", "finds", 0.5]], "items": [
+     ["po1", {"x": -360, "s": 1.05, "pose": [[0, "read"], ["no", "shrug"]], "face": [[0, "focus"], ["no", "flat"]]}],
+     ["po2", {"x": 360, "s": 1.05, "pose": [[0, "stand"], ["no", "shrug"]], "face": "shy", "flip": 1}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [[0, [0, -560, 0.9]], ["end", [0, -560, 1.02], "lin"]], "snd": [["cc0:switch-1", "room", 0.5], ["cc0:question", "nobody", 0.45]], "items": [
+     ["door", {"x": 0, "y": 0, "s": 1.2, "open": "room", "in": "#2B2230"}],
+     ["text", {"s": "?", "x": -60, "y": -600, "px": 170, "col": "cap", "pop": 1, "at": "nobody"}],
+     ["text", {"s": "?", "x": 80, "y": -420, "px": 170, "col": "cap", "pop": 1, "at": "nobody"}],
+     ["text", {"s": "?", "x": -50, "y": -240, "px": 170, "col": "cap", "pop": 1, "at": "nobody"}]]},
+    {"at": "one#2", "bg": {"place": "room", "wall": "#BFE0E8", "floor": "#7FA8B4"}, "cam": [0, -600, 0.95], "snd": [["cc0:dry-thud", "mistake", 0.5], ["cc0:clock-tick", "twenty-four", 0.6]], "items": [
+     ["spe", {"x": -360, "s": 1.08, "pose": [[0, "stand"], ["mistake", "point"]], "face": "focus"}],
+     ["clock", {"x": 420, "y": -560, "size": 300, "min": [[0, 0], ["end", 2]]}],
+     ["text", {"s": "24 HOURS", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "twenty-four"}]]}]},
+  {"type": "toon", "narration": "And you'd think, he's had enough bad luck. But then comes November {1999|nineteen ninety-nine}. A tendon in his right knee tears. For five months, he works. Every day. And in April, he's back. The cup final, in Rome. The whole stadium stands up. He comes on.", "chapter": "Seven minutes", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "enough", 0.35]], "items": [
+     ["rol2", {"x": 0, "s": 1.06, "pose": "hips", "face": "happy"}],
+     ["text", {"s": "ENOUGH BAD LUCK", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "enough"}]]},
+    {"at": "but", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.95], "hit": "tears", "snd": [["cc0:impact-soft-3", "tears", 0.7]], "items": [
+     ["rin", {"x": 0, "s": 1.06, "pose": [[0, "run"], ["tears", "kneel"]], "face": [[0, "focus"], ["tears", "hurt"]]}],
+     ["text", {"s": "NOVEMBER 1999", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "november", "to": "knee"}],
+     ["text", {"s": "HIS KNEE!", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "knee"}]]},
+    {"at": "for", "bg": {"place": "room", "wall": "#4A7A8A", "floor": "#2C4A56"}, "cam": [0, -600, 0.95], "snd": [["cc0:clock-tick", "five", 0.6], ["cc0:clock-tick", "every", 0.6]], "items": [
+     ["rgy", {"x": 0, "s": 1.06, "pose": [[0, "crouch"], ["works", "lift"], ["every", "crouch"], ["every+.6", "lift"]], "face": "focus"}],
+     ["text", {"s": "5 MONTHS", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "five"}]]},
+    {"at": "and#2", "bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["crowd", "stadium", 0.7]], "items": [
+     ["rin", {"x": [[0, -900], ["end", 0]], "s": 1.06, "pose": [[0, "walk"], ["comes", "run"]], "face": "happy"}],
+     ["text", {"s": "HE'S BACK!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "back"}]]}]},
+  {"type": "toon", "narration": "One minute. Three minutes. Six minutes. He gets the ball. He runs at a defender. One step. And his knee gives way. His kneecap, his physiotherapist says later, practically exploded. He's lying on the grass, and he's screaming.", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.93], "snd": [["cc0:clock-tick", "one", 0.7], ["cc0:clock-tick", "three", 0.7], ["cc0:clock-tick", "six", 0.7]], "items": [
+     ["rin", {"x": [[0, -700], ["defender", -120]], "s": 1.06, "pose": "run", "face": "focus"}],
+     ["laz", {"x": [[0, 900], ["defender", 420]], "s": 1.05, "pose": [[0, "stand"], ["defender", "crouch"]], "face": "focus", "flip": 1}],
+     ["ball", {"kind": "soccer", "x": [[0, -560], ["defender", 20]], "y": -54, "size": 52, "spin": 4}],
+     ["group", {"x": 0, "y": -900, "to": "three", "items": [["stage", {"x": 0, "y": 18, "w": 690, "h": 294, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 250, "col": "#101426"}], ["text", {"s": "1'", "x": 0, "y": -42, "px": 215, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -900, "at": "three", "to": "six", "items": [["stage", {"x": 0, "y": 18, "w": 690, "h": 294, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 250, "col": "#101426"}], ["text", {"s": "3'", "x": 0, "y": -42, "px": 215, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -900, "at": "six", "items": [["stage", {"x": 0, "y": 18, "w": 690, "h": 294, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 250, "col": "#101426"}], ["text", {"s": "6'", "x": 0, "y": -42, "px": 215, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}]]},
+    {"at": "one#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -560, 0.98], "hit": "gives", "snd": [["cc0:dry-thud", "gives", 0.8]], "items": [
+     ["rin", {"x": 0, "s": 1.1, "pose": [[0, "run"], ["gives", "kneel"]], "face": [[0, "focus"], ["gives", "scream"]]}],
+     ["text", {"s": "NO!!!", "x": 0, "y": -1090, "px": 280, "col": "cap", "pop": 1, "at": "gives"}]]},
+    {"at": "his#2", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -480, 1.0], "snd": [["whistle", "kneecap", 0.6]], "items": [
+     ["rin", {"x": 60, "s": 1.1, "pose": "lie", "face": "scream", "y": -10}],
+     ["laz", {"x": -620, "s": 1.05, "pose": "cover", "face": "worry"}],
+     ["ref", {"x": 620, "s": 1.02, "pose": [[0, "yell"], ["lying", "wave"]], "face": "worry", "flip": 1}]]}]},
+  {"type": "toon", "narration": "One doctor tells him: you'll never play again. Another one isn't even sure, that he'll walk properly. He's twenty-three. And he works. Nine hours a day. Ten hours a day. A whole season goes by, without one single game. And the newspapers write: it's over.", "shots": [
+    {"bg": {"place": "room", "wall": "#BFE0E8", "floor": "#7FA8B4"}, "cam": [0, -600, 0.95], "hit": "never", "snd": [["cc0:stinger-serious-low", "never", 0.5]], "items": [
+     ["doc2", {"x": -360, "s": 1.06, "pose": [[0, "stand"], ["never", "shrug"]], "face": "sad"}],
+     ["rcr", {"x": 360, "s": 1.06, "pose": [[0, "sit"], ["never", "cover"]], "face": [[0, "worry"], ["never", "hurt"]], "flip": 1}],
+     ["text", {"s": "NEVER AGAIN", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "never"}]]},
+    {"at": "he's", "bg": {"place": "room", "wall": "#4A7A8A", "floor": "#2C4A56"}, "cam": [0, -600, 0.95], "snd": [["cc0:clock-tick", "nine", 0.6], ["cc0:clock-tick", "ten", 0.6]], "items": [
+     ["rgy", {"x": 0, "s": 1.06, "pose": [[0, "crouch"], ["nine", "lift"], ["ten", "crouch"], ["ten+.5", "lift"]], "face": "focus"}],
+     ["text", {"s": "10 HOURS A DAY", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "ten"}]]},
+    {"at": "a#3", "bg": {"place": "room", "wall": "#4A7A8A", "floor": "#2C4A56"}, "cam": [0, -600, 0.95], "snd": [["cc0:page-turn", "newspapers", 0.5], ["cc0:stamp-thud", "it's", 0.5]], "items": [
+     ["rgy", {"x": -520, "s": 1.04, "pose": [[0, "hips"], ["it's", "cross"]], "face": [[0, "tired"], ["it's", "angry"]]}],
+     ["paper", {"x": 360, "y": -520, "w": 760, "h": 600, "top": "SPORT", "head": "IT'S OVER", "px": 112, "rows": 6, "at": "newspapers", "pop": 1}],
+     ["text", {"s": "0 GAMES", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "without", "to": "newspapers"}]]}]},
+  {"type": "toon", "narration": "Summer {2002|two thousand and two}. World Cup, in Japan and Korea. And look, who's there. Ronaldo! And he scores. And scores. And scores. Six goals, all the way to the final! But his leg hurts. And everybody's asking about the leg. So he has an idea. He shaves his head, and leaves one strange piece of hair at the front.", "chapter": "Don't fall asleep", "shots": [
+    {"bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["crowd", "ronaldo", 0.6], ["cc0:pop-1", "look", 0.4]], "items": [
+     ["ro2b", {"x": 0, "s": 1.08, "pose": [[0, "walk"], ["ronaldo", "cheer"]], "face": "happy", "at": "look", "pop": 1}],
+     ["text", {"s": "2002", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "2002"}]]},
+    {"at": "and#3", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["kick", "scores", 0.6], ["kick", "scores#2", 0.6], ["kick", "scores#3", 0.6], ["crowd", "six", 0.6]], "items": [
+     ["ro2b", {"x": 0, "s": 1.05, "pose": [[0, "kick"], ["scores#2", "run"], ["scores#2+.3", "kick"], ["six", "cheer"]], "face": [[0, "focus"], ["six", "yell"]]}],
+     ["ball", {"kind": "soccer", "x": -620, "y": -54, "size": 80, "at": "scores", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": 620, "y": -54, "size": 80, "at": "scores#2", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": -860, "y": -54, "size": 80, "at": "scores#3", "pop": 1}],
+     ["text", {"s": "6 GOALS", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "six"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "asking", 0.4], ["cc0:pop-2", "idea", 0.4]], "items": [
+     ["ro2b", {"x": 0, "s": 1.05, "pose": [[0, "stand"], ["idea", "think"]], "face": [[0, "worry"], ["idea", "smug"]]}],
+     ["jo1", {"x": -640, "s": 1.0, "pose": "hold", "face": "focus"}],
+     ["jo3", {"x": 640, "s": 1.0, "pose": "hold", "face": "focus", "flip": 1}],
+     ["text", {"s": "YOUR LEG?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "asking", "to": "idea"}]]},
+    {"at": "he#3", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.95], "hit": "strange", "snd": [["cc0:stinger-pizzicato-short", "strange", 0.5]], "items": [
+     ["ro2", {"x": 0, "s": 1.9, "pose": [[0, "stand"]], "face": [[0, "smug"], ["strange", "happy"]], "y": 640}],
+     ["text", {"s": "WHAT IS THAT?!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "strange"}]]}]},
+  {"type": "toon", "narration": "And it works! Nobody's talking about the leg anymore. Everybody's talking about the hair. He says himself: I'm not proud of it. It was pretty strange. But it was a good way, to change the subject.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "hair", 0.4], ["cc0:pop-1", "hair+.4", 0.4]], "items": [
+     ["ro2", {"x": 0, "s": 1.02, "pose": "hips", "face": "smug"}],
+     ["jo1", {"x": -660, "s": 1.0, "pose": "point", "face": "shock"}],
+     ["jo3", {"x": 660, "s": 1.0, "pose": "omg", "face": "shock", "flip": 1}],
+     ["bubble", {"s": "THE HAIR!!!", "x": -600, "y": -1010, "px": 125, "pop": 1, "at": "hair"}],
+     ["bubble", {"s": "THAT HAIR!", "x": 620, "y": -960, "px": 125, "pop": 1, "at": "hair+.4", "tail": -1}]]},
+    {"at": "he", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.95], "snd": [["cc0:success-1", "good", 0.4]], "items": [
+     ["ro2", {"x": 0, "s": 1.9, "pose": [[0, "stand"], ["good", "shrug"]], "face": [[0, "shy"], ["good", "smug"]], "y": 640}],
+     ["text", {"s": "TRICK WORKED!", "x": 0, "y": -1090, "px": 180, "col": "good", "pop": 1, "at": "good"}]]}]},
+  {"type": "toon", "narration": "And then, it's the thirtieth of June. The day of the final. Against Germany. The team eats lunch. And then they all go to their rooms, to sleep. Exactly like four years ago. And Ronaldo stands in the corridor. And he's afraid. If he sleeps now, will it happen again?", "shots": [
+    {"bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["crowd", 0.05, 0.4]], "items": [
+     ["calendar", {"x": 0, "y": -480, "s": 1.7, "top": "JUNE", "big": "30", "at": 0, "pop": 1}],
+     ["text", {"s": "BRAZIL - GERMANY", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "against"}]]},
+    {"at": "the#4", "bg": {"place": "room", "wall": "#3E4A7A", "floor": "#232B4E", "window": -820}, "cam": [0, -560, 0.94], "snd": [["cc0:stinger-calm-pad", "lunch", 0.35]], "items": [
+     ["rh2", {"x": -420, "s": 1.02, "pose": [[0, "sit"], ["go", "stand"]], "face": [[0, "flat"], ["go", "worry"]], "y": -40}],
+     ["rcf", {"x": 0, "s": 0.96, "pose": [[0, "sit"], ["go", "stand"]], "face": "happy", "y": -40}],
+     ["dit", {"x": 420, "s": 1.04, "pose": [[0, "sit"], ["go", "stand"]], "face": "happy", "y": -40, "flip": 1}],
+     ["table", {"x": 0, "y": 70, "w": 1300, "h": 250, "col": "#8A5A34"}],
+     ["text", {"s": "LUNCH. THEN SLEEP.", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "sleep"}]]},
+    {"at": "exactly", "bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [[0, [0, -560, 0.88]], ["end", [0, -560, 1.02], "lin"]], "snd": [["cc0:clock-tick", "four", 0.6], ["cc0:stinger-serious-low", "afraid", 0.5]], "items": [
+     ["door", {"x": -840, "y": 0, "s": 1.0}],
+     ["door", {"x": 0, "y": 0, "s": 1.0}],
+     ["door", {"x": 840, "y": 0, "s": 1.0}],
+     ["rh2", {"x": 0, "s": 1.04, "pose": [[0, "stand"], ["happen", "cover"]], "face": [[0, "worry"], ["afraid", "scream"], ["happen", "hurt"]]}],
+     ["text", {"s": "AGAIN?", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "again"}]]}]},
+  {"type": "toon", "narration": "I don't want to sleep, he thinks. And he walks through the hotel, and looks for somebody, who'll talk to him. And he finds Dida. He's the substitute goalkeeper. He won't even play in this final. And Ronaldo asks him: please, stay awake with me. And Dida stays. The whole time. They sit there, and they talk. Until the bus comes.", "shots": [
+    {"bg": {"place": "room", "wall": "#8E6A4A", "floor": "#5A3E2A", "panels": 1}, "cam": [0, -560, 0.93], "snd": [["cc0:impact-wood-light", "finds", 0.6], ["cc0:pop-1", "dida", 0.4]], "items": [
+     ["door", {"x": -760, "y": 0, "s": 1.0}],
+     ["door", {"x": -170, "y": 0, "s": 1.0}],
+     ["door", {"x": 420, "y": 0, "s": 1.0, "open": "finds"}],
+     ["door", {"x": 1010, "y": 0, "s": 1.0}],
+     ["rh2", {"x": [[0, -900], ["finds", 60]], "s": 1.02, "pose": [[0, "walk"], ["finds", "wave"]], "face": [[0, "worry"], ["finds", "happy"]]}],
+     ["dit", {"x": 420, "s": 1.04, "pose": "wave", "face": "happy", "at": "finds+.3", "flip": 1}],
+     ["text", {"s": "DIDA", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "dida"}]]},
+    {"at": "he's", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "substitute", 0.4]], "items": [
+     ["did", {"x": 0, "s": 1.08, "pose": "keeper", "face": "happy"}],
+     ["text", {"s": "SUBSTITUTE", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "substitute"}]]},
+    {"at": "and#4", "bg": {"place": "room", "wall": "#3E4A7A", "floor": "#232B4E", "window": -820}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-2", "please", 0.4]], "items": [
+     ["rh2", {"x": -340, "s": 1.04, "pose": [[0, "stand"], ["please", "hold"]], "face": "worry"}],
+     ["dit", {"x": 340, "s": 1.06, "pose": [[0, "cross"], ["stays", "hips"]], "face": [[0, "flat"], ["stays", "happy"]], "flip": 1}],
+     ["bubble", {"s": "STAY AWAKE|WITH ME.", "x": -340, "y": -1080, "px": 125, "pop": 1, "at": "please"}]]},
+    {"at": "they", "bg": {"place": "room", "wall": "#3E4A7A", "floor": "#232B4E", "window": -820}, "cam": [[0, [0, -560, 0.95]], ["end", [0, -560, 1.05], "lin"]], "snd": [["cc0:clock-tick", "sit", 0.5], ["cc0:clock-tick", "talk", 0.5], ["cc0:stinger-win-strings", "until", 0.3]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 1100, "h": 170, "col": "#5A6BA8"}],
+     ["rh2", {"x": -260, "s": 1.04, "pose": "sit", "face": "happy", "y": -20}],
+     ["dit", {"x": 260, "s": 1.06, "pose": [[0, "sit"], ["bus", "sit"]], "face": "happy", "y": -20, "flip": 1}],
+     ["clock", {"x": 0, "y": -760, "size": 170, "min": [[0, 0], ["end", 4]]}]]}]},
+  {"type": "toon", "narration": "The final. In the German goal stands Oliver Kahn. In the whole tournament, he's let in one goal. One! And in the first half, Ronaldo's alone in front of him. Three times. And three times, he doesn't score.", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.95], "snd": [["cc0:stinger-hit-short", "kahn", 0.45], ["cc0:pop-1", "one", 0.4]], "items": [
+     ["goal", {"x": 0, "y": -60, "s": 1.35}],
+     ["kah", {"x": 0, "s": 1.06, "pose": [[0, "keeper"], ["one", "arms"]], "face": [[0, "angry"], ["one", "focus"]]}],
+     ["text", {"s": "ONLY 1 GOAL", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "one"}]]},
+    {"at": "and", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.92], "snd": [["kick", "three", 0.7], ["cc0:impact-soft-2", "three+.4", 0.6], ["cc0:error-buzz-soft", "score", 0.4]], "items": [
+     ["goal", {"x": 720, "y": 0, "s": 1.1}],
+     ["kah", {"x": 620, "s": 1.04, "pose": [[0, "keeper"], ["three", "dive"], ["three+.7", "keeper"], ["score", "cross"]], "face": "angry", "flip": 1}],
+     ["ro2", {"x": -420, "s": 1.04, "pose": [[0, "run"], ["three", "kick"], ["score", "omg"]], "face": [[0, "focus"], ["score", "hurt"]]}],
+     ["ball", {"kind": "soccer", "x": [[0, -300], ["three", -300], ["three+.4", 480], ["end", 300]], "y": [[0, -54], ["three", -54], ["three+.4", -420], ["end", -54]], "size": 56, "spin": 5}],
+     ["cross", {"x": -320, "y": -1010, "size": 100, "at": "three"}],
+     ["cross", {"x": 0, "y": -1010, "size": 100, "at": "three#2"}],
+     ["cross", {"x": 320, "y": -1010, "size": 100, "at": "score"}]]}]},
+  {"type": "toon", "narration": "Minute sixty-seven. Rivaldo shoots. Kahn has it. No, he doesn't! The ball jumps out of his hands. And who's standing there? One to nothing! And twelve minutes later, he scores again. Two to nothing! Kahn says later: it was my only mistake in seven games.", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.92], "hit": "doesn't", "snd": [["kick", "shoots", 0.7], ["cc0:impact-soft-3", "has", 0.7], ["cc0:error-buzz-soft", "doesn't", 0.4]], "items": [
+     ["goal", {"x": 640, "y": 0, "s": 1.15}],
+     ["kah", {"x": 560, "s": 1.04, "pose": [[0, "keeper"], ["has", "dive"]], "face": [[0, "focus"], ["doesn't", "shock"]], "flip": 1}],
+     ["riv", {"x": -700, "s": 1.02, "pose": [[0, "run"], ["shoots", "kick"]], "face": "focus"}],
+     ["ball", {"kind": "soccer", "x": [[0, -580], ["shoots", -580], ["has", 430], ["doesn't", 430], ["end", 330]], "y": [[0, -54], ["shoots", -54], ["has", -230], ["doesn't", -230], ["end", -54]], "size": 56, "spin": 5}],
+     ["text", {"s": "OH NO, KAHN!", "x": 0, "y": -1090, "px": 185, "col": "bad", "pop": 1, "at": "doesn't"}]]},
+    {"at": "the", "bg": {"place": "pitch", "time": "night"}, "cam": [0, -600, 0.92], "hit": "one", "snd": [["kick", "there", 0.7], ["crowd", "one", 0.7]], "items": [
+     ["goal", {"x": 640, "y": 0, "s": 1.15}],
+     ["kah", {"x": 620, "s": 1.04, "pose": "lie", "face": "shock", "y": -10, "flip": 1}],
+     ["ro2", {"x": [[0, -700], ["who's", 40]], "s": 1.04, "pose": [[0, "run"], ["there", "kick"], ["one+.3", "cheer"]], "face": [[0, "focus"], ["one", "yell"]]}],
+     ["ball", {"kind": "soccer", "x": [[0, 200], ["there", 200], ["there+.4", 720], ["end", 740]], "y": [[0, -54], ["there", -54], ["there+.4", -250], ["end", -54]], "size": 56, "spin": 5}],
+     ["text", {"s": "1-0", "x": 0, "y": -1090, "px": 270, "col": "good", "pop": 1, "at": "one"}]]},
+    {"at": "and#2", "bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.93], "hit": "two", "snd": [["kick", "scores", 0.7], ["crowd", "two", 0.8]], "items": [
+     ["ro2", {"x": -740, "s": 1.06, "pose": [[0, "run"], ["scores", "kick"], ["two", "cheer"]], "face": "yell"}],
+     ["kah", {"x": 700, "s": 1.05, "pose": [[0, "dive"], ["two", "sit"]], "face": [[0, "angry"], ["two", "sad"]], "flip": 1}],
+     ["ball", {"kind": "soccer", "x": [[0, -600], ["scores", -600], ["scores+.4", 1060]], "y": [[0, -54], ["end", -140]], "size": 56, "spin": 6}],
+     ["group", {"x": 0, "y": -780, "at": "two", "pop": 1, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#101426"}], ["text", {"s": "BRAZIL", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "GERMANY", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": -265, "y": -45, "px": 180, "col": "#8FB8FF", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "A few minutes before the end, he's taken off. He sits down on the bench. And he's crying. We did it, he says. It was so hard. Eight goals. Champion of the world. And in that moment, he says, I felt complete.", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "cam": [0, -560, 0.94], "snd": [["crowd", 0.05, 0.4], ["cc0:stinger-win-strings", "crying", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 1100, "h": 170, "col": "#3E5A7A"}],
+     ["ro2", {"x": -120, "s": 1.06, "pose": [[0, "stand"], ["sits", "sit"]], "face": [[0, "tired"], ["crying", "sad"]], "y": -20}],
+     ["med", {"x": 300, "s": 1.02, "pose": "sit", "face": "happy", "y": -20, "flip": 1}]]},
+    {"at": "we", "bg": {"place": "dark", "col": "#FFD23A"}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.05], "lin"]], "snd": [["cc0:pop-1", "did", 0.35]], "items": [
+     ["ro2", {"x": -130, "s": 1.1, "pose": "grab", "face": "sad"}],
+     ["med", {"x": 190, "s": 1.06, "pose": "grab", "face": "happy", "flip": 1}],
+     ["text", {"s": "WE DID IT.", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "did"}]]},
+    {"at": "eight", "bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "hit": "champion", "snd": [["crowd", "champion", 0.7], ["cc0:stinger-win-brass", "champion", 0.4]], "items": [
+     ["ro2", {"x": -120, "s": 1.08, "pose": [[0, "cheer"], ["complete", "hips"]], "face": "happy"}],
+     ["group", {"x": 460, "y": -60, "s": 1.3, "at": "champion", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 64, "col": "#1F7A44"}], ["stage", {"x": 0, "y": -60, "w": 150, "h": 30, "col": "#FFE27A"}], ["stage", {"x": 0, "y": -88, "w": 96, "h": 250, "col": "#F5B62E"}], ["stage", {"x": -44, "y": -150, "w": 46, "h": 210, "col": "#FFC93A", "r": -14}], ["stage", {"x": 44, "y": -150, "w": 46, "h": 210, "col": "#E09A1E", "r": 14}], ["patch", {"x": 0, "y": -410, "w": 112, "h": 112, "col": "#FFD23A"}], ["patch", {"x": -26, "y": -436, "w": 46, "h": 38, "col": "#FFF0B0"}]]}],
+     ["text", {"s": "8 GOALS", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "eight", "to": "complete"}],
+     ["text", {"s": "COMPLETE.", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "complete"}],
+     ["confetti", {}]]}]},
+  {"type": "toon", "narration": "Two finals. Two afternoons, in two hotels. In one, he fell asleep, and lost everything. In the other, a friend stayed awake with him. Dida didn't play one minute that night. But maybe he made the most important save of all.", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E", "window": -820}, "cam": [0, -540, 0.95], "snd": [["cc0:downlifter-2s", "lost", 0.4]], "items": [
+     ["bed", {"x": 0, "y": 0, "s": 1.25}],
+     ["rot", {"x": 130, "s": 1.05, "pose": "lie", "face": "sleep", "y": -265}],
+     ["text", {"s": "1998", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "one"}]]},
+    {"at": "in#3", "bg": {"place": "room", "wall": "#3E4A7A", "floor": "#232B4E", "window": -820}, "cam": [0, -560, 0.95], "snd": [["cc0:success-1", "awake", 0.35]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 1100, "h": 170, "col": "#5A6BA8"}],
+     ["rh2", {"x": -260, "s": 1.04, "pose": "sit", "face": "happy", "y": -20}],
+     ["dit", {"x": 260, "s": 1.06, "pose": "sit", "face": "happy", "y": -20, "flip": 1}],
+     ["text", {"s": "2002", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": 0}]]},
+    {"at": "dida", "bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.95], "hit": "save", "snd": [["cc0:success-bell", "save", 0.45]], "items": [
+     ["did", {"x": 0, "s": 1.1, "pose": [[0, "hips"], ["save", "keeper"]], "face": [[0, "flat"], ["save", "happy"]]}],
+     ["text", {"s": "BEST SAVE", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "save"}]]}]},
+  {"type": "toon", "narration": "So what do you think? If you were the coach in {1998|ninety-eight}: would you have let him play? Write it in the comments. And if a friend ever tells you, that he's afraid to be alone: stay. Talk to him. It could be his final.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "coach", 0.4], ["cc0:pop-2", "write", 0.4]], "items": [
+     ["host", {"x": -560, "y": 40, "size": 800}],
+     ["group", {"x": 480, "y": -20, "s": 0.8, "at": "coach", "to": "write", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 900, "col": "#FFFDF4"}], ["text", {"s": "BRAZIL", "x": 0, "y": -770, "px": 110, "col": "#1F7A44", "sw": 0, "pop": 0}], ["text", {"s": "TAFFAREL", "x": 0, "y": -680, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "CAFU", "x": 0, "y": -604, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ALDAIR", "x": 0, "y": -528, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "ROBERTO CARLOS", "x": 0, "y": -452, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "DUNGA", "x": 0, "y": -376, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "RIVALDO", "x": 0, "y": -300, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["text", {"s": "BEBETO", "x": 0, "y": -224, "px": 62, "col": "#2B2530", "sw": 0, "pop": 0}], ["stage", {"x": 0, "y": -60, "w": 640, "h": 92, "col": "#FFD23A"}], ["text", {"s": "???", "x": 0, "y": -82, "px": 78, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["bubble", {"s": "YES OR NO?", "x": 480, "y": -1010, "px": 180, "pop": 1, "tail": -1, "at": "write"}]]},
+    {"at": "and", "bg": {"place": "pitch", "time": "night", "flash": 1}, "cam": [0, -600, 0.95], "hit": "stay", "snd": [["cc0:stinger-win-strings", "stay", 0.4], ["crowd", "final", 0.5]], "items": [
+     ["ro2", {"x": -240, "s": 1.06, "pose": [[0, "stand"], ["stay", "cheer"]], "face": "happy"}],
+     ["did", {"x": 260, "s": 1.08, "pose": [[0, "stand"], ["stay", "cheer"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "STAY.", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "stay"}],
+     ["confetti", {}]]}]}
+ ]
+}
