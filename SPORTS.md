@@ -101,8 +101,8 @@ long video, and send that first one to the owner before it goes out.
 - **Words** use `z` for size, `px` for letters, `col` cap / good / bad / ink / hex. At most 3 words on screen.
 - **Places**: arena gridiron diamond pitch rink room factory street road river plain dark, plus the words snow window panels lockers outdoor empty flash
   day dusk night grey morning. Or an object: `{"place": "room", "wall": "#5A4630", "lockers": "#7A1319"}`.
-- **Things**: ball (kind football / baseball / puck / soccer / hoops) bat posts goal cup wcup trophy coin clock calendar paper sign phone bill jar bucket tractor car plane
-  octopus dog parcel firework light card bubble thought arrow map gear pins plates table bars whistle cross check board tally text num stamp tv split rays glow
+- **Things**: ball (kind football / baseball / puck / soccer / hoops / beach / record) bat posts goal cup wcup trophy coin clock calendar paper sign phone bill jar bucket tractor car plane
+  octopus dog goat bird nessie boot taco parcel firework light card bubble thought arrow map gear pins plates table bars whistle cross check board tally text num stamp tv split rays glow
   house tree bed crowd mitt door patch stage hoop group. Weather and effects: snow rain fog confetti dark flash tint static.
 - **Poses**: stand hips cheer arms point up down sad think shrug wave run walk crouch sit kneel hold lift read windup cock throw bat swing follow kickback kick dive lie phone
   yell cover eyes cross skate slap shoot goalie keeper push shiver scrub grab. **Faces**: flat happy smug sad shock angry yell worry shy tired sleep focus hurt.
