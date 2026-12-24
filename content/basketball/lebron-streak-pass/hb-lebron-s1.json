@@ -5,65 +5,820 @@
  "id": "hb-lebron-s1",
  "title": "LeBron Killed His Own Streak. With a Pass. #shorts",
  "summary": "4 December 2025: LeBron James had 8 points and the last ball in a tie game in Toronto. He passed to Rui Hachimura, who hit the winning three. It ended a run of 1,297 games with 10 or more points that began in January 2007.",
- "tags": ["lebron james", "lebron streak", "rui hachimura", "los angeles lakers", "toronto raptors", "nba records", "michael jordan", "basketball stories"],
+ "tags": [
+  "lebron james",
+  "lebron streak",
+  "rui hachimura",
+  "los angeles lakers",
+  "toronto raptors",
+  "nba records",
+  "michael jordan",
+  "basketball stories"
+ ],
  "sources": [
   "1,297 straight games since 6 January 2007, 8 points, the pass to Rui Hachimura, 123-120, 'None. We won.', Michael Jordan's 866 (NBA.com): https://www.nba.com/news/lebron-james-1297-game-double-digit-scoring-streak-ends-but-he-gets-winning-assist-vs-raptors"
  ],
- "thumbnail": {"words": [["WHY", "white"], ["PASS?!", "yellow"]], "colors": ["#8E3AC2", "#1E0838"], "items": [["rui", {"x": -170, "pose": "omg", "face": "scream"}], ["bron", {"x": 170, "y": 30, "flip": true, "pose": "hold", "face": "smug"}], ["ball", {"kind": "hoops", "x": 25, "y": -370, "size": 66}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHY",
+    "white"
+   ],
+   [
+    "PASS?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8E3AC2",
+   "#1E0838"
+  ],
+  "items": [
+   [
+    "rui",
+    {
+     "x": -170,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "bron",
+    {
+     "x": 170,
+     "y": 30,
+     "flip": true,
+     "pose": "hold",
+     "face": "smug"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "hoops",
+     "x": 25,
+     "y": -370,
+     "size": 66
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bron": {"base": "bk-gold", "num": "23", "numc": "#5A2D91", "skin": 4, "hairc": 1, "beard": 1, "s": 1.08},
-  "rui": {"base": "bk-gold", "num": "28", "numc": "#5A2D91", "skin": 3, "hairc": 1},
-  "tor": {"base": "bk-red", "num": "4", "skin": 4, "hairc": 1},
-  "mj": {"base": "bk-red", "num": "23", "skin": 5, "hairc": "#6B3E26", "hat": "bald"},
-  "rep": {"base": "man", "c1": "#4A4658"}
+  "bron": {
+   "base": "bk-gold",
+   "num": "23",
+   "numc": "#5A2D91",
+   "skin": 4,
+   "hairc": 1,
+   "beard": 1,
+   "s": 1.08
+  },
+  "rui": {
+   "base": "bk-gold",
+   "num": "28",
+   "numc": "#5A2D91",
+   "skin": 3,
+   "hairc": 1
+  },
+  "tor": {
+   "base": "bk-red",
+   "num": "4",
+   "skin": 4,
+   "hairc": 1
+  },
+  "mj": {
+   "base": "bk-red",
+   "num": "23",
+   "skin": 5,
+   "hairc": "#6B3E26",
+   "hat": "bald"
+  },
+  "rep": {
+   "base": "man",
+   "c1": "#4A4658"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "One shot, to save an eighteen-year streak. LeBron had the ball. And he passed it.", "shots": [
-    {"bg": "arena", "hit": "passed", "snd": [["cc0:whoosh-short", "passed", 0.6]], "items": [
-     ["bron", {"x": -160, "s": 1, "pose": [[0, "hold"], ["passed", "push"]], "face": [[0, "focus"], ["passed", "smug"]]}],
-     ["ball", {"kind": "hoops", "size": 58, "x": -60, "y": -560, "to": "passed"}],
-     ["ball", {"kind": "hoops", "size": 58, "at": "passed", "trail": 1, "spin": 5, "fly": ["passed", "end", [-40, -600], [560, -620], 70]}],
-     ["tor", {"x": 180, "y": -30, "s": 0.95, "flip": 1, "pose": [[0, "arms"], ["passed", "omg"]], "face": [[0, "focus"], ["passed", "shock"]]}],
-     ["num", {"v": [["eighteen-year", 0], ["streak", 18]], "fmt": "# YEARS", "y": -1110, "px": 170, "at": "eighteen-year", "to": "lebron"}],
-     ["text", {"s": "WHAT?!", "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "passed"}]]}]},
-  {"type": "toon", "narration": "Since {2007|two thousand seven}, LeBron James scores ten points or more. In every game. {1,297|One thousand two hundred ninety-seven} games. In a row.", "shots": [
-    {"bg": "arena", "snd": [["crowd", "row", 0.5]], "items": [
-     ["bron", {"x": 0, "s": 1.02, "pose": [[0, "shoot"], ["every", "hips"], ["row", "arms"]], "face": [[0, "focus"], ["every", "smug"], ["row", "yell"]]}],
-     ["num", {"v": [["1297", 0], ["games", 1297]], "fmt": "# GAMES", "y": -1110, "px": 170, "col": "good", "at": "1297"}],
-     ["text", {"s": "10+", "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "ten", "to": "in"}]]}]},
-  {"type": "toon", "narration": "Second place? Michael Jordan. {866|Eight hundred sixty-six}. Not even close.", "shots": [
-    {"bg": "arena", "hit": "michael", "items": [
-     ["stage", {"x": -190, "y": 0, "w": 300, "h": 420, "col": "#FFC93A", "s": "1297", "px": 100, "tc": "ink"}],
-     ["stage", {"x": 190, "y": 0, "w": 300, "h": 230, "col": "#C9D3E2", "s": "866", "px": 100, "tc": "ink"}],
-     ["bron", {"x": -190, "y": -420, "s": 0.72, "pose": "cheer", "face": "happy"}],
-     ["mj", {"x": 190, "y": -230, "s": 0.78, "flip": 1, "pose": [[0, "cross"], ["close", "shrug"]], "face": "worry"}]]}]},
-  {"type": "toon", "narration": "December, {2025|twenty twenty-five}. Toronto. A bad night. He has eight points. The game is tied. Seconds left.", "shots": [
-    {"bg": "arena", "snd": [["cc0:clock-tick", "seconds", 0.6]], "items": [
-     ["board", {"y": -930, "w": 900, "h": 400, "label": "LOS ANGELES|TORONTO", "v": "120 - 120"}],
-     ["bron", {"x": -180, "y": 20, "s": 0.88, "pose": [[0, "stand"], ["eight", "sad"], ["seconds", "hold"]], "face": [[0, "tired"], ["seconds", "focus"]]}],
-     ["tor", {"x": 220, "s": 0.92, "flip": 1, "pose": "hips", "face": "smug"}],
-     ["sign", {"x": 20, "y": -330, "s": "LEBRON: 8", "px": 62, "post": 0, "at": "eight", "pop": 1}]]}]},
-  {"type": "toon", "narration": "If he shoots and scores, the streak lives. But his teammate, Rui Hachimura, is all alone in the corner.", "shots": [
-    {"bg": "arena", "items": [
-     ["bron", {"x": -250, "s": 1, "pose": [[0, "hold"], ["rui", "think"]], "face": [[0, "focus"], ["rui", "shock"]]}],
-     ["ball", {"kind": "hoops", "size": 58, "x": -150, "y": -560}],
-     ["tor", {"x": -30, "y": -40, "s": 0.92, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["rui", {"x": 320, "y": 30, "s": 0.92, "flip": 1, "at": "rui", "pop": 1, "pose": "wave", "face": "happy"}],
-     ["arrow", {"a": [330, -1080], "b": [330, -840], "at": "alone", "col": "good"}],
-     ["bubble", {"s": "SHOOT!", "x": -40, "y": -1110, "px": 130, "pop": 1, "to": "but"}]]}]},
-  {"type": "toon", "narration": "LeBron passes. Rui shoots. Buzzer. It's in! Los Angeles wins. The streak is dead.", "shots": [
-    {"bg": "arena", "cam": [300, -700, 0.82], "hit": "in", "snd": [["cc0:error-buzz-soft", "buzzer", 0.5], ["crowd", "in", 0.8]], "items": [
-     ["hoop", {"swish": "in"}],
-     ["rui", {"x": -40, "s": 1, "pose": [[0, "grab"], ["shoots", "shoot"], ["in", "cheer"]], "face": [[0, "focus"], ["in", "yell"]]}],
-     ["bron", {"x": -260, "y": 40, "s": 0.92, "pose": [[0, "push"], ["shoots", "think"], ["in", "arms"]], "face": [[0, "focus"], ["shoots", "worry"], ["in", "yell"]]}],
-     ["ball", {"kind": "hoops", "size": 58, "at": "shoots", "trail": 1, "spin": 5, "fly": [["shoots", "in", [30, -860], [620, -1085], 240], ["in", "in+.5", [620, -1085], [620, -300], 0]], "to": "los"}],
-     ["text", {"s": "123 - 120", "y": -1290, "px": 160, "col": "good", "pop": 1, "x": 280, "at": "in", "to": "the"}],
-     ["text", {"s": "STREAK: 0", "y": -1290, "px": 150, "col": "bad", "pop": 1, "x": 280, "at": "streak"}],
-     ["confetti", {"at": "in"}]]}]},
-  {"type": "toon", "narration": "Reporters ask him, what he thinks about the streak. His answer? None. We won. Because...", "shots": [
-    {"bg": {"place": "room", "wall": "#4A2A6B"}, "hit": "won", "items": [
-     ["rep", {"x": -280, "y": 30, "s": 0.9, "pose": "hold", "face": "worry"}],
-     ["bron", {"x": 130, "s": 1.05, "flip": 1, "pose": [[0, "stand"], ["none", "shrug"], ["won", "up"]], "face": [[0, "flat"], ["none", "flat"], ["won", "smug"]]}],
-     ["bubble", {"s": "WE WON.", "x": 0, "y": -1110, "px": 150, "pop": 1, "at": "won", "tail": 1}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "One shot, to save an eighteen-year streak. LeBron had the ball. And he passed it.",
+   "shots": [
+    {
+     "bg": "arena",
+     "hit": "passed",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "passed",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bron",
+       {
+        "x": -160,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "passed",
+          "push"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "passed",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "x": -60,
+        "y": -560,
+        "to": "passed"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "at": "passed",
+        "trail": 1,
+        "spin": 5,
+        "fly": [
+         "passed",
+         "end",
+         [
+          -40,
+          -600
+         ],
+         [
+          560,
+          -620
+         ],
+         70
+        ]
+       }
+      ],
+      [
+       "tor",
+       {
+        "x": 180,
+        "y": -30,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "passed",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "passed",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "eighteen-year",
+          0
+         ],
+         [
+          "streak",
+          18
+         ]
+        ],
+        "fmt": "# YEARS",
+        "y": -1110,
+        "px": 170,
+        "at": "eighteen-year",
+        "to": "lebron"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT?!",
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "passed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Since {2007|two thousand seven}, LeBron James scores ten points or more. In every game. {1,297|One thousand two hundred ninety-seven} games. In a row.",
+   "shots": [
+    {
+     "bg": "arena",
+     "snd": [
+      [
+       "crowd",
+       "row",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "bron",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "every",
+          "hips"
+         ],
+         [
+          "row",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "every",
+          "smug"
+         ],
+         [
+          "row",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "1297",
+          0
+         ],
+         [
+          "games",
+          1297
+         ]
+        ],
+        "fmt": "# GAMES",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "at": "1297"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10+",
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "in"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Second place? Michael Jordan. {866|Eight hundred sixty-six}. Not even close.",
+   "shots": [
+    {
+     "bg": "arena",
+     "hit": "michael",
+     "items": [
+      [
+       "stage",
+       {
+        "x": -190,
+        "y": 0,
+        "w": 300,
+        "h": 420,
+        "col": "#FFC93A",
+        "s": "1297",
+        "px": 100,
+        "tc": "ink"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 190,
+        "y": 0,
+        "w": 300,
+        "h": 230,
+        "col": "#C9D3E2",
+        "s": "866",
+        "px": 100,
+        "tc": "ink"
+       }
+      ],
+      [
+       "bron",
+       {
+        "x": -190,
+        "y": -420,
+        "s": 0.72,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "mj",
+       {
+        "x": 190,
+        "y": -230,
+        "s": 0.78,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "close",
+          "shrug"
+         ]
+        ],
+        "face": "worry"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "December, {2025|twenty twenty-five}. Toronto. A bad night. He has eight points. The game is tied. Seconds left.",
+   "shots": [
+    {
+     "bg": "arena",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "seconds",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "y": -930,
+        "w": 900,
+        "h": 400,
+        "label": "LOS ANGELES|TORONTO",
+        "v": "120 - 120"
+       }
+      ],
+      [
+       "bron",
+       {
+        "x": -180,
+        "y": 20,
+        "s": 0.88,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "eight",
+          "sad"
+         ],
+         [
+          "seconds",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "seconds",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "tor",
+       {
+        "x": 220,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 20,
+        "y": -330,
+        "s": "LEBRON: 8",
+        "px": 62,
+        "post": 0,
+        "at": "eight",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "If he shoots and scores, the streak lives. But his teammate, Rui Hachimura, is all alone in the corner.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "bron",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "rui",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "rui",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "x": -150,
+        "y": -560
+       }
+      ],
+      [
+       "tor",
+       {
+        "x": -30,
+        "y": -40,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "rui",
+       {
+        "x": 320,
+        "y": 30,
+        "s": 0.92,
+        "flip": 1,
+        "at": "rui",
+        "pop": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         330,
+         -1080
+        ],
+        "b": [
+         330,
+         -840
+        ],
+        "at": "alone",
+        "col": "good"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "SHOOT!",
+        "x": -40,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "to": "but"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "LeBron passes. Rui shoots. Buzzer. It's in! Los Angeles wins. The streak is dead.",
+   "shots": [
+    {
+     "bg": "arena",
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": "in",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "buzzer",
+       0.5
+      ],
+      [
+       "crowd",
+       "in",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "in"
+       }
+      ],
+      [
+       "rui",
+       {
+        "x": -40,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "shoots",
+          "shoot"
+         ],
+         [
+          "in",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "in",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bron",
+       {
+        "x": -260,
+        "y": 40,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "shoots",
+          "think"
+         ],
+         [
+          "in",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "shoots",
+          "worry"
+         ],
+         [
+          "in",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "at": "shoots",
+        "trail": 1,
+        "spin": 5,
+        "fly": [
+         [
+          "shoots",
+          "in",
+          [
+           30,
+           -860
+          ],
+          [
+           620,
+           -1085
+          ],
+          240
+         ],
+         [
+          "in",
+          "in+.5",
+          [
+           620,
+           -1085
+          ],
+          [
+           620,
+           -300
+          ],
+          0
+         ]
+        ],
+        "to": "los"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "123 - 120",
+        "y": -1290,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "x": 280,
+        "at": "in",
+        "to": "the"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STREAK: 0",
+        "y": -1290,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "x": 280,
+        "at": "streak"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "in"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Reporters ask him, what he thinks about the streak. His answer? None. We won. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A2A6B"
+     },
+     "hit": "won",
+     "items": [
+      [
+       "rep",
+       {
+        "x": -280,
+        "y": 30,
+        "s": 0.9,
+        "pose": "hold",
+        "face": "worry"
+       }
+      ],
+      [
+       "bron",
+       {
+        "x": 130,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "none",
+          "shrug"
+         ],
+         [
+          "won",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "none",
+          "flat"
+         ],
+         [
+          "won",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WE WON.",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "pop": 1,
+        "at": "won",
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "hb-lebron-s1.narrator.mp3",
+  "words": "hb-lebron-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
