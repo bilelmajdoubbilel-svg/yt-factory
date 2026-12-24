@@ -5,79 +5,1093 @@
  "id": "st-city-s1",
  "title": "Man City: Guilty 114 Times. What Happens Now? #shorts",
  "summary": "An independent commission found Manchester City guilty of 114 of 115 Premier League charges about their finances. City deny everything and have appealed. The appeal was heard in December 2026 and a decision is expected around 20 January 2027. No punishment has been decided. A perfect 38-game season is worth 114 points.",
- "tags": ["man city", "manchester city", "115 charges", "premier league", "man city verdict", "points deduction", "soccer news", "football news"],
+ "tags": [
+  "man city",
+  "manchester city",
+  "115 charges",
+  "premier league",
+  "man city verdict",
+  "points deduction",
+  "soccer news",
+  "football news"
+ ],
  "sources": [
   "114 of 115 charges, 'irrefutable evidence', the appeal hearing is over, a decision within 30 days, fine, points deduction or expulsion possible (Goal, 22 December 2026): https://www.goal.com/en/news/manchester-city-appeal-hearing-ends-decision-due-in-30-days-possible-sanctions/blt598275cebeefc9ad",
   "The findings about the sponsorship contracts, five days of hearing from 14 December, around 20 January, City deny wrongdoing (Sky Sports): https://www.skysports.com/football/news/13626456/",
   "Everton's six points for 19.5 million pounds and the 207-point calculation by Dale Johnson of the BBC (Football365): https://www.football365.com/news/man-city-face-207-point-deduction-logical-avenue-verdict",
   "38 games times three points is 114: our own math."
  ],
- "thumbnail": {"words": [["GUILTY", "red"], ["x114", "yellow"]], "colors": ["#5AB4EE", "#0A2A5A"], "items": [["c1p", {"x": 0, "pose": "omg", "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "GUILTY",
+    "red"
+   ],
+   [
+    "x114",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#5AB4EE",
+   "#0A2A5A"
+  ],
+  "items": [
+   [
+    "c1p",
+    {
+     "x": 0,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "c1p": {"base": "sc-blue", "c1": "#7FC4EE", "leg": "#F4F6FB", "sock": "#7FC4EE", "numc": "#fff", "num": "9", "skin": 0, "hairc": 4, "hat": "long"},
-  "c2p": {"base": "sc-blue", "c1": "#7FC4EE", "leg": "#F4F6FB", "sock": "#7FC4EE", "numc": "#fff", "num": "", "skin": 3, "hairc": 1},
-  "boss": {"base": "suit", "c1": "#7FC4EE", "leg": "#26304E", "tie": "#22305E", "hairc": 1, "skin": 1},
-  "jud": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#F4F6FB", "hairc": 5, "glasses": 1, "skin": 0},
-  "jud2": {"base": "suit", "c1": "#3A2A4A", "leg": "#26232F", "tie": "#F4F6FB", "hairc": 1, "skin": 4},
-  "jud3": {"base": "woman", "c1": "#26232F", "leg": "#26232F", "hairc": 3, "glasses": 1},
-  "eve": {"base": "sc-blue", "c1": "#1D3FA3", "leg": "#F4F6FB", "sock": "#1D3FA3", "num": "", "skin": 0, "hairc": 0},
-  "nerd": {"base": "suit", "c1": "#7A5CD0", "leg": "#3A2A6E", "tie": "#FFD23A", "glasses": 1, "hairc": 2},
-  "fan": {"base": "man", "c1": "#7FC4EE"}
+  "c1p": {
+   "base": "sc-blue",
+   "c1": "#7FC4EE",
+   "leg": "#F4F6FB",
+   "sock": "#7FC4EE",
+   "numc": "#fff",
+   "num": "9",
+   "skin": 0,
+   "hairc": 4,
+   "hat": "long"
+  },
+  "c2p": {
+   "base": "sc-blue",
+   "c1": "#7FC4EE",
+   "leg": "#F4F6FB",
+   "sock": "#7FC4EE",
+   "numc": "#fff",
+   "num": "",
+   "skin": 3,
+   "hairc": 1
+  },
+  "boss": {
+   "base": "suit",
+   "c1": "#7FC4EE",
+   "leg": "#26304E",
+   "tie": "#22305E",
+   "hairc": 1,
+   "skin": 1
+  },
+  "jud": {
+   "base": "suit",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "tie": "#F4F6FB",
+   "hairc": 5,
+   "glasses": 1,
+   "skin": 0
+  },
+  "jud2": {
+   "base": "suit",
+   "c1": "#3A2A4A",
+   "leg": "#26232F",
+   "tie": "#F4F6FB",
+   "hairc": 1,
+   "skin": 4
+  },
+  "jud3": {
+   "base": "woman",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "hairc": 3,
+   "glasses": 1
+  },
+  "eve": {
+   "base": "sc-blue",
+   "c1": "#1D3FA3",
+   "leg": "#F4F6FB",
+   "sock": "#1D3FA3",
+   "num": "",
+   "skin": 0,
+   "hairc": 0
+  },
+  "nerd": {
+   "base": "suit",
+   "c1": "#7A5CD0",
+   "leg": "#3A2A6E",
+   "tie": "#FFD23A",
+   "glasses": 1,
+   "hairc": 2
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#7FC4EE"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Manchester City were found guilty. Not once. A hundred and fourteen times.", "shots": [
-    {"hit": ["guilty", "fourteen"], "snd": [["cc0:impact-wood-light", "guilty", 0.9], ["cc0:impact-wood-light", "once", 0.7], ["cc0:stamp-thud", "times", 0.7]], "bg": {"place": "room", "wall": "#5A3F2A", "floor": "#33241A", "panels": 1}, "items": [
-     ["c1p", {"x": -210, "s": 1, "pose": [[0, "stand"], ["guilty", "omg"], ["fourteen", "cover"]], "face": [[0, "flat"], ["guilty", "shock"], ["fourteen", "hurt"]]}],
-     ["jud", {"x": 230, "s": 0.98, "flip": 1, "pose": [[0, "cross"], ["guilty", "point"]], "face": [[0, "flat"], ["guilty", "angry"]]}],
-     ["text", {"s": "GUILTY", "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "guilty", "to": "hundred"}],
-     ["num", {"v": [["hundred", 1], ["times", 114]], "fmt": "#x GUILTY", "y": -1110, "px": 150, "col": "bad", "at": "hundred"}]]}]},
-  {"type": "toon", "narration": "A commission says, for years, the club made its sponsor money look bigger than it was. By hundreds of millions of pounds.", "shots": [
-    {"hit": "bigger", "snd": [["cc0:whoosh-short", "bigger", 0.5], ["cc0:cash-register-cha-ching", "hundreds", 0.5]], "bg": {"place": "room", "wall": "#2F5A8A", "floor": "#1C3A5E"}, "items": [
-     ["boss", {"x": -240, "s": 1, "pose": [[0, "stand"], ["bigger", "push"], ["hundreds", "arms"]], "face": [[0, "flat"], ["bigger", "focus"], ["hundreds", "smug"]]}],
-     ["group", {"x": 200, "y": 20, "s": [[0, 0.5], ["bigger", 0.5], ["bigger+.6", 1.25]], "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}]]}],
-     ["text", {"s": "SPONSOR MONEY", "y": -1110, "px": 118, "col": "cap", "pop": 1, "to": "hundreds"}],
-     ["text", {"s": "+£££,000,000", "y": -1110, "px": 126, "col": "bad", "pop": 1, "at": "hundreds"}]]}]},
-  {"type": "toon", "narration": "City say: that's wrong. We have proof. And they appealed.", "shots": [
-    {"hit": "proof", "snd": [["cc0:paper-handle-1", "proof", 0.7]], "bg": {"place": "room", "wall": "#2F5A8A", "floor": "#1C3A5E"}, "items": [
-     ["boss", {"x": -180, "s": 1.02, "pose": [[0, "cross"], ["wrong", "point"], ["proof", "lift"]], "face": [[0, "flat"], ["wrong", "angry"], ["proof", "focus"]]}],
-     ["paper", {"x": 230, "y": -600, "w": 360, "h": 470, "top": "APPEAL", "head": "PROOF", "px": 74, "rows": 4, "at": "proof", "pop": 1}],
-     ["bubble", {"s": "WRONG!", "x": -60, "y": -1110, "px": 150, "pop": 1, "at": "wrong", "to": "proof", "tail": -1}],
-     ["text", {"s": "APPEAL!", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "appealed"}]]}]},
-  {"type": "toon", "narration": "So in December, three judges listened, for five days. And now, everybody waits. The answer should come, around January {20th|twentieth}.", "shots": [
-    {"bg": {"place": "room", "wall": "#5A3F2A", "floor": "#33241A", "panels": 1}, "items": [
-     ["jud2", {"x": -290, "y": -150, "s": 0.8, "pose": [[0, "think"], ["five", "cross"]], "face": "focus"}],
-     ["jud", {"x": 0, "y": -150, "s": 0.85, "pose": [[0, "cross"], ["five", "think"]], "face": "flat"}],
-     ["jud3", {"x": 290, "y": -150, "s": 0.8, "flip": 1, "pose": [[0, "hold"], ["five", "think"]], "face": "focus"}],
-     ["table", {"x": 0, "y": 30, "w": 900, "h": 330}],
-     ["text", {"s": "3 JUDGES", "y": -1110, "px": 170, "col": "cap", "pop": 1, "to": "five"}],
-     ["text", {"s": "5 DAYS", "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "five"}]]},
-    {"at": "and", "snd": [["cc0:clock-tick", "everybody", 0.6], ["cc0:clock-tick", "waits", 0.6], ["cc0:clock-tick", "answer", 0.6]], "bg": "plain", "items": [
-     ["calendar", {"x": 140, "y": -640, "s": 1.1, "top": "JAN", "big": "20"}],
-     ["fan", {"x": -240, "s": 0.98, "pose": [["start", "eyes"], ["answer", "think"]], "face": [["start", "shock"], ["answer", "worry"]]}],
-     ["text", {"s": "TICK TOCK...", "y": -1110, "px": 140, "col": "cap", "pop": 1}]]}]},
-  {"type": "toon", "narration": "And if City lose? Nobody knows the punishment. A fine. Minus points. Or even, out of the league.", "shots": [
-    {"hit": ["fine", "minus", "out"], "snd": [["cc0:pop-1", "fine", 0.6], ["cc0:pop-2", "minus", 0.6], ["cc0:dry-thud", "out", 0.8]], "bg": {"place": "dark"}, "items": [
-     ["glow", {"x": 0, "y": -420, "size": 800, "col": "255,90,60"}],
-     ["c2p", {"x": 0, "s": 1, "pose": [[0, "stand"], ["fine", "think"], ["minus", "omg"], ["out", "cover"]], "face": [[0, "worry"], ["minus", "shock"], ["out", "hurt"]]}],
-     ["text", {"s": "WHAT NOW?", "y": -1110, "px": 160, "col": "cap", "pop": 1, "to": "fine"}],
-     ["text", {"s": "A FINE?", "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "fine", "to": "minus"}],
-     ["text", {"s": "- POINTS?", "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "minus", "to": "out"}],
-     ["text", {"s": "OUT?!", "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "out"}]]}]},
-  {"type": "toon", "narration": "Everton once lost six points, for much less. A BBC reporter did the math for City. {207|Two hundred and seven} points.", "shots": [
-    {"snd": [["cc0:dry-thud", "six", 0.6]], "bg": "pitch", "items": [
-     ["eve", {"x": -200, "s": 1, "pose": [[0, "stand"], ["six", "sad"]], "face": [[0, "worry"], ["six", "sad"]]}],
-     ["text", {"s": "EVERTON", "y": -1110, "px": 160, "col": "cap", "pop": 1, "to": "six"}],
-     ["stage", {"x": 210, "y": 0, "w": 260, "h": 120, "col": "#1D3FA3", "s": "-6", "px": 100, "at": "six"}],
-     ["text", {"s": "-6", "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "six"}]]},
-    {"at": "a", "hit": "207", "snd": [["cc0:calculator-keys", "math", 0.6], ["cc0:error-buzz-soft", "207", 0.6]], "bg": {"place": "room", "wall": "#4A3A7A", "floor": "#2A2150"}, "items": [
-     ["nerd", {"x": -250, "s": 0.97, "pose": [["start", "read"], ["207", "omg"]], "face": [["start", "focus"], ["207", "scream"]]}],
-     ["board", {"x": 170, "y": -830, "w": 560, "h": 380, "label": "POINTS TO LOSE", "v": [["start", "..."], ["207", "207"]], "col": "bad"}]]}]},
-  {"type": "toon", "narration": "Now, guess how many points you get, if you win every game, of a whole season. A hundred and fourteen.", "shots": [
-    {"hit": "fourteen", "snd": [["crowd", "win", 0.5], ["cc0:question", "fourteen", 0.5]], "bg": "pitch", "items": [
-     ["c1p", {"x": -200, "s": 1, "pose": [[0, "think"], ["win", "cheer"], ["fourteen", "omg"]], "face": [[0, "focus"], ["win", "yell"], ["fourteen", "shock"]]}],
-     ["trophy", {"x": 220, "y": -60, "s": 0.9, "at": "win", "pop": 1}],
-     ["confetti", {"at": "win", "to": "hundred"}],
-     ["text", {"s": "PERFECT SEASON", "y": -1110, "px": 112, "col": "good", "pop": 1, "at": "win", "to": "hundred"}],
-     ["num", {"v": [["hundred", 100], ["fourteen", 114]], "fmt": "# POINTS", "y": -1110, "px": 160, "col": "cap", "at": "hundred"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Manchester City were found guilty. Not once. A hundred and fourteen times.",
+   "shots": [
+    {
+     "hit": [
+      "guilty",
+      "fourteen"
+     ],
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "guilty",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "once",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "times",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A3F2A",
+      "floor": "#33241A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "c1p",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "guilty",
+          "omg"
+         ],
+         [
+          "fourteen",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "guilty",
+          "shock"
+         ],
+         [
+          "fourteen",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "jud",
+       {
+        "x": 230,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "guilty",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "guilty",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GUILTY",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "guilty",
+        "to": "hundred"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "hundred",
+          1
+         ],
+         [
+          "times",
+          114
+         ]
+        ],
+        "fmt": "#x GUILTY",
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "at": "hundred"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A commission says, for years, the club made its sponsor money look bigger than it was. By hundreds of millions of pounds.",
+   "shots": [
+    {
+     "hit": "bigger",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "bigger",
+       0.5
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "hundreds",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2F5A8A",
+      "floor": "#1C3A5E"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "bigger",
+          "push"
+         ],
+         [
+          "hundreds",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "bigger",
+          "focus"
+         ],
+         [
+          "hundreds",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 200,
+        "y": 20,
+        "s": [
+         [
+          0,
+          0.5
+         ],
+         [
+          "bigger",
+          0.5
+         ],
+         [
+          "bigger+.6",
+          1.25
+         ]
+        ],
+        "items": [
+         [
+          "bill",
+          {
+           "x": 14,
+           "y": 0,
+           "s": 0.9
+          }
+         ],
+         [
+          "bill",
+          {
+           "x": -14,
+           "y": -46,
+           "s": 0.9
+          }
+         ],
+         [
+          "bill",
+          {
+           "x": 14,
+           "y": -92,
+           "s": 0.9
+          }
+         ],
+         [
+          "bill",
+          {
+           "x": -14,
+           "y": -138,
+           "s": 0.9
+          }
+         ],
+         [
+          "bill",
+          {
+           "x": 14,
+           "y": -184,
+           "s": 0.9
+          }
+         ],
+         [
+          "bill",
+          {
+           "x": -14,
+           "y": -230,
+           "s": 0.9
+          }
+         ],
+         [
+          "bill",
+          {
+           "x": 14,
+           "y": -276,
+           "s": 0.9
+          }
+         ],
+         [
+          "bill",
+          {
+           "x": -14,
+           "y": -322,
+           "s": 0.9
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SPONSOR MONEY",
+        "y": -1110,
+        "px": 118,
+        "col": "cap",
+        "pop": 1,
+        "to": "hundreds"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+£££,000,000",
+        "y": -1110,
+        "px": 126,
+        "col": "bad",
+        "pop": 1,
+        "at": "hundreds"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "City say: that's wrong. We have proof. And they appealed.",
+   "shots": [
+    {
+     "hit": "proof",
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       "proof",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#2F5A8A",
+      "floor": "#1C3A5E"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -180,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "wrong",
+          "point"
+         ],
+         [
+          "proof",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "wrong",
+          "angry"
+         ],
+         [
+          "proof",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 230,
+        "y": -600,
+        "w": 360,
+        "h": 470,
+        "top": "APPEAL",
+        "head": "PROOF",
+        "px": 74,
+        "rows": 4,
+        "at": "proof",
+        "pop": 1
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WRONG!",
+        "x": -60,
+        "y": -1110,
+        "px": 150,
+        "pop": 1,
+        "at": "wrong",
+        "to": "proof",
+        "tail": -1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "APPEAL!",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "appealed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So in December, three judges listened, for five days. And now, everybody waits. The answer should come, around January {20th|twentieth}.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A3F2A",
+      "floor": "#33241A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "jud2",
+       {
+        "x": -290,
+        "y": -150,
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "five",
+          "cross"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "jud",
+       {
+        "x": 0,
+        "y": -150,
+        "s": 0.85,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "five",
+          "think"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "jud3",
+       {
+        "x": 290,
+        "y": -150,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "five",
+          "think"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 30,
+        "w": 900,
+        "h": 330
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 JUDGES",
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 DAYS",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "everybody",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "waits",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "answer",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "calendar",
+       {
+        "x": 140,
+        "y": -640,
+        "s": 1.1,
+        "top": "JAN",
+        "big": "20"
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": -240,
+        "s": 0.98,
+        "pose": [
+         [
+          "start",
+          "eyes"
+         ],
+         [
+          "answer",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "shock"
+         ],
+         [
+          "answer",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TICK TOCK...",
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And if City lose? Nobody knows the punishment. A fine. Minus points. Or even, out of the league.",
+   "shots": [
+    {
+     "hit": [
+      "fine",
+      "minus",
+      "out"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "fine",
+       0.6
+      ],
+      [
+       "cc0:pop-2",
+       "minus",
+       0.6
+      ],
+      [
+       "cc0:dry-thud",
+       "out",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -420,
+        "size": 800,
+        "col": "255,90,60"
+       }
+      ],
+      [
+       "c2p",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "fine",
+          "think"
+         ],
+         [
+          "minus",
+          "omg"
+         ],
+         [
+          "out",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "minus",
+          "shock"
+         ],
+         [
+          "out",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT NOW?",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "to": "fine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A FINE?",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "fine",
+        "to": "minus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "- POINTS?",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "minus",
+        "to": "out"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUT?!",
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "out"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Everton once lost six points, for much less. A BBC reporter did the math for City. {207|Two hundred and seven} points.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "six",
+       0.6
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "eve",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "six",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "six",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERTON",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "to": "six"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 210,
+        "y": 0,
+        "w": 260,
+        "h": 120,
+        "col": "#1D3FA3",
+        "s": "-6",
+        "px": 100,
+        "at": "six"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-6",
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "six"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "a",
+     "hit": "207",
+     "snd": [
+      [
+       "cc0:calculator-keys",
+       "math",
+       0.6
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "207",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#4A3A7A",
+      "floor": "#2A2150"
+     },
+     "items": [
+      [
+       "nerd",
+       {
+        "x": -250,
+        "s": 0.97,
+        "pose": [
+         [
+          "start",
+          "read"
+         ],
+         [
+          "207",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "focus"
+         ],
+         [
+          "207",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "board",
+       {
+        "x": 170,
+        "y": -830,
+        "w": 560,
+        "h": 380,
+        "label": "POINTS TO LOSE",
+        "v": [
+         [
+          "start",
+          "..."
+         ],
+         [
+          "207",
+          "207"
+         ]
+        ],
+        "col": "bad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now, guess how many points you get, if you win every game, of a whole season. A hundred and fourteen.",
+   "shots": [
+    {
+     "hit": "fourteen",
+     "snd": [
+      [
+       "crowd",
+       "win",
+       0.5
+      ],
+      [
+       "cc0:question",
+       "fourteen",
+       0.5
+      ]
+     ],
+     "bg": "pitch",
+     "items": [
+      [
+       "c1p",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "win",
+          "cheer"
+         ],
+         [
+          "fourteen",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "win",
+          "yell"
+         ],
+         [
+          "fourteen",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 220,
+        "y": -60,
+        "s": 0.9,
+        "at": "win",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "win",
+        "to": "hundred"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PERFECT SEASON",
+        "y": -1110,
+        "px": 112,
+        "col": "good",
+        "pop": 1,
+        "at": "win",
+        "to": "hundred"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "hundred",
+          100
+         ],
+         [
+          "fourteen",
+          114
+         ]
+        ],
+        "fmt": "# POINTS",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "at": "hundred"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-city-s1.narrator.mp3",
+  "words": "st-city-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
