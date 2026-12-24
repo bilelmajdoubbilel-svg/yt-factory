@@ -157,6 +157,7 @@ def word_weights(tokens):
 
 REC_SR = 48000
 REC_GAP = {"word": 0.2, "sentence": 0.26, "scene": 0.24}   # longest silence kept in a recording
+REC_GAP_LONG = {"word": 0.24, "sentence": 0.38, "scene": 0.42}   # a long video may breathe
 NUM_WORDS = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), map(str, range(13))))
 
 
@@ -225,6 +226,7 @@ def from_recording(script, base, out_dir):
             k += len(sent)
         first[k - len(toks)] = "scene"
     first[0] = "lead"
+    gaps = REC_GAP_LONG if script.get("format") == "long" else REC_GAP
     quiet = silences(x, REC_SR)
     # which word each pause leads into: phrase starts and pauses are lined up in order, because the
     # heard times are rough next to a pause
@@ -302,7 +304,7 @@ def from_recording(script, base, out_dir):
             continue
         i = owner.get(g)
         kind = first.get(i, "word") if i is not None else "word"
-        want = REC_GAP.get(kind, REC_GAP["word"])
+        want = gaps.get(kind, gaps["word"])
         if kind == "scene":
             sc = script["scenes"][scene_of_first[i] - 1]
             want += float(sc.get("hold", 0.05))
