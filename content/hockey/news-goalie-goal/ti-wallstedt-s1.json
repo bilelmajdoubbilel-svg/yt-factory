@@ -5,101 +5,1293 @@
  "id": "ti-wallstedt-s1",
  "title": "A Goalie Had a Bad Night. So He Scored a Goal. #shorts",
  "summary": "On 3 December 2026 Jesper Wallstedt of the Minnesota Wild shot the puck the length of the ice into the empty net of the Los Angeles Kings with 1:35 to play. He is the 19th goalie in NHL history to score a goal.",
- "tags": ["jesper wallstedt", "goalie goal", "minnesota wild", "los angeles kings", "nhl news", "nhl goalie", "hockey news", "hockey stories"],
+ "tags": [
+  "jesper wallstedt",
+  "goalie goal",
+  "minnesota wild",
+  "los angeles kings",
+  "nhl news",
+  "nhl goalie",
+  "hockey news",
+  "hockey stories"
+ ],
  "sources": [
   "The empty net with 1:35 left, off a Kings defenseman, 19th goalie in NHL history, 'Got lucky' (Associated Press, WSLS): https://www.wsls.com/sports/2026/12/04/wilds-jesper-wallstedt-becomes-19th-nhl-goalie-to-score-a-goal/",
   "4-3 before the goal, 5-3 final, the length of the ice, 'a fun way to end an overall pretty not great game' (NHL.com): https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-recap-december-3-2026"
  ],
- "thumbnail": {"words": [["A GOALIE", "white"], ["SCORED?!", "yellow"]], "colors": ["#2F9A6A", "#0A2A3A"], "items": [["wal", {"x": 0, "pose": "arms", "face": "yell"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "A GOALIE",
+    "white"
+   ],
+   [
+    "SCORED?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F9A6A",
+   "#0A2A3A"
+  ],
+  "items": [
+   [
+    "wal",
+    {
+     "x": 0,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "wal": {"base": "goalie-red", "c1": "#1E5A3E", "leg": "#7A1A20", "cuff": "#C8262E", "band": "#C8262E", "num": "30", "hat": "mask", "skin": 0},
-  "walb": {"base": "goalie-red", "c1": "#1E5A3E", "leg": "#7A1A20", "cuff": "#C8262E", "band": "#C8262E", "num": "30", "skin": 0, "hairc": 4},
-  "kue": {"base": "goalie-red", "c1": "#26232F", "leg": "#26232F", "cuff": "#C9D3E2", "band": "#C9D3E2", "num": "35", "hat": "mask"},
-  "k1": {"base": "hk-white", "c1": "#1C1A26", "band": "#C9D3E2", "numc": "#C9D3E2", "cuff": "#C9D3E2", "sock": "#1C1A26", "sock2": "#C9D3E2", "num": "", "hairc": 1},
-  "k2": {"base": "hk-white", "c1": "#1C1A26", "band": "#C9D3E2", "numc": "#C9D3E2", "cuff": "#C9D3E2", "sock": "#1C1A26", "sock2": "#C9D3E2", "num": "", "hairc": 3, "skin": 0},
-  "m1": {"base": "hk-red", "c1": "#1E5A3E", "leg": "#7A1A20", "num": "", "hairc": 0},
-  "gen": {"base": "goalie-blue", "num": "", "hat": "mask"}
+  "wal": {
+   "base": "goalie-red",
+   "c1": "#1E5A3E",
+   "leg": "#7A1A20",
+   "cuff": "#C8262E",
+   "band": "#C8262E",
+   "num": "30",
+   "hat": "mask",
+   "skin": 0
+  },
+  "walb": {
+   "base": "goalie-red",
+   "c1": "#1E5A3E",
+   "leg": "#7A1A20",
+   "cuff": "#C8262E",
+   "band": "#C8262E",
+   "num": "30",
+   "skin": 0,
+   "hairc": 4
+  },
+  "kue": {
+   "base": "goalie-red",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "cuff": "#C9D3E2",
+   "band": "#C9D3E2",
+   "num": "35",
+   "hat": "mask"
+  },
+  "k1": {
+   "base": "hk-white",
+   "c1": "#1C1A26",
+   "band": "#C9D3E2",
+   "numc": "#C9D3E2",
+   "cuff": "#C9D3E2",
+   "sock": "#1C1A26",
+   "sock2": "#C9D3E2",
+   "num": "",
+   "hairc": 1
+  },
+  "k2": {
+   "base": "hk-white",
+   "c1": "#1C1A26",
+   "band": "#C9D3E2",
+   "numc": "#C9D3E2",
+   "cuff": "#C9D3E2",
+   "sock": "#1C1A26",
+   "sock2": "#C9D3E2",
+   "num": "",
+   "hairc": 3,
+   "skin": 0
+  },
+  "m1": {
+   "base": "hk-red",
+   "c1": "#1E5A3E",
+   "leg": "#7A1A20",
+   "num": "",
+   "hairc": 0
+  },
+  "gen": {
+   "base": "goalie-blue",
+   "num": "",
+   "hat": "mask"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This goalie is having a bad night. So he shoots the puck, over the whole ice. And he scores.", "shots": [
-    {"hit": "scores", "snd": [["puck", "shoots", 0.8], ["ring", "scores", 0.4], ["crowd", "scores", 0.6]], "bg": "rink", "items": [
-     ["wal", {"x": -150, "s": 1.04, "pose": [[0, "sad"], ["shoots", "slap"], ["scores", "cheer"]], "face": [[0, "sad"], ["shoots", "focus"], ["scores", "yell"]]}],
-     ["ball", {"kind": "puck", "size": 40, "trail": 1, "at": "shoots", "fly": ["shoots", "ice", [-60, -40], [640, -300], 160]}],
-     ["text", {"s": "BAD NIGHT", "y": -1110, "px": 160, "col": "bad", "pop": 1, "to": "so"}],
-     ["text", {"s": "GOAL?!", "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "scores"}]]}]},
-  {"type": "toon", "narration": "Jesper {Wallstedt|Vallsted}, of Minnesota. December third, in Los Angeles. He lets in three goals. With {95|ninety-five} seconds left, it's four to three.", "shots": [
-    {"snd": [["ring", "lets", 0.4], ["ring", "in#2", 0.4], ["ring", "three", 0.5]], "bg": "rink", "items": [
-     ["goal", {"x": 0, "y": -10, "s": 1}],
-     ["wal", {"x": 0, "s": 1, "pose": [[0, "stand"], ["lets", "goalie"], ["three", "cover"]], "face": [[0, "focus"], ["three", "hurt"]]}],
-     ["text", {"s": "WALLSTEDT", "y": -1110, "px": 150, "col": "cap", "pop": 1, "to": "lets"}],
-     ["ball", {"kind": "puck", "size": 34, "trail": 1, "at": "lets", "fly": ["lets", "lets+.3", [-560, -500], [-110, -60], 20]}],
-     ["ball", {"kind": "puck", "size": 34, "trail": 1, "at": "in#2", "fly": ["in#2", "in#2+.3", [560, -500], [110, -60], 20]}],
-     ["ball", {"kind": "puck", "size": 34, "trail": 1, "at": "three", "fly": ["three", "three+.3", [-560, -500], [-110, -60], 20]}],
-     ["text", {"s": "3 GOALS", "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "three"}]]},
-    {"at": "with", "snd": [["cc0:clock-tick", "95", 0.6], ["cc0:clock-tick", "left", 0.6]], "bg": "plain", "items": [
-     ["board", {"x": 0, "y": -900, "w": 860, "h": 380, "label": "MINNESOTA - L.A.", "v": "4-3"}],
-     ["clock", {"x": -210, "y": -420, "size": 180, "min": [["start", 0], ["end", 2]]}],
-     ["walb", {"x": 200, "s": 0.85, "flip": 1, "pose": "shiver", "face": "worry"}],
-     ["stage", {"x": -210, "y": -60, "w": 360, "h": 130, "col": "#C2322B", "s": "95 SEC", "px": 84}]]}]},
-  {"type": "toon", "narration": "Los Angeles takes out its own goalie, for one more attacker. So now, their net is empty.", "shots": [
-    {"hit": "empty", "snd": [["skate", "takes", 0.5], ["cc0:question", "empty", 0.5]], "bg": "rink", "items": [
-     ["goal", {"x": 140, "y": -10, "s": 1.05}],
-     ["kue", {"x": [[0, 140], ["takes", 140], ["attacker", -640]], "s": 0.95, "flip": 1, "pose": [[0, "goalie"], ["takes", "run"]], "face": "focus"}],
-     ["k1", {"x": [[0, 700], ["one", 700], ["attacker+.4", -230]], "s": 0.95, "flip": 1, "pose": "skate", "face": "angry"}],
-     ["text", {"s": "BYE!", "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "takes", "to": "empty"}],
-     ["text", {"s": "EMPTY!", "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "empty"}]]}]},
-  {"type": "toon", "narration": "They shoot the puck at him. He stops it. He looks around. And he has no better idea.", "shots": [
-    {"snd": [["puck", "shoot", 0.7], ["cc0:clock-tick", "looks", 0.6], ["cc0:clock-tick", "around", 0.6]], "bg": "rink", "items": [
-     ["goal", {"x": -120, "y": -10, "s": 1}],
-     ["wal", {"x": -120, "s": 1.02, "pose": [[0, "goalie"], ["stops", "hold"], ["looks", "eyes"], ["idea", "shrug"]], "face": [[0, "focus"], ["looks", "worry"], ["idea", "shy"]]}],
-     ["k1", {"x": 370, "y": -20, "s": 0.88, "flip": 1, "pose": [[0, "slap"], ["stops", "follow"]], "face": "angry"}],
-     ["ball", {"kind": "puck", "size": 40, "trail": 1, "at": "shoot", "to": "looks", "fly": ["shoot", "stops", [300, -40], [-60, -60], 10]}],
-     ["text", {"s": "STOPPED", "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "stops", "to": "looks"}],
-     ["text", {"s": "UHHH...", "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "looks"}]]}]},
-  {"type": "toon", "narration": "So he shoots. It touches one of the Kings. It slides. And it slides. And it's in!", "shots": [
-    {"snd": [["puck", "shoots", 0.8], ["cc0:pop-1", "touches", 0.6]], "bg": "rink", "items": [
-     ["wal", {"x": -250, "s": 1, "pose": [[0, "windup"], ["shoots", "slap"]], "face": [[0, "focus"], ["shoots", "yell"]]}],
-     ["k2", {"x": 230, "y": -10, "s": 0.92, "flip": 1, "pose": [[0, "stand"], ["touches", "kick"]], "face": [[0, "flat"], ["touches", "shock"]]}],
-     ["ball", {"kind": "puck", "size": 40, "trail": 1, "at": "shoots", "fly": ["shoots", "touches", [-170, -40], [180, -120], 60]}],
-     ["text", {"s": "BONK!", "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "touches"}]]},
-    {"at": "it#2", "hit": "it's", "snd": [["cc0:slide-1", "start", 0.6], ["cc0:slide-2", "slides#2", 0.6], ["crowd", "it's", 0.7]], "bg": {"place": "rink"}, "items": [
-     ["goal", {"x": 190, "y": -10, "s": 1.15}],
-     ["ball", {"kind": "puck", "size": 60, "x": [["start", -560], ["it's", 190]], "y": -30}],
-     ["text", {"s": "GOAL!!!", "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "it's"}],
-     ["confetti", {"at": "it's"}]]}]},
-  {"type": "toon", "narration": "The NHL is more than a hundred years old. And only nineteen goalies ever scored a goal. So what does he say? Got lucky.", "shots": [
-    {"hit": "nineteen", "snd": [["cc0:success-1", "nineteen", 0.6]], "bg": "plain", "items": [
-     ["gen", {"x": 0, "s": 1, "to": "nineteen", "pose": "think"}],
-     ["gen", {"x": -400, "y": -60, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": -200, "y": -60, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 0, "y": -60, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 200, "y": -60, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 400, "y": -60, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": -400, "y": -285, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": -200, "y": -285, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 0, "y": -285, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 200, "y": -285, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 400, "y": -285, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": -400, "y": -510, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": -200, "y": -510, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 0, "y": -510, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 200, "y": -510, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 400, "y": -510, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": -400, "y": -735, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": -200, "y": -735, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 0, "y": -735, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["gen", {"x": 200, "y": -735, "s": 0.24, "pose": "cheer", "face": "happy", "at": "nineteen", "pop": 1}],
-     ["text", {"s": "100+ YEARS", "y": -1110, "px": 160, "col": "cap", "pop": 1, "to": "nineteen"}],
-     ["text", {"s": "ONLY 19", "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "nineteen"}]]},
-    {"at": "so", "bg": {"place": "dark"}, "items": [
-     ["glow", {"x": 0, "y": -440, "size": 780, "col": "120,220,160"}],
-     ["walb", {"x": -40, "s": 1.03, "pose": [["start", "stand"], ["got", "shrug"]], "face": [["start", "flat"], ["got", "smug"]]}],
-     ["bubble", {"s": "GOT LUCKY.", "x": 60, "y": -1110, "px": 140, "pop": 1, "at": "got"}]]}]},
-  {"type": "toon", "narration": "He says it was a fun way, to end a not so great game. Because...", "shots": [
-    {"bg": "rink", "items": [
-     ["walb", {"x": -180, "s": 1, "pose": [[0, "hips"], ["fun", "cheer"], ["because", "sad"]], "face": [[0, "smug"], ["fun", "happy"], ["because", "shy"]]}],
-     ["m1", {"x": 230, "s": 0.95, "flip": 1, "pose": "cheer", "face": "yell"}],
-     ["text", {"s": "FUN WAY", "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "fun", "to": "not"}],
-     ["text", {"s": "NOT SO GREAT", "y": -1110, "px": 128, "col": "bad", "pop": 1, "at": "not"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This goalie is having a bad night. So he shoots the puck, over the whole ice. And he scores.",
+   "shots": [
+    {
+     "hit": "scores",
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.8
+      ],
+      [
+       "ring",
+       "scores",
+       0.4
+      ],
+      [
+       "crowd",
+       "scores",
+       0.6
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "wal",
+       {
+        "x": -150,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "shoots",
+          "slap"
+         ],
+         [
+          "scores",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "shoots",
+          "focus"
+         ],
+         [
+          "scores",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "trail": 1,
+        "at": "shoots",
+        "fly": [
+         "shoots",
+         "ice",
+         [
+          -60,
+          -40
+         ],
+         [
+          640,
+          -300
+         ],
+         160
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BAD NIGHT",
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL?!",
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "scores"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Jesper {Wallstedt|Vallsted}, of Minnesota. December third, in Los Angeles. He lets in three goals. With {95|ninety-five} seconds left, it's four to three.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "ring",
+       "lets",
+       0.4
+      ],
+      [
+       "ring",
+       "in#2",
+       0.4
+      ],
+      [
+       "ring",
+       "three",
+       0.5
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -10,
+        "s": 1
+       }
+      ],
+      [
+       "wal",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "lets",
+          "goalie"
+         ],
+         [
+          "three",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "three",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WALLSTEDT",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "to": "lets"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 34,
+        "trail": 1,
+        "at": "lets",
+        "fly": [
+         "lets",
+         "lets+.3",
+         [
+          -560,
+          -500
+         ],
+         [
+          -110,
+          -60
+         ],
+         20
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 34,
+        "trail": 1,
+        "at": "in#2",
+        "fly": [
+         "in#2",
+         "in#2+.3",
+         [
+          560,
+          -500
+         ],
+         [
+          110,
+          -60
+         ],
+         20
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 34,
+        "trail": 1,
+        "at": "three",
+        "fly": [
+         "three",
+         "three+.3",
+         [
+          -560,
+          -500
+         ],
+         [
+          -110,
+          -60
+         ],
+         20
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 GOALS",
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "with",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "95",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "left",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "board",
+       {
+        "x": 0,
+        "y": -900,
+        "w": 860,
+        "h": 380,
+        "label": "MINNESOTA - L.A.",
+        "v": "4-3"
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": -210,
+        "y": -420,
+        "size": 180,
+        "min": [
+         [
+          "start",
+          0
+         ],
+         [
+          "end",
+          2
+         ]
+        ]
+       }
+      ],
+      [
+       "walb",
+       {
+        "x": 200,
+        "s": 0.85,
+        "flip": 1,
+        "pose": "shiver",
+        "face": "worry"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -210,
+        "y": -60,
+        "w": 360,
+        "h": 130,
+        "col": "#C2322B",
+        "s": "95 SEC",
+        "px": 84
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Los Angeles takes out its own goalie, for one more attacker. So now, their net is empty.",
+   "shots": [
+    {
+     "hit": "empty",
+     "snd": [
+      [
+       "skate",
+       "takes",
+       0.5
+      ],
+      [
+       "cc0:question",
+       "empty",
+       0.5
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "goal",
+       {
+        "x": 140,
+        "y": -10,
+        "s": 1.05
+       }
+      ],
+      [
+       "kue",
+       {
+        "x": [
+         [
+          0,
+          140
+         ],
+         [
+          "takes",
+          140
+         ],
+         [
+          "attacker",
+          -640
+         ]
+        ],
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "takes",
+          "run"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": [
+         [
+          0,
+          700
+         ],
+         [
+          "one",
+          700
+         ],
+         [
+          "attacker+.4",
+          -230
+         ]
+        ],
+        "s": 0.95,
+        "flip": 1,
+        "pose": "skate",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "takes",
+        "to": "empty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EMPTY!",
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "empty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They shoot the puck at him. He stops it. He looks around. And he has no better idea.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "puck",
+       "shoot",
+       0.7
+      ],
+      [
+       "cc0:clock-tick",
+       "looks",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "around",
+       0.6
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "goal",
+       {
+        "x": -120,
+        "y": -10,
+        "s": 1
+       }
+      ],
+      [
+       "wal",
+       {
+        "x": -120,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "stops",
+          "hold"
+         ],
+         [
+          "looks",
+          "eyes"
+         ],
+         [
+          "idea",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "looks",
+          "worry"
+         ],
+         [
+          "idea",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": 370,
+        "y": -20,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "slap"
+         ],
+         [
+          "stops",
+          "follow"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "trail": 1,
+        "at": "shoot",
+        "to": "looks",
+        "fly": [
+         "shoot",
+         "stops",
+         [
+          300,
+          -40
+         ],
+         [
+          -60,
+          -60
+         ],
+         10
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOPPED",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "stops",
+        "to": "looks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UHHH...",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "looks"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he shoots. It touches one of the Kings. It slides. And it slides. And it's in!",
+   "shots": [
+    {
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "touches",
+       0.6
+      ]
+     ],
+     "bg": "rink",
+     "items": [
+      [
+       "wal",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          "shoots",
+          "slap"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "shoots",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 230,
+        "y": -10,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "touches",
+          "kick"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "touches",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "trail": 1,
+        "at": "shoots",
+        "fly": [
+         "shoots",
+         "touches",
+         [
+          -170,
+          -40
+         ],
+         [
+          180,
+          -120
+         ],
+         60
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BONK!",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "touches"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "it#2",
+     "hit": "it's",
+     "snd": [
+      [
+       "cc0:slide-1",
+       "start",
+       0.6
+      ],
+      [
+       "cc0:slide-2",
+       "slides#2",
+       0.6
+      ],
+      [
+       "crowd",
+       "it's",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "rink"
+     },
+     "items": [
+      [
+       "goal",
+       {
+        "x": 190,
+        "y": -10,
+        "s": 1.15
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 60,
+        "x": [
+         [
+          "start",
+          -560
+         ],
+         [
+          "it's",
+          190
+         ]
+        ],
+        "y": -30
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!!!",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "it's"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "it's"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The NHL is more than a hundred years old. And only nineteen goalies ever scored a goal. So what does he say? Got lucky.",
+   "shots": [
+    {
+     "hit": "nineteen",
+     "snd": [
+      [
+       "cc0:success-1",
+       "nineteen",
+       0.6
+      ]
+     ],
+     "bg": "plain",
+     "items": [
+      [
+       "gen",
+       {
+        "x": 0,
+        "s": 1,
+        "to": "nineteen",
+        "pose": "think"
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -400,
+        "y": -60,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -200,
+        "y": -60,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 0,
+        "y": -60,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 200,
+        "y": -60,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 400,
+        "y": -60,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -400,
+        "y": -285,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -200,
+        "y": -285,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 0,
+        "y": -285,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 200,
+        "y": -285,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 400,
+        "y": -285,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -400,
+        "y": -510,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -200,
+        "y": -510,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 0,
+        "y": -510,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 200,
+        "y": -510,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 400,
+        "y": -510,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -400,
+        "y": -735,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": -200,
+        "y": -735,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 0,
+        "y": -735,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "gen",
+       {
+        "x": 200,
+        "y": -735,
+        "s": 0.24,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "nineteen",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "100+ YEARS",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "to": "nineteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY 19",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "nineteen"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -440,
+        "size": 780,
+        "col": "120,220,160"
+       }
+      ],
+      [
+       "walb",
+       {
+        "x": -40,
+        "s": 1.03,
+        "pose": [
+         [
+          "start",
+          "stand"
+         ],
+         [
+          "got",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "start",
+          "flat"
+         ],
+         [
+          "got",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "GOT LUCKY.",
+        "x": 60,
+        "y": -1110,
+        "px": 140,
+        "pop": 1,
+        "at": "got"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He says it was a fun way, to end a not so great game. Because...",
+   "shots": [
+    {
+     "bg": "rink",
+     "items": [
+      [
+       "walb",
+       {
+        "x": -180,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "fun",
+          "cheer"
+         ],
+         [
+          "because",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "fun",
+          "happy"
+         ],
+         [
+          "because",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "m1",
+       {
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FUN WAY",
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "fun",
+        "to": "not"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT SO GREAT",
+        "y": -1110,
+        "px": 128,
+        "col": "bad",
+        "pop": 1,
+        "at": "not"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-wallstedt-s1.narrator.mp3",
+  "words": "ti-wallstedt-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
