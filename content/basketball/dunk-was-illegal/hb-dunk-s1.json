@@ -1,0 +1,953 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-dunk-s1",
+ "title": "The Dunk Was ILLEGAL for 9 Years #shorts",
+ "summary": "College basketball banned the dunk after the 1966-67 season, when Lew Alcindor (Kareem Abdul-Jabbar) had just gone 30-0 with UCLA. The official reasons were injuries and broken equipment; critics called it the Alcindor Rule. It came back for 1976-77.",
+ "tags": [
+  "kareem abdul jabbar",
+  "skyhook",
+  "dunk ban",
+  "ucla basketball",
+  "college basketball",
+  "nba history",
+  "basketball stories",
+  "lew alcindor"
+ ],
+ "sources": [
+  "The ban, the reasons given (injuries, equipment), the return in 1976 (NCAA News): https://ncaanewsarchive.s3.amazonaws.com/2007/Association-wide/chronicle-of-the-jam---07-30-07-ncaa-news.html",
+  "The Alcindor Rule, 30-0, three titles in a row, the skyhook, the scoring record 1984 to 2023 (Wikipedia): https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar"
+ ],
+ "cast": {
+  "kar": {
+   "base": "bk-white",
+   "c1": "#F4F6FB",
+   "leg": "#F4F6FB",
+   "num": "33",
+   "numc": "#2F6FD0",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.2
+  },
+  "karl": {
+   "base": "bk-gold",
+   "num": "33",
+   "numc": "#5A2D91",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.2
+  },
+  "opp": {
+   "base": "bk-red",
+   "num": "12",
+   "skin": 0
+  },
+  "opp2": {
+   "base": "bk-green",
+   "num": "21",
+   "skin": 3
+  },
+  "boss": {
+   "base": "suit",
+   "hairc": 5
+  },
+  "ref": "bk-ref"
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "DUNKING",
+    "white"
+   ],
+   [
+    "BANNED?!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#7A3BD0",
+   "#1B0A3C"
+  ],
+  "items": [
+   [
+    "kar",
+    {
+     "x": -90,
+     "s": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "boss",
+    {
+     "x": 230,
+     "y": 0,
+     "s": 0.9,
+     "flip": 1,
+     "pose": "point",
+     "face": "angry"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "For nine years, the best play in basketball, was illegal.",
+   "shots": [
+    {
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": [
+      "play",
+      "illegal"
+     ],
+     "snd": [
+      [
+       "boom",
+       "play",
+       0.6
+      ],
+      [
+       "whistle",
+       "illegal",
+       0.7
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "play"
+       }
+      ],
+      [
+       "kar",
+       {
+        "x": [
+         [
+          0,
+          430
+         ],
+         [
+          "illegal",
+          400
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -330
+         ],
+         [
+          "play",
+          -360
+         ],
+         [
+          "illegal",
+          0
+         ]
+        ],
+        "s": 0.88,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "illegal",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "illegal",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "spin": 5,
+        "fly": [
+         [
+          0,
+          "play",
+          [
+           540,
+           -1270
+          ],
+          [
+           605,
+           -1180
+          ],
+          10
+         ],
+         [
+          "play",
+          "play+.4",
+          [
+           605,
+           -1180
+          ],
+          [
+           620,
+           -400
+          ],
+          0
+         ]
+        ],
+        "to": "illegal"
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": -120,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "illegal",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "illegal",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": -120,
+        "y": -500,
+        "size": 2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ILLEGAL!",
+        "y": -1250,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "x": 200,
+        "at": "illegal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1967|Nineteen sixty-seven}. One college giant destroys everybody. Lew Alcindor. Today, you know him as Kareem.",
+   "shots": [
+    {
+     "hit": [
+      "destroys",
+      "kareem"
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "kar",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "destroys",
+          "arms"
+         ],
+         [
+          "kareem",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "destroys",
+          "yell"
+         ],
+         [
+          "kareem",
+          "smug"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 54
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "opp",
+       {
+        "x": 250,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "destroys",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "destroys",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1967",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "destroys"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KAREEM",
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "kareem"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Thirty games. Thirty wins. Then the bosses make a new rule. No more dunks.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "crowd",
+       0.05,
+       0.5
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "kar",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": 30,
+        "fmt": "# - 0",
+        "y": -1110,
+        "px": 230,
+        "col": "good"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ]
+    },
+    {
+     "at": "then",
+     "hit": "no",
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       "rule",
+       0.6
+      ],
+      [
+       "cc0:dry-thud",
+       "no",
+       0.7
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#4A5568",
+      "floor": "#2B3240"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -230,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "no",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "no",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 190,
+        "y": -640,
+        "w": 500,
+        "h": 520,
+        "top": "NEW RULE",
+        "head": "NO|DUNKS",
+        "px": 120,
+        "rows": 2,
+        "at": "rule",
+        "slide": "r"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They said: players get hurt. And the baskets break. Other people called it, the Alcindor rule.",
+   "shots": [
+    {
+     "hit": "alcindor",
+     "bg": {
+      "place": "room",
+      "wall": "#4A5568",
+      "floor": "#2B3240"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "other",
+          "eyes"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "other",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "kar",
+       {
+        "x": 210,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "other",
+          "think"
+         ],
+         [
+          "alcindor",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "alcindor",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAFETY",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "hurt",
+        "to": "alcindor"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALCINDOR|RULE",
+        "y": -1190,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "alcindor"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he works, on another shot. One hand. Way up there. The skyhook.",
+   "shots": [
+    {
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": "skyhook",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "way",
+       0.5
+      ],
+      [
+       "crowd",
+       "skyhook",
+       0.5
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "skyhook"
+       }
+      ],
+      [
+       "kar",
+       {
+        "x": -160,
+        "s": 0.88,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "works",
+          "hold"
+         ],
+         [
+          "one",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "works",
+          "focus"
+         ],
+         [
+          "skyhook",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "opp2",
+       {
+        "x": 170,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "one",
+          "up"
+         ],
+         [
+          "skyhook",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "skyhook",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "spin": 5,
+        "at": "one",
+        "to": "end",
+        "trail": 1,
+        "fly": [
+         "way",
+         "skyhook",
+         [
+          -90,
+          -1010
+         ],
+         [
+          620,
+          -1085
+         ],
+         240
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SKYHOOK",
+        "y": -1290,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "x": 100,
+        "at": "skyhook"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nobody can stop it. He wins college again. And again. Then, the NBA. More points than anyone, for almost forty years.",
+   "shots": [
+    {
+     "snd": [
+      [
+       "cc0:success-bell",
+       "wins",
+       0.5
+      ],
+      [
+       "cc0:success-bell",
+       "and",
+       0.5
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "kar",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "wins",
+          "up"
+         ],
+         [
+          "and",
+          "arms"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": -280,
+        "y": -300,
+        "s": 0.8,
+        "at": "wins",
+        "pop": 1
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 290,
+        "y": -300,
+        "s": 0.8,
+        "at": "and",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "wins",
+        "to": "then"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then",
+     "hit": "points",
+     "bg": "arena",
+     "items": [
+      [
+       "karl",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "almost",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "almost",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "then",
+          0
+         ],
+         [
+          "points",
+          38387
+         ]
+        ],
+        "fmt": "# PTS",
+        "y": -1110,
+        "px": 175,
+        "col": "good"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "nba"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In {1976|nineteen seventy-six}, the dunk comes back. Too late. They took one shot from him. And he found one, nobody could block. All because...",
+   "shots": [
+    {
+     "cam": [
+      200,
+      -700,
+      0.82
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {}
+      ],
+      [
+       "kar",
+       {
+        "x": -80,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "nobody",
+          "up"
+         ],
+         [
+          "all",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "all",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": -400,
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "nobody",
+          "sad"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1976",
+        "y": -1270,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "x": 120,
+        "to": "too"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO LATE",
+        "y": -1270,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "x": 120,
+        "at": "too"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

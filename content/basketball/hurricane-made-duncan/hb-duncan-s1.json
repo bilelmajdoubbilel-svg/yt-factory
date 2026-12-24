@@ -1,0 +1,963 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-duncan-s1",
+ "title": "A Hurricane Ate His Pool. So He Won 5 NBA Titles. #shorts",
+ "summary": "Tim Duncan grew up on Saint Croix as a swimmer with Olympic hopes. In 1989 Hurricane Hugo destroyed the island's only Olympic-sized pool, and his fear of sharks kept him out of the ocean. He turned to basketball and won five NBA titles in 19 seasons with San Antonio.",
+ "tags": [
+  "tim duncan",
+  "san antonio spurs",
+  "hurricane hugo",
+  "nba draft 1997",
+  "nba legends",
+  "nba history",
+  "basketball stories",
+  "spurs"
+ ],
+ "sources": [
+  "The swimming, Hurricane Hugo, the pool, the sharks, starting basketball, five titles, 19 seasons (Wikipedia): https://en.wikipedia.org/wiki/Tim_Duncan"
+ ],
+ "cast": {
+  "tim": {
+   "base": "bk-white",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "num": "21",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "kidt": {
+   "base": "kid",
+   "c1": "#F2B632",
+   "leg": "#2F6FD0",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.05
+  },
+  "teen": {
+   "base": "kid",
+   "c1": "#E0672A",
+   "leg": "#26232F",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "coa": {
+   "base": "coach",
+   "c1": "#2F9CCB",
+   "hatc": "#F4F6FB",
+   "skin": 3
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "HE WANTED",
+    "white"
+   ],
+   [
+    "TO SWIM",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1F9CC9",
+   "#062B45"
+  ],
+  "items": [
+   [
+    "tim",
+    {
+     "x": -120,
+     "s": 0.95,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "shark",
+    {
+     "x": 210,
+     "y": -330,
+     "s": 1.25
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This NBA legend, wanted to be a swimmer. Then a hurricane, ate his pool.",
+   "shots": [
+    {
+     "hit": [
+      "swimmer",
+      "ate"
+     ],
+     "snd": [
+      [
+       "boom",
+       "hurricane",
+       0.7
+      ]
+     ],
+     "bg": "pool",
+     "items": [
+      [
+       "tim",
+       {
+        "x": 0,
+        "y": 190,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "hurricane",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "hurricane",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "rain",
+       {
+        "at": "hurricane"
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -200
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SWIMMER?!",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "swimmer",
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO POOL",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "ate"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Tim Duncan grows up on a small island. He's the fast kid, in the water. The dream? The Olympics.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "isle": 1
+     },
+     "items": [
+      [
+       "kidt",
+       {
+        "x": 0,
+        "y": 230,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "island",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -200
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TIM DUNCAN",
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "fast",
+     "hit": "olympics",
+     "snd": [],
+     "bg": "pool",
+     "items": [
+      [
+       "kidt",
+       {
+        "x": [
+         [
+          0,
+          -560
+         ],
+         [
+          "end",
+          -160
+         ]
+        ],
+        "y": -180,
+        "s": 1,
+        "r": 78,
+        "pose": [
+         [
+          0,
+          "up"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -160
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE DREAM:",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "dream",
+        "to": "olympics"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OLYMPICS",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "olympics"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1989|Nineteen eighty-nine}. Hurricane Hugo hits the island. And the only Olympic pool there, is destroyed.",
+   "shots": [
+    {
+     "hit": "hits",
+     "snd": [
+      [
+       "boom",
+       "hits",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "sea",
+      "isle": 1,
+      "time": "grey"
+     },
+     "items": [
+      [
+       "rain",
+       {}
+      ],
+      [
+       "kidt",
+       {
+        "x": 0,
+        "y": 200,
+        "s": 1.05,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "hits",
+          -8
+         ]
+        ],
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hurricane",
+          "shiver"
+         ],
+         [
+          "hits",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "hits",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -200
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1989",
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "to": "hurricane"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HUGO",
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "hugo"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "hit": "destroyed",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "destroyed",
+       0.8
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A6478",
+      "floor": "#6E6A60"
+     },
+     "items": [
+      [
+       "sign",
+       {
+        "x": 0,
+        "y": -700,
+        "s": "POOL",
+        "px": 170,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "destroyed",
+          14
+         ]
+        ],
+        "shake": [
+         "destroyed",
+         16
+        ]
+       }
+      ],
+      [
+       "kidt",
+       {
+        "x": -240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "destroyed",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "destroyed",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 210,
+        "y": 0,
+        "w": 420,
+        "h": 130,
+        "r": -16
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE",
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "destroyed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fine. Swim in the ocean. There's only one problem. He is scared, of sharks.",
+   "shots": [
+    {
+     "hit": "sharks",
+     "snd": [
+      [
+       "cc0:stinger-hit-short",
+       "sharks",
+       0.6
+      ]
+     ],
+     "bg": "sea",
+     "items": [
+      [
+       "kidt",
+       {
+        "x": [
+         [
+          0,
+          -160
+         ],
+         [
+          "sharks",
+          -160
+         ],
+         [
+          "end",
+          -330
+         ]
+        ],
+        "y": 230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "one",
+          "eyes"
+         ],
+         [
+          "sharks",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "one",
+          "worry"
+         ],
+         [
+          "sharks",
+          "shock"
+         ]
+        ],
+        "flip": 0
+       }
+      ],
+      [
+       "shark",
+       {
+        "x": [
+         [
+          "one",
+          620
+         ],
+         [
+          "sharks",
+          170
+         ],
+         [
+          "end",
+          80
+         ]
+        ],
+        "y": -80,
+        "s": 1.25,
+        "at": "one"
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -190
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHARKS!",
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "sharks"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So, no more swimming. At fourteen, he tries basketball. And he looks, awkward.",
+   "shots": [
+    {
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "awkward",
+       0.6
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {
+        "hit": "awkward"
+       }
+      ],
+      [
+       "teen",
+       {
+        "x": -60,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "tries",
+          "shoot"
+         ],
+         [
+          "awkward",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "tries",
+          "focus"
+         ],
+         [
+          "awkward",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "spin": 5,
+        "at": "tries",
+        "trail": 1,
+        "fly": [
+         [
+          "tries",
+          "awkward",
+          [
+           0,
+           -900
+          ],
+          [
+           800,
+           -1250
+          ],
+          160
+         ],
+         [
+          "awkward",
+          "awkward+.6",
+          [
+           800,
+           -1250
+          ],
+          [
+           40,
+           -760
+          ],
+          60
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 14",
+        "y": -1280,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "x": 100,
+        "at": "fourteen",
+        "to": "awkward"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS",
+        "y": -1290,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "x": 60,
+        "at": "awkward"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But he keeps growing. Six foot eleven. Seven years later: the number one pick. Then five NBA titles. One team. Nineteen years.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "tim",
+       {
+        "x": 0,
+        "s": [
+         [
+          0,
+          0.6
+         ],
+         [
+          "eleven",
+          0.98
+         ]
+        ],
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "number",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "number",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6'11\"",
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "six",
+        "to": "seven"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PICK No. 1",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "number"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then",
+     "hit": "titles",
+     "snd": [
+      [
+       "crowd",
+       "titles",
+       0.7
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "tim",
+       {
+        "x": 0,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "titles",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "titles",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": -330,
+        "y": -267.0,
+        "s": 0.62,
+        "at": "five",
+        "pop": 1
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": -215,
+        "y": -278.5,
+        "s": 0.62,
+        "at": "five+.12",
+        "pop": 1
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 215,
+        "y": -278.5,
+        "s": 0.62,
+        "at": "five+.24",
+        "pop": 1
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 330,
+        "y": -267.0,
+        "s": 0.62,
+        "at": "five+.36",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 TITLES",
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "five",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "19 YEARS",
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "nineteen"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "titles"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Many people call him, the best power forward ever. Thank a storm. And a shark. Because...",
+   "shots": [
+    {
+     "bg": "sea",
+     "items": [
+      [
+       "tim",
+       {
+        "x": -160,
+        "y": 200,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "shark",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "shark",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "shark",
+       {
+        "x": [
+         [
+          "shark",
+          520
+         ],
+         [
+          "because",
+          240
+         ]
+        ],
+        "y": -60,
+        "s": 1.1,
+        "at": "shark"
+       }
+      ],
+      [
+       "water",
+       {
+        "y": -190
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THANK YOU",
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "thank"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

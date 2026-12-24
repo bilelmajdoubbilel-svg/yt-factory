@@ -1,0 +1,912 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-russell-s1",
+ "title": "His Coach Wouldn't Play Until He Threw Up #shorts",
+ "summary": "Bill Russell was so nervous before big games that he vomited, and his teammates found the sound reassuring. Before one playoff game Red Auerbach took the Celtics off the court until he had done it. Russell won 11 titles in 13 seasons.",
+ "tags": [
+  "bill russell",
+  "red auerbach",
+  "boston celtics",
+  "john havlicek",
+  "nba legends",
+  "11 rings",
+  "nba history",
+  "basketball stories"
+ ],
+ "sources": [
+  "The nerves, Havlicek on the sound, Auerbach taking the team off the court (New England Historical Society): https://newenglandhistoricalsociety.com/bill-russell-tosses-the-cookies/",
+  "11 titles in 13 seasons (NBA.com): https://www.nba.com/history/legends/profiles/bill-russell"
+ ],
+ "cast": {
+  "rus": {
+   "base": "bk-green",
+   "num": "6",
+   "skin": 5,
+   "hairc": 1,
+   "beard": 1,
+   "s": 1.12
+  },
+  "hav": {
+   "base": "bk-green",
+   "num": "17",
+   "skin": 0
+  },
+  "t2": {
+   "base": "bk-green",
+   "num": "25",
+   "skin": 4,
+   "hairc": 1
+  },
+  "red": {
+   "base": "suit-brown",
+   "hairc": 5,
+   "hat": null
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "11 RINGS",
+    "yellow"
+   ],
+   [
+    "1 BUCKET",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1E8A54",
+   "#052415"
+  ],
+  "items": [
+   [
+    "rus",
+    {
+     "x": -90,
+     "s": 1,
+     "pose": "cover",
+     "face": "hurt"
+    }
+   ],
+   [
+    "bucket",
+    {
+     "x": 200,
+     "y": -300,
+     "s": 1.3
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This coach would not let his team play, until the star threw up. Seriously.",
+   "shots": [
+    {
+     "hit": "threw",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "threw",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A3E8E",
+      "floor": "#2E2252",
+      "lockers": "#7A5AC0"
+     },
+     "items": [
+      [
+       "rus",
+       {
+        "x": 170,
+        "s": 1,
+        "flip": 0,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "threw",
+          "scrub"
+         ]
+        ],
+        "face": "hurt"
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 330,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "red",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "until",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "threw",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT YET!",
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "to": "until"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THROW UP!",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "threw"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Bill Russell. Boston. Before games, he was so nervous, that he got sick. And loud! Almost as loud, as his laugh.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "rus",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BILL RUSSELL",
+        "y": -1110,
+        "px": 145,
+        "col": "good",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "before",
+     "hit": "loud",
+     "bg": {
+      "place": "room",
+      "wall": "#5A3E8E",
+      "floor": "#2E2252",
+      "lockers": "#7A5AC0"
+     },
+     "items": [
+      [
+       "rus",
+       {
+        "x": 130,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shiver"
+         ],
+         [
+          "sick",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "sick",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 300,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "hav",
+       {
+        "x": -220,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "loud",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "loud",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLEEEH!",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "loud"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And his team loved that sound. Because it meant one thing. He is ready.",
+   "shots": [
+    {
+     "hit": "ready",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "ready",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A3E8E",
+      "floor": "#2E2252",
+      "lockers": "#7A5AC0"
+     },
+     "items": [
+      [
+       "hav",
+       {
+        "x": -240,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "ready",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "ready",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 230,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "ready",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "ready",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "rus",
+       {
+        "x": 0,
+        "s": 1.02,
+        "at": "ready",
+        "pop": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE'S READY",
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "ready"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One playoff night, it's quiet. Too quiet. The coach asks: did he do it? No. So he pulls everybody, off the court.",
+   "shots": [
+    {
+     "hit": "pulls",
+     "snd": [
+      [
+       "whistle",
+       "pulls",
+       0.6
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "red",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "asks",
+          "eyes"
+         ],
+         [
+          "no",
+          "yell"
+         ],
+         [
+          "pulls",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "no",
+          "shock"
+         ],
+         [
+          "pulls",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "hav",
+       {
+        "x": [
+         [
+          0,
+          150
+         ],
+         [
+          "pulls",
+          150
+         ],
+         [
+          "end",
+          560
+         ]
+        ],
+        "s": 0.94,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "no",
+          "shrug"
+         ],
+         [
+          "pulls",
+          "walk"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "no",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": [
+         [
+          0,
+          330
+         ],
+         [
+          "pulls",
+          330
+         ],
+         [
+          "end",
+          700
+         ]
+        ],
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "pulls",
+          "walk"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...",
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "quiet",
+        "to": "asks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERYBODY OUT",
+        "y": -1110,
+        "px": 130,
+        "col": "bad",
+        "pop": 1,
+        "at": "pulls"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nobody plays. They wait. And wait. And then: there it is! Okay. Now we can win. And they won.",
+   "shots": [
+    {
+     "hit": "there",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "wait",
+       0.7
+      ],
+      [
+       "cc0:clock-tick",
+       "wait#2",
+       0.7
+      ],
+      [
+       "crowd",
+       "won",
+       0.6
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A3E8E",
+      "floor": "#2E2252",
+      "lockers": "#7A5AC0"
+     },
+     "items": [
+      [
+       "red",
+       {
+        "x": -300,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "there",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "there",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "hav",
+       {
+        "x": -100,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "there",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "there",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "rus",
+       {
+        "x": 190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "there",
+          "cover"
+         ],
+         [
+          "now",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "there",
+          "hurt"
+         ],
+         [
+          "now",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 340,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TICK. TOCK.",
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "wait",
+        "to": "there"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLEEEH!",
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "there",
+        "to": "now"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LET'S GO!",
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "now"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It worked. Thirteen seasons. Eleven titles. The man has more rings, than fingers.",
+   "shots": [
+    {
+     "hit": "titles",
+     "snd": [
+      [
+       "crowd",
+       "titles",
+       0.7
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "rus",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "eleven",
+          "arms"
+         ],
+         [
+          "fingers",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "eleven",
+          "yell"
+         ],
+         [
+          "fingers",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "thirteen",
+          0
+         ],
+         [
+          "titles",
+          11
+         ]
+        ],
+        "fmt": "# TITLES",
+        "y": -1110,
+        "px": 190,
+        "col": "good"
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": -290,
+        "y": -560,
+        "s": 0.62,
+        "at": "rings",
+        "pop": 1
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 290,
+        "y": -560,
+        "s": 0.62,
+        "at": "rings+.2",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "eleven"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So if you feel sick, before something big? Good. That's how champions feel. And remember...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A3E8E",
+      "floor": "#2E2252",
+      "lockers": "#7A5AC0"
+     },
+     "items": [
+      [
+       "rus",
+       {
+        "x": 170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "good",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "good",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 330,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "red",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "good",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "good",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOOD.",
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "good"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

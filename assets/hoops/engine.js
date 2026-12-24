@@ -119,11 +119,12 @@ function arena(t, o = {}) {
 function shadow(x, y, w, a = .42) { ctx.fillStyle = `rgba(20,6,30,${a})`; ctx.beginPath(); ctx.ellipse(x, y, w, w * .17, 0, 0, 7); ctx.fill(); }
 
 const RIM = [620, -1073];
-function hoop(t, sw = -9, hit = -9) {       // sw: time of a swish, hit: time of a clank
+function hoop(t, sw = -9, hit = -9, brk = 1e9) {       // sw: time of a swish, hit: time of a clank, brk: time the glass breaks
   const [x, y] = RIM, s = Math.max(0, t - hit), sh = hit > -5 && s < .7 ? Math.sin(s * 60) * 9 * Math.exp(-s * 6) : 0;
   ctx.save(); ctx.translate(x, y + sh);
   ctx.strokeStyle = INK; ctx.lineWidth = 46; ctx.beginPath(); ctx.moveTo(150, 0); ctx.lineTo(330, 60); ctx.lineTo(330, -y); ctx.stroke(); ctx.strokeStyle = '#3A2A86'; ctx.lineWidth = 26; ctx.stroke();
-  path('M92,-250 L176,-292 L176,58 L92,30Z', '#EDE8FF', INK, 18); path('M108,-124 L156,-140 L156,-22 L108,-26Z', null, C.hi, 11);
+  if (t < brk) { path('M92,-250 L176,-292 L176,58 L92,30Z', '#EDE8FF', INK, 18); path('M108,-124 L156,-140 L156,-22 L108,-26Z', null, C.hi, 11); }
+  else { path('M92,30 L92,-40 L112,-8 L128,-62 L144,6 L162,-30 L176,58Z', '#EDE8FF', INK, 14); path('M176,-292 L176,-196 L156,-232 L140,-212 L128,-268Z', '#EDE8FF', INK, 14); }
   ctx.strokeStyle = INK; ctx.lineWidth = 26; ctx.beginPath(); ctx.moveTo(66, 0); ctx.lineTo(110, 0); ctx.stroke();
   const k = t - sw, b = k > 0 && k < .9 ? Math.sin(k * 16) * Math.exp(-k * 4.5) : 0;
   ctx.beginPath(); ctx.ellipse(0, 0, 70, 17, 0, Math.PI, 0); ctx.strokeStyle = INK; ctx.lineWidth = 24; ctx.stroke(); ctx.strokeStyle = '#C93E12'; ctx.lineWidth = 12; ctx.stroke();

@@ -1,0 +1,979 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-bird-s1",
+ "title": "Larry Bird Asked: Who's Coming in Second? #shorts",
+ "summary": "Before the first NBA three-point contest in 1986, Larry Bird asked the other shooters who was coming in second. He won it, won 1987 in his warm-up jacket and won 1988 with a finger in the air. The three nights are often told as one.",
+ "tags": [
+  "larry bird",
+  "three point contest",
+  "boston celtics",
+  "nba all star weekend",
+  "trash talk",
+  "nba history",
+  "basketball stories",
+  "larry legend"
+ ],
+ "sources": [
+  "What happened in which year: the question in 1986, the jacket in 1987, the finger in 1988, the check (NBC Sports Boston): https://www.nbcsportsboston.com/boston/boston-celtics/seeing-stars-facts-get-way-good-legend",
+  "The first contest, eight shooters, three wins in a row (Wikipedia): https://en.wikipedia.org/wiki/Three-Point_Contest"
+ ],
+ "cast": {
+  "bird": {
+   "base": "bk-red",
+   "c1": "#C8262E",
+   "num": "33",
+   "skin": 0,
+   "hairc": "#E2B45A",
+   "s": 1.12
+  },
+  "birdj": {
+   "base": "man",
+   "c1": "#1E7A4A",
+   "leg": "#1E7A4A",
+   "skin": 0,
+   "hairc": "#E2B45A",
+   "s": 1.12
+  },
+  "p1": {
+   "base": "bk-blue",
+   "num": "14",
+   "skin": 4,
+   "hairc": 1
+  },
+  "p2": {
+   "base": "bk-red",
+   "num": "3",
+   "skin": 4,
+   "hairc": 1
+  },
+  "p3": {
+   "base": "bk-gold",
+   "num": "4",
+   "skin": 3
+  },
+  "boss": {
+   "base": "suit",
+   "hairc": 5
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WHO'S",
+    "white"
+   ],
+   [
+    "SECOND?",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1E8A54",
+   "#052415"
+  ],
+  "items": [
+   [
+    "bird",
+    {
+     "x": -130,
+     "s": 1,
+     "pose": "point",
+     "face": "smug"
+    }
+   ],
+   [
+    "p1",
+    {
+     "x": 220,
+     "s": 0.92,
+     "flip": 1,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He looked at the best shooters in the world. And he asked them: so, who's coming in second?",
+   "shots": [
+    {
+     "hit": "who's",
+     "snd": [
+      [
+       "cc0:stinger-hit-short",
+       "who's",
+       0.5
+      ]
+     ],
+     "bg": {
+      "place": "room",
+      "wall": "#5A3E8E",
+      "floor": "#2E2252",
+      "lockers": "#7A5AC0"
+     },
+     "items": [
+      [
+       "p1",
+       {
+        "x": -330,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "who's",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "who's",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": -140,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "who's",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "who's",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": 230,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "who's",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "who's",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WHO'S|SECOND?",
+        "x": 60,
+        "y": -1110,
+        "px": 130,
+        "pop": 1,
+        "at": "who's",
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1986|Nineteen eighty-six}. The first three-point contest, in NBA history. Eight shooters. One of them, is Larry Bird.",
+   "shots": [
+    {
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {}
+      ],
+      [
+       "p1",
+       {
+        "x": -190,
+        "s": 0.8,
+        "pose": "hold",
+        "face": "focus",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 46
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 0,
+        "s": 0.8,
+        "pose": "hips",
+        "face": "flat"
+       }
+      ],
+      [
+       "p3",
+       {
+        "x": 180,
+        "s": 0.8,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1986",
+        "y": -1290,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "x": 80,
+        "to": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3-POINT CONTEST",
+        "y": -1290,
+        "px": 112,
+        "col": "cap",
+        "pop": 1,
+        "x": 40,
+        "at": "three-point"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "one",
+     "hit": "bird",
+     "bg": "arena",
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -560,
+        "size": 420,
+        "col": "255,230,150"
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LARRY BIRD",
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That's a crazy thing to say. Because now, you have to win.",
+   "shots": [
+    {
+     "bg": "arena",
+     "items": [
+      [
+       "bird",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "win",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "now",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "p1",
+       {
+        "x": 170,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "win",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 350,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "cross",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PRESSURE",
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "now"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Swish. Swish. Swish. He wins. Ten thousand dollars. And he says: that check, had my name on it for weeks.",
+   "shots": [
+    {
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": [
+      "swish",
+      "swish#2",
+      "swish#3"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "swish",
+       0.3
+      ],
+      [
+       "crowd",
+       "swish#2",
+       0.4
+      ],
+      [
+       "crowd",
+       "wins",
+       0.7
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "swish#2"
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": -150,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "wins",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "wins",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "spin": 5,
+        "fly": [
+         [
+          0,
+          "swish#2",
+          [
+           -60,
+           -960
+          ],
+          [
+           620,
+           -1085
+          ],
+          220
+         ],
+         [
+          "swish#2",
+          "swish#2+.3",
+          [
+           620,
+           -1085
+          ],
+          [
+           620,
+           -450
+          ],
+          0
+         ]
+        ],
+        "trail": 1,
+        "to": "swish#2+.35"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SWISH",
+        "y": -1290,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "x": 80,
+        "to": "wins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WINNER",
+        "y": -1290,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "x": 80,
+        "at": "wins"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "ten",
+     "hit": "name",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "ten",
+       0.6
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "bird",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "name",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 190,
+        "y": -600,
+        "w": 520,
+        "h": 330,
+        "top": "PAY TO:",
+        "head": "LARRY BIRD|$10,000",
+        "px": 82,
+        "rows": 1
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "MY NAME ON IT|FOR WEEKS",
+        "x": 0,
+        "y": -1110,
+        "px": 95,
+        "pop": 1,
+        "at": "that",
+        "tail": -1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1987|Nineteen eighty-seven}. He's back. This time, he doesn't even take off his jacket. And he wins again.",
+   "shots": [
+    {
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": "wins",
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.6
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "wins"
+       }
+      ],
+      [
+       "birdj",
+       {
+        "x": -150,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "jacket",
+          "shoot"
+         ],
+         [
+          "wins",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "jacket",
+          "focus"
+         ],
+         [
+          "wins",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "spin": 5,
+        "at": "jacket",
+        "trail": 1,
+        "fly": [
+         [
+          "jacket",
+          "wins",
+          [
+           -60,
+           -900
+          ],
+          [
+           620,
+           -1085
+          ],
+          230
+         ],
+         [
+          "wins",
+          "wins+.3",
+          [
+           620,
+           -1085
+          ],
+          [
+           620,
+           -500
+          ],
+          0
+         ]
+        ],
+        "to": "wins+.35"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1987",
+        "y": -1290,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "x": 80,
+        "to": "this"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JACKET ON",
+        "y": -1290,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "x": 80,
+        "at": "jacket",
+        "to": "wins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!",
+        "y": -1290,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "x": 80,
+        "at": "again"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1988|Nineteen eighty-eight}. The last ball leaves his hand. He puts one finger in the air. And, it's in.",
+   "shots": [
+    {
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": "it's",
+     "snd": [
+      [
+       "crowd",
+       "it's",
+       0.8
+      ]
+     ],
+     "bg": "arena",
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "it's"
+       }
+      ],
+      [
+       "bird",
+       {
+        "x": [
+         [
+          0,
+          -150
+         ],
+         [
+          "finger",
+          -150
+         ],
+         [
+          "end",
+          -200
+         ]
+        ],
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "leaves",
+          "shoot"
+         ],
+         [
+          "finger",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "finger",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "spin": 5,
+        "at": "leaves",
+        "trail": 1,
+        "fly": [
+         [
+          "leaves",
+          "it's",
+          [
+           -60,
+           -960
+          ],
+          [
+           620,
+           -1085
+          ],
+          330
+         ],
+         [
+          "it's",
+          "it's+.3",
+          [
+           620,
+           -1085
+          ],
+          [
+           620,
+           -450
+          ],
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1988",
+        "y": -1290,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "x": 80,
+        "to": "leaves"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 FOR 3",
+        "y": -1290,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "x": 80,
+        "at": "it's"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "it's"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Three contests. Three wins. So if he ever walks into your room? Just fight, for second place. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A3E8E",
+      "floor": "#2E2252",
+      "lockers": "#7A5AC0"
+     },
+     "items": [
+      [
+       "bird",
+       {
+        "x": 170,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "walks",
+          "hips"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "p1",
+       {
+        "x": -300,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "second",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "second",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": -110,
+        "s": 0.92,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "second",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2nd PLACE",
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "second"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
