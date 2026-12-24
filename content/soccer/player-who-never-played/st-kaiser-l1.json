@@ -1,0 +1,607 @@
+{
+ "format": "long",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-kaiser-l1",
+ "title": "He Was a Soccer Pro for 20 Years and Never Played a Game",
+ "summary": "Carlos Kaiser had contracts with the biggest clubs in Brazil, famous friends and a toy telephone. This is the story of the greatest fake in soccer, and of the one lie that fooled even the people who told it.",
+ "intro_chapter": "A star with one problem",
+ "tags": ["carlos kaiser", "soccer conman", "fake footballer", "greatest footballer never to play football", "botafogo", "flamengo", "bangu", "castor de andrade", "football stories", "soccer documentary", "renato gaucho", "bebeto"],
+ "score": [{"scene": 0, "mood": "bright"}, {"scene": 3, "mood": "bright"}, {"scene": 8, "mood": "drive"}, {"scene": 13, "mood": "bright"}, {"scene": 17, "mood": "tension"}, {"scene": 24, "mood": "bright"}, {"scene": 26, "mood": "cold"}, {"scene": 31, "mood": "bright"}],
+ "sources": [
+  "Puebla at 16, the toy phone, the fence and the red card at Bangu, 'like a father', the new contract, Pedro Nardelli of Bangu confirms, impersonating Renato, nobody in Ajaccio remembers him (FourFourTwo): https://www.fourfourtwo.com/features/confessions-carlos-kaiser-footballs-biggest-conman",
+  "Short contracts, injuries the doctors could not check, the headline about the king, Mexico, Ronaldo Torres and the toy phone, 'someone had to be the avenger' (Atlas Obscura): https://atlasobscura.com/articles/soccer-con-man-brazil",
+  "Twelve spells at clubs and zero games, the dentist, Fabinho: 'Kaiser never actually went to Corsica', the photos taken in Rio, the forged card (Wikipedia): https://en.wikipedia.org/wiki/Carlos_Kaiser_(footballer)",
+  "72 interviews, 'pretty accurate', the photos of Carlos Alberto (The42): https://www.the42.ie/kaiser-film-4152537-Jul2018/",
+  "'I wanted to be among the players, I just didn't want to play', the favors, taking the blame for a fight at Fluminense, the illegal lottery, Rob Smyth's doubts about the fence (Vice): https://news.vice.com/en/article/yw7gmm/the-incredible-story-of-the-greatest-footballer-to-never-play-football",
+  "Paid children who shout his name, the doubled salary, 'he just wanted to be happy' (Verdict): https://www.verdict.co.uk/carlos-kaiser-documentary-stories/",
+  "The grandmother who died at least four times, 'I never liked football', zero games and zero goals, the fitness coach (Daily Mirror): https://www.pressreader.com/uk/daily-mirror/20180726/282299615963923",
+  "The call at four in the morning, the balls kicked into the crowd (The Sporting Blog): https://thesporting.blog/blog/the-story-of-carlos-kaiser",
+  "A humble childhood, how the friendship with Renato began, Castor de Andrade (Goal Brasil): https://www.goal.com/br/not%C3%ADcias/carlos-kaiser-a-personificacao-do-fake-news-antes-mesmo-da-internet-existir/1lvcreq5gdxo51ndc2luqdjqkw",
+  "What is true and what is not in the film (Planet Football): https://www.planetfootball.com/in-depth/kaiser-the-fake-footballer-who-made-us-question-everything-we-know",
+  "The clubs and the documentary (Wikiwand): https://wikiwand.com/en/articles/Carlos_Kaiser_(footballer)",
+  "The premiere of the documentary, 2018 (Tribeca Film Festival): https://www.tribecafilm.com/filmguide/kaiser-the-greatest-footballer-never-to-play-football-2018"
+ ],
+ "thumbnail": {"words": [["FAKE", "white"], ["PLAYER?!", "yellow"]], "colors": ["#F0628E", "#5A0F3A"], "items": [["kai", {"x": 30, "s": 1, "pose": "hips", "face": "smug"}]]},
+ "cast": {
+  "kai": {"base": "sc-white", "c1": "#F4F6FB", "vstripes": ["#26232F", 56, 0.5], "leg": "#26232F", "sock": "#26232F", "sock2": "#F4F6FB", "cuff": "#26232F", "numc": "#C2322B", "skin": 1, "hat": "long", "hairc": 1},
+  "kaib2": {"base": "sc-white", "c1": "#F4F6FB", "vstripes": ["#26232F", 56, 0.5], "leg": "#26232F", "sock": "#26232F", "sock2": "#F4F6FB", "cuff": "#26232F", "skin": 1, "hat": "long", "hairc": 1},
+  "kaig": {"base": "sc-white", "c1": "#F4F6FB", "vstripes": ["#C2322B", 56, 0.5], "leg": "#F4F6FB", "sock": "#C2322B", "sock2": "#F4F6FB", "cuff": "#C2322B", "skin": 1, "hat": "long", "hairc": 1},
+  "kaia": {"base": "sc-red", "c1": "#C2322B", "leg": "#1F3F9A", "sock": "#1F3F9A", "sock2": "#C2322B", "cuff": "#1F3F9A", "skin": 1, "hat": "long", "hairc": 1},
+  "kaim": {"base": "sc-blue", "c1": "#2F6FD0", "leg": "#F4F6FB", "skin": 1, "hat": "long", "hairc": 1},
+  "kaic": {"base": "man", "c1": "#F0628E", "leg": "#F4F6FB", "skin": 1, "hat": "long", "hairc": 1},
+  "kaib": {"base": "man", "c1": "#FFC23A", "leg": "#2F6FD0", "skin": 1, "hat": "long", "hairc": 1},
+  "kais": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#F4F6FB", "skin": 1, "hat": "long", "hairc": 1},
+  "kaio": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "skin": 1, "hat": "", "hairc": 5},
+  "kaik": {"base": "kid", "c1": "#F4F6FB", "vstripes": ["#26232F", 50, 0.5], "leg": "#26232F", "skin": 1, "hairc": 1},
+  "kk1": {"base": "kid", "c1": "#F0702A", "skin": 4, "hairc": 1},
+  "kk2": {"base": "kid", "c1": "#F4F6FB", "vstripes": ["#26232F", 50, 0.5], "leg": "#26232F", "skin": 4, "hairc": 1},
+  "kk3": {"base": "kid", "c1": "#2F6FD0", "skin": 2, "hairc": 1},
+  "beb": {"base": "man", "c1": "#FFD23A", "leg": "#2F56B8", "skin": 3, "hairc": 1},
+  "ren": {"base": "man", "c1": "#2FA8A0", "leg": "#26232F", "skin": 1, "hat": "long", "hairc": 0},
+  "cal": {"base": "suit", "c1": "#5A6B8A", "leg": "#3E4A60", "tie": "#FFD23A", "skin": 4, "hairc": 1},
+  "fri": {"base": "man", "c1": "#2F9A54", "leg": "#3A4A66", "skin": 3, "hairc": 1},
+  "bou": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#26232F", "skin": 4, "hat": "bald", "fat": 1.2},
+  "cop": "cop",
+  "bos": {"base": "suit", "c1": "#46526E", "leg": "#333C52", "tie": "#2F9A54", "hairc": 5, "fat": 1.2, "skin": 1},
+  "coa": {"base": "coach", "c1": "#26232F", "hatc": "#26232F", "skin": 2},
+  "coa2": {"base": "coach", "c1": "#C2322B", "hatc": "#C2322B", "skin": 3},
+  "coa3": {"base": "coach", "c1": "#1F3F9A", "hatc": "#1F3F9A", "skin": 0},
+  "doc": {"base": "doctor"},
+  "den": {"base": "doctor", "skin": 1, "hairc": 0, "stache": 1},
+  "rep": {"base": "suit-brown"},
+  "rep2": {"base": "man", "c1": "#8A6A4A", "hat": "flat", "skin": 4},
+  "pl1": {"base": "sc-white", "c1": "#F4F6FB", "vstripes": ["#26232F", 56, 0.5], "leg": "#26232F", "sock": "#26232F", "num": "", "skin": 4, "hairc": 1},
+  "pl2": {"base": "sc-white", "c1": "#F4F6FB", "vstripes": ["#26232F", 56, 0.5], "leg": "#26232F", "sock": "#26232F", "skin": 2, "hairc": 1},
+  "fit": {"base": "coach", "c1": "#5A6B8A", "hatc": "#F4F6FB", "skin": 1, "fat": 0.2},
+  "cas": {"base": "suit", "c1": "#F4F6FB", "leg": "#E2E4EC", "tie": "#C2322B", "skin": 1, "hairc": 5, "glasses": 1, "fat": 1.2},
+  "gu1": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "hat": "fedora", "fat": 1.2, "skin": 3},
+  "gu2": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "hat": "fedora", "fat": 1, "skin": 1},
+  "ban1": {"base": "sc-white", "c1": "#F4F6FB", "vstripes": ["#C2322B", 56, 0.5], "leg": "#F4F6FB", "sock": "#C2322B", "skin": 4, "hairc": 1},
+  "gue": {"base": "sc-green", "skin": 2, "hairc": 1},
+  "fa1": {"base": "man", "c1": "#2F9A54", "skin": 1, "hairc": 1, "hat": "cap", "hatc": "#2F9A54"},
+  "fa2": {"base": "man2", "c1": "#F4F6FB", "cuff": "#2F9A54", "skin": 4},
+  "fa3": {"base": "man", "c1": "#2F9A54", "skin": 3, "hairc": 1},
+  "rfe": "sc-ref",
+  "wif": {"base": "woman", "c1": "#8E6BFF", "skin": 0},
+  "old": {"base": "man", "c1": "#C2322B", "skin": 3, "hairc": 5, "stache": 1},
+  "aj2": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 1, "hat": "cap", "hatc": "#1F3F9A"},
+  "aj3": {"base": "woman", "c1": "#1F3F9A", "skin": 1},
+  "aj1": {"base": "sc-red", "c1": "#C2322B", "leg": "#1F3F9A", "sock": "#1F3F9A", "skin": 0, "hairc": 3},
+  "fil": {"base": "man", "c1": "#5A5F70", "skin": 0, "hairc": 3, "glasses": 1},
+  "fil2": {"base": "man", "c1": "#2F6FD0", "skin": 0, "hairc": 4},
+  "fab": {"base": "man", "c1": "#1F3F9A", "leg": "#3A4A66", "skin": 3, "hairc": 1, "stache": 1},
+  "wri": {"base": "man", "c1": "#7A5A8E", "skin": 0, "hairc": 0, "glasses": 1},
+  "gym": {"base": "man", "c1": "#F0702A", "leg": "#26232F", "skin": 2, "hairc": 1},
+  "fox": {"base": "sc-blue", "c1": "#1D4FC2", "num": "9", "skin": 0, "hairc": 0},
+  "fox2": {"base": "sc-blue", "c1": "#1D4FC2", "num": "26", "skin": 3, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Rio de Janeiro, in the {1980s|nineteen eighties}. A new star walks onto the grass. He has the hair of a star. He has the contract of a star. There is only one problem. He can't play soccer.", "shots": [
+    {"bg": {"place": "pitch"}, "cam": [0, -640, 0.93], "snd": [["crowd", "star", 0.4]], "items": [
+     ["kai", {"x": [[0, -1000], ["end", 0]], "s": 1.15, "pose": "walk", "face": "smug"}],
+     ["text", {"s": "RIO, 1980s", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "rio"}]]},
+    {"at": "he", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:success-bell", "hair", 0.4]], "items": [
+     ["kai", {"x": -60, "s": 2.3, "pose": "hips", "face": "smug", "y": 1010}],
+     ["text", {"s": "THE HAIR", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "hair"}]]},
+    {"at": "he#2", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -620, 0.93], "snd": [["cc0:paper-handle-1", "contract", 0.45]], "items": [
+     ["paper", {"x": 330, "y": -430, "w": 760, "h": 820, "top": "BOTAFOGO", "head": "CONTRACT", "px": 100, "rows": 5, "at": "contract", "pop": 1}],
+     ["kai", {"x": -620, "s": 1.15, "pose": "up", "face": "smug"}],
+     ["text", {"s": "THE CONTRACT", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "contract"}]]},
+    {"at": "there", "bg": {"place": "pitch"}, "cam": [0, -620, 0.95], "snd": [["cc0:error-buzz-soft", "can't", 0.35]], "items": [
+     ["kai", {"x": -200, "s": 1.12, "pose": [[0, "hips"], ["can't", "omg"]], "face": [[0, "smug"], ["can't", "shock"]]}],
+     ["ball", {"kind": "soccer", "x": [[0, 1300], ["can't", 200], ["can't+.5", 60], ["end", -1300]], "y": -54, "size": 52, "spin": 6}],
+     ["text", {"s": "OH NO.", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "can't"}]]}]},
+  {"type": "toon", "narration": "His name is Carlos Kaiser. He is a professional for about {20|twenty} years. With the biggest clubs in Brazil. Games: zero. Goals: zero. And every time somebody gets close to the truth, he has a new trick.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "biggest", 0.4], ["cc0:pop-1", "clubs", 0.4], ["cc0:pop-1", "brazil", 0.4]], "items": [
+     ["kai", {"x": -560, "s": 1.12, "pose": [[0, "hips"], ["biggest", "cheer"]], "face": [[0, "smug"], ["biggest", "yell"]]}],
+     ["text", {"s": "CARLOS KAISER", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "carlos", "to": "biggest"}],
+     ["group", {"x": 440, "y": 0, "s": 1, "items": [["stage", {"x": -250, "y": -420, "w": 440, "h": 300, "col": "#26232F", "s": "BOTAFOGO", "px": 54, "at": "biggest", "pop": 1}], ["stage", {"x": 250, "y": -420, "w": 440, "h": 300, "col": "#C2322B", "s": "FLAMENGO", "px": 54, "at": "biggest+.25", "pop": 1}], ["stage", {"x": -250, "y": -80, "w": 440, "h": 300, "col": "#3A3E4E", "s": "VASCO", "px": 76, "at": "clubs", "pop": 1}], ["stage", {"x": 250, "y": -80, "w": 440, "h": 300, "col": "#C2322B", "s": "BANGU", "px": 76, "at": "brazil", "pop": 1}]]}]]},
+    {"at": "games", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "games", 0.4], ["cc0:pop-1", "goals", 0.4], ["cc0:success-bell", "trick", 0.35]], "items": [
+     ["board", {"x": -460, "y": -780, "w": 620, "h": 420, "label": "GAMES", "v": [[0, "0"]], "at": "games", "pop": 1}],
+     ["board", {"x": 460, "y": -780, "w": 620, "h": 420, "label": "GOALS", "v": [[0, "0"]], "col": "bad", "at": "goals", "pop": 1}],
+     ["kai", {"x": 0, "s": 0.86, "pose": [[0, "shrug"], ["trick", "up"]], "face": [[0, "shy"], ["trick", "smug"]]}]]}]},
+  {"type": "toon", "narration": "A telephone, that isn't real. Letters from a dentist. A fight, just to get a red card. And the craziest part? One of his most famous stories never happened. And that's maybe his best trick.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "telephone", 0.4], ["cc0:pop-1", "letters", 0.4], ["cc0:pop-1", "fight", 0.4]], "items": [
+     ["group", {"x": -800, "y": -160, "s": 1.8, "at": "telephone", "pop": 1, "items": [["stage", {"x": 44, "y": -300, "w": 26, "h": 170, "col": "#120A24"}], ["stage", {"x": 0, "y": 0, "w": 150, "h": 320, "col": "#FFC23A"}], ["stage", {"x": 0, "y": -210, "w": 104, "h": 80, "col": "#8FD0A0"}], ["stage", {"x": -36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -98, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": -36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -140, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 0, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -56, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -98, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 0, "y": -140, "s": 1.45, "at": "letters", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 520, "col": "#F7F1DF"}], ["stage", {"x": 0, "y": -60, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -116, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -172, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -228, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -284, "w": 320, "h": 12, "col": "#B8AE98"}], ["patch", {"x": 0, "y": -430, "w": 70, "h": 56, "col": "#120A24"}], ["patch", {"x": 0, "y": -430, "w": 62, "h": 48, "col": "#F4F6FB"}], ["stage", {"x": -24, "y": -372, "w": 26, "h": 50, "col": "#F4F6FB"}], ["stage", {"x": 24, "y": -372, "w": 26, "h": 50, "col": "#F4F6FB"}]]}],
+     ["card", {"x": 800, "y": -500, "s": 2.6, "col": "#D8302E", "at": "fight", "pop": 1}],
+     ["text", {"s": "?!", "x": 0, "y": -1080, "px": 230, "col": "cap", "pop": 1, "at": "red"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#F0628E"}, "cam": [[0, [0, -620, 0.95]], ["end", [0, -650, 1.04], "lin"]], "snd": [["cc0:question", "never", 0.4]], "items": [
+     ["kai", {"x": 0, "s": 1.18, "pose": [[0, "shrug"], ["never", "up"]], "face": [[0, "smug"], ["never", "happy"]], "y": 20}],
+     ["text", {"s": "NEVER HAPPENED", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "Carlos grows up poor. At ten, he plays for the kids of Botafogo, one of the big clubs. And he is good! At {16|sixteen}, a club in Mexico signs him. And there, he finds out something. He doesn't like soccer.", "chapter": "A star without a ball", "shots": [
+    {"bg": {"place": "pitch"}, "cam": [0, -600, 0.98], "snd": [["kick", "kids", 0.4], ["crowd", "good", 0.35]], "items": [
+     ["kaik", {"x": -260, "s": 1.05, "pose": [[0, "run"], ["good", "cheer"]], "face": [[0, "focus"], ["good", "yell"]]}],
+     ["ball", {"kind": "soccer", "x": [[0, -100], ["good", -60], ["end", -60]], "y": -54, "size": 52, "spin": 5}],
+     ["kk2", {"x": 480, "s": 1, "pose": [[0, "stand"], ["good", "cheer"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "AGE 10", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "ten", "to": "good"}],
+     ["text", {"s": "REALLY GOOD!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "good"}]]},
+    {"at": "at#2", "bg": {"place": "pitch", "time": "day"}, "cam": [0, -620, 0.95], "snd": [["cc0:downlifter-2s", "doesn't", 0.3]], "items": [
+     ["kaim", {"x": -100, "s": 1.1, "pose": [[0, "hips"], ["doesn't", "cross"]], "face": [[0, "happy"], ["doesn't", "tired"]]}],
+     ["ball", {"kind": "soccer", "x": 260, "y": -54, "size": 52}],
+     ["text", {"s": "MEXICO", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "mexico", "to": "doesn't"}],
+     ["text", {"s": "BORING.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "doesn't"}]]}]},
+  {"type": "toon", "narration": "But he loves everything around it. The money. The nights. The friends. The beach. He says it himself: I wanted to be among the other players. I just didn't want to play.", "shots": [
+    {"bg": {"place": "sea", "time": "day", "isle": 1}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "money", 0.4], ["cc0:pop-1", "nights", 0.4], ["cc0:pop-1", "friends", 0.4], ["cc0:pop-1", "beach", 0.4]], "items": [
+     ["kaib", {"x": -260, "s": 1.1, "pose": [[0, "hips"], ["money", "up"], ["friends", "cheer"]], "face": "happy"}],
+     ["group", {"x": 420, "y": -20, "s": 1.1, "at": "money", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}]]}],
+     ["fri", {"x": 840, "s": 1, "pose": "cheer", "face": "yell", "at": "friends", "pop": 1, "flip": 1}],
+     ["text", {"s": "MONEY", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "money", "to": "nights"}],
+     ["text", {"s": "NIGHTS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "nights", "to": "friends"}],
+     ["text", {"s": "FRIENDS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "friends", "to": "beach"}],
+     ["text", {"s": "BEACH", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "beach"}]]},
+    {"at": "he#2", "bg": {"place": "dark", "col": "#FFB53A"}, "cam": [[0, [0, -640, 0.95]], ["end", [0, -660, 1.02], "lin"]], "items": [
+     ["kai", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["didn't", "shrug"]], "face": [[0, "happy"], ["didn't", "smug"]], "y": 30}],
+     ["bubble", {"s": "I JUST DIDN'T WANT TO PLAY", "x": 60, "y": -1095, "px": 115, "pop": 1, "at": "just"}]]}]},
+  {"type": "toon", "narration": "So he makes a plan. Step one: you need famous friends. At night, the stars of Rio go out. Bebeto. Renato, who has the same hair. And Carlos Alberto, the captain of the great Brazil from {1970|nineteen seventy}.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "snd": [["cc0:pop-1", "plan", 0.4]], "items": [
+     ["table", {"x": 0, "y": 20, "w": 820, "h": 280, "col": "#8A5A34"}],
+     ["paper", {"x": 0, "y": -430, "w": 560, "h": 340, "head": "THE PLAN", "px": 66, "rows": 2, "at": "plan", "pop": 1}],
+     ["kai", {"x": -560, "s": 1.05, "pose": [[0, "think"], ["step", "up"]], "face": [[0, "focus"], ["step", "smug"]]}],
+     ["text", {"s": "1. FRIENDS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "friends"}]]},
+    {"at": "at", "bg": {"place": "room", "wall": "#4A2A6E", "floor": "#26143E"}, "cam": [0, -620, 0.95], "snd": [["cc0:stinger-sax-short", "night", 0.35], ["cc0:pop-1", "bebeto", 0.4]], "items": [
+     ["patch", {"x": -1150, "y": -700, "w": 38, "h": 38, "col": "#FF5A8A"}],
+     ["patch", {"x": -690, "y": -850, "w": 38, "h": 38, "col": "#5AD0FF"}],
+     ["patch", {"x": -230, "y": -700, "w": 38, "h": 38, "col": "#FFD23A"}],
+     ["patch", {"x": 230, "y": -850, "w": 38, "h": 38, "col": "#8E6BFF"}],
+     ["patch", {"x": 690, "y": -700, "w": 38, "h": 38, "col": "#5AFF9A"}],
+     ["patch", {"x": 1150, "y": -850, "w": 38, "h": 38, "col": "#FF8A3A"}],
+     ["kaic", {"x": -420, "s": 1.08, "pose": "hips", "face": "smug"}],
+     ["beb", {"x": 380, "s": 1.05, "pose": "cheer", "face": "happy", "at": "bebeto", "pop": 1, "flip": 1}],
+     ["text", {"s": "BEBETO", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "bebeto"}]]},
+    {"at": "renato", "bg": {"place": "plain", "cols": ["#F0628E", "#6A1238"]}, "cam": [[0, [0, -600, 0.92]], ["end", [0, -600, 0.98], "lin"]], "snd": [["cc0:pop-1", "same", 0.4]], "items": [
+     ["ren", {"x": -420, "s": 1.9, "pose": "hips", "face": "smug", "y": 700}],
+     ["kaic", {"x": 420, "s": 1.9, "pose": "hips", "face": "smug", "y": 700, "at": "same", "pop": 1, "flip": 1}],
+     ["text", {"s": "SAME HAIR!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "same"}]]},
+    {"at": "carlos", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -640, 0.93], "snd": [["cc0:success-bell", "captain", 0.4]], "items": [
+     ["cal", {"x": -160, "s": 1.15, "pose": "hips", "face": "happy"}],
+     ["trophy", {"x": 330, "y": -40, "s": 1.2, "at": "captain", "pop": 1}],
+     ["text", {"s": "BRAZIL 1970", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "1970"}],
+     ["text", {"s": "CARLOS ALBERTO", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "carlos", "to": "1970"}]]}]},
+  {"type": "toon", "narration": "Once, Carlos goes to a nightclub, and says: hello, I'm Renato. And they let him in, for free. Later, the real Renato comes. And the man at the door says: sorry. Renato is already inside.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.93], "snd": [["cc0:success-bell", "free", 0.4]], "items": [
+     ["door", {"x": 560, "y": 0, "s": 1.2, "col": "#8E2A6E", "open": "free"}],
+     ["text", {"s": "CLUB", "x": 560, "y": -1010, "px": 150, "col": "cap", "pop": 1}],
+     ["bou", {"x": 900, "s": 1.12, "pose": [[0, "cross"], ["free", "cheer"]], "face": [[0, "flat"], ["free", "happy"]], "flip": 1}],
+     ["kaic", {"x": [[0, -700], ["free", -300], ["end", 300]], "s": 1.05, "pose": [[0, "walk"], ["hello", "wave"], ["free", "walk"]], "face": "smug"}],
+     ["bubble", {"s": "I'M RENATO", "x": -420, "y": -1080, "px": 150, "pop": 1, "at": "renato"}]]},
+    {"at": "later", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.93], "snd": [["cc0:question", "already", 0.4]], "items": [
+     ["door", {"x": 560, "y": 0, "s": 1.2, "col": "#8E2A6E"}],
+     ["text", {"s": "CLUB", "x": 560, "y": -1010, "px": 150, "col": "cap", "pop": 1}],
+     ["bou", {"x": 900, "s": 1.12, "pose": [[0, "cross"], ["sorry", "shrug"]], "face": [[0, "flat"], ["sorry", "angry"]], "flip": 1}],
+     ["ren", {"x": [[0, -900], ["door", -160], ["end", -160]], "s": 1.08, "pose": [[0, "walk"], ["door", "hips"], ["already", "omg"]], "face": [[0, "smug"], ["already", "shock"]]}],
+     ["bubble", {"s": "RENATO IS INSIDE", "x": -520, "y": -1080, "px": 110, "pop": 1, "tail": 1, "at": "already"}]]}]},
+  {"type": "toon", "narration": "Renato laughs. And they become friends. Because Carlos helps everybody. One night, a teammate gets into a fight. And Carlos says: it was me. And after that, he asks for just one little thing. Tell your club, that I'm a great player.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A2A6E", "floor": "#26143E"}, "cam": [0, -620, 0.95], "snd": [["cc0:success-bell", "friends", 0.4]], "items": [
+     ["patch", {"x": -1150, "y": -700, "w": 38, "h": 38, "col": "#FF5A8A"}],
+     ["patch", {"x": -690, "y": -850, "w": 38, "h": 38, "col": "#5AD0FF"}],
+     ["patch", {"x": -230, "y": -700, "w": 38, "h": 38, "col": "#FFD23A"}],
+     ["patch", {"x": 230, "y": -850, "w": 38, "h": 38, "col": "#8E6BFF"}],
+     ["patch", {"x": 690, "y": -700, "w": 38, "h": 38, "col": "#5AFF9A"}],
+     ["patch", {"x": 1150, "y": -850, "w": 38, "h": 38, "col": "#FF8A3A"}],
+     ["ren", {"x": -300, "s": 1.08, "pose": [[0, "cheer"], ["friends", "up"]], "face": "yell"}],
+     ["kaic", {"x": 300, "s": 1.06, "pose": [[0, "shrug"], ["friends", "cheer"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "FRIENDS!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "friends"}]]},
+    {"at": "one", "bg": {"place": "room", "wall": "#4A2A6E", "floor": "#26143E"}, "cam": [0, -620, 0.94], "snd": [["cc0:dry-thud", "fight", 0.6]], "items": [
+     ["patch", {"x": -1150, "y": -700, "w": 38, "h": 38, "col": "#FF5A8A"}],
+     ["patch", {"x": -690, "y": -850, "w": 38, "h": 38, "col": "#5AD0FF"}],
+     ["patch", {"x": -230, "y": -700, "w": 38, "h": 38, "col": "#FFD23A"}],
+     ["patch", {"x": 230, "y": -850, "w": 38, "h": 38, "col": "#8E6BFF"}],
+     ["patch", {"x": 690, "y": -700, "w": 38, "h": 38, "col": "#5AFF9A"}],
+     ["patch", {"x": 1150, "y": -850, "w": 38, "h": 38, "col": "#FF8A3A"}],
+     ["fri", {"x": -700, "s": 1.02, "pose": [[0, "cover"], ["me", "eyes"]], "face": [[0, "hurt"], ["me", "shock"]]}],
+     ["kaic", {"x": 0, "s": 1.1, "pose": [[0, "hips"], ["was", "up"]], "face": [[0, "flat"], ["was", "smug"]]}],
+     ["cop", {"x": 680, "s": 1.05, "pose": [[0, "point"], ["was", "point"]], "face": "angry", "flip": 1}],
+     ["bubble", {"s": "IT WAS ME", "x": -60, "y": -1090, "px": 170, "pop": 1, "at": "was"}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#2E5A66", "floor": "#1C3A42"}, "cam": [0, -620, 0.95], "snd": [["cc0:pop-1", "great", 0.4]], "items": [
+     ["fri", {"x": -300, "s": 1.05, "pose": [[0, "stand"], ["great", "up"]], "face": [[0, "happy"], ["great", "happy"]]}],
+     ["bos", {"x": 420, "s": 1.05, "pose": [[0, "think"], ["great", "cheer"]], "face": [[0, "flat"], ["great", "yell"]], "flip": 1}],
+     ["text", {"s": "A GREAT PLAYER!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "great"}]]}]},
+  {"type": "toon", "narration": "Step two: a short contract. Three months. And Carlos says: I'm not fit yet. I need a few weeks, to run alone. So he runs. He looks great. And the club pays.", "chapter": "The four-step trick", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "snd": [["cc0:stamp-thud", "months", 0.6]], "items": [
+     ["table", {"x": 0, "y": 20, "w": 820, "h": 280, "col": "#8A5A34"}],
+     ["paper", {"x": 0, "y": -430, "w": 560, "h": 340, "top": "CONTRACT", "head": "3 MONTHS", "px": 64, "rows": 2}],
+     ["kai", {"x": -560, "s": 1.05, "pose": "hold", "face": "smug"}],
+     ["bos", {"x": 560, "s": 1.02, "pose": "hold", "face": "happy", "flip": 1}],
+     ["text", {"s": "2. SHORT CONTRACT", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "short"}]]},
+    {"at": "i'm", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -620, 0.95], "snd": [["cc0:question", "alone", 0.35]], "items": [
+     ["kai", {"x": -380, "s": 1.15, "pose": [[0, "grab"], ["alone", "up"]], "face": [[0, "hurt"], ["alone", "smug"]]}],
+     ["bos", {"x": 440, "s": 1.08, "pose": [[0, "think"], ["alone", "shrug"]], "face": "worry", "flip": 1}],
+     ["bubble", {"s": "NOT FIT YET", "x": -260, "y": -1090, "px": 150, "pop": 1, "at": "fit", "to": "alone"}],
+     ["text", {"s": "ALONE?", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "alone"}]]},
+    {"at": "so", "bg": {"place": "pitch"}, "cam": [0, -620, 0.94], "snd": [["cc0:cash-register-cha-ching", "pays", 0.45]], "items": [
+     ["kai", {"x": [[0, -1000], ["end", 700]], "s": 1.1, "pose": "run", "face": "smug"}],
+     ["text", {"s": "RUN, RUN, RUN", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "runs", "to": "pays"}],
+     ["text", {"s": "$$$", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "pays"}],
+     ["bos", {"x": -900, "s": 0.95, "pose": "cheer", "face": "happy", "at": "pays", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Step three. After some weeks, the coach says: now, with the ball. Somebody plays a pass to Carlos. He runs. And then he falls, and holds his leg. The muscle! And in the eighties, the doctors can't look inside. So they have to believe him.", "shots": [
+    {"bg": {"place": "pitch"}, "cam": [0, -600, 0.95], "snd": [["whistle", "coach", 0.35], ["cc0:error-buzz-soft", "ball", 0.35]], "items": [
+     ["coa", {"x": -340, "s": 1.1, "pose": [[0, "hips"], ["ball", "point"]], "face": "happy"}],
+     ["ball", {"kind": "soccer", "x": -60, "y": -54, "size": 70, "at": "ball", "pop": 1}],
+     ["kai", {"x": 480, "s": 1.1, "pose": [[0, "stand"], ["ball", "omg"]], "face": [[0, "smug"], ["ball", "scream"]], "flip": 1}],
+     ["text", {"s": "NOW, THE BALL", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "ball"}]]},
+    {"at": "somebody", "bg": {"place": "pitch"}, "cam": [0, -600, 0.93], "snd": [["kick", "pass", 0.5], ["cc0:dry-thud", "falls", 0.7]], "items": [
+     ["coa", {"x": -900, "s": 1.03, "pose": "point", "face": "happy"}],
+     ["kai", {"x": [[0, 200], ["runs", 200], ["falls", 560], ["end", 580]], "s": 1.12, "pose": [[0, "stand"], ["runs", "run"], ["falls", "kneel"]], "face": [[0, "worry"], ["runs", "focus"], ["falls", "hurt"]]}],
+     ["ball", {"kind": "soccer", "x": [[0, -620], ["pass", -620], ["runs", 140], ["falls", 860], ["end", 1000]], "y": -54, "size": 52, "spin": 6}],
+     ["text", {"s": "MY LEG!!!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "falls"}]]},
+    {"at": "the#4", "bg": {"place": "room", "wall": "#8FC3C0", "floor": "#5A8A8A"}, "cam": [0, -620, 0.94], "snd": [["cc0:question", "inside", 0.35]], "items": [
+     ["stage", {"x": 300, "y": -40, "w": 900, "h": 150, "col": "#F4F6FB"}],
+     ["stage", {"x": 300, "y": 0, "w": 840, "h": 60, "col": "#8E95A8"}],
+     ["kai", {"x": 300, "s": 1, "pose": "sit", "face": "hurt", "y": -120}],
+     ["doc", {"x": -460, "s": 1.06, "pose": [[0, "eyes"], ["believe", "shrug"]], "face": [[0, "focus"], ["believe", "worry"]]}],
+     ["text", {"s": "3. THE LEG", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "muscle", "to": "believe"}],
+     ["text", {"s": "OK...", "x": -460, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "believe"}]]}]},
+  {"type": "toon", "narration": "And if a doctor doesn't believe him? Then he has a friend. A dentist. And the dentist writes a letter. The problem comes from his teeth. And if that's not enough, his grandmother dies. That's very sad. She dies at least four times.", "shots": [
+    {"bg": {"place": "room", "wall": "#8FC3C0", "floor": "#5A8A8A"}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "friend", 0.4]], "items": [
+     ["kai", {"x": -440, "s": 1.08, "pose": [[0, "shrug"], ["friend", "up"]], "face": [[0, "worry"], ["friend", "smug"]]}],
+     ["den", {"x": 360, "s": 1.08, "pose": "hips", "face": "happy", "at": "friend", "pop": 1, "flip": 1}],
+     ["text", {"s": "A DENTIST?!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "dentist"}]]},
+    {"at": "writes", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "letter", 0.45], ["cc0:question", "teeth", 0.4]], "items": [
+     ["den", {"x": -560, "s": 1.08, "pose": [[0, "hold"], ["teeth", "point"]], "face": "happy"}],
+     ["group", {"x": 380, "y": -100, "s": 1.7, "at": "letter", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 520, "col": "#F7F1DF"}], ["stage", {"x": 0, "y": -60, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -116, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -172, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -228, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -284, "w": 320, "h": 12, "col": "#B8AE98"}], ["patch", {"x": 0, "y": -430, "w": 70, "h": 56, "col": "#120A24"}], ["patch", {"x": 0, "y": -430, "w": 62, "h": 48, "col": "#F4F6FB"}], ["stage", {"x": -24, "y": -372, "w": 26, "h": 50, "col": "#F4F6FB"}], ["stage", {"x": 24, "y": -372, "w": 26, "h": 50, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "THE TEETH!", "x": -300, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "teeth"}]]},
+    {"at": "and#3", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0, "time": "grey"}, "cam": [0, -580, 0.93], "snd": [["cc0:stinger-serious-low", "dies", 0.35], ["cc0:pop-1", "dies#2", 0.4], ["cc0:question", "four", 0.4]], "items": [
+     ["kais", {"x": -860, "s": 1.03, "pose": [[0, "sad"], ["four", "cover"]], "face": [[0, "sad"], ["four", "smug"]]}],
+     ["group", {"x": -380, "y": 0, "at": "dies", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 330, "col": "#8E95A8", "s": "1", "px": 120}], ["patch", {"x": 0, "y": -330, "w": 110, "h": 70, "col": "#8E95A8"}]]}],
+     ["group", {"x": 20, "y": 0, "at": "sad", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 330, "col": "#8E95A8", "s": "2", "px": 120}], ["patch", {"x": 0, "y": -330, "w": 110, "h": 70, "col": "#8E95A8"}]]}],
+     ["group", {"x": 420, "y": 0, "at": "dies#2", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 330, "col": "#8E95A8", "s": "3", "px": 120}], ["patch", {"x": 0, "y": -330, "w": 110, "h": 70, "col": "#8E95A8"}]]}],
+     ["group", {"x": 820, "y": 0, "at": "four", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 330, "col": "#8E95A8", "s": "4", "px": 120}], ["patch", {"x": 0, "y": -330, "w": 110, "h": 70, "col": "#8E95A8"}]]}],
+     ["text", {"s": "4 TIMES?!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "four"}]]}]},
+  {"type": "toon", "narration": "Step four: the newspapers. He gives the reporters shirts, and little presents. And they write, that he is the king. One of them even writes: Mexico wants him for its national team. And at training, he pays kids, to shout his name.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -620, 0.95], "snd": [["cc0:pop-1", "presents", 0.4]], "items": [
+     ["kai", {"x": -520, "s": 1.06, "pose": [[0, "hold"], ["king", "arms"]], "face": "smug"}],
+     ["rep", {"x": 160, "s": 1, "pose": [[0, "read"], ["presents", "cheer"]], "face": "happy", "flip": 1}],
+     ["rep2", {"x": 560, "s": 1, "pose": [[0, "hold"], ["presents", "cheer"]], "face": "happy", "flip": 1}],
+     ["parcel", {"x": -160, "y": -30, "s": 0.9, "at": "presents", "pop": 1}],
+     ["text", {"s": "4. THE PRESS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "newspapers"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#FFB53A"}, "cam": [[0, [0, -600, 0.92]], ["end", [0, -620, 1.0], "lin"]], "snd": [["cc0:paper-handle-1", 0.1, 0.5], ["cc0:pop-1", "mexico", 0.4]], "items": [
+     ["paper", {"x": 0, "y": -560, "w": 1300, "h": 880, "top": "THE DAILY SPORT", "head": "OUR KING!", "px": 170, "rows": 0}],
+     ["kai", {"x": 0, "s": 0.62, "pose": "up", "face": "smug", "y": -170}],
+     ["text", {"s": "MEXICO WANTS HIM!", "x": 0, "y": -1090, "px": 190, "col": "good", "pop": 1, "at": "mexico"}]]},
+    {"at": "and#3", "bg": {"place": "pitch"}, "cam": [0, -600, 0.94], "snd": [["crowd", "shout", 0.45]], "items": [
+     ["kai", {"x": -560, "s": 1.1, "pose": [[0, "wave"]], "face": "smug"}],
+     ["kk1", {"x": 120, "s": 1, "pose": [[0, "hold"], ["shout", "cheer"]], "face": [[0, "happy"], ["shout", "yell"]], "flip": 1}],
+     ["kk2", {"x": 450, "s": 1, "pose": [[0, "hold"], ["shout", "cheer"]], "face": [[0, "happy"], ["shout", "yell"]], "flip": 1}],
+     ["kk3", {"x": 780, "s": 1, "pose": [[0, "hold"], ["shout", "cheer"]], "face": [[0, "happy"], ["shout", "yell"]], "flip": 1}],
+     ["bubble", {"s": "CARLOS! CARLOS!", "x": 420, "y": -1080, "px": 150, "pop": 1, "at": "shout"}],
+     ["bill", {"x": -250, "y": -420, "s": 0.9, "at": "pays", "to": "shout"}]]}]},
+  {"type": "toon", "narration": "Quick stop. If you like stories like this one, subscribe. It's free. And you don't need a letter from your dentist.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1010, "px": 190, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["group", {"x": 760, "y": -120, "s": 1, "at": "letter", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 520, "col": "#F7F1DF"}], ["stage", {"x": 0, "y": -60, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -116, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -172, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -228, "w": 320, "h": 12, "col": "#B8AE98"}], ["stage", {"x": 0, "y": -284, "w": 320, "h": 12, "col": "#B8AE98"}], ["patch", {"x": 0, "y": -430, "w": 70, "h": 56, "col": "#120A24"}], ["patch", {"x": 0, "y": -430, "w": 62, "h": 48, "col": "#F4F6FB"}], ["stage", {"x": -24, "y": -372, "w": 26, "h": 50, "col": "#F4F6FB"}], ["stage", {"x": 24, "y": -372, "w": 26, "h": 50, "col": "#F4F6FB"}]]}]]}]},
+  {"type": "toon", "narration": "And now, the telephone. At that time, almost nobody has a mobile phone. It's as big as a brick. And it costs a fortune. But Carlos has one! He walks around the training ground, and speaks English. Very loud.", "chapter": "The phone", "shots": [
+    {"bg": {"place": "dark", "col": "#8E6BFF"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:pop-1", "telephone", 0.4]], "items": [
+     ["group", {"x": 0, "y": -60, "s": 1.75, "at": "telephone", "pop": 1, "items": [["stage", {"x": 44, "y": -300, "w": 26, "h": 170, "col": "#120A24"}], ["stage", {"x": 0, "y": 0, "w": 150, "h": 320, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -210, "w": 104, "h": 80, "col": "#8FD0A0"}], ["stage", {"x": -36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "THE PHONE", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "telephone"}]]},
+    {"at": "it's", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.93], "snd": [["cc0:dry-thud", "brick", 0.6], ["cc0:cash-register-cha-ching", "fortune", 0.4]], "items": [
+     ["group", {"x": -420, "y": -100, "s": 1.5, "items": [["stage", {"x": 44, "y": -300, "w": 26, "h": 170, "col": "#120A24"}], ["stage", {"x": 0, "y": 0, "w": 150, "h": 320, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -210, "w": 104, "h": 80, "col": "#8FD0A0"}], ["stage", {"x": -36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 420, "y": -100, "at": "brick", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 300, "col": "#C2522B"}], ["stage", {"x": -170, "y": -150, "w": 90, "h": 40, "col": "#8A3418"}], ["stage", {"x": 0, "y": -150, "w": 90, "h": 40, "col": "#8A3418"}], ["stage", {"x": 170, "y": -150, "w": 90, "h": 40, "col": "#8A3418"}]]}],
+     ["text", {"s": "BIG AS A BRICK", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "brick", "to": "fortune"}],
+     ["text", {"s": "$$$$$", "x": 0, "y": -1090, "px": 240, "col": "good", "pop": 1, "at": "fortune"}]]},
+    {"at": "but", "bg": {"place": "pitch"}, "cam": [0, -620, 0.94], "snd": [["ring", "one", 0.35]], "items": [
+     ["kai", {"x": [[0, -600], ["end", 300]], "s": 1.12, "pose": "phone", "face": "yell"}],
+     ["group", {"x": [[0, -520], ["end", 380]], "y": -690, "s": 0.34, "items": [["stage", {"x": 44, "y": -300, "w": 26, "h": 170, "col": "#120A24"}], ["stage", {"x": 0, "y": 0, "w": 150, "h": 320, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -210, "w": 104, "h": 80, "col": "#8FD0A0"}], ["stage", {"x": -36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}]]}],
+     ["pl1", {"x": -1000, "s": 1, "pose": "eyes", "face": "shock"}],
+     ["pl2", {"x": 900, "s": 1, "pose": "eyes", "face": "shock", "flip": 1}],
+     ["bubble", {"s": "YES! NO! LONDON!", "x": 0, "y": -1090, "px": 150, "pop": 1, "at": "speaks"}]]}]},
+  {"type": "toon", "narration": "No, no, I don't want to leave Brazil. Maybe next year. And everybody thinks: wow. The big clubs in Europe want him. We must keep this man.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -620, 0.95], "items": [
+     ["kai", {"x": -460, "s": 1.15, "pose": [[0, "phone"]], "face": "smug"}],
+     ["group", {"x": -365, "y": -705, "s": 0.36, "items": [["stage", {"x": 44, "y": -300, "w": 26, "h": 170, "col": "#120A24"}], ["stage", {"x": 0, "y": 0, "w": 150, "h": 320, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -210, "w": 104, "h": 80, "col": "#8FD0A0"}], ["stage", {"x": -36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "NO, NO, NO...", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "no"}],
+     ["plane", {"x": [[0, 250], ["end", 1050]], "y": -560, "s": 1.2}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "snd": [["cc0:pop-1", "europe", 0.4]], "items": [
+     ["bos", {"x": -300, "s": 1.05, "pose": [[0, "think"], ["keep", "grab"]], "face": [[0, "shock"], ["keep", "worry"]]}],
+     ["coa", {"x": 340, "s": 1.05, "pose": [[0, "eyes"], ["keep", "point"]], "face": [[0, "shock"], ["keep", "yell"]], "flip": 1}],
+     ["text", {"s": "EUROPE?!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "europe", "to": "keep"}],
+     ["text", {"s": "KEEP HIM!", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "keep"}]]}]},
+  {"type": "toon", "narration": "But at Botafogo, there is one man, who really speaks English. The fitness coach. He walks behind Carlos, and he listens. And he thinks: this isn't English. This isn't anything. There is nobody on the phone. So one day, he looks at it. It's a toy.", "shots": [
+    {"bg": {"place": "pitch"}, "cam": [[0, [0, -620, 0.94]], ["end", [0, -650, 1.02], "lin"]], "snd": [["cc0:success-bell", "english", 0.35]], "items": [
+     ["fit", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["english", "up"]], "face": [[0, "flat"], ["english", "smug"]]}],
+     ["text", {"s": "REAL ENGLISH!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "english"}]]},
+    {"at": "he", "bg": {"place": "pitch"}, "cam": [0, -620, 0.94], "items": [
+     ["kaib2", {"x": [[0, -200], ["end", 360]], "s": 1.1, "pose": "phone", "face": "yell"}],
+     ["group", {"x": [[0, -120], ["end", 440]], "y": -680, "s": 0.34, "items": [["stage", {"x": 44, "y": -300, "w": 26, "h": 170, "col": "#120A24"}], ["stage", {"x": 0, "y": 0, "w": 150, "h": 320, "col": "#FFC23A"}], ["stage", {"x": 0, "y": -210, "w": 104, "h": 80, "col": "#8FD0A0"}], ["stage", {"x": -36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -98, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": -36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -140, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 0, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -56, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -98, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}]]}],
+     ["fit", {"x": [[0, -900], ["end", -420]], "s": 1.06, "pose": "walk", "face": "focus"}],
+     ["bubble", {"s": "BLA BLU BLI!", "x": 300, "y": -1090, "px": 150, "pop": 1, "at": "behind"}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:question", "english#2", 0.4], ["cc0:error-buzz-soft", "nobody", 0.35]], "items": [
+     ["fit", {"x": 0, "s": 2.1, "pose": [[0, "eyes"], ["nobody", "shrug"]], "face": [[0, "focus"], ["nobody", "shock"]], "y": 780}],
+     ["text", {"s": "ENGLISH?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "english#2", "to": "nobody"}],
+     ["text", {"s": "NOBODY THERE!", "x": 0, "y": -1090, "px": 190, "col": "bad", "pop": 1, "at": "nobody"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.92]], ["end", [60, -600, 1.0], "lin"]], "snd": [["cc0:stinger-sax-short", "toy", 0.45]], "items": [
+     ["fit", {"x": -560, "s": 1.1, "pose": [[0, "hold"], ["toy", "omg"]], "face": [[0, "focus"], ["toy", "scream"]]}],
+     ["group", {"x": 340, "y": -140, "s": 2.2, "items": [["stage", {"x": 44, "y": -300, "w": 26, "h": 170, "col": "#120A24"}], ["stage", {"x": 0, "y": 0, "w": 150, "h": 320, "col": "#FFC23A"}], ["stage", {"x": 0, "y": -210, "w": 104, "h": 80, "col": "#8FD0A0"}], ["stage", {"x": -36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": -36, "y": -98, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": -36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -140, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 0, "y": -98, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -56, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 36, "y": -140, "w": 26, "h": 28, "col": "#F4F6FB"}], ["stage", {"x": 36, "y": -98, "w": 26, "h": 28, "col": "#C2322B"}], ["stage", {"x": 36, "y": -56, "w": 26, "h": 28, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "A TOY!", "x": -200, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "toy"}]]}]},
+  {"type": "toon", "narration": "And what happens to Carlos? He just goes to the next club. Botafogo. Flamengo. Fluminense. Vasco. The four giants of Rio. He was with all of them.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "snd": [["cc0:question", "carlos", 0.35]], "items": [
+     ["bos", {"x": -360, "s": 1.1, "pose": [[0, "point"]], "face": "angry"}],
+     ["kaic", {"x": [[0, 340], ["next", 340], ["end", 900]], "s": 1.08, "pose": [[0, "shrug"], ["next", "walk"]], "face": [[0, "shy"], ["next", "smug"]]}],
+     ["text", {"s": "BYE!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "next"}]]},
+    {"at": "botafogo", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "flamengo", 0.4], ["cc0:pop-1", "fluminense", 0.4], ["cc0:pop-1", "vasco", 0.4]], "items": [
+     ["door", {"x": -900, "y": 0, "s": 1, "col": "#26232F"}],
+     ["door", {"x": -300, "y": 0, "s": 1, "col": "#C2322B"}],
+     ["door", {"x": 300, "y": 0, "s": 1, "col": "#7A1F3E"}],
+     ["door", {"x": 900, "y": 0, "s": 1, "col": "#8E95A8"}],
+     ["kaic", {"x": [[0, -1100], ["flamengo", -120], ["fluminense", 480], ["vasco", 760], ["end", 1000]], "s": 1.0, "pose": "walk", "face": "smug"}],
+     ["text", {"s": "BOTAFOGO", "x": -900, "y": -880, "px": 58, "col": "cap", "pop": 1, "at": "botafogo"}],
+     ["text", {"s": "FLAMENGO", "x": -300, "y": -880, "px": 58, "col": "cap", "pop": 1, "at": "flamengo"}],
+     ["text", {"s": "FLUMINENSE", "x": 300, "y": -880, "px": 58, "col": "cap", "pop": 1, "at": "fluminense"}],
+     ["text", {"s": "VASCO", "x": 900, "y": -880, "px": 58, "col": "cap", "pop": 1, "at": "vasco"}],
+     ["text", {"s": "ALL OF THEM", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "all"}]]}]},
+  {"type": "toon", "narration": "Then comes Bangu. A smaller club in Rio. The strong man there is Castor de Andrade. And he is not a normal boss. He is a gangster. He runs an illegal lottery. This is not a man, you lie to.", "chapter": "The most dangerous man in Rio", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "bangu", 0.4]], "items": [
+     ["kaig", {"x": -300, "s": 1.08, "pose": [[0, "hips"]], "face": "smug"}],
+     ["stage", {"x": 500, "y": 0, "w": 760, "h": 560, "col": "#C2322B", "s": "BANGU", "px": 150}]]},
+    {"at": "the", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -620, 0.95]], ["end", [0, -650, 1.03], "lin"]], "snd": [["cc0:stinger-serious-low", "gangster", 0.45]], "items": [
+     ["cas", {"x": 0, "s": 1.22, "pose": "cross", "face": "smug", "y": 30}],
+     ["gu1", {"x": -620, "s": 1.12, "pose": "cross", "face": "angry"}],
+     ["gu2", {"x": 620, "s": 1.12, "pose": "cross", "face": "angry", "flip": 1}],
+     ["text", {"s": "CASTOR", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "castor", "to": "gangster"}],
+     ["text", {"s": "A GANGSTER", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "gangster"}]]},
+    {"at": "he#3", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -560, 0.93], "snd": [["cc0:paper-handle-1", "runs", 0.4], ["cc0:error-buzz-soft", "illegal", 0.3]], "items": [
+     ["group", {"x": -760, "y": -220, "r": -4, "at": "runs+0.0", "pop": 1, "items": [["stage", {"x": 0, "y": 40, "w": 620, "h": 760, "col": "#F7F1DF"}], ["stage", {"x": 0, "y": -560, "w": 520, "h": 110, "col": "#C2322B", "s": "5 7", "px": 84}], ["dog", {"x": -20, "y": -60, "s": 0.75}]]}],
+     ["group", {"x": 0, "y": -220, "r": 2, "at": "runs+0.3", "pop": 1, "items": [["stage", {"x": 0, "y": 40, "w": 620, "h": 760, "col": "#F7F1DF"}], ["stage", {"x": 0, "y": -560, "w": 520, "h": 110, "col": "#2F6FD0", "s": "2 1", "px": 84}], ["goat", {"x": 0, "y": -60, "s": 0.8}]]}],
+     ["group", {"x": 760, "y": -220, "r": 5, "at": "runs+0.7", "pop": 1, "items": [["stage", {"x": 0, "y": 40, "w": 620, "h": 760, "col": "#F7F1DF"}], ["stage", {"x": 0, "y": -560, "w": 520, "h": 110, "col": "#8A5A34", "s": "0 9", "px": 84}], ["bird", {"x": 0, "y": -250, "s": 1.25}]]}],
+     ["text", {"s": "ILLEGAL!", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "illegal"}]]},
+    {"at": "this", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:dry-thud", "lie", 0.7]], "items": [
+     ["cas", {"x": 0, "s": 2.2, "pose": [[0, "cross"], ["lie", "point"]], "face": [[0, "smug"], ["lie", "angry"]], "y": 820}],
+     ["text", {"s": "DON'T LIE.", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "lie"}]]}]},
+  {"type": "toon", "narration": "Castor likes Carlos. And he pays, and he waits. But one day, he has enough. At four in the morning, Carlos is in a nightclub. And the coach calls. Tomorrow, you sit on the bench. But relax. I promise, you don't have to play.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "snd": [["cc0:clock-tick", "waits", 0.5], ["cc0:dry-thud", "enough", 0.7]], "items": [
+     ["cas", {"x": -360, "s": 1.08, "pose": [[0, "hold"], ["enough", "cross"]], "face": [[0, "happy"], ["enough", "angry"]]}],
+     ["group", {"x": 120, "y": -30, "s": 1.1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}]]}],
+     ["clock", {"x": 620, "y": -640, "size": 190, "min": [[0, 0], ["end", 5]], "at": "waits", "pop": 1}],
+     ["text", {"s": "ENOUGH!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "enough"}]]},
+    {"at": "at", "bg": {"place": "room", "wall": "#4A2A6E", "floor": "#26143E"}, "cam": [0, -620, 0.94], "snd": [["cc0:stinger-sax-short", "nightclub", 0.35]], "items": [
+     ["patch", {"x": -1150, "y": -700, "w": 38, "h": 38, "col": "#FF5A8A"}],
+     ["patch", {"x": -690, "y": -850, "w": 38, "h": 38, "col": "#5AD0FF"}],
+     ["patch", {"x": -230, "y": -700, "w": 38, "h": 38, "col": "#FFD23A"}],
+     ["patch", {"x": 230, "y": -850, "w": 38, "h": 38, "col": "#8E6BFF"}],
+     ["patch", {"x": 690, "y": -700, "w": 38, "h": 38, "col": "#5AFF9A"}],
+     ["patch", {"x": 1150, "y": -850, "w": 38, "h": 38, "col": "#FF8A3A"}],
+     ["kaic", {"x": -120, "s": 1.12, "pose": "cheer", "face": "happy"}],
+     ["clock", {"x": 720, "y": -740, "size": 170, "min": 0, "hour": 4}],
+     ["text", {"s": "4 A.M.", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "four"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -640, 0.9], "snd": [["ring", "calls", 0.45], ["cc0:error-buzz-soft", "bench", 0.35]], "items": [
+     ["split", {"a": {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "cam": [0, -640, 0.9], "items": [["coa2", {"x": 0, "s": 1.1, "pose": "phone", "face": "angry"}]]}, "b": {"bg": {"place": "room", "wall": "#4A2A6E", "floor": "#26143E"}, "cam": [0, -640, 0.9], "items": [["kaic", {"x": 0, "s": 1.1, "pose": [[0, "phone"], ["bench", "omg"], ["relax", "phone"]], "face": [[0, "flat"], ["bench", "scream"], ["relax", "smug"]], "flip": 1}]]}}],
+     ["text", {"s": "THE BENCH?!", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "bench", "to": "relax"}],
+     ["text", {"s": "I PROMISE...", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "promise"}]]}]},
+  {"type": "toon", "narration": "The game starts. And Bangu is losing, two to zero. So much for the promise. A message comes down from the boss. Put in Carlos. Now.", "shots": [
+    {"bg": {"place": "pitch"}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "two", 0.4]], "items": [
+     ["board", {"x": -460, "y": -860, "w": 600, "h": 360, "label": "BANGU", "v": [[0, "0"]], "col": "bad"}],
+     ["board", {"x": 460, "y": -860, "w": 600, "h": 360, "label": "GUESTS", "v": [[0, "0"], ["two", "2"]]}],
+     ["ban1", {"x": -460, "s": 0.76, "pose": "sad", "face": "sad"}],
+     ["gue", {"x": 460, "s": 0.76, "pose": [[0, "stand"], ["two", "cheer"]], "face": [[0, "flat"], ["two", "yell"]], "flip": 1}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -620, 0.95], "snd": [["cc0:dry-thud", "now", 0.8]], "items": [
+     ["cas", {"x": -420, "s": 1.18, "pose": [[0, "cross"], ["put", "point"]], "face": [[0, "angry"], ["put", "yell"]]}],
+     ["coa2", {"x": 500, "s": 1.02, "pose": [[0, "eyes"], ["put", "grab"]], "face": [[0, "worry"], ["put", "hurt"]], "flip": 1}],
+     ["bubble", {"s": "PUT IN CARLOS!", "x": -200, "y": -1090, "px": 150, "pop": 1, "at": "put"}]]}]},
+  {"type": "toon", "narration": "So Carlos stands up. He starts to warm up. The whole stadium is looking at him. In two minutes, they will all know. And up there, the gangster is watching. What would you do?", "shots": [
+    {"bg": {"place": "pitch"}, "cam": [[0, [0, -600, 0.92]], ["end", [0, -640, 1.02], "lin"]], "snd": [["crowd", "stadium", 0.4]], "items": [
+     ["kaig", {"x": 0, "s": 1.1, "pose": [[0, "run"]], "face": [[0, "worry"], ["stadium", "shy"]]}],
+     ["ban1", {"x": -800, "s": 1, "pose": "eyes", "face": "flat"}],
+     ["coa2", {"x": 800, "s": 1, "pose": "point", "face": "worry", "flip": 1}],
+     ["text", {"s": "WARMING UP", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "warm"}]]},
+    {"at": "in", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -620, 0.95], "snd": [["cc0:clock-tick", "two", 0.6], ["cc0:clock-tick", "watching", 0.6]], "items": [
+     ["kaig", {"x": -380, "s": 1.12, "pose": [[0, "grab"], ["what", "omg"]], "face": [[0, "worry"], ["what", "scream"]]}],
+     ["cas", {"x": 520, "s": 1.2, "pose": "cross", "face": "angry", "flip": 1}],
+     ["clock", {"x": 60, "y": -800, "size": 150, "min": [[0, 0.9], ["end", 0.99]]}],
+     ["text", {"s": "2 MINUTES...", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "two"}]]}]},
+  {"type": "toon", "narration": "Then Carlos sees some fans, behind the fence. They are shouting. And he runs. But not onto the field. He climbs over the fence. And he starts a fight, with the fans! And the referee has only one choice. The red card. He is out of the game, before he touched the ball.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.93], "snd": [["crowd", "shouting", 0.4]], "items": [
+     ["fence", {"x": 0, "y": 0, "w": 2800, "h": 420}],
+     ["fa1", {"x": 300, "s": 1, "pose": "cheer", "face": "angry", "flip": 1}],
+     ["fa2", {"x": 640, "s": 1, "pose": "yell", "face": "angry", "flip": 1}],
+     ["fa3", {"x": 980, "s": 1, "pose": "cheer", "face": "angry", "flip": 1}],
+     ["kaig", {"x": [[0, -1000], ["runs", -900], ["field", -260], ["end", -240]], "s": 1.1, "pose": [[0, "eyes"], ["runs", "run"], ["field", "hips"]], "face": [[0, "worry"], ["runs", "focus"], ["field", "smug"]]}],
+     ["text", {"s": "BOOOO!", "x": 620, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "shouting"}]]},
+    {"at": "he#2", "bg": {"place": "street", "time": "day"}, "cam": [0, -620, 0.93], "hit": "fight", "snd": [["cc0:slide-1", "climbs", 0.45], ["cc0:dry-thud", "fight", 0.8], ["crowd", "fans", 0.5]], "items": [
+     ["fa1", {"x": 420, "s": 1.02, "pose": [[0, "cheer"], ["fight", "push"]], "face": "angry", "flip": 1}],
+     ["fa2", {"x": 840, "s": 1.02, "pose": [[0, "yell"], ["fight", "omg"]], "face": [[0, "angry"], ["fight", "shock"]], "flip": 1}],
+     ["kaig", {"x": [[0, -700], ["fight", 60], ["end", 80]], "s": 1.12, "pose": [[0, "up"], ["fight", "push"]], "face": "yell", "y": [[0, -300], ["fence", -560], ["fight", 0]]}],
+     ["fence", {"x": -500, "y": 0, "w": 1500, "h": 420}],
+     ["text", {"s": "POW!", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "fight"}]]},
+    {"at": "and#3", "bg": {"place": "pitch"}, "cam": [0, -640, 0.92], "snd": [["whistle", "referee", 0.5], ["cc0:success-bell", "before", 0.4]], "items": [
+     ["rfe", {"x": -360, "s": 1.1, "pose": [[0, "stand"], ["red", "up"]], "face": "angry"}],
+     ["card", {"x": -240, "y": -1000, "s": 1, "col": "#D8302E", "at": "red", "pop": 1}],
+     ["kaig", {"x": 420, "s": 1.1, "pose": [[0, "shrug"], ["ball", "up"]], "face": [[0, "worry"], ["ball", "smug"]], "flip": 1}],
+     ["text", {"s": "RED CARD!", "x": 300, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "red", "to": "before"}],
+     ["text", {"s": "SAVED!", "x": 300, "y": -1090, "px": 240, "col": "good", "pop": 1, "at": "before"}]]}]},
+  {"type": "toon", "narration": "Saved? Not yet. After the game, the door opens. And Castor comes in. The room is silent. And before he can say one word, Carlos speaks. You are like a father to me. And these people called my father a thief.", "shots": [
+    {"bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [0, -620, 0.94], "snd": [["cc0:dry-thud", "opens", 0.7], ["cc0:stinger-serious-low", "castor", 0.45]], "items": [
+     ["door", {"x": 700, "y": 0, "s": 1.2, "col": "#3A3E4E", "open": "opens"}],
+     ["kaig", {"x": -520, "s": 1.05, "pose": [[0, "hips"], ["castor", "omg"]], "face": [[0, "smug"], ["castor", "scream"]]}],
+     ["cas", {"x": 700, "s": 1.15, "pose": "cross", "face": "angry", "at": "castor", "pop": 1, "flip": 1}],
+     ["text", {"s": "NOT YET...", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "not"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#3E5A7A", "floor": "#26384E", "lockers": "#5A7FA8"}, "cam": [[0, [0, -620, 0.94]], ["end", [0, -640, 1.02], "lin"]], "items": [
+     ["kaig", {"x": -300, "s": 1.12, "pose": [[0, "hold"], ["father", "grab"]], "face": [[0, "worry"], ["father", "sad"]]}],
+     ["cas", {"x": 400, "s": 1.16, "pose": [[0, "cross"], ["father", "stand"]], "face": [[0, "angry"], ["father", "shock"]], "flip": 1}],
+     ["bubble", {"s": "YOU'RE LIKE A FATHER", "x": -120, "y": -1095, "px": 125, "pop": 1, "at": "you"}]]},
+    {"at": "and#3", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "thief", 0.45]], "items": [
+     ["cas", {"x": 0, "s": 2.2, "pose": "stand", "face": [[0, "flat"], ["thief", "shock"]], "y": 820}],
+     ["text", {"s": "A THIEF?!", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "thief"}]]}]},
+  {"type": "toon", "narration": "And the gangster? He gives him a new contract. Six more months. And some say, for twice the money.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -620, 0.94], "snd": [["cc0:success-bell", "contract", 0.4], ["cc0:cash-register-cha-ching", "twice", 0.45]], "items": [
+     ["cas", {"x": -360, "s": 1.18, "pose": [[0, "hold"], ["months", "up"]], "face": [[0, "happy"], ["months", "yell"]]}],
+     ["kaig", {"x": 340, "s": 1.1, "pose": [[0, "hold"], ["months", "cheer"]], "face": [[0, "shock"], ["months", "yell"]], "flip": 1}],
+     ["paper", {"x": 0, "y": -420, "w": 300, "h": 360, "top": "CONTRACT", "head": "+6", "px": 150, "rows": 2, "at": "contract", "pop": 1}],
+     ["group", {"x": 880, "y": -20, "s": 1.4, "at": "twice", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}], ["bill", {"x": -14, "y": -322, "s": 0.9}], ["bill", {"x": 14, "y": -368, "s": 0.9}]]}],
+     ["text", {"s": "+6 MONTHS!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "months"}],
+     ["confetti", {}]]}]},
+  {"type": "toon", "narration": "And then, there is Europe. The island of Corsica, in France. A club called Ajaccio. And on his first day, all the fans are there. And on the grass, there are balls. Many, many balls. A real training session. In front of everybody.", "chapter": "Goodbye, balls", "shots": [
+    {"bg": {"place": "sea", "time": "dusk"}, "cam": [0, -600, 0.95], "snd": [["cc0:slide-1", 0.2, 0.4]], "items": [
+     ["plane", {"x": [[0, -1200], ["end", 900]], "y": -760, "s": 1.2}],
+     ["kaic", {"x": -200, "s": 1.05, "pose": [[0, "wave"]], "face": "smug"}],
+     ["text", {"s": "CORSICA", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "corsica", "to": "ajaccio"}],
+     ["text", {"s": "AJACCIO", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "ajaccio"}]]},
+    {"at": "and#2", "bg": {"place": "pitch"}, "cam": [0, -600, 0.93], "snd": [["crowd", "fans", 0.5]], "items": [
+     ["kaia", {"x": -560, "s": 1.12, "pose": "wave", "face": "smug"}],
+     ["aj1", {"x": 60, "s": 1, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["aj2", {"x": 390, "s": 1, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["aj3", {"x": 720, "s": 1, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["text", {"s": "DAY ONE", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "first"}]]},
+    {"at": "and#3", "bg": {"place": "pitch"}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "balls", 0.4], ["cc0:error-buzz-soft", "many", 0.3]], "items": [
+     ["ball", {"kind": "soccer", "x": -620, "y": -54, "size": 54, "at": "balls+0.00", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": -370, "y": -54, "size": 54, "at": "balls+0.12", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": -120, "y": -54, "size": 54, "at": "balls+0.24", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": 130, "y": -54, "size": 54, "at": "balls+0.36", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": 380, "y": -54, "size": 54, "at": "balls+0.48", "pop": 1}],
+     ["ball", {"kind": "soccer", "x": 630, "y": -54, "size": 54, "at": "balls+0.60", "pop": 1}],
+     ["kaia", {"x": -960, "s": 1.08, "pose": [[0, "wave"], ["many", "omg"]], "face": [[0, "smug"], ["many", "shock"]]}],
+     ["coa3", {"x": 980, "s": 1, "pose": [[0, "hips"], ["training", "point"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "SO MANY BALLS", "x": 0, "y": -1090, "px": 190, "col": "bad", "pop": 1, "at": "many"}]]}]},
+  {"type": "toon", "narration": "So Carlos takes the first ball. And he kicks it, into the crowd! A present for the fans. They go crazy. The second ball. The third ball. He kisses the shirt. He gives flowers to the wife of the boss. And then, there are no balls left. So they just run. And running, he can do.", "shots": [
+    {"bg": {"place": "pitch"}, "cam": [0, -640, 0.9], "snd": [["kick", "kicks", 0.7], ["crowd", "fans", 0.6]], "items": [
+     ["kaia", {"x": -560, "s": 1.12, "pose": [[0, "stand"], ["kicks", "kick"], ["present", "up"]], "face": [[0, "focus"], ["kicks", "yell"], ["present", "smug"]]}],
+     ["ball", {"kind": "soccer", "size": 52, "x": -420, "y": -54, "spin": 6, "trail": 1, "fly": ["kicks+.2", "crowd+.3", [-420, -60], [900, -1150], 200]}],
+     ["text", {"s": "A PRESENT!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "present"}]]},
+    {"at": "the#4", "bg": {"place": "pitch"}, "cam": [0, -640, 0.9], "snd": [["kick", "second", 0.7], ["kick", "third", 0.7], ["crowd", "kisses", 0.5]], "items": [
+     ["kaia", {"x": -560, "s": 1.12, "pose": [[0, "stand"], ["second", "kick"], ["ball+.3", "stand"], ["third", "kick"], ["kisses", "grab"]], "face": [[0, "smug"], ["kisses", "happy"]]}],
+     ["ball", {"kind": "soccer", "size": 52, "spin": 6, "trail": 1, "at": "second", "fly": ["second", "second+.9", [-420, -60], [700, -1150], 200]}],
+     ["ball", {"kind": "soccer", "size": 52, "spin": 6, "trail": 1, "at": "third", "fly": ["third", "third+.9", [-420, -60], [1200, -1100], 240]}],
+     ["wif", {"x": 560, "s": 1, "pose": [[0, "stand"], ["flowers", "hold"]], "face": [[0, "flat"], ["flowers", "happy"]], "flip": 1}],
+     ["group", {"x": 400, "y": -560, "at": "flowers", "pop": 1, "items": [["stage", {"x": -20, "y": 60, "w": 14, "h": 150, "col": "#2F8A4E"}], ["stage", {"x": 20, "y": 60, "w": 14, "h": 150, "col": "#2F8A4E"}], ["patch", {"x": -50, "y": -110, "w": 40, "h": 40, "col": "#FF5A8A"}], ["patch", {"x": 0, "y": -150, "w": 40, "h": 40, "col": "#FFD23A"}], ["patch", {"x": 50, "y": -110, "w": 40, "h": 40, "col": "#FF5A8A"}], ["patch", {"x": 0, "y": -90, "w": 40, "h": 40, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "2!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "second", "to": "third"}],
+     ["text", {"s": "3!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "third", "to": "kisses"}],
+     ["text", {"s": "WHAT A STAR!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "flowers"}]]},
+    {"at": "and#2", "bg": {"place": "pitch"}, "cam": [0, -620, 0.93], "snd": [["cc0:success-bell", "running", 0.4]], "items": [
+     ["coa3", {"x": -900, "s": 1.02, "pose": [[0, "shrug"]], "face": [[0, "shock"]]}],
+     ["kaia", {"x": [[0, -300], ["run", -200], ["end", 900]], "s": 1.1, "pose": [[0, "shrug"], ["run", "run"]], "face": "smug"}],
+     ["aj1", {"x": [[0, -600], ["run", -500], ["end", 500]], "s": 1, "pose": [[0, "shrug"], ["run", "run"]], "face": "flat"}],
+     ["text", {"s": "0 BALLS LEFT", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "It's the most famous story about him. You find it in newspapers, all over the world. It's perfect. And now comes the twist.", "chapter": "The lie inside the lie", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:paper-handle-1", "newspapers", 0.45]], "items": [
+     ["paper", {"x": -800, "y": -560, "w": 600, "h": 680, "top": "LONDON", "head": "THE FAKE", "px": 100, "rows": 4, "at": "story", "pop": 1}],
+     ["paper", {"x": 0, "y": -560, "w": 600, "h": 680, "top": "NEW YORK", "head": "THE FAKE", "px": 100, "rows": 4, "at": "newspapers", "pop": 1}],
+     ["paper", {"x": 800, "y": -560, "w": 600, "h": 680, "top": "RIO", "head": "THE FAKE", "px": 100, "rows": 4, "at": "world", "pop": 1}],
+     ["text", {"s": "PERFECT.", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "perfect"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#FFB53A"}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "twist", 0.45]], "items": [
+     ["kai", {"x": 0, "s": 2.2, "pose": "hips", "face": [[0, "smug"], ["twist", "shy"]], "y": 820}],
+     ["text", {"s": "THE TWIST", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "twist"}]]}]},
+  {"type": "toon", "narration": "Some filmmakers from England want to make a movie about Carlos. They go to Brazil, and talk to {72|seventy-two} people. And they find Fabinho. He really was a player in Ajaccio. And they ask him: so, how was Carlos in Corsica?", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -620, 0.95], "snd": [["cc0:switch-1", "movie", 0.4]], "items": [
+     ["fil", {"x": -560, "s": 1.05, "pose": [[0, "hold"]], "face": "focus"}],
+     ["fil2", {"x": -160, "s": 1.02, "pose": [[0, "point"]], "face": "happy"}],
+     ["group", {"x": -380, "y": -560, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 210, "h": 130, "col": "#26232F"}], ["patch", {"x": 130, "y": -64, "w": 40, "h": 40, "col": "#120A24"}], ["patch", {"x": 130, "y": -64, "w": 26, "h": 26, "col": "#8FD0EC"}]]}],
+     ["kaio", {"x": 560, "s": 1.05, "pose": [[0, "hips"], ["movie", "up"]], "face": "smug", "flip": 1}],
+     ["text", {"s": "A MOVIE!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "movie"}]]},
+    {"at": "they", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "talk", 0.4]], "items": [
+     ["plane", {"x": [[0, -1300], ["talk", 700], ["talk+1", 1700]], "y": -900, "s": 1.3}],
+     ["beb", {"x": -1050, "s": 0.92, "pose": "hips", "face": "happy", "at": "talk+0.00", "pop": 1}],
+     ["rep2", {"x": -630, "s": 0.92, "pose": "stand", "face": "flat", "at": "talk+0.12", "pop": 1}],
+     ["cal", {"x": -210, "s": 0.92, "pose": "hips", "face": "smug", "at": "talk+0.24", "pop": 1}],
+     ["woman", {"x": 210, "s": 0.92, "pose": "stand", "face": "happy", "at": "talk+0.36", "pop": 1, "flip": 1}],
+     ["fri", {"x": 630, "s": 0.92, "pose": "hips", "face": "flat", "at": "talk+0.48", "pop": 1, "flip": 1}],
+     ["ren", {"x": 1050, "s": 0.92, "pose": "stand", "face": "smug", "at": "talk+0.60", "pop": 1, "flip": 1}],
+     ["text", {"s": "72 PEOPLE", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "72"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "cam": [0, -620, 0.95], "snd": [["cc0:pop-1", "fabinho", 0.4]], "items": [
+     ["fab", {"x": 200, "s": 1.12, "pose": [[0, "hips"], ["really", "up"]], "face": "happy", "flip": 1}],
+     ["paper", {"x": -560, "y": -430, "w": 640, "h": 760, "top": "AJACCIO", "head": "FABINHO", "px": 96, "rows": 4, "at": "player", "pop": 1}],
+     ["text", {"s": "FABINHO", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "fabinho", "to": "really"}],
+     ["text", {"s": "A REAL PLAYER", "x": 0, "y": -1090, "px": 180, "col": "good", "pop": 1, "at": "really"}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "cam": [[0, [0, -620, 0.95]], ["end", [0, -640, 1.02], "lin"]], "items": [
+     ["fil2", {"x": -460, "s": 1.1, "pose": "point", "face": "happy"}],
+     ["fab", {"x": 380, "s": 1.14, "pose": "think", "face": "smug", "flip": 1}],
+     ["bubble", {"s": "AND CARLOS?", "x": -380, "y": -1090, "px": 150, "pop": 1, "at": "how"}]]}]},
+  {"type": "toon", "narration": "And Fabinho says: Carlos was never there. Not one day. The photos? We made them in Rio. On a normal field. I gave him my shirt. And the card with his name? That was fake too.", "shots": [
+    {"bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -640, 0.95]], ["end", [0, -660, 1.03], "lin"]], "hit": "never", "snd": [["cc0:dry-thud", "never", 0.8]], "items": [
+     ["fab", {"x": 0, "s": 1.2, "pose": [[0, "hips"], ["never", "shrug"]], "face": [[0, "smug"], ["never", "happy"]], "y": 30}],
+     ["text", {"s": "NEVER THERE.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "never"}]]},
+    {"at": "the", "bg": {"place": "plain", "cols": ["#F0628E", "#6A1238"]}, "cam": [0, -560, 0.95], "snd": [["cc0:switch-1", "photos", 0.45]], "items": [
+     ["group", {"x": 0, "y": -190, "s": 1.05, "r": -5, "items": [["stage", {"x": 0, "y": 40, "w": 760, "h": 700, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -40, "w": 680, "h": 560, "col": "#6CB06A"}], ["stage", {"x": 0, "y": -330, "w": 680, "h": 270, "col": "#8FD0EC"}]]}],
+     ["kaia", {"x": 0, "s": 0.6, "pose": "cheer", "face": "yell", "y": -240}],
+     ["text", {"s": "RIO!", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "rio"}]]},
+    {"at": "i", "bg": {"place": "pitch"}, "cam": [0, -620, 0.95], "snd": [["cc0:pop-1", "shirt", 0.4]], "items": [
+     ["fab", {"x": -340, "s": 1.1, "pose": [[0, "hold"], ["shirt", "up"]], "face": "happy"}],
+     ["kaia", {"x": 360, "s": 1.1, "pose": [[0, "hold"], ["shirt", "cheer"]], "face": [[0, "smug"], ["shirt", "happy"]], "flip": 1}],
+     ["text", {"s": "MY SHIRT!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "shirt"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -580, 0.95], "hit": "fake", "snd": [["cc0:stamp-thud", "fake", 0.7]], "items": [
+     ["fab", {"x": -660, "s": 1.08, "pose": [[0, "point"], ["fake", "shrug"]], "face": "smug"}],
+     ["group", {"x": 300, "y": -240, "s": 1.35, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 400, "col": "#F7F1DF"}], ["stage", {"x": -180, "y": -60, "w": 180, "h": 240, "col": "#8FD0EC"}], ["stage", {"x": 120, "y": -280, "w": 280, "h": 24, "col": "#8E95A8"}], ["stage", {"x": 120, "y": -210, "w": 280, "h": 24, "col": "#8E95A8"}], ["stage", {"x": 120, "y": -140, "w": 200, "h": 24, "col": "#8E95A8"}]]}],
+     ["text", {"s": "FAKE", "x": 300, "y": -430, "px": 300, "col": "bad", "pop": 1, "at": "fake"}]]}]},
+  {"type": "toon", "narration": "So the man, who faked a whole career, also faked the best story about faking it.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -640, 0.93]], ["end", [0, -670, 1.05], "lin"]], "snd": [["cc0:stinger-sax-short", "also", 0.45]], "items": [
+     ["kai", {"x": 0, "s": 1.25, "pose": [[0, "hips"], ["also", "up"]], "face": [[0, "smug"], ["also", "happy"]], "y": 40}],
+     ["text", {"s": "A FAKE FAKE", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "also"}]]}]},
+  {"type": "toon", "narration": "And the rest? The filmmakers say, that most of it was pretty accurate. There are photos with the stars. A man, who worked at Bangu, says: it's true. The fight at the fence? Some people swear, they saw it. But the man, who wrote the book, isn't sure.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -620, 0.95], "snd": [["cc0:success-bell", "accurate", 0.4]], "items": [
+     ["fil", {"x": -360, "s": 1.08, "pose": [[0, "shrug"], ["accurate", "up"]], "face": "happy"}],
+     ["fil2", {"x": 360, "s": 1.08, "pose": [[0, "hips"], ["accurate", "up"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "MOSTLY TRUE", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "accurate"}]]},
+    {"at": "there", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -560, 0.93], "snd": [["cc0:switch-1", "photos", 0.45]], "items": [
+     ["group", {"x": -760, "y": -240, "s": 0.95, "r": -5, "at": "photos", "pop": 1, "items": [["stage", {"x": 0, "y": 40, "w": 600, "h": 640, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 530, "h": 500, "col": "#4A2A6E"}]]}],
+     ["group", {"x": 0, "y": -240, "s": 0.95, "r": 3, "at": "photos+.3", "pop": 1, "items": [["stage", {"x": 0, "y": 40, "w": 600, "h": 640, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 530, "h": 500, "col": "#2F6FD0"}]]}],
+     ["group", {"x": 760, "y": -240, "s": 0.95, "r": 6, "at": "photos+.6", "pop": 1, "items": [["stage", {"x": 0, "y": 40, "w": 600, "h": 640, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -60, "w": 530, "h": 500, "col": "#C98A5A"}]]}],
+     ["ren", {"x": -860, "s": 0.5, "pose": "cheer", "face": "happy", "y": -320, "at": "photos+.1"}],
+     ["kaic", {"x": -660, "s": 0.5, "pose": "cheer", "face": "happy", "y": -320, "at": "photos+.1"}],
+     ["kaic", {"x": -100, "s": 0.5, "pose": "up", "face": "happy", "y": -320, "at": "photos+.4"}],
+     ["cal", {"x": 100, "s": 0.5, "pose": "hips", "face": "happy", "y": -320, "at": "photos+.4"}],
+     ["beb", {"x": 660, "s": 0.5, "pose": "cheer", "face": "happy", "y": -320, "at": "photos+.7"}],
+     ["kaic", {"x": 860, "s": 0.5, "pose": "cheer", "face": "happy", "y": -320, "at": "photos+.7"}],
+     ["text", {"s": "WITH THE STARS", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "stars"}]]},
+    {"at": "a", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.95], "snd": [["cc0:pop-1", "true", 0.4]], "items": [
+     ["stage", {"x": -420, "y": 0, "w": 760, "h": 560, "col": "#C2322B", "s": "BANGU", "px": 150}],
+     ["old", {"x": 420, "s": 1.12, "pose": [[0, "hips"], ["true", "up"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "IT'S TRUE!", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "true"}]]},
+    {"at": "the#4", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.95], "snd": [["cc0:question", "isn't", 0.4]], "items": [
+     ["fence", {"x": 0, "y": 0, "w": 2800, "h": 420}],
+     ["fa1", {"x": -560, "s": 1.03, "pose": [[0, "stand"], ["swear", "up"]], "face": [[0, "flat"], ["swear", "happy"]]}],
+     ["wri", {"x": 420, "s": 1.03, "pose": [[0, "read"], ["isn't", "shrug"]], "face": [[0, "focus"], ["isn't", "worry"]], "flip": 1}],
+     ["text", {"s": "I SAW IT!", "x": -560, "y": -1090, "px": 170, "col": "good", "pop": 1, "at": "swear"}],
+     ["text", {"s": "HMM...", "x": 520, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "isn't"}]]}]},
+  {"type": "toon", "narration": "Maybe you ask: why did nobody stop him? There was no internet. No videos to check. If a star said, that man is good, then he was good. And also, because they liked him. One teammate says: he never did anyone any harm. He just wanted to be happy.", "chapter": "Thief or genius?", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -620, 0.95], "snd": [["cc0:question", "why", 0.35]], "items": [
+     ["table", {"x": 0, "y": 20, "w": 820, "h": 280, "col": "#8A5A34"}],
+     ["bos", {"x": 0, "s": 1.05, "pose": "shrug", "face": "worry", "y": -20}],
+     ["text", {"s": "WHY?", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "why", "to": "internet"}],
+     ["text", {"s": "NO INTERNET", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "internet", "to": "videos"}],
+     ["text", {"s": "NO VIDEOS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "videos"}]]},
+    {"at": "if", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -640, 0.9], "snd": [["ring", "star", 0.35], ["cc0:success-bell", "good", 0.35]], "items": [
+     ["split", {"a": {"bg": {"place": "room", "wall": "#4A2A6E", "floor": "#26143E"}, "cam": [0, -640, 0.9], "items": [["ren", {"x": 0, "s": 1.1, "pose": "phone", "face": "happy"}]]}, "b": {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -640, 0.9], "items": [["bos", {"x": 0, "s": 1.1, "pose": [[0, "phone"], ["good", "cheer"]], "face": [[0, "flat"], ["good", "yell"]], "flip": 1}]]}}],
+     ["text", {"s": "HE'S GOOD!", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "good"}]]},
+    {"at": "and", "bg": {"place": "sea", "time": "dusk"}, "cam": [0, -620, 0.95], "snd": [["cc0:success-bell", "happy", 0.35]], "items": [
+     ["kaib", {"x": -200, "s": 1.1, "pose": [[0, "hips"], ["happy", "cheer"]], "face": "happy"}],
+     ["fri", {"x": 340, "s": 1.05, "pose": [[0, "hips"], ["happy", "up"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "NO HARM", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "harm", "to": "happy"}],
+     ["text", {"s": "JUST HAPPY", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "happy"}]]}]},
+  {"type": "toon", "narration": "And Carlos himself? He says, that the clubs lie to so many players. Somebody had to be the avenger. Today, he works in a gym in Rio. He is a fitness trainer. And that job is real.", "shots": [
+    {"bg": {"place": "dark", "col": "#FFB53A"}, "cam": [[0, [0, -640, 0.95]], ["end", [0, -660, 1.03], "lin"]], "snd": [["cc0:stinger-fanfare-short", "avenger", 0.35]], "items": [
+     ["kai", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["avenger", "arms"]], "face": [[0, "flat"], ["avenger", "smug"]], "y": 20}],
+     ["text", {"s": "THE AVENGER", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "avenger"}]]},
+    {"at": "today", "bg": {"place": "room", "wall": "#5A6B8A", "floor": "#34405A"}, "cam": [0, -620, 0.95], "snd": [["cc0:success-bell", "real", 0.4]], "items": [
+     ["kaio", {"x": -360, "s": 1.1, "pose": [[0, "hips"], ["real", "up"]], "face": "happy"}],
+     ["gym", {"x": 360, "s": 1.06, "pose": [[0, "lift"], ["real", "lift"]], "face": "focus", "flip": 1}],
+     ["group", {"x": 360, "y": -960, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 22, "col": "#8E95A8"}], ["stage", {"x": -250, "y": 60, "w": 60, "h": 150, "col": "#26232F"}], ["stage", {"x": 250, "y": 60, "w": 60, "h": 150, "col": "#26232F"}]]}],
+     ["text", {"s": "A REAL JOB!", "x": -560, "y": -1090, "px": 150, "col": "good", "pop": 1, "at": "real"}]]}]},
+  {"type": "toon", "narration": "Twenty years. More than ten contracts. Zero games. Zero goals. And today, more people know his name, than the names of most of the men, who really played.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.93], "snd": [["cc0:pop-1", "twenty", 0.4], ["cc0:pop-1", "games", 0.4], ["cc0:pop-1", "goals", 0.4]], "items": [
+     ["board", {"x": -880, "y": -780, "w": 520, "h": 380, "label": "YEARS", "v": [[0, "0"], ["twenty", "20"]]}],
+     ["board", {"x": 0, "y": -820, "w": 520, "h": 360, "label": "GAMES", "v": [[0, "0"]], "col": "bad", "at": "games", "pop": 1}],
+     ["board", {"x": 880, "y": -780, "w": 520, "h": 380, "label": "GOALS", "v": [[0, "0"]], "col": "bad", "at": "goals", "pop": 1}],
+     ["kai", {"x": 0, "s": 0.72, "pose": [[0, "hips"], ["goals", "shrug"]], "face": "smug"}]]},
+    {"at": "and", "bg": {"place": "pitch"}, "cam": [0, -640, 0.92], "snd": [["crowd", "name", 0.55]], "items": [
+     ["kai", {"x": 0, "s": 1.15, "pose": "cheer", "face": "yell"}],
+     ["pl1", {"x": -760, "s": 1, "pose": "cross", "face": "angry"}],
+     ["pl2", {"x": 760, "s": 1, "pose": "cross", "face": "angry", "flip": 1}],
+     ["confetti", {}],
+     ["text", {"s": "FAMOUS!", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "name"}]]}]},
+  {"type": "toon", "narration": "So, what do you think? Is he a thief, or a genius? Write it in the comments. And if you want a soccer story, that sounds like a lie, but is true: a team, that won at five thousand to one. It's here on the channel.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -620, 0.93], "snd": [["cc0:question", "thief", 0.4]], "items": [
+     ["host", {"x": -560, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["kai", {"x": 560, "s": 1.05, "pose": [[0, "shrug"], ["genius", "up"]], "face": "smug", "flip": 1}],
+     ["text", {"s": "THIEF?", "x": -300, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "thief", "to": "genius"}],
+     ["text", {"s": "GENIUS?", "x": 300, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "genius"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -620, 0.93], "snd": [["cc0:question", "lie", 0.35]], "items": [
+     ["host", {"x": 0, "y": 60, "size": 1000}],
+     ["bubble", {"s": "A LIE? NO. TRUE!", "x": 520, "y": -1090, "px": 130, "pop": 1, "tail": -1, "at": "true"}]]},
+    {"at": "team", "bg": {"place": "pitch", "time": "dusk"}, "cam": [0, -640, 0.93], "snd": [["crowd", "five", 0.5]], "items": [
+     ["fox", {"x": -420, "s": 1.1, "pose": "cheer", "face": "yell"}],
+     ["fox2", {"x": 320, "s": 1.08, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["trophy", {"x": -50, "y": -60, "s": 1.05}],
+     ["confetti", {}],
+     ["text", {"s": "5000 TO 1", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "five"}]]}]}
+ ]
+}
