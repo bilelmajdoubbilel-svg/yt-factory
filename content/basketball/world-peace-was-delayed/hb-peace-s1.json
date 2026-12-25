@@ -5,62 +5,756 @@
  "id": "hb-peace-s1",
  "title": "A Court DELAYED World Peace. Over Traffic Tickets. #shorts",
  "summary": "In 2011 Ron Artest asked a court to change his name to Metta World Peace. The ruling was postponed for three weeks because of his unpaid traffic tickets.",
- "tags": ["metta world peace", "ron artest", "name change", "los angeles lakers", "funny nba stories", "2011", "nba history", "basketball stories"],
+ "tags": [
+  "metta world peace",
+  "ron artest",
+  "name change",
+  "los angeles lakers",
+  "funny nba stories",
+  "2011",
+  "nba history",
+  "basketball stories"
+ ],
  "sources": [
   "The outstanding traffic warrants, the new date, the barbecue (theGrio): https://thegrio.com/2011/08/26/ron-artest-name-change-delayed-due-to-ticket-issue",
   "Approved in September (ESPN): https://www.espn.com/espn/wire/_/section/nba/id/6977785",
   "The longest ban (Guinness World Records): https://guinnessworldrecords.com/world-records/80825-longest-nba-suspension-for-an-on-court-incident"
  ],
- "thumbnail": {"words": [["WORLD PEACE", "white"], ["DELAYED!", "yellow"]], "colors": ["#1F7A4A", "#0A2A1A"], "items": [["rs", {"x": -130, "s": 0.93, "pose": "omg", "face": "shock"}], ["ju", {"x": 205, "s": 0.84, "flip": 1, "pose": "point", "face": "angry"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WORLD PEACE",
+    "white"
+   ],
+   [
+    "DELAYED!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1F7A4A",
+   "#0A2A1A"
+  ],
+  "items": [
+   [
+    "rs",
+    {
+     "x": -130,
+     "s": 0.93,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "ju",
+    {
+     "x": 205,
+     "s": 0.84,
+     "flip": 1,
+     "pose": "point",
+     "face": "angry"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ra": {"base": "bk-white", "c1": "#F6B93B", "leg": "#F6B93B", "num": "15", "numc": "#4A2A8E", "skin": 4, "hairc": 1, "s": 1.04},
-  "rs": {"base": "suit", "skin": 4, "hairc": 1, "s": 1.04},
-  "ju": {"base": "suit", "c1": "#26232F", "skin": 0, "hairc": 5, "glasses": 1},
-  "cp": {"base": "cop", "skin": 0, "hairc": 3, "hat": "police"},
-  "rf": {"base": "ref", "skin": 0, "hairc": 3}
+  "ra": {
+   "base": "bk-white",
+   "c1": "#F6B93B",
+   "leg": "#F6B93B",
+   "num": "15",
+   "numc": "#4A2A8E",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.04
+  },
+  "rs": {
+   "base": "suit",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.04
+  },
+  "ju": {
+   "base": "suit",
+   "c1": "#26232F",
+   "skin": 0,
+   "hairc": 5,
+   "glasses": 1
+  },
+  "cp": {
+   "base": "cop",
+   "skin": 0,
+   "hairc": 3,
+   "hat": "police"
+  },
+  "rf": {
+   "base": "ref",
+   "skin": 0,
+   "hairc": 3
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A judge stops world peace. Because somebody didn't pay his tickets! And yes, this is real.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "stops", "snd": [["cc0:stamp-thud", "stops", 0.9], ["cc0:paper-handle-1", "tickets", 0.7]], "items": [
-     ["ju", {"x": -210, "s": 1.03, "pose": [[0, "point"], ["real", "shrug"]], "face": "angry"}],
-     ["rs", {"x": 200, "s": 1.03, "flip": 1, "pose": [[0, "stand"], ["stops", "omg"]], "face": [[0, "happy"], ["stops", "shock"]]}],
-     ["text", {"s": "STOP!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "to": "because"}],
-     ["paper", {"x": 0, "y": -430, "w": 240, "h": 300, "head": "TICKET", "px": 60, "rows": 3, "at": "tickets"}]]}]},
-  {"type": "toon", "narration": "This is Ron Artest. A great player. But also famous for the biggest fight in NBA history. They banned him for the rest of the season!", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "snd": [["cc0:impact-soft-3", "fight", 0.7], ["whistle", "banned", 0.8]], "items": [
-     ["ra", {"x": -170, "s": 1.05, "pose": [[0, "goalie"], ["fight", "cross"], ["banned", "sad"]], "face": [[0, "focus"], ["fight", "angry"], ["banned", "sad"]]}],
-     ["rf", {"x": 230, "s": 1, "flip": 1, "at": "banned", "slide": "r", "pose": "point", "face": "angry"}],
-     ["text", {"s": "RON ARTEST", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "to": "fight"}],
-     ["text", {"s": "BANNED!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "banned"}]]}]},
-  {"type": "toon", "narration": "Years later, he's calmer. And he has an idea. He wants a new name. World Peace!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "hit": "peace", "snd": [["cc0:success-bell", "idea", 0.6], ["cc0:success-1", "peace", 0.6]], "items": [
-     ["ra", {"x": -60, "s": 1.08, "pose": [[0, "hips"], ["idea", "up"], ["peace", "arms"]], "face": [[0, "smug"], ["peace", "happy"]]}],
-     ["text", {"s": "NEW NAME?", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "new", "to": "peace"}],
-     ["text", {"s": "WORLD PEACE!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "peace"}]]}]},
-  {"type": "toon", "narration": "First name: Metta. That means kindness. Last name: World Peace. He even plans a barbecue, to celebrate!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "snd": [["cc0:pencil-write", 0.3, 0.6], ["cc0:pop-1", "barbecue", 0.6]], "items": [
-     ["ra", {"x": -190, "s": 1.03, "pose": [[0, "hold"], ["barbecue", "cheer"]], "face": "happy"}],
-     ["paper", {"x": 170, "y": -420, "w": 440, "h": 420, "head": "NAME:|METTA|WORLD PEACE", "px": 62, "rows": 1, "to": "barbecue"}],
-     ["fire", {"x": 230, "y": 0, "s": 0.55, "at": "barbecue"}],
-     ["text", {"s": "BBQ TIME!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "barbecue"}]]}]},
-  {"type": "toon", "narration": "August {2011|twenty eleven}. The court looks at his papers. Fine... wait. You have unpaid tickets, sir! World peace has to wait.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "tickets", "snd": [["cc0:page-turn", 0.3, 0.6], ["cc0:stamp-thud", "world", 0.9]], "items": [
-     ["table", {"x": 200, "y": 10, "w": 420, "h": 300}],
-     ["ju", {"x": 220, "s": 1.02, "flip": 1, "pose": [[0, "read"], ["tickets", "point"]], "face": [[0, "focus"], ["tickets", "angry"]]}],
-     ["rs", {"x": -200, "s": 1.03, "pose": [[0, "cheer"], ["tickets", "omg"]], "face": [[0, "happy"], ["tickets", "shock"]]}],
-     ["text", {"s": "WAIT...", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "wait", "to": "world"}],
-     ["text", {"s": "NOT TODAY!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "world"}]]}]},
-  {"type": "toon", "narration": "Three weeks later, it's official! Now his shirt says: World Peace. And the referee has to say: foul on World Peace!", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "snd": [["cc0:stamp-thud", "official", 0.7], ["whistle", "foul", 0.8]], "items": [
-     ["ra", {"x": -170, "s": 1.05, "pose": [[0, "arms"], ["foul", "shrug"]], "face": [[0, "happy"], ["foul", "shy"]]}],
-     ["rf", {"x": 220, "s": 1, "flip": 1, "at": "referee", "slide": "r", "pose": "point", "face": "flat"}],
-     ["text", {"s": "OFFICIAL!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "official", "to": "foul"}],
-     ["bubble", {"s": "FOUL!", "x": 130, "y": -1130, "px": 170, "pop": 1, "at": "foul", "tail": 1}]]}]},
-  {"type": "toon", "narration": "So the world can have peace. You just have to pay your tickets first! Because if you don't...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "snd": [["cc0:cash-register-cha-ching", "pay", 0.7]], "items": [
-     ["cp", {"x": 220, "s": 1.02, "flip": 1, "pose": "point", "face": "angry"}],
-     ["rs", {"x": -180, "s": 1.05, "pose": [[0, "arms"], ["pay", "shrug"]], "face": [[0, "happy"], ["pay", "shy"]]}],
-     ["text", {"s": "PEACE!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "to": "pay"}],
-     ["text", {"s": "PAY FIRST!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "pay"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A judge stops world peace. Because somebody didn't pay his tickets! And yes, this is real.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "stops",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "stops",
+       0.9
+      ],
+      [
+       "cc0:paper-handle-1",
+       "tickets",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ju",
+       {
+        "x": -210,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "real",
+          "shrug"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "rs",
+       {
+        "x": 200,
+        "s": 1.03,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "stops",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "stops",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOP!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "to": "because"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -430,
+        "w": 240,
+        "h": 300,
+        "head": "TICKET",
+        "px": 60,
+        "rows": 3,
+        "at": "tickets"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "This is Ron Artest. A great player. But also famous for the biggest fight in NBA history. They banned him for the rest of the season!",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "snd": [
+      [
+       "cc0:impact-soft-3",
+       "fight",
+       0.7
+      ],
+      [
+       "whistle",
+       "banned",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ra",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "fight",
+          "cross"
+         ],
+         [
+          "banned",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fight",
+          "angry"
+         ],
+         [
+          "banned",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "rf",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "at": "banned",
+        "slide": "r",
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RON ARTEST",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "to": "fight"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANNED!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "banned"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Years later, he's calmer. And he has an idea. He wants a new name. World Peace!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8E6BFF",
+       "#2A1460"
+      ]
+     },
+     "hit": "peace",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "idea",
+       0.6
+      ],
+      [
+       "cc0:success-1",
+       "peace",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ra",
+       {
+        "x": -60,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "idea",
+          "up"
+         ],
+         [
+          "peace",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "peace",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEW NAME?",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "new",
+        "to": "peace"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORLD PEACE!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "peace"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "First name: Metta. That means kindness. Last name: World Peace. He even plans a barbecue, to celebrate!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F9A6A",
+       "#0E3A28"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pencil-write",
+       0.3,
+       0.6
+      ],
+      [
+       "cc0:pop-1",
+       "barbecue",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ra",
+       {
+        "x": -190,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "barbecue",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 170,
+        "y": -420,
+        "w": 440,
+        "h": 420,
+        "head": "NAME:|METTA|WORLD PEACE",
+        "px": 62,
+        "rows": 1,
+        "to": "barbecue"
+       }
+      ],
+      [
+       "fire",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.55,
+        "at": "barbecue"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BBQ TIME!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "barbecue"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "August {2011|twenty eleven}. The court looks at his papers. Fine... wait. You have unpaid tickets, sir! World peace has to wait.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "tickets",
+     "snd": [
+      [
+       "cc0:page-turn",
+       0.3,
+       0.6
+      ],
+      [
+       "cc0:stamp-thud",
+       "world",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 200,
+        "y": 10,
+        "w": 420,
+        "h": 300
+       }
+      ],
+      [
+       "ju",
+       {
+        "x": 220,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "tickets",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "tickets",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "rs",
+       {
+        "x": -200,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "tickets",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "tickets",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT...",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "wait",
+        "to": "world"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT TODAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "world"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Three weeks later, it's official! Now his shirt says: World Peace. And the referee has to say: foul on World Peace!",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "official",
+       0.7
+      ],
+      [
+       "whistle",
+       "foul",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ra",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "foul",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "foul",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "rf",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "at": "referee",
+        "slide": "r",
+        "pose": "point",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OFFICIAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "official",
+        "to": "foul"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "FOUL!",
+        "x": 130,
+        "y": -1130,
+        "px": 170,
+        "pop": 1,
+        "at": "foul",
+        "tail": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the world can have peace. You just have to pay your tickets first! Because if you don't...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#12265A"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "pay",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "cp",
+       {
+        "x": 220,
+        "s": 1.02,
+        "flip": 1,
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "rs",
+       {
+        "x": -180,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "pay",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "pay",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PEACE!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "to": "pay"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PAY FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "pay"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "hb-peace-s1.narrator.mp3",
+  "words": "hb-peace-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
