@@ -1,0 +1,635 @@
+{
+ "format": "long",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-ceiling-l1",
+ "title": "Down 3-1 to the BEST Team Ever. Then They Hid the Money.",
+ "summary": "June 2016: LeBron James and the Cavaliers are one loss from the end, against a team with 73 wins. Their coach takes $100 from everybody and hides it in the ceiling of the enemy's building. The true story of the greatest comeback in the NBA Finals.",
+ "intro_chapter": "Money in the enemy's ceiling",
+ "tags": ["lebron james", "2016 nba finals", "cleveland cavaliers", "golden state warriors", "the block", "kyrie irving", "stephen curry", "3-1 comeback", "tyronn lue", "jr smith", "draymond green", "basketball history", "basketball stories", "nba documentary"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 3, "mood": "cold"}, {"scene": 7, "mood": "bright"}, {"scene": 11, "mood": "drive"}, {"scene": 16, "mood": "tension"}, {"scene": 21, "mood": "drive"}, {"scene": 25, "mood": "tension"}, {"scene": 28, "mood": "bright"}],
+ "sources": [
+  "The whole series: scores, Green's swipe, 41 and 41, 'I'm nothing without this city', a million people (NBA.com): https://www.nba.com/news/history-top-moments-cavaliers-erase-3-1-deficit-2016-finals",
+  "The money in the ceiling, more than $5,000, the fine, 'I'm still looking for my money' (Fox News): https://www.foxnews.com/sports/lue-reveals-motivating-cavs-during-nba-finals-with-money",
+  "'Bron, you've got to be better than this' and 'is he telling the truth?' (CBS Sports, from Lee Jenkins in SI): https://www.cbssports.com/nba/news/tyronn-lue-laid-into-lebron-in-game-7-of-nba-finals-and-the-king-didnt-like-it",
+  "The Block: 20 mph, 11 feet 5 inches, 0.15 and 0.2 seconds (ESPN): https://www.espn.com/nba/playoffs/2016/story/_/id/16544563/nba-finals-2016-oral-history-lebron-chasedown-block",
+  "'Do not get on the plane' (Cavaliers Nation, from Phil Handy): https://cavaliersnation.com/2024/06/16/2016-cavs-players-were-told-they-werent-welcome-on-flight-to-golden-state-unless-they-believed-they-could-win-game-5/amp/",
+  "The mouthpiece, the Cavs in 2015 (Cavs.com): https://www.nba.com/cavaliers/features/championship-210621",
+  "Kyrie calls Kobe (CBS Sports): https://www.cbssports.com/nba/news/kyrie-irving-facetimed-kobe-bryant-after-cavs-won-championship",
+  "Steals, blocks and all the other categories (Guinness World Records): https://www.guinnessworldrecords.com/world-records/433047-first-player-to-lead-all-five-statistical-categories-in-an-nba-finals-series",
+  "The Ultimate Warrior shirt (NBC Sports Bay Area): https://www.nbcsportsbayarea.com/nba/golden-state-warriors/lebron-brings-trophy-to-cleveland-in-ultimate-warrior-shirt/1355919/",
+  "President Obama and the shirt (Sports Illustrated): https://www.si.com/extra-mustard/2016/06/23/cleveland-cavaliers-jr-smith-shirtless-president-obama-tyronn-lue",
+  "The curse of Cleveland (Wikipedia): https://en.wikipedia.org/wiki/Cleveland_sports_curse",
+  "The owner's letter in 2010 (Yahoo Sports): https://sports.yahoo.com/2010-07-09-cleveland-cavs-owner-curses-lebron-james.html",
+  "'I'm coming home' (WKYC): https://www.wkyc.com/article/sports/nba/cavaliers/im-coming-home-revisit-lebron-james-infamous-letter/95-250422956"
+ ],
+ "thumbnail": {"words": [["3-1 DOWN", "white"], ["NO WAY!", "yellow"]], "colors": ["#8A1F3A", "#2A0612"], "items": [["leb", {"x": 84, "s": 1, "pose": "omg", "face": "scream"}]], "back": [["bill", {"x": -95, "y": -845, "s": 0.62, "r": -8}], ["bill", {"x": -80, "y": -770, "s": 0.62, "r": 6}]]},
+ "cast": {
+  "leb": {"base": "bk-red", "num": "23", "c1": "#8A1F3A", "leg": "#8A1F3A", "trim": "#F6C33A", "numc": "#F6C33A", "skin": 4, "hairc": 1, "s": 1.0},
+  "leb3": {"base": "man", "c1": "#D85A8A", "leg": "#3A3E4E", "skin": 4, "hairc": 1},
+  "lebw": {"base": "man", "c1": "#26232F", "leg": "#3A3E4E", "skin": 4, "hairc": 1},
+  "kyr": {"base": "bk-red", "num": "2", "c1": "#8A1F3A", "leg": "#8A1F3A", "trim": "#F6C33A", "numc": "#F6C33A", "skin": 3, "hairc": 1},
+  "lov": {"base": "bk-red", "num": "0", "c1": "#8A1F3A", "leg": "#8A1F3A", "trim": "#F6C33A", "numc": "#F6C33A", "skin": 0, "hairc": 3},
+  "jrs": {"base": "bk-red", "num": "5", "c1": "#8A1F3A", "leg": "#8A1F3A", "trim": "#F6C33A", "numc": "#F6C33A", "skin": 3, "hairc": 1},
+  "jrs2": {"base": "man", "c1": "#A8714A", "leg": "#26232F", "skin": 3, "hairc": 1},
+  "jjo": {"base": "bk-red", "num": "1", "c1": "#8A1F3A", "leg": "#8A1F3A", "trim": "#F6C33A", "numc": "#F6C33A", "skin": 4, "hat": "bald", "hairc": 1},
+  "lue": {"base": "suit", "skin": 4, "hat": "bald", "hairc": 1},
+  "as1": {"base": "suit", "skin": 0, "hairc": 5, "glasses": 1},
+  "wsh": {"base": "man", "c1": "#5A7AA8", "leg": "#3A3E4E", "skin": 1, "hairc": 5},
+  "cur": {"base": "bk-white", "num": "30", "trim": "#2456C4", "numc": "#2456C4", "skin": 2, "hairc": 1},
+  "dra": {"base": "bk-white", "num": "23", "trim": "#2456C4", "numc": "#2456C4", "skin": 4, "hairc": 1},
+  "kla": {"base": "bk-white", "num": "11", "trim": "#2456C4", "numc": "#2456C4", "skin": 2, "hairc": 1},
+  "igu": {"base": "bk-white", "num": "9", "trim": "#2456C4", "numc": "#2456C4", "skin": 4, "hat": "bald", "hairc": 1},
+  "mj": {"base": "bk-red", "num": "23", "skin": 4, "hat": "bald", "hairc": 1},
+  "kob": {"base": "man", "c1": "#5A3EA8", "skin": 4, "hat": "bald", "hairc": 1},
+  "gil": {"base": "suit", "skin": 0, "hairc": 3},
+  "ste": {"base": "suit", "skin": 0, "hairc": 5, "glasses": 1},
+  "ste2": {"base": "ref", "skin": 4, "hat": "bald"},
+  "oba": {"base": "suit", "skin": 3, "hairc": 5},
+  "w1": {"base": "bk-red", "num": "7", "skin": 0, "hairc": 3},
+  "w2": {"base": "bk-red", "num": "12", "c1": "#2F7A4A", "skin": 4, "hairc": 1},
+  "w3": {"base": "bk-red", "num": "33", "c1": "#F0B429", "skin": 2, "hairc": 1},
+  "w4": {"base": "bk-red", "num": "4", "c1": "#5A3EA8", "skin": 5, "hairc": 1},
+  "fa1": {"base": "man", "c1": "#8A1F3A", "skin": 0, "hairc": 3},
+  "fa2": {"base": "woman", "c1": "#F6C33A", "skin": 3, "hat": "long", "hairc": 1},
+  "fa3": {"base": "man", "c1": "#2F6FD0", "skin": 4, "hairc": 1},
+  "fa4": {"base": "woman", "c1": "#8A1F3A", "skin": 0, "hat": "bun", "hairc": 6},
+  "fa5": {"base": "man", "c1": "#F4F6FB", "skin": 2, "hairc": 0},
+  "kd1": {"base": "kid", "c1": "#F6C33A", "skin": 1, "hairc": 2}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "There's money hidden in this ceiling. More than five thousand dollars. And this ceiling is in the building of the enemy. So if they ever want to see that money again, there's only one way. They have to come back here, and play Game Seven.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "hit": "money", "snd": [["cc0:coin-clink", "money", 0.7]], "items": [
+     ["group", {"x": 0, "y": -960, "items": [["group", {"x": -1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}]]}],
+     ["group", {"x": 0, "y": -1010, "s": 0.9, "at": "money", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}]]}],
+     ["lue", {"x": 0, "s": 1.14, "pose": [[0, "up"], ["five", "point"]], "face": "smug"}]]},
+    {"at": "more", "bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "five", 0.6]], "items": [
+     ["group", {"x": 0, "y": -960, "items": [["group", {"x": -1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}]]}],
+     ["text", {"s": "$5,000+", "x": 0, "y": -560, "px": 260, "col": "good", "pop": 1, "at": "five"}],
+     ["lue", {"x": -560, "s": 1.1, "pose": "hips", "face": "smug"}],
+     ["leb", {"x": 560, "s": 1.2, "pose": [[0, "think"], ["enemy", "omg"]], "face": [[0, "flat"], ["enemy", "shock"]], "flip": 1}]]},
+    {"at": "and", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "enemy", 0.5]], "items": [
+     ["cur", {"x": -420, "s": 1.06, "pose": "cross", "face": "smug"}],
+     ["dra", {"x": 0, "s": 1.14, "pose": "cross", "face": "angry"}],
+     ["kla", {"x": 420, "s": 1.12, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "THE ENEMY", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "enemy"}]]},
+    {"at": "so", "bg": {"place": "dark", "col": "#F0B429"}, "cam": [0, -640, 0.9], "hit": "game", "snd": [["cc0:stinger-hit-short", "game", 0.6]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["seven", "angry"]], "y": 760}],
+     ["text", {"s": "GAME 7", "x": 0, "y": -1090, "px": 290, "col": "cap", "pop": 1, "at": "game"}]]}]},
+  {"type": "toon", "narration": "There's just one problem. It's three to one. One more loss, and it's over. In the history of the NBA Finals, thirty-two teams were down three to one. And do you know, how many of them came back? Zero. Not one. Ever.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "problem", 0.5]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": 0, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "CAVS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "WARRIORS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["leb", {"x": -820, "s": 1.16, "pose": "down", "face": "sad"}],
+     ["cur", {"x": 820, "s": 1.02, "pose": "arms", "face": "happy", "flip": 1}],
+     ["text", {"s": "3 TO 1", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "three"}]]},
+    {"at": "in", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.91], "snd": [["cc0:pop-1", "thirty-two", 0.5]], "items": [
+     ["w1", {"x": -900, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w2", {"x": -643, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w3", {"x": -386, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w4", {"x": -129, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w1", {"x": 128, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w2", {"x": 385, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w3", {"x": 642, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w4", {"x": 899, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -40}],
+     ["w1", {"x": -900, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["w2", {"x": -643, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["w3", {"x": -386, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["w4", {"x": -129, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["w1", {"x": 128, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["w2", {"x": 385, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["w3", {"x": 642, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["w4", {"x": 899, "s": 0.5, "pose": [[0, "stand"], ["zero", "down"]], "face": [[0, "worry"], ["zero", "sad"]], "y": -370}],
+     ["text", {"s": "32 TEAMS", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "thirty-two"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "zero", "snd": [["cc0:question", "many", 0.4], ["cc0:stinger-hit-short", "zero", 0.6]], "items": [
+     ["leb", {"x": -560, "s": 1.16, "pose": [[0, "think"], ["zero", "omg"]], "face": [[0, "worry"], ["zero", "shock"]]}],
+     ["text", {"s": "0", "x": 240, "y": -380, "px": 420, "col": "bad", "at": "zero", "pop": 1}],
+     ["text", {"s": "CAME BACK", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "zero"}]]}]},
+  {"type": "toon", "narration": "And they're not playing just anybody. They're playing the team, with the most wins of all time. This is the story of a man, who broke a city's heart, and came back to fix it. Of one little punch, that changed everything. Of a run, across the whole court, for one single ball. And of a guy, who forgot to wear a shirt. For days.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "most", 0.5]], "items": [
+     ["cur", {"x": -560, "s": 1.06, "pose": "arms", "face": "happy"}],
+     ["kla", {"x": 0, "s": 1.12, "pose": "hips", "face": "smug"}],
+     ["dra", {"x": 560, "s": 1.14, "pose": "arms", "face": "yell", "flip": 1}],
+     ["text", {"s": "BEST TEAM EVER?", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "most"}]]},
+    {"at": "this", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-calm-pad", "heart", 0.5]], "items": [
+     ["leb", {"x": -120, "s": 1.16, "pose": [[0, "walk"], ["came", "hold"]], "face": "sad"}],
+     ["fa1", {"x": 420, "s": 1.0, "pose": [[0, "stand"], ["heart", "cover"]], "face": "sad", "flip": 1}],
+     ["text", {"s": "SORRY...", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "broke"}]]},
+    {"at": "of#3", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:impact-soft-2", "punch", 0.8]], "items": [
+     ["dra", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "angry"], ["changed", "shock"]], "y": 760}],
+     ["text", {"s": "OUCH!", "x": 0, "y": -1090, "px": 270, "col": "bad", "pop": 1, "at": "punch"}]]},
+    {"at": "of#4", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-medium-1s", "run", 0.6]], "items": [
+     ["leb", {"x": [["start", -1100], ["ball", 300]], "s": 1.16, "pose": "run", "face": "yell"}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["start", "ball", [-200, -500], [820, -900], 160]}],
+     ["group", {"x": 540, "y": 0, "items": [["hoop", {}]]}],
+     ["text", {"s": "RUN!!!", "x": 0, "y": -1090, "px": 270, "col": "good", "pop": 1, "at": "court"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-sax-short", "shirt", 0.6]], "items": [
+     ["jrs2", {"x": 0, "s": 1.14, "pose": [[0, "shrug"], ["days", "arms"]], "face": [[0, "happy"], ["days", "yell"]]}],
+     ["text", {"s": "NO SHIRT", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "shirt"}]]}]},
+  {"type": "toon", "narration": "Cleveland, Ohio. The city has three big teams. Football, baseball, basketball. And since {1964|nineteen sixty-four}, not one of them has won a title. Not one! People say, there's a curse on this city. And every disaster even has its own name. The Drive. The Fumble. The Shot.", "chapter": "The unluckiest city", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "football", 0.4], ["cc0:pop-2", "baseball", 0.4], ["cc0:pop-1", "basketball", 0.4]], "items": [
+     ["fa1", {"x": -600, "s": 1.0, "pose": [[0, "wave"], ["not", "cover"]], "face": [[0, "happy"], ["not", "sad"]]}],
+     ["ball", {"kind": "football", "x": -160, "y": -420, "size": 90, "at": "football", "pop": 1}],
+     ["ball", {"kind": "baseball", "x": 120, "y": -420, "size": 74, "at": "baseball", "pop": 1}],
+     ["ball", {"kind": "hoops", "x": 420, "y": -420, "size": 96, "at": "basketball", "pop": 1}],
+     ["fa3", {"x": 800, "s": 1.0, "pose": [[0, "stand"], ["not", "down"]], "face": [[0, "flat"], ["not", "sad"]], "flip": 1}],
+     ["text", {"s": "CLEVELAND", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": 0, "to": "since"}],
+     ["text", {"s": "SINCE 1964", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "since"}]]},
+    {"at": "people", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "curse", 0.6]], "items": [
+     ["rain", {}],
+     ["fa1", {"x": -560, "s": 1.0, "pose": "cover", "face": "sad"}],
+     ["fa2", {"x": 0, "s": 1.0, "pose": "shiver", "face": "sad"}],
+     ["fa3", {"x": 560, "s": 1.0, "pose": "down", "face": "sad", "flip": 1}],
+     ["text", {"s": "THE CURSE", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "curse"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [0, -600, 0.94], "snd": [["cc0:stamp-thud", "drive", 0.6], ["cc0:stamp-thud", "fumble", 0.6], ["cc0:stamp-thud", "shot", 0.6]], "items": [
+     ["group", {"x": -700, "y": -640, "at": "drive", "pop": 1, "r": -4, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "THE DRIVE", "x": 0, "y": -66, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -800, "at": "fumble", "pop": 1, "r": 3, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "THE FUMBLE", "x": 0, "y": -66, "px": 88, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 700, "y": -640, "at": "shot", "pop": 1, "r": -3, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "THE SHOT", "x": 0, "y": -66, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["fa1", {"x": 0, "s": 0.98, "pose": "cover", "face": "hurt", "y": 60}]]}]},
+  {"type": "toon", "narration": "Then, in {2010|twenty ten}, comes the worst one. The Decision. LeBron James was born right around the corner. He's the best player in the world. And live on TV, he says: I'm leaving. I'm going to Miami. In Cleveland, fans burn his shirt in the street. And the owner of the team writes an angry letter: we'll win a title, before he does!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "decision", "snd": [["cc0:stinger-serious-low", "decision", 0.6], ["cc0:pop-1", "leaving", 0.5]], "items": [
+     ["leb3", {"x": 0, "s": 1.14, "pose": [[0, "hold"], ["leaving", "shrug"]], "face": [[0, "flat"], ["leaving", "worry"]]}],
+     ["text", {"s": "THE DECISION", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "decision", "to": "i'm"}],
+     ["text", {"s": "BYE!", "x": 0, "y": -1090, "px": 280, "col": "bad", "pop": 1, "at": "leaving"}]]},
+    {"at": "in#2", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crowd", "burn", 0.6]], "items": [
+     ["fire", {"x": 0, "y": 0, "s": 1.2}],
+     ["shirt", {"x": 0, "y": -330, "s": 0.9, "col": "#8A1F3A", "num": "23", "numc": "#F6C33A"}],
+     ["fa1", {"x": -560, "s": 1.0, "pose": "point", "face": "angry"}],
+     ["fa4", {"x": 560, "s": 1.0, "pose": "yell", "face": "angry", "flip": 1}],
+     ["text", {"s": "NOOOO!", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "burn"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:keyboard-typing-1s", "writes", 0.7], ["cc0:stamp-thud", "before", 0.6]], "items": [
+     ["gil", {"x": -300, "s": 1.1, "pose": [[0, "read"], ["before", "point"]], "face": "angry"}],
+     ["table", {"x": -300, "y": 40, "w": 460, "h": 230, "col": "#8A5A34"}],
+     ["bubble", {"s": "BEFORE HE|DOES!!!", "x": 480, "y": -960, "px": 150, "pop": 1, "tail": -1, "at": "before"}]]}]},
+  {"type": "toon", "narration": "Well. In Miami, LeBron wins a title. And then, he wins another one. And Cleveland, without him? They win absolutely nothing. But in the summer of {2014|twenty fourteen}, LeBron writes a letter, too. And in it, he says: in Northeast Ohio, nothing is given. Everything is earned. And the last line is: I'm coming home!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "title", 0.5], ["cc0:success-2", "another", 0.5]], "items": [
+     ["leb3", {"x": 0, "s": 1.14, "pose": "arms", "face": "yell"}],
+     ["trophy", {"x": -560, "y": 0, "s": 1.3, "at": "title", "pop": 1}],
+     ["trophy", {"x": 560, "y": 0, "s": 1.3, "at": "another", "pop": 1}],
+     ["text", {"s": "1", "x": -560, "y": -760, "px": 200, "col": "cap", "pop": 1, "at": "title"}],
+     ["text", {"s": "2", "x": 560, "y": -760, "px": 200, "col": "cap", "pop": 1, "at": "another"}]]},
+    {"at": "and#2", "bg": {"place": "street", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "nothing", 0.5]], "items": [
+     ["gil", {"x": 0, "s": 1.08, "pose": "shrug", "face": "sad"}],
+     ["rain", {}],
+     ["text", {"s": "NOTHING.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "nothing"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "writes", 0.6]], "items": [
+     ["leb3", {"x": -420, "s": 1.14, "pose": [[0, "read"], ["everything", "point"]], "face": [[0, "focus"], ["everything", "smug"]]}],
+     ["table", {"x": -420, "y": 40, "w": 460, "h": 230, "col": "#8A5A34"}],
+     ["stage", {"x": 460, "y": -200, "w": 760, "h": 760, "col": "#FFF6E2"}],
+     ["text", {"s": "NOTHING", "x": 460, "y": -760, "px": 120, "col": "#26232F", "sw": 0, "pop": 0, "at": "nothing#2"}],
+     ["text", {"s": "IS GIVEN.", "x": 460, "y": -610, "px": 120, "col": "#26232F", "sw": 0, "pop": 0, "at": "nothing#2"}],
+     ["text", {"s": "EVERYTHING", "x": 460, "y": -430, "px": 108, "col": "#C2322B", "sw": 0, "pop": 0, "at": "everything"}],
+     ["text", {"s": "IS EARNED.", "x": 460, "y": -290, "px": 108, "col": "#C2322B", "sw": 0, "pop": 0, "at": "everything"}]]},
+    {"at": "last", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "hit": "home", "snd": [["crowd", "coming", 0.8]], "items": [
+     ["leb", {"x": [["start", -700], ["home", 0]], "s": 1.16, "pose": [[0, "walk"], ["home", "arms"]], "face": "happy"}],
+     ["fa1", {"x": -760, "s": 1.0, "pose": "cheer", "face": "yell"}],
+     ["fa3", {"x": 760, "s": 1.0, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["text", {"s": "I'M HOME!", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "coming"}]]}]},
+  {"type": "toon", "narration": "Did you ever leave somebody, and then come back with a really good letter? Then subscribe. It's free. And I promise: nobody has to burn a shirt.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.6], ["cc0:pop-2", "promise", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1040, "px": 170, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["bubble", {"s": "NO FIRE, PLEASE.", "x": 500, "y": -760, "px": 110, "pop": 1, "tail": -1, "at": "promise"}]]}]},
+  {"type": "toon", "narration": "Year one. LeBron takes them straight to the Finals. Against the Golden State Warriors. But then, his two best teammates get hurt. Kevin Love. Out. Kyrie Irving. Out. He fights almost alone. And he loses.", "chapter": "The best team ever", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "finals", 0.6]], "items": [
+     ["leb", {"x": 0, "s": 1.18, "pose": [[0, "run"], ["finals", "arms"]], "face": "yell"}],
+     ["text", {"s": "THE FINALS!", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "finals"}]]},
+    {"at": "but", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stamp-thud", "out", 0.6], ["cc0:stamp-thud", "out#2", 0.6]], "items": [
+     ["leb", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["two", "shrug"]], "face": [[0, "smug"], ["two", "worry"]]}],
+     ["lov", {"x": -560, "s": 1.14, "pose": [[0, "hips"], ["love", "cover"]], "face": [[0, "happy"], ["love", "hurt"]]}],
+     ["kyr", {"x": 560, "s": 1.02, "pose": [[0, "hips"], ["irving", "cover"]], "face": [[0, "happy"], ["irving", "hurt"]], "flip": 1}],
+     ["text", {"s": "OUT", "x": -560, "y": -960, "px": 200, "col": "bad", "pop": 1, "at": "out"}],
+     ["text", {"s": "OUT", "x": 560, "y": -960, "px": 200, "col": "bad", "pop": 1, "at": "out#2"}]]},
+    {"at": "he", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "loses", 0.6]], "items": [
+     ["leb", {"x": -620, "s": 1.18, "pose": [[0, "dip"], ["loses", "down"]], "face": [[0, "focus"], ["loses", "sad"]]}],
+     ["cur", {"x": 100, "s": 1.04, "pose": "hips", "face": "smug", "flip": 1}],
+     ["kla", {"x": 420, "s": 1.1, "pose": "hips", "face": "smug", "flip": 1}],
+     ["dra", {"x": 740, "s": 1.12, "pose": "hips", "face": "smug", "flip": 1}],
+     ["text", {"s": "1 VS 3", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "alone"}]]}]},
+  {"type": "toon", "narration": "Year two. Same Finals. Same two teams. But now, everybody's healthy. And now, the Warriors are a monster. They've won seventy-three games. Seventy-three! Not even Michael Jordan's Bulls did that. And Steph Curry is the first MVP in history, who got every single vote.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "two", 0.5]], "items": [
+     ["leb", {"x": -460, "s": 1.18, "pose": "cross", "face": "focus"}],
+     ["cur", {"x": 460, "s": 1.04, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "ROUND 2", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "same"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "seventy-three#2", "snd": [["cc0:success-1", "seventy-three", 0.5], ["cc0:success-2", "seventy-three#2", 0.5]], "items": [
+     ["text", {"s": "73", "x": -380, "y": -420, "px": 420, "col": "good", "at": "seventy-three", "pop": 1}],
+     ["text", {"s": "WINS", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "games"}],
+     ["cur", {"x": 520, "s": 1.06, "pose": [[0, "hips"], ["games", "arms"]], "face": "happy", "flip": 1}]]},
+    {"at": "not", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:question", "did", 0.5]], "items": [
+     ["mj", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "smug"], ["did", "shock"]], "y": 760}],
+     ["text", {"s": "72 WINS", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "not"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "every", 0.6]], "items": [
+     ["cur", {"x": -460, "s": 1.08, "pose": [[0, "stand"], ["every", "arms"]], "face": "happy"}],
+     ["group", {"x": 240, "y": -160, "at": "every+0.0", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "CURRY", "x": 0, "y": -66, "px": 100, "col": "#2456C4", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 680, "y": -160, "at": "every+0.12", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "CURRY", "x": 0, "y": -66, "px": 100, "col": "#2456C4", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 240, "y": -430, "at": "every+0.24", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "CURRY", "x": 0, "y": -66, "px": 100, "col": "#2456C4", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 680, "y": -430, "at": "every+0.36", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "CURRY", "x": 0, "y": -66, "px": 100, "col": "#2456C4", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 240, "y": -700, "at": "every+0.48", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "CURRY", "x": 0, "y": -66, "px": 100, "col": "#2456C4", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 680, "y": -700, "at": "every+0.6", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "CURRY", "x": 0, "y": -66, "px": 100, "col": "#2456C4", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "EVERY VOTE!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "single"}]]}]},
+  {"type": "toon", "narration": "Game one. Cleveland loses. Game two. Cleveland loses by thirty-three points! Game three. At home. They win by thirty. Wait. Is there hope? Game four. Lost. Three to one. And that's it. Everybody goes home. Except, that something happens, in the last minutes of that game.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.91], "snd": [["cc0:stamp-thud", "loses", 0.6], ["cc0:stamp-thud", "thirty-three", 0.6], ["cc0:success-1", "win", 0.5], ["cc0:stamp-thud", "lost", 0.7]], "items": [
+     ["group", {"x": -900, "y": -560, "at": "loses", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "LOST", "x": 0, "y": -66, "px": 120, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": -300, "y": -560, "at": "thirty-three", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "-33!", "x": 0, "y": -66, "px": 120, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 300, "y": -560, "at": "win", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "+30!", "x": 0, "y": -66, "px": 120, "col": "#1F8A4A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 900, "y": -560, "at": "lost", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "LOST", "x": 0, "y": -66, "px": 120, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "GAME 1", "x": -900, "y": -900, "px": 120, "col": "cap", "pop": 1, "at": "one"}],
+     ["text", {"s": "GAME 2", "x": -300, "y": -900, "px": 120, "col": "cap", "pop": 1, "at": "two"}],
+     ["text", {"s": "GAME 3", "x": 300, "y": -900, "px": 120, "col": "cap", "pop": 1, "at": "three"}],
+     ["text", {"s": "GAME 4", "x": 900, "y": -900, "px": 120, "col": "cap", "pop": 1, "at": "four"}],
+     ["leb", {"x": 0, "s": 1.02, "pose": [[0, "stand"], ["win", "arms"], ["lost", "down"]], "face": [[0, "sad"], ["win", "yell"], ["lost", "sad"]], "y": 60}]]},
+    {"at": "and", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "everybody", 0.5]], "items": [
+     ["fa1", {"x": -420, "s": 1.0, "pose": "walk", "face": "sad"}],
+     ["fa2", {"x": 0, "s": 1.0, "pose": "walk", "face": "sad"}],
+     ["fa3", {"x": 420, "s": 1.0, "pose": "walk", "face": "sad"}],
+     ["text", {"s": "IT'S OVER", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "everybody"}]]},
+    {"at": "except", "bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "something", 0.6]], "items": [
+     ["leb", {"x": -300, "s": 1.18, "pose": [[0, "stand"]], "face": "flat"}],
+     ["dra", {"x": 300, "s": 1.12, "pose": [[0, "stand"], ["happens", "point"]], "face": "angry", "flip": 1}],
+     ["text", {"s": "WAIT...", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "except"}]]}]},
+  {"type": "toon", "narration": "Draymond Green falls down. LeBron just steps over him. Like he's a wet towel. Green gets angry. He swings his arm. And he hits LeBron. Down there. Ouch. The league watches the video again. And again. And then, they say: that's one too many this year. Green is out, for Game Five.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "falls", 0.7], ["cc0:stinger-pizzicato-short", "towel", 0.5]], "items": [
+     ["dra", {"x": -60, "s": 1.1, "pose": "lie", "face": "worry", "y": -20}],
+     ["leb", {"x": [["start", -700], ["towel", 360]], "s": 1.18, "pose": "walk", "face": "smug", "y": [["start", 0], ["steps", -160], ["towel", 0]]}],
+     ["text", {"s": "EXCUSE ME.", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "steps"}]]},
+    {"at": "green#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "hit": "there", "snd": [["cc0:whoosh-short", "swings", 0.7], ["cc0:impact-soft-2", "hits", 0.8]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["there", "hurt"]], "y": 760}],
+     ["text", {"s": "DOWN THERE?!", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "there"}]]},
+    {"at": "the", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "again", 0.5], ["cc0:switch-1", "again#2", 0.5]], "items": [
+     ["ste", {"x": -420, "s": 1.08, "pose": [[0, "think"], ["many", "point"]], "face": [[0, "focus"], ["many", "angry"]]}],
+     ["tv", {"x": 420, "y": -320, "s": 1.05, "view": {"bg": {"place": "arena"}, "cam": [0, -520, 1.0], "items": [["dra", {"x": -60, "pose": "lie", "face": "angry", "s": 1}], ["leb", {"x": 200, "s": 1.1, "pose": "omg", "face": "hurt"}]]}}],
+     ["text", {"s": "AGAIN...", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "again", "to": "many"}]]},
+    {"at": "that's", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "out", "snd": [["cc0:stamp-thud", "out", 0.8]], "items": [
+     ["dra", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["out", "cover"]], "face": [[0, "worry"], ["out", "shock"]]}],
+     ["text", {"s": "OUT!", "x": 0, "y": -1090, "px": 290, "col": "bad", "pop": 1, "at": "out"}]]}]},
+  {"type": "toon", "narration": "In the Cavs' locker room, it's quiet. Nobody screams. Nobody throws anything. And the coach, Tyronn Lue, says only one thing. If you don't think, that we can win over there: then don't get on the plane.", "chapter": "Don't get on the plane", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "quiet", 0.6]], "items": [
+     ["jrs", {"x": -840, "s": 1.0, "pose": [[0, "down"]], "face": "sad"}],
+     ["lov", {"x": -510, "s": 1.0, "pose": [[0, "down"]], "face": "sad"}],
+     ["kyr", {"x": -180, "s": 1.0, "pose": [[0, "down"]], "face": "sad"}],
+     ["leb", {"x": 760, "s": 1.16, "pose": "cross", "face": "focus", "flip": 1}],
+     ["text", {"s": "SHHH...", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "quiet"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#F0B429"}, "cam": [0, -640, 0.9], "hit": "plane", "snd": [["cc0:stinger-serious-low", "plane", 0.6]], "items": [
+     ["lue", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["don't#2", "angry"]], "y": 760}],
+     ["bubble", {"s": "DON'T GET ON|THE PLANE.", "x": 560, "y": -1000, "px": 140, "pop": 1, "at": "plane", "tail": -1}]]}]},
+  {"type": "toon", "narration": "And you know who gets on the plane? Everybody. And LeBron James, down three to one, against the best team in the world? He looks completely calm.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-long-2s", "plane", 0.5]], "items": [
+     ["plane", {"x": 260, "y": -520, "s": 2.0}],
+     ["jrs", {"x": [["start", -1000], ["everybody", -300]], "s": 0.86, "pose": "walk", "face": "focus"}],
+     ["lov", {"x": [["start", -1260], ["everybody", -150]], "s": 0.86, "pose": "walk", "face": "focus"}],
+     ["kyr", {"x": [["start", -1520], ["everybody", 0]], "s": 0.86, "pose": "walk", "face": "focus"}],
+     ["lue", {"x": [["start", -1780], ["everybody", 150]], "s": 0.86, "pose": "walk", "face": "focus"}],
+     ["text", {"s": "EVERYBODY!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "everybody"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -640, 0.9], "snd": [["cc0:stinger-calm-pad", "calm", 0.5]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["calm", "smug"]], "y": 760}],
+     ["text", {"s": "CALM.", "x": 0, "y": -1090, "px": 270, "col": "cap", "pop": 1, "at": "calm"}]]}]},
+  {"type": "toon", "narration": "Game five. In the building of the enemy. LeBron gets the ball. Forty-one points. And Kyrie Irving? Also forty-one! Two players on the same team, with forty points each, in one Finals game. That's never happened before. And they win. Three to two.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "hit": "forty-one", "snd": [["boom", "forty-one", 0.7], ["crowd", "ball", 0.5]], "items": [
+     ["leb", {"x": [["start", -900], ["forty-one", 300]], "s": 1.18, "pose": [[0, "run"], ["forty-one", "up"]], "face": "yell"}],
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["ball", "forty-one", [-300, -500], [640, -700], 300]}],
+     ["text", {"s": "41", "x": 0, "y": -1090, "px": 330, "col": "good", "pop": 1, "at": "forty-one"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-2", "also", 0.6]], "items": [
+     ["kyr", {"x": -420, "s": 1.08, "pose": [[0, "shoot"], ["forty-one#2", "arms"]], "face": [[0, "focus"], ["forty-one#2", "yell"]]}],
+     ["leb", {"x": 420, "s": 1.18, "pose": [[0, "hips"], ["forty-one#2", "point"]], "face": [[0, "smug"], ["forty-one#2", "shock"]], "flip": 1}],
+     ["text", {"s": "41 TOO!", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "also"}]]},
+    {"at": "that's", "bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "never", 0.5], ["crowd", "win", 0.7]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": "three", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "CAVS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "WARRIORS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["fa1", {"x": -840, "s": 1.0, "pose": "cheer", "face": "yell"}],
+     ["fa3", {"x": 840, "s": 1.0, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["text", {"s": "FIRST TIME EVER", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "never", "to": "three"}]]}]},
+  {"type": "toon", "narration": "But the coach isn't finished. He goes from player to player, and says: a hundred dollars, please. From everybody! From the assistants. From the guy, who washes the shirts. More than five thousand dollars. Then he wraps it all up. He pushes up a piece of the ceiling. And he hides the money inside.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "please", 0.6]], "items": [
+     ["lue", {"x": [["start", -700], ["please", -240]], "s": 1.1, "pose": [[0, "walk"], ["hundred", "grab"]], "face": "smug"}],
+     ["leb", {"x": 360, "s": 1.2, "pose": [[0, "stand"], ["please", "shrug"]], "face": [[0, "happy"], ["please", "shock"]], "flip": 1}],
+     ["bill", {"x": 60, "y": -560, "s": 1.2, "at": "hundred", "pop": 1}],
+     ["text", {"s": "$100, PLEASE!", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "please"}]]},
+    {"at": "from#2", "bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.91], "snd": [["cc0:pop-1", "everybody", 0.5], ["cc0:pop-2", "guy", 0.5], ["cc0:coin-clink", "five", 0.7]], "items": [
+     ["kyr", {"x": -840, "s": 1.02, "pose": "hold", "face": "worry"}],
+     ["jrs", {"x": -420, "s": 1.02, "pose": "hold", "face": "worry"}],
+     ["as1", {"x": 0, "s": 1.02, "pose": "hold", "face": "worry"}],
+     ["wsh", {"x": 420, "s": 1.02, "pose": "hold", "face": "worry"}],
+     ["lov", {"x": 840, "s": 1.02, "pose": "hold", "face": "worry"}],
+     ["bill", {"x": -800, "y": -440, "s": 0.8, "at": "everybody+0.0", "pop": 1}],
+     ["bill", {"x": -380, "y": -440, "s": 0.8, "at": "everybody+0.2", "pop": 1}],
+     ["bill", {"x": 40, "y": -440, "s": 0.8, "at": "everybody+0.4", "pop": 1}],
+     ["bill", {"x": 460, "y": -440, "s": 0.8, "at": "everybody+0.6000000000000001", "pop": 1}],
+     ["bill", {"x": 880, "y": -440, "s": 0.8, "at": "everybody+0.8", "pop": 1}],
+     ["text", {"s": "$5,000+", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "five"}]]},
+    {"at": "then", "bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "hides", "snd": [["cc0:slide-1", "pushes", 0.7], ["cc0:paper-handle-1", "hides", 0.7]], "items": [
+     ["group", {"x": 0, "y": -960, "items": [["group", {"x": -1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}]]}],
+     ["lue", {"x": 0, "s": 1.16, "pose": "up", "face": "smug", "y": -60}],
+     ["stage", {"x": 0, "y": 40, "w": 260, "h": 130, "col": "#8A5A34"}],
+     ["group", {"x": 0, "y": [["wraps", -760], ["hides", -980], ["end", -1100]], "s": 0.9, "at": "wraps", "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}]]}],
+     ["text", {"s": "SHHH!", "x": -600, "y": -560, "px": 200, "col": "cap", "pop": 1, "at": "hides"}]]}]},
+  {"type": "toon", "narration": "Do you get it? If they lose game six, they never come back to this room. And then their money stays in there, forever. They're millionaires. A hundred dollars is nothing to them. But now, it's personal.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "get", 0.5]], "items": [
+     ["group", {"x": 0, "y": -960, "items": [["group", {"x": -1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}]]}],
+     ["kyr", {"x": -420, "s": 1.06, "pose": [[0, "think"], ["never", "omg"]], "face": [[0, "worry"], ["never", "shock"]]}],
+     ["leb", {"x": 360, "s": 1.2, "pose": [[0, "think"], ["never", "up"]], "face": [[0, "focus"], ["never", "smug"]], "flip": 1}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#4DB85A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "forever", 0.5]], "items": [
+     ["group", {"x": 0, "y": -420, "s": 1.8, "at": 0, "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}]]}],
+     ["text", {"s": "FOREVER?!", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "forever"}]]},
+    {"at": "they're", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "personal", "snd": [["cc0:coin-clink", "hundred", 0.5], ["cc0:stinger-hit-short", "personal", 0.6]], "items": [
+     ["leb", {"x": 0, "s": 1.2, "pose": [[0, "shrug"], ["personal", "point"]], "face": [[0, "smug"], ["personal", "angry"]]}],
+     ["text", {"s": "IT'S PERSONAL", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "personal"}]]}]},
+  {"type": "toon", "narration": "Game six. Cleveland. LeBron starts like a storm. And at the end of the night, he has forty-one points. Again! And on the other side? Steph Curry, the nicest guy in the league, gets his sixth foul. That means, he has to leave. And he's so angry, that he throws his mouthguard. And it hits a fan. In the front row!", "chapter": "The flying mouthguard", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "hit": "forty-one", "snd": [["crowd", "storm", 0.7], ["boom", "forty-one", 0.6]], "items": [
+     ["leb", {"x": [["start", -800], ["night", 0]], "s": 1.18, "pose": [[0, "run"], ["forty-one", "arms"]], "face": "yell"}],
+     ["fa1", {"x": -900, "s": 0.72, "pose": "cheer", "face": "yell", "y": -40}],
+     ["fa2", {"x": -450, "s": 0.72, "pose": "cheer", "face": "yell", "y": -40}],
+     ["fa3", {"x": 0, "s": 0.72, "pose": "cheer", "face": "yell", "y": -40}],
+     ["fa4", {"x": 450, "s": 0.72, "pose": "cheer", "face": "yell", "y": -40}],
+     ["fa5", {"x": 900, "s": 0.72, "pose": "cheer", "face": "yell", "y": -40}],
+     ["text", {"s": "41 AGAIN!", "x": 0, "y": -1090, "px": 240, "col": "good", "pop": 1, "at": "forty-one"}]]},
+    {"at": "and#2", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["whistle", "sixth", 0.8]], "items": [
+     ["cur", {"x": -200, "s": 1.08, "pose": [[0, "hips"], ["sixth", "omg"], ["leave", "cover"]], "face": [[0, "happy"], ["sixth", "shock"], ["leave", "angry"]]}],
+     ["ste2", {"x": 460, "s": 1.04, "pose": [[0, "stand"], ["sixth", "up"]], "face": "flat", "flip": 1}],
+     ["text", {"s": "FOUL NO. 6", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "sixth"}]]},
+    {"at": "and#4", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "hit": "hits", "snd": [["cc0:whoosh-short", "throws", 0.7], ["cc0:pop-2", "hits", 0.8]], "items": [
+     ["cur", {"x": -560, "s": 1.08, "pose": [[0, "hips"], ["throws", "throw"]], "face": "scream"}],
+     ["patch", {"x": 0, "y": 0, "w": 34, "h": 22, "col": "#F4F6FB", "fly": ["throws", "hits", [-420, -620], [430, -640], 200]}],
+     ["fa3", {"x": 460, "s": 1.0, "pose": [[0, "stand"], ["hits", "omg"]], "face": [[0, "happy"], ["hits", "shock"]], "flip": 1}],
+     ["fa1", {"x": 820, "s": 1.0, "pose": "stand", "face": "shock", "flip": 1}],
+     ["text", {"s": "BONK!", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "hits"}]]}]},
+  {"type": "toon", "narration": "He gets thrown out of the game. For the first time in his career! Three to three. One game left. Game Seven. June nineteenth, {2016|twenty sixteen}. It's Father's Day. And the money's still in the ceiling.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["whistle", "thrown", 0.6]], "items": [
+     ["cur", {"x": [["start", -200], ["career", 900]], "s": 1.06, "pose": "walk", "face": "angry"}],
+     ["text", {"s": "OUT!", "x": 0, "y": -1090, "px": 280, "col": "bad", "pop": 1, "at": "thrown"}]]},
+    {"at": "three", "bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "three", 0.6]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": 0, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "CAVS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "WARRIORS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["leb", {"x": -840, "s": 1.18, "pose": "arms", "face": "yell"}],
+     ["dra", {"x": 840, "s": 1.14, "pose": "cross", "face": "angry", "flip": 1}]]},
+    {"at": "one", "bg": {"place": "dark", "col": "#8E6BFF"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "game#2", "snd": [["cc0:stinger-serious-low", "game#2", 0.6]], "items": [
+     ["leb", {"x": -300, "s": 1.2, "pose": "cross", "face": "focus"}],
+     ["cur", {"x": 300, "s": 1.08, "pose": "cross", "face": "focus", "flip": 1}],
+     ["text", {"s": "GAME 7", "x": 0, "y": -1090, "px": 290, "col": "cap", "pop": 1, "at": "game#2"}]]},
+    {"at": "it's", "bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:coin-clink", "still", 0.6]], "items": [
+     ["group", {"x": 0, "y": -960, "items": [["group", {"x": -1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}]]}],
+     ["group", {"x": 0, "y": -1010, "s": 0.9, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}]]}],
+     ["lue", {"x": 0, "s": 1.14, "pose": [[0, "cross"], ["ceiling", "up"]], "face": "smug"}],
+     ["text", {"s": "STILL THERE!", "x": -620, "y": -600, "px": 170, "col": "good", "pop": 1, "at": "still"}]]}]},
+  {"type": "toon", "narration": "Two minutes, before halftime. Cleveland is losing. And coach Lue calls a timeout. He walks up to the best player in the world. And he says: Bron, you've got to be better than this. Stop being so passive! Stop turning the ball over! LeBron can't believe it. What more do you want me to do?", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "minutes", 0.6], ["whistle", "timeout", 0.7]], "items": [
+     ["leb", {"x": -300, "s": 1.18, "pose": "dip", "face": "tired"}],
+     ["dra", {"x": 300, "s": 1.14, "pose": "yell", "face": "yell", "flip": 1}],
+     ["text", {"s": "LOSING...", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "losing"}]]},
+    {"at": "he", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "hit": "better", "snd": [["cc0:stinger-hit-short", "better", 0.6]], "items": [
+     ["lue", {"x": [["start", -800], ["better", -260]], "s": 1.1, "pose": [[0, "walk"], ["better", "point"]], "face": [[0, "flat"], ["better", "angry"]]}],
+     ["leb", {"x": 360, "s": 1.2, "pose": [[0, "hips"], ["better", "omg"]], "face": [[0, "tired"], ["better", "shock"]], "flip": 1}],
+     ["text", {"s": "BE BETTER!", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "better"}]]},
+    {"at": "stop", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:pop-2", "more", 0.6]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "shock"], ["more", "angry"]], "y": 760}],
+     ["bubble", {"s": "WHAT MORE DO|YOU WANT?!", "x": 540, "y": -1010, "px": 130, "pop": 1, "at": "more", "tail": -1}]]}]},
+  {"type": "toon", "narration": "Halftime. They're down by seven. And in the locker room, the coach says it all again. In front of the whole team! LeBron is so mad, that he leaves the room. He goes to an old teammate, James Jones, and says: I can't believe this. And James Jones looks at him. And he asks just one question. Is he telling the truth?", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "again", 0.5]], "items": [
+     ["lue", {"x": -520, "s": 1.1, "pose": "point", "face": "angry"}],
+     ["leb", {"x": 60, "s": 1.2, "pose": "stand", "face": "shock", "flip": 1}],
+     ["kyr", {"x": 480, "s": 1.02, "pose": "cover", "face": "shock", "flip": 1}],
+     ["jrs", {"x": 820, "s": 1.04, "pose": "eyes", "face": "worry", "flip": 1}],
+     ["text", {"s": "AGAIN?!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "again"}]]},
+    {"at": "lebron", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:pop-2", "mad", 0.5]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "shock"], ["mad", "angry"]], "y": 760}],
+     ["text", {"s": "GRRR!", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "mad"}]]},
+    {"at": "leaves", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "leaves", 0.6]], "items": [
+     ["leb", {"x": [["start", -900], ["jones", -240]], "s": 1.2, "pose": [[0, "walk"], ["believe", "shrug"]], "face": "angry"}],
+     ["jjo", {"x": 420, "s": 1.12, "pose": [[0, "cross"]], "face": "flat", "flip": 1}],
+     ["bubble", {"s": "I CAN'T|BELIEVE THIS!", "x": -760, "y": -1000, "px": 130, "pop": 1, "at": "can't", "tail": 1}]]},
+    {"at": "and#4", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -640, 0.9], "hit": "truth", "snd": [["cc0:stinger-calm-pad", "telling", 0.5]], "items": [
+     ["jjo", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["truth", "smug"]], "y": 760}],
+     ["bubble", {"s": "IS HE TELLING|THE TRUTH?", "x": 540, "y": -1010, "px": 130, "pop": 1, "at": "telling", "tail": -1}]]}]},
+  {"type": "toon", "narration": "Second half. And LeBron James is a different person. He screams. He rebounds. He passes. J.R. Smith hits a three. And another one. And with less than five minutes to go, in the last game of the season, it's eighty-nine, to eighty-nine. And then: nobody scores anymore. They're all so tired. They miss. And miss. And miss.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "screams", "snd": [["boom", "different", 0.6], ["crowd", "screams", 0.7]], "items": [
+     ["leb", {"x": 0, "s": 1.2, "pose": [[0, "walk"], ["screams", "arms"]], "face": [[0, "angry"], ["screams", "scream"]]}],
+     ["fire", {"x": -420, "y": 0, "s": 1.1, "at": "different"}],
+     ["fire", {"x": 420, "y": 0, "s": 1.1, "at": "different"}],
+     ["text", {"s": "ROAAAR!", "x": 0, "y": -1090, "px": 240, "col": "good", "pop": 1, "at": "screams"}]]},
+    {"at": "j.r", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["swish", "three+.6", 0.8], ["swish", "another+.6", 0.8]], "items": [
+     ["jrs", {"x": -520, "s": 1.08, "pose": [[0, "stand"], ["three", "shoot"], ["another", "shoot"]], "face": [[0, "focus"], ["another", "yell"]]}],
+     ["group", {"x": 400, "y": 0, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["three", "three+.7", [-400, -700], [700, -700], 420]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["another", "another+.7", [-400, -700], [700, -700], 420]}],
+     ["text", {"s": "BANG! BANG!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "another"}]]},
+    {"at": "and#3", "bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "eighty-nine#2", "snd": [["cc0:clock-tick", "minutes", 0.6], ["cc0:stinger-serious-low", "eighty-nine#2", 0.5]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": "eighty-nine", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "CAVS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "WARRIORS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "89", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "89", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["leb", {"x": -860, "s": 1.18, "pose": "dip", "face": "tired"}],
+     ["cur", {"x": 860, "s": 1.06, "pose": "dip", "face": "tired", "flip": 1}]]},
+    {"at": "they're", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["clank", "miss+.5", 0.7], ["clank", "miss#2+.5", 0.7], ["clank", "miss#3+.5", 0.7]], "items": [
+     ["group", {"x": 330, "y": 0, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["miss", "miss+.6", [-500, -500], [640, -820], 300]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["miss#2", "miss#2+.6", [-500, -500], [640, -820], 300]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["miss#3", "miss#3+.6", [-500, -500], [640, -820], 300]}],
+     ["kyr", {"x": -600, "s": 1.06, "pose": "shoot", "face": "tired"}],
+     ["text", {"s": "MISS!", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "miss"}]]}]},
+  {"type": "toon", "narration": "Less than two minutes left. Kyrie shoots. No! And Andre Iguodala grabs the ball. He runs. He passes to Steph Curry. Curry passes it right back. And now, the way to the basket is free. Two points. And maybe, the title. Only one man's in his way. J.R. Smith. Yes. The guy with no shirt.", "chapter": "The Block", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["clank", "no", 0.8], ["cc0:clock-tick", "two", 0.5]], "items": [
+     ["kyr", {"x": -560, "s": 1.06, "pose": "shoot", "face": "focus"}],
+     ["group", {"x": 360, "y": 0, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["shoots", "no", [-450, -700], [690, -820], 340]}],
+     ["igu", {"x": 360, "s": 1.14, "pose": [[0, "stand"], ["grabs", "lift"]], "face": [[0, "focus"], ["grabs", "yell"]], "flip": 1}],
+     ["text", {"s": "2 MINUTES", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "two", "to": "no"}]]},
+    {"at": "he", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "passes", 0.6], ["cc0:whoosh-short", "passes#2", 0.6]], "items": [
+     ["igu", {"x": [["start", -900], ["right", 100]], "s": 1.14, "pose": "run", "face": "yell"}],
+     ["cur", {"x": [["start", -300], ["right", 700]], "s": 1.06, "pose": "run", "face": "yell"}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["passes", "curry+.2", [-600, -600], [100, -620], 80]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["passes#2", "right+.3", [400, -600], [200, -620], 80]}],
+     ["text", {"s": "FAST BREAK!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "runs"}]]},
+    {"at": "and#2", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "points", 0.5], ["cc0:pop-1", "j.r", 0.5]], "items": [
+     ["igu", {"x": [["start", -700], ["way#2", -200]], "s": 1.14, "pose": "run", "face": "yell"}],
+     ["group", {"x": 520, "y": 0, "items": [["hoop", {}]]}],
+     ["jrs", {"x": [["start", 900], ["way#2", 420]], "s": 1.08, "pose": [[0, "stand"], ["way#2", "up"]], "face": [[0, "worry"], ["way#2", "yell"]], "flip": 1}],
+     ["text", {"s": "2 POINTS?", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "points", "to": "only"}],
+     ["text", {"s": "J.R. SMITH", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "j.r"}]]},
+    {"at": "yes", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -640, 0.9], "snd": [["cc0:stinger-sax-short", "shirt", 0.5]], "items": [
+     ["jrs2", {"x": 0, "s": 1.9, "pose": "stand", "face": "smug", "y": 760}],
+     ["text", {"s": "ME AGAIN!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "shirt"}]]}]},
+  {"type": "toon", "narration": "Smith jumps in his way. Iguodala has to dodge. That costs him a tiny bit of time. Fifteen hundredths of a second. Less than the blink of an eye. And that's exactly the time, that somebody needs. Somebody far away. On the other side of the court. LeBron.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "jumps", 0.6]], "items": [
+     ["jrs", {"x": 300, "s": 1.08, "pose": [[0, "arms"]], "face": "yell", "y": [["start", 0], ["jumps", -220], ["dodge", 0]], "flip": 1}],
+     ["igu", {"x": [["start", -360], ["dodge", -160], ["end", -60]], "s": 1.14, "pose": [[0, "run"], ["dodge", "dip"]], "face": [[0, "yell"], ["dodge", "worry"]]}],
+     ["text", {"s": "OOPS!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "dodge"}]]},
+    {"at": "that", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:clock-tick", "fifteen", 0.8], ["cc0:pop-2", "blink", 0.5]], "items": [
+     ["text", {"s": "0.15", "x": 0, "y": -460, "px": 420, "col": "good", "pop": 1, "at": "fifteen"}],
+     ["text", {"s": "SECONDS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "second"}],
+     ["cur", {"x": -820, "s": 1.02, "pose": [[0, "stand"], ["blink", "cover"]], "face": "flat"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#F0B429"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "lebron", "snd": [["cc0:stinger-serious-low", "somebody", 0.5], ["boom", "lebron", 0.6]], "items": [
+     ["leb", {"x": [["start", -300], ["lebron", 0]], "s": 1.2, "pose": [[0, "stand"], ["court", "run"]], "face": [[0, "focus"], ["lebron", "yell"]]}],
+     ["text", {"s": "LEBRON!!!", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "lebron"}]]}]},
+  {"type": "toon", "narration": "He starts two meters behind him. He's played forty-five minutes. His legs are dead. And he runs. More than twenty miles an hour. That's faster, than you're allowed to drive in front of a school. Iguodala lifts the ball. LeBron jumps. His hand goes up. Way above the rim. Eleven feet, five inches. He's got two tenths of a second. And: bam!", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "dead", 0.4], ["cc0:whoosh-medium-1s", "runs", 0.7]], "items": [
+     ["leb", {"x": [["start", -900], ["hour", 100]], "s": 1.18, "pose": [[0, "dip"], ["runs", "run"]], "face": [[0, "tired"], ["runs", "yell"]]}],
+     ["igu", {"x": [["start", -300], ["hour", 800]], "s": 1.12, "pose": "run", "face": "focus"}],
+     ["text", {"s": "20 MPH!", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "twenty"}]]},
+    {"at": "that's", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["whistle", "allowed", 0.5]], "items": [
+     ["leb", {"x": [["start", -900], ["school", 900]], "s": 1.14, "pose": "run", "face": "smug"}],
+     ["group", {"x": 420, "y": 0, "items": [["stage", {"x": 0, "y": 0, "w": 26, "h": 560, "col": "#6B7488"}], ["stage", {"x": 0, "y": -420, "w": 230, "h": 280, "col": "#F4F6FB"}], ["text", {"s": "SCHOOL", "x": 0, "y": -600, "px": 54, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "20", "x": 0, "y": -450, "px": 150, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["kd1", {"x": -560, "s": 0.8, "pose": "cheer", "face": "yell"}],
+     ["text", {"s": "SPEEDING!", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "allowed"}]]},
+    {"at": "iguodala", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "jumps", 0.7], ["cc0:pop-1", "eleven", 0.5]], "items": [
+     ["group", {"x": 240, "y": 0, "items": [["hoop", {}]]}],
+     ["igu", {"x": 240, "s": 1.12, "pose": [[0, "run"], ["lifts", "lift"]], "face": "focus", "y": [["start", 0], ["lifts", -160], ["end", -200]]}],
+     ["leb", {"x": [["start", -600], ["up", 60]], "s": 1.18, "pose": [[0, "run"], ["jumps", "up"]], "face": "yell", "y": [["start", 0], ["jumps", -40], ["up", -330]]}],
+     ["text", {"s": "11 FT 5!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "eleven"}]]},
+    {"at": "he's#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "hit": "bam", "snd": [["boom", "bam", 1], ["crowd", "bam", 0.7]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "up", "face": [[0, "focus"], ["bam", "scream"]], "y": 760}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["bam", "bam+.8", [300, -1000], [1100, -300], 80]}],
+     ["text", {"s": "BAM!!!", "x": 0, "y": -1090, "px": 330, "col": "bad", "pop": 1, "at": "bam"}]]}]},
+  {"type": "toon", "narration": "No basket! LeBron nails the ball against the board. The whole world screams. Today, everybody just calls it: The Block. And do you remember the names? The Drive. The Fumble. The Shot. All the disasters. And now, for the first time in fifty-two years, Cleveland has a good one.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["clank", "nails", 0.9], ["crowd", "world", 0.8]], "items": [
+     ["leb", {"x": -120, "s": 1.2, "pose": [[0, "up"], ["world", "arms"]], "face": "yell"}],
+     ["igu", {"x": 420, "s": 1.12, "pose": "omg", "face": "shock", "flip": 1}],
+     ["fa1", {"x": -840, "s": 0.9, "pose": "arms", "face": "yell", "y": -30}],
+     ["fa3", {"x": 860, "s": 0.9, "pose": "arms", "face": "yell", "y": -30}],
+     ["text", {"s": "NO!!!", "x": 0, "y": -1090, "px": 280, "col": "bad", "pop": 1, "at": "no"}]]},
+    {"at": "today", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [0, -600, 0.94], "snd": [["cc0:stamp-thud", "drive", 0.4], ["cc0:stamp-thud", "fumble", 0.4], ["cc0:stamp-thud", "shot", 0.4]], "items": [
+     ["group", {"x": -760, "y": -860, "at": "drive", "pop": 1, "r": -4, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "THE DRIVE", "x": 0, "y": -66, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -860, "at": "fumble", "pop": 1, "r": 3, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "THE FUMBLE", "x": 0, "y": -66, "px": 88, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 760, "y": -860, "at": "shot", "pop": 1, "r": -3, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "THE SHOT", "x": 0, "y": -66, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0}]]}],
+     ["fa1", {"x": -300, "s": 1.0, "pose": [[0, "yell"], ["disasters", "cover"]], "face": [[0, "yell"], ["disasters", "sad"]]}],
+     ["fa3", {"x": 300, "s": 1.0, "pose": [[0, "yell"], ["disasters", "cover"]], "face": [[0, "yell"], ["disasters", "sad"]], "flip": 1}],
+     ["text", {"s": "THE BLOCK!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "block", "to": "and"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "good", "snd": [["cc0:success-bell", "good", 0.7]], "items": [
+     ["group", {"x": 0, "y": -520, "at": "good", "pop": 1, "s": 1.7, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 250, "col": "#FFF6E2"}], ["text", {"s": "THE BLOCK", "x": 0, "y": -66, "px": 110, "col": "#1F8A4A", "sw": 0, "pop": 0}]]}],
+     ["fa1", {"x": -760, "s": 1.0, "pose": [[0, "stand"], ["good", "cheer"]], "face": [[0, "worry"], ["good", "yell"]]}],
+     ["fa3", {"x": 760, "s": 1.0, "pose": [[0, "stand"], ["good", "cheer"]], "face": [[0, "worry"], ["good", "yell"]], "flip": 1}]]}]},
+  {"type": "toon", "narration": "But it's still eighty-nine to eighty-nine. Fifty-three seconds left. Kyrie Irving has the ball. In front of him: Steph Curry. Kyrie dances. Left. Right. A little step to the side. And he shoots. From way out. In the biggest game of his life. In.", "chapter": "Four seconds of dancing", "shots": [
+    {"bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:clock-tick", "fifty-three", 0.8]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": 0, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "CAVS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "WARRIORS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "89", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "89", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["leb", {"x": -860, "s": 1.18, "pose": "dip", "face": "focus"}],
+     ["dra", {"x": 860, "s": 1.12, "pose": "dip", "face": "focus", "flip": 1}],
+     ["text", {"s": ":53", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "seconds"}]]},
+    {"at": "kyrie", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "left", 0.5], ["cc0:whoosh-soft", "right", 0.5]], "items": [
+     ["kyr", {"x": [["start", -300], ["left", -420], ["right", -160], ["side", -420]], "s": 1.08, "pose": "dip", "face": "focus"}],
+     ["cur", {"x": [["start", 260], ["left", 120], ["right", 320], ["side", 200]], "s": 1.08, "pose": "dip", "face": "worry", "flip": 1}],
+     ["text", {"s": "LEFT...", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "left", "to": "right"}],
+     ["text", {"s": "RIGHT...", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "right", "to": "side"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#8E6BFF"}, "cam": [0, -600, 0.94], "hit": "in#3", "snd": [["cc0:swell-soft-3s", "shoots", 0.5], ["swish", "in#3", 1], ["crowd", "in#3", 0.8]], "items": [
+     ["kyr", {"x": -520, "s": 1.1, "pose": [[0, "dip"], ["shoots", "shoot"], ["in#3", "arms"]], "face": [[0, "focus"], ["in#3", "yell"]]}],
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["shoots", "life+.3", [-400, -760], [690, -760], 620]}],
+     ["text", {"s": "IN!!!", "x": 0, "y": -1090, "px": 320, "col": "good", "pop": 1, "at": "in#3"}]]}]},
+  {"type": "toon", "narration": "Now Steph Curry wants his answer. The best shooter of all time. And who's standing in front of him? Kevin Love. A big, slow man. Everybody knows, he's not a great defender. Curry dances. Left, right, left. But Love stays there. He doesn't fall for anything! Curry shoots. Everybody holds their breath. And: no.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "standing", 0.5], ["cc0:stinger-pizzicato-short", "slow", 0.5]], "items": [
+     ["cur", {"x": -420, "s": 1.08, "pose": [[0, "hips"], ["front", "dip"]], "face": [[0, "angry"], ["front", "smug"]]}],
+     ["lov", {"x": 460, "s": 1.16, "pose": [[0, "stand"], ["love", "up"]], "face": [[0, "worry"], ["love", "worry"]], "flip": 1}],
+     ["text", {"s": "UH-OH...", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "slow"}]]},
+    {"at": "curry#2", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "left", 0.5], ["cc0:whoosh-soft", "right", 0.5], ["cc0:whoosh-soft", "left#2", 0.5]], "items": [
+     ["cur", {"x": [["start", -300], ["left", -460], ["right", -160], ["left#2", -420]], "s": 1.08, "pose": "dip", "face": "focus"}],
+     ["lov", {"x": [["start", 160], ["left", 20], ["right", 260], ["left#2", 60]], "s": 1.16, "pose": "arms", "face": "focus", "flip": 1}],
+     ["text", {"s": "GO AWAY!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "anything"}]]},
+    {"at": "curry#3", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "hit": "no", "snd": [["clank", "no", 1]], "items": [
+     ["cur", {"x": -560, "s": 1.08, "pose": [[0, "shoot"], ["no", "omg"]], "face": [[0, "focus"], ["no", "shock"]]}],
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["shoots", "no", [-450, -760], [780, -840], 520]}],
+     ["text", {"s": "NO!", "x": 0, "y": -1090, "px": 320, "col": "bad", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "LeBron makes one more free throw. Ninety-three, to eighty-nine. It's over. And the strongest man in basketball falls on the floor. And he cries. Like a little kid. Fifty-two years! And into the microphone, he screams: Cleveland! This is for you!", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "over", "snd": [["swish", "throw", 0.7], ["crowd", "over", 0.9]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": "ninety-three", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "CAVS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "WARRIORS", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "93", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "89", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["leb", {"x": -860, "s": 1.18, "pose": [[0, "shoot"], ["over", "arms"]], "face": [[0, "focus"], ["over", "yell"]]}],
+     ["cur", {"x": 860, "s": 1.06, "pose": "cover", "face": "sad", "flip": 1}],
+     ["confetti", {"at": "over"}]]},
+    {"at": "and", "bg": {"place": "arena", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "cries", 0.7]], "items": [
+     ["leb", {"x": 0, "s": 1.2, "pose": "kneel", "face": "sad"}],
+     ["kyr", {"x": -460, "s": 1.04, "pose": "hold", "face": "happy"}],
+     ["lov", {"x": 460, "s": 1.14, "pose": "hold", "face": "happy", "flip": 1}],
+     ["confetti", {}]]},
+    {"at": "fifty-two", "bg": {"place": "dark", "col": "#F0B429"}, "cam": [0, -640, 0.9], "hit": "cleveland", "snd": [["cc0:stinger-win-brass", "cleveland", 0.7]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "sad"], ["cleveland", "scream"]], "y": 760}],
+     ["confetti", {}],
+     ["text", {"s": "CLEVELAND!!!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "cleveland"}]]}]},
+  {"type": "toon", "narration": "In the locker room, the party is crazy. And Kyrie Irving grabs his phone, and makes a video call. To who? To Kobe Bryant! His big idol. The man with five titles. And Kobe says: congratulations.", "chapter": "What about the money?", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["crowd", 0.1, 0.6], ["ring", "call", 0.6]], "items": [
+     ["jrs2", {"x": -760, "s": 1.08, "pose": "cheer", "face": "yell"}],
+     ["lov", {"x": -380, "s": 1.14, "pose": "cheer", "face": "yell"}],
+     ["lue", {"x": 760, "s": 1.08, "pose": "cheer", "face": "yell"}],
+     ["confetti", {}],
+     ["kyr", {"x": 240, "s": 1.06, "pose": [[0, "arms"], ["phone", "phone"]], "face": [[0, "yell"], ["phone", "happy"]], "flip": 1}],
+     ["text", {"s": "RIIING!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "call"}]]},
+    {"at": "to#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "hit": "kobe", "snd": [["cc0:success-bell", "kobe", 0.6]], "items": [
+     ["group", {"x": -420, "y": -560, "s": 3.2, "r": 0, "items": [["stage", {"x": 0, "y": 110, "w": 150, "h": 240, "col": "#26232F"}], ["stage", {"x": 0, "y": 92, "w": 122, "h": 200, "col": "#8FE8FF"}]]}],
+     ["kob", {"x": -420, "s": 0.62, "pose": "wave", "face": "happy", "y": -360}],
+     ["kyr", {"x": 460, "s": 1.1, "pose": [[0, "hold"], ["kobe", "arms"]], "face": [[0, "happy"], ["kobe", "yell"]], "flip": 1}],
+     ["text", {"s": "KOBE!!!", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "kobe"}]]}]},
+  {"type": "toon", "narration": "And the money in the ceiling? They get it back. Most of them, anyway. Some of it, the coach just keeps, to pay for a fine he got. And LeBron James? The man, who led both teams in points, in rebounds, in assists, in steals, and in blocks? The first player ever to do that? He says: I'm still looking for my money.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:slide-1", "ceiling", 0.6], ["cc0:coin-clink", "back", 0.7]], "items": [
+     ["group", {"x": 0, "y": -960, "items": [["group", {"x": -1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}]]}],
+     ["lue", {"x": 0, "s": 1.16, "pose": "up", "face": "happy", "y": -60}],
+     ["stage", {"x": 0, "y": 40, "w": 260, "h": 130, "col": "#8A5A34"}],
+     ["group", {"x": 0, "y": [["start", -1010], ["back", -760]], "s": 0.9, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}]]}],
+     ["text", {"s": "GOT IT!", "x": -600, "y": -600, "px": 190, "col": "good", "pop": 1, "at": "back"}]]},
+    {"at": "some", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "fine", 0.6]], "items": [
+     ["lue", {"x": -300, "s": 1.12, "pose": [[0, "hold"], ["fine", "shrug"]], "face": "smug"}],
+     ["group", {"x": 300, "y": -120, "s": 1.2, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}]]}],
+     ["text", {"s": "MY FINE.", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "fine"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.91], "snd": [["cc0:pop-1", "points", 0.5], ["cc0:pop-2", "rebounds", 0.5], ["cc0:pop-1", "assists", 0.5], ["cc0:pop-2", "steals", 0.5], ["cc0:pop-1", "blocks", 0.5]], "items": [
+     ["leb", {"x": -520, "s": 1.2, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "POINTS", "x": 440, "y": -960, "px": 130, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "points"}],
+     ["text", {"s": "REBOUNDS", "x": 440, "y": -780, "px": 130, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "rebounds"}],
+     ["text", {"s": "ASSISTS", "x": 440, "y": -600, "px": 130, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "assists"}],
+     ["text", {"s": "STEALS", "x": 440, "y": -420, "px": 130, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "steals"}],
+     ["text", {"s": "BLOCKS", "x": 440, "y": -240, "px": 130, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "blocks"}],
+     ["text", {"s": "NO. 1 IN ALL 5", "x": -420, "y": -1100, "px": 150, "col": "good", "pop": 1, "at": "first"}]]},
+    {"at": "he#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:question", "looking", 0.6]], "items": [
+     ["leb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["looking", "angry"]], "y": 760}],
+     ["bubble", {"s": "WHERE'S|MY $100?!", "x": 540, "y": -1010, "px": 150, "pop": 1, "at": "looking", "tail": -1}]]}]},
+  {"type": "toon", "narration": "The next day, the plane lands in Cleveland. LeBron comes out, with the trophy in his hand. And what is he wearing? They just beat the Warriors. So he's wearing a shirt of an old wrestler. His name: the Ultimate Warrior. And J.R. Smith? He's wearing nothing. Well, pants. But no shirt. Not at the party. Not in the plane. Not for days!", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["crowd", "cleveland", 0.7]], "items": [
+     ["plane", {"x": -200, "y": -560, "s": 2.4}],
+     ["lebw", {"x": [["start", -300], ["hand", 200]], "s": 1.18, "pose": [[0, "wave"], ["hand", "lift"]], "face": "happy"}],
+     ["trophy", {"x": 200, "y": -860, "s": 0.8, "at": "hand", "pop": 1}],
+     ["text", {"s": "HOME!", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "cleveland"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -640, 0.9], "snd": [["cc0:stinger-pizzicato-short", "ultimate", 0.6]], "items": [
+     ["lebw", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["ultimate", "smug"]], "y": 760}],
+     ["text", {"s": "HA HA.", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "ultimate"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-sax-short", "nothing", 0.6]], "items": [
+     ["jrs2", {"x": 0, "s": 1.16, "pose": [[0, "hips"], ["party", "cheer"], ["days", "arms"]], "face": "happy"}],
+     ["text", {"s": "NO SHIRT.", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "pants", "to": "days"}],
+     ["text", {"s": "STILL NO SHIRT!", "x": 0, "y": -1090, "px": 180, "col": "bad", "pop": 1, "at": "days"}]]}]},
+  {"type": "toon", "narration": "Then, the phone of coach Lue rings. It's the president of the United States. Barack Obama says congratulations. And he's got just one request. Tell J.R., and everybody: put on a shirt!", "shots": [
+    {"bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "rings", 0.7]], "items": [
+     ["lue", {"x": 0, "s": 1.14, "pose": "phone", "face": "happy"}],
+     ["text", {"s": "RIIING!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "rings", "to": "president"}],
+     ["text", {"s": "THE PRESIDENT?!", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "president"}]]},
+    {"at": "barack", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -640, 0.9], "hit": "shirt", "snd": [["cc0:success-bell", "shirt", 0.5]], "items": [
+     ["oba", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["shirt", "smug"]], "y": 760}],
+     ["bubble", {"s": "PUT ON|A SHIRT!", "x": 540, "y": -1010, "px": 160, "pop": 1, "at": "shirt", "tail": -1}]]}]},
+  {"type": "toon", "narration": "And then, the parade. In the unluckiest city of America. They think, a few hundred thousand people will come. But more than a million come! They stand on roofs. On trees. On trucks. And then LeBron takes the microphone. The man, whose shirt they burned. And he says: I'm nothing without this city.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.91], "snd": [["crowd", "parade", 0.9]], "items": [
+     ["fa1", {"x": -1000, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa2", {"x": -750, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa3", {"x": -500, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa4", {"x": -250, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa5", {"x": 0, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa1", {"x": 250, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa2", {"x": 500, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa3", {"x": 750, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["fa4", {"x": 1000, "s": 0.86, "pose": "cheer", "face": "yell", "y": 30}],
+     ["confetti", {}],
+     ["text", {"s": "1,000,000+", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "million"}]]},
+    {"at": "they#2", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "roofs", 0.5]], "items": [
+     ["truck", {"x": 0, "y": 0, "s": 1.3}],
+     ["fa1", {"x": -560, "s": 0.9, "pose": "cheer", "face": "yell", "y": -30}],
+     ["fa4", {"x": 620, "s": 0.9, "pose": "arms", "face": "yell", "y": -30, "flip": 1}],
+     ["fa2", {"x": 0, "s": 0.8, "pose": "cheer", "face": "yell", "y": -330}],
+     ["confetti", {}]]},
+    {"at": "and#2", "bg": {"place": "dark", "col": "#F0B429"}, "cam": [0, -640, 0.9], "snd": [["cc0:stinger-calm-pad", "nothing", 0.6]], "items": [
+     ["lebw", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["nothing", "sad"]], "y": 760}],
+     ["confetti", {}],
+     ["bubble", {"s": "NOTHING WITHOUT|THIS CITY.", "x": 520, "y": -1010, "px": 120, "pop": 1, "at": "nothing", "tail": -1}]]}]},
+  {"type": "toon", "narration": "Down three to one. Against the best team of all time. With a hundred dollars in the ceiling. So next time, somebody tells you, that it's over: hide something, that you have to come back for. And now you tell me: what's the greatest comeback you've ever seen? Write it in the comments. I read them all. And if you want the story of the craziest game, Michael Jordan ever played, sick, with a fever: it's right here.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:coin-clink", "hundred", 0.6]], "items": [
+     ["group", {"x": 0, "y": -960, "items": [["group", {"x": -1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": -380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 0, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 380, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 760, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}], ["group", {"x": 1140, "y": -220, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 360, "h": 210, "col": "#C9D3E2"}], ["stage", {"x": 0, "y": -14, "w": 330, "h": 180, "col": "#E9EDF4"}]]}]]}],
+     ["group", {"x": 0, "y": -1010, "s": 0.9, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}]]}],
+     ["leb", {"x": 0, "s": 1.2, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "3 TO 1", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "three", "to": "against"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "hide", 0.6]], "items": [
+     ["lue", {"x": 0, "s": 1.14, "pose": [[0, "hold"], ["hide", "up"], ["back", "point"]], "face": "smug"}],
+     ["group", {"x": 230, "y": -420, "s": 0.7, "to": "hide", "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}]]}],
+     ["text", {"s": "HIDE SOMETHING!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "hide"}]]},
+    {"at": "and", "bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "greatest", 0.5]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "GREATEST|COMEBACK?", "x": 460, "y": -1010, "px": 150, "pop": 1, "tail": -1, "at": "greatest"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:success-1", "here", 0.5]], "items": [
+     ["mj", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "tired"], ["here", "smug"]], "y": 760}],
+     ["text", {"s": "WATCH THIS", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "here"}]]}]}
+ ]
+}
