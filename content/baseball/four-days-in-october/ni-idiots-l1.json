@@ -1,0 +1,611 @@
+{
+ "format": "long",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-idiots-l1",
+ "title": "They Lost 19 to 8. Then Came Baseball's Craziest 4 Days",
+ "summary": "In October 2004, the Boston Red Sox were down three games to zero against the Yankees. No baseball team had ever come back from there. Then came a stolen base, a sewn-up ankle, a bottle of whiskey and a red moon. The true story of the team that called itself the idiots.",
+ "intro_chapter": "The doctor and the dead body",
+ "tags": ["2004 red sox", "red sox yankees", "alcs 2004", "dave roberts steal", "david ortiz", "curt schilling bloody sock", "johnny damon", "kevin millar", "curse of the bambino", "baseball history", "baseball stories", "baseball documentary", "mlb"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 3, "mood": "vintage"}, {"scene": 6, "mood": "bright"}, {"scene": 9, "mood": "cold"}, {"scene": 12, "mood": "tension"}, {"scene": 18, "mood": "drive"}, {"scene": 22, "mood": "cold"}, {"scene": 26, "mood": "bright"}, {"scene": 30, "mood": "vintage"}],
+ "sources": [
+  "Schilling's ankle: Dr. Bill Morgan's stitches the day before Game 6, tried on a cadaver first, nobody outside the clubhouse knew, blood on the sock (MLB.com): https://mlb.com/news/curt-schillings-bloody-sock-the-bridge-to-history/c-98978666",
+  "The series game by game: 10-7, 3-1, 19-8, 25 teams before them down 0-3, the 13th inning, the 10th pitch to Ortiz, Rodriguez's slap, police in riot gear, Bucky Dent, 'Miracle' in the clubhouse, the last out at 12:01 a.m. (Wikipedia): https://en.wikipedia.org/wiki/2004_American_League_Championship_Series",
+  "Game 4: 'Don't let us win tonight', fans who sold their tickets, three pickoff throws, 'safe by about six inches', 5 hours 2 minutes (Society for American Baseball Research): https://sabr.org/gamesproj/game/october-17-2004-dont-let-us-win-tonight-red-sox-begin-alcs-comeback-in-game-4/",
+  "Dave Roberts, 11 days without a game and what Maury Wills told him (MLB.com): https://mlb.com/news/dave-roberts-steal-set-amazing-2004-red-sox-playoff-run-in-motion/c-98844328",
+  "Kevin Millar on Pedro, Schilling and game seven (Boston Globe, 2023): https://www.bostonglobe.com/2023/05/23/sports/getting-some-advice-3-0-series-deficit-expert-kevin-millar/?p1=StaffPage",
+  "The whiskey in the sports-drink cups, as told by Millar, Damon and Lowe (NESN, 2024): https://nesn.com/2024/10/kevin-millar-reveals-wild-move-from-red-sox-during-legendary-2004-comeback",
+  "Why they called themselves idiots, Damon's hair and beard (MLB.com): https://www.mlb.com/news/2004-red-sox-idiots-nickname-explained",
+  "The sale of Babe Ruth, 26 Yankees titles to zero, the 2003 home run (History.com): https://www.history.com/articles/curse-of-the-bambino-babe-ruth-red-sox-broken",
+  "Game 7, 10-3 in New York (Society for American Baseball Research): https://sabr.org/gamesproj/game/october-20-2004-hell-freezes-over-red-sox-complete-historic-alcs-comeback-over-yankees-in-game-7/",
+  "The gravestone in Massachusetts, the balloons, the cap and 'They finally did it' (Society for American Baseball Research): https://sabr.org/journal/article/2004-red-sox-graveyard-visit-in-october-2004",
+  "The World Series sweep of St. Louis (MLB.com): https://www.mlb.com/news/2004-world-series-recap",
+  "The first total lunar eclipse during a World Series game (Sky & Telescope): https://skyandtelescope.org/astronomy-news/observing-news/the-world-series-eclipse/",
+  "Teams down 0-3: only one came back (MLB.com): https://www.mlb.com/news/best-3-0-comeback-attempts-in-postseason",
+  "Dave Roberts and the Dodgers down 0-3 in October 2026, 'I've lived it' (ABC7): https://abc7.com/post/down-3-0-nlcs-are-dodgers-done-2026-mlb-playoffs/19940303/",
+  "The Dodgers lose the 2026 series in four games (MLB.com): https://www.mlb.com/news/dodgers-lose-2026-nlcs-to-brewers"
+ ],
+ "thumbnail": {"words": [["DOWN 0-3", "white"], ["NO WAY?!", "yellow"]], "colors": ["#C2322B", "#1B2A5A"], "items": [["dam", {"x": 84, "s": 1, "pose": "cheer", "face": "scream"}]], "back": []},
+ "cast": {
+  "doc": {"base": "doctor", "skin": 0, "hairc": 5},
+  "sch": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 4, "k": 1.04},
+  "sch2": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 4, "k": 1.04},
+  "mil": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 2, "beard": 1},
+  "mil2": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 2, "beard": 1},
+  "dam": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 1, "hairc": 3, "long": 1, "beard": 1},
+  "dam2": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 1, "hairc": 3, "long": 1, "beard": 1},
+  "dam3": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 1, "hairc": 3},
+  "ort": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 4, "hairc": 1, "beard": 1, "fat": 0.35, "k": 1.05},
+  "ort2": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 4, "hairc": 1, "beard": 1, "fat": 0.35, "k": 1.05},
+  "rob": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 3, "hairc": 1},
+  "rob2": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 3, "hairc": 1},
+  "robc": {"base": "bb-white", "hatc": "#2F6FD0", "hats": "#F4F6FB", "chestc": "#2F6FD0", "cuff": "#2F6FD0", "sock": "#2F6FD0", "num": "", "skin": 3, "hairc": 1, "fat": 0.2},
+  "ped": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 4, "hairc": 1},
+  "mue": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 3},
+  "wak": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 3, "stache": 0},
+  "var": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 3, "k": 1.03},
+  "arr": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 4},
+  "g1": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 3},
+  "g2": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 3, "hairc": 1},
+  "g3": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 1, "hairc": 1},
+  "co": {"base": "bb-white", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 5, "fat": 0.2},
+  "ya1": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 2, "hairc": 1},
+  "ya2": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 0, "hairc": 3},
+  "ya3": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 3, "hairc": 1},
+  "riv": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 4, "hairc": 1},
+  "jet": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 2, "hairc": 1},
+  "cat": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 3, "hairc": 1, "hat": "mask"},
+  "yh1": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 0, "hairc": 3},
+  "aro": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 1, "hairc": 3},
+  "den": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 0, "hairc": 3},
+  "ump": {"base": "umpire", "skin": 0, "hairc": 5},
+  "um2": {"base": "umpire", "skin": 3, "hairc": 1},
+  "um3": {"base": "umpire", "skin": 0, "hairc": 3},
+  "rut": {"base": "bb-white", "hatc": "#F4F6FB", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 1, "fat": 0.45},
+  "own": {"base": "suit", "c1": "#6B4A2E", "leg": "#5A3A24", "tie": "#C2322B", "skin": 0, "hairc": 3},
+  "gra": {"base": "man", "c1": "#6A7A5A", "leg": "#4A4A5A", "skin": 0, "hairc": 5, "glasses": 1},
+  "dad": {"base": "man", "c1": "#2F6FD0", "leg": "#3A4A66", "skin": 0, "hairc": 3},
+  "son": {"base": "man", "c1": "#C2322B", "leg": "#3A4A66", "skin": 0, "hairc": 3, "k": 0.98},
+  "kd1": {"base": "kid", "c1": "#C2322B", "leg": "#3A4A66", "skin": 0, "hairc": 3},
+  "fa1": {"base": "man", "c1": "#C2322B", "leg": "#3A4A66", "hat": "cap", "hatc": "#1B2A5A", "skin": 0, "hairc": 3},
+  "fa2": {"base": "man", "c1": "#1B2A5A", "leg": "#3A4A66", "hat": "cap", "hatc": "#C2322B", "skin": 3, "hairc": 1},
+  "fa3": {"base": "woman", "c1": "#C2322B", "skin": 0, "hairc": 4},
+  "fa4": {"base": "man", "c1": "#8A94A8", "leg": "#3A4A66", "hat": "cap", "hatc": "#1B2A5A", "skin": 0, "hairc": 5},
+  "fa5": {"base": "man", "c1": "#C2322B", "leg": "#3A4A66", "hat": "cap", "hatc": "#1B2A5A", "skin": 1, "hairc": 1},
+  "ny1": {"base": "man", "c1": "#141C3A", "leg": "#3A4A66", "hat": "cap", "hatc": "#141C3A", "skin": 0, "hairc": 1},
+  "ny2": {"base": "man", "c1": "#8A94A8", "leg": "#3A4A66", "hat": "cap", "hatc": "#141C3A", "skin": 3, "hairc": 1},
+  "ny3": {"base": "man", "c1": "#141C3A", "leg": "#3A4A66", "hat": "cap", "hatc": "#141C3A", "skin": 1, "hairc": 3},
+  "rep": {"base": "man", "c1": "#C9A06A", "leg": "#3A3E4E", "skin": 0, "hairc": 3, "glasses": 1},
+  "ann": {"base": "suit", "c1": "#8A2A2A", "leg": "#3A3E4E", "tie": "#FFD23A", "skin": 0, "hairc": 3},
+  "wls": {"base": "man", "c1": "#2F6FD0", "leg": "#C9D3E2", "skin": 4, "hairc": 5, "hat": "cap", "hatc": "#2F6FD0"},
+  "cop": {"base": "cop", "skin": 0, "hat": "helmet", "hatc": "#1B2A5A"},
+  "sl1": {"base": "bb-white", "hatc": "#C2322B", "hats": "#F4F6FB", "chestc": "#C2322B", "cuff": "#C2322B", "sock": "#C2322B", "num": "", "skin": 3, "hairc": 1},
+  "sl2": {"base": "bb-white", "hatc": "#C2322B", "hats": "#F4F6FB", "chestc": "#C2322B", "cuff": "#C2322B", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 3},
+  "hk1": {"base": "hk-white", "num": "", "skin": 0, "hairc": 3},
+  "hk2": {"base": "hk-white", "num": "", "skin": 0, "hairc": 4}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A doctor is practicing on a dead body. Because soon, he has to do the same thing to a baseball player. He'll take a needle, and sew down the skin of his ankle. So a loose tendon can't jump around anymore. And this man can pitch one more game.", "shots": [
+    {"bg": {"place": "room", "wall": "#7FA8A8", "floor": "#3E5A5E"}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "dead", 0.5]], "items": [
+     ["group", {"x": 180, "y": 0, "items": [["stage", {"x": -600, "y": 0, "w": 50, "h": 300, "col": "#5A6478"}], ["stage", {"x": 600, "y": 0, "w": 50, "h": 300, "col": "#5A6478"}], ["stage", {"x": 0, "y": -290, "w": 1560, "h": 60, "col": "#C9D3E2"}], ["patch", {"x": -60, "y": -400, "w": 640, "h": 90, "col": "#F4F6FB"}], ["patch", {"x": -520, "y": -440, "w": 130, "h": 120, "col": "#F4F6FB"}], ["patch", {"x": 560, "y": -440, "w": 46, "h": 100, "col": "#E8C39A"}], ["patch", {"x": 660, "y": -430, "w": 46, "h": 95, "col": "#E8C39A"}]]}],
+     ["doc", {"x": -560, "s": 1.08, "pose": [[0, "stand"], ["body", "hold"]], "face": "focus"}],
+     ["text", {"s": "HE PRACTICES...", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "practicing"}]]},
+    {"at": "because", "bg": {"place": "room", "wall": "#7FA8A8", "floor": "#3E5A5E"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "player", 0.5]], "items": [
+     ["doc", {"x": -420, "s": 1.08, "pose": "point", "face": "flat"}],
+     ["sch", {"x": 420, "s": 1.12, "pose": [[0, "stand"], ["player", "shrug"]], "face": [[0, "happy"], ["player", "shock"]], "flip": 1}],
+     ["text", {"s": "...FOR HIM.", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "player"}]]},
+    {"at": "he'll", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [[0, [0, -560, 0.93]], ["end", [0, -560, 1.0], "lin"]], "hit": "sew", "snd": [["cc0:pencil-write", "needle", 0.5], ["cc0:error-buzz-soft", "sew", 0.4]], "items": [
+     ["group", {"x": -60, "y": 0, "s": 1.25, "items": [["stage", {"x": -60, "y": -60, "w": 200, "h": 760, "col": "#E8C39A"}], ["patch", {"x": 110, "y": -80, "w": 290, "h": 85, "col": "#E8C39A"}], ["patch", {"x": -70, "y": -90, "w": 110, "h": 95, "col": "#E8C39A"}], ["patch", {"x": 330, "y": -60, "w": 60, "h": 50, "col": "#E8C39A"}]]}],
+     ["group", {"x": -135, "y": -420, "s": 1.0, "items": [["text", {"s": "XXXX", "x": 0, "y": 0, "px": 84, "col": "#2B2530", "sw": 0, "pop": 0}]], "at": "sew", "pop": 1}],
+     ["text", {"s": "NEEDLE + THREAD", "x": 0, "y": -1090, "px": 180, "col": "bad", "pop": 1, "at": "needle"}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crowd", "pitch", 0.5], ["cc0:whoosh-short", "one", 0.6]], "items": [
+     ["sch", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["pitch", "windup"], ["one", "throw"]], "face": "focus"}],
+     ["text", {"s": "ONE MORE GAME", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "one"}]]}]},
+  {"type": "toon", "narration": "And that's just one crazy thing, out of four crazy days. There's also a man with only one job: to steal one base. There's a bottle of whiskey, right before the biggest game of their lives. And there's a gravestone, that has to wait nine years for its ending.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-medium-1s", "steal", 0.6]], "items": [
+     ["rob", {"x": [[0, -1100], ["end", 500]], "s": 1.05, "pose": "run", "face": "focus"}],
+     ["group", {"x": 840, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "STEAL IT!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "steal"}]]},
+    {"at": "there's#2", "bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "bottle", 0.5]], "items": [
+     ["table", {"x": 0, "y": 40, "w": 1200, "h": 320, "col": "#8A5A34"}],
+     ["group", {"x": -220, "y": -280, "s": 1.15, "items": [["stage", {"x": 0, "y": 0, "w": 200, "h": 360, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -350, "w": 76, "h": 130, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -470, "w": 90, "h": 50, "col": "#26232F"}], ["stage", {"x": 0, "y": -80, "w": 200, "h": 180, "col": "#26232F"}], ["text", {"s": "WHISKEY", "x": 0, "y": -150, "px": 46, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 110, "y": -280, "s": 1.1, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 330, "y": -280, "s": 1.1, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["group", {"x": -560, "y": -280, "s": 1.1, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "CHEERS?!", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "whiskey"}]]},
+    {"at": "and#2", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:stinger-calm-pad", "gravestone", 0.5]], "items": [
+     ["tree", {"x": -820, "y": -60, "s": 1.2}],
+     ["group", {"x": 100, "y": 0, "s": 1.15, "items": [["patch", {"x": 0, "y": -640, "w": 330, "h": 210, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 660, "h": 650, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 30, "w": 780, "h": 60, "col": "#5A6478"}], ["text", {"s": "?", "x": 0, "y": -300, "px": 300, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "9 YEARS", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "nine"}]]}]},
+  {"type": "toon", "narration": "And it all starts with this score: nineteen to eight. Against them. No team in baseball had ever come back from there. This is the story of the {2004|two thousand four} Boston Red Sox. The team that called itself: the idiots.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.02], "lin"]], "hit": "nineteen", "snd": [["cc0:impact-soft-2", "nineteen", 0.7], ["cc0:error-buzz-soft", "against", 0.4]], "items": [
+     ["group", {"x": 0, "y": -510, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "YANKEES", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BOSTON", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "19", "x": -265, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "8", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "OUCH.", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "against"}]]},
+    {"at": "this#2", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.91], "hit": "idiots", "snd": [["cc0:stinger-hit-short", "idiots", 0.7], ["crowd", "red", 0.5]], "items": [
+     ["dam", {"x": -760, "s": 1.0, "pose": "cheer", "face": "happy"}],
+     ["mil", {"x": -380, "s": 1.0, "pose": "point", "face": "yell"}],
+     ["ort", {"x": 0, "s": 1.06, "pose": "hips", "face": "smug"}],
+     ["sch", {"x": 380, "s": 1.0, "pose": "cross", "face": "focus"}],
+     ["rob", {"x": 760, "s": 0.98, "pose": "wave", "face": "happy"}],
+     ["text", {"s": "THE IDIOTS", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "idiots"}]]}]},
+  {"type": "toon", "narration": "Boston, {1918|nineteen eighteen}. The Red Sox win the World Series. But a little later, their owner sells his best player, to the New York Yankees. Babe Ruth. After that, the Yankees win twenty-six titles. And Boston? Zero.", "chapter": "The curse", "shots": [
+    {"bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-sax-short", "win", 0.5]], "items": [
+     ["rut", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["win", "cheer"]], "face": "happy"}],
+     ["trophy", {"x": 620, "y": -300, "s": 1.0, "at": "win", "pop": 1}],
+     ["text", {"s": "1918", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "1918"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "sells", 0.6]], "items": [
+     ["own", {"x": -440, "s": 1.06, "pose": [[0, "think"], ["sells", "hold"]], "face": [[0, "worry"], ["sells", "happy"]]}],
+     ["rut", {"x": 440, "s": 1.12, "pose": [[0, "stand"], ["babe", "shrug"]], "face": [[0, "happy"], ["babe", "shock"]], "flip": 1}],
+     ["group", {"x": -120, "y": -420, "s": 1, "at": "sells", "drop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}]]}],
+     ["text", {"s": "SOLD!", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "sells"}]]},
+    {"at": "after", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "hit": "zero", "snd": [["cc0:success-2", "twenty-six", 0.5], ["cc0:error-buzz-soft", "zero", 0.6]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "YANKEES", "v": "26", "at": "twenty-six", "pop": 1}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "BOSTON", "v": "0", "at": "zero", "pop": 1}]]}]},
+  {"type": "toon", "narration": "People call it a curse. Grandfathers grow old, without ever seeing a title again. Then their sons do. One man in Massachusetts even wants it on his gravestone: never lived long enough, to see the Red Sox win it all. Remember that stone. We'll come back to it.", "shots": [
+    {"bg": {"place": "dark", "col": "#7A5AC8"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "curse", 0.5]], "items": [
+     ["gra", {"x": -420, "s": 1.04, "pose": "think", "face": "sad"}],
+     ["dad", {"x": 60, "s": 1.06, "pose": [[0, "stand"], ["sons", "shrug"]], "face": [[0, "flat"], ["sons", "worry"]]}],
+     ["kd1", {"x": 480, "s": 0.8, "pose": "stand", "face": "worry"}],
+     ["text", {"s": "CURSED?", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "curse"}]]},
+    {"at": "one", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [[0, [0, -520, 0.92]], ["end", [0, -520, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "never", 0.4]], "items": [
+     ["tree", {"x": -880, "y": -60, "s": 1.2}],
+     ["group", {"x": 0, "y": 0, "s": 1.25, "items": [["patch", {"x": 0, "y": -640, "w": 330, "h": 210, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 660, "h": 650, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 30, "w": 780, "h": 60, "col": "#5A6478"}], ["text", {"s": "NEVER LIVED", "x": 0, "y": -535, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "LONG ENOUGH", "x": 0, "y": -435, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "TO SEE THE", "x": 0, "y": -335, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "RED SOX WIN", "x": 0, "y": -235, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "IT ALL!", "x": 0, "y": -135, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}]]}]]},
+    {"at": "remember", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "items": [
+     ["tree", {"x": 880, "y": -60, "s": 1.2}],
+     ["group", {"x": 420, "y": 0, "s": 0.95, "items": [["patch", {"x": 0, "y": -640, "w": 330, "h": 210, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 660, "h": 650, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 30, "w": 780, "h": 60, "col": "#5A6478"}], ["text", {"s": "NEVER LIVED", "x": 0, "y": -535, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "LONG ENOUGH", "x": 0, "y": -435, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "TO SEE THE", "x": 0, "y": -335, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "RED SOX WIN", "x": 0, "y": -235, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "IT ALL!", "x": 0, "y": -135, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["dad", {"x": -420, "s": 1.06, "pose": "stand", "face": "sad"}]]}]},
+  {"type": "toon", "narration": "And then comes {2003|two thousand three}. Game seven, against the Yankees. The winner goes to the World Series. It's tied, it's late, it's extra innings. And then one swing. Home run. New York wins. And Boston cries. Again.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "hit": "game", "snd": [["cc0:impact-soft-1", "game", 0.6]], "items": [
+     ["text", {"s": "GAME 7", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "game"}],
+     ["yh1", {"x": -420, "s": 1.1, "pose": "cross", "face": "smug"}],
+     ["dam3", {"x": 420, "s": 1.08, "pose": "cross", "face": "focus", "flip": 1}]]},
+    {"at": "it's", "bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "swing", "snd": [["cc0:clock-tick", "late", 0.5], ["crack", "swing", 0.9], ["crowd", "home", 0.7]], "items": [
+     ["yh1", {"x": -240, "s": 1.1, "pose": [[0, "bat"], ["swing", "swing"]], "face": [[0, "focus"], ["swing", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["swing", "end", [-60, -420], [1150, -1000], 220]}],
+     ["text", {"s": "HOME RUN!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "home"}]]},
+    {"at": "new", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "again", 0.5]], "items": [
+     ["fa1", {"x": -560, "s": 1.0, "pose": "think", "face": "sad"}],
+     ["fa3", {"x": 0, "s": 1.0, "pose": "cover", "face": "sad"}],
+     ["fa2", {"x": 560, "s": 1.0, "pose": "shrug", "face": "sad"}],
+     ["text", {"s": "AGAIN.", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "again"}]]}]},
+  {"type": "toon", "narration": "But the next spring, something's different. Johnny Damon walks into training camp. With hair down over his neck, and a beard that's been growing for months. A reporter asks about the curse. And Damon says: we don't care what happened to those old teams. We're just a bunch of idiots.", "chapter": "The idiots", "shots": [
+    {"bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "walks", 0.4]], "items": [
+     ["door", {"x": -760, "y": -40, "s": 1.05, "open": "walks", "in": "#FFD98A"}],
+     ["dam", {"x": [[0, -760], ["walks", -760], ["camp", -60]], "s": 1.1, "pose": "walk", "face": "happy", "at": "walks"}],
+     ["text", {"s": "SPRING 2004", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "spring"}]]},
+    {"at": "with", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -640, 0.9], "hit": "beard", "snd": [["cc0:question", "beard", 0.5]], "items": [
+     ["dam", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["months", "smug"]], "y": 760}],
+     ["text", {"s": "CAVEMAN?!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "beard"}]]},
+    {"at": "reporter", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:typing-clicks-3s", "reporter", 0.4], ["cc0:pop-2", "idiots", 0.6]], "items": [
+     ["dam", {"x": -300, "s": 1.1, "pose": [[0, "stand"], ["care", "shrug"]], "face": [[0, "flat"], ["care", "happy"]]}],
+     ["rep", {"x": 560, "s": 1.0, "pose": "read", "face": "flat", "flip": 1}],
+     ["bubble", {"s": "WE'RE JUST|IDIOTS!", "x": 420, "y": -1040, "px": 140, "pop": 1, "at": "idiots", "tail": -1}]]}]},
+  {"type": "toon", "narration": "Quick stop. If you've ever been called an idiot, this channel is for you. Subscribe. It's free. And it breaks curses. Probably.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.5], ["cc0:pop-2", "probably", 0.5]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1010, "px": 190, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["bubble", {"s": "NO MORE CURSE!|(PROBABLY)", "x": 460, "y": -560, "px": 120, "pop": 1, "tail": -1, "at": "probably"}]]}]},
+  {"type": "toon", "narration": "And they've got Curt Schilling. One of the best pitchers in the world. But right before the big series, against the Yankees, a tendon in his ankle gets loose. He tries to pitch game one anyway. And it's a disaster. Boston loses. Then they lose game two. And then comes Saturday.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "best", 0.6]], "items": [
+     ["sch", {"x": 0, "s": 1.12, "pose": [[0, "windup"], ["best", "throw"]], "face": "focus"}],
+     ["text", {"s": "CURT SCHILLING", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "curt"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#7FA8A8", "floor": "#3E5A5E"}, "cam": [0, -600, 0.94], "hit": "loose", "snd": [["cc0:pop-1", "loose", 0.8]], "items": [
+     ["sch", {"x": -300, "s": 1.1, "pose": [[0, "stand"], ["loose", "grab"]], "face": [[0, "flat"], ["loose", "hurt"]]}],
+     ["doc", {"x": 420, "s": 1.04, "pose": [[0, "stand"], ["loose", "think"]], "face": "worry", "flip": 1}],
+     ["text", {"s": "POP!", "x": 0, "y": -1090, "px": 280, "col": "bad", "pop": 1, "at": "loose"}]]},
+    {"at": "he", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.94], "snd": [["cc0:error-buzz-soft", "disaster", 0.5], ["cc0:error-buzz-soft", "two", 0.5]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "GAME 1", "v": "LOST", "at": "disaster", "pop": 1}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "GAME 2", "v": "LOST", "at": "two", "pop": 1}]]},
+    {"at": "and#3", "bg": {"place": "dark", "col": "#C84A4A"}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.05], "lin"]], "snd": [["cc0:stinger-serious-low", "saturday", 0.6]], "items": [
+     ["text", {"s": "SATURDAY", "x": 0, "y": -640, "px": 330, "col": "bad", "pop": 1, "at": "saturday"}]]}]},
+  {"type": "toon", "narration": "Fenway Park. At home. The Yankees score. And score. And score. Four hours and twenty minutes long. Boston's fans can't believe it. The final score: nineteen to eight.", "chapter": "Nineteen to eight", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crack", "score", 0.7], ["crack", "score#2", 0.7], ["crack", "score#3", 0.7]], "items": [
+     ["ya1", {"x": [[0, -1300], ["end", 500]], "s": 1.0, "pose": "run", "face": "happy"}],
+     ["ya2", {"x": [[0, -1750], ["end", 50]], "s": 1.0, "pose": "run", "face": "happy"}],
+     ["ya3", {"x": [[0, -2200], ["end", -400]], "s": 1.0, "pose": "run", "face": "happy"}],
+     ["text", {"s": "SCORE!", "x": -660, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": "score"}],
+     ["text", {"s": "SCORE!", "x": 0, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": "score#2"}],
+     ["text", {"s": "SCORE!", "x": 660, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": "score#3"}]]},
+    {"at": "four", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.91], "snd": [["cc0:clock-tick", "four", 0.5], ["cc0:clock-tick", "twenty", 0.5]], "items": [
+     ["fa1", {"x": -900, "s": 0.9, "pose": "cover", "face": "shock", "y": -40}],
+     ["fa2", {"x": -450, "s": 0.9, "pose": "cover", "face": "shock", "y": -40}],
+     ["fa3", {"x": 0, "s": 0.9, "pose": "cover", "face": "shock", "y": -40}],
+     ["fa4", {"x": 450, "s": 0.9, "pose": "cover", "face": "shock", "y": -40}],
+     ["fa5", {"x": 900, "s": 0.9, "pose": "cover", "face": "shock", "y": -40}],
+     ["clock", {"x": 0, "y": -960, "size": 280, "spin": 1}]]},
+    {"at": "the#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.02], "lin"]], "hit": "nineteen", "snd": [["cc0:impact-soft-2", "nineteen", 0.8]], "items": [
+     ["group", {"x": 0, "y": -510, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "YANKEES", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BOSTON", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "19", "x": -265, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "8", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "Three games to zero. One more loss, and it's over. And in the whole history of baseball, twenty-five teams have been there. Twenty-five teams have lost. The newspaper calls it an official death sentence. Some fans sell their tickets for the next day.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-soft-1", "three", 0.6]], "items": [
+     ["group", {"x": 0, "y": -510, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "YANKEES", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BOSTON", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": -265, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "hit": "lost", "snd": [["cc0:pop-1", "twenty-five", 0.5], ["cc0:error-buzz-soft", "lost", 0.6]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "DOWN 0-3", "v": "25", "at": "twenty-five", "pop": 1}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "CAME BACK", "v": "0", "at": "lost", "pop": 1}]]},
+    {"at": "the#2", "bg": {"place": "room", "wall": "#A8744A", "floor": "#5E3A24", "window": 820}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:paper-handle-1", "newspaper", 0.6]], "items": [
+     ["paper", {"x": 0, "y": -40, "w": 1100, "h": 1000, "top": "BOSTON", "head": "DEATH|SENTENCE", "px": 150, "rows": 3}]]},
+    {"at": "some", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:coin-clink", "sell", 0.5]], "items": [
+     ["fa1", {"x": -360, "s": 1.04, "pose": "hold", "face": "sad"}],
+     ["fa4", {"x": 420, "s": 1.04, "pose": "grab", "face": "happy", "flip": 1}],
+     ["stage", {"x": -40, "y": -430, "w": 260, "h": 130, "col": "#FFD23A"}],
+     ["text", {"s": "GAME 4", "x": -40, "y": -470, "px": 56, "col": "#26232F", "sw": 0, "pop": 0}],
+     ["text", {"s": "TICKET FOR SALE", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "sell"}]]}]},
+  {"type": "toon", "narration": "And then there's Kevin Millar. The next afternoon, he walks around on the field, and tells everybody the same sentence. His teammates. The reporters. Everybody: don't let us win tonight! Because tomorrow, we've got Pedro. Then we've got Schilling. And in game seven, anything can happen.", "shots": [
+    {"bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "kevin", 0.4]], "items": [
+     ["mil", {"x": [[0, -900], ["end", 100]], "s": 1.08, "pose": "walk", "face": "smug"}],
+     ["text", {"s": "KEVIN MILLAR", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "kevin"}]]},
+    {"at": "tells", "bg": {"place": "diamond"}, "cam": [0, -600, 0.91], "hit": "don't", "snd": [["cc0:pop-2", "don't", 0.7]], "items": [
+     ["mil", {"x": -640, "s": 1.1, "pose": [[0, "point"], ["win", "yell"]], "face": [[0, "happy"], ["win", "yell"]]}],
+     ["rep", {"x": 300, "s": 1.0, "pose": "read", "face": "worry", "flip": 1}],
+     ["ort", {"x": 760, "s": 1.06, "pose": "cross", "face": "shock", "flip": 1}],
+     ["bubble", {"s": "DON'T LET US|WIN TONIGHT!", "x": 60, "y": -1090, "px": 135, "pop": 1, "at": "don't", "tail": -1}]]},
+    {"at": "because", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "pedro", 0.5], ["cc0:pop-2", "schilling", 0.5], ["cc0:question", "seven", 0.5]], "items": [
+     ["ped", {"x": -660, "s": 1.04, "pose": "stand", "face": "smug"}],
+     ["sch", {"x": 0, "s": 1.08, "pose": "stand", "face": "focus"}],
+     ["text", {"s": "PEDRO", "x": -680, "y": -1090, "px": 120, "col": "cap", "pop": 1, "at": "pedro"}],
+     ["text", {"s": "SCHILLING", "x": -60, "y": -1090, "px": 120, "col": "cap", "pop": 1, "at": "schilling"}],
+     ["text", {"s": "GAME 7?", "x": 720, "y": -1090, "px": 120, "col": "cap", "pop": 1, "at": "seven"}],
+     ["text", {"s": "?", "x": 680, "y": -420, "px": 460, "col": "cap", "pop": 1, "at": "seven"}]]}]},
+  {"type": "toon", "narration": "Sunday night. Game four. And Boston's losing again. Four to three. It's the ninth inning, it's almost midnight, and it's cold. Three more outs, and the year is over. And now the Yankees bring in Mariano Rivera. The best closer, the game has ever seen.", "chapter": "Six inches", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "midnight", 0.5]], "items": [
+     ["group", {"x": 0, "y": -690, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "YANKEES", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BOSTON", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "4", "x": -265, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["fa1", {"x": -900, "s": 0.72, "pose": "shiver", "face": "worry", "y": 40}],
+     ["fa2", {"x": -450, "s": 0.72, "pose": "shiver", "face": "worry", "y": 40}],
+     ["fa3", {"x": 0, "s": 0.72, "pose": "shiver", "face": "worry", "y": 40}],
+     ["fa4", {"x": 450, "s": 0.72, "pose": "shiver", "face": "worry", "y": 40}],
+     ["fa5", {"x": 900, "s": 0.72, "pose": "shiver", "face": "worry", "y": 40}]]},
+    {"at": "it's", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:clock-tick", "ninth", 0.6], ["cc0:clock-tick", "midnight", 0.6], ["cc0:clock-tick", "outs", 0.6]], "items": [
+     ["text", {"s": "3 OUTS LEFT", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "three#2"}],
+     ["clock", {"x": 0, "y": -420, "size": 520, "spin": 1}]]},
+    {"at": "and#4", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "mariano", "snd": [["cc0:stinger-serious-low", "mariano", 0.6]], "items": [
+     ["riv", {"x": [[0, -900], ["rivera", 0]], "s": 1.12, "pose": [[0, "walk"], ["rivera", "stand"]], "face": "focus"}],
+     ["text", {"s": "MARIANO RIVERA", "x": 0, "y": -1090, "px": 190, "col": "bad", "pop": 1, "at": "mariano"}]]}]},
+  {"type": "toon", "narration": "The first batter is Kevin Millar. Of course it is. Ball. Ball. Ball. Ball. He walks to first base. And now, the coach needs somebody fast. So he looks down the bench. At a man, who hasn't played in eleven days.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "ball", 0.4], ["cc0:pop-2", "ball#2", 0.4], ["cc0:pop-1", "ball#3", 0.4], ["cc0:pop-2", "ball#4", 0.4]], "items": [
+     ["mil", {"x": 0, "s": 1.1, "pose": [[0, "bat"], ["walks", "walk"]], "face": [[0, "focus"], ["walks", "happy"]]}],
+     ["text", {"s": "BALL!", "x": -640, "y": -900, "px": 140, "col": "cap", "pop": 1, "at": "ball"}],
+     ["text", {"s": "BALL!", "x": 640, "y": -900, "px": 140, "col": "cap", "pop": 1, "at": "ball#2"}],
+     ["text", {"s": "BALL!", "x": -640, "y": -640, "px": 140, "col": "cap", "pop": 1, "at": "ball#3"}],
+     ["text", {"s": "BALL!", "x": 640, "y": -640, "px": 140, "col": "cap", "pop": 1, "at": "ball#4"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#5A6B8A", "floor": "#2C364A"}, "cam": [0, -600, 0.94], "hit": "played", "snd": [["cc0:question", "played", 0.6]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 2100, "h": 150, "col": "#6B4326"}],
+     ["co", {"x": -640, "s": 1.04, "pose": "point", "face": "focus"}],
+     ["rob", {"x": 420, "s": 1.02, "pose": "sit", "face": [[0, "flat"], ["played", "shock"]], "y": -60, "flip": 1}],
+     ["text", {"s": "ME?", "x": 420, "y": -1000, "px": 220, "col": "cap", "pop": 1, "at": "played"}]]}]},
+  {"type": "toon", "narration": "His name's Dave Roberts. He can do one thing really well: run. An old master of stealing bases once told him: you've got to steal that base. And you can't be afraid. Now Roberts runs out onto the field, and thinks: this is the day.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "run", 0.5]], "items": [
+     ["rob", {"x": 0, "s": 1.12, "pose": "run", "face": "focus"}],
+     ["text", {"s": "DAVE ROBERTS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "dave"}]]},
+    {"at": "an", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-calm-pad", "old", 0.4]], "items": [
+     ["wls", {"x": -440, "s": 1.06, "pose": "point", "face": "flat"}],
+     ["rob", {"x": 440, "s": 1.02, "pose": "stand", "face": "focus", "flip": 1}],
+     ["bubble", {"s": "DON'T BE|AFRAID.", "x": 40, "y": -1090, "px": 135, "pop": 1, "at": "afraid"}],
+     ["group", {"x": 0, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}]]},
+    {"at": "now", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crowd", "field", 0.6]], "items": [
+     ["rob", {"x": [[0, -1100], ["end", -100]], "s": 1.05, "pose": "run", "face": "focus"}],
+     ["text", {"s": "TODAY.", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "day"}]]}]},
+  {"type": "toon", "narration": "Everybody in the park knows what's coming. Rivera knows it too. He throws to first. Roberts dives back. He throws again. That was close! He throws a third time. And then, finally, he pitches. And Roberts goes.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "throws", 0.6], ["cc0:dry-thud", "dives", 0.6]], "items": [
+     ["riv", {"x": -560, "s": 1.08, "pose": [[0, "stand"], ["throws", "throw"], ["throws+1", "stand"]], "face": "focus"}],
+     ["group", {"x": 620, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["rob", {"x": 560, "s": 1.0, "pose": [[0, "crouch"], ["dives", "dive"]], "face": [[0, "focus"], ["dives", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["throws", "roberts", [-420, -640], [600, -160], 60]}],
+     ["text", {"s": "1", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "throws"}]]},
+    {"at": "he#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "again", 0.6], ["cc0:dry-thud", "close", 0.7], ["cc0:whoosh-short", "third", 0.6]], "items": [
+     ["riv", {"x": -560, "s": 1.08, "pose": [[0, "throw"], ["third", "throw"]], "face": "angry"}],
+     ["group", {"x": 620, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["rob", {"x": 560, "s": 1.0, "pose": "dive", "face": "hurt"}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["throws#2", "close", [-420, -640], [600, -160], 60]}],
+     ["text", {"s": "2", "x": -200, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": 0}],
+     ["text", {"s": "3", "x": 200, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "third"}],
+     ["text", {"s": "CLOSE!", "x": 620, "y": -640, "px": 150, "col": "bad", "pop": 1, "at": "close"}]]},
+    {"at": "and", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "goes", "snd": [["cc0:swell-soft-3s", "finally", 0.5], ["crowd", "goes", 0.9]], "items": [
+     ["group", {"x": -900, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["rob", {"x": [[0, -760], ["goes", -760], ["end", 400]], "s": 1.08, "pose": [[0, "crouch"], ["goes", "run"]], "face": [[0, "focus"], ["goes", "yell"]]}],
+     ["text", {"s": "GO!!!", "x": 0, "y": -1090, "px": 320, "col": "cap", "pop": 1, "at": "goes"}]]}]},
+  {"type": "toon", "narration": "The catcher throws. And it's a good one. The glove comes down. But the hand's already there. Safe! By about six inches. That's as long as a dollar bill. That's all that was missing, for the season to be over.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "throws", 0.7]], "items": [
+     ["cat", {"x": -300, "s": 1.1, "pose": [[0, "crouch"], ["throws", "throw"]], "face": "yell"}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["throws", "end", [-140, -640], [1150, -560], 120]}]]},
+    {"at": "the#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "safe", "snd": [["cc0:dry-thud", "glove", 0.8], ["crowd", "safe", 1]], "items": [
+     ["group", {"x": 60, "y": 0, "s": 1.5, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["jet", {"x": 560, "s": 1.08, "pose": [[0, "grab"], ["glove", "crouch"]], "face": "yell", "flip": 1}],
+     ["rob", {"x": -260, "s": 1.06, "pose": "dive", "face": "yell"}],
+     ["ump", {"x": -880, "s": 1.0, "pose": [[0, "crouch"], ["safe", "arms"]], "face": [[0, "focus"], ["safe", "yell"]]}],
+     ["text", {"s": "SAFE!!!", "x": 0, "y": -1090, "px": 330, "col": "good", "pop": 1, "at": "safe"}]]},
+    {"at": "by", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:pop-1", "dollar", 0.5]], "items": [
+     ["bill", {"x": 0, "y": -420, "s": 3.2}],
+     ["text", {"s": "6 INCHES", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": 0}]]}]},
+  {"type": "toon", "narration": "And the next batter, Bill Mueller, hits the ball right back up the middle. Roberts runs, and runs, and scores. Four to four! And in the twelfth inning, after midnight, a huge man walks up. David Ortiz. One swing. Boom! Boston wins. After five hours.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "hits", "snd": [["crack", "hits", 0.9], ["crowd", "hits+.2", 0.7]], "items": [
+     ["mue", {"x": -260, "s": 1.08, "pose": [[0, "bat"], ["hits", "swing"]], "face": [[0, "focus"], ["hits", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits", "middle", [-60, -420], [1150, -500], 60]}]]},
+    {"at": "roberts", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "four", "snd": [["crowd", "scores", 0.9]], "items": [
+     ["rob", {"x": [[0, -1100], ["scores", 200]], "s": 1.08, "pose": "run", "face": "scream"}],
+     ["text", {"s": "4 - 4 !!!", "x": 0, "y": -1090, "px": 300, "col": "good", "pop": 1, "at": "four"}]]},
+    {"at": "and#4", "bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "boom", "snd": [["crack", "boom", 1], ["crowd", "boom+.1", 1], ["cc0:stinger-win-brass", "wins", 0.6]], "items": [
+     ["ort", {"x": -240, "s": 1.18, "pose": [[0, "bat"], ["boom", "swing"]], "face": [[0, "focus"], ["boom", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["boom", "end", [-60, -460], [1200, -1050], 240]}],
+     ["text", {"s": "DAVID ORTIZ", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "david", "to": "boom"}],
+     ["text", {"s": "BOOM!", "x": 0, "y": -1090, "px": 340, "col": "cap", "pop": 1, "at": "boom"}]]}]},
+  {"type": "toon", "narration": "About sixteen hours later, they have to play again. Everybody's tired. And it's the same movie. Boston's behind. Ortiz hits a home run. Millar gets a walk. Roberts comes in to run. And the Yankees bring in Rivera. And for the second night in a row, Boston ties the game.", "chapter": "Who's your Papi?", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "sixteen", 0.5]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 2100, "h": 150, "col": "#6B4326"}],
+     ["mil", {"x": -560, "s": 1.0, "pose": "sit", "face": "sleep", "y": -60}],
+     ["dam", {"x": 0, "s": 1.0, "pose": "sit", "face": "tired", "y": -60}],
+     ["ort", {"x": 560, "s": 1.06, "pose": "sit", "face": "sleep", "y": -60}],
+     ["text", {"s": "16 HOURS LATER", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "sixteen"}]]},
+    {"at": "boston's", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crack", "home", 0.8], ["cc0:pop-1", "millar", 0.5], ["cc0:whoosh-short", "roberts", 0.6]], "items": [
+     ["ort", {"x": -760, "s": 1.1, "pose": "follow", "face": "yell"}],
+     ["mil", {"x": -80, "s": 1.02, "pose": "walk", "face": "happy", "at": "millar", "pop": 1}],
+     ["rob", {"x": 560, "s": 1.02, "pose": "run", "face": "focus", "at": "roberts", "pop": 1}],
+     ["text", {"s": "DEJA VU?", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "ortiz"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "ties", "snd": [["crowd", "ties", 0.9], ["cc0:error-buzz-soft", "ties", 0.4]], "items": [
+     ["riv", {"x": 0, "s": 1.12, "pose": [[0, "stand"], ["ties", "omg"]], "face": [[0, "focus"], ["ties", "shock"]]}],
+     ["text", {"s": "4 - 4. AGAIN!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "ties"}]]}]},
+  {"type": "toon", "narration": "And then, nobody scores. The tenth. The eleventh. The twelfth. In the thirteenth, Boston's pitcher throws the knuckleball. A ball so slow and so wobbly, that his catcher can't hold on to it. Three times, it flies right past him. Three times! And somehow, New York still doesn't score.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "tenth", 0.6], ["cc0:clock-tick", "eleventh", 0.6], ["cc0:clock-tick", "twelfth", 0.6]], "items": [
+     ["board", {"x": -660, "y": -420, "w": 560, "h": 500, "label": "INNING", "v": "10", "at": "tenth", "pop": 1}],
+     ["board", {"x": 0, "y": -420, "w": 560, "h": 500, "label": "INNING", "v": "11", "at": "eleventh", "pop": 1}],
+     ["board", {"x": 660, "y": -420, "w": 560, "h": 500, "label": "INNING", "v": "12", "at": "twelfth", "pop": 1}]]},
+    {"at": "in", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:slide-1", "wobbly", 0.6]], "items": [
+     ["wak", {"x": -640, "s": 1.06, "pose": [[0, "windup"], ["knuckleball", "throw"]], "face": "smug"}],
+     ["ball", {"kind": "baseball", "size": 90, "spin": 2, "fly": ["knuckleball", "end", [-460, -640], [560, -420], 160]}],
+     ["text", {"s": "WOBBLE", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "wobbly"}]]},
+    {"at": "three", "bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:error-buzz-soft", "three", 0.4], ["cc0:error-buzz-soft", "past", 0.4], ["cc0:error-buzz-soft", "three#2", 0.4]], "items": [
+     ["var", {"x": -60, "s": 1.1, "pose": [[0, "crouch"], ["times", "omg"]], "face": [[0, "focus"], ["times", "shock"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["three", "past", [-1000, -520], [900, -60], 20]}],
+     ["text", {"s": "OOPS!", "x": -620, "y": -1090, "px": 170, "col": "bad", "pop": 1, "at": "three"}],
+     ["text", {"s": "OOPS!", "x": 0, "y": -1090, "px": 170, "col": "bad", "pop": 1, "at": "past"}],
+     ["text", {"s": "OOPS!", "x": 620, "y": -1090, "px": 170, "col": "bad", "pop": 1, "at": "three#2"}]]}]},
+  {"type": "toon", "narration": "The fourteenth inning. Five hours and forty-nine minutes. The longest playoff game, up to that day. And who's at bat? David Ortiz. He fights off pitch after pitch. And the tenth one, he drops over the infield. Damon runs home. The TV announcer yells: he didn't do it again, did he? Yes he did!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "five", 0.6], ["cc0:clock-tick", "minutes", 0.6]], "items": [
+     ["clock", {"x": 0, "y": -420, "size": 520, "spin": 1}],
+     ["text", {"s": "5 HOURS, 49 MIN.", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "five"}]]},
+    {"at": "who's", "bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "drops", "snd": [["crack", "drops", 0.9], ["crowd", "infield", 0.8]], "items": [
+     ["ort", {"x": -240, "s": 1.18, "pose": [[0, "bat"], ["drops", "swing"]], "face": [[0, "focus"], ["drops", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["drops", "infield", [-60, -460], [950, -260], 420]}],
+     ["text", {"s": "PITCH 10", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "tenth"}]]},
+    {"at": "damon", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "home", "snd": [["crowd", "home", 1]], "items": [
+     ["dam", {"x": [[0, -1100], ["home", 0]], "s": 1.08, "pose": [[0, "run"], ["home", "cheer"]], "face": "scream"}],
+     ["text", {"s": "AGAIN!!!", "x": 0, "y": -1090, "px": 270, "col": "good", "pop": 1, "at": "home"}]]},
+    {"at": "announcer", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "hit": "yes", "snd": [["cc0:stinger-win-brass", "yes", 0.6]], "items": [
+     ["ann", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["yes", "cheer"]], "face": [[0, "yell"], ["yes", "scream"]], "y": -40}],
+     ["table", {"x": 0, "y": 60, "w": 1100, "h": 330, "col": "#8A5A34"}],
+     ["bubble", {"s": "YES HE DID!", "x": 700, "y": -1040, "px": 135, "pop": 1, "at": "yes", "tail": -1}]]}]},
+  {"type": "toon", "narration": "And there's a sign in the crowd that night. In New York, the fans were singing at Boston's pitcher, Pedro Martinez: who's your daddy? Now Boston has an answer. David Ortiz. Everybody calls him Big Papi. And the sign says: who's your Papi?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.91], "snd": [["crowd", "singing", 0.6], ["cc0:pop-1", "daddy", 0.5]], "items": [
+     ["ny1", {"x": -900, "s": 0.86, "pose": "yell", "face": "yell", "y": 40}],
+     ["ny2", {"x": -450, "s": 0.86, "pose": "yell", "face": "yell", "y": 40}],
+     ["ny3", {"x": 0, "s": 0.86, "pose": "yell", "face": "yell", "y": 40}],
+     ["ny1", {"x": 450, "s": 0.86, "pose": "yell", "face": "yell", "y": 40}],
+     ["ny2", {"x": 900, "s": 0.86, "pose": "yell", "face": "yell", "y": 40}],
+     ["bubble", {"s": "WHO'S YOUR|DADDY?", "x": 0, "y": -1020, "px": 150, "pop": 1, "at": "daddy"}]]},
+    {"at": "now", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.91], "hit": "papi", "snd": [["cc0:pop-2", "sign#2", 0.5], ["crowd", "papi#2", 0.7]], "items": [
+     ["fa1", {"x": -900, "s": 0.86, "pose": "hold", "face": "happy", "y": 40}],
+     ["fa2", {"x": -450, "s": 0.86, "pose": "hold", "face": "happy", "y": 40}],
+     ["fa3", {"x": 0, "s": 0.86, "pose": "hold", "face": "happy", "y": 40}],
+     ["fa4", {"x": 450, "s": 0.86, "pose": "hold", "face": "happy", "y": 40}],
+     ["fa5", {"x": 900, "s": 0.86, "pose": "hold", "face": "happy", "y": 40}],
+     ["stage", {"x": 0, "y": -640, "w": 1300, "h": 420, "col": "#F4F6FB"}],
+     ["text", {"s": "WHO'S YOUR", "x": 0, "y": -890, "px": 150, "col": "#1B2A5A", "sw": 0, "pop": 0}],
+     ["text", {"s": "PAPI?", "x": 0, "y": -700, "px": 170, "col": "#C2322B", "sw": 0, "pop": 0}]]}]},
+  {"type": "toon", "narration": "Three games to two. Now it goes to New York. And Boston needs a pitcher. So, back to our doctor. Bill Morgan. He's practiced it on the dead body. And now he takes the needle, and sews Schilling's skin down around that loose tendon. Like a little fence.", "chapter": "The bloody sock", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-soft-1", "three", 0.5]], "items": [
+     ["group", {"x": 0, "y": -510, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "YANKEES", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BOSTON", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": -265, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#7FA8A8", "floor": "#3E5A5E"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "dead", 0.5]], "items": [
+     ["doc", {"x": -440, "s": 1.1, "pose": [[0, "stand"], ["practiced", "think"]], "face": "smug"}],
+     ["sch", {"x": 440, "s": 1.1, "pose": [[0, "stand"], ["dead", "omg"]], "face": [[0, "worry"], ["dead", "shock"]], "flip": 1}],
+     ["text", {"s": "DR. MORGAN", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "bill"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [[0, [0, -560, 0.93]], ["end", [0, -560, 1.0], "lin"]], "hit": "sews", "snd": [["cc0:pencil-write", "needle", 0.5], ["cc0:error-buzz-soft", "sews", 0.4]], "items": [
+     ["group", {"x": -60, "y": 0, "s": 1.25, "items": [["stage", {"x": -60, "y": -60, "w": 200, "h": 760, "col": "#E8C39A"}], ["patch", {"x": 110, "y": -80, "w": 290, "h": 85, "col": "#E8C39A"}], ["patch", {"x": -70, "y": -90, "w": 110, "h": 95, "col": "#E8C39A"}], ["patch", {"x": 330, "y": -60, "w": 60, "h": 50, "col": "#E8C39A"}]]}],
+     ["group", {"x": -135, "y": -520, "s": 1.0, "items": [["text", {"s": "XXXX", "x": 0, "y": 0, "px": 84, "col": "#2B2530", "sw": 0, "pop": 0}]], "at": "sews", "pop": 1}],
+     ["group", {"x": -135, "y": -330, "s": 1.0, "items": [["text", {"s": "XXXX", "x": 0, "y": 0, "px": 84, "col": "#2B2530", "sw": 0, "pop": 0}]], "at": "fence", "pop": 1}],
+     ["text", {"s": "OUCH!", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "sews"}]]}]},
+  {"type": "toon", "narration": "Outside the locker room, nobody knows a thing about it. Then Schilling walks out in Yankee Stadium. And the camera goes down to his foot. There's blood on his white sock. The stitches are rubbing on the tendon. And with that foot, he pitches seven innings. And gives up only one run.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crowd", "stadium", 0.5]], "items": [
+     ["sch2", {"x": [[0, -900], ["stadium", -60]], "s": 1.12, "pose": [[0, "walk"], ["stadium", "stand"]], "face": "focus"}],
+     ["camera", {"x": 720, "y": -60, "s": 1.1}],
+     ["text", {"s": "SHHH...", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "nobody"}]]},
+    {"at": "camera", "bg": {"place": "dark", "col": "#C8D4E8"}, "cam": [[0, [0, -520, 0.9]], ["blood", [0, -420, 1.12], "io"]], "hit": "blood", "snd": [["cc0:swell-soft-3s", "camera", 0.5], ["cc0:stinger-serious-low", "blood", 0.7]], "items": [
+     ["group", {"x": -60, "y": 60, "s": 1.3, "items": [["stage", {"x": -60, "y": -60, "w": 230, "h": 820, "col": "#F4F6FB"}], ["stage", {"x": -60, "y": -700, "w": 236, "h": 60, "col": "#C9D3E2"}], ["patch", {"x": 110, "y": -90, "w": 290, "h": 105, "col": "#26232F"}], ["stage", {"x": -60, "y": -60, "w": 240, "h": 120, "col": "#26232F"}], ["stage", {"x": 90, "y": 0, "w": 640, "h": 46, "col": "#C9D3E2"}], ["stage", {"x": -10, "y": -60, "w": 10, "h": 10, "col": "#26232F"}], ["patch", {"x": -70, "y": -250, "w": 62, "h": 78, "col": "#C2322B", "at": "blood", "pop": 1}], ["patch", {"x": -20, "y": -330, "w": 30, "h": 36, "col": "#C2322B", "at": "blood", "pop": 1}]]}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "seven", "snd": [["cc0:whoosh-short", "pitches", 0.7], ["cc0:success-1", "one", 0.5]], "items": [
+     ["sch2", {"x": -300, "s": 1.12, "pose": [[0, "windup"], ["pitches", "throw"]], "face": [[0, "hurt"], ["pitches", "yell"]]}],
+     ["board", {"x": 620, "y": -640, "w": 560, "h": 420, "label": "INNINGS", "v": "7", "at": "seven", "pop": 1}],
+     ["board", {"x": 620, "y": -160, "w": 560, "h": 420, "label": "RUNS", "v": "1", "at": "one", "pop": 1}]]}]},
+  {"type": "toon", "narration": "The eighth inning. Alex Rodriguez, the man with the biggest contract in baseball, runs to first. The pitcher wants to tag him. And he slaps the ball right out of his glove! It rolls away. New York scores! And then, the umpires get together. And they say: no.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "runs", 0.5]], "items": [
+     ["aro", {"x": [[0, -900], ["pitcher", -60]], "s": 1.08, "pose": "run", "face": "focus"}],
+     ["arr", {"x": 560, "s": 1.04, "pose": "grab", "face": "yell", "flip": 1}],
+     ["group", {"x": 860, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "A-ROD", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "alex"}]]},
+    {"at": "and", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "slaps", "snd": [["clank", "slaps", 0.6], ["cc0:impact-soft-3", "slaps", 0.7], ["crowd", "scores", 0.8]], "items": [
+     ["aro", {"x": -220, "s": 1.1, "pose": [[0, "run"], ["slaps", "slap"]], "face": "yell"}],
+     ["arr", {"x": 300, "s": 1.06, "pose": [[0, "grab"], ["slaps", "omg"]], "face": [[0, "yell"], ["slaps", "shock"]], "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["slaps", "away", [120, -560], [1000, 0], 240]}],
+     ["text", {"s": "SLAP!", "x": 0, "y": -1090, "px": 320, "col": "bad", "pop": 1, "at": "slaps"}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "no", "snd": [["cc0:stamp-thud", "no", 0.8]], "items": [
+     ["ump", {"x": -480, "s": 1.04, "pose": [[0, "think"], ["no", "point"]], "face": [[0, "focus"], ["no", "yell"]]}],
+     ["um2", {"x": 0, "s": 1.04, "pose": "cross", "face": "focus"}],
+     ["um3", {"x": 480, "s": 1.04, "pose": [[0, "think"], ["no", "arms"]], "face": "focus", "flip": 1}],
+     ["text", {"s": "OUT!", "x": 0, "y": -1090, "px": 330, "col": "bad", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "The fans go crazy. Trash flies onto the field. And then policemen with helmets come out, and line up along the grass. Just so two teams can finish a baseball game. Boston wins, four to two. Down zero to three, and now there's a game seven. No team had ever done that before.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.91], "snd": [["crowd", "crazy", 0.9], ["cc0:dry-thud", "trash", 0.6]], "items": [
+     ["ny1", {"x": -900, "s": 0.86, "pose": "throw", "face": "angry", "y": 40}],
+     ["ny2", {"x": -450, "s": 0.86, "pose": "throw", "face": "angry", "y": 40}],
+     ["ny3", {"x": 0, "s": 0.86, "pose": "throw", "face": "angry", "y": 40}],
+     ["ny1", {"x": 450, "s": 0.86, "pose": "throw", "face": "angry", "y": 40}],
+     ["ny2", {"x": 900, "s": 0.86, "pose": "throw", "face": "angry", "y": 40}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["trash", "field", [-700, -800], [300, 0], 200]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["flies", "end", [600, -800], [-300, 0], 200]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["onto", "end", [0, -800], [800, 0], 260]}],
+     ["text", {"s": "BOOOO!", "x": 0, "y": -1090, "px": 270, "col": "bad", "pop": 1, "at": "crazy"}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.91], "snd": [["cc0:impact-soft-1", "helmets", 0.5], ["cc0:impact-soft-2", "line", 0.5]], "items": [
+     ["cop", {"x": -880, "s": 1.0, "pose": "stand", "face": "focus"}],
+     ["cop", {"x": -440, "s": 1.0, "pose": "stand", "face": "focus"}],
+     ["cop", {"x": 0, "s": 1.0, "pose": "stand", "face": "focus"}],
+     ["cop", {"x": 440, "s": 1.0, "pose": "stand", "face": "focus"}],
+     ["cop", {"x": 880, "s": 1.0, "pose": "stand", "face": "focus"}],
+     ["text", {"s": "RIOT POLICE?!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "helmets"}]]},
+    {"at": "boston", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "hit": "seven", "snd": [["cc0:stinger-win-strings", "seven", 0.6]], "items": [
+     ["group", {"x": 0, "y": -510, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "YANKEES", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "BOSTON", "x": 265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": -265, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "GAME 7", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "seven"}]]}]},
+  {"type": "toon", "narration": "So what do you do, a few hours before the biggest game of your life? The idiots watch a movie. Miracle. It's about the American hockey kids, who beat the Soviets. And then come the paper cups. Kevin Millar had found a huge bottle of whiskey in an office. In the Yankees' stadium!", "chapter": "Whiskey and a movie", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "movie", 0.6]], "items": [
+     ["stage", {"x": -400, "y": 0, "w": 1200, "h": 150, "col": "#6B4326"}],
+     ["mil", {"x": -820, "s": 0.98, "pose": "sit", "face": "happy", "y": -60}],
+     ["dam", {"x": -420, "s": 0.98, "pose": "sit", "face": "happy", "y": -60}],
+     ["ort", {"x": -20, "s": 1.04, "pose": "sit", "face": "happy", "y": -60}],
+     ["tv", {"x": 720, "y": -60, "s": 0.92}],
+     ["text", {"s": "MOVIE TIME", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "movie"}]]},
+    {"at": "it's", "bg": {"place": "rink"}, "cam": [0, -600, 0.94], "snd": [["crowd", "beat", 0.7]], "items": [
+     ["hk1", {"x": -560, "s": 1.02, "pose": "cheer", "face": "scream"}],
+     ["hk2", {"x": 0, "s": 1.02, "pose": "cheer", "face": "scream"}],
+     ["hk1", {"x": 560, "s": 1.02, "pose": "cheer", "face": "scream", "flip": 1}],
+     ["confetti", {}],
+     ["text", {"s": "USA! USA!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "hockey"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "hit": "huge", "snd": [["cc0:success-bell", "huge", 0.6]], "items": [
+     ["table", {"x": 420, "y": 20, "w": 820, "h": 300, "col": "#8A5A34"}],
+     ["group", {"x": 420, "y": -290, "s": 1.25, "items": [["stage", {"x": 0, "y": 0, "w": 200, "h": 360, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -350, "w": 76, "h": 130, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -470, "w": 90, "h": 50, "col": "#26232F"}], ["stage", {"x": 0, "y": -80, "w": 200, "h": 180, "col": "#26232F"}], ["text", {"s": "WHISKEY", "x": 0, "y": -150, "px": 46, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["mil", {"x": -360, "s": 1.1, "pose": [[0, "walk"], ["whiskey", "point"]], "face": [[0, "flat"], ["whiskey", "happy"]]}],
+     ["text", {"s": "JACKPOT!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "huge"}]]}]},
+  {"type": "toon", "narration": "The day before, they'd all had a tiny shot, in sports-drink cups. As a joke. But then they won. And in baseball, that means: you have to do it again. So, cheers. One little sip each. And then they go out, to play the game of their lives.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "snd": [["cc0:coin-clink", "shot", 0.5]], "items": [
+     ["dam", {"x": -640, "s": 1.04, "pose": "hold", "face": "happy"}],
+     ["mil", {"x": 0, "s": 1.06, "pose": "hold", "face": "yell"}],
+     ["ort", {"x": 640, "s": 1.1, "pose": "hold", "face": "smug", "flip": 1}],
+     ["group", {"x": -440, "y": -560, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 200, "y": -570, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 440, "y": -580, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "JUST A JOKE...", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "joke"}]]},
+    {"at": "but", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:stamp-thud", "have", 0.6]], "items": [
+     ["mil", {"x": 0, "s": 1.12, "pose": [[0, "shrug"], ["have", "point"]], "face": [[0, "happy"], ["have", "focus"]]}],
+     ["text", {"s": "NOW IT'S THE LAW", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "have"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "cheers", "snd": [["cc0:coin-clink", "cheers", 0.8]], "items": [
+     ["group", {"x": -560, "y": -300, "s": 1.9, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 0, "y": -300, "s": 1.9, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 560, "y": -300, "s": 1.9, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 170, "col": "#2F9A6A"}], ["stage", {"x": 0, "y": -150, "w": 136, "h": 26, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "CHEERS!", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "cheers"}]]}]},
+  {"type": "toon", "narration": "The Yankees try some magic too. They bring out Bucky Dent, for the first pitch. The man, who broke Boston's heart back in {1978|nineteen seventy-eight}. It doesn't help. First inning: Ortiz. Home run. Second inning: the bases are loaded. And here comes the caveman. Johnny Damon.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crowd", "bucky", 0.6]], "items": [
+     ["den", {"x": 0, "s": 1.08, "pose": [[0, "wave"], ["pitch", "throw"]], "face": "smug"}],
+     ["ny1", {"x": -800, "s": 0.9, "pose": "cheer", "face": "happy", "y": -20}],
+     ["ny3", {"x": 800, "s": 0.9, "pose": "cheer", "face": "happy", "y": -20}],
+     ["text", {"s": "BUCKY DENT", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "bucky"}]]},
+    {"at": "man", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [0, -600, 0.94], "snd": [["crack", "broke", 0.8]], "items": [
+     ["den", {"x": -300, "s": 1.1, "pose": [[0, "bat"], ["broke", "swing"]], "face": [[0, "focus"], ["broke", "happy"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["broke", "back", [-120, -420], [1150, -1000], 200]}],
+     ["text", {"s": "1978", "x": 0, "y": -1090, "px": 260, "col": "cap", "pop": 1, "at": "1978"}]]},
+    {"at": "it", "bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "home", "snd": [["crack", "home", 1], ["crowd", "home+.2", 0.5]], "items": [
+     ["ort2", {"x": -240, "s": 1.18, "pose": [[0, "bat"], ["home", "swing"]], "face": [[0, "focus"], ["home", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["home", "end", [-60, -460], [1200, -1050], 240]}],
+     ["text", {"s": "2 - 0", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "home"}]]},
+    {"at": "second", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "bases", 0.5], ["cc0:pop-2", "loaded", 0.5]], "items": [
+     ["group", {"x": -760, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 0, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 760, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["g1", {"x": -760, "s": 0.98, "pose": "crouch", "face": "focus"}],
+     ["g2", {"x": 0, "s": 0.98, "pose": "crouch", "face": "focus"}],
+     ["g3", {"x": 760, "s": 0.98, "pose": "crouch", "face": "focus"}],
+     ["text", {"s": "BASES LOADED", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "loaded"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -640, 0.9], "snd": [["cc0:swell-soft-3s", "here", 0.5]], "items": [
+     ["dam2", {"x": 0, "s": 1.9, "pose": "stand", "face": "focus", "y": 760}],
+     ["text", {"s": "CAVEMAN!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "caveman"}]]}]},
+  {"type": "toon", "narration": "The first pitch he sees. Gone. Grand slam! Four runs, with one swing. And two innings later, he hits another one. And Yankee Stadium goes quiet. It ends ten to three. One minute after midnight, the biggest comeback in baseball history is finished. In the Yankees' own house.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "gone", "snd": [["crack", "gone", 1], ["cc0:stinger-win-brass", "grand", 0.7]], "items": [
+     ["dam2", {"x": -240, "s": 1.12, "pose": [[0, "bat"], ["gone", "swing"]], "face": [[0, "focus"], ["gone", "scream"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["gone", "slam", [-60, -440], [1200, -1050], 240]}],
+     ["text", {"s": "GRAND SLAM!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "grand"}]]},
+    {"at": "and", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.91], "snd": [["crack", "another", 0.8], ["cc0:downlifter-2s", "quiet", 0.6]], "items": [
+     ["ny1", {"x": -900, "s": 0.86, "pose": "cover", "face": "shock", "y": 40}],
+     ["ny2", {"x": -450, "s": 0.86, "pose": "cover", "face": "shock", "y": 40}],
+     ["ny3", {"x": 0, "s": 0.86, "pose": "cover", "face": "shock", "y": 40}],
+     ["ny1", {"x": 450, "s": 0.86, "pose": "cover", "face": "shock", "y": 40}],
+     ["ny2", {"x": 900, "s": 0.86, "pose": "cover", "face": "shock", "y": 40}],
+     ["text", {"s": "...", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "quiet"}]]},
+    {"at": "it", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.91], "hit": "ten", "snd": [["crowd", "ten", 1], ["cc0:stinger-win-strings", "biggest", 0.6]], "items": [
+     ["dam2", {"x": -800, "s": 1.0, "pose": "cheer", "face": "scream"}],
+     ["mil2", {"x": -400, "s": 1.0, "pose": "arms", "face": "scream"}],
+     ["ort2", {"x": 0, "s": 1.08, "pose": "cheer", "face": "scream"}],
+     ["rob2", {"x": 400, "s": 0.98, "pose": "arms", "face": "scream", "flip": 1}],
+     ["sch2", {"x": 800, "s": 1.0, "pose": "cheer", "face": "scream", "flip": 1}],
+     ["confetti", {}],
+     ["text", {"s": "10 - 3 !!!", "x": 0, "y": -1090, "px": 290, "col": "good", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "But wait. That was only the semifinal. Now comes the World Series. Against St. Louis. The team with the most wins in baseball that year: a hundred and five. And Boston? Wins one. Wins two. Wins three. They just don't lose anymore.", "chapter": "The gravestone", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "semifinal", 0.5]], "items": [
+     ["mil", {"x": -300, "s": 1.08, "pose": [[0, "cheer"], ["only", "omg"]], "face": [[0, "happy"], ["only", "shock"]]}],
+     ["co", {"x": 420, "s": 1.04, "pose": "point", "face": "focus", "flip": 1}],
+     ["text", {"s": "WAIT!", "x": 0, "y": -1090, "px": 270, "col": "bad", "pop": 1, "at": "wait"}]]},
+    {"at": "now", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -600, 0.94], "hit": "hundred", "snd": [["cc0:impact-soft-2", "hundred", 0.6]], "items": [
+     ["sl1", {"x": -560, "s": 1.08, "pose": "cross", "face": "smug"}],
+     ["sl2", {"x": 560, "s": 1.08, "pose": "cross", "face": "smug", "flip": 1}],
+     ["board", {"x": 0, "y": -520, "w": 760, "h": 500, "label": "WINS", "v": "105", "at": "hundred", "pop": 1}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "one", 0.5], ["cc0:success-2", "two", 0.5], ["cc0:success-3", "three", 0.5]], "items": [
+     ["board", {"x": -660, "y": -480, "w": 560, "h": 420, "label": "GAME 1", "v": "WON", "at": "one", "pop": 1}],
+     ["board", {"x": 0, "y": -480, "w": 560, "h": 420, "label": "GAME 2", "v": "WON", "at": "two", "pop": 1}],
+     ["board", {"x": 660, "y": -480, "w": 560, "h": 420, "label": "GAME 3", "v": "WON", "at": "three", "pop": 1}]]}]},
+  {"type": "toon", "narration": "And on the night of game four, something happens up in the sky. The moon turns red. A total eclipse. It's the first one ever, during a World Series game. And under that red moon, Boston wins again. After eighty-six years, the curse is gone.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1E2A5A", "#070B1E"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "hit": "red", "snd": [["cc0:swell-soft-3s", "sky", 0.5], ["cc0:stinger-calm-pad", "red", 0.6]], "items": [
+     ["patch", {"x": 0, "y": -620, "w": 300, "h": 300, "col": "#E8D8B4"}],
+     ["patch", {"x": 0, "y": -620, "w": 300, "h": 300, "col": "#B2402A", "at": "red"}],
+     ["text", {"s": "RED MOON", "x": 0, "y": -1120, "px": 170, "col": "bad", "pop": 1, "at": "red"}]]},
+    {"at": "it's", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.91], "snd": [["crowd", "ever", 0.5]], "items": [
+     ["patch", {"x": 0, "y": -960, "w": 150, "h": 150, "col": "#B2402A"}],
+     ["fa1", {"x": -900, "s": 0.86, "pose": "point", "face": "shock", "y": 40}],
+     ["fa2", {"x": -450, "s": 0.86, "pose": "point", "face": "shock", "y": 40}],
+     ["fa3", {"x": 0, "s": 0.86, "pose": "point", "face": "shock", "y": 40}],
+     ["fa4", {"x": 450, "s": 0.86, "pose": "point", "face": "shock", "y": 40}],
+     ["fa5", {"x": 900, "s": 0.86, "pose": "point", "face": "shock", "y": 40}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.91], "hit": "wins", "snd": [["crowd", "wins", 1], ["cc0:stinger-win-brass", "wins+.3", 0.6]], "items": [
+     ["patch", {"x": 0, "y": -1010, "w": 120, "h": 120, "col": "#B2402A"}],
+     ["dam2", {"x": -800, "s": 1.0, "pose": "arms", "face": "scream"}],
+     ["mil2", {"x": -400, "s": 1.0, "pose": "cheer", "face": "scream"}],
+     ["ort2", {"x": 0, "s": 1.04, "pose": "arms", "face": "scream"}],
+     ["rob2", {"x": 400, "s": 0.98, "pose": "cheer", "face": "scream", "flip": 1}],
+     ["sch2", {"x": 800, "s": 1.0, "pose": "arms", "face": "scream", "flip": 1}],
+     ["confetti", {}]]},
+    {"at": "after", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "eighty-six", "snd": [["cc0:stamp-thud", "eighty-six", 0.7], ["cc0:success-bell", "gone", 0.6]], "items": [
+     ["board", {"x": 0, "y": -420, "w": 1000, "h": 620, "label": "YEARS", "v": "86", "at": "eighty-six", "pop": 1}],
+     ["text", {"s": "NO MORE CURSE", "x": 0, "y": -1090, "px": 190, "col": "good", "pop": 1, "at": "gone"}]]}]},
+  {"type": "toon", "narration": "And do you remember the gravestone? Never lived long enough, to see the Red Sox win it all. That man died nine years too early. His family puts balloons on the grave, and a Red Sox cap. And a few hours after the last out, his son is standing there. And he whispers: they finally did it.", "shots": [
+    {"bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [[0, [0, -520, 0.92]], ["end", [0, -520, 1.0], "lin"]], "snd": [["cc0:stinger-calm-pad", "never", 0.5]], "items": [
+     ["tree", {"x": -880, "y": -60, "s": 1.2}],
+     ["group", {"x": 0, "y": 0, "s": 1.25, "items": [["patch", {"x": 0, "y": -640, "w": 330, "h": 210, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 660, "h": 650, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 30, "w": 780, "h": 60, "col": "#5A6478"}], ["text", {"s": "NEVER LIVED", "x": 0, "y": -535, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "LONG ENOUGH", "x": 0, "y": -435, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "TO SEE THE", "x": 0, "y": -335, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "RED SOX WIN", "x": 0, "y": -235, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "IT ALL!", "x": 0, "y": -135, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}]]}]]},
+    {"at": "that", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "balloons", 0.5], ["cc0:pop-2", "cap", 0.5]], "items": [
+     ["tree", {"x": -880, "y": -60, "s": 1.2}],
+     ["group", {"x": 60, "y": 0, "s": 1.1, "items": [["patch", {"x": 0, "y": -640, "w": 330, "h": 210, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 660, "h": 650, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 30, "w": 780, "h": 60, "col": "#5A6478"}], ["text", {"s": "NEVER LIVED", "x": 0, "y": -535, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "LONG ENOUGH", "x": 0, "y": -435, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "TO SEE THE", "x": 0, "y": -335, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "RED SOX WIN", "x": 0, "y": -235, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "IT ALL!", "x": 0, "y": -135, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": -520, "y": 0, "items": [["stage", {"x": 0, "y": -300, "w": 8, "h": 360, "col": "#C9D3E2"}], ["patch", {"x": 0, "y": -760, "w": 90, "h": 110, "col": "#C2322B"}]], "at": "balloons", "pop": 1}],
+     ["group", {"x": 640, "y": 0, "items": [["stage", {"x": 0, "y": -300, "w": 8, "h": 360, "col": "#C9D3E2"}], ["patch", {"x": 0, "y": -760, "w": 90, "h": 110, "col": "#1B2A5A"}]], "at": "balloons", "pop": 1}],
+     ["group", {"x": 820, "y": 0, "items": [["stage", {"x": 0, "y": -300, "w": 8, "h": 360, "col": "#C9D3E2"}], ["patch", {"x": 0, "y": -760, "w": 90, "h": 110, "col": "#C2322B"}]], "at": "balloons", "pop": 1}],
+     ["group", {"x": 60, "y": -920, "items": [["patch", {"x": 0, "y": 0, "w": 150, "h": 90, "col": "#1B2A5A"}], ["stage", {"x": 120, "y": 20, "w": 220, "h": 36, "col": "#1B2A5A"}]], "at": "cap", "drop": 1}]]},
+    {"at": "hours", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:stinger-win-strings", "finally", 0.5]], "items": [
+     ["group", {"x": 420, "y": 0, "s": 1.0, "items": [["patch", {"x": 0, "y": -640, "w": 330, "h": 210, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 660, "h": 650, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 30, "w": 780, "h": 60, "col": "#5A6478"}], ["text", {"s": "NEVER LIVED", "x": 0, "y": -535, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "LONG ENOUGH", "x": 0, "y": -435, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "TO SEE THE", "x": 0, "y": -335, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "RED SOX WIN", "x": 0, "y": -235, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "IT ALL!", "x": 0, "y": -135, "px": 78, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 420, "y": -835, "items": [["patch", {"x": 0, "y": 0, "w": 140, "h": 84, "col": "#1B2A5A"}], ["stage", {"x": 110, "y": 20, "w": 200, "h": 34, "col": "#1B2A5A"}]]}],
+     ["son", {"x": -420, "s": 1.08, "pose": [[0, "stand"], ["whispers", "stand"]], "face": [[0, "sad"], ["finally", "happy"]]}],
+     ["bubble", {"s": "THEY FINALLY|DID IT.", "x": 0, "y": -1130, "px": 115, "pop": 1, "at": "finally"}]]}]},
+  {"type": "toon", "narration": "More than forty baseball teams have been down zero to three. Only one ever came back. And Dave Roberts? He's a coach today. In October {2026|twenty twenty-six}, his Los Angeles Dodgers were down zero to three themselves. I've lived it, he said. But this time, there was no miracle. They lost game four, and it was over.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "hit": "one", "snd": [["cc0:pop-1", "forty", 0.5], ["cc0:success-bell", "one", 0.6]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "DOWN 0-3", "v": "40+", "at": "forty", "pop": 1}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "CAME BACK", "v": "1", "at": "one", "pop": 1}]]},
+    {"at": "and", "bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "zero#2", 0.4]], "items": [
+     ["robc", {"x": -380, "s": 1.1, "pose": [[0, "stand"], ["down#2", "think"]], "face": [[0, "happy"], ["down#2", "worry"]]}],
+     ["board", {"x": 520, "y": -380, "w": 820, "h": 560, "label": "2026", "v": "0-3", "at": "zero#2", "pop": 1}]]},
+    {"at": "i've", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "lived", 0.5]], "items": [
+     ["robc", {"x": -200, "s": 1.12, "pose": [[0, "stand"], ["lived", "point"]], "face": [[0, "flat"], ["lived", "smug"]]}],
+     ["bubble", {"s": "I'VE|LIVED IT.", "x": 520, "y": -1000, "px": 160, "pop": 1, "at": "lived", "tail": -1}]]},
+    {"at": "but", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "miracle", 0.5]], "items": [
+     ["robc", {"x": 0, "s": 1.12, "pose": "shrug", "face": "sad"}],
+     ["text", {"s": "NO MIRACLE", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "miracle"}]]}]},
+  {"type": "toon", "narration": "So what was the craziest part? The steal? The sock? Or the whiskey? Tell me in the comments. And if you're ever losing nineteen to eight, just do it like Kevin Millar. Walk around, and tell everybody: don't let us win tonight.", "shots": [
+    {"bg": "plain", "cam": [0, -560, 0.9], "snd": [["cc0:pop-1", "steal", 0.5], ["cc0:pop-2", "sock", 0.5], ["cc0:pop-1", "whiskey", 0.5]], "items": [
+     ["host", {"x": -560, "y": 40, "size": 820, "at": 0, "pop": 1}],
+     ["group", {"x": 380, "y": -760, "s": 1.3, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["group", {"x": 900, "y": -420, "s": 0.42, "items": [["stage", {"x": -60, "y": -60, "w": 230, "h": 820, "col": "#F4F6FB"}], ["stage", {"x": -60, "y": -700, "w": 236, "h": 60, "col": "#C9D3E2"}], ["patch", {"x": 110, "y": -90, "w": 290, "h": 105, "col": "#26232F"}], ["stage", {"x": -60, "y": -60, "w": 240, "h": 120, "col": "#26232F"}], ["stage", {"x": 90, "y": 0, "w": 640, "h": 46, "col": "#C9D3E2"}], ["stage", {"x": -10, "y": -60, "w": 10, "h": 10, "col": "#26232F"}], ["patch", {"x": -70, "y": -250, "w": 62, "h": 78, "col": "#C2322B"}], ["patch", {"x": -20, "y": -330, "w": 30, "h": 36, "col": "#C2322B"}]]}],
+     ["group", {"x": 330, "y": -60, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 200, "h": 360, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -350, "w": 76, "h": 130, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -470, "w": 90, "h": 50, "col": "#26232F"}], ["stage", {"x": 0, "y": -80, "w": 200, "h": 180, "col": "#26232F"}], ["text", {"s": "WHISKEY", "x": 0, "y": -150, "px": 46, "col": "#F4F6FB", "sw": 0, "pop": 0}]], "at": "whiskey", "pop": 1}],
+     ["text", {"s": "STEAL?", "x": 330, "y": -960, "px": 110, "col": "cap", "pop": 1, "at": "steal"}],
+     ["text", {"s": "SOCK?", "x": 860, "y": -960, "px": 110, "col": "cap", "pop": 1, "at": "sock"}],
+     ["text", {"s": "WHISKEY?", "x": 790, "y": -200, "px": 110, "col": "cap", "pop": 1, "at": "whiskey"}]]},
+    {"at": "and", "bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "hit": "don't", "snd": [["cc0:pop-2", "don't", 0.6], ["crowd", "tonight", 0.6]], "items": [
+     ["mil", {"x": -260, "s": 1.14, "pose": [[0, "walk"], ["don't", "yell"]], "face": [[0, "smug"], ["don't", "yell"]]}],
+     ["bubble", {"s": "DON'T LET US|WIN TONIGHT!", "x": 520, "y": -1060, "px": 135, "pop": 1, "at": "don't", "tail": -1}]]}]}
+ ]
+}
