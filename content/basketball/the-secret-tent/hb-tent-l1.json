@@ -1,0 +1,474 @@
+{
+ "format": "long",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-tent-l1",
+ "title": "NBA Stars Walked Into Jordan's Secret Tent. It Was a TRAP.",
+ "summary": "Summer 1995: Michael Jordan is filming Space Jam with a cartoon rabbit. But every night, the best players in the NBA walk into a giant tent on the studio's parking lot. The true story of the secret games that led to 72 wins.",
+ "intro_chapter": "The tent",
+ "tags": ["michael jordan", "space jam", "jordan dome", "dennis rodman", "chicago bulls 72-10", "reggie miller", "grant hill", "nick anderson", "orlando magic", "kris johnson", "nba history", "basketball history", "basketball stories", "nba documentary"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 3, "mood": "bright"}, {"scene": 8, "mood": "drive"}, {"scene": 13, "mood": "cold"}, {"scene": 19, "mood": "tension"}, {"scene": 22, "mood": "bright"}],
+ "sources": [
+  "The inside story of the pickup games: the tent, the trainer, the war to seven, Rodman's tryout, Grant Hill's two days, the red rope, the weights (ESPN): https://www.espn.com/nba/story?id=50475653",
+  "The oral history: 'his first pick every day was Kris Johnson', 'Reggie doesn't like to go left', from one point a game to almost 13 (SLAM): https://slamonline.com/?p=570516",
+  "The steal against Orlando, 'I'll see you tomorrow' and the revenge (Sports Illustrated): https://www.si.com/nba/bulls/old-school/how-michael-jordan-got-his-revenge-against-the-orlando-magic",
+  "'45 isn't 23', the switch, the $25,000 fine and the 38 points (CBS Sports): https://www.cbssports.com/nba/news/why-michael-jordan-switched-from-number-45-back-to-23-after-first-retirement-in-1995/amp",
+  "How the film was made (Mental Floss): https://www.mentalfloss.com/entertainment/movies/15-slam-dunk-facts-about-space-jam",
+  "The sweep of Orlando and the 45 points in the last game (NBC Sports Chicago): https://www.nbcsports.com/chicago/bulls/michael-jordan-played-numbers-game-during-bulls-sweep-magic",
+  "Father's Day 1996: the ball, the floor, the locker room and his father (The Seattle Times): https://archive.seattletimes.com/archive/19960617/2335204/emotions-spill-over-for-jordan-on-fathers-day----bull-recalls-slain-dad-after-victory",
+  "What the film earned (Box Office Mojo): https://www.boxofficemojo.com/title/tt0117705"
+ ],
+ "thumbnail": {"words": [["SECRET", "white"], ["TENT", "yellow"]], "colors": ["#6A3FC0", "#1E1040"], "items": [["mj", {"x": 84, "s": 1, "pose": "shrug", "face": "smug"}]], "back": [["group", {"x": -95, "y": -560, "s": 0.62, "items": [["stage", {"x": -34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": -8}], ["stage", {"x": 34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": 8}], ["stage", {"x": -34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": -8}], ["stage", {"x": 34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": 8}], ["stage", {"x": -50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["stage", {"x": 50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -150, "w": 92, "h": 140, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -130, "w": 56, "h": 96, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -360, "w": 104, "h": 98, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -320, "w": 66, "h": 48, "col": "#E9EDF4"}], ["patch", {"x": -36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -30, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 42, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 0, "y": -346, "w": 16, "h": 12, "col": "#F0A9B8"}], ["stage", {"x": -12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}]]}]]},
+ "cast": {
+  "mj": {"base": "bk-red", "num": "23", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mj45": {"base": "bk-red", "num": "45", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mjb": {"base": "bk-white", "num": "", "trim": "#C8262E", "numc": "#C8262E", "leg": "#C8262E", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mjm": {"base": "bk-white", "num": "23", "trim": "#2F6FD0", "numc": "#C8262E", "skin": 5, "hat": "bald", "hairc": "#6B3E26"},
+  "mbb": {"base": "man", "c1": "#E8ECF4", "leg": "#E8ECF4", "skin": 5, "hat": "cap", "hatc": "#26232F", "hairc": 1},
+  "reg": {"base": "bk-blue", "c1": "#E0A020", "leg": "#E0A020", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 3, "hat": "bald", "hairc": 1},
+  "ewi": {"base": "bk-blue", "c1": "#E8702A", "leg": "#E8702A", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 5, "hairc": 1, "k": 1.04},
+  "hil": {"base": "bk-blue", "c1": "#2FA8A0", "leg": "#2FA8A0", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hairc": 1},
+  "bar": {"base": "bk-blue", "c1": "#6A3FC0", "leg": "#6A3FC0", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hat": "bald", "hairc": "#7A4A30", "fat": 0.25},
+  "sha": {"base": "bk-blue", "c1": "#2456C4", "leg": "#2456C4", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 5, "hat": "bald", "hairc": "#6B3E26", "fat": 0.25},
+  "tra": {"base": "bk-blue", "c1": "#C2456A", "leg": "#C2456A", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hairc": 1},
+  "kri": {"base": "man", "c1": "#5AA0E0", "leg": "#5A6B8A", "skin": 4, "hairc": 1, "k": 0.94},
+  "rod": {"base": "bk-blue", "c1": "#26232F", "leg": "#26232F", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hairc": "#3FCB5A"},
+  "rod2": {"base": "bk-blue", "c1": "#26232F", "leg": "#26232F", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hairc": "#FF8A3A"},
+  "rod3": {"base": "bk-blue", "c1": "#26232F", "leg": "#26232F", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hairc": "#FF5AA0"},
+  "rod4": {"base": "bk-blue", "c1": "#26232F", "leg": "#26232F", "num": "", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hairc": "#FFD23A"},
+  "rod5": {"base": "bk-blue", "num": "10", "trim": "#C8262E", "skin": 4, "hairc": 1},
+  "rodb": {"base": "bk-red", "num": "91", "skin": 4, "hairc": "#3FCB5A"},
+  "bd2": {"base": "bk-blue", "num": "", "trim": "#C8262E", "skin": 0, "hairc": 0},
+  "pip": {"base": "bk-red", "num": "33", "skin": 4, "hairc": 1, "k": 1.02},
+  "nic": {"base": "bk-blue", "c1": "#1E66D0", "leg": "#1E66D0", "num": "25", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 4, "hairc": 1},
+  "sha2": {"base": "bk-blue", "c1": "#1E66D0", "leg": "#1E66D0", "num": "32", "trim": "#F4F6FB", "numc": "#F4F6FB", "skin": 5, "hat": "bald", "hairc": "#6B3E26", "fat": 0.25},
+  "gro": {"base": "man", "c1": "#26232F", "leg": "#3A3E4E", "skin": 0, "hairc": 1},
+  "bos": {"base": "suit", "skin": 0, "hairc": 5, "glasses": 1},
+  "ste": {"base": "man", "c1": "#3A4458", "leg": "#26232F", "skin": 0, "hairc": 3, "fat": 0.2},
+  "sta": {"base": "suit", "c1": "#26232F", "skin": 1, "hairc": 1},
+  "sch": {"base": "suit", "c1": "#4A4E6E", "skin": 0, "hairc": 3, "fat": 0.15},
+  "cli": {"base": "man", "c1": "#8A5A34", "leg": "#3A4E6E", "skin": 0, "hairc": 5},
+  "gm1": {"base": "man", "c1": "#2FA048", "leg": "#2FA048", "skin": 0, "hat": "toque", "hatc": "#2FA048", "hairc": 0},
+  "gm2": {"base": "man", "c1": "#2FA048", "leg": "#2FA048", "skin": 4, "hat": "toque", "hatc": "#2FA048", "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Michael Jordan is making a movie with a cartoon rabbit. And in the parking lot of the film studio, there's a giant tent. Every night, the light's on. And every night, NBA superstars sneak in there. They think, they're having fun. But they're walking into a trap.", "shots": [
+    {"bg": {"place": "room", "wall": "#3FCB5A", "floor": "#2FA048"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "movie", 0.5], ["cc0:stinger-pizzicato-short", "rabbit", 0.5]], "items": [
+     ["mjm", {"x": -380, "s": 1.18, "pose": [[0, "dip"], ["rabbit", "point"]], "face": "happy"}],
+     ["group", {"x": 380, "y": 0, "s": 1.5, "items": [["stage", {"x": -34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": -8}], ["stage", {"x": 34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": 8}], ["stage", {"x": -34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": -8}], ["stage", {"x": 34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": 8}], ["stage", {"x": -50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["stage", {"x": 50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -150, "w": 92, "h": 140, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -130, "w": 56, "h": 96, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -360, "w": 104, "h": 98, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -320, "w": 66, "h": 48, "col": "#E9EDF4"}], ["patch", {"x": -36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -30, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 42, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 0, "y": -346, "w": 16, "h": 12, "col": "#F0A9B8"}], ["stage", {"x": -12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "ACTION!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "movie"}]]},
+    {"at": "and", "bg": {"place": "street", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "tent", 0.5]], "items": [
+     ["group", {"x": 0, "y": 40, "s": 1.05, "items": [["patch", {"x": 0, "y": 0, "w": 620, "h": 520, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": 0, "w": 430, "h": 510, "col": "#D6DDE8"}], ["patch", {"x": 0, "y": 0, "w": 230, "h": 510, "col": "#E9EDF4"}], ["stage", {"x": 0, "y": 300, "w": 1400, "h": 300, "col": "#6B7488"}], ["stage", {"x": 0, "y": 0, "w": 190, "h": 280, "col": "#3A4458"}]]}],
+     ["text", {"s": "WHAT IS THAT?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "tent"}]]},
+    {"at": "every#2", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-pizzicato-short", "sneak", 0.6]], "items": [
+     ["group", {"x": 420, "y": 40, "s": 1.0, "items": [["patch", {"x": 0, "y": 0, "w": 620, "h": 520, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": 0, "w": 430, "h": 510, "col": "#D6DDE8"}], ["patch", {"x": 0, "y": 0, "w": 230, "h": 510, "col": "#E9EDF4"}], ["stage", {"x": 0, "y": 300, "w": 1400, "h": 300, "col": "#6B7488"}], ["stage", {"x": 0, "y": 0, "w": 190, "h": 280, "col": "#3A4458"}]]}],
+     ["reg", {"x": [["start", -1100], ["sneak", -560]], "s": 1.1, "pose": "walk", "face": "smug"}],
+     ["ewi", {"x": [["start", -880], ["sneak", -360]], "s": 1.1, "pose": "walk", "face": "smug"}],
+     ["hil", {"x": [["start", -660], ["sneak", -160]], "s": 1.1, "pose": "walk", "face": "smug"}],
+     ["text", {"s": "SHHH...", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "sneak"}]]},
+    {"at": "but", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -640, 0.9], "hit": "trap", "snd": [["cc0:stinger-serious-low", "trap", 0.7]], "items": [
+     ["mjb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["trap", "smug"]], "y": 760}],
+     ["text", {"s": "IT'S A TRAP", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "trap"}]]}]},
+  {"type": "toon", "narration": "Because in that tent, Jordan plays against all of them. The guys, he's got to beat next season. He studies them. Every move. Every trick. Every weakness. And one year later, his team breaks the record of all records. This is the true story of the smartest trick, in the history of basketball. And the movie was just the cover.", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "against", 0.5]], "items": [
+     ["mjb", {"x": -300, "s": 1.18, "pose": "dip", "face": "focus"}],
+     ["reg", {"x": 320, "s": 1.14, "pose": "dip", "face": "smug", "flip": 1}],
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["text", {"s": "HIM VS EVERYBODY", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "against"}]]},
+    {"at": "studies", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "move", 0.6], ["cc0:pencil-write", "trick", 0.6], ["cc0:stamp-thud", "weakness", 0.6]], "items": [
+     ["mjb", {"x": -460, "s": 1.16, "pose": "think", "face": "smug"}],
+     ["stage", {"x": 420, "y": -200, "w": 820, "h": 760, "col": "#FFF6E2"}],
+     ["text", {"s": "MOVES", "x": 420, "y": -800, "px": 120, "col": "#26232F", "sw": 0, "pop": 0, "at": "move"}],
+     ["text", {"s": "TRICKS", "x": 420, "y": -600, "px": 120, "col": "#26232F", "sw": 0, "pop": 0, "at": "trick"}],
+     ["text", {"s": "WEAKNESS", "x": 420, "y": -400, "px": 120, "col": "#C2322B", "sw": 0, "pop": 0, "at": "weakness"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "hit": "record", "snd": [["cc0:success-bell", "record", 0.7]], "items": [
+     ["mjb", {"x": -520, "s": 1.18, "pose": "arms", "face": "yell"}],
+     ["text", {"s": "72", "x": 300, "y": -420, "px": 420, "col": "good", "at": "record", "pop": 1}],
+     ["text", {"s": "WINS", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "records"}]]},
+    {"at": "this", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-sax-short", "trick#2", 0.5]], "items": [
+     ["mjm", {"x": -300, "s": 1.16, "pose": "cross", "face": "smug"}],
+     ["group", {"x": 340, "y": 0, "s": 1.4, "items": [["stage", {"x": -34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": -8}], ["stage", {"x": 34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": 8}], ["stage", {"x": -34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": -8}], ["stage", {"x": 34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": 8}], ["stage", {"x": -50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["stage", {"x": 50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -150, "w": 92, "h": 140, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -130, "w": 56, "h": 96, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -360, "w": 104, "h": 98, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -320, "w": 66, "h": 48, "col": "#E9EDF4"}], ["patch", {"x": -36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -30, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 42, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 0, "y": -346, "w": 16, "h": 12, "col": "#F0A9B8"}], ["stage", {"x": -12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "THE COVER STORY", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "cover"}]]}]},
+  {"type": "toon", "narration": "And one of these evenings, a man walks into the tent, that Jordan absolutely can't stand. He's got crazy hair. And for him, it's not a game. It's a secret job interview.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "stand", 0.6]], "items": [
+     ["group", {"x": 300, "y": 40, "s": 1.0, "items": [["patch", {"x": 0, "y": 0, "w": 620, "h": 520, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": 0, "w": 430, "h": 510, "col": "#D6DDE8"}], ["patch", {"x": 0, "y": 0, "w": 230, "h": 510, "col": "#E9EDF4"}], ["stage", {"x": 0, "y": 300, "w": 1400, "h": 300, "col": "#6B7488"}], ["stage", {"x": 0, "y": 0, "w": 190, "h": 280, "col": "#3A4458"}]]}],
+     ["rod", {"x": [["start", -1100], ["stand", -420]], "s": 1.16, "pose": [[0, "walk"], ["stand", "hips"]], "face": "smug"}],
+     ["text", {"s": "OH NO.", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "stand"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:question", "interview", 0.6]], "items": [
+     ["rod", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "smug"], ["secret", "worry"]], "y": 760}],
+     ["text", {"s": "JOB INTERVIEW?!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "interview"}]]}]},
+  {"type": "toon", "narration": "But first, we have to understand, why Michael Jordan is so angry. {1993|nineteen ninety-three}. He's won three titles in a row. And then he quits, and he plays baseball. For real. Baseball! A year and a half later, he comes back. With only two words, on a fax. I'm back.", "chapter": "Number 45", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "won", 0.4], ["cc0:success-2", "three", 0.4], ["cc0:success-3", "titles", 0.4]], "items": [
+     ["mj", {"x": 0, "s": 1.18, "pose": "arms", "face": "happy"}],
+     ["trophy", {"x": -700, "y": 0, "s": 1.2, "at": "won", "pop": 1}],
+     ["trophy", {"x": -420, "y": 0, "s": 1.2, "at": "three", "pop": 1}],
+     ["trophy", {"x": 480, "y": 0, "s": 1.2, "at": "titles", "pop": 1}]]},
+    {"at": "and", "bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "real", 0.7], ["cc0:question", "baseball#2", 0.5]], "items": [
+     ["mbb", {"x": -160, "s": 1.16, "pose": [[0, "bat"], ["real", "swing"], ["baseball#2", "omg"]], "face": [[0, "focus"], ["real", "yell"], ["baseball#2", "shock"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["real", "baseball#2", [900, -560], [-900, -460], 40]}],
+     ["text", {"s": "BASEBALL?!", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "baseball"}]]},
+    {"at": "a#2", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "back#2", "snd": [["cc0:keyboard-typing-1s", "fax", 0.6], ["cc0:stamp-thud", "back#2", 0.7]], "items": [
+     ["stage", {"x": 0, "y": -60, "w": 900, "h": 760, "col": "#FFF6E2"}],
+     ["text", {"s": "I'M BACK.", "x": 0, "y": -520, "px": 210, "col": "#26232F", "sw": 0, "pop": 0, "at": "back#2"}],
+     ["ste", {"x": -820, "s": 1.04, "pose": [[0, "read"], ["back#2", "omg"]], "face": [[0, "flat"], ["back#2", "shock"]]}]]}]},
+  {"type": "toon", "narration": "But he isn't the same. He's got a new number: forty-five. And he's got a baseball body. Heavy arms. The wrong muscles. And in the playoffs, against Orlando, it happens. Last seconds. Jordan has the ball. They only have to hold it. And from behind, comes Nick Anderson. Pop. The ball is gone. Game over.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "new", 0.4], ["cc0:pop-1", "wrong", 0.5]], "items": [
+     ["mj45", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["wrong", "think"]], "face": [[0, "smug"], ["wrong", "worry"]]}],
+     ["text", {"s": "NO. 45", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "forty-five", "to": "heavy"}],
+     ["text", {"s": "WRONG MUSCLES", "x": 0, "y": -1090, "px": 185, "col": "bad", "pop": 1, "at": "wrong"}]]},
+    {"at": "and#2", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "hit": "pop", "snd": [["cc0:clock-tick", "seconds", 0.6], ["cc0:pop-2", "pop", 0.9]], "items": [
+     ["mj45", {"x": [["start", -500], ["pop", 160]], "s": 1.18, "pose": [[0, "run"], ["pop", "omg"]], "face": [[0, "focus"], ["pop", "shock"]]}],
+     ["nic", {"x": [["start", -1100], ["pop", -160], ["end", 300]], "s": 1.12, "pose": "run", "face": "yell"}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["pop", "ball#2", [200, -420], [900, -300], 160]}],
+     ["text", {"s": "POP!", "x": 0, "y": -1090, "px": 290, "col": "bad", "pop": 1, "at": "pop"}]]},
+    {"at": "the#4", "bg": {"place": "street", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:downlifter-2s", "game", 0.6]], "items": [
+     ["rain", {}],
+     ["mj45", {"x": 0, "s": 1.18, "pose": "down", "face": "sad"}],
+     ["text", {"s": "GAME OVER", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "game"}]]}]},
+  {"type": "toon", "narration": "After the game, Anderson says a sentence, he shouldn't have said. Forty-five isn't twenty-three. Ouch. A few days later, Jordan walks out for the next game. And what's he wearing? Twenty-three. He didn't ask anybody. The league makes him pay twenty-five thousand dollars. He scores thirty-eight points.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "forty-five", "snd": [["cc0:stinger-serious-low", "forty-five", 0.6]], "items": [
+     ["nic", {"x": 0, "s": 1.14, "pose": [[0, "hold"], ["forty-five", "point"]], "face": "smug"}],
+     ["bubble", {"s": "45 ISN'T 23.", "x": 520, "y": -1020, "px": 160, "pop": 1, "at": "forty-five", "tail": -1}]]},
+    {"at": "few", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "hit": "twenty-three#2", "snd": [["crowd", "twenty-three#2", 0.8]], "items": [
+     ["mj", {"x": [["start", -700], ["twenty-three#2", 0]], "s": 1.18, "pose": [[0, "walk"], ["twenty-three#2", "arms"]], "face": [[0, "focus"], ["twenty-three#2", "angry"]]}],
+     ["text", {"s": "23!", "x": 0, "y": -1090, "px": 300, "col": "good", "pop": 1, "at": "twenty-three#2"}]]},
+    {"at": "he#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:cash-register-cha-ching", "twenty-five", 0.6], ["swish", "thirty-eight", 0.7]], "items": [
+     ["mj", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "smug"], ["scores", "focus"]], "y": 760}],
+     ["text", {"s": "-$25,000", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "twenty-five", "to": "scores"}],
+     ["text", {"s": "38 POINTS", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "thirty-eight"}]]}]},
+  {"type": "toon", "narration": "But it's not enough. The Bulls lose the series. The best player in the world is out. That same evening, his trainer, Tim Grover, comes to him. He wants to be nice. So he says: let me know, when you want to see me. Take your time. And Jordan says just four words. I'll see you tomorrow.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:downlifter-2s", "out", 0.6]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": 0, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "BULLS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "MAGIC", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "4", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["mj", {"x": -840, "s": 1.18, "pose": "down", "face": "sad"}],
+     ["nic", {"x": 840, "s": 1.12, "pose": "arms", "face": "yell", "flip": 1}],
+     ["text", {"s": "OUT.", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "out"}]]},
+    {"at": "that", "bg": {"place": "room", "wall": "#5A4E3A", "floor": "#33302A", "lockers": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "take", 0.5]], "items": [
+     ["gro", {"x": -420, "s": 1.06, "pose": [[0, "walk"], ["nice", "hold"]], "face": "happy"}],
+     ["mj", {"x": 360, "s": 1.18, "pose": "cross", "face": "angry", "flip": 1}],
+     ["bubble", {"s": "TAKE YOUR|TIME...", "x": -700, "y": -1010, "px": 130, "pop": 1, "at": "take", "tail": 1}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -640, 0.9], "hit": "tomorrow", "snd": [["cc0:stinger-hit-short", "tomorrow", 0.7]], "items": [
+     ["mj", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["i'll", "angry"]], "y": 760}],
+     ["text", {"s": "TOMORROW.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "tomorrow"}]]}]},
+  {"type": "toon", "narration": "Tomorrow's a good word, by the way. Because tomorrow, there's a new story on this channel. So subscribe today. It's free. No parking lot needed.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.6], ["cc0:pop-2", "parking", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1040, "px": 170, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["bubble", {"s": "FREE PARKING.", "x": 500, "y": -760, "px": 110, "pop": 1, "tail": -1, "at": "parking"}]]}]},
+  {"type": "toon", "narration": "There's just one small problem. That summer, Jordan has no time. He has to go to Hollywood. Years ago, he made a commercial for sneakers, together with a cartoon rabbit. It was so funny, that a film studio said: let's make a whole movie. Aliens, basketball, and Michael Jordan. The name: Space Jam.", "chapter": "The rabbit and the parking lot", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "problem", 0.5]], "items": [
+     ["gro", {"x": -420, "s": 1.06, "pose": [[0, "point"], ["time", "omg"]], "face": [[0, "focus"], ["time", "shock"]]}],
+     ["mjm", {"x": 320, "s": 1.18, "pose": [[0, "stand"], ["hollywood", "shrug"]], "face": [[0, "flat"], ["hollywood", "worry"]], "flip": 1}],
+     ["text", {"s": "HOLLYWOOD?!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "hollywood"}]]},
+    {"at": "years", "bg": {"place": "room", "wall": "#5A7AA8", "floor": "#3A4E6E"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:switch-1", "commercial", 0.6], ["cc0:stinger-pizzicato-short", "rabbit", 0.5]], "items": [
+     ["tv", {"x": 0, "y": -260, "s": 1.35, "view": {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -520, 1.0], "items": [["mj", {"x": -190, "s": 1.05, "pose": "point", "face": "happy"}], ["group", {"x": 220, "y": 0, "s": 1.2, "items": [["stage", {"x": -34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": -8}], ["stage", {"x": 34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": 8}], ["stage", {"x": -34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": -8}], ["stage", {"x": 34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": 8}], ["stage", {"x": -50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["stage", {"x": 50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -150, "w": 92, "h": 140, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -130, "w": 56, "h": 96, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -360, "w": 104, "h": 98, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -320, "w": 66, "h": 48, "col": "#E9EDF4"}], ["patch", {"x": -36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -30, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 42, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 0, "y": -346, "w": 16, "h": 12, "col": "#F0A9B8"}], ["stage", {"x": -12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}]]}]]}}]]},
+    {"at": "aliens", "bg": {"place": "plain", "cols": ["#26305E", "#0A0E26"]}, "cam": [0, -600, 0.94], "hit": "jam", "snd": [["cc0:swell-soft-3s", "aliens", 0.5], ["cc0:success-bell", "jam", 0.6]], "items": [
+     ["group", {"x": -420, "y": 0, "s": 1.1, "items": [["stage", {"x": -80, "y": 0, "w": 110, "h": 190, "col": "#8E6BFF"}], ["stage", {"x": 80, "y": 0, "w": 110, "h": 190, "col": "#8E6BFF"}], ["patch", {"x": 0, "y": -360, "w": 210, "h": 240, "col": "#8E6BFF"}], ["stage", {"x": -250, "y": -230, "w": 90, "h": 300, "col": "#8E6BFF", "r": 18}], ["stage", {"x": 250, "y": -230, "w": 90, "h": 300, "col": "#8E6BFF", "r": -18}], ["patch", {"x": 0, "y": -640, "w": 130, "h": 120, "col": "#8E6BFF"}], ["patch", {"x": -46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -40, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["patch", {"x": 52, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["stage", {"x": 0, "y": -560, "w": 120, "h": 26, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -280, "w": 260, "h": 60, "col": "#26232F"}]]}],
+     ["group", {"x": 420, "y": 0, "s": 1.0, "items": [["stage", {"x": -80, "y": 0, "w": 110, "h": 190, "col": "#E8842A"}], ["stage", {"x": 80, "y": 0, "w": 110, "h": 190, "col": "#E8842A"}], ["patch", {"x": 0, "y": -360, "w": 210, "h": 240, "col": "#E8842A"}], ["stage", {"x": -250, "y": -230, "w": 90, "h": 300, "col": "#E8842A", "r": 18}], ["stage", {"x": 250, "y": -230, "w": 90, "h": 300, "col": "#E8842A", "r": -18}], ["patch", {"x": 0, "y": -640, "w": 130, "h": 120, "col": "#E8842A"}], ["patch", {"x": -46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -40, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["patch", {"x": 52, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["stage", {"x": 0, "y": -560, "w": 120, "h": 26, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -280, "w": 260, "h": 60, "col": "#26232F"}]]}],
+     ["mjm", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["jam", "arms"]], "face": [[0, "worry"], ["jam", "happy"]]}],
+     ["text", {"s": "SPACE JAM", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "jam"}]]}]},
+  {"type": "toon", "narration": "So now, he stands there, from seven in the morning, until six in the evening, in front of a green wall. Alone. The rabbit doesn't exist. The aliens don't exist. There are only little men, in green suits, who jump around him. That's his summer. The greatest athlete in the world, plays basketball with nobody.", "shots": [
+    {"bg": {"place": "room", "wall": "#3FCB5A", "floor": "#2FA048"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:clock-tick", "seven", 0.5], ["cc0:clock-tick", "six", 0.5]], "items": [
+     ["mjm", {"x": 0, "s": 1.18, "pose": [[0, "stand"], ["alone", "shrug"]], "face": [[0, "flat"], ["alone", "worry"]]}],
+     ["group", {"x": -720, "y": -560, "at": "seven", "to": "six", "items": [["stage", {"x": 0, "y": 100, "w": 760, "h": 330, "col": "#1A1626"}], ["text", {"s": "7 AM", "x": 0, "y": 14, "px": 200, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": -720, "y": -560, "at": "six", "items": [["stage", {"x": 0, "y": 100, "w": 760, "h": 330, "col": "#1A1626"}], ["text", {"s": "6 PM", "x": 0, "y": 14, "px": 200, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "HELLO?", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "alone"}]]},
+    {"at": "the#4", "bg": {"place": "room", "wall": "#3FCB5A", "floor": "#2FA048"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "little", 0.5], ["cc0:pop-2", "jump", 0.5]], "items": [
+     ["mjm", {"x": 0, "s": 1.18, "pose": "dip", "face": "worry"}],
+     ["gm1", {"x": -460, "s": 0.8, "pose": "arms", "face": "yell"}],
+     ["gm2", {"x": 430, "s": 0.8, "pose": "cheer", "face": "yell", "flip": 1}],
+     ["gm1", {"x": 760, "s": 0.8, "pose": "omg", "face": "happy", "flip": 1}],
+     ["text", {"s": "GREEN MEN?!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "green#2"}]]},
+    {"at": "that's", "bg": {"place": "dark", "col": "#3FCB5A"}, "cam": [0, -640, 0.9], "snd": [["cc0:downlifter-2s", "nobody", 0.5]], "items": [
+     ["mjm", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["nobody", "sad"]], "y": 760}],
+     ["text", {"s": "WITH NOBODY.", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "nobody"}]]}]},
+  {"type": "toon", "narration": "But Jordan is smart. In his movie contract, there's one special line. The studio has to give him a place to train. No problem, says the studio. We'll take the parking lot, where the bosses park. And we'll paint some lines on it! His trainer looks at the lines. And he says: no.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "special", 0.7]], "items": [
+     ["stage", {"x": 300, "y": -140, "w": 900, "h": 860, "col": "#FFF6E2"}],
+     ["text", {"s": "CONTRACT", "x": 300, "y": -860, "px": 120, "col": "#26232F", "sw": 0, "pop": 0}],
+     ["stage", {"x": 300, "y": -740, "w": 700, "h": 20, "col": "#C9C0A8"}],
+     ["stage", {"x": 300, "y": -630, "w": 700, "h": 20, "col": "#C9C0A8"}],
+     ["stage", {"x": 300, "y": -520, "w": 700, "h": 20, "col": "#C9C0A8"}],
+     ["text", {"s": "+ A GYM!", "x": 300, "y": -300, "px": 150, "col": "#C2322B", "sw": 0, "pop": 0, "at": "special"}],
+     ["mjm", {"x": -480, "s": 1.18, "pose": [[0, "hold"], ["special", "point"]], "face": "smug"}]]},
+    {"at": "no", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "paint", 0.5]], "items": [
+     ["bos", {"x": -460, "s": 1.08, "pose": [[0, "arms"], ["lines", "point"]], "face": "happy"}],
+     ["stage", {"x": 320, "y": 60, "w": 700, "h": 14, "col": "#F4F6FB", "at": "paint"}],
+     ["stage", {"x": 320, "y": 20, "w": 14, "h": 14, "col": "#F4F6FB", "at": "paint"}],
+     ["group", {"x": 330, "y": 0, "items": [["hoop", {}]]}],
+     ["gro", {"x": 240, "s": 1.06, "pose": "cross", "face": "flat", "flip": 1}],
+     ["text", {"s": "TADA!", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "paint"}]]},
+    {"at": "his#2", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "hit": "no#2", "snd": [["cc0:stinger-hit-short", "no#2", 0.6]], "items": [
+     ["gro", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["no#2", "angry"]], "y": 760}],
+     ["text", {"s": "NO.", "x": 0, "y": -1090, "px": 330, "col": "bad", "pop": 1, "at": "no#2"}]]}]},
+  {"type": "toon", "narration": "So they build him a palace. They bring a real wooden floor, from a university. They put a giant tent over it. With air conditioning. With showers. With lights, like in an arena. With weights. With music. With a table to play cards. And even with a little golf course. For one man. For one summer.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:impact-wood-light", "wooden", 0.7], ["boom", "tent", 0.5]], "items": [
+     ["group", {"x": 0, "y": 40, "s": 1.1, "at": "tent", "pop": 1, "items": [["patch", {"x": 0, "y": 0, "w": 620, "h": 520, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": 0, "w": 430, "h": 510, "col": "#D6DDE8"}], ["patch", {"x": 0, "y": 0, "w": 230, "h": 510, "col": "#E9EDF4"}], ["stage", {"x": 0, "y": 300, "w": 1400, "h": 300, "col": "#6B7488"}], ["stage", {"x": 0, "y": 0, "w": 190, "h": 280, "col": "#3A4458"}]]}],
+     ["bos", {"x": -860, "s": 1.0, "pose": [[0, "point"], ["tent", "omg"]], "face": [[0, "happy"], ["tent", "shock"]]}],
+     ["stage", {"x": -300, "y": 40, "w": 180, "h": 30, "col": "#C98A4A", "at": "wooden+0.0", "to": "tent"}],
+     ["stage", {"x": -100, "y": 40, "w": 180, "h": 30, "col": "#C98A4A", "at": "wooden+0.1", "to": "tent"}],
+     ["stage", {"x": 100, "y": 40, "w": 180, "h": 30, "col": "#C98A4A", "at": "wooden+0.2", "to": "tent"}],
+     ["stage", {"x": 300, "y": 40, "w": 180, "h": 30, "col": "#C98A4A", "at": "wooden+0.30000000000000004", "to": "tent"}]]},
+    {"at": "with", "bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.91], "snd": [["cc0:pop-1", "conditioning", 0.4], ["cc0:pop-2", "showers", 0.4], ["cc0:pop-1", "lights", 0.4], ["cc0:pop-2", "weights", 0.4], ["cc0:pop-1", "music", 0.4], ["cc0:pop-2", "cards", 0.4], ["crack", "golf", 0.5]], "items": [
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["text", {"s": "AIR CON", "x": -640, "y": -1080, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0, "at": "conditioning"}],
+     ["text", {"s": "SHOWERS", "x": -640, "y": -940, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0, "at": "showers"}],
+     ["text", {"s": "LIGHTS", "x": -640, "y": -800, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0, "at": "lights"}],
+     ["text", {"s": "WEIGHTS", "x": -640, "y": -660, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0, "at": "weights"}],
+     ["text", {"s": "MUSIC", "x": -640, "y": -520, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0, "at": "music"}],
+     ["text", {"s": "CARDS", "x": -640, "y": -380, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0, "at": "cards"}],
+     ["text", {"s": "GOLF!", "x": -640, "y": -240, "px": 96, "col": "#C2322B", "sw": 0, "pop": 0, "at": "golf"}],
+     ["mjb", {"x": 120, "s": 1.18, "pose": [[0, "hips"], ["golf", "swing"]], "face": "happy"}]]},
+    {"at": "for", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "one", 0.5]], "items": [
+     ["mjb", {"x": 0, "s": 1.18, "pose": "arms", "face": "happy"}],
+     ["text", {"s": "THE JORDAN DOME", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "one"}]]}]},
+  {"type": "toon", "narration": "And now look at his day. Five in the morning: shooting practice. Seven: filming. Lunch: two hours of weights. Six in the evening: filming is over. Everybody else goes home. He goes into the tent. And he plays. Until eleven. Sometimes until midnight. And at five in the morning, it starts again.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "five", 0.6], ["cc0:clock-tick", "seven", 0.6], ["cc0:clock-tick", "lunch", 0.6], ["cc0:clock-tick", "six", 0.6]], "items": [
+     ["mjb", {"x": 520, "s": 1.18, "pose": [[0, "shoot"], ["filming", "stand"], ["weights", "lift"], ["six", "hips"]], "face": [[0, "focus"], ["filming", "smug"], ["weights", "angry"], ["six", "smug"]], "flip": 1}],
+     ["group", {"x": -420, "y": -430, "at": "five", "to": "seven", "items": [["stage", {"x": 0, "y": 100, "w": 760, "h": 330, "col": "#1A1626"}], ["text", {"s": "5 AM", "x": 0, "y": 14, "px": 200, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "SHOOT", "x": -420, "y": -1000, "px": 190, "col": "cap", "pop": 1, "at": "five", "to": "seven"}],
+     ["group", {"x": -420, "y": -430, "at": "seven", "to": "lunch", "items": [["stage", {"x": 0, "y": 100, "w": 760, "h": 330, "col": "#1A1626"}], ["text", {"s": "7 AM", "x": 0, "y": 14, "px": 200, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "FILM", "x": -420, "y": -1000, "px": 190, "col": "cap", "pop": 1, "at": "seven", "to": "lunch"}],
+     ["group", {"x": -420, "y": -430, "at": "lunch", "to": "six", "items": [["stage", {"x": 0, "y": 100, "w": 760, "h": 330, "col": "#1A1626"}], ["text", {"s": "12 PM", "x": 0, "y": 14, "px": 200, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "WEIGHTS", "x": -420, "y": -1000, "px": 190, "col": "cap", "pop": 1, "at": "lunch", "to": "six"}],
+     ["group", {"x": -420, "y": -430, "at": "six", "items": [["stage", {"x": 0, "y": 100, "w": 760, "h": 330, "col": "#1A1626"}], ["text", {"s": "6 PM", "x": 0, "y": 14, "px": 200, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "THE TENT", "x": -420, "y": -1000, "px": 190, "col": "cap", "pop": 1, "at": "six"}]]},
+    {"at": "he", "bg": {"place": "street", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:clock-tick", "midnight", 0.6]], "items": [
+     ["group", {"x": 0, "y": 40, "s": 1.05, "items": [["patch", {"x": 0, "y": 0, "w": 620, "h": 520, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": 0, "w": 430, "h": 510, "col": "#D6DDE8"}], ["patch", {"x": 0, "y": 0, "w": 230, "h": 510, "col": "#E9EDF4"}], ["stage", {"x": 0, "y": 300, "w": 1400, "h": 300, "col": "#6B7488"}], ["stage", {"x": 0, "y": 0, "w": 190, "h": 280, "col": "#3A4458"}]]}],
+     ["text", {"s": "MIDNIGHT", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "midnight"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["ring", "again", 0.6]], "items": [
+     ["gro", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "tired"], ["again", "sleep"]], "y": 760}],
+     ["group", {"x": 0, "y": -900, "at": "again", "items": [["stage", {"x": 0, "y": 100, "w": 760, "h": 330, "col": "#1A1626"}], ["text", {"s": "5 AM", "x": 0, "y": 14, "px": 200, "col": "#FF5A4A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "ZZZ...", "x": 560, "y": -760, "px": 180, "col": "cap", "pop": 1, "at": "again"}]]}]},
+  {"type": "toon", "narration": "But you can't play basketball alone. So Jordan picks up the phone. And he's lucky. That summer, the NBA's in a big fight with its players, about money. The league has locked the doors. So no team can tell its stars, what they're allowed to do. And so, they all come. Reggie Miller. Patrick Ewing. Charles Barkley. Shaquille O'Neal.", "chapter": "The best games nobody saw", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "phone", 0.7]], "items": [
+     ["mjb", {"x": -120, "s": 1.18, "pose": [[0, "hips"], ["phone", "phone"]], "face": [[0, "worry"], ["phone", "smug"]]}],
+     ["text", {"s": "RIIING!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "phone"}]]},
+    {"at": "that", "bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["clank", "locked", 0.8]], "items": [
+     ["ste", {"x": -560, "s": 1.08, "pose": "cross", "face": "angry"}],
+     ["stage", {"x": 360, "y": 0, "w": 760, "h": 900, "col": "#6B7488"}],
+     ["stage", {"x": 360, "y": 0, "w": 380, "h": 640, "col": "#3A4458"}],
+     ["text", {"s": "CLOSED", "x": 360, "y": -760, "px": 140, "col": "#FF5A4A", "sw": 0, "pop": 0, "at": "locked"}]]},
+    {"at": "and#2", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.91], "snd": [["cc0:pop-1", "reggie", 0.5], ["cc0:pop-2", "patrick", 0.5], ["cc0:pop-1", "charles", 0.5], ["cc0:pop-2", "o'neal", 0.5]], "items": [
+     ["reg", {"x": -780, "s": 1.12, "pose": [[0, "stand"], ["reggie", "arms"]], "face": [[0, "smug"], ["reggie", "happy"]]}],
+     ["ewi", {"x": -280, "s": 1.22, "pose": [[0, "stand"], ["patrick", "arms"]], "face": [[0, "smug"], ["patrick", "happy"]]}],
+     ["bar", {"x": 260, "s": 1.1, "pose": [[0, "stand"], ["charles", "arms"]], "face": [[0, "smug"], ["charles", "happy"]]}],
+     ["sha", {"x": 780, "s": 1.28, "pose": [[0, "stand"], ["o'neal", "arms"]], "face": [[0, "smug"], ["o'neal", "happy"]]}],
+     ["text", {"s": "PARTY!", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "come", "to": "reggie"}]]}]},
+  {"type": "toon", "narration": "There's no TV. No tickets. No referee. The first team with seven points wins. The winners stay. The losers sit down, and wait. One player says later: it was like a circus. And another thing he says: those little games, to seven points? They were a war.", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "seven", 0.5]], "items": [
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["mjb", {"x": -460, "s": 1.18, "pose": "dip", "face": "focus"}],
+     ["ewi", {"x": 260, "s": 1.22, "pose": "dip", "face": "focus", "flip": 1}],
+     ["text", {"s": "FIRST TO 7", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "seven"}]]},
+    {"at": "winners", "bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "sit", 0.6]], "items": [
+     ["mjb", {"x": -420, "s": 1.18, "pose": "arms", "face": "smug"}],
+     ["hil", {"x": 240, "s": 1.12, "pose": [[0, "stand"], ["losers", "sit"]], "face": "sad", "y": [["start", 0], ["losers", -60]], "flip": 1}],
+     ["stage", {"x": 240, "y": 40, "w": 340, "h": 200, "col": "#8A5A34"}],
+     ["text", {"s": "SIT DOWN!", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "losers"}]]},
+    {"at": "one", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -640, 0.9], "hit": "war", "snd": [["cc0:stinger-pizzicato-short", "circus", 0.5], ["cc0:stinger-serious-low", "war", 0.6]], "items": [
+     ["tra", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["war", "shock"]], "y": 760}],
+     ["bubble", {"s": "IT WAS|A WAR.", "x": 540, "y": -1010, "px": 170, "pop": 1, "at": "war", "tail": -1}]]}]},
+  {"type": "toon", "narration": "And outside the door? There's a red rope. Like in front of a nightclub. And behind the rope, people are waiting, who just want to shake Jordan's hand. Sylvester Stallone. Arnold Schwarzenegger. Movie stars! And they say, that when it was all over, Clint Eastwood took the weights home.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "sylvester", 0.5], ["cc0:pop-2", "arnold", 0.5]], "items": [
+     ["stage", {"x": -60, "y": 40, "w": 1200, "h": 16, "col": "#C2322B", "r": 0}],
+     ["stage", {"x": -660, "y": 40, "w": 40, "h": 360, "col": "#F6C33A"}],
+     ["stage", {"x": 540, "y": 40, "w": 40, "h": 360, "col": "#F6C33A"}],
+     ["stage", {"x": -60, "y": -280, "w": 1200, "h": 30, "col": "#C2322B"}],
+     ["sta", {"x": -300, "s": 1.06, "pose": "wave", "face": "happy", "at": "sylvester", "pop": 1}],
+     ["sch", {"x": 160, "s": 1.14, "pose": "wave", "face": "happy", "at": "arnold", "pop": 1}],
+     ["text", {"s": "PLEASE WAIT.", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "waiting", "to": "movie"}],
+     ["text", {"s": "MOVIE STARS!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "movie"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["clank", "weights", 0.7], ["cc0:stinger-calm-pad", "clint", 0.4]], "items": [
+     ["cli", {"x": 0, "s": 1.12, "pose": [[0, "walk"], ["weights", "lift"]], "face": "flat"}],
+     ["stage", {"x": 0, "y": -900, "w": 560, "h": 26, "col": "#26232F", "at": "weights"}],
+     ["patch", {"x": -300, "y": -912, "w": 80, "h": 110, "col": "#26232F", "at": "weights"}],
+     ["patch", {"x": 300, "y": -912, "w": 80, "h": 110, "col": "#26232F", "at": "weights"}],
+     ["text", {"s": "MINE NOW.", "x": 0, "y": -1130, "px": 190, "col": "cap", "pop": 1, "at": "home"}]]}]},
+  {"type": "toon", "narration": "And then, there's young Grant Hill. The new star of the league. On his first day, he plays great. He even beats Jordan. He goes to bed, happy. The next day, Jordan's trainer comes to him, very friendly. Hey, Grant! Let's lift some weights first! And he works him so hard, that he can't feel his arms. Then the games start. And guess, who plays against him now?", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.94], "snd": [["swish", "beats", 0.7]], "items": [
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["hil", {"x": 0, "s": 1.14, "pose": [[0, "shoot"], ["beats", "arms"]], "face": [[0, "focus"], ["beats", "yell"]]}],
+     ["mjb", {"x": -560, "s": 1.18, "pose": [[0, "dip"], ["beats", "omg"]], "face": [[0, "focus"], ["beats", "shock"]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["great", "beats", [80, -780], [780, -700], 420]}],
+     ["text", {"s": "I BEAT HIM!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "beats"}]]},
+    {"at": "the#3", "bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["clank", "works", 0.7], ["clank", "hard", 0.6]], "items": [
+     ["gro", {"x": -420, "s": 1.06, "pose": [[0, "wave"], ["works", "point"]], "face": [[0, "happy"], ["works", "yell"]]}],
+     ["hil", {"x": 260, "s": 1.14, "pose": [[0, "wave"], ["works", "lift"]], "face": [[0, "happy"], ["works", "hurt"]], "flip": 1}],
+     ["stage", {"x": 260, "y": -900, "w": 560, "h": 26, "col": "#26232F", "at": "works"}],
+     ["patch", {"x": -40, "y": -912, "w": 70, "h": 100, "col": "#26232F", "at": "works"}],
+     ["patch", {"x": 560, "y": -912, "w": 70, "h": 100, "col": "#26232F", "at": "works"}],
+     ["text", {"s": "ONE MORE!", "x": -560, "y": -960, "px": 160, "col": "cap", "pop": 1, "at": "hard"}]]},
+    {"at": "then#2", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -640, 0.9], "hit": "guess", "snd": [["cc0:stinger-serious-low", "guess", 0.7]], "items": [
+     ["mjb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["now", "smug"]], "y": 760}],
+     ["text", {"s": "HELLO, GRANT.", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "guess"}]]}]},
+  {"type": "toon", "narration": "He gets destroyed. That's Michael Jordan. And there's another trick. There's one kid in the tent, who isn't a pro. Kris Johnson. A college student. By far the weakest player there. And Jordan takes him, on his own team. Every single time. Why? Because then, it's harder to win.", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "destroyed", 0.6]], "items": [
+     ["hil", {"x": -300, "s": 1.12, "pose": "down", "face": "tired"}],
+     ["mjb", {"x": 340, "s": 1.18, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "DESTROYED.", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "destroyed"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "student", 0.5]], "items": [
+     ["kri", {"x": 0, "s": 1.04, "pose": [[0, "wave"], ["weakest", "shrug"]], "face": [[0, "happy"], ["weakest", "worry"]]}],
+     ["sha", {"x": 560, "s": 1.28, "pose": "cross", "face": "smug", "flip": 1}],
+     ["ewi", {"x": -560, "s": 1.22, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "THE STUDENT", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "student"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "takes", 0.5], ["cc0:pop-2", "harder", 0.5]], "items": [
+     ["mjb", {"x": -260, "s": 1.18, "pose": [[0, "point"], ["harder", "cross"]], "face": "smug"}],
+     ["kri", {"x": 260, "s": 1.04, "pose": [[0, "omg"], ["harder", "arms"]], "face": [[0, "shock"], ["harder", "happy"]], "flip": 1}],
+     ["text", {"s": "YOU'RE WITH ME!", "x": 0, "y": -1090, "px": 185, "col": "good", "pop": 1, "at": "takes", "to": "harder"}],
+     ["text", {"s": "HARDER = BETTER", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "harder"}]]}]},
+  {"type": "toon", "narration": "And here's the trap. Every evening, the teams are mixed up. So every evening, Jordan plays against somebody else. He's been away, for almost two years. There are new players, he doesn't even know. But now? He tells one of the organizers: Reggie Miller doesn't like to go left. And the next season, he pushes him left. They come to have fun. And he's got everything, in his head.", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.91], "snd": [["cc0:stinger-serious-low", "trap", 0.5], ["cc0:whoosh-soft", "mixed", 0.6]], "items": [
+     ["reg", {"x": [["start", -840], ["mixed", -840]], "s": 1.08, "pose": [[0, "stand"], ["trap", "shrug"]], "face": "happy"}],
+     ["bar", {"x": [["start", -420], ["mixed", 420]], "s": 1.08, "pose": [[0, "stand"], ["trap", "shrug"]], "face": "happy"}],
+     ["kri", {"x": [["start", 0], ["mixed", -420]], "s": 1.08, "pose": [[0, "stand"], ["trap", "shrug"]], "face": "happy"}],
+     ["hil", {"x": [["start", 420], ["mixed", 840]], "s": 1.08, "pose": [[0, "stand"], ["trap", "shrug"]], "face": "happy"}],
+     ["tra", {"x": [["start", 840], ["mixed", 0]], "s": 1.08, "pose": [[0, "stand"], ["trap", "shrug"]], "face": "happy"}],
+     ["text", {"s": "THE TRAP", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "trap", "to": "mixed"}],
+     ["text", {"s": "NEW TEAMS!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "mixed"}]]},
+    {"at": "he's", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "new", 0.5]], "items": [
+     ["mjb", {"x": 0, "s": 1.18, "pose": [[0, "shrug"], ["now", "think"]], "face": [[0, "worry"], ["now", "smug"]]}],
+     ["text", {"s": "WHO ARE YOU?", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "new"}]]},
+    {"at": "he#2", "bg": {"place": "dark", "col": "#8E6BFF"}, "cam": [0, -640, 0.9], "snd": [["cc0:pencil-write", "left", 0.6], ["cc0:whoosh-short", "pushes", 0.6], ["cc0:success-bell", "everything", 0.5]], "items": [
+     ["mjb", {"x": 0, "s": 1.9, "pose": "stand", "face": "smug", "y": 760}],
+     ["text", {"s": "REGGIE:", "x": -600, "y": -900, "px": 130, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "reggie"}],
+     ["text", {"s": "NO LEFT!", "x": -600, "y": -740, "px": 130, "col": "#FF5A4A", "sw": 0, "pop": 0, "at": "left"}],
+     ["reg", {"x": 640, "s": 1.0, "pose": [[0, "dip"], ["pushes", "omg"]], "face": [[0, "smug"], ["pushes", "shock"]], "at": "pushes", "pop": 1, "flip": 1}],
+     ["text", {"s": "GOT IT ALL.", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "everything"}]]}]},
+  {"type": "toon", "narration": "One day, the phone of the trainer rings. It's the Chicago Bulls. They've got a strange question for Michael. What do you think, about Dennis Rodman? Jordan rolls his eyes. Rodman! The craziest man in the league. The one, with a new hair color, every week. For years, he played for Detroit, the team that beat Jordan up. Under every basket.", "chapter": "The man with the crazy hair", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "rings", 0.7]], "items": [
+     ["gro", {"x": 0, "s": 1.08, "pose": "phone", "face": "flat"}],
+     ["text", {"s": "RIIING!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "rings", "to": "chicago"}],
+     ["text", {"s": "CHICAGO", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "chicago"}]]},
+    {"at": "what", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "hit": "rodman#2", "snd": [["cc0:question", "think", 0.5], ["cc0:stinger-pizzicato-short", "rolls", 0.5]], "items": [
+     ["mjb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["rolls", "sleep"], ["rodman#2", "angry"]], "y": 760}],
+     ["text", {"s": "RODMAN?!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "rodman#2"}]]},
+    {"at": "the#6", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "color", 0.5], ["cc0:pop-2", "every", 0.5]], "items": [
+     ["rod", {"x": -600, "s": 1.14, "pose": "hips", "face": "smug"}],
+     ["rod2", {"x": -200, "s": 1.14, "pose": "hips", "face": "smug", "at": "color+0.18", "pop": 1}],
+     ["rod3", {"x": 200, "s": 1.14, "pose": "hips", "face": "smug", "at": "color+0.36", "pop": 1}],
+     ["rod4", {"x": 600, "s": 1.14, "pose": "hips", "face": "smug", "at": "color+0.54", "pop": 1}],
+     ["text", {"s": "EVERY WEEK!", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "every"}]]},
+    {"at": "for#2", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "hit": "beat", "snd": [["cc0:impact-soft-3", "beat", 0.8]], "items": [
+     ["mj", {"x": 120, "s": 1.16, "pose": "lie", "face": "hurt"}],
+     ["rod5", {"x": -420, "s": 1.16, "pose": "cross", "face": "angry"}],
+     ["bd2", {"x": 560, "s": 1.14, "pose": "cross", "face": "angry", "flip": 1}],
+     ["text", {"s": "OUCH.", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "beat"}]]}]},
+  {"type": "toon", "narration": "But then Jordan says: bring him here. So Dennis Rodman walks into the tent. And he has to show, what he can do. In front of the man, he used to push to the floor. He runs. He jumps. He grabs every single rebound. And Jordan just watches. The trainer said later: if Rodman hadn't been good that day, the trade never would've happened.", "shots": [
+    {"bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "tent", 0.6]], "items": [
+     ["rod", {"x": [["start", -1000], ["tent", -300]], "s": 1.16, "pose": [[0, "walk"], ["tent", "shrug"]], "face": "smug"}],
+     ["mjb", {"x": 420, "s": 1.18, "pose": "cross", "face": "angry", "flip": 1}],
+     ["text", {"s": "WELCOME.", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "tent"}]]},
+    {"at": "in", "bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.94], "hit": "grabs", "snd": [["cc0:whoosh-soft", "jumps", 0.6], ["cc0:impact-soft-1", "grabs", 0.7]], "items": [
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["rod", {"x": 300, "s": 1.16, "pose": [[0, "run"], ["jumps", "up"], ["grabs", "lift"]], "face": "yell", "y": [["start", 0], ["jumps", -260], ["grabs", -300], ["rebound", 0]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["jumps", "grabs", [900, -900], [330, -1080], 80]}],
+     ["mjb", {"x": -640, "s": 1.18, "pose": "cross", "face": "flat"}],
+     ["text", {"s": "MINE!", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "grabs"}]]},
+    {"at": "the#4", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "good", 0.6]], "items": [
+     ["gro", {"x": -420, "s": 1.08, "pose": "point", "face": "smug"}],
+     ["rod", {"x": 360, "s": 1.16, "pose": [[0, "hold"], ["never", "omg"]], "face": [[0, "smug"], ["never", "shock"]], "flip": 1}],
+     ["text", {"s": "PASSED!", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "good"}]]}]},
+  {"type": "toon", "narration": "In September, the Bulls get Dennis Rodman. And in Hollywood, the last scene's done. The tent disappears. Why? Because the bosses want their parking spots back! And Michael Jordan goes home, to Chicago. With a movie in his pocket. And with every trick, of every star, in his head.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "hit": "rodman", "snd": [["cc0:success-bell", "rodman", 0.6]], "items": [
+     ["mj", {"x": -420, "s": 1.18, "pose": "hips", "face": "smug"}],
+     ["pip", {"x": 0, "s": 1.16, "pose": "hips", "face": "smug"}],
+     ["rodb", {"x": 420, "s": 1.16, "pose": [[0, "wave"], ["rodman", "arms"]], "face": "happy"}],
+     ["text", {"s": "THREE!", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "rodman"}]]},
+    {"at": "and", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "disappears", 0.8], ["cc0:pop-1", "parking", 0.4], ["cc0:pop-1", "spots", 0.4]], "items": [
+     ["group", {"x": 0, "y": 40, "s": 1.05, "to": "disappears", "items": [["patch", {"x": 0, "y": 0, "w": 620, "h": 520, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": 0, "w": 430, "h": 510, "col": "#D6DDE8"}], ["patch", {"x": 0, "y": 0, "w": 230, "h": 510, "col": "#E9EDF4"}], ["stage", {"x": 0, "y": 300, "w": 1400, "h": 300, "col": "#6B7488"}], ["stage", {"x": 0, "y": 0, "w": 190, "h": 280, "col": "#3A4458"}]]}],
+     ["car", {"x": -420, "y": 0, "s": 1.0, "at": "parking", "pop": 1}],
+     ["car", {"x": 300, "y": 0, "s": 1.0, "at": "spots", "pop": 1}],
+     ["bos", {"x": 820, "s": 1.04, "pose": [[0, "cross"], ["parking", "arms"]], "face": [[0, "angry"], ["parking", "happy"]], "flip": 1}],
+     ["text", {"s": "FINALLY!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "parking"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -640, 0.9], "snd": [["cc0:stinger-serious-low", "trick", 0.6]], "items": [
+     ["mjm", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["head", "smug"]], "y": 760}],
+     ["text", {"s": "READY.", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "head"}]]}]},
+  {"type": "toon", "narration": "And then, the season starts. And it's not fair. Win. Win. Win. Win. Nobody can stop them. At the end, the Bulls have seventy-two wins, and only ten losses. No team had ever done that. And all those guys from the tent? Now they understand, what they did last summer.", "chapter": "Seventy-two", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["swish", "win", 0.6], ["swish", "win#2", 0.6], ["swish", "win#3", 0.6], ["swish", "win#4", 0.6]], "items": [
+     ["mj", {"x": 0, "s": 1.2, "pose": [[0, "run"], ["win#4", "arms"]], "face": "yell"}],
+     ["text", {"s": "WIN", "x": -700, "y": -900, "px": 150, "col": "good", "pop": 1, "at": "win"}],
+     ["text", {"s": "WIN", "x": 700, "y": -900, "px": 150, "col": "good", "pop": 1, "at": "win#2"}],
+     ["text", {"s": "WIN", "x": -700, "y": -560, "px": 150, "col": "good", "pop": 1, "at": "win#3"}],
+     ["text", {"s": "WIN", "x": 700, "y": -560, "px": 150, "col": "good", "pop": 1, "at": "win#4"}]]},
+    {"at": "at", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "seventy-two", "snd": [["cc0:success-bell", "seventy-two", 0.6]], "items": [
+     ["group", {"x": 0, "y": -180, "s": 1, "at": "seventy-two", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "WINS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "LOSSES", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "72", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "10", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["rodb", {"x": -860, "s": 1.12, "pose": "arms", "face": "happy"}],
+     ["pip", {"x": 860, "s": 1.12, "pose": "arms", "face": "happy", "flip": 1}],
+     ["text", {"s": "RECORD!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "ever"}]]},
+    {"at": "and#4", "bg": {"place": "dark", "col": "#C2322B"}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "understand", 0.6]], "items": [
+     ["reg", {"x": -480, "s": 1.1, "pose": [[0, "think"], ["understand", "cover"]], "face": [[0, "worry"], ["understand", "shock"]]}],
+     ["hil", {"x": 0, "s": 1.1, "pose": [[0, "think"], ["understand", "cover"]], "face": [[0, "worry"], ["understand", "shock"]]}],
+     ["ewi", {"x": 480, "s": 1.1, "pose": [[0, "think"], ["understand", "cover"]], "face": [[0, "worry"], ["understand", "shock"]]}],
+     ["text", {"s": "OH NO...", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "understand"}]]}]},
+  {"type": "toon", "narration": "And then comes the big one. The semifinals. And guess, who's standing there? Orlando. The team that sent him home, one year ago. The guys who said, that number {45|forty-five} isn't number {23|twenty-three}. Jordan remembers every word. And the Bulls beat them, four to zero. In the last game, he shoots over everybody. And do you know, how many points he scores? {45|Forty-five}.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "hit": "orlando", "snd": [["cc0:stinger-serious-low", "orlando", 0.6]], "items": [
+     ["nic", {"x": -420, "s": 1.16, "pose": "cross", "face": "smug"}],
+     ["sha2", {"x": 360, "s": 1.3, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "ORLANDO.", "x": 0, "y": -1090, "px": 220, "col": "bad", "pop": 1, "at": "orlando"}]]},
+    {"at": "the#4", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -640, 0.9], "snd": [["cc0:clock-tick", "remembers", 0.6]], "items": [
+     ["mj", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["remembers", "angry"]], "y": 760}],
+     ["bubble", {"s": "45 ISN'T 23.", "x": 540, "y": -1010, "px": 150, "pop": 1, "at": "45", "tail": 1}]]},
+    {"at": "and#3", "bg": {"place": "arena"}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "zero", 0.6]], "items": [
+     ["group", {"x": 0, "y": -159.99999999999997, "s": 1.1, "at": "zero", "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "BULLS", "x": -310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "ORLANDO", "x": 310, "y": -390, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "4", "x": -310, "y": -120, "px": 240, "col": "#FF5A4A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 310, "y": -120, "px": 240, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["mj", {"x": -860, "s": 1.18, "pose": "arms", "face": "yell"}],
+     ["nic", {"x": 860, "s": 1.12, "pose": [[0, "stand"], ["zero", "down"]], "face": "sad", "flip": 1}]]},
+    {"at": "in", "bg": {"place": "arena", "flash": 1}, "cam": [0, -600, 0.94], "hit": "45#2", "snd": [["swish", "everybody", 0.7], ["cc0:stinger-hit-short", "45#2", 0.8]], "items": [
+     ["group", {"x": 430, "y": 0, "items": [["hoop", {}]]}],
+     ["mj", {"x": -160, "s": 1.2, "pose": [[0, "shoot"], ["45#2", "point"]], "face": [[0, "focus"], ["45#2", "smug"]]}],
+     ["ball", {"kind": "hoops", "size": 54, "trail": 1, "fly": ["shoots", "everybody", [-60, -820], [780, -700], 460]}],
+     ["text", {"s": "45", "x": -700, "y": -560, "px": 420, "col": "good", "at": "45#2", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Then come the finals. And on the {16th|sixteenth} of June, {1996|nineteen ninety-six}, the Bulls are champions. It's Father's Day. And Michael Jordan's father was killed, three years before. Jordan falls to the floor, and holds the ball in his arms. Then he runs to the locker room, and he cries. This one, he says, is for his dad.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "champions", 0.7], ["cc0:stinger-calm-pad", "father's", 0.6]], "items": [
+     ["mj", {"x": 0, "s": 1.2, "pose": [[0, "cheer"], ["day", "sad"]], "face": [[0, "yell"], ["day", "sad"]]}],
+     ["pip", {"x": -560, "s": 1.16, "pose": "arms", "face": "yell"}],
+     ["rodb", {"x": 560, "s": 1.16, "pose": "arms", "face": "yell", "flip": 1}],
+     ["confetti", {"to": "day"}],
+     ["text", {"s": "CHAMPIONS!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "champions", "to": "father's"}],
+     ["text", {"s": "FATHER'S DAY", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "father's"}]]},
+    {"at": "jordan", "bg": {"place": "arena"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:swell-soft-3s", "falls", 0.4]], "items": [
+     ["mj", {"x": 0, "s": 1.2, "pose": "lie", "face": "sad"}],
+     ["ball", {"x": -40, "y": -200, "s": 1.1, "kind": "hoops"}]]},
+    {"at": "this", "bg": {"place": "dark", "col": "#2456C4"}, "cam": [0, -640, 0.9], "snd": [["cc0:stinger-win-strings", "dad", 0.5]], "items": [
+     ["mj", {"x": 0, "s": 1.9, "pose": "stand", "face": "sad", "y": 760}],
+     ["text", {"s": "FOR DAD.", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "dad"}]]}]},
+  {"type": "toon", "narration": "In November, the movie comes out. It makes two hundred and fifty million dollars. And do you remember the story? Five little aliens steal the talent, from the best players in the NBA. So they can beat Michael Jordan. In real life, it was the other way round. The best players came to him. And he stole from them.", "shots": [
+    {"bg": {"place": "room", "wall": "#3FCB5A", "floor": "#2FA048"}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "million", 0.7]], "items": [
+     ["group", {"x": -200, "y": 0, "s": 1.5, "items": [["stage", {"x": -34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": -8}], ["stage", {"x": 34, "y": -440, "w": 46, "h": 230, "col": "#9AA3B5", "r": 8}], ["stage", {"x": -34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": -8}], ["stage", {"x": 34, "y": -460, "w": 20, "h": 170, "col": "#F0A9B8", "r": 8}], ["stage", {"x": -50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["stage", {"x": 50, "y": 0, "w": 80, "h": 40, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -150, "w": 92, "h": 140, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -130, "w": 56, "h": 96, "col": "#E9EDF4"}], ["patch", {"x": 0, "y": -360, "w": 104, "h": 98, "col": "#9AA3B5"}], ["patch", {"x": 0, "y": -320, "w": 66, "h": 48, "col": "#E9EDF4"}], ["patch", {"x": -36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 36, "y": -390, "w": 26, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -30, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 42, "y": -386, "w": 10, "h": 14, "col": "#26232F"}], ["patch", {"x": 0, "y": -346, "w": 16, "h": 12, "col": "#F0A9B8"}], ["stage", {"x": -12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 12, "y": -276, "w": 22, "h": 34, "col": "#F4F6FB"}]]}],
+     ["mjm", {"x": 380, "s": 1.18, "pose": [[0, "wave"], ["million", "arms"]], "face": "happy", "flip": 1}],
+     ["group", {"x": -740, "y": -20, "s": 1.5, "at": "million", "pop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}]]}],
+     ["text", {"s": "$250 MILLION", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "million"}]]},
+    {"at": "five", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "aliens", 0.5], ["cc0:whoosh-soft", "steal", 0.6]], "items": [
+     ["group", {"x": -760, "y": 0, "s": 0.75, "at": "aliens+0.0", "pop": 1, "items": [["stage", {"x": -80, "y": 0, "w": 110, "h": 190, "col": "#8E6BFF"}], ["stage", {"x": 80, "y": 0, "w": 110, "h": 190, "col": "#8E6BFF"}], ["patch", {"x": 0, "y": -360, "w": 210, "h": 240, "col": "#8E6BFF"}], ["stage", {"x": -250, "y": -230, "w": 90, "h": 300, "col": "#8E6BFF", "r": 18}], ["stage", {"x": 250, "y": -230, "w": 90, "h": 300, "col": "#8E6BFF", "r": -18}], ["patch", {"x": 0, "y": -640, "w": 130, "h": 120, "col": "#8E6BFF"}], ["patch", {"x": -46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -40, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["patch", {"x": 52, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["stage", {"x": 0, "y": -560, "w": 120, "h": 26, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -280, "w": 260, "h": 60, "col": "#26232F"}]]}],
+     ["group", {"x": -380, "y": 0, "s": 0.75, "at": "aliens+0.12", "pop": 1, "items": [["stage", {"x": -80, "y": 0, "w": 110, "h": 190, "col": "#3FCB5A"}], ["stage", {"x": 80, "y": 0, "w": 110, "h": 190, "col": "#3FCB5A"}], ["patch", {"x": 0, "y": -360, "w": 210, "h": 240, "col": "#3FCB5A"}], ["stage", {"x": -250, "y": -230, "w": 90, "h": 300, "col": "#3FCB5A", "r": 18}], ["stage", {"x": 250, "y": -230, "w": 90, "h": 300, "col": "#3FCB5A", "r": -18}], ["patch", {"x": 0, "y": -640, "w": 130, "h": 120, "col": "#3FCB5A"}], ["patch", {"x": -46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -40, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["patch", {"x": 52, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["stage", {"x": 0, "y": -560, "w": 120, "h": 26, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -280, "w": 260, "h": 60, "col": "#26232F"}]]}],
+     ["group", {"x": 0, "y": 0, "s": 0.75, "at": "aliens+0.24", "pop": 1, "items": [["stage", {"x": -80, "y": 0, "w": 110, "h": 190, "col": "#FF8A3A"}], ["stage", {"x": 80, "y": 0, "w": 110, "h": 190, "col": "#FF8A3A"}], ["patch", {"x": 0, "y": -360, "w": 210, "h": 240, "col": "#FF8A3A"}], ["stage", {"x": -250, "y": -230, "w": 90, "h": 300, "col": "#FF8A3A", "r": 18}], ["stage", {"x": 250, "y": -230, "w": 90, "h": 300, "col": "#FF8A3A", "r": -18}], ["patch", {"x": 0, "y": -640, "w": 130, "h": 120, "col": "#FF8A3A"}], ["patch", {"x": -46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -40, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["patch", {"x": 52, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["stage", {"x": 0, "y": -560, "w": 120, "h": 26, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -280, "w": 260, "h": 60, "col": "#26232F"}]]}],
+     ["group", {"x": 380, "y": 0, "s": 0.75, "at": "aliens+0.36", "pop": 1, "items": [["stage", {"x": -80, "y": 0, "w": 110, "h": 190, "col": "#2FA8A0"}], ["stage", {"x": 80, "y": 0, "w": 110, "h": 190, "col": "#2FA8A0"}], ["patch", {"x": 0, "y": -360, "w": 210, "h": 240, "col": "#2FA8A0"}], ["stage", {"x": -250, "y": -230, "w": 90, "h": 300, "col": "#2FA8A0", "r": 18}], ["stage", {"x": 250, "y": -230, "w": 90, "h": 300, "col": "#2FA8A0", "r": -18}], ["patch", {"x": 0, "y": -640, "w": 130, "h": 120, "col": "#2FA8A0"}], ["patch", {"x": -46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -40, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["patch", {"x": 52, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["stage", {"x": 0, "y": -560, "w": 120, "h": 26, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -280, "w": 260, "h": 60, "col": "#26232F"}]]}],
+     ["group", {"x": 760, "y": 0, "s": 0.75, "at": "aliens+0.48", "pop": 1, "items": [["stage", {"x": -80, "y": 0, "w": 110, "h": 190, "col": "#C2322B"}], ["stage", {"x": 80, "y": 0, "w": 110, "h": 190, "col": "#C2322B"}], ["patch", {"x": 0, "y": -360, "w": 210, "h": 240, "col": "#C2322B"}], ["stage", {"x": -250, "y": -230, "w": 90, "h": 300, "col": "#C2322B", "r": 18}], ["stage", {"x": 250, "y": -230, "w": 90, "h": 300, "col": "#C2322B", "r": -18}], ["patch", {"x": 0, "y": -640, "w": 130, "h": 120, "col": "#C2322B"}], ["patch", {"x": -46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 46, "y": -670, "w": 30, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": -40, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["patch", {"x": 52, "y": -664, "w": 12, "h": 16, "col": "#26232F"}], ["stage", {"x": 0, "y": -560, "w": 120, "h": 26, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -280, "w": 260, "h": 60, "col": "#26232F"}]]}],
+     ["text", {"s": "STOLEN!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "steal"}]]},
+    {"at": "in#2", "bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [0, -600, 0.91], "hit": "stole", "snd": [["cc0:stinger-sax-short", "stole", 0.6]], "items": [
+     ["mjb", {"x": 0, "s": 1.2, "pose": [[0, "cross"], ["stole", "point"]], "face": "smug"}],
+     ["reg", {"x": -780, "s": 1.0, "pose": [[0, "stand"], ["stole", "omg"]], "face": [[0, "happy"], ["stole", "shock"]]}],
+     ["hil", {"x": -420, "s": 1.0, "pose": [[0, "stand"], ["stole", "omg"]], "face": [[0, "happy"], ["stole", "shock"]]}],
+     ["ewi", {"x": 420, "s": 1.0, "pose": [[0, "stand"], ["stole", "omg"]], "face": [[0, "happy"], ["stole", "shock"]]}],
+     ["bar", {"x": 780, "s": 1.0, "pose": [[0, "stand"], ["stole", "omg"]], "face": [[0, "happy"], ["stole", "shock"]]}],
+     ["text", {"s": "THE REAL THIEF", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "stole"}]]}]},
+  {"type": "toon", "narration": "By the way: the kid did fine, too. Kris Johnson, the student. Before that summer, he scores about one point a game, in college. After it? Almost thirteen. Because that's what happens, when Michael Jordan always picks you. So, now it's your turn. Which player today, would you invite into the tent? Tell me in the comments. I read them all. And if you want to know, how Michael Jordan once played with a fever, and what was really in that pizza: it's right here.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "one", 0.5], ["cc0:success-1", "thirteen", 0.6]], "items": [
+     ["kri", {"x": 0, "s": 1.08, "pose": [[0, "wave"], ["thirteen", "arms"]], "face": [[0, "happy"], ["thirteen", "yell"]]}],
+     ["text", {"s": "1", "x": 560, "y": -420, "px": 420, "col": "good", "at": "one", "pop": 1, "to": "after"}],
+     ["text", {"s": "13", "x": 560, "y": -420, "px": 420, "col": "good", "at": "thirteen", "pop": 1}],
+     ["text", {"s": "THE STUDENT", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "student"}]]},
+    {"at": "because", "bg": {"place": "room", "wall": "#E9EDF4", "floor": "#C98A4A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-2", "picks", 0.5]], "items": [
+     ["mjb", {"x": -260, "s": 1.18, "pose": "point", "face": "smug"}],
+     ["kri", {"x": 300, "s": 1.06, "pose": "cheer", "face": "happy", "flip": 1}]]},
+    {"at": "so", "bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "invite", 0.5]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "WHO GETS|INVITED?", "x": 460, "y": -1010, "px": 150, "pop": 1, "tail": -1, "at": "invite"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#B98A4A", "floor": "#5E3A22", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "really", 0.6]], "items": [
+     ["mj", {"x": -300, "s": 1.18, "pose": "shiver", "face": "hurt"}],
+     ["pizza", {"x": 420, "y": -300, "s": 1.4, "at": "fever", "pop": 1}],
+     ["text", {"s": "THE PIZZA?!", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "really"}]]},
+    {"at": "pizza+.4", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "snd": [["cc0:success-1", "here", 0.5]], "items": [
+     ["mj", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "hurt"], ["here", "smug"]], "y": 760}],
+     ["text", {"s": "WATCH THIS", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "here"}]]}]}
+ ]
+}
