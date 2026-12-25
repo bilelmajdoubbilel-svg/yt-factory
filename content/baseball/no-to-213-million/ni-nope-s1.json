@@ -5,65 +5,770 @@
  "id": "ni-nope-s1",
  "title": "He Said NO to $213 MILLION. Genius or Crazy? #shorts",
  "summary": "April 2022: Aaron Judge turned down a $213.5 million offer from the Yankees. He hit 62 home runs that season and signed for $360 million.",
- "tags": ["aaron judge", "new york yankees", "62 home runs", "mlb contracts", "360 million", "al mvp", "baseball stories", "baseball news"],
+ "tags": [
+  "aaron judge",
+  "new york yankees",
+  "62 home runs",
+  "mlb contracts",
+  "360 million",
+  "al mvp",
+  "baseball stories",
+  "baseball news"
+ ],
  "sources": [
   "The offer he refused before the season (MLB.com): https://www.mlb.com/yankees/news/aaron-judge-doesn-t-sign-extension-with-yankees",
   "Nine years, $360 million (MLB.com): https://www.mlb.com/news/aaron-judge-deal-with-yankees",
   "San Diego's late offer (Sports Illustrated): https://www.si.com/mlb/yankees/news/san-diego-padres-offered-new-york-yankees-aaron-judge-historic-contract-free-agency"
  ],
- "thumbnail": {"words": [["$213M?", "yellow"], ["NO!", "red"]], "colors": ["#1F4FB8", "#0A1636"], "items": [["aj", {"x": -60, "s": 1.02, "pose": "cross", "face": "smug"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "$213M?",
+    "yellow"
+   ],
+   [
+    "NO!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#1F4FB8",
+   "#0A1636"
+  ],
+  "items": [
+   [
+    "aj",
+    {
+     "x": -60,
+     "s": 1.02,
+     "pose": "cross",
+     "face": "smug"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "aj": {"base": "bb-white", "hatc": "#1D2A4E", "cuff": "#1D2A4E", "chestc": "#1D2A4E", "sock": "#1D2A4E", "numc": "#1D2A4E", "num": "99", "skin": 2, "hairc": 1, "s": 1.2},
-  "js": {"base": "suit", "skin": 2, "hairc": 1, "s": 1.16},
-  "bo": {"base": "suit", "skin": 0, "hairc": 5, "s": 0.97},
-  "r1": {"base": "man", "c1": "#3A8F6A", "skin": 0, "hairc": 3, "glasses": 1},
-  "r2": {"base": "woman", "c1": "#C2548A", "skin": 3, "hat": "bun", "hairc": 1},
-  "g1": {"base": "suit", "skin": 0, "hairc": 3},
-  "g2": {"base": "suit", "skin": 4, "hairc": 1}
+  "aj": {
+   "base": "bb-white",
+   "hatc": "#1D2A4E",
+   "cuff": "#1D2A4E",
+   "chestc": "#1D2A4E",
+   "sock": "#1D2A4E",
+   "numc": "#1D2A4E",
+   "num": "99",
+   "skin": 2,
+   "hairc": 1,
+   "s": 1.2
+  },
+  "js": {
+   "base": "suit",
+   "skin": 2,
+   "hairc": 1,
+   "s": 1.16
+  },
+  "bo": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 5,
+   "s": 0.97
+  },
+  "r1": {
+   "base": "man",
+   "c1": "#3A8F6A",
+   "skin": 0,
+   "hairc": 3,
+   "glasses": 1
+  },
+  "r2": {
+   "base": "woman",
+   "c1": "#C2548A",
+   "skin": 3,
+   "hat": "bun",
+   "hairc": 1
+  },
+  "g1": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 3
+  },
+  "g2": {
+   "base": "suit",
+   "skin": 4,
+   "hairc": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He said no to two hundred thirteen million dollars. And it made him richer!", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": ["no", "richer"], "snd": [["cc0:stamp-thud", "no", 0.8], ["cc0:cash-register-cha-ching", "richer", 0.7]], "items": [
-     ["js", {"x": -150, "pose": [[0, "cross"], ["richer", "up"]], "face": [[0, "flat"], ["richer", "happy"]]}],
-     ["bo", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "hold"], ["no", "omg"]], "face": [[0, "happy"], ["no", "shock"]]}],
-     ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "no", "to": "and"}],
-     ["text", {"s": "RICHER?!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "richer"}]]}]},
-  {"type": "toon", "narration": "April {2022|twenty twenty-two}. The Yankees offer Aaron Judge a new contract. Seven years. Two hundred thirteen point five million!", "shots": [
-    {"bg": {"place": "diamond"}, "snd": [["cc0:coin-clink", "two", 0.6]], "items": [
-     ["aj", {"x": -170, "pose": [[0, "hips"], ["seven", "think"]], "face": [[0, "happy"], ["seven", "flat"]]}],
-     ["bo", {"x": 230, "s": 1, "flip": 1, "pose": "hold", "face": "happy"}],
-     ["text", {"s": "7 YEARS", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "seven", "to": "two"}],
-     ["text", {"s": "$213,500,000", "x": 0, "y": -1110, "px": 150, "col": "good", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "He turns it down. And everybody asks: is he crazy? What if he gets hurt? What if he stops hitting?", "shots": [
-    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "snd": [["cc0:question", "crazy", 0.6]], "items": [
-     ["js", {"x": -170, "pose": [[0, "cross"], ["hurt", "shrug"]], "face": [[0, "flat"], ["hurt", "smug"]]}],
-     ["r1", {"x": 170, "s": 0.95, "flip": 1, "pose": "point", "face": "yell"}],
-     ["r2", {"x": 350, "s": 0.93, "flip": 1, "pose": [[0, "hold"], ["what", "yell"]], "face": "worry"}],
-     ["text", {"s": "CRAZY?", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "crazy", "to": "what"}],
-     ["text", {"s": "WHAT IF?!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "what"}]]}]},
-  {"type": "toon", "narration": "Now he has one season to prove it. And he starts to hit. Boom! Out of here. Boom! Gone again.", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "hit": ["boom", "boom#2"], "snd": [["crack", "boom", 0.9], ["crack", "boom#2", 0.9], ["crowd", "gone", 0.6]], "items": [
-     ["aj", {"x": -60, "pose": [[0, "bat"], ["boom", "swing"], ["out", "bat"], ["boom#2", "swing"]], "face": "focus"}],
-     ["ball", {"kind": "baseball", "size": 36, "at": "boom", "trail": 1, "fly": ["boom", "here", [0, -500], [760, -1200], 200]}],
-     ["ball", {"kind": "baseball", "size": 36, "at": "boom#2", "trail": 1, "fly": ["boom#2", "end", [0, -500], [700, -1300], 160]}],
-     ["text", {"s": "BOOM!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "boom", "to": "boom#2"}],
-     ["text", {"s": "BOOM!!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "boom#2"}]]}]},
-  {"type": "toon", "narration": "Sixty-two home runs! No player in the American League had ever hit that many. And he's the Most Valuable Player.", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "hit": "home", "snd": [["crowd", "home", 0.8]], "items": [
-     ["aj", {"x": 0, "pose": [[0, "arms"], ["most", "lift"]], "face": "yell"}],
-     ["confetti", {}],
-     ["num", {"v": [["start", 40], ["home", 62]], "fmt": "#", "x": 0, "y": -1110, "px": 330, "to": "most"}],
-     ["text", {"s": "MVP!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "most"}]]}]},
-  {"type": "toon", "narration": "Suddenly, everybody wants him. San Francisco. San Diego. So New York has to pay. Three hundred sixty million dollars!", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "dollars", "snd": [["cc0:pop-1", "francisco", 0.6], ["cc0:pop-2", "diego", 0.6], ["cc0:cash-register-cha-ching", "dollars", 0.8]], "items": [
-     ["js", {"x": 0, "pose": [[0, "hips"], ["pay", "up"]], "face": [[0, "smug"], ["pay", "happy"]]}],
-     ["g1", {"x": -330, "s": 0.95, "at": "francisco", "pop": 1, "pose": "hold", "face": "happy"}],
-     ["g2", {"x": 330, "s": 0.95, "flip": 1, "at": "diego", "pop": 1, "pose": "hold", "face": "yell"}],
-     ["num", {"v": [["three", 213], ["dollars", 360]], "fmt": "$# MILLION", "x": 0, "y": -1110, "px": 165, "at": "three", "col": "good"}]]}]},
-  {"type": "toon", "narration": "One little word. And he earned almost one hundred fifty million more. So what's the word? Well, it's...", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "snd": [["cc0:success-bell", "almost", 0.6]], "items": [
-     ["js", {"x": 0, "pose": [[0, "point"], ["word#2", "shrug"]], "face": "smug"}],
-     ["text", {"s": "+$146,500,000", "x": 0, "y": -1110, "px": 140, "col": "good", "pop": 1, "at": "almost", "to": "so"}],
-     ["text", {"s": "2 LETTERS", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "word#2"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He said no to two hundred thirteen million dollars. And it made him richer!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": [
+      "no",
+      "richer"
+     ],
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "no",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "richer",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "js",
+       {
+        "x": -150,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "richer",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "richer",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "no",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RICHER?!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "richer"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "April {2022|twenty twenty-two}. The Yankees offer Aaron Judge a new contract. Seven years. Two hundred thirteen point five million!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond"
+     },
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "two",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "aj",
+       {
+        "x": -170,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "seven",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "seven",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": "hold",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "seven",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$213,500,000",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He turns it down. And everybody asks: is he crazy? What if he gets hurt? What if he stops hitting?",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A5F70",
+      "floor": "#34384A"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "crazy",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "js",
+       {
+        "x": -170,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "hurt",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "hurt",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "r1",
+       {
+        "x": 170,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "point",
+        "face": "yell"
+       }
+      ],
+      [
+       "r2",
+       {
+        "x": 350,
+        "s": 0.93,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "what",
+          "yell"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CRAZY?",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "crazy",
+        "to": "what"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT IF?!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "what"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now he has one season to prove it. And he starts to hit. Boom! Out of here. Boom! Gone again.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": [
+      "boom",
+      "boom#2"
+     ],
+     "snd": [
+      [
+       "crack",
+       "boom",
+       0.9
+      ],
+      [
+       "crack",
+       "boom#2",
+       0.9
+      ],
+      [
+       "crowd",
+       "gone",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "aj",
+       {
+        "x": -60,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "boom",
+          "swing"
+         ],
+         [
+          "out",
+          "bat"
+         ],
+         [
+          "boom#2",
+          "swing"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 36,
+        "at": "boom",
+        "trail": 1,
+        "fly": [
+         "boom",
+         "here",
+         [
+          0,
+          -500
+         ],
+         [
+          760,
+          -1200
+         ],
+         200
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 36,
+        "at": "boom#2",
+        "trail": 1,
+        "fly": [
+         "boom#2",
+         "end",
+         [
+          0,
+          -500
+         ],
+         [
+          700,
+          -1300
+         ],
+         160
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOM!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "boom",
+        "to": "boom#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOM!!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "boom#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Sixty-two home runs! No player in the American League had ever hit that many. And he's the Most Valuable Player.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "home",
+     "snd": [
+      [
+       "crowd",
+       "home",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "aj",
+       {
+        "x": 0,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "most",
+          "lift"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "start",
+          40
+         ],
+         [
+          "home",
+          62
+         ]
+        ],
+        "fmt": "#",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "to": "most"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MVP!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "most"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Suddenly, everybody wants him. San Francisco. San Diego. So New York has to pay. Three hundred sixty million dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "dollars",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "francisco",
+       0.6
+      ],
+      [
+       "cc0:pop-2",
+       "diego",
+       0.6
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "dollars",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "js",
+       {
+        "x": 0,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "pay",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "pay",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -330,
+        "s": 0.95,
+        "at": "francisco",
+        "pop": 1,
+        "pose": "hold",
+        "face": "happy"
+       }
+      ],
+      [
+       "g2",
+       {
+        "x": 330,
+        "s": 0.95,
+        "flip": 1,
+        "at": "diego",
+        "pop": 1,
+        "pose": "hold",
+        "face": "yell"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "three",
+          213
+         ],
+         [
+          "dollars",
+          360
+         ]
+        ],
+        "fmt": "$# MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "at": "three",
+        "col": "good"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One little word. And he earned almost one hundred fifty million more. So what's the word? Well, it's...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "snd": [
+      [
+       "cc0:success-bell",
+       "almost",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "js",
+       {
+        "x": 0,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "word#2",
+          "shrug"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+$146,500,000",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "good",
+        "pop": 1,
+        "at": "almost",
+        "to": "so"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 LETTERS",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "word#2"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-nope-s1.narrator.mp3",
+  "words": "ni-nope-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
