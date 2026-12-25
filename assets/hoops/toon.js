@@ -99,10 +99,10 @@ HOOPS.story(K => {
       return q;
     };
     const arm = (s, h, d, near) => {
-      const q = ik(s, h, 122, 116, d), jc = near ? c1 : c2, e = q[1], w = q[2]; limb(q, [28, 23, 17], sl === 'long' ? jc : near ? sk : sd, sl === 'long' ? c2 : sd);
+      const q = ik(s, h, 122, 116, d); if (near && o.stump) q[2] = [mix(q[1][0], q[2][0], .6), mix(q[1][1], q[2][1], .6)]; /* a player born without that hand */ const jc = near ? c1 : c2, e = q[1], w = q[2]; limb(q, [28, 23, 17], sl === 'long' ? jc : near ? sk : sd, sl === 'long' ? c2 : sd);
       if (sl === 'long' && o.cuff) { const m = [mix(e[0], w[0], .55), mix(e[1], w[1], .55)], n = [mix(e[0], w[0], .8), mix(e[1], w[1], .8)]; capsule(...m, 19, ...n, 18); ctx.fillStyle = o.cuff; ctx.fill(); }
       if (sl === 'short') { const m = [mix(s[0], e[0], .62), mix(s[1], e[1], .62)], r = pads ? 48 : 36; capsule(...s, r + 7, ...m, r + 3); ctx.fillStyle = INK; ctx.fill(); capsule(...s, r - 1, ...m, r - 5); ctx.fillStyle = jc; ctx.fill(); if (o.cuff) { const n = [mix(s[0], e[0], .5), mix(s[1], e[1], .5)]; capsule(...n, r - 4, ...m, r - 5); ctx.fillStyle = o.cuff; ctx.fill(); } }
-      const gl = near ? o.gloveN : o.gloveF; const r = gl ? (gl === 'mitt' ? 46 : 31) : 22;
+      const gl = near ? o.gloveN : o.gloveF; if (near && o.stump && !gl) return q; const r = gl ? (gl === 'mitt' ? 46 : 31) : 22;
       ctx.beginPath(); ctx.arc(...w, r + 8, 0, 7); ctx.fillStyle = INK; ctx.fill(); ctx.beginPath(); ctx.arc(...w, r, 0, 7); ctx.fillStyle = gl === 'mitt' ? '#8A4A22' : gl || (near ? sk : sd); ctx.fill();
       if (gl === 'mitt') path(`M${w[0] - 20},${w[1] - 34} L${w[0] - 8},${w[1] - 4} M${w[0] + 4},${w[1] - 40} L${w[0] + 8},${w[1] - 6} M${w[0] + 28},${w[1] - 30} L${w[0] + 20},${w[1]}`, null, '#5A2D12', 7);
       return q;
