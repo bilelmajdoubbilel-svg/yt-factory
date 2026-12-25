@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-robot-s1",
+ "title": "A PRINCE Asked Him to Dance the Robot. #shorts",
+ "summary": "In 2006 England's tall striker Peter Crouch celebrated a goal against Hungary with the robot dance. Two days later Prince William visited the team and asked for a repeat.",
+ "tags": ["peter crouch", "robot dance", "prince william", "england 2006", "england hungary", "funny football stories", "football stories", "soccer history"],
+ "sources": [
+  "Prince William could not help asking for a repeat, and Crouch's words (HELLO!): https://hellomagazine.com/royalty/20060602596845/williamfootball/",
+  "The dance on every channel, and children who still ask for it (Hits Radio): https://www.hellorayo.co.uk/hits-radio/entertainment/celebrity/peter-crouch-robot-dance"
+ ],
+ "thumbnail": {"words": [["DANCE!", "yellow"], ["SAYS WILLIAM", "white"]], "colors": ["#2456C4", "#0A1030"], "items": [["cr", {"x": -150, "s": 0.95, "pose": "up", "face": "flat"}], ["wi", {"x": 180, "s": 0.84, "flip": 1, "pose": "hold", "face": "happy"}]]},
+ "cast": {
+  "cr": {"base": "sc-blue", "c1": "#F4F6FB", "leg": "#1E2A4A", "sock": "#F4F6FB", "sock2": "#1E2A4A", "cuff": "#1E2A4A", "num": "21", "numc": "#26232F", "skin": 0, "hairc": 3},
+  "cs": {"base": "suit", "skin": 0, "hairc": 3},
+  "wi": {"base": "suit", "skin": 0, "hairc": 4},
+  "hu": {"base": "sc-blue", "c1": "#C2322B", "leg": "#F4F6FB", "sock": "#3FA35B", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "5", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
+  "e2": {"base": "sc-blue", "c1": "#F4F6FB", "leg": "#1E2A4A", "sock": "#F4F6FB", "sock2": "#1E2A4A", "cuff": "#1E2A4A", "num": "8", "numc": "#26232F", "skin": 0, "hairc": 2},
+  "k1": {"base": "man", "c1": "#D8262B", "skin": 0, "hairc": 4},
+  "k2": {"base": "man", "c1": "#2456C4", "skin": 3, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The future King of England has one wish. Please, dance like a robot!", "shots": [
+    {"bg": {"place": "pitch", "time": "day"}, "hit": "robot", "snd": [["cc0:pop-1", "please", 0.6], ["cc0:switch-1", "robot", 0.8]], "items": [
+     ["wi", {"x": -220, "s": 1.03, "pose": [[0, "hips"], ["please", "point"]], "face": [[0, "smug"], ["please", "happy"]]}],
+     ["cr", {"x": 190, "s": 1.16, "flip": 1, "pose": [[0, "stand"], ["dance", "hold"], ["robot", "up"]], "face": [[0, "shy"], ["dance", "flat"]]}],
+     ["bubble", {"s": "DANCE!", "x": -90, "y": -1100, "px": 150, "pop": 1, "at": "please"}]]}]},
+  {"type": "toon", "narration": "Spring {2006|two thousand six}. England against Hungary. Peter Crouch is six foot seven. A tower! And he scores.", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "hit": "scores", "snd": [["kick", "and", 0.6], ["crowd", "scores", 0.9]], "items": [
+     ["hu", {"x": -240, "s": 0.86, "pose": "omg", "face": "shock"}],
+     ["cr", {"x": 140, "s": 1.2, "pose": [[0, "stand"], ["scores", "arms"]], "face": [[0, "smug"], ["scores", "yell"]]}],
+     ["text", {"s": "6 FT 7", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "six", "to": "and"}],
+     ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "scores"}]]}]},
+  {"type": "toon", "narration": "Everybody waits for the usual celebration. But Crouch goes stiff. One arm up. Click. One arm down. Clack. He's a robot!", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "hit": ["click", "clack", "robot"], "snd": [["cc0:switch-1", "click", 0.9], ["cc0:switch-1", "clack", 0.9]], "items": [
+     ["cr", {"x": 0, "s": 1.15, "pose": [[0, "arms"], ["stiff", "stand"], ["up", "up"], ["down", "hold"], ["robot", "up"]], "face": [[0, "yell"], ["stiff", "flat"]], "r": [["stiff", 0], ["up", -5], ["down", 5], ["robot", 0]]}],
+     ["text", {"s": "CLICK!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "click", "to": "down"}],
+     ["text", {"s": "CLACK!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "clack", "to": "robot"}],
+     ["text", {"s": "ROBOT!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "robot"}]]}]},
+  {"type": "toon", "narration": "Back at the hotel, he turns on the TV. News from all over the world. And on every channel: his robot!", "shots": [
+    {"bg": {"place": "room", "wall": "#7A5A8A", "floor": "#4A3340"}, "hit": "his", "snd": [["cc0:switch-1", "tv", 0.6]], "items": [
+     ["cs", {"x": -230, "s": 1.1, "pose": [[0, "point"], ["every", "omg"]], "face": [[0, "happy"], ["every", "shock"]]}],
+     ["stage", {"x": 260, "y": 0, "w": 420, "h": 110, "col": "#5A3A22"}],
+     ["tv", {"x": 260, "y": -330, "s": 0.68}],
+     ["stage", {"x": 240, "y": -180, "w": 350, "h": 270, "col": "#3FA35B", "at": "news"}],
+     ["cr", {"x": 240, "y": -195, "s": 0.31, "pose": [["news", "up"], ["world", "hold"], ["every", "up"]], "face": "flat", "at": "news"}],
+     ["text", {"s": "ME?!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "his"}]]}]},
+  {"type": "toon", "narration": "Two days later, Prince William visits the team. He's very polite. And then he asks: could you do it again?", "shots": [
+    {"bg": {"place": "pitch", "time": "day"}, "snd": [["cc0:success-bell", "could", 0.6]], "items": [
+     ["wi", {"x": -200, "s": 1.03, "pose": [[0, "hold"], ["very", "hips"], ["could", "think"]], "face": [[0, "happy"], ["could", "shy"]]}],
+     ["cr", {"x": 170, "s": 1.16, "flip": 1, "pose": [[0, "hold"], ["could", "omg"]], "face": [[0, "happy"], ["could", "shock"]]}],
+     ["bubble", {"s": "AGAIN?", "x": -70, "y": -1100, "px": 150, "pop": 1, "at": "could"}]]}]},
+  {"type": "toon", "narration": "What can you do? You can't say no to the future king! So he dances. And the prince laughs.", "shots": [
+    {"bg": {"place": "pitch", "time": "day"}, "snd": [["cc0:switch-1", "dances", 0.8], ["cc0:switch-1", "prince", 0.8]], "items": [
+     ["cr", {"x": 150, "s": 1.16, "flip": 1, "pose": [[0, "shrug"], ["dances", "hold"], ["and", "up"], ["laughs", "hold"]], "face": [[0, "shy"], ["dances", "flat"]]}],
+     ["wi", {"x": -210, "s": 1.03, "pose": [[0, "stand"], ["laughs", "cheer"]], "face": [[0, "smug"], ["laughs", "happy"]]}],
+     ["text", {"s": "HA HA!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "laughs"}]]}]},
+  {"type": "toon", "narration": "Even today, children walk up to him. They weren't even born back then! But they want only one thing. Just like...", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "items": [
+     ["cs", {"x": 170, "s": 1.16, "flip": 1, "pose": [[0, "wave"], ["one", "shrug"]], "face": [[0, "happy"], ["one", "shy"]]}],
+     ["k1", {"x": -300, "s": 0.72, "pose": [[0, "wave"], ["one", "hold"]], "face": "happy"}],
+     ["k2", {"x": -100, "s": 0.68, "pose": [[0, "cheer"], ["one", "up"]], "face": "happy"}],
+     ["text", {"s": "ROBOT!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "one"}]]}]}
+ ]
+}
