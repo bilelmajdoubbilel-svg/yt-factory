@@ -1,1 +1,907 @@
-{"format": "short", "channel": "soccer", "mood": "bright", "id": "st-vardy-s1", "title": "Home by 6 PM, or the POLICE Come. #shorts", "summary": "Jamie Vardy once played eighth-tier football with an electronic ankle tag. At far away games he could only play about an hour. Later he won the Premier League with Leicester.", "tags": ["jamie vardy", "leicester city", "premier league", "non league", "ankle tag", "england", "football stories", "soccer history"], "sources": ["The tag, 6 pm to 6 am, about an hour of away games, the dive into his parents' car, 30 pounds a game (Irish Examiner): https://www.irishexaminer.com/sport/soccer/arid-20334728.html", "The chairman: it didn't stop him scoring (Hinckley Times): https://www.hinckleytimes.net/sport/football/football-news/non-league-stocksbridges-chairman-allen-10373001", "Medical splints, the transfer to Leicester, 11 Premier League games in a row, the title (Wikipedia): https://en.wikipedia.org/wiki/Jamie_Vardy"], "cast": {"v1": {"base": "sc-blue", "c1": "#F2C12E", "leg": "#26305E", "sock": "#F2C12E", "sock2": "#26305E", "cuff": "#26305E", "num": "9", "numc": "#26305E", "skin": 0, "hairc": 1}, "v2": {"base": "sc-blue", "c1": "#2456C4", "leg": "#2456C4", "sock": "#2456C4", "sock2": "#2456C4", "cuff": "#2456C4", "num": "9", "numc": "#F4F6FB", "skin": 0, "hairc": 1}, "vw": {"base": "worker", "skin": 0, "hairc": 1}, "mum": {"base": "woman", "c1": "#C2322B", "skin": 0}, "dad": {"base": "man2", "c1": "#5A6B8A", "skin": 0, "hairc": 2}, "cop": {"base": "cop", "skin": 0}, "kp": {"base": "keeper", "c1": "#8A94A8", "num": "1", "skin": 1, "hairc": 0}, "t2": {"base": "sc-blue", "c1": "#2456C4", "leg": "#2456C4", "sock": "#2456C4", "sock2": "#2456C4", "cuff": "#2456C4", "num": "26", "numc": "#F4F6FB", "skin": 2, "hairc": 0}, "t3": {"base": "sc-blue", "c1": "#2456C4", "leg": "#2456C4", "sock": "#2456C4", "sock2": "#2456C4", "cuff": "#2456C4", "num": "14", "numc": "#F4F6FB", "skin": 3, "hat": "bald"}}, "thumbnail": {"words": [["RUN HOME!", "yellow"], ["TICK TOCK", "white"]], "colors": ["#2456C4", "#0A1236"], "items": [["v1", {"x": -120, "s": 0.95, "pose": "run", "face": "scream"}], ["clock", {"x": 190, "y": -520, "s": 0.9}]]}, "scenes": [{"type": "toon", "narration": "This striker must be home at six. If not, the police will come.", "shots": [{"bg": {"place": "pitch", "time": "day"}, "hit": ["six", "police"], "snd": [["cc0:clock-tick", 0.3, 0.7], ["whistle", "police", 0.6]], "items": [["v1", {"x": [["start", -260], ["not", -120]], "s": 1.03, "pose": [[0, "kick"], ["not", "run"]], "face": [[0, "focus"], ["not", "shock"]]}], ["cop", {"x": 330, "s": 0.98, "flip": 1, "at": "police", "slide": "r", "pose": "point", "face": "angry"}], ["text", {"s": "6:00 PM", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "six"}]]}]}, {"type": "toon", "narration": "Jamie Vardy plays in the eighth division, for {£30|thirty pounds} a game. After a fight outside a pub, the court puts this on his leg. An electronic tag.", "shots": [{"bg": {"place": "pitch", "time": "grey"}, "hit": "for", "snd": [["cc0:coin-clink", "for", 0.6]], "items": [["v1", {"x": 0, "s": 1.05, "pose": [[0, "hips"], ["a", "shrug"]], "face": [[0, "smug"], ["game", "shy"]]}], ["text", {"s": "LEVEL 8", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "eighth", "to": "for"}], ["text", {"s": "£30", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "for"}]]}, {"at": "after", "bg": {"place": "plain", "cols": ["#3A4A66", "#161C2E"]}, "hit": ["this"], "snd": [["cc0:switch-1", "this", 0.7], ["cc0:error-buzz-soft", "electronic", 0.5]], "items": [["v1", {"x": -190, "s": 1, "pose": [["after", "sad"], ["electronic", "think"]], "face": "worry"}], ["group", {"x": 210, "y": -420, "s": 2.1, "items": [["stage", {"x": 0, "y": 0, "w": 150, "h": 46, "col": "#26232F"}], ["stage", {"x": 0, "y": 24, "w": 96, "h": 92, "col": "#3A3E4E"}], ["patch", {"x": 0, "y": -24, "w": 14, "h": 14, "col": "#FF3B30"}]], "at": "this", "pop": 1}], ["arrow", {"a": [120, -330], "b": [-120, -70], "bend": -0.2, "w": 20, "col": "#FFD23A", "at": "leg"}], ["text", {"s": "BEEP!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "electronic"}]]}]}, {"type": "toon", "narration": "So when the game is far away, he can only play for one hour. Then he runs, dives into his parents' car, and they race home!", "shots": [{"bg": {"place": "pitch", "time": "day"}, "snd": [["cc0:clock-tick", "one", 0.7], ["whistle", "then", 0.6]], "items": [["v1", {"x": -100, "s": 1.03, "pose": [[0, "stand"], ["then", "run"]], "face": [[0, "worry"], ["then", "yell"]]}], ["clock", {"x": 300, "y": -560, "s": 0.95}], ["text", {"s": "60 MINUTES", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "one", "to": "then"}], ["text", {"s": "BYE!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "then"}]]}, {"at": "dives", "bg": {"place": "street", "time": "night"}, "hit": "race", "snd": [["cc0:whoosh-long-2s", "race", 0.8]], "items": [["car", {"x": [["dives", -500], ["race", -120], ["end", 700]], "y": 16, "s": 1.4, "col": "#3FA7A0"}], ["text", {"s": "GO GO GO!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "race"}]]}]}, {"type": "toon", "narration": "But even with the tag, he keeps scoring. At twenty-five, he gets his big chance. With Leicester.", "shots": [{"bg": {"place": "pitch", "time": "grey"}, "hit": "scoring", "snd": [["kick", 0.2, 0.8]], "items": [["goal", {"x": 200, "y": -120, "w": 700, "h": 440}], ["kp", {"x": 250, "y": -10, "s": 0.95, "flip": 1, "pose": [[0, "goalie"], ["scoring", "sad"]], "face": "shock"}], ["v1", {"x": -260, "s": 1, "pose": [[0, "kick"], ["scoring", "arms"]], "face": [[0, "focus"], ["scoring", "yell"]]}], ["ball", {"kind": "soccer", "size": 42, "at": 0.2, "spin": 8, "trail": 1, "fly": [0.2, "scoring", [-150, -60], [330, -420], 50]}], ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "scoring"}]]}, {"at": "at", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "items": [["v2", {"x": 0, "s": 1.05, "pose": "hips", "face": "smug"}], ["text", {"s": "AGE 25", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": 0.1, "to": "leicester"}], ["text", {"s": "LEICESTER", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "leicester"}]]}]}, {"type": "toon", "narration": "And then, this. He scores in eleven Premier League games in a row. A record! And little Leicester wins the whole league.", "shots": [{"bg": {"place": "pitch", "time": "night"}, "hit": "record", "snd": [["kick", 0.3, 0.7], ["crowd", "eleven", 0.8]], "items": [["v2", {"x": 0, "s": 1.05, "pose": [[0, "kick"], ["eleven", "arms"]], "face": [[0, "focus"], ["eleven", "yell"]]}], ["num", {"v": [["scores", 0], ["row", 11]], "fmt": "# IN A ROW", "x": 0, "y": -1110, "px": 170, "col": "good", "at": "eleven"}]]}, {"at": "and#2", "bg": {"place": "pitch", "time": "night"}, "hit": "whole", "snd": [["crowd", "whole", 1], ["cc0:stinger-win-brass", "whole", 0.5]], "items": [["t2", {"x": -350, "s": 0.95, "pose": "cheer", "face": "yell"}], ["t3", {"x": 350, "s": 0.95, "flip": 1, "pose": "cheer", "face": "yell"}], ["v2", {"x": 0, "s": 1.02, "pose": "lift", "face": "yell"}], ["trophy", {"x": 0, "y": -900, "s": 0.7}], ["confetti", {}]]}]}, {"type": "toon", "narration": "The man with the tag is champion of England. But back then...", "shots": [{"bg": {"place": "street", "time": "day"}, "items": [["v2", {"x": -60, "s": 1.05, "pose": [[0, "arms"], ["back", "shrug"]], "face": "smug"}], ["trophy", {"x": 310, "y": 0, "s": 1}], ["text", {"s": "CHAMPION", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "champion"}]]}]}]}
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-vardy-s1",
+ "title": "Home by 6 PM, or the POLICE Come. #shorts",
+ "summary": "Jamie Vardy once played eighth-tier football with an electronic ankle tag. At far away games he could only play about an hour. Later he won the Premier League with Leicester.",
+ "tags": [
+  "jamie vardy",
+  "leicester city",
+  "premier league",
+  "non league",
+  "ankle tag",
+  "england",
+  "football stories",
+  "soccer history"
+ ],
+ "sources": [
+  "The tag, 6 pm to 6 am, about an hour of away games, the dive into his parents' car, 30 pounds a game (Irish Examiner): https://www.irishexaminer.com/sport/soccer/arid-20334728.html",
+  "The chairman: it didn't stop him scoring (Hinckley Times): https://www.hinckleytimes.net/sport/football/football-news/non-league-stocksbridges-chairman-allen-10373001",
+  "Medical splints, the transfer to Leicester, 11 Premier League games in a row, the title (Wikipedia): https://en.wikipedia.org/wiki/Jamie_Vardy"
+ ],
+ "cast": {
+  "v1": {
+   "base": "sc-blue",
+   "c1": "#F2C12E",
+   "leg": "#26305E",
+   "sock": "#F2C12E",
+   "sock2": "#26305E",
+   "cuff": "#26305E",
+   "num": "9",
+   "numc": "#26305E",
+   "skin": 0,
+   "hairc": 1
+  },
+  "v2": {
+   "base": "sc-blue",
+   "c1": "#2456C4",
+   "leg": "#2456C4",
+   "sock": "#2456C4",
+   "sock2": "#2456C4",
+   "cuff": "#2456C4",
+   "num": "9",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1
+  },
+  "vw": {
+   "base": "worker",
+   "skin": 0,
+   "hairc": 1
+  },
+  "mum": {
+   "base": "woman",
+   "c1": "#C2322B",
+   "skin": 0
+  },
+  "dad": {
+   "base": "man2",
+   "c1": "#5A6B8A",
+   "skin": 0,
+   "hairc": 2
+  },
+  "cop": {
+   "base": "cop",
+   "skin": 0
+  },
+  "kp": {
+   "base": "keeper",
+   "c1": "#8A94A8",
+   "num": "1",
+   "skin": 1,
+   "hairc": 0
+  },
+  "t2": {
+   "base": "sc-blue",
+   "c1": "#2456C4",
+   "leg": "#2456C4",
+   "sock": "#2456C4",
+   "sock2": "#2456C4",
+   "cuff": "#2456C4",
+   "num": "26",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hairc": 0
+  },
+  "t3": {
+   "base": "sc-blue",
+   "c1": "#2456C4",
+   "leg": "#2456C4",
+   "sock": "#2456C4",
+   "sock2": "#2456C4",
+   "cuff": "#2456C4",
+   "num": "14",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hat": "bald"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "RUN HOME!",
+    "yellow"
+   ],
+   [
+    "TICK TOCK",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2456C4",
+   "#0A1236"
+  ],
+  "items": [
+   [
+    "v1",
+    {
+     "x": -120,
+     "s": 0.95,
+     "pose": "run",
+     "face": "scream"
+    }
+   ],
+   [
+    "clock",
+    {
+     "x": 190,
+     "y": -520,
+     "s": 0.9
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This striker must be home at six. If not, the police will come.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "day"
+     },
+     "hit": [
+      "six",
+      "police"
+     ],
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.3,
+       0.7
+      ],
+      [
+       "whistle",
+       "police",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "v1",
+       {
+        "x": [
+         [
+          "start",
+          -260
+         ],
+         [
+          "not",
+          -120
+         ]
+        ],
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "not",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "not",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 330,
+        "s": 0.98,
+        "flip": 1,
+        "at": "police",
+        "slide": "r",
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6:00 PM",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Jamie Vardy plays in the eighth division, for {£30|thirty pounds} a game. After a fight outside a pub, the court puts this on his leg. An electronic tag.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "grey"
+     },
+     "hit": "for",
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "for",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "v1",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "a",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "game",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LEVEL 8",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "eighth",
+        "to": "for"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "£30",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "for"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "after",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3A4A66",
+       "#161C2E"
+      ]
+     },
+     "hit": [
+      "this"
+     ],
+     "snd": [
+      [
+       "cc0:switch-1",
+       "this",
+       0.7
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "electronic",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "v1",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          "after",
+          "sad"
+         ],
+         [
+          "electronic",
+          "think"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 210,
+        "y": -420,
+        "s": 2.1,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 150,
+           "h": 46,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 24,
+           "w": 96,
+           "h": 92,
+           "col": "#3A3E4E"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -24,
+           "w": 14,
+           "h": 14,
+           "col": "#FF3B30"
+          }
+         ]
+        ],
+        "at": "this",
+        "pop": 1
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         120,
+         -330
+        ],
+        "b": [
+         -120,
+         -70
+        ],
+        "bend": -0.2,
+        "w": 20,
+        "col": "#FFD23A",
+        "at": "leg"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BEEP!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "electronic"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So when the game is far away, he can only play for one hour. Then he runs, dives into his parents' car, and they race home!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "day"
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "one",
+       0.7
+      ],
+      [
+       "whistle",
+       "then",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "v1",
+       {
+        "x": -100,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "then",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "then",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 300,
+        "y": -560,
+        "s": 0.95
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "60 MINUTES",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "then"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "dives",
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "race",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       "race",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "car",
+       {
+        "x": [
+         [
+          "dives",
+          -500
+         ],
+         [
+          "race",
+          -120
+         ],
+         [
+          "end",
+          700
+         ]
+        ],
+        "y": 16,
+        "s": 1.4,
+        "col": "#3FA7A0"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GO GO GO!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "race"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But even with the tag, he keeps scoring. At twenty-five, he gets his big chance. With Leicester.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "grey"
+     },
+     "hit": "scoring",
+     "snd": [
+      [
+       "kick",
+       0.2,
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 200,
+        "y": -120,
+        "w": 700,
+        "h": 440
+       }
+      ],
+      [
+       "kp",
+       {
+        "x": 250,
+        "y": -10,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "scoring",
+          "sad"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "v1",
+       {
+        "x": -260,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "scoring",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "scoring",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 42,
+        "at": 0.2,
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         0.2,
+         "scoring",
+         [
+          -150,
+          -60
+         ],
+         [
+          330,
+          -420
+         ],
+         50
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "scoring"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "at",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#12265A"
+      ]
+     },
+     "items": [
+      [
+       "v2",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 25",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": 0.1,
+        "to": "leicester"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LEICESTER",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "leicester"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And then, this. He scores in eleven Premier League games in a row. A record! And little Leicester wins the whole league.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "record",
+     "snd": [
+      [
+       "kick",
+       0.3,
+       0.7
+      ],
+      [
+       "crowd",
+       "eleven",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "v2",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "eleven",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "eleven",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "scores",
+          0
+         ],
+         [
+          "row",
+          11
+         ]
+        ],
+        "fmt": "# IN A ROW",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "at": "eleven"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and#2",
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "whole",
+     "snd": [
+      [
+       "crowd",
+       "whole",
+       1
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "whole",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "t2",
+       {
+        "x": -350,
+        "s": 0.95,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "t3",
+       {
+        "x": 350,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "v2",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": "lift",
+        "face": "yell"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 0,
+        "y": -900,
+        "s": 0.7
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The man with the tag is champion of England. But back then...",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "v2",
+       {
+        "x": -60,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "back",
+          "shrug"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 310,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "champion"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-vardy-s1.narrator.mp3",
+  "words": "st-vardy-s1.narrator.words.json",
+  "tempo": 1.0
+ }
+}
