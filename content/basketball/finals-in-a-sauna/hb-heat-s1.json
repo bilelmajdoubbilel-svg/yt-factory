@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-heat-s1",
+ "title": "They Played the NBA Finals in a SAUNA. #shorts",
+ "summary": "8 June 1984, Boston Garden: 97 degrees, no air conditioning. Kareem needs an oxygen mask, a referee has to stop at half time, and Larry Bird scores 34.",
+ "tags": ["heat game", "larry bird", "kareem abdul-jabbar", "boston celtics", "los angeles lakers", "nba finals 1984", "nba history", "basketball stories"],
+ "sources": [
+  "97 degrees, no air conditioning, the oxygen mask, 'running in mud', the referee, 34 points on 15 of 20, 121-103 (NBC Sports): https://www.nbcsports.com/nba/news/when-the-finals-got-hot-before-game-5-1984-bird-vs-magic-in-heat-game"
+ ],
+ "thumbnail": {"words": [["97 DEGREES", "red"], ["INSIDE!", "white"]], "colors": ["#FF8A2A", "#7A1A0A"], "items": [["kj", {"x": -120, "s": 0.9, "pose": "omg", "face": "hurt"}], ["fire", {"x": 190, "y": -300, "s": 0.9}]]},
+ "cast": {
+  "lb": {"base": "bk-white", "num": "33", "numc": "#1F7A4A", "skin": 0, "hairc": 2},
+  "kj": {"base": "bk-white", "c1": "#F0B429", "leg": "#F0B429", "num": "33", "numc": "#4A2A7A", "skin": 4, "hairc": 1, "s": 1.08, "hat": "bald"},
+  "mj": {"base": "bk-white", "c1": "#F0B429", "leg": "#F0B429", "num": "32", "numc": "#4A2A7A", "skin": 4, "hairc": 1},
+  "rf": {"base": "bk-ref", "skin": 0, "hairc": "#C9CDD6"},
+  "f1": {"base": "man", "c1": "#1F7A4A", "skin": 0, "hairc": 3},
+  "f2": {"base": "man2", "c1": "#F4F6FB", "skin": 1, "hairc": 2},
+  "f3": {"base": "woman", "c1": "#1F7A4A", "skin": 3}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "An NBA star needs oxygen. A referee can't go on. And one man says: I love it!", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "hit": "love", "snd": [["cc0:error-buzz-soft", "needs", 0.6]], "items": [
+     ["kj", {"x": -300, "s": 0.9, "pose": [[0, "sad"]], "face": "hurt"}],
+     ["rf", {"x": 30, "s": 0.93, "pose": [[0, "stand"], ["can't", "sad"]], "face": [[0, "tired"], ["can't", "hurt"]]}],
+     ["lb", {"x": 340, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["love", "arms"]], "face": [[0, "flat"], ["love", "happy"]]}],
+     ["text", {"s": "HELP!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "needs", "to": "love"}],
+     ["text", {"s": "NICE!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "love"}]]}]},
+  {"type": "toon", "narration": "June {1984|nineteen eighty-four}, the NBA Finals. Boston against the Lakers. Outside, a heat wave. And the old arena in Boston has no air conditioning!", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "hit": "no", "snd": [["cc0:stinger-serious-low", "heat", 0.5]], "items": [
+     ["patch", {"x": 300, "y": -1150, "w": 120, "h": 120, "col": "#FFD23A"}],
+     ["f1", {"x": -240, "s": 0.98, "pose": [[0, "sad"], ["no", "omg"]], "face": [[0, "tired"], ["no", "shock"]]}],
+     ["f3", {"x": 170, "s": 0.96, "flip": 1, "pose": [[0, "wave"], ["no", "shrug"]], "face": [[0, "tired"], ["no", "worry"]]}],
+     ["text", {"s": "NO A/C", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "Inside, it's ninety-seven degrees. That's thirty-six in Europe. And they have to run!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "degrees", "snd": [["cc0:swell-soft-3s", 0.2, 0.6]], "items": [
+     ["mj", {"x": [["start", -330], ["end", 330]], "s": 0.98, "pose": "run", "face": "tired"}],
+     ["num", {"v": [["ninety-seven", 70], ["degrees", 97]], "fmt": "#°F", "x": 0, "y": -1110, "px": 300, "col": "bad", "at": "ninety-seven"}]]}]},
+  {"type": "toon", "narration": "Kareem Abdul-Jabbar is thirty-seven years old. He sits there, with an oxygen mask. It was like running in mud, he says.", "shots": [
+    {"bg": {"place": "arena"}, "hit": "oxygen", "items": [
+     ["stage", {"x": 0, "y": 0, "w": 560, "h": 170, "col": "#6B4A2E"}],
+     ["kj", {"x": -20, "y": -10, "s": 0.98, "pose": "sit", "face": "hurt"}],
+     ["patch", {"x": 22, "y": -512, "w": 46, "h": 38, "col": "#BFE6EE", "at": "oxygen"}],
+     ["stage", {"x": 330, "y": 0, "w": 120, "h": 330, "col": "#3F9A6A"}],
+     ["stage", {"x": 330, "y": -330, "w": 50, "h": 40, "col": "#8A94A8"}],
+     ["text", {"s": "37", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "thirty-seven", "to": "oxygen"}],
+     ["text", {"s": "OXYGEN!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "oxygen", "to": "mud"}],
+     ["text", {"s": "MUD", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "mud"}]]}]},
+  {"type": "toon", "narration": "At half time, even a referee has to stop. There's not enough water left in his body.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B1A22", "floor": "#33302A", "lockers": "#4A0F16"}, "hit": "stop", "snd": [["whistle", "stop", 0.7]], "items": [
+     ["rf", {"x": -60, "y": 0, "s": 1, "pose": [[0, "stand"], ["stop", "sad"], ["water", "cover"]], "face": [[0, "tired"], ["stop", "hurt"]]}],
+     ["text", {"s": "STOP!", "x": 0, "y": -1110, "px": 255, "col": "bad", "pop": 1, "at": "stop"}]]}]},
+  {"type": "toon", "narration": "But Larry Bird? He says, back home, it's like this all summer! Thirty-four points.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "cam": [300, -700, 0.82], "hit": "points", "snd": [["swish", "points", 0.9], ["crowd", "points", 0.7]], "items": [
+     ["hoop", {"swish": "points"}],
+     ["lb", {"x": -150, "s": 1, "pose": [[0, "shrug"], ["thirty-four", "shoot"], ["points", "up"]], "face": "smug"}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "thirty-four", "fly": ["thirty-four", "points", [-70, -920], [620, -1085], 170]}],
+     ["num", {"v": [["thirty-four", 0], ["points", 34]], "fmt": "# POINTS", "x": 0, "y": -1290, "px": 200, "col": "good", "at": "thirty-four"}]]}]},
+  {"type": "toon", "narration": "Boston wins the game. And later, the title! So... who turned off the cold air?...", "shots": [
+    {"bg": {"place": "arena"}, "hit": "title", "items": [
+     ["lb", {"x": -180, "s": 1.02, "pose": [[0, "arms"], ["who", "shrug"]], "face": [[0, "yell"], ["who", "smug"]]}],
+     ["trophy", {"x": 260, "y": 0, "s": 1.05}],
+     ["confetti", {"at": "title", "to": "who"}],
+     ["text", {"s": "CHAMPIONS", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "title", "to": "who"}],
+     ["text", {"s": "WHO?", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "who"}]]}]}
+ ]
+}
