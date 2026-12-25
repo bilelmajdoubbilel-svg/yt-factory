@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-trout-s1",
+ "title": "ONE Player Came to the Draft. They Picked 24 Others First. #shorts",
+ "summary": "2009: 17-year-old Mike Trout was the only player in the studio at the MLB draft. Twice the commissioner said 'Mike' and meant somebody else. The Angels took him 25th. He won three MVP awards.",
+ "tags": ["mike trout", "mlb draft 2009", "los angeles angels", "25th pick", "mike minor", "mike leake", "baseball history", "baseball stories"],
+ "sources": [
+  "The only player there, the other Mikes, the Angels' two picks in a row (MLB Trade Rumors): https://mlbtraderumors.com/2017/05/inside-the-draft-studio-a-conversation-with-mike-trout.html",
+  "How 21 clubs missed him (MLB.com): https://www.mlb.com/news/mlb-teams-missed-boat-on-mike-trout-in-draft-c222750644",
+  "His career, year by year (MLB.com): https://www.mlb.com/stories/mike-trout-career-timeline"
+ ],
+ "thumbnail": {"words": [["NOBODY", "white"], ["WANTS HIM?!", "red"]], "colors": ["#22305E", "#0A0E22"], "items": [["mt", {"x": -120, "s": 0.95, "pose": "shrug", "face": "worry"}], ["sign", {"x": 180, "y": -480, "s": "DRAFT", "px": 70, "post": 0}]]},
+ "cast": {
+  "mt": {"base": "suit", "skin": 0, "hairc": 3, "s": 1.04},
+  "mp": {"base": "bb-white", "hatc": "#C8262E", "cuff": "#C8262E", "chestc": "#C8262E", "sock": "#C8262E", "numc": "#C8262E", "num": "27", "skin": 0, "hairc": 3, "s": 1.08},
+  "bs": {"base": "suit-brown", "skin": 0, "hairc": 5, "glasses": 1, "hat": ""},
+  "dd": {"base": "man", "c1": "#4A6A8A", "skin": 0, "hairc": 5},
+  "ma": {"base": "woman", "c1": "#C2322B", "skin": 0, "hairc": 2},
+  "s1": {"base": "suit", "skin": 0, "hairc": 5},
+  "s2": {"base": "suit", "skin": 4, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Only one player shows up at the baseball draft. And they pick twenty-four others!", "shots": [
+    {"bg": {"place": "room", "wall": "#22305E", "floor": "#14121E"}, "hit": "others", "snd": [["cc0:question", "others", 0.6]], "items": [
+     ["sign", {"x": 0, "y": -960, "s": "DRAFT NIGHT", "px": 100, "post": 0, "to": "pick"}],
+     ["group", {"x": -380, "y": 0, "items": [["stage", {"x": 0, "y": -90, "w": 150, "h": 24, "col": "#6B7488"}], ["stage", {"x": -62, "y": 0, "w": 18, "h": 100, "col": "#4A5468"}], ["stage", {"x": 62, "y": 0, "w": 18, "h": 100, "col": "#4A5468"}], ["stage", {"x": -66, "y": -90, "w": 22, "h": 190, "col": "#6B7488"}]]}],
+     ["group", {"x": 240, "y": 0, "items": [["stage", {"x": 0, "y": -90, "w": 150, "h": 24, "col": "#6B7488"}], ["stage", {"x": -62, "y": 0, "w": 18, "h": 100, "col": "#4A5468"}], ["stage", {"x": 62, "y": 0, "w": 18, "h": 100, "col": "#4A5468"}], ["stage", {"x": -66, "y": -90, "w": 22, "h": 190, "col": "#6B7488"}]]}],
+     ["group", {"x": 430, "y": 0, "items": [["stage", {"x": 0, "y": -90, "w": 150, "h": 24, "col": "#6B7488"}], ["stage", {"x": -62, "y": 0, "w": 18, "h": 100, "col": "#4A5468"}], ["stage", {"x": 62, "y": 0, "w": 18, "h": 100, "col": "#4A5468"}], ["stage", {"x": -66, "y": -90, "w": 22, "h": 190, "col": "#6B7488"}]]}],
+     ["mt", {"x": -60, "y": 0, "s": 1.02, "pose": [[0, "wave"], ["others", "shrug"]], "face": [[0, "happy"], ["others", "shock"]]}],
+     ["num", {"v": [["pick", 0], ["others", 24]], "fmt": "# OTHERS", "x": 0, "y": -1290, "px": 185, "col": "bad", "at": "pick"}]]}]},
+  {"type": "toon", "narration": "{2009|Two thousand nine}. A TV studio. The cameras are on. And all the big talents stay home. Except one kid. Mike Trout. Seventeen years old. With his whole family.", "shots": [
+    {"bg": {"place": "room", "wall": "#22305E", "floor": "#14121E"}, "snd": [["cc0:pop-1", "kid", 0.6], ["cc0:success-1", "trout", 0.5]], "items": [
+     ["dd", {"x": -350, "s": 0.95, "at": "family", "slide": "l", "pose": "cheer", "face": "happy"}],
+     ["ma", {"x": 350, "s": 0.92, "at": "family", "slide": "r", "flip": 1, "pose": "cheer", "face": "happy"}],
+     ["camera", {"x": 310, "y": -330, "s": 1.1, "to": "family"}],
+     ["mt", {"x": -30, "s": 1.05, "pose": [[0, "stand"], ["kid", "wave"], ["family", "hips"]], "face": "happy"}],
+     ["text", {"s": "LIVE ON TV", "x": 0, "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "cameras", "to": "trout"}],
+     ["text", {"s": "MIKE TROUT", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "trout"}]]}]},
+  {"type": "toon", "narration": "Pick one. Pick two. Pick three. And then the boss of baseball says: Mike!", "shots": [
+    {"bg": {"place": "room", "wall": "#22305E", "floor": "#14121E"}, "hit": "mike", "snd": [["cc0:pop-1", "one", 0.5], ["cc0:pop-1", "two", 0.5], ["cc0:pop-1", "three", 0.5], ["cc0:success-bell", "mike", 0.6]], "items": [
+     ["bs", {"x": 250, "y": 0, "s": 1, "flip": 1, "pose": [[0, "read"], ["mike", "point"]], "face": [[0, "focus"], ["mike", "happy"]]}],
+     ["mt", {"x": -210, "s": 1.04, "pose": [[0, "stand"], ["mike", "omg"]], "face": [[0, "worry"], ["mike", "happy"]]}],
+     ["text", {"s": "PICK 1", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "one", "to": "two"}],
+     ["text", {"s": "PICK 2", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "two", "to": "three"}],
+     ["text", {"s": "PICK 3", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "three", "to": "says"}],
+     ["text", {"s": "MIKE!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "mike"}]]}]},
+  {"type": "toon", "narration": "His heart jumps. Mike... Minor! Wrong Mike. And the very next pick? Mike... Leake! Wrong Mike again!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": ["minor", "leake"], "snd": [["cc0:error-buzz-soft", "minor", 0.5], ["cc0:error-buzz-soft", "leake", 0.6]], "items": [
+     ["mt", {"x": 0, "s": 1.1, "pose": [[0, "arms"], ["minor", "sad"], ["mike#3", "arms"], ["leake", "omg"]], "face": [[0, "happy"], ["minor", "sad"], ["mike#3", "happy"], ["leake", "scream"]]}],
+     ["text", {"s": "MIKE...", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "mike", "to": "minor"}],
+     ["text", {"s": "...MINOR", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "minor", "to": "very"}],
+     ["text", {"s": "MIKE...", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "mike#3", "to": "leake"}],
+     ["text", {"s": "...LEAKE", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "leake"}]]}]},
+  {"type": "toon", "narration": "Pick ten. Pick twenty. He's still sitting there. On live TV! Then the Angels have two picks in a row. Twenty-four: somebody else!", "shots": [
+    {"bg": {"place": "room", "wall": "#22305E", "floor": "#14121E"}, "snd": [["cc0:clock-tick", "ten", 0.7], ["cc0:clock-tick", "twenty", 0.7], ["cc0:error-buzz-soft", "somebody", 0.6]], "items": [
+     ["stage", {"x": -40, "y": 0, "w": 330, "h": 215, "col": "#6B7488"}],
+     ["mt", {"x": -40, "y": -60, "s": 1.02, "pose": "sit", "face": [[0, "worry"], ["still", "sad"], ["somebody", "shock"]]}],
+     ["text", {"s": "PICK 10", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "ten", "to": "twenty"}],
+     ["text", {"s": "PICK 20", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "twenty", "to": "angels"}],
+     ["text", {"s": "PICK 24", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "twenty-four", "to": "somebody"}],
+     ["text", {"s": "NOPE.", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "somebody"}]]}]},
+  {"type": "toon", "narration": "And then, finally. Twenty-five. Michael Trout! And that kid wins MVP. Three times!", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "hit": ["michael", "three"], "snd": [["crowd", "michael", 1], ["crack", "mvp", 1]], "items": [
+     ["confetti", {"at": "michael"}],
+     ["mt", {"x": -40, "s": 1.06, "to": "wins", "pose": [[0, "sad"], ["michael", "arms"]], "face": [[0, "tired"], ["michael", "yell"]]}],
+     ["mp", {"x": -60, "s": 1.05, "at": "wins", "pose": [["wins", "swing"], ["three", "arms"]], "face": [["wins", "focus"], ["three", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 36, "at": "mvp", "trail": 1, "fly": ["mvp", "end", [40, -440], [720, -1200], 180]}],
+     ["text", {"s": "NUMBER 25!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "twenty-five", "to": "wins"}],
+     ["text", {"s": "3x MVP!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "And all those teams still ask themselves: how could we miss him? Guys. He was sitting right in front of you! Because...", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "snd": [["cc0:question", "miss", 0.5], ["cc0:pop-2", "sitting", 0.7]], "items": [
+     ["s1", {"x": -300, "s": 0.95, "pose": "think", "face": "worry"}],
+     ["s2", {"x": 300, "s": 0.95, "flip": 1, "pose": [[0, "think"], ["guys", "omg"]], "face": [[0, "sad"], ["guys", "shock"]]}],
+     ["mt", {"x": 0, "s": 1, "at": "sitting", "pop": 1, "pose": "wave", "face": "smug"}],
+     ["text", {"s": "OOPS.", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "miss"}]]}]}
+ ]
+}
