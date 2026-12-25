@@ -1,1 +1,918 @@
-{"format": "short", "channel": "hockey", "mood": "cold", "id": "ti-hex-s1", "title": "The Goalie SHOT It. From His Own Net. And... #shorts", "summary": "December 8, 1987: Ron Hextall shot the puck over everyone into the empty net at the other end, the first NHL goalie to do it on purpose. In 1989 he did it again, in the playoffs.", "tags": ["ron hextall", "goalie goal", "philadelphia flyers", "boston bruins", "first goalie to score", "empty net goal", "hockey history", "hockey stories"], "sources": ["'It was right in my wheelhouse', the 5-2 win, the playoff goal in 1989 (The Hockey News): https://thehockeynews.com/news/news/ron-hextall-has-vivid-memory-of-being-first-nhl-goalie-to-shoot-puck-for-goal", "First to shoot the puck into the net himself (NHL.com): https://www.nhl.com/news/philadelphia-flyers-goaltender-ron-hextall-makes-history-with-288657904"], "cast": {"rh": {"base": "goalie-red", "hat": "mask", "c1": "#FF7A1A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#26232F", "num": "27", "skin": 0, "hairc": 3}, "b1": {"base": "hk-white", "c1": "#26232F", "band": "#F6B93B", "cuff": "#F6B93B", "numc": "#F6B93B", "leg": "#26232F", "sock": "#26232F", "sock2": "#F6B93B", "num": "8", "skin": 0, "hairc": 1}, "bg": {"base": "goalie-red", "hat": "mask", "c1": "#26232F", "band": "#F6B93B", "cuff": "#F6B93B", "numc": "#F4F6FB", "num": "1", "skin": 0, "hairc": 3}, "p1": {"base": "hk-white", "c1": "#FF7A1A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#26232F", "leg": "#26232F", "sock": "#FF7A1A", "sock2": "#F4F6FB", "num": "12", "skin": 0, "hairc": 4}, "p2": {"base": "hk-white", "c1": "#FF7A1A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#26232F", "leg": "#26232F", "sock": "#FF7A1A", "sock2": "#F4F6FB", "num": "9", "skin": 0, "hairc": 1}, "w1": {"base": "hk-white", "c1": "#C2322B", "band": "#22408A", "cuff": "#22408A", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#C2322B", "sock2": "#22408A", "num": "3", "skin": 0, "hairc": 6}}, "thumbnail": {"words": [["GOALIE", "white"], ["GOAL?!", "yellow"]], "colors": ["#FF7A1A", "#3A1406"], "items": [["rh", {"x": -110, "s": 0.95, "pose": "arms"}], ["ball", {"kind": "puck", "x": 220, "y": -420, "size": 110}]]}, "scenes": [{"type": "toon", "narration": "This goalie shoots the puck from his own net. All the way across the ice. And it goes in!", "shots": [{"bg": {"place": "rink"}, "hit": "goes", "snd": [["puck", "shoots", 1], ["crowd", "goes", 1]], "items": [["goal", {"x": -300, "y": -20, "s": 0.7}], ["rh", {"x": -230, "s": 1.05, "to": "goes", "pose": [[0, "goalie"], ["shoots", "slap"]], "face": "focus"}], ["ball", {"kind": "puck", "size": 54, "at": "shoots", "trail": 1, "fly": ["shoots", "across", [-160, -40], [700, -620], 240], "to": "goes"}], ["goal", {"x": 200, "y": -20, "s": 1.05, "at": "goes"}], ["ball", {"kind": "puck", "size": 54, "at": "goes", "trail": 1, "fly": ["goes", "end", [-600, -420], [210, -140], 80]}], ["text", {"s": "WHOOSH!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "shoots", "to": "goes"}], ["text", {"s": "NO WAY!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "goes"}]]}]}, {"type": "toon", "narration": "Ron Hextall. Philadelphia. {1987|Nineteen eighty-seven}. No goalie here has ever shot a goal. Not one! In seventy years.", "shots": [{"bg": {"place": "rink", "flash": 1}, "snd": [["cc0:error-buzz-soft", "not", 0.4]], "items": [["goal", {"x": -60, "y": -20, "s": 1.05}], ["rh", {"x": -60, "s": 1.08, "pose": [[0, "goalie"], ["not", "shrug"]], "face": "focus"}], ["text", {"s": "RON HEXTALL", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "to": "no"}], ["num", {"v": [["not", 0], ["seventy", 0]], "fmt": "# GOALS", "x": 0, "y": -1110, "px": 205, "col": "bad", "at": "not"}]]}]}, {"type": "toon", "narration": "Boston is losing. So they take their goalie out, for one more attacker. And now their net is empty.", "shots": [{"bg": {"place": "rink"}, "snd": [["skate", "take", 0.8], ["cc0:question", "empty", 0.5]], "items": [["goal", {"x": 300, "y": -20, "s": 0.95}], ["bg", {"x": [[0, 250], ["take", 250], ["attacker", -760]], "s": 1, "pose": [[0, "goalie"], ["take", "skate"]], "face": "focus"}], ["b1", {"x": -330, "s": 0.98, "at": "more", "slide": "l", "pose": "skate", "face": "angry"}], ["text", {"s": "ALL IN!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "attacker", "to": "empty"}], ["text", {"s": "EMPTY...", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "empty"}]]}]}, {"type": "toon", "narration": "The puck comes to Hextall. He looks up. He sees that empty net, far, far away. And he thinks: why not?", "shots": [{"bg": {"place": "rink"}, "snd": [["puck", "puck", 0.7], ["cc0:pop-1", "why", 0.7]], "items": [["rh", {"x": -190, "s": 1.1, "pose": [[0, "goalie"], ["looks", "stand"], ["why", "slap"]], "face": "focus"}], ["ball", {"kind": "puck", "size": 40, "at": "puck", "trail": 1, "fly": ["puck", "hextall", [640, -30], [-90, -20], 10], "to": "end"}], ["goal", {"x": 330, "y": -230, "s": 0.4, "at": "sees"}], ["bubble", {"s": "WHY NOT?", "x": -60, "y": -1130, "px": 130, "pop": 1, "at": "why"}]]}]}, {"type": "toon", "narration": "Boom! Over everybody's heads. It flies. It lands. It slides. And slides. And... goal!", "shots": [{"bg": {"place": "rink"}, "hit": "goal", "snd": [["puck", "boom", 1], ["cc0:slide-1", "slides", 0.6], ["crowd", "goal", 1]], "items": [["goal", {"x": 300, "y": -20, "s": 0.95}], ["b1", {"x": -160, "s": 0.95, "pose": [[0, "stand"], ["heads", "omg"], ["goal", "sad"]], "face": [[0, "focus"], ["heads", "shock"], ["goal", "sad"]]}], ["b1", {"x": 60, "s": 0.9, "pose": [[0, "stand"], ["heads", "omg"], ["goal", "sad"]], "face": [[0, "focus"], ["heads", "shock"], ["goal", "sad"]]}], ["ball", {"kind": "puck", "size": 54, "at": "boom", "trail": 1, "fly": ["boom", "lands", [-640, -600], [60, -20], 330], "to": "slides"}], ["ball", {"kind": "puck", "size": 54, "at": "slides", "trail": 1, "fly": ["slides", "goal", [60, -20], [310, -60], 4]}], ["text", {"s": "WHEEEE!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "flies", "to": "slides"}], ["text", {"s": "GOAL!!!", "x": 0, "y": -1110, "px": 270, "col": "good", "pop": 1, "at": "goal"}]]}]}, {"type": "toon", "narration": "His whole team jumps on him, like he won the Stanley Cup! Was it luck? No! Sixteen months later, he does it again. In the playoffs!", "shots": [{"bg": {"place": "rink", "flash": 1}, "hit": "again", "snd": [["crowd", "jumps", 0.8], ["puck", "does", 1]], "items": [["p1", {"x": -290, "s": 0.98, "pose": "cheer", "face": "yell", "to": "luck"}], ["p2", {"x": 290, "s": 0.98, "flip": 1, "pose": "cheer", "face": "yell", "to": "luck"}], ["rh", {"x": 0, "s": 1.08, "pose": [[0, "arms"], ["luck", "hips"], ["later", "slap"], ["again", "arms"]], "face": "focus"}], ["ball", {"kind": "puck", "size": 54, "at": "does", "trail": 1, "fly": ["does", "playoffs", [60, -40], [720, -500], 200]}], ["text", {"s": "LUCK?", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "luck", "to": "later"}], ["text", {"s": "AGAIN!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "again"}]]}]}, {"type": "toon", "narration": "Today, more than a dozen goalies have scored. He showed them how. So never leave your net empty, because...", "shots": [{"bg": {"place": "rink"}, "snd": [["cc0:success-1", "showed", 0.5], ["cc0:pop-2", "never", 0.6]], "items": [["goal", {"x": -60, "y": -20, "s": 1.05}], ["rh", {"x": -60, "s": 1.08, "pose": [[0, "wave"], ["never", "point"]], "face": "focus"}], ["text", {"s": "THE FIRST!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "showed", "to": "never"}], ["text", {"s": "CAREFUL!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "never"}]]}]}]}
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-hex-s1",
+ "title": "The Goalie SHOT It. From His Own Net. And... #shorts",
+ "summary": "December 8, 1987: Ron Hextall shot the puck over everyone into the empty net at the other end, the first NHL goalie to do it on purpose. In 1989 he did it again, in the playoffs.",
+ "tags": [
+  "ron hextall",
+  "goalie goal",
+  "philadelphia flyers",
+  "boston bruins",
+  "first goalie to score",
+  "empty net goal",
+  "hockey history",
+  "hockey stories"
+ ],
+ "sources": [
+  "'It was right in my wheelhouse', the 5-2 win, the playoff goal in 1989 (The Hockey News): https://thehockeynews.com/news/news/ron-hextall-has-vivid-memory-of-being-first-nhl-goalie-to-shoot-puck-for-goal",
+  "First to shoot the puck into the net himself (NHL.com): https://www.nhl.com/news/philadelphia-flyers-goaltender-ron-hextall-makes-history-with-288657904"
+ ],
+ "cast": {
+  "rh": {
+   "base": "goalie-red",
+   "hat": "mask",
+   "c1": "#FF7A1A",
+   "band": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "numc": "#26232F",
+   "num": "27",
+   "skin": 0,
+   "hairc": 3
+  },
+  "b1": {
+   "base": "hk-white",
+   "c1": "#26232F",
+   "band": "#F6B93B",
+   "cuff": "#F6B93B",
+   "numc": "#F6B93B",
+   "leg": "#26232F",
+   "sock": "#26232F",
+   "sock2": "#F6B93B",
+   "num": "8",
+   "skin": 0,
+   "hairc": 1
+  },
+  "bg": {
+   "base": "goalie-red",
+   "hat": "mask",
+   "c1": "#26232F",
+   "band": "#F6B93B",
+   "cuff": "#F6B93B",
+   "numc": "#F4F6FB",
+   "num": "1",
+   "skin": 0,
+   "hairc": 3
+  },
+  "p1": {
+   "base": "hk-white",
+   "c1": "#FF7A1A",
+   "band": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "numc": "#26232F",
+   "leg": "#26232F",
+   "sock": "#FF7A1A",
+   "sock2": "#F4F6FB",
+   "num": "12",
+   "skin": 0,
+   "hairc": 4
+  },
+  "p2": {
+   "base": "hk-white",
+   "c1": "#FF7A1A",
+   "band": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "numc": "#26232F",
+   "leg": "#26232F",
+   "sock": "#FF7A1A",
+   "sock2": "#F4F6FB",
+   "num": "9",
+   "skin": 0,
+   "hairc": 1
+  },
+  "w1": {
+   "base": "hk-white",
+   "c1": "#C2322B",
+   "band": "#22408A",
+   "cuff": "#22408A",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#C2322B",
+   "sock2": "#22408A",
+   "num": "3",
+   "skin": 0,
+   "hairc": 6
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "GOALIE",
+    "white"
+   ],
+   [
+    "GOAL?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#FF7A1A",
+   "#3A1406"
+  ],
+  "items": [
+   [
+    "rh",
+    {
+     "x": -110,
+     "s": 0.95,
+     "pose": "arms"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "puck",
+     "x": 220,
+     "y": -420,
+     "size": 110
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "This goalie shoots the puck from his own net. All the way across the ice. And it goes in!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "hit": "goes",
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       1
+      ],
+      [
+       "crowd",
+       "goes",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": -300,
+        "y": -20,
+        "s": 0.7
+       }
+      ],
+      [
+       "rh",
+       {
+        "x": -230,
+        "s": 1.05,
+        "to": "goes",
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "shoots",
+          "slap"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 54,
+        "at": "shoots",
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "across",
+         [
+          -160,
+          -40
+         ],
+         [
+          700,
+          -620
+         ],
+         240
+        ],
+        "to": "goes"
+       }
+      ],
+      [
+       "goal",
+       {
+        "x": 200,
+        "y": -20,
+        "s": 1.05,
+        "at": "goes"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 54,
+        "at": "goes",
+        "trail": 1,
+        "fly": [
+         "goes",
+         "end",
+         [
+          -600,
+          -420
+         ],
+         [
+          210,
+          -140
+         ],
+         80
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHOOSH!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "shoots",
+        "to": "goes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO WAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "goes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Ron Hextall. Philadelphia. {1987|Nineteen eighty-seven}. No goalie here has ever shot a goal. Not one! In seventy years.",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "not",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": -60,
+        "y": -20,
+        "s": 1.05
+       }
+      ],
+      [
+       "rh",
+       {
+        "x": -60,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "not",
+          "shrug"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RON HEXTALL",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "to": "no"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "not",
+          0
+         ],
+         [
+          "seventy",
+          0
+         ]
+        ],
+        "fmt": "# GOALS",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "at": "not"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Boston is losing. So they take their goalie out, for one more attacker. And now their net is empty.",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "snd": [
+      [
+       "skate",
+       "take",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "empty",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 300,
+        "y": -20,
+        "s": 0.95
+       }
+      ],
+      [
+       "bg",
+       {
+        "x": [
+         [
+          0,
+          250
+         ],
+         [
+          "take",
+          250
+         ],
+         [
+          "attacker",
+          -760
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "take",
+          "skate"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": -330,
+        "s": 0.98,
+        "at": "more",
+        "slide": "l",
+        "pose": "skate",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL IN!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "attacker",
+        "to": "empty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EMPTY...",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "bad",
+        "pop": 1,
+        "at": "empty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The puck comes to Hextall. He looks up. He sees that empty net, far, far away. And he thinks: why not?",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "snd": [
+      [
+       "puck",
+       "puck",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "why",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "rh",
+       {
+        "x": -190,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "looks",
+          "stand"
+         ],
+         [
+          "why",
+          "slap"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "puck",
+        "trail": 1,
+        "fly": [
+         "puck",
+         "hextall",
+         [
+          640,
+          -30
+         ],
+         [
+          -90,
+          -20
+         ],
+         10
+        ],
+        "to": "end"
+       }
+      ],
+      [
+       "goal",
+       {
+        "x": 330,
+        "y": -230,
+        "s": 0.4,
+        "at": "sees"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "WHY NOT?",
+        "x": -60,
+        "y": -1130,
+        "px": 130,
+        "pop": 1,
+        "at": "why"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Boom! Over everybody's heads. It flies. It lands. It slides. And slides. And... goal!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "boom",
+       1
+      ],
+      [
+       "cc0:slide-1",
+       "slides",
+       0.6
+      ],
+      [
+       "crowd",
+       "goal",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 300,
+        "y": -20,
+        "s": 0.95
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": -160,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "heads",
+          "omg"
+         ],
+         [
+          "goal",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "heads",
+          "shock"
+         ],
+         [
+          "goal",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": 60,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "heads",
+          "omg"
+         ],
+         [
+          "goal",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "heads",
+          "shock"
+         ],
+         [
+          "goal",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 54,
+        "at": "boom",
+        "trail": 1,
+        "fly": [
+         "boom",
+         "lands",
+         [
+          -640,
+          -600
+         ],
+         [
+          60,
+          -20
+         ],
+         330
+        ],
+        "to": "slides"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 54,
+        "at": "slides",
+        "trail": 1,
+        "fly": [
+         "slides",
+         "goal",
+         [
+          60,
+          -20
+         ],
+         [
+          310,
+          -60
+         ],
+         4
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHEEEE!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "flies",
+        "to": "slides"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!!!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "good",
+        "pop": 1,
+        "at": "goal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His whole team jumps on him, like he won the Stanley Cup! Was it luck? No! Sixteen months later, he does it again. In the playoffs!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": "again",
+     "snd": [
+      [
+       "crowd",
+       "jumps",
+       0.8
+      ],
+      [
+       "puck",
+       "does",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "p1",
+       {
+        "x": -290,
+        "s": 0.98,
+        "pose": "cheer",
+        "face": "yell",
+        "to": "luck"
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 290,
+        "s": 0.98,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "yell",
+        "to": "luck"
+       }
+      ],
+      [
+       "rh",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "luck",
+          "hips"
+         ],
+         [
+          "later",
+          "slap"
+         ],
+         [
+          "again",
+          "arms"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 54,
+        "at": "does",
+        "trail": 1,
+        "fly": [
+         "does",
+         "playoffs",
+         [
+          60,
+          -40
+         ],
+         [
+          720,
+          -500
+         ],
+         200
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LUCK?",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "luck",
+        "to": "later"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "again"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, more than a dozen goalies have scored. He showed them how. So never leave your net empty, because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "showed",
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "never",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": -60,
+        "y": -20,
+        "s": 1.05
+       }
+      ],
+      [
+       "rh",
+       {
+        "x": -60,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "never",
+          "point"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "showed",
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAREFUL!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-hex-s1.narrator.mp3",
+  "words": "ti-hex-s1.narrator.words.json",
+  "tempo": 1.0
+ }
+}
