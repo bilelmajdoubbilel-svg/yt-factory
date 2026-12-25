@@ -89,6 +89,9 @@ The Saturday run writes all five; they are uploaded by Sunday evening and go out
 - **Shape**: the news in the first line, the old story that makes it bigger (last time, who held the record), the number that shocks, what happens
   next, and a last line that runs into the first. No "breaking", no news-reader voice.
 - File `content/<id>/news-<slug>/<prefix><name>-s1.json`, summary says "as of <date>". Copy the layout of `content/soccer/news-united-bottom`.
+- **No news Short for a channel?** Leave the Monday empty: `pipeline/publish.py` fills it about a day before with the next story of
+  `content/<id>/reserve.json` (timeless Shorts without a date). Keep at least two in every reserve:
+  `python3 pipeline/story.py reserve <id> <name> ...`. The Thursday planning run counts them and refills.
 - Compare them with the story Shorts in LESSONS.md: they may start faster and die sooner.
 
 ## Long videos (16:9, 6 to 8 minutes)

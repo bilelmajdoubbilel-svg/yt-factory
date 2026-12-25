@@ -7,6 +7,10 @@ Slots come from channels/<id>.json "publish_local" (audience clock, e.g. America
 Items are uploaded two days ahead and scheduled for their slot, so a failed run can retry the next day.
 If the queue fell behind (the first unpublished item is in the past), every unpublished date slides
 forward by the same number of days, so the spacing (weekly long, Shorts every 2 days) is kept.
+A day inside the plan that still has no Short about a day before its slot (a Monday whose news Short never came)
+gets the next story of content/<channel>/reserve.json, a list of script paths that have no date of their own.
+A script that fails to render three times, while other videos go out fine, moves behind the last one of its kind,
+so one broken script can never stop its channel.
 If nothing is queued for the next 7 days and GEMINI_API_KEY is set, write.py drafts a new topic.
 --check only prints "due=true|false" (for the workflow, to skip installs on quiet days).
 A channel publishes only when channels/<id>.json has "ready": true (its own host and look are approved),
@@ -24,6 +28,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state" / "published.json"
+FAILS = ROOT / "state" / "render-fails.json"
 
 
 def run(*cmd):
@@ -34,8 +39,8 @@ def run(*cmd):
 LOOKAHEAD = 2  # days: upload this far ahead of the publish date, so one missed run never leaves an empty day
 
 
-def slot(cfg, kind, day):
-    """Publish time for this item; if its slot is already (nearly) past, the same hour the next day.
+def slot_time(cfg, kind, day):
+    """The moment (UTC) a video of this kind goes public on this day.
     "publish_local" {"tz", "long": "HH:MM", "short": "HH:MM"} sets the audience's local clock (DST-safe);
     otherwise "publish_hour_utc"."""
     loc = cfg.get("publish_local")
@@ -46,6 +51,12 @@ def slot(cfg, kind, day):
     else:
         hour = cfg.get("publish_hour_utc", {}).get(kind, 15 if kind == "long" else 18)
         t = dt.datetime.combine(day, dt.time(hour, 0), tzinfo=dt.timezone.utc)
+    return t
+
+
+def slot(cfg, kind, day):
+    """Publish time for this item; if its slot is already (nearly) past, the same hour the next day."""
+    t = slot_time(cfg, kind, day)
     now = dt.datetime.now(dt.timezone.utc)
     while t < now + dt.timedelta(minutes=45):
         t += dt.timedelta(days=1)
@@ -71,7 +82,44 @@ def slide(queue, done, today, qpath):
     print(f"queue was {lag} day(s) behind: moved {len(pending)} unpublished items forward")
 
 
+def fill_gaps(channel, cfg, queue, done, now):
+    """The queue, plus a reserve story on every day inside the plan that has no Short and whose slot is close."""
+    rpath = ROOT / "content" / channel / "reserve.json"
+    days = {q["date"] for q in queue if q["kind"] == "short"}
+    if not days or not rpath.exists():
+        return queue
+    used = {q["script"] for q in queue}
+    spare = [p for p in json.loads(rpath.read_text()) if p not in used and script_id({"script": p}) not in done]
+    added = []
+    for ahead in range(3):
+        day = now.date() + dt.timedelta(days=ahead)
+        near = dt.timedelta(hours=2) < slot_time(cfg, "short", day) - now < dt.timedelta(hours=30)
+        if near and day.isoformat() not in days and min(days) < day.isoformat() < max(days) and spare:
+            added.append({"script": spare.pop(0), "kind": "short", "date": day.isoformat()})
+            print(f"no Short for {day}: {added[-1]['script']} from the reserve", file=sys.stderr)
+    return sorted(queue + added, key=lambda q: (q["date"], q["kind"])) if added else queue
+
+
+def render_failed(q, sid, queue, state, qpath):
+    """Count the failure. The third one moves the script to the end of the plan, unless nothing at all has been
+    published since the first: then the machine is broken, not the script."""
+    fails = json.loads(FAILS.read_text()) if FAILS.exists() else {}
+    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    f = fails.setdefault(sid, {"times": 0, "first": now})
+    f["times"] += 1
+    if f["times"] >= 3 and any(x.get("at", "") > f["first"] for x in state):
+        last = max(dt.date.fromisoformat(x["date"]) for x in queue if x["kind"] == q["kind"])
+        q["date"] = (last + dt.timedelta(days=7 if q["kind"] == "long" else 1)).isoformat()
+        queue.sort(key=lambda x: (x["date"], x["kind"]))
+        qpath.write_text(json.dumps(queue, indent=1) + "\n")
+        del fails[sid]
+        print(f"{sid}: failed three times, moved to {q['date']}", file=sys.stderr)
+    FAILS.parent.mkdir(exist_ok=True)
+    FAILS.write_text(json.dumps(fails, indent=1) + "\n")
+
+
 def main():
+    """Returns False when a script did not render (the others still went out)."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--channel", required=True)
     ap.add_argument("--dry-run", action="store_true")
@@ -94,6 +142,11 @@ def main():
             print("due=false")
         print(f"{a.channel}: not ready yet (\"ready\": false in channels/{a.channel}.json), nothing published", file=sys.stderr)
         return
+    if not a.test and not a.privacy:
+        filled = fill_gaps(a.channel, cfg, queue, done, dt.datetime.now(dt.timezone.utc))
+        if filled is not queue and not a.check and not a.dry_run:
+            qpath.write_text(json.dumps(filled, indent=1) + "\n")
+        queue = filled
     writer = bool(os.environ.get("GEMINI_API_KEY")) and cfg.get("gemini_fallback", False)
 
     if a.check:
@@ -133,10 +186,20 @@ def main():
     if not due:
         print("nothing due by", horizon)
         return
-    for q in due[:2]:
+    made, failed = 0, False
+    for q in due[:3]:
+        if made == 2:
+            break
         script = ROOT / q["script"]
         sid = json.loads(script.read_text())["id"]
-        run("bash", "pipeline/make_video.sh", script, "--render")
+        try:
+            run("bash", "pipeline/make_video.sh", script, "--render")
+        except subprocess.CalledProcessError as e:
+            print(f"{sid}: did not render ({e})", file=sys.stderr)
+            if not a.dry_run:
+                render_failed(q, sid, queue, state, qpath)
+            failed = True
+            continue
         out = ROOT / "out"
         up = [sys.executable, "pipeline/upload.py", "--channel", a.channel, "--video", out / f"{sid}.mp4", "--script", script,
               "--srt", out / f"{sid}.srt", "--timeline", ROOT / "build" / sid / "timeline.json"]
@@ -165,6 +228,8 @@ def main():
                 (STATE.parent / "timelines").mkdir(exist_ok=True)
                 (STATE.parent / "timelines" / f"{sid}.json").write_text(json.dumps(keep, indent=1))
             print("logged", sid, vid)
+        made += 1
+    return not failed
 
 
 def snapshot_views(argv=None):
@@ -186,5 +251,6 @@ def snapshot_views(argv=None):
 
 
 if __name__ == "__main__":
-    main()
+    good = main()
     snapshot_views()
+    sys.exit(1 if good is False else 0)

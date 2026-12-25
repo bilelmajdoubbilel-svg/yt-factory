@@ -2,6 +2,7 @@
 
   python3 pipeline/story.py check content/hockey/x/ti-x-s1.json ...   tidy, build, and draw a contact sheet per script
   python3 pipeline/story.py queue hockey ti-x-s1=2027-01-04 ...       put finished scripts on their dates
+  python3 pipeline/story.py reserve hockey ti-x-s1                 keep finished Shorts for a day that has none
   python3 pipeline/story.py week 2027-01-04                           what every channel has for the 7 days from a Monday
 
 `check` times the story with the channel's recording when there is one, otherwise with the built-in Kokoro voice, so a
@@ -169,6 +170,21 @@ def queue(channel, pairs):
     print(channel, len(items), "items")
 
 
+def reserve(channel, names):
+    """Finished Shorts without a date: pipeline/publish.py takes the first one when a day of the plan has no Short."""
+    path = os.path.join(ROOT, "content", channel, "reserve.json")
+    items = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
+    for name in names:
+        found = glob.glob(os.path.join(ROOT, "content", channel, "*", name + ".json"))
+        if len(found) != 1:
+            sys.exit(f"{name}: found {len(found)} scripts")
+        script = os.path.relpath(found[0], ROOT)
+        items = [i for i in items if i != script] + [script]
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(json.dumps(items, indent=1) + "\n")
+    print(channel, len(items), "in the reserve")
+
+
 def week(monday):
     first = dt.date.fromisoformat(monday)
     for channel in SPORTS:
@@ -195,6 +211,8 @@ if __name__ == "__main__":
                 print(line, flush=True)
     elif command == "queue":
         queue(rest[0], rest[1:])
+    elif command == "reserve":
+        reserve(rest[0], rest[1:])
     elif command == "week":
         week(rest[0])
     else:
