@@ -1,1 +1,880 @@
-{"format": "short", "channel": "hockey", "mood": "cold", "id": "ti-dryden-s1", "title": "MVP First. ROOKIE Of The Year Second. #shorts", "summary": "Ken Dryden had played six NHL games when Montreal put him in goal for the 1971 playoffs. He won the Stanley Cup and playoff MVP, and a year later the trophy for best rookie.", "tags": ["ken dryden", "montreal canadiens", "1971 stanley cup", "conn smythe", "calder trophy", "law student", "hockey stories", "hockey history"], "sources": ["Six games, Conn Smythe 1971, Calder 1972, only player in that order, $135 a week at a law firm, six Cups (Wikipedia): https://en.wikipedia.org/wiki/Ken_Dryden", "The 1971 playoffs against Boston, the law student (NHL.com): https://www.nhl.com/news/ken-dryden-montreal-canadiens-279434222"], "cast": {"kd": {"base": "goalie-red", "hat": "mask", "c1": "#C8262E", "band": "#1F3F9A", "cuff": "#1F3F9A", "numc": "#F4F6FB", "num": "29", "skin": 0}, "ks": {"base": "man", "c1": "#3E5E8A", "skin": 0, "hairc": 3, "glasses": 1}, "kl": {"base": "suit", "skin": 0, "hairc": 3, "glasses": 1}, "co": {"base": "suit-brown", "skin": 0, "hairc": 1}, "b4": {"base": "hk-white", "c1": "#26232F", "band": "#F6C33A", "cuff": "#F6C33A", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#26232F", "sock2": "#F6C33A", "num": "4", "skin": 0, "hairc": 4}, "b7": {"base": "hk-white", "c1": "#26232F", "band": "#F6C33A", "cuff": "#F6C33A", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#26232F", "sock2": "#F6C33A", "num": "7", "skin": 0, "hairc": 1}}, "thumbnail": {"words": [["6 GAMES?!", "yellow"]], "colors": ["#C8262E", "#1A1040"], "items": [["cup", {"x": 195, "y": -270, "s": 1.05}], ["ks", {"x": -110, "pose": "arms", "face": "scream"}]]}, "scenes": [{"type": "toon", "narration": "He wins the Stanley Cup. He's the best player of the playoffs. And he's not even a rookie yet.", "shots": [{"bg": {"place": "rink", "flash": 1}, "hit": ["best", "not"], "snd": [["crowd", 0.1, 0.9], ["cc0:question", "not", 0.6]], "items": [["cup", {"x": 240, "y": 0, "s": 1.15}], ["kd", {"x": -150, "s": 1.04, "pose": [[0, "arms"], ["not", "shrug"]], "face": "focus"}], ["text", {"s": "MVP!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "best", "to": "not"}], ["text", {"s": "ROOKIE? NO!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "not"}]]}]}, {"type": "toon", "narration": "Montreal, {1971|nineteen seventy-one}. Ken Dryden studies law. And he's a goalie. He's played six games in the NHL. Six.", "shots": [{"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "six", "snd": [["cc0:page-turn", "studies", 0.6]], "items": [["table", {"x": 80, "y": 10, "w": 460, "h": 260}], ["book", {"x": 90, "y": -330, "s": 0.4}], ["ks", {"x": -210, "s": 1.03, "pose": [[0, "hold"], ["goalie", "goalie"], ["six", "up"]], "face": [[0, "focus"], ["six", "shy"]]}], ["text", {"s": "LAW STUDENT", "x": 0, "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "law", "to": "six"}], ["num", {"v": [["six", 0], ["games", 6]], "fmt": "# GAMES", "x": 0, "y": -1110, "px": 210, "at": "six"}]]}]}, {"type": "toon", "narration": "Then come the playoffs. And the coach says: you start. Against Boston. The champions. With Bobby Orr!", "shots": [{"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "hit": "boston", "items": [["co", {"x": -220, "s": 1.02, "pose": [[0, "hips"], ["you", "point"]], "face": "focus"}], ["ks", {"x": 220, "s": 1.03, "flip": 1, "pose": [[0, "stand"], ["you", "point"], ["boston", "omg"]], "face": [[0, "happy"], ["boston", "shock"]]}], ["bubble", {"s": "YOU START.", "x": -70, "y": -1070, "px": 135, "pop": 1, "at": "you", "to": "boston"}], ["text", {"s": "BOSTON?!", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "boston"}]]}]}, {"type": "toon", "narration": "The shots come flying. Saved. Saved. Saved again! Boston can't believe it. And they're out.", "shots": [{"bg": {"place": "rink", "flash": 1}, "hit": ["saved", "saved#2", "saved#3"], "snd": [["cc0:impact-soft-1", "saved", 0.8], ["cc0:impact-soft-2", "saved#2", 0.8], ["cc0:impact-soft-3", "saved#3", 0.8], ["crowd", "out", 0.9]], "items": [["goal", {"x": 160, "y": -20, "s": 0.95}], ["b4", {"x": -420, "s": 0.95, "pose": [[0, "shoot"], ["saved", "shoot"], ["believe", "omg"]], "face": [[0, "focus"], ["believe", "shock"]]}], ["kd", {"x": 150, "s": 1.03, "flip": 1, "pose": [[0, "goalie"], ["saved", "dive"], ["saved#2", "up"], ["saved#3", "keeper"], ["out", "arms"]], "face": "focus"}], ["ball", {"kind": "puck", "size": 40, "at": 0.1, "trail": 1, "fly": [0.1, "saved", [-300, -30], [90, -150], 20], "to": "saved"}], ["ball", {"kind": "puck", "size": 40, "at": "saved", "trail": 1, "fly": ["saved", "saved#2", [-300, -30], [70, -700], 20], "to": "saved#3"}], ["text", {"s": "SAVED!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "saved", "to": "boston"}], ["text", {"s": "BYE, BOSTON", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "out"}]]}]}, {"type": "toon", "narration": "Montreal wins the Cup. And who's the MVP? The law student. And only a year later, he's named best rookie.", "shots": [{"bg": {"place": "rink", "flash": 1}, "hit": ["mvp", "best"], "snd": [["cc0:success-bell", "mvp", 0.6], ["cc0:stinger-pizzicato-short", "best", 0.6]], "items": [["kd", {"x": 0, "s": 1.04, "pose": [[0, "arms"], ["law", "hips"], ["best", "shrug"]], "face": "focus"}], ["trophy", {"x": -360, "y": 0, "s": 0.85, "at": "mvp", "pop": 1}], ["trophy", {"x": 360, "y": 0, "s": 0.6, "at": "best", "pop": 1}], ["text", {"s": "1. MVP", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "mvp", "to": "year"}], ["text", {"s": "2. ROOKIE?!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "rookie"}]]}]}, {"type": "toon", "narration": "Nobody else ever did it in that order. Then he takes a year off, to work in a law office. For {$135|a hundred thirty-five dollars} a week!", "shots": [{"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "snd": [["cc0:coin-clink", "week", 0.7]], "items": [["table", {"x": 120, "y": 10, "w": 460, "h": 260}], ["paper", {"x": 160, "y": -400, "w": 230, "h": 230, "head": "LAW", "px": 66, "rows": 2}], ["kl", {"x": -200, "s": 1.03, "pose": [[0, "hips"], ["law", "hold"], ["week", "shrug"]], "face": [[0, "smug"], ["week", "shy"]]}], ["text", {"s": "A YEAR OFF", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "year", "to": "for"}], ["text", {"s": "$135 / WEEK", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "for"}]]}]}, {"type": "toon", "narration": "Then he comes back. And wins four more Stanley Cups. Six in total. One for every game he'd played before...", "shots": [{"bg": {"place": "rink", "flash": 1}, "hit": "six", "snd": [["crowd", "six", 0.9]], "items": [["cup", {"x": -430, "y": 0, "s": 0.55, "at": "four", "pop": 1}], ["cup", {"x": -290, "y": 0, "s": 0.55, "at": "more", "pop": 1}], ["cup", {"x": 290, "y": 0, "s": 0.55, "at": "stanley", "pop": 1}], ["cup", {"x": 430, "y": 0, "s": 0.55, "at": "cups", "pop": 1}], ["kd", {"x": 0, "s": 1.04, "pose": [[0, "goalie"], ["four", "up"], ["six", "arms"]], "face": "focus"}], ["text", {"s": "+ 4 CUPS", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "four", "to": "six"}], ["text", {"s": "6 CUPS!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "six"}]]}]}]}
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-dryden-s1",
+ "title": "MVP First. ROOKIE Of The Year Second. #shorts",
+ "summary": "Ken Dryden had played six NHL games when Montreal put him in goal for the 1971 playoffs. He won the Stanley Cup and playoff MVP, and a year later the trophy for best rookie.",
+ "tags": [
+  "ken dryden",
+  "montreal canadiens",
+  "1971 stanley cup",
+  "conn smythe",
+  "calder trophy",
+  "law student",
+  "hockey stories",
+  "hockey history"
+ ],
+ "sources": [
+  "Six games, Conn Smythe 1971, Calder 1972, only player in that order, $135 a week at a law firm, six Cups (Wikipedia): https://en.wikipedia.org/wiki/Ken_Dryden",
+  "The 1971 playoffs against Boston, the law student (NHL.com): https://www.nhl.com/news/ken-dryden-montreal-canadiens-279434222"
+ ],
+ "cast": {
+  "kd": {
+   "base": "goalie-red",
+   "hat": "mask",
+   "c1": "#C8262E",
+   "band": "#1F3F9A",
+   "cuff": "#1F3F9A",
+   "numc": "#F4F6FB",
+   "num": "29",
+   "skin": 0
+  },
+  "ks": {
+   "base": "man",
+   "c1": "#3E5E8A",
+   "skin": 0,
+   "hairc": 3,
+   "glasses": 1
+  },
+  "kl": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 3,
+   "glasses": 1
+  },
+  "co": {
+   "base": "suit-brown",
+   "skin": 0,
+   "hairc": 1
+  },
+  "b4": {
+   "base": "hk-white",
+   "c1": "#26232F",
+   "band": "#F6C33A",
+   "cuff": "#F6C33A",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#26232F",
+   "sock2": "#F6C33A",
+   "num": "4",
+   "skin": 0,
+   "hairc": 4
+  },
+  "b7": {
+   "base": "hk-white",
+   "c1": "#26232F",
+   "band": "#F6C33A",
+   "cuff": "#F6C33A",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#26232F",
+   "sock2": "#F6C33A",
+   "num": "7",
+   "skin": 0,
+   "hairc": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "6 GAMES?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#C8262E",
+   "#1A1040"
+  ],
+  "items": [
+   [
+    "cup",
+    {
+     "x": 195,
+     "y": -270,
+     "s": 1.05
+    }
+   ],
+   [
+    "ks",
+    {
+     "x": -110,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He wins the Stanley Cup. He's the best player of the playoffs. And he's not even a rookie yet.",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": [
+      "best",
+      "not"
+     ],
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.9
+      ],
+      [
+       "cc0:question",
+       "not",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "cup",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "kd",
+       {
+        "x": -150,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "not",
+          "shrug"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MVP!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "best",
+        "to": "not"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ROOKIE? NO!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "not"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Montreal, {1971|nineteen seventy-one}. Ken Dryden studies law. And he's a goalie. He's played six games in the NHL. Six.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "six",
+     "snd": [
+      [
+       "cc0:page-turn",
+       "studies",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 80,
+        "y": 10,
+        "w": 460,
+        "h": 260
+       }
+      ],
+      [
+       "book",
+       {
+        "x": 90,
+        "y": -330,
+        "s": 0.4
+       }
+      ],
+      [
+       "ks",
+       {
+        "x": -210,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "goalie",
+          "goalie"
+         ],
+         [
+          "six",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "six",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LAW STUDENT",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "law",
+        "to": "six"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "six",
+          0
+         ],
+         [
+          "games",
+          6
+         ]
+        ],
+        "fmt": "# GAMES",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then come the playoffs. And the coach says: you start. Against Boston. The champions. With Bobby Orr!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A6EB0",
+      "floor": "#33456E",
+      "lockers": "#3E60A0"
+     },
+     "hit": "boston",
+     "items": [
+      [
+       "co",
+       {
+        "x": -220,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "you",
+          "point"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ks",
+       {
+        "x": 220,
+        "s": 1.03,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "you",
+          "point"
+         ],
+         [
+          "boston",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "boston",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "YOU START.",
+        "x": -70,
+        "y": -1070,
+        "px": 135,
+        "pop": 1,
+        "at": "you",
+        "to": "boston"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOSTON?!",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "boston"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The shots come flying. Saved. Saved. Saved again! Boston can't believe it. And they're out.",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": [
+      "saved",
+      "saved#2",
+      "saved#3"
+     ],
+     "snd": [
+      [
+       "cc0:impact-soft-1",
+       "saved",
+       0.8
+      ],
+      [
+       "cc0:impact-soft-2",
+       "saved#2",
+       0.8
+      ],
+      [
+       "cc0:impact-soft-3",
+       "saved#3",
+       0.8
+      ],
+      [
+       "crowd",
+       "out",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 160,
+        "y": -20,
+        "s": 0.95
+       }
+      ],
+      [
+       "b4",
+       {
+        "x": -420,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "saved",
+          "shoot"
+         ],
+         [
+          "believe",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "believe",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "kd",
+       {
+        "x": 150,
+        "s": 1.03,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "saved",
+          "dive"
+         ],
+         [
+          "saved#2",
+          "up"
+         ],
+         [
+          "saved#3",
+          "keeper"
+         ],
+         [
+          "out",
+          "arms"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": 0.1,
+        "trail": 1,
+        "fly": [
+         0.1,
+         "saved",
+         [
+          -300,
+          -30
+         ],
+         [
+          90,
+          -150
+         ],
+         20
+        ],
+        "to": "saved"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "saved",
+        "trail": 1,
+        "fly": [
+         "saved",
+         "saved#2",
+         [
+          -300,
+          -30
+         ],
+         [
+          70,
+          -700
+         ],
+         20
+        ],
+        "to": "saved#3"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAVED!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "saved",
+        "to": "boston"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE, BOSTON",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "out"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Montreal wins the Cup. And who's the MVP? The law student. And only a year later, he's named best rookie.",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": [
+      "mvp",
+      "best"
+     ],
+     "snd": [
+      [
+       "cc0:success-bell",
+       "mvp",
+       0.6
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "best",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "kd",
+       {
+        "x": 0,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "law",
+          "hips"
+         ],
+         [
+          "best",
+          "shrug"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": -360,
+        "y": 0,
+        "s": 0.85,
+        "at": "mvp",
+        "pop": 1
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 360,
+        "y": 0,
+        "s": 0.6,
+        "at": "best",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1. MVP",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "mvp",
+        "to": "year"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2. ROOKIE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "rookie"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nobody else ever did it in that order. Then he takes a year off, to work in a law office. For {$135|a hundred thirty-five dollars} a week!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "week",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 120,
+        "y": 10,
+        "w": 460,
+        "h": 260
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 160,
+        "y": -400,
+        "w": 230,
+        "h": 230,
+        "head": "LAW",
+        "px": 66,
+        "rows": 2
+       }
+      ],
+      [
+       "kl",
+       {
+        "x": -200,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "law",
+          "hold"
+         ],
+         [
+          "week",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "week",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A YEAR OFF",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "year",
+        "to": "for"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$135 / WEEK",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "for"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then he comes back. And wins four more Stanley Cups. Six in total. One for every game he'd played before...",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": "six",
+     "snd": [
+      [
+       "crowd",
+       "six",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cup",
+       {
+        "x": -430,
+        "y": 0,
+        "s": 0.55,
+        "at": "four",
+        "pop": 1
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": -290,
+        "y": 0,
+        "s": 0.55,
+        "at": "more",
+        "pop": 1
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 290,
+        "y": 0,
+        "s": 0.55,
+        "at": "stanley",
+        "pop": 1
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 430,
+        "y": 0,
+        "s": 0.55,
+        "at": "cups",
+        "pop": 1
+       }
+      ],
+      [
+       "kd",
+       {
+        "x": 0,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "four",
+          "up"
+         ],
+         [
+          "six",
+          "arms"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+ 4 CUPS",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "four",
+        "to": "six"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6 CUPS!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-dryden-s1.narrator.mp3",
+  "words": "ti-dryden-s1.narrator.words.json",
+  "tempo": 1.0
+ }
+}
