@@ -5,62 +5,658 @@
  "id": "fs-hamlin-s1",
  "title": "His Heart Stopped. His First Question: Did We WIN? #shorts",
  "summary": "2 January 2023: Damar Hamlin of Buffalo collapses in a game and his heart stops. Fans find his small toy drive with a goal of 2,500 dollars and give more than 8 million. He wakes up, and later plays again.",
- "tags": ["damar hamlin", "buffalo bills", "cincinnati bengals", "toy drive", "did we win", "comeback", "nfl history", "football stories"],
+ "tags": [
+  "damar hamlin",
+  "buffalo bills",
+  "cincinnati bengals",
+  "toy drive",
+  "did we win",
+  "comeback",
+  "nfl history",
+  "football stories"
+ ],
  "sources": [
   "The $2,500 goal, more than $4 million by the next afternoon (NPR): https://www.npr.org/2023/01/03/1146629214/damar-hamlin-bills-fundraiser-chasing-m-foundation",
   "Toys for children, more than $8 million by 7 January (CBS News): https://www.cbsnews.com/amp/detroit/news/damar-hamlin-wanted-to-raise-2500-to-get-kids-toys-for-christmas-fans-donated-millions",
   "The written question and 'You've won the game of life' (CBS Sports): https://www.cbssports.com/nfl/news/bills-damar-hamlin-asked-if-his-team-beat-the-bengals-when-he-woke-up-doctors-say",
   "Back in a regular-season game, 1 October 2023 (FOX): https://www.fox9.com/sports/damar-hamlin-bills-safety-first-season-game-miami-dolphins"
  ],
- "thumbnail": {"words": [["DID WE", "white"], ["WIN?", "yellow"]], "colors": ["#2456B8", "#081638"], "items": [["dm", {"x": -60, "s": 0.98, "pose": "stand", "face": "happy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "DID WE",
+    "white"
+   ],
+   [
+    "WIN?",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2456B8",
+   "#081638"
+  ],
+  "items": [
+   [
+    "dm",
+    {
+     "x": -60,
+     "s": 0.98,
+     "pose": "stand",
+     "face": "happy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "dh": {"base": "fb-blue", "c1": "#2456B8", "leg": "#F4F6FB", "hatc": "#F4F6FB", "num": "3", "numc": "#F4F6FB", "skin": 4, "hats": "#C2322B", "sock": "#2456B8"},
-  "dm": {"base": "man", "c1": "#2456B8", "skin": 4, "hairc": 1},
-  "b1": {"base": "fb-blue", "c1": "#2456B8", "leg": "#F4F6FB", "hatc": "#F4F6FB", "num": "17", "numc": "#F4F6FB", "skin": 0, "hats": "#C2322B", "sock": "#2456B8"},
-  "b2": {"base": "fb-blue", "c1": "#2456B8", "leg": "#F4F6FB", "hatc": "#F4F6FB", "num": "49", "numc": "#F4F6FB", "skin": 4, "hats": "#C2322B", "sock": "#2456B8"},
-  "dc": {"base": "doctor", "skin": 0, "hairc": 2},
-  "f1": {"base": "man", "c1": "#2456B8", "skin": 0, "hat": "toque", "hatc": "#C2322B"},
-  "f2": {"base": "woman", "c1": "#FF7A1A", "skin": 1},
-  "k1": {"base": "kid", "skin": 1, "hairc": 2, "c1": "#F0B429"},
-  "k2": {"base": "kid", "skin": 4, "hairc": 1, "c1": "#2E9E5A"}
+  "dh": {
+   "base": "fb-blue",
+   "c1": "#2456B8",
+   "leg": "#F4F6FB",
+   "hatc": "#F4F6FB",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hats": "#C2322B",
+   "sock": "#2456B8"
+  },
+  "dm": {
+   "base": "man",
+   "c1": "#2456B8",
+   "skin": 4,
+   "hairc": 1
+  },
+  "b1": {
+   "base": "fb-blue",
+   "c1": "#2456B8",
+   "leg": "#F4F6FB",
+   "hatc": "#F4F6FB",
+   "num": "17",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hats": "#C2322B",
+   "sock": "#2456B8"
+  },
+  "b2": {
+   "base": "fb-blue",
+   "c1": "#2456B8",
+   "leg": "#F4F6FB",
+   "hatc": "#F4F6FB",
+   "num": "49",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hats": "#C2322B",
+   "sock": "#2456B8"
+  },
+  "dc": {
+   "base": "doctor",
+   "skin": 0,
+   "hairc": 2
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#2456B8",
+   "skin": 0,
+   "hat": "toque",
+   "hatc": "#C2322B"
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#FF7A1A",
+   "skin": 1
+  },
+  "k1": {
+   "base": "kid",
+   "skin": 1,
+   "hairc": 2,
+   "c1": "#F0B429"
+  },
+  "k2": {
+   "base": "kid",
+   "skin": 4,
+   "hairc": 1,
+   "c1": "#2E9E5A"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "His heart stopped. Two days later, he wakes up. And his first question is: did we win?", "shots": [
-    {"bg": {"place": "room", "wall": "#5A7A9A", "floor": "#33485E"}, "hit": "did", "snd": [["cc0:stinger-calm-pad", 0.3, 0.5], ["cc0:pop-1", "did", 0.6]], "items": [
-     ["bed", {"x": 0, "y": 0, "s": 1.2}],
-     ["dm", {"x": 0, "y": -190, "s": 0.86, "pose": "lie", "face": [[0, "sleep"], ["wakes", "shy"]]}],
-     ["text", {"s": "...", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "stopped", "to": "did"}],
-     ["text", {"s": "DID WE WIN?", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "did"}]]}]},
-  {"type": "toon", "narration": "Damar Hamlin plays for Buffalo. And he collects money for children's toys. His goal: two thousand five hundred dollars.", "shots": [
-    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": "goal", "items": [
-     ["k1", {"x": -300, "s": 0.68, "pose": "cheer", "face": "happy"}],
-     ["k2", {"x": 290, "s": 0.68, "flip": 1, "pose": "cheer", "face": "happy"}],
-     ["dm", {"x": 0, "s": 1, "pose": [[0, "wave"], ["goal", "hold"]], "face": "happy"}],
-     ["text", {"s": "GOAL: $2,500", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "goal"}]]}]},
-  {"type": "toon", "narration": "January {2023|twenty twenty-three}. He makes a tackle. He stands up. Then he falls.", "shots": [
-    {"bg": {"place": "gridiron", "time": "night"}, "hit": "falls", "snd": [["cc0:dry-thud", "falls", 0.7], ["cc0:stinger-serious-low", "falls", 0.6]], "items": [
-     ["dh", {"x": 0, "s": 1, "pose": [[0, "push"], ["stands", "stand"], ["falls", "lie"]], "face": [[0, "focus"], ["falls", "sleep"]]}]]}]},
-  {"type": "toon", "narration": "Doctors run onto the field, and bring his heart back. His whole team kneels around him.", "shots": [
-    {"bg": {"place": "gridiron", "time": "night"}, "snd": [["cc0:stinger-calm-pad", "whole", 0.5]], "items": [
-     ["dh", {"x": 0, "y": 20, "s": 0.92, "pose": "lie", "face": "sleep"}],
-     ["b1", {"x": -450, "s": 0.9, "pose": "kneel", "face": "sad"}],
-     ["b2", {"x": 440, "s": 0.9, "flip": 1, "pose": "kneel", "face": "sad"}],
-     ["dc", {"x": [["start", 560], ["back", 130]], "s": 0.92, "flip": 1, "pose": [[0, "run"], ["back", "crouch"]], "face": "focus"}]]}]},
-  {"type": "toon", "narration": "At home, fans want to help. They find the page with the toys. Five dollars. Ten dollars. The next day: four million!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "hit": "million", "snd": [["cc0:coin-clink", "five", 0.7], ["cc0:coin-clink", "ten", 0.7], ["cc0:cash-register-cha-ching", "million", 0.8]], "items": [
-     ["f1", {"x": -240, "s": 0.95, "pose": "hold", "face": [[0, "sad"], ["four", "happy"]]}],
-     ["f2", {"x": 240, "s": 0.95, "flip": 1, "pose": "hold", "face": [[0, "sad"], ["four", "happy"]]}],
-     ["num", {"v": [["five", 5], ["ten", 10], ["next", 4000], ["million", 4000000]], "fmt": "$#", "x": 0, "y": -1110, "px": 190, "col": "good", "at": "five"}]]}]},
-  {"type": "toon", "narration": "He can't speak, so he writes: did we win? The doctor says: yes. You won the game of life.", "shots": [
-    {"bg": {"place": "room", "wall": "#5A7A9A", "floor": "#33485E"}, "hit": "yes", "snd": [["cc0:pencil-write", "writes", 0.7], ["cc0:success-bell", "yes", 0.6]], "items": [
-     ["bed", {"x": -60, "y": 0, "s": 1.1}],
-     ["dm", {"x": -60, "y": -175, "s": 0.8, "pose": "lie", "face": "shy"}],
-     ["dc", {"x": 330, "s": 0.92, "flip": 1, "pose": [[0, "stand"], ["yes", "up"]], "face": [[0, "focus"], ["yes", "happy"]]}],
-     ["text", {"s": "DID WE WIN?", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "did", "to": "yes"}],
-     ["text", {"s": "YES!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "yes"}]]}]},
-  {"type": "toon", "narration": "Nine months later, he plays again. And the toy money? More than eight million dollars! After...", "shots": [
-    {"bg": {"place": "gridiron", "time": "night", "flash": 1}, "hit": "again", "snd": [["crowd", "again", 1]], "items": [
-     ["dh", {"x": -60, "s": 1.03, "pose": [[0, "run"], ["again", "arms"]], "face": "yell"}],
-     ["text", {"s": "$8,000,000", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "eight"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "His heart stopped. Two days later, he wakes up. And his first question is: did we win?",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A7A9A",
+      "floor": "#33485E"
+     },
+     "hit": "did",
+     "snd": [
+      [
+       "cc0:stinger-calm-pad",
+       0.3,
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "did",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bed",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "dm",
+       {
+        "x": 0,
+        "y": -190,
+        "s": 0.86,
+        "pose": "lie",
+        "face": [
+         [
+          0,
+          "sleep"
+         ],
+         [
+          "wakes",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "stopped",
+        "to": "did"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DID WE WIN?",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "did"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Damar Hamlin plays for Buffalo. And he collects money for children's toys. His goal: two thousand five hundred dollars.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#7A4A2E"
+     },
+     "hit": "goal",
+     "items": [
+      [
+       "k1",
+       {
+        "x": -300,
+        "s": 0.68,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 290,
+        "s": 0.68,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "dm",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "goal",
+          "hold"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL: $2,500",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "goal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January {2023|twenty twenty-three}. He makes a tackle. He stands up. Then he falls.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "hit": "falls",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "falls",
+       0.7
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "falls",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "dh",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "stands",
+          "stand"
+         ],
+         [
+          "falls",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "falls",
+          "sleep"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Doctors run onto the field, and bring his heart back. His whole team kneels around him.",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:stinger-calm-pad",
+       "whole",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "dh",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 0.92,
+        "pose": "lie",
+        "face": "sleep"
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": -450,
+        "s": 0.9,
+        "pose": "kneel",
+        "face": "sad"
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": 440,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "kneel",
+        "face": "sad"
+       }
+      ],
+      [
+       "dc",
+       {
+        "x": [
+         [
+          "start",
+          560
+         ],
+         [
+          "back",
+          130
+         ]
+        ],
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "back",
+          "crouch"
+         ]
+        ],
+        "face": "focus"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At home, fans want to help. They find the page with the toys. Five dollars. Ten dollars. The next day: four million!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#12265A"
+      ]
+     },
+     "hit": "million",
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "five",
+       0.7
+      ],
+      [
+       "cc0:coin-clink",
+       "ten",
+       0.7
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "f1",
+       {
+        "x": -240,
+        "s": 0.95,
+        "pose": "hold",
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "four",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 240,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "hold",
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "four",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "five",
+          5
+         ],
+         [
+          "ten",
+          10
+         ],
+         [
+          "next",
+          4000
+         ],
+         [
+          "million",
+          4000000
+         ]
+        ],
+        "fmt": "$#",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He can't speak, so he writes: did we win? The doctor says: yes. You won the game of life.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A7A9A",
+      "floor": "#33485E"
+     },
+     "hit": "yes",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "writes",
+       0.7
+      ],
+      [
+       "cc0:success-bell",
+       "yes",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bed",
+       {
+        "x": -60,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "dm",
+       {
+        "x": -60,
+        "y": -175,
+        "s": 0.8,
+        "pose": "lie",
+        "face": "shy"
+       }
+      ],
+      [
+       "dc",
+       {
+        "x": 330,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "yes",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "yes",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DID WE WIN?",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "did",
+        "to": "yes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YES!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "pop": 1,
+        "at": "yes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nine months later, he plays again. And the toy money? More than eight million dollars! After...",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night",
+      "flash": 1
+     },
+     "hit": "again",
+     "snd": [
+      [
+       "crowd",
+       "again",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "dh",
+       {
+        "x": -60,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "again",
+          "arms"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$8,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "eight"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-hamlin-s1.narrator.mp3",
+  "words": "fs-hamlin-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,64 +5,827 @@
  "id": "fs-onehand-s1",
  "title": "He Has ONE Hand. The NFL Called Anyway. #shorts",
  "summary": "Shaquem Griffin lost his left hand at four. In 2018 he lifts 225 pounds twenty times, runs 40 yards in 4.38 seconds, and is drafted by Seattle, the team of his twin brother.",
- "tags": ["shaquem griffin", "shaquill griffin", "seattle seahawks", "one hand", "nfl combine", "nfl draft", "twins", "football stories"],
+ "tags": [
+  "shaquem griffin",
+  "shaquill griffin",
+  "seattle seahawks",
+  "one hand",
+  "nfl combine",
+  "nfl draft",
+  "twins",
+  "football stories"
+ ],
  "sources": [
   "The hand, the twin, 20 lifts, 4.38 seconds, pick 141, the first game (Wikipedia): https://en.wikipedia.org/wiki/Shaquem_Griffin",
   "The fastest linebacker in more than a decade (CBS News): https://www.cbsnews.com/amp/news/shaquem-griffin-a-linebacker-with-one-hand-wows-scouts-at-nfl-combine",
   "'We're bringing my brother back home' (ESPN): https://africa.espn.com/nfl/draft2018/story/_/id/23347129/one-handed-lb-shaquem-griffin-drafted-seattle-seahawks-reunited-twin-brother-shaquill"
  ],
- "thumbnail": {"words": [["ONE HAND", "yellow"], ["20 TIMES!", "white"]], "colors": ["#1D3A5F", "#081428"], "items": [["sg", {"x": -60, "s": 0.98, "pose": "arms", "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "ONE HAND",
+    "yellow"
+   ],
+   [
+    "20 TIMES!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1D3A5F",
+   "#081428"
+  ],
+  "items": [
+   [
+    "sg",
+    {
+     "x": -60,
+     "s": 0.98,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "sg": {"base": "man", "c1": "#2F3A52", "skin": 4, "hairc": 1},
-  "sq": {"base": "fb-blue", "c1": "#1D3A5F", "leg": "#1D3A5F", "hatc": "#1D3A5F", "num": "49", "numc": "#7FE05A", "skin": 4, "hats": "#7FE05A", "sock": "#1D3A5F"},
-  "sl": {"base": "fb-blue", "c1": "#1D3A5F", "leg": "#1D3A5F", "hatc": "#1D3A5F", "num": "26", "numc": "#7FE05A", "skin": 4, "hats": "#7FE05A", "sock": "#1D3A5F"},
-  "bro": {"base": "man", "c1": "#5E8A2A", "skin": 4, "hairc": 1},
-  "wk": {"base": "suit", "skin": 0, "hairc": 2},
-  "w2": {"base": "suit-brown", "skin": 0},
-  "k1": {"base": "kid", "skin": 4, "hairc": 1, "c1": "#2F6FD0"},
-  "k2": {"base": "kid", "skin": 4, "hairc": 1, "c1": "#5E8A2A"}
+  "sg": {
+   "base": "man",
+   "c1": "#2F3A52",
+   "skin": 4,
+   "hairc": 1
+  },
+  "sq": {
+   "base": "fb-blue",
+   "c1": "#1D3A5F",
+   "leg": "#1D3A5F",
+   "hatc": "#1D3A5F",
+   "num": "49",
+   "numc": "#7FE05A",
+   "skin": 4,
+   "hats": "#7FE05A",
+   "sock": "#1D3A5F"
+  },
+  "sl": {
+   "base": "fb-blue",
+   "c1": "#1D3A5F",
+   "leg": "#1D3A5F",
+   "hatc": "#1D3A5F",
+   "num": "26",
+   "numc": "#7FE05A",
+   "skin": 4,
+   "hats": "#7FE05A",
+   "sock": "#1D3A5F"
+  },
+  "bro": {
+   "base": "man",
+   "c1": "#5E8A2A",
+   "skin": 4,
+   "hairc": 1
+  },
+  "wk": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 2
+  },
+  "w2": {
+   "base": "suit-brown",
+   "skin": 0
+  },
+  "k1": {
+   "base": "kid",
+   "skin": 4,
+   "hairc": 1,
+   "c1": "#2F6FD0"
+  },
+  "k2": {
+   "base": "kid",
+   "skin": 4,
+   "hairc": 1,
+   "c1": "#5E8A2A"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He has one hand. And he wants to lift two hundred twenty-five pounds. Twenty times!", "shots": [
-    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "hit": "lift", "snd": [["clank", "lift", 0.8]], "items": [
-     ["wk", {"x": 330, "s": 0.92, "flip": 1, "pose": "cross", "face": [[0, "flat"], ["times", "shock"]]}],
-     ["sg", {"x": -100, "s": 1.02, "pose": [[0, "stand"], ["lift", "lift"]], "face": [[0, "focus"], ["times", "yell"]]}],
-     ["stage", {"x": -100, "y": -930, "w": 560, "h": 26, "col": "#8A94A8", "at": "lift"}],
-     ["stage", {"x": -350, "y": -850, "w": 50, "h": 190, "col": "#26232F", "at": "lift"}],
-     ["stage", {"x": 150, "y": -850, "w": 50, "h": 190, "col": "#26232F", "at": "lift"}],
-     ["text", {"s": "225 LB", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "Shaquem Griffin and his twin brother Shaquill. Shaquem's left hand is sick. When he's four, doctors have to take it off.", "shots": [
-    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": "twin", "items": [
-     ["k1", {"x": -170, "s": 0.8, "pose": [[0, "wave"], ["sick", "sad"]], "face": [[0, "happy"], ["sick", "sad"]]}],
-     ["k2", {"x": 170, "s": 0.8, "flip": 1, "pose": [[0, "wave"], ["sick", "stand"]], "face": [[0, "happy"], ["sick", "worry"]]}],
-     ["text", {"s": "TWINS", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "twin", "to": "sick"}]]}]},
-  {"type": "toon", "narration": "But he plays football, always next to his brother. Then Shaquill goes to the NFL. And Shaquem? With one hand?", "shots": [
-    {"bg": {"place": "gridiron", "time": "day"}, "hit": "shaquem", "snd": [["cc0:question", "shaquem", 0.6]], "items": [
-     ["bro", {"x": [["start", -180], ["goes", -180], ["end", -560]], "s": 0.98, "flip": [[0, 0], ["goes", 1]], "pose": [[0, "hips"], ["goes", "walk"]], "face": "happy"}],
-     ["sg", {"x": 170, "s": 1, "pose": [[0, "arms"], ["shaquem", "think"]], "face": [[0, "happy"], ["shaquem", "worry"]]}],
-     ["text", {"s": "BYE!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "goes", "to": "shaquem"}],
-     ["text", {"s": "AND ME?", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "shaquem"}]]}]},
-  {"type": "toon", "narration": "{2018|Twenty eighteen}, the big test. He puts on an artificial hand, and lifts. Five. Ten. Fifteen. Twenty!", "shots": [
-    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "hit": "twenty", "snd": [["clank", "five", 0.6], ["clank", "ten", 0.6], ["clank", "fifteen", 0.7], ["clank", "twenty", 0.9]], "items": [
-     ["w2", {"x": 340, "s": 0.9, "flip": 1, "pose": [[0, "cross"], ["twenty", "omg"]], "face": [[0, "flat"], ["twenty", "shock"]]}],
-     ["sg", {"x": -100, "s": 1.02, "pose": "lift", "face": [[0, "focus"], ["twenty", "yell"]]}],
-     ["stage", {"x": -100, "y": -930, "w": 560, "h": 26, "col": "#8A94A8"}],
-     ["stage", {"x": -350, "y": -850, "w": 50, "h": 190, "col": "#26232F"}],
-     ["stage", {"x": 150, "y": -850, "w": 50, "h": 190, "col": "#26232F"}],
-     ["num", {"v": [["five", 5], ["ten", 10], ["fifteen", 15], ["twenty", 20]], "fmt": "x #", "x": 0, "y": -1110, "px": 165, "col": "good", "at": "five"}]]}]},
-  {"type": "toon", "narration": "Then he runs forty yards, in {4.38|four point three eight} seconds. The fastest in his position in more than ten years!", "shots": [
-    {"bg": {"place": "gridiron", "time": "day"}, "hit": "seconds", "snd": [["cc0:whoosh-medium-1s", "runs", 0.8], ["crowd", "fastest", 0.8]], "items": [
-     ["sg", {"x": [["start", -520], ["fastest", 60]], "s": 1, "pose": [[0, "run"], ["fastest", "arms"]], "face": [[0, "focus"], ["fastest", "yell"]]}],
-     ["text", {"s": "4.38 SEC", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "seconds"}]]}]},
-  {"type": "toon", "narration": "The draft. Round one, two, three, four. Nobody calls. Then the phone rings. Seattle! His brother's team!", "shots": [
-    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": "seattle", "snd": [["ring", "phone", 0.8], ["cc0:success-1", "seattle", 0.7]], "items": [
-     ["sg", {"x": -60, "s": 1.03, "pose": [[0, "stand"], ["nobody", "sad"], ["phone", "phone"], ["seattle", "arms"]], "face": [[0, "happy"], ["nobody", "sad"], ["phone", "shock"], ["seattle", "yell"]]}],
-     ["num", {"v": [["one", 1], ["two", 2], ["three", 3], ["four", 4]], "fmt": "ROUND #", "x": 0, "y": -1110, "px": 185, "at": "one", "to": "nobody"}],
-     ["text", {"s": "SEATTLE!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "seattle"}]]}]},
-  {"type": "toon", "narration": "Now the twins are together again. So never tell him he can't do it. Because...", "shots": [
-    {"bg": {"place": "gridiron", "time": "night", "flash": 1}, "hit": "together", "snd": [["crowd", "together", 0.9]], "items": [
-     ["sq", {"x": -170, "s": 1, "pose": [[0, "arms"], ["never", "hips"]], "face": "happy"}],
-     ["sl", {"x": 190, "s": 1, "flip": 1, "pose": [[0, "arms"], ["never", "hips"]], "face": "happy"}],
-     ["text", {"s": "TOGETHER!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "together"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He has one hand. And he wants to lift two hundred twenty-five pounds. Twenty times!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C9B48A",
+      "floor": "#C98A4A",
+      "panels": 1
+     },
+     "hit": "lift",
+     "snd": [
+      [
+       "clank",
+       "lift",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "wk",
+       {
+        "x": 330,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "cross",
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "times",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "sg",
+       {
+        "x": -100,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "lift",
+          "lift"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "times",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -100,
+        "y": -930,
+        "w": 560,
+        "h": 26,
+        "col": "#8A94A8",
+        "at": "lift"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -350,
+        "y": -850,
+        "w": 50,
+        "h": 190,
+        "col": "#26232F",
+        "at": "lift"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 150,
+        "y": -850,
+        "w": 50,
+        "h": 190,
+        "col": "#26232F",
+        "at": "lift"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "225 LB",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Shaquem Griffin and his twin brother Shaquill. Shaquem's left hand is sick. When he's four, doctors have to take it off.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#7A4A2E"
+     },
+     "hit": "twin",
+     "items": [
+      [
+       "k1",
+       {
+        "x": -170,
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "sick",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "sick",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 170,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "sick",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "sick",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TWINS",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "twin",
+        "to": "sick"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But he plays football, always next to his brother. Then Shaquill goes to the NFL. And Shaquem? With one hand?",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "day"
+     },
+     "hit": "shaquem",
+     "snd": [
+      [
+       "cc0:question",
+       "shaquem",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bro",
+       {
+        "x": [
+         [
+          "start",
+          -180
+         ],
+         [
+          "goes",
+          -180
+         ],
+         [
+          "end",
+          -560
+         ]
+        ],
+        "s": 0.98,
+        "flip": [
+         [
+          0,
+          0
+         ],
+         [
+          "goes",
+          1
+         ]
+        ],
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "goes",
+          "walk"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "sg",
+       {
+        "x": 170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "shaquem",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "shaquem",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "goes",
+        "to": "shaquem"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AND ME?",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "shaquem"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{2018|Twenty eighteen}, the big test. He puts on an artificial hand, and lifts. Five. Ten. Fifteen. Twenty!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C9B48A",
+      "floor": "#C98A4A",
+      "panels": 1
+     },
+     "hit": "twenty",
+     "snd": [
+      [
+       "clank",
+       "five",
+       0.6
+      ],
+      [
+       "clank",
+       "ten",
+       0.6
+      ],
+      [
+       "clank",
+       "fifteen",
+       0.7
+      ],
+      [
+       "clank",
+       "twenty",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "w2",
+       {
+        "x": 340,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "twenty",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "twenty",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "sg",
+       {
+        "x": -100,
+        "s": 1.02,
+        "pose": "lift",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "twenty",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -100,
+        "y": -930,
+        "w": 560,
+        "h": 26,
+        "col": "#8A94A8"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": -350,
+        "y": -850,
+        "w": 50,
+        "h": 190,
+        "col": "#26232F"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 150,
+        "y": -850,
+        "w": 50,
+        "h": 190,
+        "col": "#26232F"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "five",
+          5
+         ],
+         [
+          "ten",
+          10
+         ],
+         [
+          "fifteen",
+          15
+         ],
+         [
+          "twenty",
+          20
+         ]
+        ],
+        "fmt": "x #",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then he runs forty yards, in {4.38|four point three eight} seconds. The fastest in his position in more than ten years!",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "day"
+     },
+     "hit": "seconds",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "runs",
+       0.8
+      ],
+      [
+       "crowd",
+       "fastest",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "sg",
+       {
+        "x": [
+         [
+          "start",
+          -520
+         ],
+         [
+          "fastest",
+          60
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "fastest",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fastest",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4.38 SEC",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "seconds"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The draft. Round one, two, three, four. Nobody calls. Then the phone rings. Seattle! His brother's team!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#7A4A2E"
+     },
+     "hit": "seattle",
+     "snd": [
+      [
+       "ring",
+       "phone",
+       0.8
+      ],
+      [
+       "cc0:success-1",
+       "seattle",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "sg",
+       {
+        "x": -60,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "nobody",
+          "sad"
+         ],
+         [
+          "phone",
+          "phone"
+         ],
+         [
+          "seattle",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "nobody",
+          "sad"
+         ],
+         [
+          "phone",
+          "shock"
+         ],
+         [
+          "seattle",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "one",
+          1
+         ],
+         [
+          "two",
+          2
+         ],
+         [
+          "three",
+          3
+         ],
+         [
+          "four",
+          4
+         ]
+        ],
+        "fmt": "ROUND #",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "at": "one",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SEATTLE!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "seattle"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now the twins are together again. So never tell him he can't do it. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night",
+      "flash": 1
+     },
+     "hit": "together",
+     "snd": [
+      [
+       "crowd",
+       "together",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "sq",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "never",
+          "hips"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "sl",
+       {
+        "x": 190,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "never",
+          "hips"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOGETHER!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "together"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-onehand-s1.narrator.mp3",
+  "words": "fs-onehand-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
