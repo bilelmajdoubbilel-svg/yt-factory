@@ -5,57 +5,774 @@
  "id": "st-lineker-s1",
  "title": "He POOPED His Pants. At the World Cup. #shorts",
  "summary": "World Cup 1990, England against Ireland: Gary Lineker scored, then tried a tackle with a bad stomach. He later told the story himself, and said he never had so much space in a game.",
- "tags": ["gary lineker", "world cup 1990", "england ireland", "italia 90", "funny football stories", "england striker", "football stories", "soccer history"],
+ "tags": [
+  "gary lineker",
+  "world cup 1990",
+  "england ireland",
+  "italia 90",
+  "funny football stories",
+  "england striker",
+  "football stories",
+  "soccer history"
+ ],
  "sources": [
   "Lineker's own words: the tackle, the rain, rubbing the ground like a dog, and so much space (Goal): https://www.goal.com/en/news/why-did-gary-lineker-sht-on-the-pitch-at-world-cup-1990/102xkoih6nsjf14sd6bhakoq33"
  ],
- "thumbnail": {"words": [["OH NO...", "yellow"], ["NOT NOW!", "white"]], "colors": ["#3FA35B", "#0A2A14"], "items": [["li", {"x": -130, "s": 0.95, "pose": "hold", "face": "shock"}], ["i1", {"x": 190, "s": 0.9, "flip": 1, "pose": "omg", "face": "worry"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "OH NO...",
+    "yellow"
+   ],
+   [
+    "NOT NOW!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#3FA35B",
+   "#0A2A14"
+  ],
+  "items": [
+   [
+    "li",
+    {
+     "x": -130,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "shock"
+    }
+   ],
+   [
+    "i1",
+    {
+     "x": 190,
+     "s": 0.9,
+     "flip": 1,
+     "pose": "omg",
+     "face": "worry"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "li": {"base": "sc-blue", "c1": "#F4F6FB", "leg": "#1E2A4A", "sock": "#F4F6FB", "sock2": "#1E2A4A", "cuff": "#1E2A4A", "num": "10", "numc": "#26232F", "skin": 0, "hairc": 0},
-  "i1": {"base": "sc-blue", "c1": "#3FA35B", "leg": "#F4F6FB", "sock": "#3FA35B", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "5", "numc": "#F4F6FB", "skin": 3, "hairc": 1},
-  "i2": {"base": "sc-blue", "c1": "#3FA35B", "leg": "#F4F6FB", "sock": "#3FA35B", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "4", "numc": "#F4F6FB", "skin": 0, "hairc": 6},
-  "lt": {"base": "suit", "skin": 0, "hairc": 5}
+  "li": {
+   "base": "sc-blue",
+   "c1": "#F4F6FB",
+   "leg": "#1E2A4A",
+   "sock": "#F4F6FB",
+   "sock2": "#1E2A4A",
+   "cuff": "#1E2A4A",
+   "num": "10",
+   "numc": "#26232F",
+   "skin": 0,
+   "hairc": 0
+  },
+  "i1": {
+   "base": "sc-blue",
+   "c1": "#3FA35B",
+   "leg": "#F4F6FB",
+   "sock": "#3FA35B",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "5",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 1
+  },
+  "i2": {
+   "base": "sc-blue",
+   "c1": "#3FA35B",
+   "leg": "#F4F6FB",
+   "sock": "#3FA35B",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "4",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 6
+  },
+  "lt": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 5
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "World Cup! England's star sits on the grass. And he just pooped his pants!", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "pooped", "snd": [["crowd", 0.1, 0.4], ["cc0:stinger-pizzicato-short", "pooped", 0.8]], "items": [
-     ["li", {"x": -110, "y": 0, "s": 1.05, "pose": "kneel", "face": [[0, "worry"], ["pooped", "shock"]]}],
-     ["i1", {"x": 270, "s": 1.02, "flip": 1, "pose": [[0, "stand"], ["pooped", "omg"]], "face": [[0, "flat"], ["pooped", "shock"]]}],
-     ["text", {"s": "WORLD CUP", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": 0.1, "to": "pooped"}],
-     ["text", {"s": "OH NO!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "pooped"}]]}]},
-  {"type": "toon", "narration": "{1990|Nineteen ninety}. England against Ireland. After just nine minutes, Gary Lineker scores! Everything is perfect. But his stomach hurts.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "scores", "snd": [["kick", "lineker", 0.8], ["crowd", "scores", 0.8]], "items": [
-     ["goal", {"x": 200, "y": -120, "w": 700, "h": 440}],
-     ["li", {"x": -240, "s": 1.05, "pose": [[0, "kick"], ["everything", "arms"], ["stomach", "hold"]], "face": [[0, "focus"], ["everything", "yell"], ["stomach", "hurt"]]}],
-     ["ball", {"kind": "soccer", "size": 42, "at": "lineker", "spin": 8, "trail": 1, "fly": ["lineker", "everything", [-130, -60], [230, -300], 80]}],
-     ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "scores", "to": "but"}],
-     ["text", {"s": "OUCH...", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "stomach"}]]}]},
-  {"type": "toon", "narration": "At halftime, he already feels terrible. But he plays on. Big mistake.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B1A22", "floor": "#33302A", "lockers": "#4A0F16"}, "hit": "big", "snd": [["cc0:stinger-serious-low", "big", 0.6]], "items": [
-     ["stage", {"x": 60, "y": 0, "w": 560, "h": 215, "col": "#A8703E"}],
-     ["li", {"x": 60, "y": -70, "s": 1, "pose": "sit", "face": [[0, "hurt"], ["plays", "focus"]]}],
-     ["text", {"s": "BIG MISTAKE", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "big"}]]}]},
-  {"type": "toon", "narration": "The ball comes down the left side. He goes in for a tackle. He stretches. He relaxes. And... oh no.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "oh", "snd": [["cc0:downlifter-2s", "relaxes", 0.6]], "items": [
-     ["i2", {"x": 230, "s": 1.02, "flip": 1, "pose": [[0, "run"], ["and", "omg"]], "face": [[0, "focus"], ["and", "shock"]]}],
-     ["ball", {"kind": "soccer", "size": 44, "x": 80, "y": -50}],
-     ["li", {"x": [[0, -420], ["tackle", -170]], "y": 0, "s": 1.03, "pose": [[0, "run"], ["stretches", "kick"], ["and", "kneel"]], "face": [[0, "focus"], ["relaxes", "happy"], ["and", "shock"]]}],
-     ["text", {"s": "...", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "relaxes", "to": "and"}],
-     ["text", {"s": "OH NO!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "oh"}]]}]},
-  {"type": "toon", "narration": "What now? Luckily, it's raining. So he slides around on the wet grass. You can see me, he says, rubbing the ground like a dog!", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "snd": [["cc0:slide-1", "slides", 0.7], ["cc0:slide-1", "rubbing", 0.6]], "items": [
-     ["rain", {}],
-     ["li", {"x": [[0, -200], ["slides", -200], ["grass", 120], ["me", -120], ["dog", 140]], "y": 0, "s": 1.05, "pose": "kneel", "face": [[0, "worry"], ["slides", "shy"], ["dog", "happy"]]}],
-     ["text", {"s": "LIKE A DOG", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "like"}]]}]},
-  {"type": "toon", "narration": "But then something funny happens. No defender comes near him! I never found so much space in a game, he says.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "space", "snd": [["cc0:whoosh-short", "defender", 0.7]], "items": [
-     ["li", {"x": 0, "s": 1.03, "pose": [[0, "stand"], ["never", "arms"]], "face": [[0, "shy"], ["never", "happy"]]}],
-     ["i1", {"x": [[0, -200], ["defender", -430]], "s": 0.98, "pose": [[0, "stand"], ["defender", "omg"]], "face": "shock"}],
-     ["i2", {"x": [[0, 200], ["defender", 430]], "s": 0.98, "flip": 1, "pose": [[0, "stand"], ["defender", "omg"]], "face": "shock"}],
-     ["text", {"s": "SO MUCH SPACE!", "x": 0, "y": -1110, "px": 140, "col": "good", "pop": 1, "at": "space"}]]}]},
-  {"type": "toon", "narration": "Today, he tells the story himself. And he laughs. So yes, it really happened. At the...", "shots": [
-    {"bg": {"place": "room", "wall": "#24406E", "floor": "#142444"}, "snd": [["cc0:success-1", "laughs", 0.5]], "items": [
-     ["lt", {"x": 0, "s": 1.08, "pose": [[0, "hips"], ["laughs", "cheer"], ["yes", "shrug"]], "face": "happy"}],
-     ["text", {"s": "HA HA!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "laughs"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "World Cup! England's star sits on the grass. And he just pooped his pants!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "pooped",
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.4
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "pooped",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "li",
+       {
+        "x": -110,
+        "y": 0,
+        "s": 1.05,
+        "pose": "kneel",
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "pooped",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "i1",
+       {
+        "x": 270,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "pooped",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "pooped",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORLD CUP",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": 0.1,
+        "to": "pooped"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH NO!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "pooped"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1990|Nineteen ninety}. England against Ireland. After just nine minutes, Gary Lineker scores! Everything is perfect. But his stomach hurts.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "scores",
+     "snd": [
+      [
+       "kick",
+       "lineker",
+       0.8
+      ],
+      [
+       "crowd",
+       "scores",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 200,
+        "y": -120,
+        "w": 700,
+        "h": 440
+       }
+      ],
+      [
+       "li",
+       {
+        "x": -240,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "everything",
+          "arms"
+         ],
+         [
+          "stomach",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "everything",
+          "yell"
+         ],
+         [
+          "stomach",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 42,
+        "at": "lineker",
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         "lineker",
+         "everything",
+         [
+          -130,
+          -60
+         ],
+         [
+          230,
+          -300
+         ],
+         80
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "scores",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUCH...",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "stomach"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At halftime, he already feels terrible. But he plays on. Big mistake.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B1A22",
+      "floor": "#33302A",
+      "lockers": "#4A0F16"
+     },
+     "hit": "big",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "big",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 60,
+        "y": 0,
+        "w": 560,
+        "h": 215,
+        "col": "#A8703E"
+       }
+      ],
+      [
+       "li",
+       {
+        "x": 60,
+        "y": -70,
+        "s": 1,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "plays",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BIG MISTAKE",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "big"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The ball comes down the left side. He goes in for a tackle. He stretches. He relaxes. And... oh no.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "oh",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "relaxes",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "i2",
+       {
+        "x": 230,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "and",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "and",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 44,
+        "x": 80,
+        "y": -50
+       }
+      ],
+      [
+       "li",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "tackle",
+          -170
+         ]
+        ],
+        "y": 0,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "stretches",
+          "kick"
+         ],
+         [
+          "and",
+          "kneel"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "relaxes",
+          "happy"
+         ],
+         [
+          "and",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "relaxes",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH NO!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "oh"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "What now? Luckily, it's raining. So he slides around on the wet grass. You can see me, he says, rubbing the ground like a dog!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:slide-1",
+       "slides",
+       0.7
+      ],
+      [
+       "cc0:slide-1",
+       "rubbing",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "rain",
+       {}
+      ],
+      [
+       "li",
+       {
+        "x": [
+         [
+          0,
+          -200
+         ],
+         [
+          "slides",
+          -200
+         ],
+         [
+          "grass",
+          120
+         ],
+         [
+          "me",
+          -120
+         ],
+         [
+          "dog",
+          140
+         ]
+        ],
+        "y": 0,
+        "s": 1.05,
+        "pose": "kneel",
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "slides",
+          "shy"
+         ],
+         [
+          "dog",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LIKE A DOG",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "like"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But then something funny happens. No defender comes near him! I never found so much space in a game, he says.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "space",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "defender",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "li",
+       {
+        "x": 0,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "never",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "never",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "i1",
+       {
+        "x": [
+         [
+          0,
+          -200
+         ],
+         [
+          "defender",
+          -430
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "defender",
+          "omg"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "i2",
+       {
+        "x": [
+         [
+          0,
+          200
+         ],
+         [
+          "defender",
+          430
+         ]
+        ],
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "defender",
+          "omg"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO MUCH SPACE!",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "good",
+        "pop": 1,
+        "at": "space"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, he tells the story himself. And he laughs. So yes, it really happened. At the...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#24406E",
+      "floor": "#142444"
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "laughs",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "lt",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "laughs",
+          "cheer"
+         ],
+         [
+          "yes",
+          "shrug"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "laughs"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-lineker-s1.narrator.mp3",
+  "words": "st-lineker-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

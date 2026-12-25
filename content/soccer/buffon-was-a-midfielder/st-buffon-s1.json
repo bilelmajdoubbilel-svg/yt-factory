@@ -5,76 +5,972 @@
  "id": "st-buffon-s1",
  "title": "At 12, Buffon Was Not Even a GOALKEEPER. #shorts",
  "summary": "Gianluigi Buffon was a midfielder who scored goals. Then he watched Cameroon's goalkeeper Thomas N'Kono at the 1990 World Cup, and his father told him to try it for one year.",
- "tags": ["gianluigi buffon", "thomas nkono", "parma", "ac milan", "world cup 1990", "italy goalkeeper", "football stories", "soccer history"],
+ "tags": [
+  "gianluigi buffon",
+  "thomas nkono",
+  "parma",
+  "ac milan",
+  "world cup 1990",
+  "italy goalkeeper",
+  "football stories",
+  "soccer history"
+ ],
  "sources": [
   "The midfielder, N'Kono in 1990, one year in goal, the debut against Milan at 17 (Goal): https://www.goal.com/story/buffon-goal-50-english/index.html",
   "He named his son after Thomas N'Kono: https://www.maraviexpress.com/italian-legendary-goalkeeper-gianluigi-buffon-named-his-son-after-cameroun-and-africas-greatest-thomas-nkono/"
  ],
- "thumbnail": {"words": [["AGE 12:", "white"], ["NO GLOVES", "yellow"]], "colors": ["#1F6FB0", "#0A1E3A"], "items": [["bu", {"x": -130, "s": 0.95, "pose": "omg", "face": "shock"}], ["kid", {"x": 190, "s": 0.8, "flip": 1, "pose": "wave", "face": "happy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "AGE 12:",
+    "white"
+   ],
+   [
+    "NO GLOVES",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1F6FB0",
+   "#0A1E3A"
+  ],
+  "items": [
+   [
+    "bu",
+    {
+     "x": -130,
+     "s": 0.95,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "kid",
+    {
+     "x": 190,
+     "s": 0.8,
+     "flip": 1,
+     "pose": "wave",
+     "face": "happy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bu": {"base": "keeper", "c1": "#F2C12E", "num": "1", "skin": 0, "hairc": 0},
-  "kid": {"base": "sc-blue", "c1": "#5AA0D8", "leg": "#F4F6FB", "sock": "#F4F6FB", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "8", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
-  "kg": {"base": "keeper", "c1": "#5AA0D8", "num": "", "skin": 0, "hairc": 0},
-  "nk": {"base": "keeper", "c1": "#3FA35B", "num": "1", "skin": 5, "hairc": 1, "leg": "#1A1A22"},
-  "dad": {"base": "man2", "c1": "#8A5A34", "skin": 0, "hairc": 0, "tash": 1},
-  "ba": {"base": "sc-blue", "c1": "#C8202E", "leg": "#F4F6FB", "sock": "#26232F", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "18", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
-  "we": {"base": "sc-blue", "c1": "#C8202E", "leg": "#F4F6FB", "sock": "#26232F", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "9", "numc": "#F4F6FB", "skin": 5, "hairc": 1}
+  "bu": {
+   "base": "keeper",
+   "c1": "#F2C12E",
+   "num": "1",
+   "skin": 0,
+   "hairc": 0
+  },
+  "kid": {
+   "base": "sc-blue",
+   "c1": "#5AA0D8",
+   "leg": "#F4F6FB",
+   "sock": "#F4F6FB",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "8",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0
+  },
+  "kg": {
+   "base": "keeper",
+   "c1": "#5AA0D8",
+   "num": "",
+   "skin": 0,
+   "hairc": 0
+  },
+  "nk": {
+   "base": "keeper",
+   "c1": "#3FA35B",
+   "num": "1",
+   "skin": 5,
+   "hairc": 1,
+   "leg": "#1A1A22"
+  },
+  "dad": {
+   "base": "man2",
+   "c1": "#8A5A34",
+   "skin": 0,
+   "hairc": 0,
+   "tash": 1
+  },
+  "ba": {
+   "base": "sc-blue",
+   "c1": "#C8202E",
+   "leg": "#F4F6FB",
+   "sock": "#26232F",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "18",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0
+  },
+  "we": {
+   "base": "sc-blue",
+   "c1": "#C8202E",
+   "leg": "#F4F6FB",
+   "sock": "#26232F",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "9",
+   "numc": "#F4F6FB",
+   "skin": 5,
+   "hairc": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He's maybe the best goalkeeper of all time. But at twelve, he isn't even a goalkeeper!", "shots": [
-    {"bg": {"place": "pitch", "time": "day"}, "hit": "twelve", "snd": [["crowd", 0.1, 0.5], ["cc0:pop-1", "twelve", 0.7]], "items": [
-     ["goal", {"x": 0, "y": -120, "w": 1000, "h": 520}],
-     ["bu", {"x": -160, "s": 1.05, "pose": [[0, "goalie"], ["but", "stand"]], "face": [[0, "focus"], ["but", "shy"]]}],
-     ["kid", {"x": 230, "s": 0.8, "at": "twelve", "pose": "kick", "face": "happy"}],
-     ["ball", {"kind": "soccer", "size": 44, "x": 380, "y": -70, "at": "twelve"}],
-     ["text", {"s": "No. 1", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "best", "to": "but"}],
-     ["text", {"s": "AGE 12", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "twelve"}]]}]},
-  {"type": "toon", "narration": "Gianluigi Buffon plays in midfield. He runs. He scores. He loves it!", "shots": [
-    {"bg": {"place": "pitch", "time": "day"}, "hit": "loves", "snd": [["kick", "scores", 0.8], ["crowd", "loves", 0.6]], "items": [
-     ["goal", {"x": 200, "y": -120, "w": 700, "h": 440}],
-     ["kid", {"x": [[0, -420], ["scores", -220]], "s": 0.85, "pose": [[0, "run"], ["scores", "kick"], ["loves", "arms"]], "face": [[0, "happy"], ["loves", "yell"]]}],
-     ["ball", {"kind": "soccer", "size": 42, "at": "scores", "spin": 8, "trail": 1, "fly": ["scores", "loves", [-130, -60], [220, -360], 120]}],
-     ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "loves"}]]}]},
-  {"type": "toon", "narration": "Summer {1990|nineteen ninety}. The World Cup is in Italy. And on TV, he sees Thomas N'Kono, the goalkeeper of Cameroon. He jumps. He punches. He flies!", "shots": [
-    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "items": [
-     ["kid", {"x": -220, "s": 0.85, "pose": [[0, "stand"], ["sees", "omg"]], "face": [[0, "happy"], ["sees", "shock"]]}],
-     ["stage", {"x": 270, "y": 0, "w": 400, "h": 110, "col": "#5A3A22"}],
-     ["tv", {"x": 280, "y": -330, "s": 0.62}],
-     ["stage", {"x": 262, "y": -190, "w": 330, "h": 250, "col": "#3FA35B", "at": "tv"}],
-     ["nk", {"x": 262, "y": -205, "s": 0.29, "pose": "arms", "face": "happy", "at": "tv"}],
-     ["text", {"s": "1990", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "summer", "to": "and"}]]},
-    {"at": "thomas", "bg": {"place": "pitch", "time": "night"}, "hit": "flies", "snd": [["cc0:whoosh-short", "jumps", 0.6], ["cc0:dry-thud", "punches", 0.7], ["cc0:whoosh-medium-1s", "flies", 0.7]], "items": [
-     ["goal", {"x": 0, "y": -120, "w": 1000, "h": 520}],
-     ["nk", {"x": [["thomas", 0], ["flies", -160]], "y": [["thomas", 0], ["jumps", -150], ["punches", 0]], "s": 1.02, "pose": [["thomas", "hips"], ["jumps", "up"], ["punches", "wave"], ["flies", "dive"]], "face": [["thomas", "smug"], ["jumps", "focus"], ["flies", "yell"]]}],
-     ["text", {"s": "N'KONO", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "n'kono", "to": "jumps"}],
-     ["text", {"s": "WOW!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "flies"}]]}]},
-  {"type": "toon", "narration": "Buffon wants to be him. And his father says: okay. Try it, for one year.", "shots": [
-    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": "one", "snd": [["cc0:success-bell", "okay", 0.6]], "items": [
-     ["dad", {"x": -220, "s": 1.03, "pose": [[0, "think"], ["okay", "point"]], "face": "happy"}],
-     ["kg", {"x": 220, "s": 0.82, "flip": 1, "pose": [[0, "omg"], ["okay", "arms"]], "face": [[0, "happy"], ["okay", "yell"]]}],
-     ["bubble", {"s": "ONE YEAR!", "x": -20, "y": -1090, "px": 140, "pop": 1, "at": "one"}]]}]},
-  {"type": "toon", "narration": "Five years later, he's seventeen. His first big match. Against AC Milan! Roberto Baggio. George Weah. And nobody scores. Zero to zero!", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "items": [
-     ["ba", {"x": -260, "s": 1.02, "pose": "hips", "face": "smug"}],
-     ["we", {"x": 250, "s": 1.05, "flip": 1, "pose": "hips", "face": "angry"}],
-     ["bu", {"x": 0, "s": 0.86, "pose": "goalie", "face": "worry"}],
-     ["text", {"s": "AGE 17", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "seventeen", "to": "roberto"}]]},
-    {"at": "and", "bg": {"place": "pitch", "time": "night"}, "hit": "zero", "snd": [["kick", "nobody", 0.8], ["crowd", "zero", 0.9]], "items": [
-     ["goal", {"x": 200, "y": -120, "w": 700, "h": 440}],
-     ["ba", {"x": -280, "s": 1, "pose": [["and", "kick"], ["zero", "omg"]], "face": [["and", "focus"], ["zero", "shock"]]}],
-     ["bu", {"x": [["and", 280], ["nobody", 280], ["zero", 170]], "y": -10, "s": 0.95, "flip": 1, "pose": [["and", "goalie"], ["nobody", "dive"], ["zero#2", "arms"]], "face": [["and", "focus"], ["zero", "yell"]]}],
-     ["ball", {"kind": "soccer", "size": 42, "at": "nobody", "spin": 8, "trail": 1, "fly": ["nobody", "zero", [-190, -60], [60, -300], 60]}],
-     ["text", {"s": "0 : 0", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "zero"}]]}]},
-  {"type": "toon", "narration": "In {2006|two thousand six}, he's world champion. And that one year in goal? It became twenty-eight!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "hit": "twenty-eight", "snd": [["cc0:stinger-win-brass", "champion", 0.6]], "items": [
-     ["bu", {"x": 0, "s": 1.05, "pose": "lift", "face": "yell"}],
-     ["wcup", {"x": 0, "y": -790, "s": 0.5}],
-     ["confetti", {"at": "champion"}],
-     ["text", {"s": "28 YEARS", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "twenty-eight"}]]}]},
-  {"type": "toon", "narration": "Later, he has a son. And he names him after his hero: Thomas. Because without Thomas N'Kono...", "shots": [
-    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": "thomas", "snd": [["cc0:success-1", "thomas", 0.6]], "items": [
-     ["bu", {"x": -150, "s": 1.05, "pose": [[0, "hips"], ["thomas", "point"]], "face": "happy"}],
-     ["kg", {"x": 230, "s": 0.62, "flip": 1, "pose": [[0, "stand"], ["thomas", "cheer"]], "face": "happy"}],
-     ["text", {"s": "THOMAS", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "thomas"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He's maybe the best goalkeeper of all time. But at twelve, he isn't even a goalkeeper!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "day"
+     },
+     "hit": "twelve",
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.5
+      ],
+      [
+       "cc0:pop-1",
+       "twelve",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -120,
+        "w": 1000,
+        "h": 520
+       }
+      ],
+      [
+       "bu",
+       {
+        "x": -160,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "but",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "but",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "kid",
+       {
+        "x": 230,
+        "s": 0.8,
+        "at": "twelve",
+        "pose": "kick",
+        "face": "happy"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 44,
+        "x": 380,
+        "y": -70,
+        "at": "twelve"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "No. 1",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "best",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 12",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "twelve"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Gianluigi Buffon plays in midfield. He runs. He scores. He loves it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "day"
+     },
+     "hit": "loves",
+     "snd": [
+      [
+       "kick",
+       "scores",
+       0.8
+      ],
+      [
+       "crowd",
+       "loves",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 200,
+        "y": -120,
+        "w": 700,
+        "h": 440
+       }
+      ],
+      [
+       "kid",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "scores",
+          -220
+         ]
+        ],
+        "s": 0.85,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "scores",
+          "kick"
+         ],
+         [
+          "loves",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "loves",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 42,
+        "at": "scores",
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         "scores",
+         "loves",
+         [
+          -130,
+          -60
+         ],
+         [
+          220,
+          -360
+         ],
+         120
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "loves"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Summer {1990|nineteen ninety}. The World Cup is in Italy. And on TV, he sees Thomas N'Kono, the goalkeeper of Cameroon. He jumps. He punches. He flies!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#7A4A2E"
+     },
+     "items": [
+      [
+       "kid",
+       {
+        "x": -220,
+        "s": 0.85,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "sees",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "sees",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 270,
+        "y": 0,
+        "w": 400,
+        "h": 110,
+        "col": "#5A3A22"
+       }
+      ],
+      [
+       "tv",
+       {
+        "x": 280,
+        "y": -330,
+        "s": 0.62
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 262,
+        "y": -190,
+        "w": 330,
+        "h": 250,
+        "col": "#3FA35B",
+        "at": "tv"
+       }
+      ],
+      [
+       "nk",
+       {
+        "x": 262,
+        "y": -205,
+        "s": 0.29,
+        "pose": "arms",
+        "face": "happy",
+        "at": "tv"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1990",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "summer",
+        "to": "and"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "thomas",
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "flies",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "jumps",
+       0.6
+      ],
+      [
+       "cc0:dry-thud",
+       "punches",
+       0.7
+      ],
+      [
+       "cc0:whoosh-medium-1s",
+       "flies",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -120,
+        "w": 1000,
+        "h": 520
+       }
+      ],
+      [
+       "nk",
+       {
+        "x": [
+         [
+          "thomas",
+          0
+         ],
+         [
+          "flies",
+          -160
+         ]
+        ],
+        "y": [
+         [
+          "thomas",
+          0
+         ],
+         [
+          "jumps",
+          -150
+         ],
+         [
+          "punches",
+          0
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          "thomas",
+          "hips"
+         ],
+         [
+          "jumps",
+          "up"
+         ],
+         [
+          "punches",
+          "wave"
+         ],
+         [
+          "flies",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          "thomas",
+          "smug"
+         ],
+         [
+          "jumps",
+          "focus"
+         ],
+         [
+          "flies",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "N'KONO",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "n'kono",
+        "to": "jumps"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WOW!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "flies"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Buffon wants to be him. And his father says: okay. Try it, for one year.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#7A4A2E"
+     },
+     "hit": "one",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "okay",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "dad",
+       {
+        "x": -220,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "okay",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "kg",
+       {
+        "x": 220,
+        "s": 0.82,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "okay",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "okay",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "ONE YEAR!",
+        "x": -20,
+        "y": -1090,
+        "px": 140,
+        "pop": 1,
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Five years later, he's seventeen. His first big match. Against AC Milan! Roberto Baggio. George Weah. And nobody scores. Zero to zero!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ba",
+       {
+        "x": -260,
+        "s": 1.02,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "we",
+       {
+        "x": 250,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "hips",
+        "face": "angry"
+       }
+      ],
+      [
+       "bu",
+       {
+        "x": 0,
+        "s": 0.86,
+        "pose": "goalie",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 17",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "seventeen",
+        "to": "roberto"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "zero",
+     "snd": [
+      [
+       "kick",
+       "nobody",
+       0.8
+      ],
+      [
+       "crowd",
+       "zero",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 200,
+        "y": -120,
+        "w": 700,
+        "h": 440
+       }
+      ],
+      [
+       "ba",
+       {
+        "x": -280,
+        "s": 1,
+        "pose": [
+         [
+          "and",
+          "kick"
+         ],
+         [
+          "zero",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "and",
+          "focus"
+         ],
+         [
+          "zero",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bu",
+       {
+        "x": [
+         [
+          "and",
+          280
+         ],
+         [
+          "nobody",
+          280
+         ],
+         [
+          "zero",
+          170
+         ]
+        ],
+        "y": -10,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          "and",
+          "goalie"
+         ],
+         [
+          "nobody",
+          "dive"
+         ],
+         [
+          "zero#2",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          "and",
+          "focus"
+         ],
+         [
+          "zero",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 42,
+        "at": "nobody",
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         "nobody",
+         "zero",
+         [
+          -190,
+          -60
+         ],
+         [
+          60,
+          -300
+         ],
+         60
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 0",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "zero"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In {2006|two thousand six}, he's world champion. And that one year in goal? It became twenty-eight!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#FFB53A",
+       "#C25A08"
+      ]
+     },
+     "hit": "twenty-eight",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "champion",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bu",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": "lift",
+        "face": "yell"
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": 0,
+        "y": -790,
+        "s": 0.5
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "champion"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "28 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "twenty-eight"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later, he has a son. And he names him after his hero: Thomas. Because without Thomas N'Kono...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#7A4A2E"
+     },
+     "hit": "thomas",
+     "snd": [
+      [
+       "cc0:success-1",
+       "thomas",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bu",
+       {
+        "x": -150,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "thomas",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "kg",
+       {
+        "x": 230,
+        "s": 0.62,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "thomas",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THOMAS",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "thomas"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-buffon-s1.narrator.mp3",
+  "words": "st-buffon-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,65 +5,836 @@
  "id": "st-zidane-s1",
  "title": "The Referee MISSED the Most Famous Headbutt. #shorts",
  "summary": "World Cup final 2006: Zinedine Zidane headbutted Marco Materazzi in his last game. The referee did not see it. The fourth official did. In 2026 Zidane came back as the coach of France.",
- "tags": ["zinedine zidane", "marco materazzi", "world cup final 2006", "zidane headbutt", "france italy", "france coach 2026", "football stories", "soccer history"],
+ "tags": [
+  "zinedine zidane",
+  "marco materazzi",
+  "world cup final 2006",
+  "zidane headbutt",
+  "france italy",
+  "france coach 2026",
+  "football stories",
+  "soccer history"
+ ],
  "sources": [
   "The headbutt, the fourth official, Zidane today, and France against Italy in 2026 (TSN): https://www.tsn.ca/soccer/article/twenty-years-after-his-infamous-world-cup-final-headbutt-zidane-faces-italy-again-as-france-coach/"
  ],
- "thumbnail": {"words": [["HE MISSED", "white"], ["THIS?!", "yellow"]], "colors": ["#2A5FC8", "#0A1636"], "items": [["zi", {"x": -140, "s": 0.95, "pose": "push", "face": "angry"}], ["ref", {"x": 190, "s": 0.9, "flip": 1, "pose": "shrug", "face": "shy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "HE MISSED",
+    "white"
+   ],
+   [
+    "THIS?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2A5FC8",
+   "#0A1636"
+  ],
+  "items": [
+   [
+    "zi",
+    {
+     "x": -140,
+     "s": 0.95,
+     "pose": "push",
+     "face": "angry"
+    }
+   ],
+   [
+    "ref",
+    {
+     "x": 190,
+     "s": 0.9,
+     "flip": 1,
+     "pose": "shrug",
+     "face": "shy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "zi": {"base": "sc-blue", "c1": "#F4F6FB", "leg": "#F4F6FB", "sock": "#F4F6FB", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "10", "numc": "#2456C4", "skin": 1, "hat": "bald"},
-  "zc": {"base": "suit", "skin": 1, "hat": "bald"},
-  "ma": {"base": "sc-blue", "c1": "#2A5FC8", "leg": "#F4F6FB", "sock": "#2A5FC8", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "23", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
-  "it": {"base": "sc-blue", "c1": "#2A5FC8", "leg": "#F4F6FB", "sock": "#2A5FC8", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "5", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
-  "ref": {"base": "bk-ref", "skin": 1, "hairc": 0},
-  "r4": {"base": "bk-ref", "skin": 0, "hairc": 3}
+  "zi": {
+   "base": "sc-blue",
+   "c1": "#F4F6FB",
+   "leg": "#F4F6FB",
+   "sock": "#F4F6FB",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "10",
+   "numc": "#2456C4",
+   "skin": 1,
+   "hat": "bald"
+  },
+  "zc": {
+   "base": "suit",
+   "skin": 1,
+   "hat": "bald"
+  },
+  "ma": {
+   "base": "sc-blue",
+   "c1": "#2A5FC8",
+   "leg": "#F4F6FB",
+   "sock": "#2A5FC8",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "23",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0
+  },
+  "it": {
+   "base": "sc-blue",
+   "c1": "#2A5FC8",
+   "leg": "#F4F6FB",
+   "sock": "#2A5FC8",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "5",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0
+  },
+  "ref": {
+   "base": "bk-ref",
+   "skin": 1,
+   "hairc": 0
+  },
+  "r4": {
+   "base": "bk-ref",
+   "skin": 0,
+   "hairc": 3
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The most famous headbutt in history. And the referee didn't see it!", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "headbutt", "snd": [["cc0:dry-thud", "headbutt", 1], ["whistle", "referee", 0.4]], "items": [
-     ["ma", {"x": 130, "s": 1.05, "flip": 1, "pose": [[0, "stand"], ["headbutt", "omg"]], "face": [[0, "smug"], ["headbutt", "hurt"]], "r": [["headbutt", 0], ["history", 14]], "to": "and"}],
-     ["zi", {"x": [[0, -330], ["headbutt", -70]], "s": 1.02, "pose": [[0, "run"], ["headbutt", "crouch"]], "face": "angry", "to": "and"}],
-     ["ref", {"x": 0, "s": 1.1, "at": "and", "pose": "shrug", "face": "shy"}],
-     ["text", {"s": "BAM!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "headbutt", "to": "and"}],
-     ["text", {"s": "NOTHING?", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "didn't"}]]}]},
-  {"type": "toon", "narration": "The World Cup final, {2006|two thousand six}. France against Italy. The last game of Zinédine Zidane's life as a player. One to one. Extra time.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "snd": [["crowd", 0.2, 0.5]], "items": [
-     ["zi", {"x": -170, "s": 1.08, "pose": [[0, "hips"], ["last", "wave"]], "face": "focus"}],
-     ["it", {"x": 250, "s": 1.02, "flip": 1, "pose": "hips", "face": "angry"}],
-     ["text", {"s": "THE FINAL", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "final", "to": "last"}],
-     ["text", {"s": "LAST GAME", "x": 0, "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "last", "to": "one"}],
-     ["text", {"s": "1 : 1", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "one"}]]}]},
-  {"type": "toon", "narration": "Marco Materazzi pulls his shirt. They talk. Zidane walks away. Then he stops. He turns around. And... bam! Right in the chest.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "bam", "snd": [["cc0:clock-tick", "stops", 0.6], ["cc0:dry-thud", "bam", 1]], "items": [
-     ["ma", {"x": 200, "s": 1.05, "flip": 1, "pose": [[0, "grab"], ["talk", "shrug"], ["bam", "omg"]], "face": [[0, "smug"], ["bam", "hurt"]], "y": 0}],
-     ["zi", {"x": [[0, 60], ["walks", -60], ["stops", -330], ["turns", -330], ["bam", 10]], "s": 1.03, "flip": 0, "pose": [[0, "stand"], ["walks", "walk"], ["stops", "stand"], ["and", "run"], ["bam", "crouch"]], "face": [[0, "flat"], ["stops", "angry"]]}],
-     ["text", {"s": "...", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "stops", "to": "bam"}],
-     ["text", {"s": "BAM!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "bam"}]]}]},
-  {"type": "toon", "narration": "Materazzi is on the ground. The referee comes. What happened? He saw nothing! And his assistants? Nothing.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "nothing", "snd": [["whistle", "comes", 0.6]], "items": [
-     ["ma", {"x": -60, "y": -40, "s": 1, "pose": "lie", "face": "hurt"}],
-     ["ref", {"x": [[0, 480], ["comes", 250]], "s": 1.05, "flip": 1, "pose": [[0, "run"], ["what", "shrug"]], "face": [[0, "focus"], ["what", "worry"]]}],
-     ["text", {"s": "???", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "what", "to": "nothing"}],
-     ["text", {"s": "NOTHING", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "nothing"}]]}]},
-  {"type": "toon", "narration": "Only one man saw it. The fourth official, next to the field. He tells the referee. Red card! For the best player of all!", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "snd": [["cc0:pop-1", "saw", 0.6]], "items": [
-     ["r4", {"x": -120, "s": 1.06, "pose": [[0, "omg"], ["tells", "phone"]], "face": [[0, "shock"], ["tells", "yell"]]}],
-     ["text", {"s": "I SAW IT!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "saw"}]]},
-    {"at": "red", "bg": {"place": "pitch", "time": "night"}, "hit": "red", "snd": [["whistle", "red", 0.8], ["crowd", "card", 0.8]], "items": [
-     ["ref", {"x": -200, "s": 1.05, "pose": "up", "face": "focus"}],
-     ["card", {"x": -110, "y": -900, "s": 0.9, "col": "#D8262B"}],
-     ["zi", {"x": 220, "s": 1.03, "flip": 1, "pose": "down", "face": "sad"}],
-     ["text", {"s": "RED!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "red"}]]}]},
-  {"type": "toon", "narration": "Zidane walks off. Past the golden cup. And Italy becomes world champion.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "snd": [["cc0:stinger-serious-low", 0.2, 0.6]], "items": [
-     ["stage", {"x": 200, "y": 0, "w": 240, "h": 330, "col": "#22357E"}],
-     ["wcup", {"x": 200, "y": -460, "s": 0.7}],
-     ["zi", {"x": [[0, 260], ["end", -420]], "s": 1.05, "flip": 1, "pose": "walk", "face": "sad"}]]}]},
-  {"type": "toon", "narration": "Twenty years later, he's back. As the coach of France! And who comes to his first home game? Italy! Now everybody talks about...", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "italy", "snd": [["cc0:stinger-pizzicato-short", "italy", 0.7]], "items": [
-     ["zc", {"x": -170, "s": 1.08, "pose": [[0, "cross"], ["italy", "shrug"]], "face": [[0, "focus"], ["italy", "smug"]]}],
-     ["it", {"x": 240, "s": 1.03, "flip": 1, "at": "italy", "slide": "r", "pose": "hips", "face": "worry"}],
-     ["text", {"s": "2026", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "twenty", "to": "italy"}],
-     ["text", {"s": "ITALY!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "italy"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "The most famous headbutt in history. And the referee didn't see it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "headbutt",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "headbutt",
+       1
+      ],
+      [
+       "whistle",
+       "referee",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "ma",
+       {
+        "x": 130,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "headbutt",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "headbutt",
+          "hurt"
+         ]
+        ],
+        "r": [
+         [
+          "headbutt",
+          0
+         ],
+         [
+          "history",
+          14
+         ]
+        ],
+        "to": "and"
+       }
+      ],
+      [
+       "zi",
+       {
+        "x": [
+         [
+          0,
+          -330
+         ],
+         [
+          "headbutt",
+          -70
+         ]
+        ],
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "headbutt",
+          "crouch"
+         ]
+        ],
+        "face": "angry",
+        "to": "and"
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 0,
+        "s": 1.1,
+        "at": "and",
+        "pose": "shrug",
+        "face": "shy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "headbutt",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING?",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "didn't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The World Cup final, {2006|two thousand six}. France against Italy. The last game of Zinédine Zidane's life as a player. One to one. Extra time.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "crowd",
+       0.2,
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "zi",
+       {
+        "x": -170,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "last",
+          "wave"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "it",
+       {
+        "x": 250,
+        "s": 1.02,
+        "flip": 1,
+        "pose": "hips",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FINAL",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "final",
+        "to": "last"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LAST GAME",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "last",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Marco Materazzi pulls his shirt. They talk. Zidane walks away. Then he stops. He turns around. And... bam! Right in the chest.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "bam",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "stops",
+       0.6
+      ],
+      [
+       "cc0:dry-thud",
+       "bam",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "ma",
+       {
+        "x": 200,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "talk",
+          "shrug"
+         ],
+         [
+          "bam",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "bam",
+          "hurt"
+         ]
+        ],
+        "y": 0
+       }
+      ],
+      [
+       "zi",
+       {
+        "x": [
+         [
+          0,
+          60
+         ],
+         [
+          "walks",
+          -60
+         ],
+         [
+          "stops",
+          -330
+         ],
+         [
+          "turns",
+          -330
+         ],
+         [
+          "bam",
+          10
+         ]
+        ],
+        "s": 1.03,
+        "flip": 0,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "walks",
+          "walk"
+         ],
+         [
+          "stops",
+          "stand"
+         ],
+         [
+          "and",
+          "run"
+         ],
+         [
+          "bam",
+          "crouch"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "stops",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "stops",
+        "to": "bam"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "bam"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Materazzi is on the ground. The referee comes. What happened? He saw nothing! And his assistants? Nothing.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "nothing",
+     "snd": [
+      [
+       "whistle",
+       "comes",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ma",
+       {
+        "x": -60,
+        "y": -40,
+        "s": 1,
+        "pose": "lie",
+        "face": "hurt"
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": [
+         [
+          0,
+          480
+         ],
+         [
+          "comes",
+          250
+         ]
+        ],
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "what",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "what",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "???",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "what",
+        "to": "nothing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Only one man saw it. The fourth official, next to the field. He tells the referee. Red card! For the best player of all!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "saw",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "r4",
+       {
+        "x": -120,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "tells",
+          "phone"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "tells",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I SAW IT!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "saw"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "red",
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "red",
+     "snd": [
+      [
+       "whistle",
+       "red",
+       0.8
+      ],
+      [
+       "crowd",
+       "card",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ref",
+       {
+        "x": -200,
+        "s": 1.05,
+        "pose": "up",
+        "face": "focus"
+       }
+      ],
+      [
+       "card",
+       {
+        "x": -110,
+        "y": -900,
+        "s": 0.9,
+        "col": "#D8262B"
+       }
+      ],
+      [
+       "zi",
+       {
+        "x": 220,
+        "s": 1.03,
+        "flip": 1,
+        "pose": "down",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RED!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "red"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Zidane walks off. Past the golden cup. And Italy becomes world champion.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       0.2,
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 200,
+        "y": 0,
+        "w": 240,
+        "h": 330,
+        "col": "#22357E"
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": 200,
+        "y": -460,
+        "s": 0.7
+       }
+      ],
+      [
+       "zi",
+       {
+        "x": [
+         [
+          0,
+          260
+         ],
+         [
+          "end",
+          -420
+         ]
+        ],
+        "s": 1.05,
+        "flip": 1,
+        "pose": "walk",
+        "face": "sad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Twenty years later, he's back. As the coach of France! And who comes to his first home game? Italy! Now everybody talks about...",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "italy",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "italy",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "zc",
+       {
+        "x": -170,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "italy",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "italy",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "it",
+       {
+        "x": 240,
+        "s": 1.03,
+        "flip": 1,
+        "at": "italy",
+        "slide": "r",
+        "pose": "hips",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2026",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty",
+        "to": "italy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ITALY!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "italy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-zidane-s1.narrator.mp3",
+  "words": "st-zidane-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

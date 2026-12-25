@@ -5,68 +5,923 @@
  "id": "st-helmet-s1",
  "title": "He Shook Hands. Then He Remembers NOTHING. #shorts",
  "summary": "October 2006: Chelsea goalkeeper Petr Cech broke his skull in the first minute at Reading. Three months later he was back, with the helmet he wore for the rest of his career.",
- "tags": ["petr cech", "chelsea", "petr cech helmet", "reading 2006", "champions league 2012", "premier league goalkeeper", "football stories", "soccer history"],
+ "tags": [
+  "petr cech",
+  "chelsea",
+  "petr cech helmet",
+  "reading 2006",
+  "champions league 2012",
+  "premier league goalkeeper",
+  "football stories",
+  "soccer history"
+ ],
  "sources": [
   "The first minute, the surgery, two metal plates, three months, the helmet (Chelsea FC): https://www.chelseafc.com/en/news/article/petr-cech-column--reflections-on-my-head-injury-15-years-on",
   "The last memory is the handshake, and the doctors said it nearly killed him (FourFourTwo): https://www.fourfourtwo.com/news/i-dont-remember-fracturing-my-skull-the-last-memory-i-have-is-the-handshake-petr-cech-on-horror-injury",
   "His career and the 2012 final (Wikipedia): https://en.wikipedia.org/wiki/Petr_%C4%8Cech"
  ],
- "thumbnail": {"words": [["WHY THE", "white"], ["HELMET?", "yellow"]], "colors": ["#1F4FB8", "#0A1636"], "items": [["ch", {"x": -60, "s": 1.02, "pose": "arms", "face": "yell"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHY THE",
+    "white"
+   ],
+   [
+    "HELMET?",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1F4FB8",
+   "#0A1636"
+  ],
+  "items": [
+   [
+    "ch",
+    {
+     "x": -60,
+     "s": 1.02,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ce": {"base": "keeper", "c1": "#F28A1A", "num": "1", "skin": 0, "hairc": 3},
-  "ch": {"base": "keeper", "c1": "#F28A1A", "num": "1", "skin": 0, "hairc": 1, "hat": "leather", "hatc": "#2E3040"},
-  "re": {"base": "sc-blue", "c1": "#2456C4", "leg": "#F4F6FB", "sock": "#2456C4", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "10", "numc": "#F4F6FB", "skin": 0, "hairc": 6},
-  "dr": {"base": "man", "c1": "#3FA35B", "leg": "#3FA35B", "skin": 0, "hairc": 0},
-  "d2": {"base": "woman", "c1": "#3FA35B", "skin": 3, "hat": "bun", "hairc": 1},
-  "cp": {"base": "man", "c1": "#8FC8EE", "leg": "#8FC8EE", "skin": 0, "hairc": 3},
-  "ro": {"base": "sc-blue", "c1": "#D8262B", "leg": "#D8262B", "sock": "#D8262B", "sock2": "#D8262B", "cuff": "#D8262B", "num": "10", "numc": "#F4F6FB", "skin": 0, "hat": "bald"},
-  "j1": {"base": "sc-blue", "c1": "#1F4FB8", "leg": "#1F4FB8", "sock": "#F4F6FB", "sock2": "#1F4FB8", "cuff": "#1F4FB8", "num": "26", "numc": "#F4F6FB", "skin": 0, "hairc": 3}
+  "ce": {
+   "base": "keeper",
+   "c1": "#F28A1A",
+   "num": "1",
+   "skin": 0,
+   "hairc": 3
+  },
+  "ch": {
+   "base": "keeper",
+   "c1": "#F28A1A",
+   "num": "1",
+   "skin": 0,
+   "hairc": 1,
+   "hat": "leather",
+   "hatc": "#2E3040"
+  },
+  "re": {
+   "base": "sc-blue",
+   "c1": "#2456C4",
+   "leg": "#F4F6FB",
+   "sock": "#2456C4",
+   "sock2": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "num": "10",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 6
+  },
+  "dr": {
+   "base": "man",
+   "c1": "#3FA35B",
+   "leg": "#3FA35B",
+   "skin": 0,
+   "hairc": 0
+  },
+  "d2": {
+   "base": "woman",
+   "c1": "#3FA35B",
+   "skin": 3,
+   "hat": "bun",
+   "hairc": 1
+  },
+  "cp": {
+   "base": "man",
+   "c1": "#8FC8EE",
+   "leg": "#8FC8EE",
+   "skin": 0,
+   "hairc": 3
+  },
+  "ro": {
+   "base": "sc-blue",
+   "c1": "#D8262B",
+   "leg": "#D8262B",
+   "sock": "#D8262B",
+   "sock2": "#D8262B",
+   "cuff": "#D8262B",
+   "num": "10",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hat": "bald"
+  },
+  "j1": {
+   "base": "sc-blue",
+   "c1": "#1F4FB8",
+   "leg": "#1F4FB8",
+   "sock": "#F4F6FB",
+   "sock2": "#1F4FB8",
+   "cuff": "#1F4FB8",
+   "num": "26",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He shakes hands before the game. And after that, he remembers nothing. Because his skull is broken!", "shots": [
-    {"bg": {"place": "pitch", "time": "day"}, "hit": "because", "snd": [["cc0:pop-1", "hands", 0.5], ["cc0:stinger-serious-low", "because", 0.8]], "items": [
-     ["re", {"x": 170, "s": 1, "flip": 1, "pose": [[0, "hold"], ["remembers", "stand"]], "face": "happy", "to": "because"}],
-     ["ce", {"x": -150, "s": 1.05, "pose": [[0, "hold"], ["remembers", "cover"]], "face": [[0, "happy"], ["remembers", "shock"]]}],
-     ["text", {"s": "...?", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "remembers", "to": "because"}],
-     ["text", {"s": "BROKEN!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "because"}]]}]},
-  {"type": "toon", "narration": "October {2006|two thousand six}. Petr Čech is Chelsea's goalkeeper. In the very first minute, the ball rolls into his box.", "shots": [
-    {"bg": {"place": "pitch", "time": "day"}, "hit": "first", "snd": [["whistle", "first", 0.6]], "items": [
-     ["goal", {"x": 0, "y": -120, "w": 1000, "h": 520}],
-     ["ce", {"x": 0, "s": 1.06, "pose": [[0, "hips"], ["very", "goalie"]], "face": [[0, "smug"], ["very", "focus"]]}],
-     ["ball", {"kind": "soccer", "size": 46, "at": "ball", "spin": 8, "trail": 1, "fly": ["ball", "end", [-560, -60], [-160, -50], 10]}],
-     ["text", {"s": "MINUTE 1", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "first"}]]}]},
-  {"type": "toon", "narration": "He dives for it. A knee hits his head. And he stays down.", "shots": [
-    {"bg": {"place": "pitch", "time": "day"}, "hit": "knee", "snd": [["cc0:dry-thud", "knee", 1]], "items": [
-     ["ce", {"x": [[0, -120], ["dives", 40]], "y": [[0, 0], ["stays", -30]], "s": 1, "pose": [[0, "goalie"], ["dives", "dive"], ["stays", "lie"]], "face": [[0, "focus"], ["knee", "hurt"], ["stays", "sleep"]]}],
-     ["re", {"x": [[0, 520], ["knee", 250]], "s": 1.02, "flip": 1, "pose": [[0, "run"], ["stays", "omg"]], "face": [[0, "focus"], ["stays", "shock"]]}],
-     ["text", {"s": "OUCH!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "knee"}]]}]},
-  {"type": "toon", "narration": "The doctors put two metal plates in his skull. Later, they tell him: you almost died.", "shots": [
-    {"bg": {"place": "room", "wall": "#BFE0E8", "floor": "#8AB4C0"}, "snd": [["cc0:clock-tick", "plates", 0.6], ["cc0:clock-tick", "almost", 0.6]], "items": [
-     ["bed", {"x": -60, "y": 0, "s": 1.1}],
-     ["cp", {"x": -60, "y": -180, "s": 0.82, "pose": "lie", "face": "sleep"}],
-     ["dr", {"x": 300, "s": 1, "flip": 1, "pose": [[0, "hold"], ["later", "think"]], "face": "worry"}],
-     ["d2", {"x": 450, "s": 0.95, "flip": 1, "pose": "stand", "face": "worry"}],
-     ["text", {"s": "2 PLATES", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "two", "to": "later"}],
-     ["text", {"s": "SO CLOSE", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "almost"}]]}]},
-  {"type": "toon", "narration": "Will he ever play again? Three months later, he's back in goal! Against Liverpool. With a black helmet on his head.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "helmet", "snd": [["crowd", "back", 0.7]], "items": [
-     ["goal", {"x": 0, "y": -120, "w": 1000, "h": 520}],
-     ["ch", {"x": 0, "s": 1.08, "pose": [[0, "walk"], ["back", "goalie"], ["black", "hips"]], "face": [[0, "focus"], ["black", "smug"]]}],
-     ["text", {"s": "3 MONTHS", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "three", "to": "with"}],
-     ["text", {"s": "HELMET!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "helmet"}]]}]},
-  {"type": "toon", "narration": "And he never takes it off again. {2012|Twenty twelve}, the Champions League final. Arjen Robben shoots a penalty. Čech saves it! And Chelsea wins the cup.", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "saves", "snd": [["kick", "shoots", 0.8], ["crowd", "saves", 0.9]], "items": [
-     ["goal", {"x": 200, "y": -120, "w": 700, "h": 440}],
-     ["ch", {"x": [[0, 290], ["shoots", 290], ["saves", 170]], "y": -10, "s": 0.95, "flip": 1, "pose": [[0, "goalie"], ["shoots", "dive"], ["chelsea", "arms"]], "face": [[0, "focus"], ["chelsea", "scream"]]}],
-     ["ro", {"x": -270, "s": 1.02, "pose": [[0, "stand"], ["shoots", "kick"], ["saves", "omg"]], "face": [[0, "focus"], ["saves", "shock"]]}],
-     ["ball", {"kind": "soccer", "size": 42, "at": "shoots", "spin": 8, "trail": 1, "fly": ["shoots", "saves", [-180, -60], [60, -280], 30]}],
-     ["text", {"s": "THE FINAL", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "final", "to": "shoots"}],
-     ["text", {"s": "SAVED!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "saves"}],
-     ["confetti", {"at": "chelsea"}]]}]},
-  {"type": "toon", "narration": "He wears it for more than twelve years. Until his last game. And it all began when...", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "twelve", "items": [
-     ["ch", {"x": -150, "s": 1.06, "pose": [[0, "hips"], ["last", "wave"]], "face": "happy"}],
-     ["group", {"x": 240, "y": -360, "s": 1.1, "items": [["patch", {"x": 0, "y": -120, "w": 150, "h": 120, "col": "#1A1A22"}], ["stage", {"x": -120, "y": -10, "w": 50, "h": 130, "col": "#1A1A22"}], ["stage", {"x": 120, "y": -10, "w": 50, "h": 130, "col": "#1A1A22"}], ["stage", {"x": 0, "y": -120, "w": 26, "h": 90, "col": "#5A6478"}], ["stage", {"x": -70, "y": -120, "w": 22, "h": 70, "col": "#5A6478"}], ["stage", {"x": 70, "y": -120, "w": 22, "h": 70, "col": "#5A6478"}], ["stage", {"x": 0, "y": -20, "w": 220, "h": 80, "col": "#E8B48A"}]]}],
-     ["text", {"s": "12 YEARS", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "twelve"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He shakes hands before the game. And after that, he remembers nothing. Because his skull is broken!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "day"
+     },
+     "hit": "because",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "hands",
+       0.5
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "because",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "re",
+       {
+        "x": 170,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "remembers",
+          "stand"
+         ]
+        ],
+        "face": "happy",
+        "to": "because"
+       }
+      ],
+      [
+       "ce",
+       {
+        "x": -150,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "remembers",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "remembers",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...?",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "remembers",
+        "to": "because"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "bad",
+        "pop": 1,
+        "at": "because"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "October {2006|two thousand six}. Petr Čech is Chelsea's goalkeeper. In the very first minute, the ball rolls into his box.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "day"
+     },
+     "hit": "first",
+     "snd": [
+      [
+       "whistle",
+       "first",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -120,
+        "w": 1000,
+        "h": 520
+       }
+      ],
+      [
+       "ce",
+       {
+        "x": 0,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "very",
+          "goalie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "very",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 46,
+        "at": "ball",
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         "ball",
+         "end",
+         [
+          -560,
+          -60
+         ],
+         [
+          -160,
+          -50
+         ],
+         10
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MINUTE 1",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "first"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He dives for it. A knee hits his head. And he stays down.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "day"
+     },
+     "hit": "knee",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "knee",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "ce",
+       {
+        "x": [
+         [
+          0,
+          -120
+         ],
+         [
+          "dives",
+          40
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "stays",
+          -30
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "dives",
+          "dive"
+         ],
+         [
+          "stays",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "knee",
+          "hurt"
+         ],
+         [
+          "stays",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "re",
+       {
+        "x": [
+         [
+          0,
+          520
+         ],
+         [
+          "knee",
+          250
+         ]
+        ],
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "stays",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "stays",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUCH!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "knee"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The doctors put two metal plates in his skull. Later, they tell him: you almost died.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#BFE0E8",
+      "floor": "#8AB4C0"
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "plates",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "almost",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bed",
+       {
+        "x": -60,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "cp",
+       {
+        "x": -60,
+        "y": -180,
+        "s": 0.82,
+        "pose": "lie",
+        "face": "sleep"
+       }
+      ],
+      [
+       "dr",
+       {
+        "x": 300,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "later",
+          "think"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "d2",
+       {
+        "x": 450,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "stand",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 PLATES",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "later"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO CLOSE",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "almost"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Will he ever play again? Three months later, he's back in goal! Against Liverpool. With a black helmet on his head.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "helmet",
+     "snd": [
+      [
+       "crowd",
+       "back",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": -120,
+        "w": 1000,
+        "h": 520
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "back",
+          "goalie"
+         ],
+         [
+          "black",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "black",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 MONTHS",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "three",
+        "to": "with"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELMET!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "helmet"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he never takes it off again. {2012|Twenty twelve}, the Champions League final. Arjen Robben shoots a penalty. Čech saves it! And Chelsea wins the cup.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "saves",
+     "snd": [
+      [
+       "kick",
+       "shoots",
+       0.8
+      ],
+      [
+       "crowd",
+       "saves",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 200,
+        "y": -120,
+        "w": 700,
+        "h": 440
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": [
+         [
+          0,
+          290
+         ],
+         [
+          "shoots",
+          290
+         ],
+         [
+          "saves",
+          170
+         ]
+        ],
+        "y": -10,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "shoots",
+          "dive"
+         ],
+         [
+          "chelsea",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "chelsea",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "ro",
+       {
+        "x": -270,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "shoots",
+          "kick"
+         ],
+         [
+          "saves",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "saves",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 42,
+        "at": "shoots",
+        "spin": 8,
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "saves",
+         [
+          -180,
+          -60
+         ],
+         [
+          60,
+          -280
+         ],
+         30
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FINAL",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "final",
+        "to": "shoots"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAVED!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "saves"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "chelsea"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He wears it for more than twelve years. Until his last game. And it all began when...",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "twelve",
+     "items": [
+      [
+       "ch",
+       {
+        "x": -150,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "last",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 240,
+        "y": -360,
+        "s": 1.1,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -120,
+           "w": 150,
+           "h": 120,
+           "col": "#1A1A22"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -120,
+           "y": -10,
+           "w": 50,
+           "h": 130,
+           "col": "#1A1A22"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 120,
+           "y": -10,
+           "w": 50,
+           "h": 130,
+           "col": "#1A1A22"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -120,
+           "w": 26,
+           "h": 90,
+           "col": "#5A6478"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -70,
+           "y": -120,
+           "w": 22,
+           "h": 70,
+           "col": "#5A6478"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 70,
+           "y": -120,
+           "w": 22,
+           "h": 70,
+           "col": "#5A6478"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -20,
+           "w": 220,
+           "h": 80,
+           "col": "#E8B48A"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "12 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "twelve"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "st-helmet-s1.narrator.mp3",
+  "words": "st-helmet-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
