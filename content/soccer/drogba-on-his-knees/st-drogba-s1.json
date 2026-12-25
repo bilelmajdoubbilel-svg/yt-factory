@@ -1,0 +1,76 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-drogba-s1",
+ "title": "He Asked a WAR to Stop. On His KNEES. #shorts",
+ "summary": "October 2005: Ivory Coast reached its first World Cup in the middle of a civil war. Didier Drogba and his teammates went down on their knees and asked both sides to forgive each other.",
+ "tags": ["didier drogba", "ivory coast", "chelsea", "civil war", "world cup 2006", "peace", "football stories", "soccer history"],
+ "sources": [
+  "First World Cup, three years of civil war, 'we implore you on our knees', a fragile ceasefire, the game in Bouake, 5-0 (Goal): https://www.goal.com/en/lists/we-beg-you-on-our-knees-how-chelsea-legend-didier-drogba-helped-halt-a-civil-war/blt8aba42456980b635"
+ ],
+ "thumbnail": {"words": [["STOP", "white"], ["THE WAR!", "red"]], "colors": ["#F28A1E", "#5A1E0A"], "items": [["dd", {"x": -30, "s": 1.05, "pose": "kneel", "face": "scream"}]]},
+ "cast": {
+  "dd": {"base": "sc-blue", "c1": "#F28A1E", "leg": "#F28A1E", "sock": "#F28A1E", "sock2": "#F28A1E", "cuff": "#F28A1E", "num": "11", "numc": "#F4F6FB", "skin": "#6E4328", "hat": "long", "hairc": "#1E1614"},
+  "a1": {"base": "sc-blue", "c1": "#F28A1E", "leg": "#F28A1E", "sock": "#F28A1E", "sock2": "#F28A1E", "cuff": "#F28A1E", "num": "4", "numc": "#F4F6FB", "skin": "#6E4328", "hairc": "#1E1614"},
+  "a2": {"base": "sc-blue", "c1": "#F28A1E", "leg": "#F28A1E", "sock": "#F28A1E", "sock2": "#F28A1E", "cuff": "#F28A1E", "num": "19", "numc": "#F4F6FB", "skin": "#8A5636", "hat": "bald"},
+  "g1": {"base": "man", "skin": "#6E4328", "c1": "#5A6B3A", "leg": "#4A5A2E", "hat": "cap", "hatc": "#4A5A2E", "hairc": "#1E1614"},
+  "g2": {"base": "man", "skin": "#8A5636", "c1": "#9A7A4A", "leg": "#7A5E36", "hat": "cap", "hatc": "#7A5E36", "hairc": "#1E1614"},
+  "f1": {"base": "man2", "c1": "#F28A1E", "skin": "#6E4328", "hairc": "#1E1614"},
+  "f2": {"base": "woman", "c1": "#3FA35B", "skin": "#8A5636", "hairc": "#1E1614"},
+  "f3": {"base": "man", "c1": "#F4F6FB", "skin": "#6E4328", "hairc": "#1E1614"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A whole team goes down on its knees. They are begging for a war to stop.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B1A22", "floor": "#33302A", "lockers": "#4A0F16"}, "hit": ["down", "war"], "snd": [["cc0:impact-soft-1", "down", 0.7], ["cc0:stinger-serious-low", "war", 0.6]], "items": [
+     ["a1", {"x": -350, "s": 0.95, "pose": [[0, "stand"], ["down", "kneel"]], "face": "worry"}],
+     ["a2", {"x": 350, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["down", "kneel"]], "face": "worry"}],
+     ["dd", {"x": 0, "s": 1.05, "pose": [[0, "stand"], ["down", "kneel"]], "face": [[0, "focus"], ["begging", "hurt"]]}],
+     ["text", {"s": "PLEASE!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "begging", "to": "war"}],
+     ["text", {"s": "STOP!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "war"}]]}]},
+  {"type": "toon", "narration": "October {2005|two thousand five}. Didier Drogba and Ivory Coast reach their first World Cup. Everybody is dancing!", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "hit": "world", "snd": [["crowd", 0.2, 0.9]], "items": [
+     ["a1", {"x": -340, "s": 0.95, "pose": "cheer", "face": "yell"}],
+     ["dd", {"x": 0, "s": 1.03, "pose": "arms", "face": "yell"}],
+     ["a2", {"x": 340, "s": 0.95, "flip": 1, "pose": "cheer", "face": "yell"}],
+     ["confetti", {}],
+     ["text", {"s": "WORLD CUP!", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "world"}]]}]},
+  {"type": "toon", "narration": "But at home, there's a civil war. For three years, the country is cut in two.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A5A3A", "#2A1A14"]}, "hit": "cut", "snd": [["cc0:stinger-serious-low", 0.3, 0.6], ["boom", "cut", 0.7]], "items": [
+     ["g1", {"x": -250, "s": 1, "pose": "hips", "face": "angry"}],
+     ["g2", {"x": 250, "s": 1, "flip": 1, "pose": "hips", "face": "angry"}],
+     ["bolt", {"x": 0, "y": -420, "s": 1.1, "at": "cut", "pop": 1}],
+     ["text", {"s": "3 YEARS", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "So Drogba takes the microphone. The cameras are on. We beg you, on our knees, he says. Forgive each other!", "shots": [
+    {"bg": {"place": "room", "wall": "#6B1A22", "floor": "#33302A", "lockers": "#4A0F16"}, "hit": "forgive", "snd": [["cc0:switch-1", "cameras", 0.6]], "items": [
+     ["dd", {"x": -90, "s": 1.05, "pose": [[0, "stand"], ["we", "kneel"]], "face": [[0, "focus"], ["we", "hurt"], ["forgive", "yell"]]}],
+     ["camera", {"x": 330, "y": 0, "s": 1.1, "flip": 1, "at": "cameras"}],
+     ["bubble", {"s": "FORGIVE!", "x": 80, "y": -1060, "px": 150, "pop": 1, "at": "forgive"}]]}]},
+  {"type": "toon", "narration": "Weeks later, both sides agree to stop shooting. Not forever. But Drogba goes on.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#6FA8C8", "#2A4A6A"]}, "hit": "stop", "items": [
+     ["g1", {"x": -200, "s": 1, "pose": [[0, "hips"], ["stop", "hold"]], "face": [[0, "angry"], ["stop", "flat"]]}],
+     ["g2", {"x": 200, "s": 1, "flip": 1, "pose": [[0, "hips"], ["stop", "hold"]], "face": [[0, "angry"], ["stop", "flat"]]}],
+     ["text", {"s": "CEASEFIRE", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "stop"}]]},
+    {"at": "but", "bg": {"place": "street", "time": "day"}, "items": [
+     ["dd", {"x": 0, "s": 1.05, "pose": "walk", "face": "focus"}],
+     ["text", {"s": "NOT DONE", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "drogba"}]]}]},
+  {"type": "toon", "narration": "{2007|Two thousand seven}. He brings a big game to Bouaké, the city of the rebels. Five to nothing! And both sides cheer for the same team.", "shots": [
+    {"bg": {"place": "pitch", "time": "day"}, "hit": "five", "snd": [["crowd", "five", 0.8]], "items": [
+     ["dd", {"x": -60, "s": 1.03, "pose": [[0, "point"], ["five", "arms"]], "face": [[0, "focus"], ["five", "yell"]]}],
+     ["ball", {"kind": "soccer", "size": 44, "x": 120, "y": -40}],
+     ["text", {"s": "REBEL CITY", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "city", "to": "five"}],
+     ["text", {"s": "5 - 0", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "five"}]]},
+    {"at": "and", "bg": {"place": "pitch", "time": "day"}, "snd": [["crowd", "both", 1]], "items": [
+     ["f1", {"x": -330, "y": 20, "s": 0.94, "pose": "arms", "face": "yell"}],
+     ["f2", {"x": 0, "y": 20, "s": 0.94, "pose": "cheer", "face": "happy"}],
+     ["f3", {"x": 330, "y": 20, "s": 0.94, "pose": "arms", "face": "yell"}],
+     ["stage", {"x": 0, "y": 900, "w": 1500, "h": 1260, "col": "#F28A1E"}],
+     ["stage", {"x": 0, "y": -340, "w": 1500, "h": 30, "col": "#F4F6FB"}]]}]},
+  {"type": "toon", "narration": "Real peace takes many more years. But that day, the only shots are on goal...", "shots": [
+    {"bg": {"place": "pitch", "time": "day"}, "hit": "goal", "snd": [["kick", "shots", 0.8]], "items": [
+     ["goal", {"x": 200, "y": -120, "w": 700, "h": 440}],
+     ["dd", {"x": -230, "s": 1.02, "pose": [[0, "stand"], ["shots", "kick"]], "face": "focus"}],
+     ["ball", {"kind": "soccer", "size": 42, "at": "shots", "spin": 8, "trail": 1, "fly": ["shots", "goal", [-130, -60], [330, -430], 50]}],
+     ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "goal"}]]}]}
+ ]
+}

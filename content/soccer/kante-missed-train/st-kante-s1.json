@@ -1,0 +1,83 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-kante-s1",
+ "title": "A World Champion at Your Door. For CURRY. #shorts",
+ "summary": "September 2018: Chelsea's N'Golo Kante missed his train to Paris, met fans at a mosque and spent the evening at their house with curry, video games and football on TV.",
+ "tags": ["n'golo kante", "chelsea", "world cup 2018", "france", "premier league", "humble", "football stories", "soccer history"],
+ "sources": [
+  "The missed train, the mosque, the curry, the video games, the taxi home (Sky Sports): https://www.skysports.com/football/news/11668/11500709/ngolo-kante-spends-evening-with-fans-after-missing-train-to-paris",
+  "The evening with the fans (NBC Sports): https://www.nbcsports.com/soccer/news/video-ngolo-kantes-impromptu-evening-with-chelsea-fans"
+ ],
+ "thumbnail": {"words": [["DING DONG!", "yellow"], ["KANTÉ?!", "white"]], "colors": ["#1F4FC4", "#0A1236"], "items": [["nc", {"x": 150, "s": 0.95, "flip": 1, "pose": "wave", "face": "happy"}], ["f1", {"x": -150, "s": 0.95, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "ng": {"base": "sc-blue", "c1": "#1F4FC4", "leg": "#1F4FC4", "sock": "#F4F6FB", "sock2": "#1F4FC4", "cuff": "#1F4FC4", "num": "7", "numc": "#F4F6FB", "skin": "#6E4328", "hat": "bald"},
+  "nf": {"base": "sc-blue", "c1": "#26305E", "leg": "#F4F6FB", "sock": "#C2322B", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "13", "numc": "#F4F6FB", "skin": "#6E4328", "hat": "bald"},
+  "nc": {"base": "man", "c1": "#8A94A8", "leg": "#26232F", "skin": "#6E4328", "hat": "bald"},
+  "f1": {"base": "man", "c1": "#C2322B", "skin": 2, "hairc": 0},
+  "f2": {"base": "man2", "c1": "#3FA35B", "skin": 2, "hairc": 0},
+  "f3": {"base": "man", "c1": "#FFB53A", "skin": 2, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A World Cup winner misses his train. So he eats at a stranger's house.", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": ["misses", "eats"], "snd": [["cc0:error-buzz-soft", "misses", 0.6], ["cc0:success-bell", "eats", 0.6]], "items": [
+     ["f1", {"x": -210, "s": 1, "pose": [[0, "wave"], ["stranger's", "omg"]], "face": [[0, "happy"], ["stranger's", "shock"]]}],
+     ["nc", {"x": 200, "s": 1, "flip": 1, "pose": [[0, "omg"], ["eats", "hold"]], "face": [[0, "worry"], ["eats", "happy"]]}],
+     ["text", {"s": "MISSED IT!", "x": 0, "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "misses", "to": "so"}],
+     ["text", {"s": "DINNER?", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "eats"}]]}]},
+  {"type": "toon", "narration": "September {2018|twenty eighteen}. N'Golo Kanté just won the World Cup with France. Today, he won with Chelsea. Now he wants to go to Paris. But the train is gone!", "shots": [
+    {"bg": {"place": "pitch", "time": "night"}, "snd": [["crowd", "world", 0.8]], "hit": "world", "items": [
+     ["nf", {"x": -60, "s": 1.03, "pose": "arms", "face": "yell"}],
+     ["wcup", {"x": 300, "y": 0, "s": 1, "at": "world", "pop": 1}],
+     ["confetti", {"at": "world"}],
+     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "world"}]]},
+    {"at": "today", "bg": {"place": "pitch", "time": "grey"}, "items": [
+     ["ng", {"x": 0, "s": 1.05, "pose": "run", "face": "happy"}],
+     ["ball", {"kind": "soccer", "size": 44, "x": 140, "y": -40}],
+     ["text", {"s": "4 - 1", "x": 0, "y": -1110, "px": 270, "col": "good", "pop": 1, "at": "won"}]]},
+    {"at": "now", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#3A3E4E"}, "hit": "gone", "snd": [["cc0:whoosh-long-2s", "train", 0.6], ["cc0:error-buzz-soft", "gone", 0.6]], "items": [
+     ["nc", {"x": [["now", -300], ["gone", -80]], "s": 1.02, "pose": [["now", "run"], ["gone", "omg"]], "face": [["now", "focus"], ["gone", "shock"]]}],
+     ["clock", {"x": 320, "y": -700, "s": 0.8}],
+     ["text", {"s": "GONE!", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "gone"}]]}]},
+  {"type": "toon", "narration": "So what now? A hotel? A private jet? No. He looks for the nearest mosque.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "hit": "no", "items": [
+     ["nc", {"x": 0, "s": 1.05, "pose": [[0, "think"], ["no", "shrug"], ["looks", "walk"]], "face": [[0, "worry"], ["no", "smug"]]}],
+     ["text", {"s": "HOTEL?", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "hotel", "to": "private"}],
+     ["text", {"s": "JET?", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "jet", "to": "no"}],
+     ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "There, he meets some fans. One says, come to our house! We have curry. And Kanté says, okay.", "shots": [
+    {"bg": {"place": "room", "wall": "#3F8A7A", "floor": "#C9A46A", "panels": 1}, "hit": "okay", "snd": [["cc0:pop-1", "curry", 0.6], ["cc0:success-bell", "okay", 0.6]], "items": [
+     ["f1", {"x": -300, "s": 0.98, "pose": [[0, "omg"], ["come", "point"]], "face": [[0, "shock"], ["come", "happy"]]}],
+     ["nc", {"x": 230, "s": 1, "flip": 1, "pose": [[0, "wave"], ["okay", "up"]], "face": "happy"}],
+     ["bubble", {"s": "CURRY?", "x": -100, "y": -1060, "px": 150, "pop": 1, "at": "curry", "to": "kanté"}],
+     ["bubble", {"s": "OKAY!", "x": 80, "y": -1060, "px": 165, "pop": 1, "tail": 1, "at": "okay"}]]}]},
+  {"type": "toon", "narration": "So they eat. They play video games on the sofa. Then football highlights start on TV. And who's playing? Kanté!", "shots": [
+    {"bg": {"place": "room", "wall": "#5A7A9A", "floor": "#6E4A34"}, "hit": "eat", "items": [
+     ["f2", {"x": -300, "y": -10, "s": 0.95, "pose": "sit", "face": "happy"}],
+     ["nc", {"x": 0, "y": -10, "s": 0.95, "pose": "sit", "face": "happy"}],
+     ["f3", {"x": 300, "y": -10, "s": 0.95, "flip": 1, "pose": "sit", "face": "happy"}],
+     ["table", {"x": 0, "y": 30, "w": 900, "h": 210}],
+     ["group", {"x": -280, "y": -190, "s": 1, "items": [["patch", {"x": 0, "y": -20, "w": 130, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -34, "w": 104, "h": 26, "col": "#D9822B"}], ["patch", {"x": -30, "y": -44, "w": 26, "h": 14, "col": "#8A4A1A"}], ["patch", {"x": 34, "y": -38, "w": 28, "h": 14, "col": "#8A4A1A"}], ["patch", {"x": 8, "y": -52, "w": 20, "h": 10, "col": "#4FA35B"}]]}],
+     ["group", {"x": 0, "y": -190, "s": 1, "items": [["patch", {"x": 0, "y": -20, "w": 130, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -34, "w": 104, "h": 26, "col": "#D9822B"}], ["patch", {"x": -30, "y": -44, "w": 26, "h": 14, "col": "#8A4A1A"}], ["patch", {"x": 34, "y": -38, "w": 28, "h": 14, "col": "#8A4A1A"}], ["patch", {"x": 8, "y": -52, "w": 20, "h": 10, "col": "#4FA35B"}]]}],
+     ["group", {"x": 280, "y": -190, "s": 1, "items": [["patch", {"x": 0, "y": -20, "w": 130, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -34, "w": 104, "h": 26, "col": "#D9822B"}], ["patch", {"x": -30, "y": -44, "w": 26, "h": 14, "col": "#8A4A1A"}], ["patch", {"x": 34, "y": -38, "w": 28, "h": 14, "col": "#8A4A1A"}], ["patch", {"x": 8, "y": -52, "w": 20, "h": 10, "col": "#4FA35B"}]]}],
+     ["text", {"s": "YUM!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "eat"}]]},
+    {"at": "then", "bg": {"place": "room", "wall": "#5A7A9A", "floor": "#6E4A34"}, "hit": "kanté", "snd": [["crowd", "highlights", 0.4]], "items": [
+     ["stage", {"x": -190, "y": 0, "w": 560, "h": 150, "col": "#C2322B"}],
+     ["stage", {"x": -190, "y": -120, "w": 560, "h": 190, "col": "#A8262E"}],
+     ["f2", {"x": -330, "y": -10, "s": 0.95, "pose": "sit", "face": [["then", "happy"], ["who's", "shock"]]}],
+     ["nc", {"x": -70, "y": -10, "s": 0.95, "pose": "sit", "face": [["then", "happy"], ["kanté", "shy"]]}],
+     ["stage", {"x": 370, "y": 0, "w": 260, "h": 200, "col": "#5A3A1E"}],
+     ["tv", {"x": 370, "y": -300, "s": 0.38}],
+     ["stage", {"x": 362, "y": -375, "w": 200, "h": 130, "col": "#3FA35B", "at": "kanté"}],
+     ["ng", {"x": 362, "y": -382, "s": 0.13, "pose": "run", "at": "kanté"}],
+     ["text", {"s": "THAT'S ME!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "kanté"}]]}]},
+  {"type": "toon", "narration": "True definition of being humble, one fan writes. Then he takes a taxi home. So, if somebody rings tonight, open the door...", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "hit": "rings", "snd": [["ring", "rings", 0.6]], "items": [
+     ["f1", {"x": -330, "s": 0.95, "pose": "wave", "face": "happy"}],
+     ["nc", {"x": 20, "s": 1, "pose": [[0, "wave"], ["taxi", "walk"]], "face": "happy"}],
+     ["car", {"x": 560, "y": 16, "s": 1.1, "col": "#26232F", "at": "taxi"}],
+     ["text", {"s": "HUMBLE", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "humble", "to": "so"}],
+     ["text", {"s": "DING DONG!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "rings"}]]}]}
+ ]
+}

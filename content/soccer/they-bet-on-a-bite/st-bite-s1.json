@@ -1,0 +1,72 @@
+{
+ "format": "short",
+ "channel": "soccer",
+ "mood": "bright",
+ "id": "st-bite-s1",
+ "title": "167 People Bet He Would BITE Somebody. #shorts",
+ "summary": "World Cup 2014: a betting site offered 175 to 1 that Luis Suarez would bite somebody. 167 people took it. Then came Uruguay against Italy and Giorgio Chiellini.",
+ "tags": ["luis suarez", "suarez bite", "giorgio chiellini", "world cup 2014", "uruguay", "italy", "football stories", "soccer history"],
+ "sources": [
+  "167 winners, 175 to 1, the biggest win of 3,300 dollars in Norway, two earlier bans (CBS News): https://www.cbsnews.com/chicago/news/167-people-won-bet-that-suarez-would-bite-someone-at-the-world-cup",
+  "The bite that paid (NPR): https://www.npr.org/sections/thetwo-way/2014/06/25/325478364/suarez-bite-controversy-pays-off-for-gamblers"
+ ],
+ "thumbnail": {"words": [["CHOMP!", "red"], ["175 : 1", "yellow"]], "colors": ["#2A6AA8", "#0A1A3A"], "items": [["su", {"x": -150, "s": 0.95, "pose": "grab", "face": "scream"}], ["ch", {"x": 150, "s": 0.95, "flip": 1, "pose": "omg", "face": "hurt"}]]},
+ "cast": {
+  "su": {"base": "sc-blue", "c1": "#6FB4E8", "leg": "#26232F", "sock": "#26232F", "sock2": "#26232F", "cuff": "#26232F", "num": "9", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "ch": {"base": "sc-blue", "c1": "#2456C4", "leg": "#F4F6FB", "sock": "#2456C4", "sock2": "#F4F6FB", "cuff": "#F4F6FB", "num": "3", "numc": "#F4F6FB", "skin": 0, "hat": "bald"},
+  "ref": {"base": "bk-ref", "skin": 1, "hairc": 0},
+  "b1": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 3},
+  "b2": {"base": "woman", "c1": "#FFD23A", "skin": 0},
+  "b3": {"base": "man2", "c1": "#3FA35B", "skin": 2, "hairc": 0},
+  "boss": {"base": "suit", "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "One hundred sixty-seven people bet on a bite. And they all win!", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": ["bite", "win"], "snd": [["cc0:cash-register-cha-ching", "win", 0.7], ["crowd", "win", 0.6]], "items": [
+     ["b1", {"x": -340, "s": 0.96, "pose": [[0, "stand"], ["win", "arms"]], "face": [[0, "worry"], ["win", "yell"]]}],
+     ["b2", {"x": 0, "s": 0.96, "pose": [[0, "think"], ["win", "cheer"]], "face": [[0, "worry"], ["win", "happy"]]}],
+     ["b3", {"x": 340, "s": 0.96, "flip": 1, "pose": [[0, "stand"], ["win", "arms"]], "face": [[0, "worry"], ["win", "yell"]]}],
+     ["text", {"s": "BITE?!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "bite", "to": "win"}],
+     ["text", {"s": "WE WON!", "x": 0, "y": -1110, "px": 210, "col": "good", "pop": 1, "at": "win"}],
+     ["confetti", {"at": "win"}]]}]},
+  {"type": "toon", "narration": "Before the World Cup {2014|twenty fourteen}, a betting site asks something crazy. Will Luis Suárez bite somebody? Because he did it before. Twice!", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "items": [
+     ["boss", {"x": -200, "s": 1, "pose": [[0, "think"], ["will", "point"]], "face": [[0, "smug"], ["will", "happy"]]}],
+     ["paper", {"x": 230, "y": -620, "w": 440, "h": 620, "head": "BET", "px": 110, "rows": 3}],
+     ["bubble", {"s": "WILL HE BITE?", "x": -60, "y": -1080, "px": 110, "pop": 1, "at": "will"}]]},
+    {"at": "because", "bg": {"place": "pitch", "time": "grey"}, "hit": "twice", "snd": [["cc0:stinger-pizzicato-short", "twice", 0.6]], "items": [
+     ["su", {"x": 0, "s": 1.05, "pose": [["because", "shrug"], ["twice", "cover"]], "face": [["because", "shy"], ["twice", "shy"]]}],
+     ["text", {"s": "x 2", "x": 0, "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "twice"}]]}]},
+  {"type": "toon", "narration": "If it happens, you get one hundred seventy-five times your money.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "hit": "seventy-five", "snd": [["cc0:coin-clink", "get", 0.6]], "items": [
+     ["b1", {"x": -220, "s": 1, "pose": [[0, "think"], ["money", "up"]], "face": [[0, "worry"], ["money", "happy"]]}],
+     ["coin", {"x": 250, "y": -420, "size": 130, "a": "$", "b": "$", "spin": 0, "at": "get"}],
+     ["num", {"v": [["one", 0], ["seventy-five", 175]], "fmt": "x #", "x": 0, "y": -1110, "px": 280, "col": "good", "at": "one"}]]}]},
+  {"type": "toon", "narration": "Uruguay against Italy. Ten minutes to go. Suárez runs into Giorgio Chiellini. And... no. He didn't. Yes. He did!", "shots": [
+    {"bg": {"place": "pitch", "time": "day"}, "hit": ["and", "yes"], "snd": [["cc0:dry-thud", "and", 0.9], ["crowd", "yes", 0.8]], "items": [
+     ["ch", {"x": 190, "s": 1, "flip": 1, "pose": [[0, "stand"], ["and", "omg"]], "face": [[0, "focus"], ["and", "hurt"]]}],
+     ["su", {"x": [["start", -420], ["runs", -300], ["and", -40]], "s": 1, "pose": [[0, "run"], ["into", "grab"], ["yes", "cover"]], "face": [[0, "focus"], ["into", "yell"], ["yes", "shy"]]}],
+     ["text", {"s": "CHOMP!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "and", "to": "didn't"}],
+     ["text", {"s": "YES, HE DID", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "yes"}]]}]},
+  {"type": "toon", "narration": "Chiellini pulls his shirt down. Look at my shoulder! Suárez sits there, and holds his teeth. And the referee? He saw nothing.", "shots": [
+    {"bg": {"place": "pitch", "time": "day"}, "items": [
+     ["ch", {"x": -250, "s": 1, "pose": [[0, "up"], ["look", "point"]], "face": "yell"}],
+     ["su", {"x": 230, "y": 0, "s": 0.95, "flip": 1, "pose": [[0, "kneel"], ["holds", "cover"]], "face": "hurt"}],
+     ["bubble", {"s": "LOOK!", "x": -60, "y": -1070, "px": 150, "pop": 1, "at": "look", "to": "holds"}],
+     ["text", {"s": "MY TEETH!", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "holds"}]]},
+    {"at": "and#2", "bg": {"place": "pitch", "time": "day"}, "snd": [["whistle", "referee", 0.5]], "items": [
+     ["ref", {"x": 0, "s": 1.05, "pose": "shrug", "face": "shy"}],
+     ["text", {"s": "NOTHING", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "saw"}]]}]},
+  {"type": "toon", "narration": "But somebody in Norway is very happy. Three thousand three hundred dollars!", "shots": [
+    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "hit": "three", "snd": [["cc0:cash-register-cha-ching", "three", 0.7]], "items": [
+     ["b1", {"x": -190, "s": 1.02, "pose": [[0, "think"], ["very", "arms"]], "face": [[0, "shock"], ["very", "yell"]]}],
+     ["bill", {"x": 250, "y": -420, "s": 1.2, "at": "three"}],
+     ["text", {"s": "$3,300", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "And Suárez? Four months without football. For the strangest bet of that World Cup...", "shots": [
+    {"bg": {"place": "pitch", "time": "grey"}, "hit": "four", "snd": [["cc0:error-buzz-soft", "four", 0.6]], "items": [
+     ["stage", {"x": -30, "y": 0, "w": 420, "h": 150, "col": "#8A5A34"}],
+     ["su", {"x": -60, "y": -10, "s": 1, "pose": "sit", "face": "sad"}],
+     ["calendar", {"x": 320, "y": -420, "s": 1.1, "top": "BAN", "big": "4"}],
+     ["text", {"s": "4 MONTHS", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "four"}]]}]}
+ ]
+}
