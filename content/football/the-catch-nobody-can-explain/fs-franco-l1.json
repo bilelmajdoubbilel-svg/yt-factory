@@ -1,0 +1,640 @@
+{
+ "format": "long",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-franco-l1",
+ "title": "The Greatest NFL Play Ever. Nobody Knows If It Was LEGAL",
+ "summary": "The man who made it does not remember it. The owner missed it in an elevator. And the only man who knows the truth had goldfish in his shoes and says: I'll never tell. The true story of the Immaculate Reception, Franco's Italian Army and the football that spent forty years in a safe.",
+ "intro_chapter": "Nobody saw it",
+ "tags": ["immaculate reception", "franco harris", "pittsburgh steelers", "oakland raiders", "frenchy fuqua", "jack tatum", "terry bradshaw", "john madden", "art rooney", "nfl history", "greatest nfl plays", "football documentary"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 2, "mood": "bright"}, {"scene": 7, "mood": "vintage"}, {"scene": 9, "mood": "drive"}, {"scene": 15, "mood": "drive"}, {"scene": 21, "mood": "tension"}, {"scene": 29, "mood": "bright"}, {"scene": 39, "mood": "vintage"}, {"scene": 45, "mood": "bright"}],
+ "sources": [
+  "The play, the rule, the phone call to the press box, the blackout, the physicist, the retired number (Wikipedia): https://en.wikipedia.org/wiki/Immaculate_Reception",
+  "Jim Baker and the ball: the tickets, the nephew, the cake, $150,000, the safe, 'adopt Franco' (Grantland): https://grantland.com/features/the-immaculate-reception-franco-harris-pittsburgh-steelers-owners-ball-play/",
+  "Franco's mother and the Ave Maria, 'Frenchy, keep it to yourself', the towel, the statue next to George Washington (NFL.com): https://amp.nfl.com/news/controversies-bitterness-and-the-mythology-behind-the-nfl-s-greatest-play",
+  "Franco's Italian Army: the cannon, the wine in the bread, General Sinatra (Heinz History Center): https://www.heinzhistorycenter.org/blog/itll-take-an-army-francos-italian-army-fifty-years-later/",
+  "Frenchy Fuqua's cape, cane and goldfish heels (NFL.com): https://www.nfl.com/100/originals/100-greatest/characters-79",
+  "Fuqua: 'I'll never tell' (Andscape): https://andscape.com/features/pittsburgh-steelers-john-frenchy-fuqua-reflects-on-franco-harris-50-years-of-friendship-and-the-immaculate-reception/",
+  "The Raiders remember: footsteps, Tatum's smile, Madden's film on the dining room wall, 'I guess I did' (Raiders.com, 2022): https://www.raiders.com/news/fifty-years-raiders-oral-history-immaculate-reception-steelers-nfl-franco-harris",
+  "'I remember nothing', ten minutes, the drive to other towns (Steelers.com): https://www.steelers.com/news/greatest-play-turns-40-today-9168308",
+  "Art Rooney in the elevator (Pro Football Hall of Fame): https://profootballhof.com/news/elevator-panel-from-three-rivers-stadium",
+  "Harris and Villapiano, the call every December 23 (ESPN, 2022): https://africa.espn.com/nfl/story/_/id/35306819/harris-villapiano-immaculate-reception-1972",
+  "Four decades without a playoff win, the name of the play (The Spokesman-Review, 2022): https://spokesman.com/stories/2022/dec/23/remembering-franco-harriss-immaculate-reception-th",
+  "The ball today (CBS Pittsburgh, 2023): https://www.cbsnews.com/pittsburgh/news/immaculate-reception-ball-finds-permanent-home-thanks-to-troy-polamalu-and-joe-hardy-friendship",
+  "The beer made from the ball (TribLive, 2026): https://community.triblive.com/news/4017599"
+ ],
+ "thumbnail": {"words": [["I'LL NEVER", "white"], ["TELL!", "yellow"]], "colors": ["#6A3AB0", "#1E0E40"], "items": [["fuqb", {"x": 84, "s": 1, "pose": "up", "face": "smug"}]], "back": [["ball", {"kind": "football", "size": 110, "x": -95, "y": -690}]]},
+ "cast": {
+  "har": {"base": "fb-black", "c1": "#26262E", "leg": "#F2B51E", "sock": "#26262E", "hatc": "#26262E", "hats": "#F2B51E", "numc": "#F4F6FB", "num": "32", "skin": 3},
+  "harb": {"base": "man", "c1": "#F2B51E", "leg": "#3A3E4E", "skin": 3, "hairc": 1, "beard": 1},
+  "fuq": {"base": "fb-black", "c1": "#26262E", "leg": "#F2B51E", "sock": "#26262E", "hatc": "#26262E", "hats": "#F2B51E", "numc": "#F4F6FB", "num": "33", "skin": 4},
+  "fuqb": {"base": "man", "c1": "#7A4AB8", "leg": "#5A3A8A", "skin": 4, "hairc": 1, "hat": "fedora", "hatc": "#8E5AC8"},
+  "ter": {"base": "fb-black", "c1": "#26262E", "leg": "#F2B51E", "sock": "#26262E", "hatc": "#26262E", "hats": "#F2B51E", "numc": "#F4F6FB", "num": "12", "skin": 0},
+  "st1": {"base": "fb-black", "c1": "#26262E", "leg": "#F2B51E", "sock": "#26262E", "hatc": "#26262E", "hats": "#F2B51E", "numc": "#F4F6FB", "num": "75", "skin": 4, "k": 1.12},
+  "tat": {"base": "fb-white", "c1": "#F4F6FB", "leg": "#C9CED8", "sock": "#26262E", "hatc": "#C9CED8", "hats": "#26262E", "numc": "#26262E", "num": "31", "skin": 4, "k": 1.06},
+  "ra1": {"base": "fb-white", "c1": "#F4F6FB", "leg": "#C9CED8", "sock": "#26262E", "hatc": "#C9CED8", "hats": "#26262E", "numc": "#26262E", "num": "83", "skin": 0, "k": 1.12},
+  "ra2": {"base": "fb-white", "c1": "#F4F6FB", "leg": "#C9CED8", "sock": "#26262E", "hatc": "#C9CED8", "hats": "#26262E", "numc": "#26262E", "num": "78", "skin": 4, "k": 1.12},
+  "ra1b": {"base": "fb-white", "c1": "#F4F6FB", "leg": "#C9CED8", "sock": "#26262E", "hatc": "#C9CED8", "hats": "#26262E", "numc": "#26262E", "num": "49", "hat": "", "skin": 0, "hairc": 3},
+  "sta": {"base": "fb-white", "c1": "#F4F6FB", "leg": "#C9CED8", "sock": "#26262E", "hatc": "#C9CED8", "hats": "#26262E", "numc": "#26262E", "num": "12", "skin": 0},
+  "vil": {"base": "fb-white", "c1": "#F4F6FB", "leg": "#C9CED8", "sock": "#26262E", "hatc": "#C9CED8", "hats": "#26262E", "numc": "#26262E", "num": "41", "skin": 0},
+  "vib": {"base": "man", "c1": "#5A6472", "leg": "#3A4A6A", "skin": 0, "hairc": 5},
+  "ref": {"base": "ref", "skin": 0, "hairc": 3},
+  "re2": {"base": "ref", "skin": 0, "hairc": 1},
+  "re3": {"base": "ref", "skin": 0, "hairc": 4},
+  "bos": {"base": "suit", "c1": "#4A5A7A", "leg": "#26304A", "tie": "#C8262E", "skin": 0, "hairc": 1},
+  "mad": {"base": "man", "c1": "#26262E", "leg": "#5A6472", "skin": 0, "hairc": 4, "fat": 1},
+  "madb": {"base": "man", "c1": "#5A7A9A", "leg": "#4A4E5E", "skin": 0, "hairc": 4, "fat": 1},
+  "roo": {"base": "suit", "c1": "#4A4E5E", "leg": "#3A3E4E", "tie": "#C8262E", "skin": 0, "hairc": 5},
+  "gin": {"base": "woman", "c1": "#C8408A", "leg": "#4A3A6A", "skin": 0, "hat": "bun", "hairc": 1},
+  "dad": {"base": "man", "c1": "#5A6A3A", "leg": "#4A5A2E", "skin": 4, "hairc": 1},
+  "tony": {"base": "man", "c1": "#E9EDF4", "leg": "#5A6472", "skin": 0, "hairc": 1, "fat": 1},
+  "vento": {"base": "man", "c1": "#C8262E", "leg": "#5A6472", "skin": 0, "hairc": 1},
+  "sol1": {"base": "man", "c1": "#5A6A3A", "leg": "#4A5A2E", "skin": 0, "hairc": 1, "hat": "leather", "hatc": "#5A6A3A"},
+  "sol2": {"base": "man", "c1": "#4A7A4A", "leg": "#4A5A2E", "skin": 0, "hairc": 3, "hat": "leather", "hatc": "#5A6A3A"},
+  "sin": {"base": "suit", "c1": "#26304E", "leg": "#26304E", "tie": "#F0902A", "skin": 0, "hairc": 5, "hat": "leather", "hatc": "#5A6A3A"},
+  "bak": {"base": "man", "c1": "#8A5A34", "leg": "#3A4A6A", "skin": 0, "hairc": 1},
+  "bob": {"base": "kid", "c1": "#3A6A9A", "skin": 0, "hairc": 3},
+  "pro": {"base": "man", "c1": "#8A7A5A", "leg": "#4A4E5E", "skin": 0, "hairc": 5},
+  "prs": {"base": "man", "c1": "#F2B51E", "leg": "#26262E", "skin": 0, "hairc": 5, "hat": "toque", "hatc": "#26262E"},
+  "rep": {"base": "man", "c1": "#5AAA8A", "leg": "#3A3E4E", "skin": 0, "hairc": 1},
+  "ord": {"base": "man", "c1": "#26262E", "leg": "#3A4A6A", "skin": 0, "hairc": 3},
+  "cop": {"base": "suit", "c1": "#C8902A", "leg": "#5A4A3A", "tie": "#C8262E", "skin": 0, "hairc": 1},
+  "rich": {"base": "suit", "c1": "#2A6A4A", "leg": "#26304A", "tie": "#F2B51E", "skin": 0, "hairc": 5, "fat": 1},
+  "off": {"base": "suit", "c1": "#26262E", "leg": "#26262E", "tie": "#F2B51E", "skin": 0, "hairc": 1},
+  "bre": {"base": "man", "c1": "#6A8A4A", "leg": "#3A3E4E", "skin": 0, "hairc": 5},
+  "vfa": {"base": "suit", "c1": "#6A4A3A", "leg": "#3A3E4E", "tie": "#2A6A4A", "skin": 0, "hairc": 5},
+  "was": {"base": "man", "c1": "#2A4A8A", "leg": "#E9E2CC", "skin": 0, "hairc": 5},
+  "g1": {"base": "man", "c1": "#F2B51E", "leg": "#3A3E4E", "skin": 0, "hairc": 3, "hat": "toque", "hatc": "#26262E"},
+  "g2": {"base": "woman", "c1": "#26262E", "leg": "#3A3E4E", "skin": 4, "hat": "long", "hairc": 1},
+  "g3": {"base": "man", "c1": "#8A94A8", "leg": "#3A3E4E", "skin": 4, "hairc": 1, "hat": "toque", "hatc": "#F2B51E"},
+  "g4": {"base": "woman", "c1": "#F2B51E", "leg": "#3A3E4E", "skin": 0, "hat": "long", "hairc": 4}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This is the most famous play, in the history of football. And the man who made it, doesn't remember it. The man who owns the team, didn't see it. And the only man who knows the truth, says: I'll never tell.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", 0.1, 0.9], ["cc0:stinger-hit-short", "famous", 0.6]], "items": [
+     ["har", {"x": [[0, -700], ["famous", -60]], "s": 1.18, "pose": "run", "face": "focus"}],
+     ["ball", {"kind": "football", "size": 56, "x": 40, "y": -420, "at": 0.1, "to": 0.6}],
+     ["text", {"s": "THE CATCH", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "famous"}]]},
+    {"at": "and#1", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "remember", 0.5]], "items": [
+     ["harb", {"x": 0, "s": 1.18, "pose": [[0, "think"], ["remember", "shrug"]], "face": [[0, "focus"], ["remember", "shy"]]}],
+     ["text", {"s": "NO IDEA.", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "remember"}]]},
+    {"at": "the#5", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "see", 0.4]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 0.87, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 1010, "col": "#5A6472"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 920, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 12, "h": 920, "col": "#26232F"}], ["stage", {"x": 0, "y": -945, "w": 200, "h": 54, "col": "#26232F"}], ["patch", {"x": -40, "y": -972, "w": 16, "h": 16, "col": "#FF5A3A"}], ["patch", {"x": 40, "y": -972, "w": 16, "h": 16, "col": "#3A3E4E"}]]}],
+     ["text", {"s": "WHERE IS HE?", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "see"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-sax-short", "never", 0.7]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1.14, "items": [["patch", {"x": 0, "y": -320, "w": 262, "h": 312, "col": "#26232F"}], ["patch", {"x": 0, "y": -320, "w": 250, "h": 300, "col": "#B79AE0"}], ["patch", {"x": 0, "y": -320, "w": 205, "h": 262, "col": "#9A78CC"}], ["fuqb", {"x": 0, "s": 1, "pose": "hips", "face": "smug"}], ["stage", {"x": 160, "y": 0, "w": 20, "h": 430, "col": "#F2B51E"}], ["patch", {"x": 160, "y": -440, "w": 30, "h": 30, "col": "#F2B51E"}]]}],
+     ["text", {"s": "MY SECRET!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "And the ball? It spent forty years, in the safe of a man who sells insurance. This is the story of a miracle, that maybe wasn't even allowed. Of an army, with wine in its bread. And of a phone call, that never stops.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "safe", 0.6]], "items": [
+     ["group", {"x": -260, "y": 0, "s": 1.2, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 700, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 540, "h": 620, "col": "#26232F"}]]}],
+     ["ball", {"kind": "football", "size": 150, "x": -260, "y": -330}],
+     ["bak", {"x": 420, "s": 1.1, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "MINE!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "safe"}]]},
+    {"at": "this", "bg": {"place": "plain", "cols": ["#8FB8E8", "#2A3A7A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "allowed", 0.6]], "items": [
+     ["ref", {"x": 0, "s": 1.18, "pose": [[0, "think"], ["allowed", "shrug"]], "face": [[0, "focus"], ["allowed", "worry"]]}],
+     ["text", {"s": "ALLOWED???", "x": 0, "y": -1090, "px": 185, "col": "bad", "pop": 1, "at": "allowed"}]]},
+    {"at": "of#4", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "wine", 0.5], ["ring", "phone", 0.7]], "items": [
+     ["group", {"x": -300, "y": 0, "s": 1.5, "items": [["stage", {"x": 0, "y": -430, "w": 60, "h": 120, "col": "#2F6A3A"}], ["stage", {"x": 0, "y": -530, "w": 76, "h": 40, "col": "#C8262E"}], ["patch", {"x": 0, "y": -220, "w": 130, "h": 250, "col": "#26232F"}], ["patch", {"x": 0, "y": -220, "w": 120, "h": 240, "col": "#D9983F"}], ["stage", {"x": 0, "y": -120, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -220, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -320, "w": 130, "h": 22, "col": "#F3C878", "r": -18}]]}],
+     ["phone", {"x": 360, "y": 0, "s": 1.5, "at": "phone", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Pittsburgh, nineteen seventy-two. For four decades, the Steelers have been playing football. And in all that time, they've never won a playoff game. Not one. Then a new player comes along. Franco Harris.", "chapter": "Franco's Italian Army", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "decades", 0.5], ["cc0:downlifter-2s", "never", 0.5]], "items": [
+     ["st1", {"x": -320, "s": 1.12, "pose": "down", "face": "sad"}],
+     ["group", {"x": 0, "y": 0, "s": 1, "items": [["stage", {"x": 400, "y": -250, "w": 680, "h": 420, "col": "#101426", "at": "never", "pop": 1}], ["text", {"s": "0", "x": 400, "y": -480, "px": 190, "col": "#FF5A3A", "sw": 0, "pop": 0, "at": "never"}], ["text", {"s": "PLAYOFF WINS", "x": 400, "y": -330, "px": 72, "col": "#F4F6FB", "sw": 0, "pop": 0, "at": "never"}]]}]]},
+    {"at": "then", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-strings", "franco", 0.5]], "items": [
+     ["har", {"x": 0, "s": 1.18, "pose": [[0, "stand"], ["franco", "hips"]], "face": "happy"}],
+     ["text", {"s": "FRANCO HARRIS", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "franco"}]]}]},
+  {"type": "toon", "narration": "His father's a Black American soldier. His mother's from Italy. And in Pittsburgh, a man who bakes bread, and a man who makes pizza, hear about that. An Italian! On our team! And they start an army.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-calm-pad", "italy", 0.4]], "items": [
+     ["dad", {"x": -240, "s": 1.12, "pose": "hips", "face": "happy"}],
+     ["gin", {"x": 240, "s": 1.06, "pose": [[0, "wave"], ["italy", "hold"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "MAMMA!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "italy"}]]},
+    {"at": "and#1", "bg": {"place": "room", "wall": "#A8443A", "floor": "#5A2420", "window": -820}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "bread", 0.4], ["cc0:pop-2", "pizza", 0.4]], "items": [
+     ["tony", {"x": -420, "s": 1.12, "pose": "hold", "face": "happy"}],
+     ["group", {"x": -60, "y": -40, "s": 0.9, "items": [["stage", {"x": 0, "y": -430, "w": 60, "h": 120, "col": "#2F6A3A"}], ["stage", {"x": 0, "y": -530, "w": 76, "h": 40, "col": "#C8262E"}], ["patch", {"x": 0, "y": -220, "w": 130, "h": 250, "col": "#26232F"}], ["patch", {"x": 0, "y": -220, "w": 120, "h": 240, "col": "#D9983F"}], ["stage", {"x": 0, "y": -120, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -220, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -320, "w": 130, "h": 22, "col": "#F3C878", "r": -18}]]}],
+     ["pizza", {"x": 260, "y": -330, "s": 1.1}],
+     ["vento", {"x": 600, "s": 1.12, "pose": "hold", "face": "happy", "flip": 1}],
+     ["text", {"s": "BREAD + PIZZA", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "pizza"}]]},
+    {"at": "an", "bg": {"place": "room", "wall": "#A8443A", "floor": "#5A2420", "window": -820}, "cam": [0, -600, 0.94], "snd": [["crowd", "italian", 0.6]], "items": [
+     ["tony", {"x": -360, "s": 1.12, "pose": [[0, "hold"], ["italian", "cheer"]], "face": [[0, "happy"], ["italian", "scream"]]}],
+     ["vento", {"x": 360, "s": 1.12, "pose": [[0, "hold"], ["italian", "cheer"]], "face": [[0, "happy"], ["italian", "scream"]], "flip": 1}],
+     ["pizza", {"x": 0, "y": -330, "s": 1.1}],
+     ["text", {"s": "AN ITALIAN!", "x": 0, "y": -1090, "px": 180, "col": "good", "pop": 1, "at": "italian"}]]}]},
+  {"type": "toon", "narration": "Franco's Italian Army. They wear real army helmets. Before the games, they drive around the stadium with a jeep, a truck, and a cannon. A real cannon. And because you can't bring wine to a football game, they hide it inside their bread.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["whistle", "army", 0.5]], "items": [
+     ["sol1", {"x": -380, "s": 1.14, "pose": "hips", "face": "focus"}],
+     ["sol2", {"x": 380, "s": 1.14, "pose": "wave", "face": "happy", "flip": 1}],
+     ["text", {"s": "REAL HELMETS", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "helmets"}]]},
+    {"at": "before", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["boom", "cannon", 0.8]], "items": [
+     ["car", {"x": -560, "y": 0, "s": 1.2}],
+     ["group", {"x": 330, "y": 0, "s": 1.3, "items": [["stage", {"x": -120, "y": -210, "w": 520, "h": 60, "col": "#5A6A3A", "r": -14}], ["stage", {"x": 110, "y": -90, "w": 300, "h": 120, "col": "#4A5A2E"}], ["patch", {"x": 110, "y": -70, "w": 120, "h": 120, "col": "#26232F"}], ["patch", {"x": 110, "y": -70, "w": 60, "h": 60, "col": "#7A8A5A"}]]}],
+     ["sol1", {"x": -900, "s": 1.0, "pose": "wave", "face": "happy"}],
+     ["sol2", {"x": 760, "s": 1.0, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["text", {"s": "A CANNON?!", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "cannon"}]]},
+    {"at": "and#2", "bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-2", "wine", 0.7], ["cc0:stinger-pizzicato-short", "bread", 0.6]], "items": [
+     ["sol1", {"x": -360, "s": 1.12, "pose": [[0, "hold"], ["hide", "point"]], "face": "smug"}],
+     ["group", {"x": 200, "y": 0, "s": 1.55, "at": "wine", "pop": 1, "items": [["stage", {"x": 0, "y": -430, "w": 60, "h": 120, "col": "#2F6A3A"}], ["stage", {"x": 0, "y": -530, "w": 76, "h": 40, "col": "#C8262E"}], ["patch", {"x": 0, "y": -220, "w": 130, "h": 250, "col": "#26232F"}], ["patch", {"x": 0, "y": -220, "w": 120, "h": 240, "col": "#D9983F"}], ["stage", {"x": 0, "y": -120, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -220, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -320, "w": 130, "h": 22, "col": "#F3C878", "r": -18}]]}],
+     ["text", {"s": "JUST BREAD!", "x": 0, "y": -1090, "px": 175, "col": "good", "pop": 1, "at": "bread"}]]}]},
+  {"type": "toon", "narration": "They bring the evil eye, too. A big red horn, that they point at the other team, to put a curse on it. And one day, they even make Frank Sinatra a general. At football practice. With a helmet, and a glass of wine.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "curse", 0.6]], "items": [
+     ["sol2", {"x": -420, "s": 1.14, "pose": [[0, "hold"], ["point", "point"]], "face": "focus"}],
+     ["group", {"x": 40, "y": -480, "s": 1.7, "items": [["patch", {"x": 0, "y": -140, "w": 64, "h": 64, "col": "#26232F"}], ["patch", {"x": 2, "y": -112, "w": 62, "h": 62, "col": "#26232F"}], ["patch", {"x": 6, "y": -84, "w": 59, "h": 59, "col": "#26232F"}], ["patch", {"x": 12, "y": -56, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": 20, "y": -30, "w": 52, "h": 52, "col": "#26232F"}], ["patch", {"x": 31, "y": -5, "w": 47, "h": 47, "col": "#26232F"}], ["patch", {"x": 45, "y": 17, "w": 42, "h": 42, "col": "#26232F"}], ["patch", {"x": 62, "y": 36, "w": 36, "h": 36, "col": "#26232F"}], ["patch", {"x": 81, "y": 51, "w": 30, "h": 30, "col": "#26232F"}], ["patch", {"x": 101, "y": 62, "w": 24, "h": 24, "col": "#26232F"}], ["patch", {"x": 120, "y": 69, "w": 19, "h": 19, "col": "#26232F"}], ["patch", {"x": 137, "y": 73, "w": 15, "h": 15, "col": "#26232F"}], ["patch", {"x": 0, "y": -140, "w": 56, "h": 56, "col": "#C8262E"}], ["patch", {"x": 2, "y": -112, "w": 54, "h": 54, "col": "#C8262E"}], ["patch", {"x": 6, "y": -84, "w": 51, "h": 51, "col": "#C8262E"}], ["patch", {"x": 12, "y": -56, "w": 48, "h": 48, "col": "#C8262E"}], ["patch", {"x": 20, "y": -30, "w": 44, "h": 44, "col": "#C8262E"}], ["patch", {"x": 31, "y": -5, "w": 39, "h": 39, "col": "#C8262E"}], ["patch", {"x": 45, "y": 17, "w": 34, "h": 34, "col": "#C8262E"}], ["patch", {"x": 62, "y": 36, "w": 28, "h": 28, "col": "#C8262E"}], ["patch", {"x": 81, "y": 51, "w": 22, "h": 22, "col": "#C8262E"}], ["patch", {"x": 101, "y": 62, "w": 16, "h": 16, "col": "#C8262E"}], ["patch", {"x": 120, "y": 69, "w": 11, "h": 11, "col": "#C8262E"}], ["patch", {"x": 137, "y": 73, "w": 7, "h": 7, "col": "#C8262E"}], ["stage", {"x": 0, "y": -170, "w": 130, "h": 44, "col": "#F2B51E"}], ["patch", {"x": -22, "y": -120, "w": 10, "h": 22, "col": "#FF9A8A"}]]}],
+     ["ra1", {"x": 620, "s": 1.0, "pose": [[0, "stand"], ["curse", "omg"]], "face": [[0, "flat"], ["curse", "shock"]], "flip": 1}],
+     ["text", {"s": "CURSED!", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "curse"}]]},
+    {"at": "and#1", "bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-brass", "general", 0.6], ["cc0:coin-clink", "glass", 0.6]], "items": [
+     ["sin", {"x": 0, "s": 1.16, "pose": [[0, "stand"], ["general", "hips"], ["glass", "up"]], "face": "happy"}],
+     ["sol1", {"x": -520, "s": 1.06, "pose": "wave", "face": "happy"}],
+     ["sol2", {"x": 520, "s": 1.06, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["text", {"s": "GENERAL SINATRA", "x": 0, "y": -1090, "px": 155, "col": "cap", "pop": 1, "at": "sinatra"}]]}]},
+  {"type": "toon", "narration": "Would you like to join an army, too? With ours, there's no cannon. You don't even have to hide any wine. You just press subscribe. And you're in.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "army", 0.5]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SOLDIER!", "x": 480, "y": -930, "px": 150, "pop": 1, "tail": -1, "at": "army"}]]},
+    {"at": "with", "bg": "plain", "cam": [0, -640, 0.92], "snd": [["cc0:success-1", "subscribe", 0.6]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0}],
+     ["group", {"x": 460, "y": 0, "s": 1.3, "items": [["stage", {"x": 0, "y": -430, "w": 60, "h": 120, "col": "#2F6A3A"}], ["stage", {"x": 0, "y": -530, "w": 76, "h": 40, "col": "#C8262E"}], ["patch", {"x": 0, "y": -220, "w": 130, "h": 250, "col": "#26232F"}], ["patch", {"x": 0, "y": -220, "w": 120, "h": 240, "col": "#D9983F"}], ["stage", {"x": 0, "y": -120, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -220, "w": 130, "h": 22, "col": "#F3C878", "r": -18}], ["stage", {"x": 0, "y": -320, "w": 130, "h": 22, "col": "#F3C878", "r": -18}]]}],
+     ["text", {"s": "SUBSCRIBE!", "x": 0, "y": -1090, "px": 190, "col": "good", "pop": 1, "at": "subscribe"}]]}]},
+  {"type": "toon", "narration": "And there's one more man, that you have to meet. John Fuqua. Everybody calls him Frenchy. He says, he's a count, from France. He wears a purple cape, and he walks with a golden cane.", "chapter": "The man with fish in his shoes", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-sax-short", "frenchy", 0.7]], "items": [
+     ["fuq", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["frenchy", "wave"]], "face": "smug"}],
+     ["text", {"s": "FRENCHY", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "frenchy"}]]},
+    {"at": "he", "bg": {"place": "street", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "purple", 0.4]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1.14, "items": [["patch", {"x": 0, "y": -320, "w": 262, "h": 312, "col": "#26232F"}], ["patch", {"x": 0, "y": -320, "w": 250, "h": 300, "col": "#B79AE0"}], ["patch", {"x": 0, "y": -320, "w": 205, "h": 262, "col": "#9A78CC"}], ["fuqb", {"x": 0, "s": 1, "pose": "hips", "face": "smug"}], ["stage", {"x": 160, "y": 0, "w": 20, "h": 430, "col": "#F2B51E"}], ["patch", {"x": 160, "y": -440, "w": 30, "h": 30, "col": "#F2B51E"}]]}],
+     ["text", {"s": "THE COUNT", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "count"}]]}]},
+  {"type": "toon", "narration": "And his shoes? The heels are made of clear plastic. There's water in them. And in the water, there are goldfish. Real ones. Swimming. Remember this man. Because in a few minutes, he's going to be the only witness, of the greatest miracle in football.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "heels", 0.5], ["cc0:success-bell", "goldfish", 0.6]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1.75, "at": 0.1, "pop": 1, "items": [["patch", {"x": -150, "y": -420, "w": 170, "h": 150, "col": "#26232F"}], ["patch", {"x": -150, "y": -420, "w": 158, "h": 138, "col": "#8E5AC8"}], ["patch", {"x": -150, "y": -520, "w": 110, "h": 46, "col": "#26232F"}], ["patch", {"x": -150, "y": -520, "w": 96, "h": 34, "col": "#4A2A7A"}], ["patch", {"x": 130, "y": -330, "w": 230, "h": 96, "col": "#26232F"}], ["patch", {"x": 130, "y": -330, "w": 218, "h": 84, "col": "#8E5AC8"}], ["stage", {"x": 25, "y": -240, "w": 690, "h": 60, "col": "#6A3AA8"}], ["stage", {"x": 210, "y": 0, "w": 320, "h": 240, "col": "#BFE8FA"}], ["stage", {"x": -190, "y": 0, "w": 260, "h": 240, "col": "#BFE8FA"}], ["group", {"x": -210, "y": -150, "s": 1.2, "items": [["patch", {"x": -40, "y": 0, "w": 20, "h": 24, "col": "#E8641E"}], ["patch", {"x": 0, "y": 0, "w": 38, "h": 24, "col": "#F08A2A"}], ["patch", {"x": 16, "y": -6, "w": 6, "h": 6, "col": "#26232F"}]]}], ["group", {"x": -160, "y": -70, "s": 1.0, "items": [["patch", {"x": -40, "y": 0, "w": 20, "h": 24, "col": "#E8641E"}], ["patch", {"x": 0, "y": 0, "w": 38, "h": 24, "col": "#F08A2A"}], ["patch", {"x": 16, "y": -6, "w": 6, "h": 6, "col": "#26232F"}]]}], ["group", {"x": 190, "y": -130, "s": 1.2, "items": [["patch", {"x": -40, "y": 0, "w": 20, "h": 24, "col": "#E8641E"}], ["patch", {"x": 0, "y": 0, "w": 38, "h": 24, "col": "#F08A2A"}], ["patch", {"x": 16, "y": -6, "w": 6, "h": 6, "col": "#26232F"}]]}], ["group", {"x": 250, "y": -60, "s": 1.0, "items": [["patch", {"x": -40, "y": 0, "w": 20, "h": 24, "col": "#E8641E"}], ["patch", {"x": 0, "y": 0, "w": 38, "h": 24, "col": "#F08A2A"}], ["patch", {"x": 16, "y": -6, "w": 6, "h": 6, "col": "#26232F"}]]}], ["patch", {"x": 130, "y": -345, "w": 34, "h": 34, "col": "#F2B51E"}]]}],
+     ["text", {"s": "GOLDFISH!", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "goldfish"}]]},
+    {"at": "remember", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:stinger-serious-low", "witness", 0.5]], "items": [
+     ["fuqb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["witness", "smug"]], "y": 760}],
+     ["text", {"s": "THE WITNESS", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "witness"}]]}]},
+  {"type": "toon", "narration": "December twenty-third. Two days before Christmas. Pittsburgh plays the Oakland Raiders. In the playoffs, for the first time in twenty-five years. The stadium's sold out. And in the whole city, it isn't on television.", "chapter": "Twenty-two seconds", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["crowd", 0.1, 0.8], ["cc0:stinger-hit-short", "oakland", 0.5]], "items": [
+     ["har", {"x": -420, "s": 1.12, "pose": "hips", "face": "focus"}],
+     ["ra1", {"x": 420, "s": 1.14, "pose": "cross", "face": "angry", "flip": 1}],
+     ["text", {"s": "PLAYOFFS!", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "playoffs"}]]},
+    {"at": "the#4", "bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:error-buzz-soft", "isn't", 0.6]], "items": [
+     ["g1", {"x": -360, "s": 1.12, "pose": [[0, "sit"], ["isn't", "arms"]], "face": [[0, "happy"], ["isn't", "shock"]]}],
+     ["tv", {"x": 380, "y": -330, "s": 0.95, "view": {"bg": "plain", "items": [["text", {"s": "NO GAME", "x": 0, "y": -560, "px": 190, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}}],
+     ["text", {"s": "WHAT?!", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "isn't"}]]}]},
+  {"type": "toon", "narration": "That's the rule, back then. Home games aren't shown at home. So people get in their cars, and drive for hours, to towns where the television works. And they sit there. And what they see, is awful.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:error-buzz-soft", "rule", 0.5]], "items": [
+     ["tv", {"x": 0, "y": -330, "s": 1.2, "view": {"bg": "plain", "items": [["text", {"s": "NO GAME", "x": 0, "y": -560, "px": 190, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}}],
+     ["g1", {"x": -760, "s": 1.0, "pose": "shrug", "face": "angry"}],
+     ["g2", {"x": 760, "s": 1.0, "pose": "arms", "face": "angry", "flip": 1}]]},
+    {"at": "so", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-long-2s", "drive", 0.5]], "items": [
+     ["car", {"x": [["start", -1200], ["towns", 900, "lin"]], "y": 0, "s": 1.15}],
+     ["car", {"x": [["start", -1900], ["towns", 300, "lin"]], "y": 0, "s": 1.15}],
+     ["group", {"x": 300, "y": -560, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 820, "h": 190, "col": "#2A3A5A"}], ["stage", {"x": 0, "y": -14, "w": 784, "h": 156, "col": "#F4F6FB"}], ["text", {"s": "TV THIS WAY", "x": 0, "y": -75.88, "px": 92, "col": "#26232F", "sw": 0, "pop": 0}]]}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#B98A4A", "floor": "#5E3A22", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "awful", 0.5]], "items": [
+     ["g1", {"x": -600, "s": 1.0, "pose": "sit", "face": [[0, "happy"], ["awful", "sad"]]}],
+     ["g2", {"x": -270, "s": 1.0, "pose": "sit", "face": [[0, "happy"], ["awful", "sad"]]}],
+     ["g3", {"x": 60, "s": 1.0, "pose": "sit", "face": [[0, "happy"], ["awful", "sad"]]}],
+     ["stage", {"x": -270, "y": 0, "w": 1100, "h": 130, "col": "#6B4326"}],
+     ["tv", {"x": 640, "y": -330, "s": 0.8, "view": {"bg": {"place": "gridiron"}, "items": [["st1", {"x": 0, "s": 1.0, "pose": "down", "face": "sad"}]]}}],
+     ["text", {"s": "OH NO.", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "awful"}]]}]},
+  {"type": "toon", "narration": "Almost the whole game, Pittsburgh's in front. Then, with one minute left, Oakland's quarterback runs. And runs. And nobody catches him. Seven to six for Oakland.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["crowd", "front", 0.6]], "items": [
+     ["group", {"x": 0, "y": -230.0, "s": 0.95, "items": [["stage", {"x": 0, "y": 0, "w": 1300, "h": 560, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 1220, "h": 480, "col": "#101426"}], ["text", {"s": "STEELERS", "x": -330, "y": -400, "px": 84, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "RAIDERS", "x": 330, "y": -400, "px": 84, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "6", "x": -330, "y": -130, "px": 230, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 330, "y": -130, "px": 230, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["st1", {"x": -780, "s": 1.0, "pose": "hips", "face": "happy"}]]},
+    {"at": "then", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["crowd", "runs", 0.7], ["cc0:downlifter-2s", "seven", 0.6]], "items": [
+     ["sta", {"x": [[0, -900], ["catches", 520]], "s": 1.12, "pose": "run", "face": "focus"}],
+     ["st1", {"x": [[0, -1300], ["catches", -160]], "s": 1.08, "pose": [[0, "run"], ["catches", "dive"]], "face": "shock"}],
+     ["text", {"s": "7-6 OAKLAND!", "x": 0, "y": -1090, "px": 165, "col": "bad", "pop": 1, "at": "seven"}]]}]},
+  {"type": "toon", "narration": "The owner of the team, Art Rooney, gets up. He's seventy-one years old. He's been waiting for this, his whole life. And now he wants to go down, and comfort his boys. He gets in the elevator. The doors close.", "shots": [
+    {"bg": {"place": "room", "wall": "#3A4460", "floor": "#1E2438", "window": 760}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "rooney", 0.4]], "items": [
+     ["roo", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["whole", "down"]], "face": "sad"}],
+     ["text", {"s": "ART ROONEY", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "rooney"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#3A4460", "floor": "#1E2438", "window": 760}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "down", 0.4]], "items": [
+     ["roo", {"x": [[0, -300], ["boys", 300]], "s": 1.14, "pose": "walk", "face": "sad"}]]},
+    {"at": "he#2", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "elevator", 0.5], ["cc0:switch-1", "close", 0.7]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 0.87, "to": "close", "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 1010, "col": "#5A6472"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 920, "col": "#C9A24A"}], ["stage", {"x": 0, "y": -945, "w": 200, "h": 54, "col": "#26232F"}], ["patch", {"x": -40, "y": -972, "w": 16, "h": 16, "col": "#FF5A3A"}], ["patch", {"x": 40, "y": -972, "w": 16, "h": 16, "col": "#3A3E4E"}]]}],
+     ["roo", {"x": 0, "s": 1.0, "pose": "stand", "face": "sad", "to": "close"}],
+     ["group", {"x": 0, "y": 0, "s": 0.87, "at": "close", "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 1010, "col": "#5A6472"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 920, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 12, "h": 920, "col": "#26232F"}], ["stage", {"x": 0, "y": -945, "w": 200, "h": 54, "col": "#26232F"}], ["patch", {"x": -40, "y": -972, "w": 16, "h": 16, "col": "#FF5A3A"}], ["patch", {"x": 40, "y": -972, "w": 16, "h": 16, "col": "#3A3E4E"}]]}],
+     ["text", {"s": "BYE!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "close"}]]}]},
+  {"type": "toon", "narration": "At the same moment, Franco's mother is in her kitchen. She isn't watching. But she feels that something's wrong. So she gets out a record, and puts it on. An Ave Maria. In Italian.", "shots": [
+    {"bg": {"place": "room", "wall": "#D9B26A", "floor": "#8A5A3A", "window": 700}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "feels", 0.4]], "items": [
+     ["gin", {"x": -260, "s": 1.12, "pose": [[0, "hold"], ["feels", "think"]], "face": [[0, "happy"], ["feels", "worry"]]}],
+     ["table", {"x": 420, "y": 0, "w": 560, "h": 300, "col": "#8A5A34"}],
+     ["text", {"s": "HMM...", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "feels"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#D9B26A", "floor": "#8A5A3A", "window": 700}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:switch-1", "puts", 0.5], ["cc0:stinger-win-strings", "maria", 0.5]], "items": [
+     ["gin", {"x": -380, "s": 1.12, "pose": [[0, "point"], ["maria", "kneel"]], "face": [[0, "focus"], ["maria", "sleep"]]}],
+     ["table", {"x": 300, "y": 0, "w": 620, "h": 300, "col": "#8A5A34"}],
+     ["ball", {"kind": "record", "size": 170, "x": 300, "y": -420, "spin": 3}],
+     ["text", {"s": "AVE MARIA", "x": 0, "y": -1090, "px": 185, "col": "good", "pop": 1, "at": "maria"}]]}]},
+  {"type": "toon", "narration": "Fourth down. Ten yards to go. Twenty-two seconds. It's the very last chance. And up in the stands, a man called Jim Baker squeezes the hand of his nephew. Remember him, too.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "seconds", 0.8], ["cc0:stinger-serious-low", "last", 0.5]], "items": [
+     ["group", {"x": 0, "y": -420, "s": 1.15, "at": "twenty-two", "pop": 1, "items": [["stage", {"x": 0, "y": 18, "w": 860, "h": 470, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": 0, "w": 790, "h": 410, "col": "#101426"}], ["text", {"s": "0:22", "x": 0, "y": -110, "px": 250, "col": "#FF5A3A", "sw": 0, "pop": 0}]]}],
+     ["st1", {"x": -760, "s": 1.0, "pose": "hips", "face": "worry"}],
+     ["ra1", {"x": 760, "s": 1.0, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "4TH AND 10", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": 0.1, "to": "last"}],
+     ["text", {"s": "LAST CHANCE", "x": 0, "y": -1090, "px": 170, "col": "bad", "pop": 1, "at": "last"}]]},
+    {"at": "and", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "squeezes", 0.6]], "items": [
+     ["g1", {"x": -1050, "s": 0.84, "pose": "stand", "face": "worry", "y": -60}],
+     ["g2", {"x": -750, "s": 0.84, "pose": "stand", "face": "worry", "y": -60, "flip": 1}],
+     ["g3", {"x": -450, "s": 0.84, "pose": "stand", "face": "worry", "y": -60}],
+     ["g4", {"x": -150, "s": 0.84, "pose": "stand", "face": "worry", "y": -60, "flip": 1}],
+     ["g1", {"x": 150, "s": 0.84, "pose": "stand", "face": "worry", "y": -60}],
+     ["g2", {"x": 450, "s": 0.84, "pose": "stand", "face": "worry", "y": -60, "flip": 1}],
+     ["g3", {"x": 750, "s": 0.84, "pose": "stand", "face": "worry", "y": -60}],
+     ["g4", {"x": 1050, "s": 0.84, "pose": "stand", "face": "worry", "y": -60, "flip": 1}],
+     ["stage", {"x": 0, "y": 40, "w": 2900, "h": 240, "col": "#26262E"}],
+     ["stage", {"x": 0, "y": -174, "w": 2900, "h": 26, "col": "#F2B51E"}],
+     ["bak", {"x": -160, "s": 1.1, "pose": "hold", "face": "worry"}],
+     ["bob", {"x": 160, "s": 0.9, "pose": "hold", "face": "worry", "flip": 1}],
+     ["text", {"s": "JIM BAKER", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "jim"}]]}]},
+  {"type": "toon", "narration": "Terry Bradshaw gets the ball. The man he's supposed to throw to, isn't free. Oakland's players are all over him. He ducks. He runs. He sees Frenchy, far down the field. And he throws it as hard as he can.", "chapter": "Boom!", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["crowd", 0.1, 0.8], ["cc0:whoosh-short", "ducks", 0.6]], "items": [
+     ["ter", {"x": -60, "s": 1.14, "pose": [[0, "cock"], ["ducks", "dip"], ["runs", "run"]], "face": [[0, "focus"], ["oakland's", "shock"]]}],
+     ["ra1", {"x": [[0, 900], ["oakland's", 300]], "s": 1.14, "pose": "run", "face": "angry", "flip": 1}],
+     ["ra2", {"x": [[0, -1100], ["oakland's", -440]], "s": 1.1, "pose": "run", "face": "angry"}],
+     ["ball", {"kind": "football", "size": 50, "x": 20, "y": -470, "at": 0.1, "to": "runs"}],
+     ["text", {"s": "HELP!", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "oakland's", "to": "ducks"}]]},
+    {"at": "he#3", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-medium-1s", "throws", 0.8]], "items": [
+     ["ter", {"x": -420, "s": 1.16, "pose": [[0, "cock"], ["throws", "throw"]], "face": "focus"}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "fly": ["throws", "throws+1.1", [-300, -600], [1100, -760], 220]}],
+     ["text", {"s": "FRENCHY!", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "frenchy"}]]}]},
+  {"type": "toon", "narration": "Frenchy hears footsteps behind him. He knows exactly who that is. Jack Tatum. They call him the Assassin. The ball comes. Tatum comes. And boom! They crash into each other. And the ball flies backwards, through the air.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:dry-thud", "footsteps", 0.7], ["cc0:stinger-serious-low", "jack", 0.6]], "items": [
+     ["fuq", {"x": -60, "s": 1.16, "pose": "hold", "face": [[0, "happy"], ["footsteps", "worry"], ["jack", "shock"]], "flip": 1}],
+     ["tat", {"x": [[0, 1200], ["assassin", 560]], "s": 1.18, "pose": "run", "face": "angry", "flip": 1}],
+     ["text", {"s": "JACK TATUM", "x": 0, "y": -1090, "px": 175, "col": "bad", "pop": 1, "at": "jack"}]]},
+    {"at": "the#2", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "hit": "boom", "snd": [["boom", "boom", 1], ["crowd", "boom", 0.7]], "items": [
+     ["fuq", {"x": -120, "s": 1.12, "pose": [[0, "grab"], ["boom", "omg"]], "face": [[0, "focus"], ["boom", "shock"]]}],
+     ["tat", {"x": 170, "s": 1.14, "pose": [[0, "run"], ["boom", "push"]], "face": [[0, "angry"], ["boom", "yell"]], "flip": 1}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "to": "boom", "fly": ["tatum#2", "boom", [-1000, -900], [20, -560], 120]}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "fly": ["boom", "boom+1.8", [20, -560], [-1000, -200], 260]}],
+     ["text", {"s": "BOOM!", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "boom"}]]}]},
+  {"type": "toon", "narration": "It's over. Tatum's smiling. He's clapping his hands. And Terry Bradshaw's lying on the ground, and sees nothing. But one man isn't standing still. Franco Harris wasn't even supposed to be there. His job was to block.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "over", 0.6]], "items": [
+     ["tat", {"x": -240, "s": 1.16, "pose": "cheer", "face": "happy"}],
+     ["ter", {"x": 420, "s": 1.06, "pose": "lie", "face": "hurt", "y": 0}],
+     ["text", {"s": "GAME OVER?", "x": 0, "y": -1090, "px": 175, "col": "bad", "pop": 1, "at": "over"}]]},
+    {"at": "but", "bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:swell-soft-3s", "still", 0.6]], "items": [
+     ["har", {"x": 0, "s": 1.2, "pose": [[0, "hold"], ["still", "run"]], "face": "focus"}],
+     ["text", {"s": "EXCEPT HIM!", "x": 0, "y": -1090, "px": 180, "col": "good", "pop": 1, "at": "franco"}]]}]},
+  {"type": "toon", "narration": "But his coach in college always used to say: go to the ball. So he goes to the ball. It's falling. It's almost on the grass. And with the tips of his fingers, just above his shoes, he grabs it. And he runs.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:success-bell", "go", 0.4]], "items": [
+     ["har", {"x": [[0, -900], ["goes", 100]], "s": 1.18, "pose": "run", "face": "focus"}],
+     ["text", {"s": "GO TO THE BALL!", "x": 0, "y": -1090, "px": 155, "col": "cap", "pop": 1, "at": "go"}]]},
+    {"at": "it's", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "hit": "grabs", "snd": [["cc0:whoosh-soft", "falling", 0.6], ["crowd", "grabs", 0.9]], "items": [
+     ["har", {"x": [[0, -900], ["fingers", -60]], "s": 1.18, "pose": [[0, "run"], ["grabs", "scrub"], ["runs", "run"]], "face": "focus"}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "fly": ["falling", "grabs", [700, -900], [60, -150], 0]}],
+     ["text", {"s": "GOT IT!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "grabs"}]]}]},
+  {"type": "toon", "narration": "Tatum's smile, turns into a frown. Everybody else is standing around, like in a museum. And Franco Harris runs, all the way into the end zone. Touchdown! And in the kitchen, the Ave Maria's still playing.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "frown", 0.7]], "items": [
+     ["tat", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["frown", "shock"]], "y": 760}],
+     ["text", {"s": "WAIT. WHAT?", "x": 0, "y": -1090, "px": 175, "col": "bad", "pop": 1, "at": "frown"}]]},
+    {"at": "everybody", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["crowd", "touchdown", 1]], "items": [
+     ["ra1", {"x": -60, "s": 1.0, "pose": "stand", "face": "flat"}],
+     ["ra2", {"x": 420, "s": 1.0, "pose": "think", "face": "sad", "flip": 1}],
+     ["har", {"x": [[0, -1100], ["zone", 900, "lin"]], "s": 1.16, "pose": "run", "face": "scream"}],
+     ["text", {"s": "TOUCHDOWN!", "x": 0, "y": -1090, "px": 190, "col": "good", "pop": 1, "at": "touchdown"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#D9B26A", "floor": "#8A5A3A", "window": 700}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-strings", "kitchen", 0.5]], "items": [
+     ["gin", {"x": -360, "s": 1.12, "pose": "hips", "face": "happy"}],
+     ["table", {"x": 300, "y": 0, "w": 620, "h": 300, "col": "#8A5A34"}],
+     ["ball", {"kind": "record", "size": 170, "x": 300, "y": -420, "spin": 3}],
+     ["text", {"s": "PREGO!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "maria's"}]]}]},
+  {"type": "toon", "narration": "And the owner? The elevator doors open. Everybody's jumping up and down. We won! And Art Rooney asks: what happened? The greatest play in the history of his team. After forty years. And he missed it, in an elevator.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [0, -600, 0.94], "snd": [["ring", "open", 0.6], ["crowd", "jumping", 0.9]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 0.87, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 1010, "col": "#5A6472"}], ["stage", {"x": 0, "y": 0, "w": 640, "h": 920, "col": "#C9A24A"}], ["stage", {"x": 0, "y": -945, "w": 200, "h": 54, "col": "#26232F"}], ["patch", {"x": -40, "y": -972, "w": 16, "h": 16, "col": "#FF5A3A"}], ["patch", {"x": 40, "y": -972, "w": 16, "h": 16, "col": "#3A3E4E"}]]}],
+     ["roo", {"x": 0, "s": 1.0, "pose": "stand", "face": [[0, "sad"], ["won", "shock"]]}],
+     ["g1", {"x": -760, "s": 1.0, "pose": "cheer", "face": "scream"}],
+     ["g3", {"x": 760, "s": 1.0, "pose": "cheer", "face": "scream", "flip": 1}],
+     ["text", {"s": "WE WON!", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "won"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:question", "happened", 0.6]], "items": [
+     ["roo", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["happened", "shock"]], "y": 760}],
+     ["text", {"s": "WE WHAT?!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "happened"}]]},
+    {"at": "after", "bg": {"place": "plain", "cols": ["#8A94A8", "#2E3444"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-sax-short", "elevator#2", 0.6]], "items": [
+     ["roo", {"x": 0, "s": 1.18, "pose": [[0, "stand"], ["missed", "down"]], "face": [[0, "happy"], ["missed", "shy"]]}]]}]},
+  {"type": "toon", "narration": "But wait. Does it count? There's a rule, back then. If the ball bounces off one of your own men, you're not allowed to catch it. So who did it hit? Tatum? Then it's a touchdown. Or only Frenchy? Then Pittsburgh's lost.", "chapter": "The phone call", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["whistle", "wait", 0.6]], "items": [
+     ["ref", {"x": 0, "s": 1.18, "pose": [[0, "think"], ["rule", "up"]], "face": "focus"}],
+     ["text", {"s": "WAIT.", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "wait"}]]},
+    {"at": "if", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "bounces", 0.5], ["cc0:error-buzz-soft", "allowed", 0.6]], "items": [
+     ["fuq", {"x": -420, "s": 1.12, "pose": [[0, "grab"], ["bounces", "omg"]], "face": "focus"}],
+     ["har", {"x": 420, "s": 1.12, "pose": [[0, "hold"], ["allowed", "omg"]], "face": [[0, "focus"], ["allowed", "shock"]], "flip": 1}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "fly": ["bounces", "own", [-340, -540], [340, -480], 160]}],
+     ["text", {"s": "NOT ALLOWED!", "x": 0, "y": -1090, "px": 170, "col": "bad", "pop": 1, "at": "allowed"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "touchdown", 0.5], ["cc0:error-buzz-soft", "lost", 0.6]], "items": [
+     ["tat", {"x": -440, "s": 1.12, "pose": [[0, "stand"], ["tatum", "shrug"]], "face": "flat"}],
+     ["ball", {"kind": "football", "size": 110, "x": 0, "y": -420}],
+     ["fuq", {"x": 440, "s": 1.12, "pose": [[0, "stand"], ["frenchy", "shrug"]], "face": [[0, "flat"], ["frenchy", "smug"]], "flip": 1}],
+     ["text", {"s": "TOUCHDOWN", "x": 0, "y": -1090, "px": 175, "col": "good", "pop": 1, "at": "touchdown", "to": "or"}],
+     ["text", {"s": "LOST!", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "lost"}]]}]},
+  {"type": "toon", "narration": "One referee lifts his arms. The others don't. Nobody's sure. Thousands of people are already running onto the field. And the referee, Fred Swearingen, walks over to the baseball dugout. There's a telephone in there.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["whistle", "lifts", 0.7], ["cc0:question", "others", 0.5]], "items": [
+     ["ref", {"x": -440, "s": 1.12, "pose": [[0, "stand"], ["lifts", "cheer"]], "face": "happy"}],
+     ["re2", {"x": 60, "s": 1.1, "pose": [[0, "stand"], ["others", "shrug"]], "face": "worry"}],
+     ["re3", {"x": 520, "s": 1.1, "pose": [[0, "stand"], ["others", "think"]], "face": "worry", "flip": 1}],
+     ["text", {"s": "UMM...", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "others"}]]},
+    {"at": "and", "bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", 0.1, 0.6], ["ring", "telephone", 0.7]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 2900, "h": 460, "col": "#3A5A4A"}],
+     ["stage", {"x": 0, "y": -400, "w": 2900, "h": 60, "col": "#C9D3E2"}],
+     ["re2", {"x": -160, "s": 1.14, "pose": [[0, "walk"], ["telephone", "point"]], "face": "focus"}],
+     ["phone", {"x": 420, "y": -20, "s": 1.4}]]}]},
+  {"type": "toon", "narration": "He calls his boss, up in the press box. Two of my men say, that both of them touched it. And the boss says: you're fine. The whole thing takes about ten minutes. And fifty thousand people are looking at one man, on the telephone.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "calls", 0.7]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 2900, "h": 460, "col": "#3A5A4A"}],
+     ["stage", {"x": 0, "y": -400, "w": 2900, "h": 60, "col": "#C9D3E2"}],
+     ["re2", {"x": 0, "s": 1.18, "pose": "phone", "face": "worry"}],
+     ["text", {"s": "HELLO, BOSS?", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "boss"}]]},
+    {"at": "two", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "fine", 0.5]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 2900, "h": 460, "col": "#3A5A4A"}],
+     ["stage", {"x": 0, "y": -400, "w": 2900, "h": 60, "col": "#C9D3E2"}],
+     ["re2", {"x": -420, "s": 1.14, "pose": "phone", "face": "worry"}],
+     ["bos", {"x": 440, "s": 1.12, "pose": [[0, "phone"], ["fine", "up"]], "face": [[0, "focus"], ["fine", "happy"]], "flip": 1}],
+     ["bubble", {"s": "YOU'RE FINE.", "x": 460, "y": -1080, "px": 130, "pop": 1, "at": "fine", "tail": -1}]]},
+    {"at": "the#3", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "minutes", 0.8], ["cc0:clock-tick", "looking", 0.8]], "items": [
+     ["g1", {"x": -1050, "s": 0.84, "pose": "think", "face": "worry", "y": -60}],
+     ["g2", {"x": -750, "s": 0.84, "pose": "think", "face": "worry", "y": -60, "flip": 1}],
+     ["g3", {"x": -450, "s": 0.84, "pose": "think", "face": "worry", "y": -60}],
+     ["g4", {"x": -150, "s": 0.84, "pose": "think", "face": "worry", "y": -60, "flip": 1}],
+     ["g1", {"x": 150, "s": 0.84, "pose": "think", "face": "worry", "y": -60}],
+     ["g2", {"x": 450, "s": 0.84, "pose": "think", "face": "worry", "y": -60, "flip": 1}],
+     ["g3", {"x": 750, "s": 0.84, "pose": "think", "face": "worry", "y": -60}],
+     ["g4", {"x": 1050, "s": 0.84, "pose": "think", "face": "worry", "y": -60, "flip": 1}],
+     ["stage", {"x": 0, "y": 40, "w": 2900, "h": 240, "col": "#26262E"}],
+     ["stage", {"x": 0, "y": -174, "w": 2900, "h": 26, "col": "#F2B51E"}],
+     ["text", {"s": "10 MINUTES!", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "Then he comes back out. And he lifts his arms. It counts! Thirteen to seven. The first playoff win in forty years. And the coach of Oakland, John Madden, can't believe it.", "shots": [
+    {"bg": {"place": "gridiron", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["whistle", "lifts", 0.7], ["crowd", "counts", 1]], "items": [
+     ["re2", {"x": 0, "s": 1.2, "pose": [[0, "walk"], ["lifts", "cheer"]], "face": [[0, "flat"], ["lifts", "focus"]]}],
+     ["text", {"s": "IT COUNTS!", "x": 0, "y": -1090, "px": 190, "col": "good", "pop": 1, "at": "counts"}]]},
+    {"at": "and#2", "bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-hit-short", "madden", 0.6]], "items": [
+     ["mad", {"x": 0, "s": 1.16, "pose": [[0, "arms"], ["madden", "omg"]], "face": [[0, "angry"], ["madden", "yell"]]}],
+     ["text", {"s": "JOHN MADDEN", "x": 0, "y": -1090, "px": 165, "col": "bad", "pop": 1, "at": "john"}]]}]},
+  {"type": "toon", "narration": "At home, he puts a projector in the dining room. And for weeks, he watches that one play, on the wall. Again. And again. It'll bother him, for the rest of his life. No matter how many times I watch it, he says, I never know for sure, what happened.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "projector", 0.6], ["cc0:clock-tick", "again#2", 0.6]], "items": [
+     ["stage", {"x": 420, "y": -330, "w": 900, "h": 560, "col": "#F4F6FB"}],
+     ["fuq", {"x": 300, "s": 0.5, "pose": "grab", "face": "focus", "y": -360}],
+     ["tat", {"x": 480, "s": 0.5, "pose": "push", "face": "angry", "y": -360, "flip": 1}],
+     ["madb", {"x": -480, "s": 1.12, "pose": "sit", "face": "focus"}],
+     ["stage", {"x": -480, "y": 0, "w": 560, "h": 130, "col": "#6B4326"}],
+     ["text", {"s": "AGAIN!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "again"}]]},
+    {"at": "it'll", "bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "rest", 0.4]], "items": [
+     ["madb", {"x": 0, "s": 1.18, "pose": [[0, "cross"], ["rest", "shrug"]], "face": "angry"}]]},
+    {"at": "no", "bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:stinger-calm-pad", "never", 0.5]], "items": [
+     ["madb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "tired"], ["sure", "sad"]], "y": 760}],
+     ["text", {"s": "WHAT HAPPENED?", "x": 0, "y": -1090, "px": 155, "col": "bad", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "Thirty years later, a physics professor wants to know, once and for all. He throws footballs at a wall. He does the math. And he says: it hit Tatum. It counts! There's just one little problem. The professor's a Steelers fan.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "professor", 0.4]], "items": [
+     ["pro", {"x": 0, "s": 1.16, "pose": [[0, "think"], ["once", "up"]], "face": "focus"}],
+     ["text", {"s": "30 YEARS LATER", "x": 0, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "physics"}]]},
+    {"at": "he", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:impact-soft-2", "throws+.6", 0.7], ["cc0:pencil-write", "math", 0.6]], "items": [
+     ["pro", {"x": -480, "s": 1.12, "pose": [[0, "think"], ["throws", "throw"]], "face": "focus"}],
+     ["stage", {"x": 620, "y": 0, "w": 240, "h": 1000, "col": "#8A5A4A"}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "fly": ["throws", "throws+.6", [-360, -600], [480, -560], 80]}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "fly": ["throws+.6", "throws+1.5", [480, -560], [-60, -40], 200]}],
+     ["text", {"s": "SCIENCE!", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "math"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "counts", 0.5], ["cc0:stinger-sax-short", "fan", 0.7]], "items": [
+     ["prs", {"x": 0, "s": 1.16, "pose": [[0, "up"], ["problem", "shrug"], ["fan", "cheer"]], "face": [[0, "smug"], ["problem", "shy"], ["fan", "happy"]]}],
+     ["text", {"s": "GO STEELERS!", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "fan"}]]}]},
+  {"type": "toon", "narration": "So there's only the witness left. The man with the goldfish. Frenchy, who did the ball hit? And Frenchy smiles. Because after that game, the old owner came to him, and said: Frenchy, keep it to yourself.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "hit", 0.6]], "items": [
+     ["group", {"x": -200, "y": 0, "s": 1.14, "items": [["patch", {"x": 0, "y": -320, "w": 262, "h": 312, "col": "#26232F"}], ["patch", {"x": 0, "y": -320, "w": 250, "h": 300, "col": "#B79AE0"}], ["patch", {"x": 0, "y": -320, "w": 205, "h": 262, "col": "#9A78CC"}], ["fuqb", {"x": 0, "s": 1, "pose": "hips", "face": "smug"}], ["stage", {"x": 160, "y": 0, "w": 20, "h": 430, "col": "#F2B51E"}], ["patch", {"x": 160, "y": -440, "w": 30, "h": 30, "col": "#F2B51E"}]]}],
+     ["rep", {"x": 520, "s": 1.1, "pose": "point", "face": "focus", "flip": 1}],
+     ["text", {"s": "WELL?!", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "hit"}]]},
+    {"at": "because", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-pizzicato-short", "keep", 0.6]], "items": [
+     ["roo", {"x": -300, "s": 1.12, "pose": [[0, "hips"], ["keep", "point"]], "face": "smug"}],
+     ["fuq", {"x": 320, "s": 1.14, "pose": [[0, "stand"], ["keep", "up"]], "face": [[0, "happy"], ["keep", "smug"]], "flip": 1}],
+     ["text", {"s": "SHHH...", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "keep"}]]}]},
+  {"type": "toon", "narration": "And he does. For fifty years. Everybody asks him. He even prints it on a towel. And once, he says to a reporter: okay, I'm going to tell you. Only you. And then he takes a little break. And he says: I'll never tell.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "towel", 0.6]], "items": [
+     ["fuqb", {"x": -620, "s": 1.12, "pose": "point", "face": "smug"}],
+     ["group", {"x": 260, "y": -280, "s": 1.15, "at": "towel", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 900, "h": 470, "col": "#B9880E"}], ["stage", {"x": 0, "y": -16, "w": 860, "h": 430, "col": "#F2B51E"}], ["text", {"s": "I'LL NEVER", "x": 0, "y": -300, "px": 118, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "TELL!", "x": 0, "y": -130, "px": 150, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "50 YEARS!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "fifty", "to": "towel"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:swell-soft-3s", "tell", 0.4]], "items": [
+     ["fuqb", {"x": -300, "s": 1.14, "pose": [[0, "think"], ["tell", "point"]], "face": "smug"}],
+     ["rep", {"x": 380, "s": 1.12, "pose": [[0, "hold"], ["tell", "cheer"]], "face": [[0, "focus"], ["tell", "happy"]], "flip": 1}],
+     ["text", {"s": "REALLY?!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "tell"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "break", 0.7], ["cc0:stinger-sax-short", "never", 0.7]], "items": [
+     ["fuqb", {"x": -300, "s": 1.14, "pose": [[0, "think"], ["never", "cheer"]], "face": [[0, "smug"], ["never", "happy"]]}],
+     ["rep", {"x": 380, "s": 1.12, "pose": [[0, "hold"], ["never", "down"]], "face": [[0, "happy"], ["never", "sad"]], "flip": 1}],
+     ["text", {"s": "HA!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "That same night, in a bar in Pittsburgh, a fan lifts his glass. In the Catholic church, there's a feast, called the Immaculate Conception. So he says: from now on, today's the feast, of the Immaculate Reception!", "chapter": "The ball in the coat", "shots": [
+    {"bg": {"place": "room", "wall": "#5A2A3A", "floor": "#2E1620", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:coin-clink", "lifts", 0.7]], "items": [
+     ["ord", {"x": 0, "s": 1.16, "pose": [[0, "hold"], ["lifts", "up"]], "face": "happy"}],
+     ["group", {"x": -420, "y": -220, "s": 1.3, "items": [["stage", {"x": 0, "y": 0, "w": 110, "h": 160, "col": "#F0A92E"}], ["stage", {"x": 0, "y": -140, "w": 124, "h": 44, "col": "#FFF6E2"}], ["stage", {"x": 74, "y": -40, "w": 26, "h": 80, "col": "#F0A92E"}]]}],
+     ["group", {"x": 440, "y": -220, "s": 1.3, "items": [["stage", {"x": 0, "y": 0, "w": 110, "h": 160, "col": "#F0A92E"}], ["stage", {"x": 0, "y": -140, "w": 124, "h": 44, "col": "#FFF6E2"}], ["stage", {"x": 74, "y": -40, "w": 26, "h": 80, "col": "#F0A92E"}]]}],
+     ["text", {"s": "CHEERS!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "lifts"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#5A2A3A", "floor": "#2E1620", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["crowd", "reception", 0.8]], "items": [
+     ["ord", {"x": 0, "s": 1.2, "pose": [[0, "point"], ["reception", "cheer"]], "face": "happy"}],
+     ["g1", {"x": -560, "s": 1.0, "pose": [[0, "stand"], ["reception", "cheer"]], "face": "happy"}],
+     ["g3", {"x": 560, "s": 1.0, "pose": [[0, "stand"], ["reception", "cheer"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "THE RECEPTION!", "x": 0, "y": -1090, "px": 160, "col": "good", "pop": 1, "at": "reception"}]]}]},
+  {"type": "toon", "narration": "His girlfriend calls the man from the television, right away. And he's a little scared. Can I say that? What's the Church going to think? Then he says it anyway. And that's what it's been called, ever since.", "shots": [
+    {"bg": {"place": "room", "wall": "#3A4460", "floor": "#1E2438", "window": 760}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "calls", 0.6]], "items": [
+     ["cop", {"x": 0, "s": 1.16, "pose": [[0, "phone"], ["scared", "think"]], "face": [[0, "happy"], ["scared", "worry"]]}],
+     ["text", {"s": "CAN I SAY THAT?", "x": 0, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "can"}]]},
+    {"at": "then", "bg": {"place": "plain", "cols": ["#8FB8E8", "#2A3A7A"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-2", "anyway", 0.5]], "items": [
+     ["cop", {"x": -300, "s": 1.14, "pose": [[0, "shrug"], ["anyway", "cheer"]], "face": [[0, "shy"], ["anyway", "scream"]]}],
+     ["tv", {"x": 420, "y": -330, "s": 0.95, "view": {"bg": {"place": "gridiron"}, "items": [["har", {"x": 0, "s": 1.0, "pose": "run", "face": "focus"}]]}}],
+     ["text", {"s": "AND THAT'S IT!", "x": 0, "y": -1090, "px": 165, "col": "good", "pop": 1, "at": "anyway"}]]}]},
+  {"type": "toon", "narration": "And now, back to Jim Baker. The man in the stands. He's twenty-six, and he's broke. He's even sold his season tickets. Four days ago, his wife had a baby. And then, a friend gives him two tickets. At the last minute.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:coin-clink", "broke", 0.6]], "items": [
+     ["bak", {"x": 0, "s": 1.16, "pose": [[0, "wave"], ["broke", "shrug"], ["sold", "down"]], "face": [[0, "happy"], ["broke", "shy"], ["sold", "sad"]]}],
+     ["text", {"s": "BROKE.", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "broke"}]]},
+    {"at": "four", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:success-bell", "baby", 0.5]], "items": [
+     ["bak", {"x": -420, "s": 1.12, "pose": "wave", "face": "tired"}],
+     ["group", {"x": 320, "y": 0, "s": 1.4, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 60, "col": "#6B4326"}], ["stage", {"x": 0, "y": -60, "w": 520, "h": 200, "col": "#EAF2FA"}], ["patch", {"x": -120, "y": -250, "w": 70, "h": 64, "col": "#F2C6A0"}], ["patch", {"x": 40, "y": -200, "w": 170, "h": 60, "col": "#8FC4FF"}], ["stage", {"x": -250, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": -150, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": -50, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 50, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 150, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 250, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 0, "y": -340, "w": 560, "h": 30, "col": "#6B4326"}]]}],
+     ["text", {"s": "A BABY!", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "baby"}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "two", 0.6]], "items": [
+     ["bak", {"x": -240, "s": 1.14, "pose": [[0, "hold"], ["two", "cheer"]], "face": [[0, "tired"], ["two", "scream"]]}],
+     ["group", {"x": 440, "y": -420, "s": 1, "at": "two", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 640, "h": 210, "col": "#C8262E"}], ["stage", {"x": 0, "y": -14, "w": 604, "h": 176, "col": "#F4F6FB"}], ["text", {"s": "2 TICKETS", "x": 0, "y": -83.0, "px": 100, "col": "#26232F", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "He takes his nephew with him. Thirteen years old. The deal is: you can come, but then you have to babysit. And when Franco scores, he pulls the boy by the arm, and shouts: let's go! And the two of them jump down, onto the field.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "deal", 0.5]], "items": [
+     ["bak", {"x": -260, "s": 1.12, "pose": [[0, "hips"], ["babysit", "point"]], "face": "smug"}],
+     ["bob", {"x": 260, "s": 0.9, "pose": [[0, "cheer"], ["babysit", "down"]], "face": [[0, "happy"], ["babysit", "sad"]], "flip": 1}],
+     ["text", {"s": "AND YOU BABYSIT!", "x": 0, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "babysit"}]]},
+    {"at": "and#1", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["crowd", "franco", 0.8], ["cc0:impact-soft-2", "jump+.5", 0.6]], "items": [
+     ["g1", {"x": -1050, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60}],
+     ["g2", {"x": -750, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60, "flip": 1}],
+     ["g3", {"x": -450, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60}],
+     ["g4", {"x": -150, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60, "flip": 1}],
+     ["g1", {"x": 150, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60}],
+     ["g2", {"x": 450, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60, "flip": 1}],
+     ["g3", {"x": 750, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60}],
+     ["g4", {"x": 1050, "s": 0.84, "pose": "cheer", "face": "scream", "y": -60, "flip": 1}],
+     ["stage", {"x": 0, "y": 40, "w": 2900, "h": 240, "col": "#26262E"}],
+     ["stage", {"x": 0, "y": -174, "w": 2900, "h": 26, "col": "#F2B51E"}],
+     ["bak", {"x": -120, "s": 1.1, "pose": [[0, "yell"], ["jump", "cheer"]], "face": "yell", "y": [["start", 0], ["jump", -160], ["jump+.5", 60]]}],
+     ["bob", {"x": 220, "s": 0.9, "pose": [[0, "arms"], ["jump", "cheer"]], "face": "shock", "y": [["start", 0], ["jump", -160], ["jump+.5", 60]]}],
+     ["text", {"s": "LET'S GO!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "go"}]]}]},
+  {"type": "toon", "narration": "Everybody's looking at Franco. Jim Baker's looking at the ball. They kick it one more time, for the extra point. It bounces around. And he throws himself on it. Ten men, on top of him. His glasses are pressed into his face. But he's got it.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["kick", "kick", 0.7]], "items": [
+     ["har", {"x": -420, "s": 1.12, "pose": "cheer", "face": "happy"}],
+     ["bak", {"x": 300, "s": 1.1, "pose": "crouch", "face": "focus"}],
+     ["ball", {"kind": "football", "size": 64, "x": 620, "y": -60}],
+     ["text", {"s": "THE BALL!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "ball"}]]},
+    {"at": "and", "bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:impact-soft-3", "throws", 0.7], ["crowd", "ten", 0.8], ["cc0:success-bell", "got", 0.5]], "items": [
+     ["bak", {"x": -60, "s": 1.1, "pose": "dive", "face": "shock", "y": 170}],
+     ["g1", {"x": -240, "s": 1.0, "pose": "dive", "face": "yell", "y": 50}],
+     ["g3", {"x": 160, "s": 1.0, "pose": "dive", "face": "yell", "y": -30, "flip": 1}],
+     ["g2", {"x": -20, "s": 0.96, "pose": "dive", "face": "yell", "y": -150}],
+     ["text", {"s": "GOT IT!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "got"}]]}]},
+  {"type": "toon", "narration": "A rich man offers him a thousand dollars, right there on the field. No. He stuffs the ball into his nephew's coat. And they walk out. As if nothing had happened.", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "thousand", 0.6], ["cc0:error-buzz-soft", "no", 0.5]], "items": [
+     ["rich", {"x": -340, "s": 1.12, "pose": [[0, "hold"], ["no", "arms"]], "face": [[0, "smug"], ["no", "shock"]]}],
+     ["group", {"x": -60, "y": 0, "s": 1, "items": [["group", {"x": 0, "y": 0, "s": 0.9, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}]]}]]}],
+     ["bak", {"x": 380, "s": 1.12, "pose": [[0, "hold"], ["no", "wave"]], "face": [[0, "happy"], ["no", "smug"]], "flip": 1}],
+     ["text", {"s": "NO!", "x": 0, "y": -1090, "px": 225, "col": "bad", "pop": 1, "at": "no"}]]},
+    {"at": "he", "bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "coat", 0.6]], "items": [
+     ["bak", {"x": -200, "s": 1.12, "pose": "walk", "face": "smug"}],
+     ["bob", {"x": 180, "s": 0.92, "pose": "walk", "face": "shy"}],
+     ["patch", {"x": 190, "y": -300, "w": 74, "h": 58, "col": "#3A6A9A"}],
+     ["text", {"s": "LA LA LA...", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "The next days, his house is full of visitors. They don't want to see the baby. They want to see the ball. The baker offers him a birthday cake. Every year. For the rest of his life. No, says Jim Baker.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["crowd", "visitors", 0.5], ["cc0:pop-1", "ball", 0.5]], "items": [
+     ["group", {"x": -520, "y": 0, "s": 1.2, "items": [["stage", {"x": 0, "y": 0, "w": 560, "h": 60, "col": "#6B4326"}], ["stage", {"x": 0, "y": -60, "w": 520, "h": 200, "col": "#EAF2FA"}], ["patch", {"x": -120, "y": -250, "w": 70, "h": 64, "col": "#F2C6A0"}], ["patch", {"x": 40, "y": -200, "w": 170, "h": 60, "col": "#8FC4FF"}], ["stage", {"x": -250, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": -150, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": -50, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 50, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 150, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 250, "y": 0, "w": 18, "h": 360, "col": "#6B4326"}], ["stage", {"x": 0, "y": -340, "w": 560, "h": 30, "col": "#6B4326"}]]}],
+     ["ball", {"kind": "football", "size": 130, "x": 300, "y": -330}],
+     ["g2", {"x": 40, "s": 1.0, "pose": "point", "face": "happy"}],
+     ["g4", {"x": 640, "s": 1.0, "pose": "omg", "face": "happy", "flip": 1}],
+     ["text", {"s": "WHAT BABY?", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "baby"}]]},
+    {"at": "the#4", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "cake", 0.5], ["cc0:error-buzz-soft", "no", 0.4]], "items": [
+     ["tony", {"x": -420, "s": 1.12, "pose": "hold", "face": "happy"}],
+     ["cake", {"x": -40, "y": -300, "s": 1.2}],
+     ["bak", {"x": 460, "s": 1.12, "pose": [[0, "think"], ["no", "wave"]], "face": [[0, "worry"], ["no", "smug"]], "flip": 1}],
+     ["text", {"s": "CAKE FOREVER!", "x": 0, "y": -1090, "px": 160, "col": "good", "pop": 1, "at": "every"}]]}]},
+  {"type": "toon", "narration": "Later, somebody offers him a hundred and fifty thousand dollars. No. But he'd give the ball to the Steelers. All he wants, is season tickets, for life. And the Steelers say: no. All right, says Jim Baker. Then I'll keep it. Forever.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "fifty", 0.7]], "items": [
+     ["group", {"x": -420, "y": 0, "s": 1, "items": [["group", {"x": -180, "y": 0, "s": 1.5, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}]]}], ["group", {"x": 180, "y": 0, "s": 1.5, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}]]}]]}],
+     ["bak", {"x": 380, "s": 1.14, "pose": [[0, "omg"], ["no", "wave"]], "face": [[0, "shock"], ["no", "smug"]], "flip": 1}],
+     ["text", {"s": "$150,000!", "x": 0, "y": -1090, "px": 190, "col": "good", "pop": 1, "at": "fifty"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stamp-thud", "no#2", 0.6]], "items": [
+     ["bak", {"x": -360, "s": 1.14, "pose": "hold", "face": [[0, "happy"], ["no#2", "sad"]]}],
+     ["ball", {"kind": "football", "size": 56, "x": -220, "y": -470}],
+     ["off", {"x": 400, "s": 1.14, "pose": [[0, "cross"], ["no#2", "wave"]], "face": "flat", "flip": 1}],
+     ["text", {"s": "NO.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "no#2"}]]},
+    {"at": "all#2", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.06], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "forever", 0.6]], "items": [
+     ["bak", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["forever", "smug"]], "y": 760}],
+     ["ball", {"kind": "football", "size": 130, "x": 520, "y": -420}],
+     ["text", {"s": "MINE FOREVER!", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "forever"}]]}]},
+  {"type": "toon", "narration": "So the most famous ball in football, lies in a safe. In an insurance office. For forty years. Sometimes, he takes it out, and plays catch with his kids. And when people say, that it really belongs to Franco Harris? Fine, he says. Then I'll adopt him.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "safe", 0.6]], "items": [
+     ["group", {"x": -160, "y": 0, "s": 1.25, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 700, "col": "#3A3E4E"}], ["stage", {"x": 0, "y": -40, "w": 540, "h": 620, "col": "#5A6478"}], ["patch", {"x": 0, "y": -350, "w": 100, "h": 100, "col": "#26232F"}], ["patch", {"x": 0, "y": -350, "w": 86, "h": 86, "col": "#C9CED8"}], ["stage", {"x": 0, "y": -344, "w": 16, "h": 80, "col": "#26232F"}], ["stage", {"x": 170, "y": -300, "w": 30, "h": 120, "col": "#C9CED8"}]]}],
+     ["bak", {"x": 520, "s": 1.1, "pose": "cross", "face": "smug", "flip": 1}],
+     ["text", {"s": "40 YEARS!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "forty"}]]},
+    {"at": "sometimes", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "catch", 0.6]], "items": [
+     ["bak", {"x": -460, "s": 1.14, "pose": [[0, "cock"], ["catch", "throw"]], "face": "happy"}],
+     ["bob", {"x": 480, "s": 0.95, "pose": [[0, "hold"], ["catch", "grab"]], "face": "happy", "flip": 1}],
+     ["ball", {"kind": "football", "size": 50, "trail": 1, "fly": ["catch", "kids", [-340, -600], [420, -420], 160]}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#4A5A7A", "floor": "#28324A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-sax-short", "adopt", 0.7]], "items": [
+     ["bak", {"x": -360, "s": 1.14, "pose": [[0, "shrug"], ["adopt", "cheer"]], "face": "happy"}],
+     ["harb", {"x": 400, "s": 1.16, "pose": [[0, "hips"], ["adopt", "shrug"]], "face": [[0, "happy"], ["adopt", "shock"]], "flip": 1}],
+     ["text", {"s": "MY SON!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "adopt"}]]}]},
+  {"type": "toon", "narration": "Today, it lives in a hotel in the mountains. In its own room, that's never too warm, and never too cold. And in twenty twenty-six, somebody rubs it with a cotton swab. Puts that in a brewery. And makes a beer out of it. Whatever was on that football, says the brewer, is now in their beer.", "shots": [
+    {"bg": {"place": "room", "wall": "#B98A4A", "floor": "#5E3A22", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "mountains", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 560, "h": 330, "col": "#6B4326"}],
+     ["ball", {"kind": "football", "size": 130, "x": 0, "y": -460}],
+     ["patch", {"x": 0, "y": -330, "w": 250, "h": 20, "col": "#C9CED8"}],
+     ["text", {"s": "ROOM SERVICE?", "x": 0, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "own"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#5A2A3A", "floor": "#2E1620", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "swab", 0.4], ["cc0:pop-2", "beer", 0.6]], "items": [
+     ["bre", {"x": -380, "s": 1.14, "pose": [[0, "hold"], ["beer", "cheer"]], "face": [[0, "focus"], ["beer", "happy"]]}],
+     ["ball", {"kind": "football", "size": 96, "x": 100, "y": -330}],
+     ["group", {"x": 480, "y": -200, "s": 1.6, "at": "beer", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 110, "h": 160, "col": "#F0A92E"}], ["stage", {"x": 0, "y": -140, "w": 124, "h": 44, "col": "#FFF6E2"}], ["stage", {"x": 74, "y": -40, "w": 26, "h": 80, "col": "#F0A92E"}]]}],
+     ["text", {"s": "BALL BEER!", "x": 0, "y": -1090, "px": 180, "col": "good", "pop": 1, "at": "beer"}]]},
+    {"at": "whatever", "bg": {"place": "room", "wall": "#5A2A3A", "floor": "#2E1620", "panels": 1}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "now", 0.6]], "items": [
+     ["g3", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["now", "shock"]], "y": 760}],
+     ["text", {"s": "YUM...?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "now"}]]}]},
+  {"type": "toon", "narration": "And the losers? One of the Raiders, Phil Villapiano, was so angry, that he could've bitten into the grass. He was running right behind Franco. It was all against the rules, he says. Every bit of it.", "chapter": "Every year, on December 23", "shots": [
+    {"bg": {"place": "gridiron"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "angry", 0.5]], "items": [
+     ["vil", {"x": 0, "s": 1.18, "pose": [[0, "stand"], ["angry", "omg"]], "face": "angry"}],
+     ["text", {"s": "PHIL VILLAPIANO", "x": 0, "y": -1090, "px": 155, "col": "cap", "pop": 1, "at": "phil"}]]},
+    {"at": "he#2", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["whistle", "rules", 0.5]], "items": [
+     ["har", {"x": [[0, 0], ["behind", 560]], "s": 1.1, "pose": "run", "face": "focus"}],
+     ["vil", {"x": [[0, -700], ["behind", -60]], "s": 1.14, "pose": [[0, "run"], ["rules", "point"]], "face": "angry"}],
+     ["text", {"s": "ROBBERY!", "x": 0, "y": -1090, "px": 190, "col": "bad", "pop": 1, "at": "rules"}]]}]},
+  {"type": "toon", "narration": "But then, one evening, there's a dinner for Italian athletes. Franco's mother's there. She's nervous. She hardly speaks any English. And an older man sits down with her, and talks to her in Italian. He comes from the same part of Italy. It's Phil Villapiano's father.", "shots": [
+    {"bg": {"place": "room", "wall": "#A8443A", "floor": "#5A2420", "window": -820}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "mother's", 0.4]], "items": [
+     ["gin", {"x": -240, "s": 1.1, "pose": "sit", "face": [[0, "worry"], ["nervous", "shy"]]}],
+     ["stage", {"x": -240, "y": 0, "w": 560, "h": 130, "col": "#6B4326"}],
+     ["text", {"s": "SO NERVOUS.", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "nervous"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#A8443A", "floor": "#5A2420", "window": -820}, "cam": [0, -600, 0.94], "snd": [["cc0:success-bell", "talks", 0.5]], "items": [
+     ["gin", {"x": -360, "s": 1.1, "pose": "sit", "face": "happy"}],
+     ["stage", {"x": -360, "y": 0, "w": 460, "h": 130, "col": "#6B4326"}],
+     ["vfa", {"x": 300, "s": 1.1, "pose": "sit", "face": "happy", "flip": 1}],
+     ["stage", {"x": 300, "y": 0, "w": 460, "h": 130, "col": "#6B4326"}],
+     ["text", {"s": "CIAO!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "talks"}]]},
+    {"at": "it's", "bg": {"place": "room", "wall": "#A8443A", "floor": "#5A2420", "window": -820}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.06], "lin"]], "snd": [["cc0:stinger-win-strings", "father", 0.5]], "items": [
+     ["vfa", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["father", "smug"]], "y": 760}],
+     ["text", {"s": "PHIL'S DAD!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "father"}]]}]},
+  {"type": "toon", "narration": "He made my mother feel like a million dollars, says Franco. And the two enemies become friends. And every year, on December twenty-third, Phil's telephone rings. It's Franco. Hey, Phil. What were you doing, on this day, thirty years ago?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-strings", "friends", 0.5]], "items": [
+     ["harb", {"x": -260, "s": 1.16, "pose": [[0, "hold"], ["friends", "grab"]], "face": "happy"}],
+     ["vib", {"x": 200, "s": 1.14, "pose": [[0, "hold"], ["friends", "grab"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "FRIENDS!", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "friends"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [0, -600, 0.94], "snd": [["ring", "rings", 0.8]], "items": [
+     ["harb", {"x": -420, "s": 1.14, "pose": "phone", "face": "smug"}],
+     ["phone", {"x": 0, "y": -20, "s": 1.1}],
+     ["vib", {"x": 420, "s": 1.14, "pose": [[0, "phone"], ["thirty", "phone"]], "face": [[0, "happy"], ["thirty", "angry"]], "flip": 1}],
+     ["text", {"s": "HEY, PHIL!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "hey"}]]}]},
+  {"type": "toon", "narration": "And Phil shouts something into the phone, that I can't repeat here. And then they both laugh. Every year. On the golf course, half the club comes to listen. That's just how those two say: I love you.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:error-buzz-soft", "shouts", 0.7]], "items": [
+     ["harb", {"x": -420, "s": 1.14, "pose": [[0, "phone"], ["laugh", "cheer"]], "face": "happy"}],
+     ["vib", {"x": 420, "s": 1.14, "pose": [[0, "yell"], ["laugh", "cheer"]], "face": [[0, "angry"], ["laugh", "happy"]], "flip": 1}],
+     ["text", {"s": "#@!%&!!", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "shouts", "to": "laugh"}],
+     ["text", {"s": "HA HA HA!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "laugh"}]]},
+    {"at": "on", "bg": {"place": "pitch", "stands": 0}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-calm-pad", "love", 0.5]], "items": [
+     ["vib", {"x": 0, "s": 1.14, "pose": "phone", "face": "happy"}],
+     ["g1", {"x": -560, "s": 1.0, "pose": "think", "face": "happy"}],
+     ["g3", {"x": 520, "s": 1.0, "pose": "think", "face": "happy", "flip": 1}],
+     ["text", {"s": "EVERY YEAR.", "x": 0, "y": -1090, "px": 175, "col": "good", "pop": 1, "at": "love"}]]}]},
+  {"type": "toon", "narration": "Then it's December, twenty twenty-two. In four days, it'll be fifty years. Well, almost. Pittsburgh's invited the Raiders. They want to retire Franco's number thirty-two, in front of everybody. And on the twentieth of December, Franco Harris dies. He's seventy-two.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-strings", "fifty", 0.4]], "items": [
+     ["harb", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["almost", "shrug"]], "face": "happy"}],
+     ["text", {"s": "50 YEARS", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "fifty"}]]},
+    {"at": "pittsburgh's", "bg": {"place": "gridiron", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "invited", 0.5]], "items": [
+     ["group", {"x": 200, "y": -420, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 520, "h": 460, "col": "#F2B51E"}], ["stage", {"x": 0, "y": -14, "w": 484, "h": 426, "col": "#F4F6FB"}], ["text", {"s": "32", "x": 0, "y": -136.0, "px": 300, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["st1", {"x": -440, "s": 1.08, "pose": "hips", "face": "happy"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#3A4A8A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "dies", 0.6]], "items": [
+     ["har", {"x": 0, "s": 1.16, "pose": "stand", "face": "happy"}]]}]},
+  {"type": "toon", "narration": "They do it anyway. Without him. The whole stadium's on its feet. Against the Raiders. And Phil Villapiano? He's not giving up the phone call. From now on, on every twenty-third of December, he wants to call Franco's son.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crowd", "whole", 0.9]], "items": [
+     ["g1", {"x": -1050, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60}],
+     ["g2", {"x": -750, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60, "flip": 1}],
+     ["g3", {"x": -450, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60}],
+     ["g4", {"x": -150, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60, "flip": 1}],
+     ["g1", {"x": 150, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60}],
+     ["g2", {"x": 450, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60, "flip": 1}],
+     ["g3", {"x": 750, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60}],
+     ["g4", {"x": 1050, "s": 0.84, "pose": "cheer", "face": "happy", "y": -60, "flip": 1}],
+     ["stage", {"x": 0, "y": 40, "w": 2900, "h": 240, "col": "#26262E"}],
+     ["stage", {"x": 0, "y": -174, "w": 2900, "h": 26, "col": "#F2B51E"}],
+     ["text", {"s": "32", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "whole"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#4A4A78", "floor": "#26264A", "window": 780, "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "call#2", 0.6], ["cc0:stinger-win-strings", "son", 0.5]], "items": [
+     ["vib", {"x": -260, "s": 1.16, "pose": [[0, "think"], ["call#2", "phone"]], "face": [[0, "sad"], ["call#2", "happy"]]}],
+     ["phone", {"x": 380, "y": -20, "s": 1.4}]]}]},
+  {"type": "toon", "narration": "After that catch, the Steelers win four Super Bowls. In six years. And at the airport in Pittsburgh, there's a statue of the first American president, George Washington. And right next to him, bending down for a football: Franco Harris.", "chapter": "Who did it hit?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-3", "four", 0.6]], "items": [
+     ["trophy", {"x": -660, "y": 0, "s": 1.0}],
+     ["trophy", {"x": -220, "y": 0, "s": 1.0, "at": "four+0.15", "pop": 1}],
+     ["trophy", {"x": 220, "y": 0, "s": 1.0, "at": "four+0.30", "pop": 1}],
+     ["trophy", {"x": 660, "y": 0, "s": 1.0, "at": "four+0.45", "pop": 1}],
+     ["text", {"s": "4 TIMES!", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "four"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "george", 0.4]], "items": [
+     ["plane", {"x": 460, "y": -760, "s": 1.2}],
+     ["group", {"x": -300, "y": 0, "s": 1.1, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 170, "col": "#8A94A8"}], ["was", {"x": 0, "s": 0.86, "pose": "hips", "face": "focus", "y": -170}]]}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-brass", "franco", 0.5]], "items": [
+     ["group", {"x": -400, "y": 0, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 170, "col": "#8A94A8"}], ["was", {"x": 0, "s": 0.86, "pose": "hips", "face": "focus", "y": -170}]]}],
+     ["group", {"x": 360, "y": 0, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 170, "col": "#8A94A8"}], ["har", {"x": 0, "s": 0.86, "pose": "scrub", "face": "focus", "y": -170}]]}],
+     ["text", {"s": "NEIGHBORS", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "next"}]]}]},
+  {"type": "toon", "narration": "Once, a Raider asked him: come on, admit it, you didn't really catch it. And Franco said: the referee says, I caught it. So I guess, I did.", "shots": [
+    {"bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "admit", 0.5]], "items": [
+     ["ra1b", {"x": -300, "s": 1.14, "pose": [[0, "point"], ["really", "arms"]], "face": "angry"}],
+     ["harb", {"x": 340, "s": 1.16, "pose": "hips", "face": "happy", "flip": 1}],
+     ["text", {"s": "ADMIT IT!", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "admit"}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#2E4A7A", "floor": "#1A2A4A", "lockers": "#4A6EA8"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.06], "lin"]], "snd": [["cc0:stinger-sax-short", "guess", 0.6]], "items": [
+     ["harb", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "happy"], ["guess", "smug"]], "y": 760}],
+     ["text", {"s": "I GUESS.", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "guess"}]]}]},
+  {"type": "toon", "narration": "So, who did the ball hit? Frenchy, or Tatum? Tell me in the comments. I read them all. And if you want to know, how a whole football team disappeared, in one single night: it's right here. And if you happen to know the truth? Then do it like Frenchy. Never tell.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "hit", 0.5]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "WHO WAS IT?", "x": 480, "y": -930, "px": 125, "pop": 1, "tail": -1, "at": "who"}]]},
+    {"at": "and#1", "bg": {"place": "dark", "col": "#3A4A8A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "here", 0.5]], "items": [
+     ["bus", {"x": 0, "y": 0, "s": 1.2}],
+     ["text", {"s": "WATCH THIS", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "here"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "never", 0.7]], "items": [
+     ["group", {"x": 0, "y": 0, "s": 1.14, "items": [["patch", {"x": 0, "y": -320, "w": 262, "h": 312, "col": "#26232F"}], ["patch", {"x": 0, "y": -320, "w": 250, "h": 300, "col": "#B79AE0"}], ["patch", {"x": 0, "y": -320, "w": 205, "h": 262, "col": "#9A78CC"}], ["fuqb", {"x": 0, "s": 1, "pose": "hips", "face": "smug"}], ["stage", {"x": 160, "y": 0, "w": 20, "h": 430, "col": "#F2B51E"}], ["patch", {"x": 160, "y": -440, "w": 30, "h": 30, "col": "#F2B51E"}]]}],
+     ["text", {"s": "SHHH!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "never"}]]}]}
+ ]
+}
