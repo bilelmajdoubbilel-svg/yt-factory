@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-elbow-s1",
+ "title": "His ELBOW Is More Famous Than He Is #shorts",
+ "summary": "In 1974 a doctor put a tendon from Tommy John's wrist into his broken elbow. Nobody had done that before. He won 164 more games, and thousands of pitchers have had the operation since.",
+ "tags": ["tommy john", "tommy john surgery", "frank jobe", "los angeles dodgers", "elbow surgery", "pitcher injury", "baseball history", "baseball stories"],
+ "sources": [
+  "The pain, the wrist tendon, a year and a half, 164 wins after 124 before, more than 2,600 operations (MLB.com): https://www.mlb.com/news/tommy-john-surgery-50th-anniversary",
+  "The first operation, 25 September 1974 (CBS Sports): https://www.cbssports.com/mlb/news/on-this-date-in-1974-dr-frank-jobe-performs-first-tommy-john-surgery",
+  "His legacy (NPR, 2026): https://www.npr.org/2026/08/16/g-s1-138941/tommy-john-elbow-surgery-baseball-pitcher-yankees-dodgers"
+ ],
+ "thumbnail": {"words": [["THAT", "white"], ["ELBOW!", "yellow"]], "colors": ["#2456C4", "#0A1636"], "items": [["tj", {"x": -60, "pose": "point", "face": "smug"}]]},
+ "cast": {
+  "tj": {"base": "bb-white", "hatc": "#2456C4", "cuff": "#2456C4", "chestc": "#2456C4", "sock": "#2456C4", "numc": "#2456C4", "num": "25", "skin": 0, "hairc": 3, "s": 1.08},
+  "tc": {"base": "man", "c1": "#2456C4", "skin": 0, "hairc": 3, "s": 1.05},
+  "dr": {"base": "man", "c1": "#3FA35B", "leg": "#3FA35B", "skin": 0, "hairc": 5, "glasses": 1},
+  "p1": {"base": "bb-grey", "hatc": "#C2322B", "cuff": "#C2322B", "chestc": "#C2322B", "sock": "#C2322B", "numc": "#C2322B", "num": "17", "skin": 1},
+  "p2": {"base": "bb-white", "hatc": "#2F9A6A", "cuff": "#2F9A6A", "chestc": "#2F9A6A", "sock": "#2F9A6A", "numc": "#2F9A6A", "num": "48", "skin": 4},
+  "p3": {"base": "bb-grey", "hatc": "#1A1626", "cuff": "#1A1626", "chestc": "#1A1626", "sock": "#1A1626", "numc": "#1A1626", "num": "31", "skin": 2},
+  "k1": {"base": "kid", "c1": "#F6C33A", "skin": 3, "hat": "cap", "hatc": "#2456C4", "leg": "#F4F6FB", "s": 0.8}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "You know his name. But it isn't famous for his pitching. It's famous for his elbow!", "shots": [
+    {"bg": {"place": "diamond"}, "hit": "elbow", "snd": [["cc0:question", "know", 0.6], ["cc0:success-bell", "elbow", 0.6]], "items": [
+     ["tj", {"x": 0, "s": 1.14, "pose": [[0, "wave"], ["elbow", "point"]], "face": [[0, "happy"], ["elbow", "shock"]]}],
+     ["glow", {"x": 130, "y": -520, "s": 0.6, "at": "elbow"}],
+     ["text", {"s": "WHO?", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "know", "to": "elbow"}],
+     ["text", {"s": "HIS ELBOW", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "elbow"}]]}]},
+  {"type": "toon", "narration": "Los Angeles, {1974|nineteen seventy-four}. Tommy John pitches for the Dodgers. One throw. And something in his arm goes: snap.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "hit": "snap", "snd": [["cc0:whoosh-short", "throw", 0.7], ["cc0:dry-thud", "snap", 0.9]], "items": [
+     ["tj", {"x": 0, "s": 1.12, "pose": [[0, "windup"], ["throw", "throw"], ["snap", "omg"]], "face": [[0, "focus"], ["snap", "hurt"]]}],
+     ["ball", {"kind": "baseball", "size": 36, "at": "throw", "trail": 1, "fly": ["throw", "something", [110, -560], [760, -560], 20]}],
+     ["flash", {"at": "snap"}],
+     ["text", {"s": "SNAP!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "snap"}]]}]},
+  {"type": "toon", "narration": "Back then, that means: your career is over. Go home. Find a job.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B1A22", "floor": "#33302A", "lockers": "#4A0F16"}, "hit": "over", "snd": [["cc0:stinger-serious-low", "over", 0.7]], "items": [
+     ["tj", {"x": [["start", -60], ["home", -60], ["end", 500]], "s": 1.05, "pose": [[0, "sad"], ["home", "walk"]], "face": "sad"}],
+     ["text", {"s": "THE END", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "over"}]]}]},
+  {"type": "toon", "narration": "But a doctor has a crazy idea. What if I take a piece from your wrist, and build you a new elbow with it?", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "wrist", "snd": [["cc0:pop-1", "idea", 0.7], ["cc0:question", "new", 0.6]], "items": [
+     ["dr", {"x": -190, "s": 1.05, "pose": [[0, "think"], ["idea", "up"], ["wrist", "point"]], "face": [[0, "focus"], ["idea", "happy"]]}],
+     ["tc", {"x": 210, "s": 1.03, "flip": 1, "pose": [[0, "stand"], ["wrist", "omg"]], "face": [[0, "sad"], ["wrist", "shock"]]}],
+     ["text", {"s": "CRAZY IDEA", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "crazy", "to": "new"}],
+     ["text", {"s": "NEW ELBOW?!", "x": 0, "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "new"}]]}]},
+  {"type": "toon", "narration": "Nobody has ever done that to a pitcher. They try. Then Tommy has to wait. A year and a half!", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "snd": [["cc0:clock-tick", "wait", 0.7]], "items": [
+     ["bed", {"x": 60, "y": 0, "s": 1}],
+     ["tc", {"x": 20, "y": -150, "s": 0.88, "pose": "lie", "face": "worry", "to": "then"}],
+     ["dr", {"x": -330, "s": 1, "pose": "scrub", "face": "focus", "to": "then"}],
+     ["tc", {"x": 60, "y": -150, "s": 1, "at": "then", "pose": "sit", "face": [["then", "sad"], ["half", "tired"]]}],
+     ["text", {"s": "NEVER DONE", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "ever", "to": "then"}],
+     ["text", {"s": "18 MONTHS", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "year"}]]}]},
+  {"type": "toon", "narration": "Then he's back. And he wins. And wins again! One hundred sixty-four more games. More than before his injury!", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "hit": "games", "snd": [["cc0:whoosh-short", "wins", 0.6], ["crowd", "again", 0.8]], "items": [
+     ["tj", {"x": 0, "s": 1.12, "pose": [[0, "walk"], ["wins", "throw"], ["again", "arms"]], "face": [[0, "focus"], ["again", "yell"]]}],
+     ["num", {"v": [["one", 0], ["games", 164]], "fmt": "# WINS", "x": 0, "y": -1110, "px": 195, "at": "one", "col": "good"}],
+     ["confetti", {"at": "more"}]]}]},
+  {"type": "toon", "narration": "Today, thousands of players have had the same operation. And it has his name. Tommy John surgery. So yes...", "shots": [
+    {"bg": {"place": "diamond"}, "snd": [["cc0:success-bell", "tommy", 0.5]], "items": [
+     ["p1", {"x": -330, "s": 0.92, "pose": "wave", "face": "happy"}],
+     ["p2", {"x": -110, "s": 0.95, "pose": "up", "face": "smug"}],
+     ["p3", {"x": 110, "s": 0.95, "flip": 1, "pose": "wave", "face": "happy"}],
+     ["k1", {"x": 330, "flip": 1, "pose": "wave", "face": "yell"}],
+     ["text", {"s": "2,600+", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "thousands", "to": "tommy"}],
+     ["text", {"s": "TOMMY JOHN", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "tommy"}]]}]}
+ ]
+}
