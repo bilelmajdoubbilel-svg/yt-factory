@@ -1,0 +1,663 @@
+{
+ "format": "long",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-electrician-l1",
+ "title": "An Electrician STRUCK OUT Ohtani. Then It Got Crazier",
+ "summary": "A pitcher hired after one inning, an apology with candy, a pepper grinder that got a school kid in trouble, and one last out between two teammates: the true story of the 2023 World Baseball Classic.",
+ "intro_chapter": "The electrician's strikeout",
+ "tags": ["shohei ohtani", "mike trout", "world baseball classic", "wbc 2023", "ondrej satoria", "team japan", "lars nootbaar", "roki sasaki", "duque hebbert", "munetaka murakami", "trea turner grand slam", "baseball stories", "baseball documentary"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 2, "mood": "bright"}, {"scene": 5, "mood": "bright"}, {"scene": 9, "mood": "drive"}, {"scene": 10, "mood": "bright"}, {"scene": 12, "mood": "vintage"}, {"scene": 14, "mood": "drive"}, {"scene": 18, "mood": "tension"}, {"scene": 22, "mood": "vintage"}],
+ "sources": [
+  "The electrician strikes out Ohtani (MLB): https://www.mlb.com/world-baseball-classic/news/shohei-ohtani-strikes-out-against-electrician-in-world-baseball-classic",
+  "Czech baseball becomes big in Japan: the cap, Respect, the jobs (MLB): https://www.mlb.com/news/czech-republic-baseball-became-big-in-japan",
+  "Ohtani's list of goals from high school (MLB): https://www.mlb.com/news/shohei-ohtani-list-of-goals-from-high-school",
+  "Roki Sasaki says sorry (MLB): https://www.mlb.com/news/roki-sasaki-apologizes-to-czech-republic-player-for-hit-by-pitch",
+  "Duque Hebbert's one inning (CBS Sports): https://www.cbssports.com/mlb/news/nicaragua-pitcher-earns-contract-with-tigers-after-striking-out-juan-soto-other-stars-in-wbc-outing",
+  "Lars Nootbaar and Team Japan (MLB): https://www.mlb.com/news/lars-nootbaar-makes-history-with-team-japan",
+  "The pepper grinder (CBS Sports): https://www.cbssports.com/mlb/news/how-lars-nootbaar-and-his-celebration-became-a-sensation-for-japan-in-world-baseball-classic",
+  "The pepper grinder at the high school tournament (Fox Sports): https://www.foxsports.com/articles/wbc/peppergrinder-move-unwelcome-in-japan-high-school-tourney",
+  "The home run and the billboard (MLB): https://www.mlb.com/news/shohei-ohtani-s-home-run-nearly-hit-his-own-billboard",
+  "The ball that went around the stands (MLB): https://mlb.com/news/shohei-ohtani-home-run-ball-is-shared-by-japanese-fans",
+  "United States 9, Venezuela 7 (MLB): https://mlb.com/news/united-states-vs-venezuela-in-world-baseball-classic-2023",
+  "Japan 6, Mexico 5 (MLB): https://www.mlb.com/news/mexico-vs-japan-in-the-world-baseball-classic-2023",
+  "The final and the speech (PBS NewsHour): https://www.pbs.org/newshour/arts/in-a-storybook-ending-ohtani-strikes-out-trout-at-world-baseball-classic-for-japanese-championship",
+  "Ohtani strikes out Trout (MLB): https://www.mlb.com/news/shohei-ohtani-strikes-out-mike-trout-world-baseball-classic",
+  "The last at-bat, pitch by pitch (CBS Sports): https://www.cbssports.com/mlb/news/shohei-ohtani-vs-mike-trout-breaking-down-wbcs-epic-final-at-bat-and-the-off-the-charts-slider-to-end-it",
+  "The final (NPR): https://www.npr.org/2023/03/22/1165245446/shohei-ohtani-fans-his-angels-teammate-as-japan-tops-u-s-3-2-for-the-wbc-title",
+  "The TV audience in Japan: https://www.wikiwand.com/en/articles/2023_World_Baseball_Classic_championship",
+  "Satoria's last tournament, 2026 (MLB): https://www.mlb.com/amp/news/ondrej-satoria-final-world-baseball-classic-start.html",
+  "The cap goes to the Hall of Fame (MLB): https://www.mlb.com/news/ondrej-satoria-czech-electrical-worker-hat-in-hall-of-fame"
+ ],
+ "thumbnail": {"words": [["HE HAS A", "white"], ["DAY JOB", "yellow"]], "colors": ["#1F4FA8", "#0A1838"], "items": [["ohj", {"x": 205, "s": 0.8, "pose": "swing", "face": "shock", "flip": 1}], ["sae", {"x": -105, "s": 0.78, "pose": "up", "face": "smug"}]]},
+ "cast": {
+  "ohj": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "16", "skin": 1, "hairc": 1, "numc": "#C2322B", "k": 1.05},
+  "oht2": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "16", "skin": 1, "hairc": 1, "numc": "#C2322B", "k": 1.05},
+  "ohb": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "16", "skin": 1, "hairc": 1, "numc": "#C2322B", "k": 1.05},
+  "ohk": {"base": "man", "c1": "#26304E", "leg": "#26304E", "skin": 1, "hairc": 1, "k": 0.95},
+  "ohr": {"base": "bb-white", "hatc": "#C2322B", "hats": "#F4F6FB", "chestc": "#C2322B", "cuff": "#C2322B", "sock": "#C2322B", "num": "17", "skin": 1, "hairc": 1, "k": 1.05},
+  "ohc": {"base": "man", "c1": "#F4F6FB", "leg": "#3A3E4E", "hat": "cap", "hatc": "#1F4FA8", "skin": 1, "hairc": 1, "k": 1.05},
+  "tru": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#F4F6FB", "chestc": "#1B2A5A", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "27", "skin": 0, "hairc": 3, "k": 1.03, "fat": 0.12},
+  "trr": {"base": "bb-white", "hatc": "#C2322B", "hats": "#F4F6FB", "chestc": "#C2322B", "cuff": "#C2322B", "sock": "#C2322B", "num": "27", "skin": 0, "hairc": 3, "k": 1.03, "fat": 0.12},
+  "tur": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#F4F6FB", "chestc": "#1B2A5A", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "8", "skin": 3, "hairc": 1},
+  "bet": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#F4F6FB", "chestc": "#1B2A5A", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "3", "skin": 4, "hairc": 1},
+  "am1": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#F4F6FB", "chestc": "#1B2A5A", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "15", "skin": 0, "hairc": 4},
+  "am2": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#F4F6FB", "chestc": "#1B2A5A", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "28", "skin": 4, "hairc": 1},
+  "sat": {"base": "bb-white", "hatc": "#1F4FA8", "hats": "#F4F6FB", "chestc": "#1F4FA8", "cuff": "#1F4FA8", "sock": "#C2322B", "num": "24", "skin": 0, "hairc": 0},
+  "sae": {"base": "man", "c1": "#F0782E", "leg": "#3A4A66", "hat": "cap", "hatc": "#FFD23A", "skin": 0, "hairc": 0},
+  "esc": {"base": "bb-white", "hatc": "#1F4FA8", "hats": "#F4F6FB", "chestc": "#1F4FA8", "cuff": "#1F4FA8", "sock": "#C2322B", "num": "7", "skin": 2, "hairc": 1},
+  "esh": {"base": "man", "c1": "#1F4FA8", "leg": "#3A3E4E", "skin": 2, "hairc": 1},
+  "sah": {"base": "man", "c1": "#F4F6FB", "leg": "#22305E", "skin": 1, "hairc": 1, "k": 1.04},
+  "ohn": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "16", "skin": 1, "hairc": 1, "numc": "#C2322B", "k": 1.05, "hat": ""},
+  "cz1": {"base": "bb-white", "hatc": "#1F4FA8", "hats": "#F4F6FB", "chestc": "#1F4FA8", "cuff": "#1F4FA8", "sock": "#C2322B", "num": "31", "skin": 0, "hairc": 4},
+  "czf": {"base": "man", "c1": "#8A6A2E", "leg": "#8A6A2E", "skin": 0, "hairc": 3, "hat": "cap", "hatc": "#C2322B"},
+  "czt": {"base": "woman", "c1": "#8E6BFF", "leg": "#3A3E4E", "skin": 0, "hairc": 2, "glasses": 1},
+  "czd": {"base": "doctor", "skin": 0, "hairc": 5},
+  "sas": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "14", "skin": 1, "hairc": 1, "numc": "#C2322B", "k": 1.04},
+  "jp1": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "5", "skin": 1, "hairc": 1, "numc": "#C2322B"},
+  "jp2": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "1", "skin": 1, "hairc": 1, "numc": "#C2322B"},
+  "jp3": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "25", "skin": 1, "hairc": 1, "numc": "#C2322B"},
+  "mur": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "55", "skin": 1, "hairc": 1, "numc": "#C2322B", "fat": 0.15},
+  "lar": {"base": "bb-white", "hatc": "#22305E", "hats": "#F4F6FB", "chestc": "#22305E", "cuff": "#22305E", "sock": "#22305E", "num": "23", "skin": 1, "hairc": 3, "numc": "#C2322B"},
+  "heb": {"base": "bb-white", "hatc": "#1D6FD0", "hats": "#F4F6FB", "chestc": "#1D6FD0", "cuff": "#1D6FD0", "sock": "#1D6FD0", "num": "47", "skin": 4, "hairc": 1},
+  "sot": {"base": "bb-white", "hatc": "#1D4FC2", "hats": "#F4F6FB", "chestc": "#1D4FC2", "cuff": "#1D4FC2", "sock": "#C2322B", "num": "22", "skin": 4, "hairc": 1},
+  "rod": {"base": "bb-white", "hatc": "#1D4FC2", "hats": "#F4F6FB", "chestc": "#1D4FC2", "cuff": "#1D4FC2", "sock": "#C2322B", "num": "44", "skin": 4, "hairc": 1, "k": 1.04},
+  "dev": {"base": "bb-white", "hatc": "#1D4FC2", "hats": "#F4F6FB", "chestc": "#1D4FC2", "cuff": "#1D4FC2", "sock": "#C2322B", "num": "11", "skin": 3, "hairc": 1, "fat": 0.25},
+  "tig": {"base": "suit", "c1": "#26304E", "leg": "#1E2640", "tie": "#F0782E", "skin": 0, "hairc": 5},
+  "mom": {"base": "woman", "c1": "#F0628E", "leg": "#3A3E4E", "skin": 1, "hairc": 1, "hat": "bun"},
+  "lak": {"base": "kid", "c1": "#C2322B", "leg": "#3A4A66", "skin": 1, "hairc": 3, "hat": "cap", "hatc": "#C2322B"},
+  "hs1": {"base": "bb-white", "hatc": "#2F7A4A", "hats": "#F4F6FB", "chestc": "#2F7A4A", "cuff": "#2F7A4A", "sock": "#2F7A4A", "num": "", "skin": 1, "hairc": 1},
+  "hs2": {"base": "bb-white", "hatc": "#2F7A4A", "hats": "#F4F6FB", "chestc": "#2F7A4A", "cuff": "#2F7A4A", "sock": "#2F7A4A", "num": "", "skin": 1, "hairc": 1},
+  "hs3": {"base": "bb-white", "hatc": "#2F7A4A", "hats": "#F4F6FB", "chestc": "#2F7A4A", "cuff": "#2F7A4A", "sock": "#2F7A4A", "num": "", "skin": 1, "hairc": 1},
+  "kjp": {"base": "bb-white", "hatc": "#6B3A8A", "hats": "#F4F6FB", "chestc": "#6B3A8A", "cuff": "#6B3A8A", "sock": "#6B3A8A", "num": "", "skin": 1, "hairc": 1, "k": 0.95},
+  "ump": {"base": "man", "c1": "#26304E", "leg": "#5A6478", "skin": 1, "hairc": 1, "hat": "cap", "hatc": "#26304E", "fat": 0.2},
+  "ipj": {"base": "man", "c1": "#22305E", "leg": "#26232F", "skin": 1, "hairc": 1, "k": 0.97},
+  "jf1": {"base": "man", "c1": "#C2322B", "leg": "#3A4A66", "hat": "cap", "hatc": "#22305E", "skin": 1, "hairc": 1},
+  "jf2": {"base": "woman", "c1": "#F4F6FB", "leg": "#3A3E4E", "skin": 1, "hairc": 1, "hat": "long"},
+  "jf3": {"base": "man", "c1": "#22305E", "leg": "#5A6478", "glasses": 1, "skin": 1, "hairc": 1},
+  "jf4": {"base": "woman", "c1": "#F0B429", "leg": "#3A3E4E", "skin": 1, "hairc": 0},
+  "jf5": {"base": "man", "c1": "#3FA35B", "leg": "#3A4A66", "skin": 1, "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "An electrician strikes out the best baseball player on the planet. With a pitch that's slower than your mom's car. And ten days later, that same player is standing on the mound, in the last inning of the final. He needs one more out. And the man with the bat is his own teammate.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-short", "strikes", 0.7], ["crowd", "strikes+.3", 0.7]], "items": [
+     ["sat", {"x": -560, "s": 1.1, "pose": [[0, "windup"], ["strikes", "throw"]], "face": "focus"}],
+     ["ohj", {"x": 460, "s": 1.12, "pose": [[0, "bat"], ["strikes", "swing"]], "face": [[0, "focus"], ["strikes", "shock"]], "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": [0, "strikes", [-420, -560], [1100, -420], 20]}],
+     ["text", {"s": "STRIKE THREE!", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "strikes"}]]},
+    {"at": "pitch", "bg": {"place": "road", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-long-2s", "pitch", 0.6]], "items": [
+     ["car", {"x": [["pitch", -900], ["end", 700, "lin"]], "y": 20, "s": 1.1}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["pitch", "end", [-1100, -700], [300, -700], 10]}],
+     ["text", {"s": "MOM WINS.", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "mom's"}]]},
+    {"at": "ten", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "ten", 0.6]], "items": [
+     ["ohj", {"x": 0, "s": 1.05, "pose": "stand", "face": "focus", "y": 20}],
+     ["text", {"s": "THE FINAL", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "final"}]]},
+    {"at": "needs", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:clock-tick", "needs", 0.6]], "items": [
+     ["ohj", {"x": 0, "s": 1.4, "pose": "cock", "face": "focus", "y": 120}],
+     ["text", {"s": "ONE MORE OUT", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "needs"}]]},
+    {"at": "man", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-hit-short", "teammate", 0.8]], "items": [
+     ["ohj", {"x": -420, "s": 1.12, "pose": "stand", "face": "worry"}],
+     ["tru", {"x": 420, "s": 1.12, "pose": "bat", "face": "smug", "flip": 1}],
+     ["text", {"s": "HIS TEAMMATE?!", "x": 0, "y": -1090, "px": 190, "col": "bad", "pop": 1, "at": "teammate"}]]}]},
+  {"type": "toon", "narration": "This is the story of the craziest two weeks in baseball. And it's full of things that sound made up. A pitcher who gets a job after one inning. A star who says sorry with candy. A home run that nearly hits its own owner in the face. A pepper grinder that gets a school kid in trouble. And a piece of paper, from a boy who planned it all.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-brass", "craziest", 0.6]], "items": [
+     ["ohj", {"x": 0, "s": 1.18, "pose": [[0, "hips"], ["made", "shrug"]], "face": "smug", "y": 20}],
+     ["text", {"s": "MARCH 2023", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "craziest"}]]},
+    {"at": "pitcher", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stamp-thud", "job", 0.7]], "items": [
+     ["heb", {"x": -300, "s": 1.12, "pose": "cheer", "face": "happy", "y": 20}],
+     ["group", {"x": 420, "y": -220, "s": 0.95, "at": "job", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 520, "col": "#FFF6E2"}], ["text", {"s": "JOB!", "x": 0, "y": -330, "px": 104, "col": "#C8202E", "sw": 0, "pop": 0}], ["text", {"s": "1 INNING", "x": 0, "y": -210, "px": 88, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "DONE", "x": 0, "y": -90, "px": 88, "col": "#26232F", "sw": 0, "pop": 0}]]}]]},
+    {"at": "star", "bg": {"place": "plain", "cols": ["#F0628E", "#6A1238"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "candy", 0.6]], "items": [
+     ["sas", {"x": -300, "s": 1.12, "pose": "hold", "face": "shy", "y": 20}],
+     ["group", {"x": 60, "y": -330, "s": 1.2, "at": "candy", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 240, "h": 280, "col": "#F0628E"}], ["stage", {"x": 0, "y": -270, "w": 270, "h": 40, "col": "#C2325E"}], ["text", {"s": "CANDY", "x": 0, "y": -110, "px": 68, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["patch", {"x": -60, "y": -60, "w": 26, "h": 22, "col": "#FFD23A"}], ["patch", {"x": 10, "y": -40, "w": 26, "h": 22, "col": "#8FE0FF"}], ["patch", {"x": 70, "y": -66, "w": 26, "h": 22, "col": "#8BE08B"}]]}],
+     ["text", {"s": "SORRY!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "sorry"}]]},
+    {"at": "home", "bg": {"place": "diamond", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["crack", "home", 0.7], ["cc0:dry-thud", "face", 0.8]], "items": [
+     ["group", {"x": 420, "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": -380, "w": 840, "h": 620, "col": "#26232F"}], ["stage", {"x": 0, "y": -400, "w": 800, "h": 580, "col": "#8FD0F0"}], ["ohb", {"x": 0, "s": 1.55, "pose": "stand", "face": "smug", "y": 330}], ["stage", {"x": 0, "y": 330, "w": 840, "h": 720, "col": "#1E3A2A"}], ["stage", {"x": 0, "y": -380, "w": 840, "h": 30, "col": "#26232F"}]]}],
+     ["jf1", {"x": -620, "s": 1.05, "pose": "omg", "face": "shock", "y": 20}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["home", "face", [-1100, -300], [300, -880], 240]}],
+     ["text", {"s": "OW?!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "face"}]]},
+    {"at": "pepper", "bg": {"place": "plain", "cols": ["#F08A3A", "#8A2E12"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["whistle", "trouble", 0.6]], "items": [
+     ["group", {"x": -360, "y": -250, "s": 1.5, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 190, "col": "#6B4326"}], ["patch", {"x": 0, "y": -215, "w": 44, "h": 40, "col": "#8A5A34"}], ["stage", {"x": 0, "y": -250, "w": 110, "h": 90, "col": "#6B4326"}], ["patch", {"x": 0, "y": -370, "w": 34, "h": 34, "col": "#C9D3E2"}], ["patch", {"x": -40, "y": 26, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -10, "y": 50, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 26, "y": 30, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 44, "y": 60, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 4, "y": 80, "w": 9, "h": 9, "col": "#26232F"}]]}],
+     ["kjp", {"x": 340, "s": 1.12, "pose": "shrug", "face": "worry", "y": 20, "flip": 1}],
+     ["text", {"s": "IN TROUBLE!", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "trouble"}]]},
+    {"at": "piece", "bg": {"place": "room", "wall": "#D8C79A", "floor": "#8A6A44"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pencil-write", "piece", 0.7]], "items": [
+     ["ohk", {"x": -420, "s": 1.1, "pose": "grab", "face": "smug", "y": 20}],
+     ["group", {"x": 420, "y": -120, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 450, "col": "#FFF6E2"}], ["text", {"s": "THE PLAN", "x": 0, "y": -280, "px": 120, "col": "#C8202E", "sw": 0, "pop": 0}], ["text", {"s": "???", "x": 0, "y": -130, "px": 150, "col": "#26232F", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "Let's start with that paper. Shohei Ohtani is in high school, in Japan. And he writes down his whole life. Year by year. At twenty: play in the big leagues. At twenty-six: win the World Series, and get married. And at twenty-seven: win the World Baseball Classic with Japan, and be the best player of all. That's not a dream. That's a calendar. When I was in high school, my plan was lunch.", "chapter": "The piece of paper", "shots": [
+    {"bg": {"place": "room", "wall": "#D8C79A", "floor": "#8A6A44"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pencil-write", "writes", 0.8]], "items": [
+     ["ohk", {"x": -60, "s": 1.15, "pose": [[0, "stand"], ["writes", "grab"]], "face": [[0, "flat"], ["writes", "focus"]], "y": 20}],
+     ["stage", {"x": -450.0, "y": 0, "w": 40, "h": 240, "col": "#6B4326"}],
+     ["stage", {"x": 530.0, "y": 0, "w": 40, "h": 240, "col": "#6B4326"}],
+     ["stage", {"x": 40, "y": -220, "w": 1100, "h": 50, "col": "#8A5A34"}],
+     ["text", {"s": "HIGH SCHOOL", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "high"}]]},
+    {"at": "year", "bg": {"place": "room", "wall": "#D8C79A", "floor": "#8A6A44"}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "twenty", 0.6]], "items": [
+     ["group", {"x": 0, "y": -120, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 1500, "h": 600, "col": "#FFF6E2"}], ["text", {"s": "20: BIG LEAGUES", "x": 0, "y": -430, "px": 108, "col": "#26232F", "sw": 0, "pop": 0, "at": "twenty"}], ["text", {"s": "...", "x": 0, "y": -280, "px": 108, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "...", "x": 0, "y": -130, "px": 108, "col": "#26232F", "sw": 0, "pop": 0}]]}]]},
+    {"at": "twenty-six", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "win", 0.6], ["cc0:pop-2", "married", 0.6]], "items": [
+     ["ohk", {"x": 0, "s": 1.12, "pose": [["twenty-six", "cheer"], ["married", "shrug"]], "face": [["twenty-six", "happy"], ["married", "shy"]], "y": 20}],
+     ["trophy", {"x": -560, "y": -160, "s": 1.0, "at": "win", "pop": 1}],
+     ["cake", {"x": 600, "y": -240, "s": 0.95, "at": "married", "pop": 1}],
+     ["text", {"s": "AGE 26", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "twenty-six"}]]},
+    {"at": "twenty-seven", "bg": {"place": "room", "wall": "#D8C79A", "floor": "#8A6A44"}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "classic", 0.6], ["cc0:pencil-write", "best", 0.6]], "items": [
+     ["group", {"x": 0, "y": -120, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 1500, "h": 750, "col": "#FFF6E2"}], ["text", {"s": "20: BIG LEAGUES", "x": 0, "y": -580, "px": 108, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "26: WORLD SERIES + WIFE", "x": 0, "y": -430, "px": 88, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "27: WIN THE CLASSIC", "x": 0, "y": -280, "px": 108, "col": "#C8202E", "sw": 0, "pop": 0, "at": "classic"}], ["text", {"s": "27: BEST PLAYER", "x": 0, "y": -130, "px": 108, "col": "#C8202E", "sw": 0, "pop": 0, "at": "best"}]]}]]},
+    {"at": "that's", "bg": {"place": "room", "wall": "#D8C79A", "floor": "#8A6A44"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:page-turn", "calendar", 0.6]], "items": [
+     ["ohk", {"x": -300, "s": 1.1, "pose": "hips", "face": "smug", "y": 20}],
+     ["calendar", {"x": 420, "y": -420, "s": 1.8, "top": "LIFE", "big": "27"}]]},
+    {"at": "when", "bg": "plain", "cam": [0, -640, 0.97], "snd": [["cc0:stinger-pizzicato-short", "lunch", 0.7]], "items": [
+     ["host", {"x": -420, "y": 40, "size": 860}],
+     ["pizza", {"x": 520, "y": -380, "s": 1.5, "at": "lunch", "pop": 1}],
+     ["text", {"s": "LUNCH.", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "lunch"}]]}]},
+  {"type": "toon", "narration": "So what's the World Baseball Classic? It's the World Cup of baseball. The stars leave their teams, and they play for their countries. And now it's {2023|twenty twenty-three}. And Ohtani's twenty-eight. So he's already a year late. And his teammate in California is Mike Trout. They wear the same shirt, all year long. And now Trout's the captain of America.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "cup", 0.6]], "items": [
+     ["trophy", {"x": 0, "y": -160, "s": 1.5}],
+     ["group", {"x": -900, "y": 40, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 26, "h": 900, "col": "#D9A520"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 300, "col": "#F4F6FB"}], ["patch", {"x": 230, "y": -710, "w": 92, "h": 92, "col": "#C8202E"}]]}],
+     ["group", {"x": 420, "y": 40, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 26, "h": 900, "col": "#D9A520"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 300, "col": "#F4F6FB"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -648, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -736, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -824, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 110, "y": -704, "w": 200, "h": 156, "col": "#22305E"}]]}],
+     ["text", {"s": "THE WORLD CUP", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "cup"}]]},
+    {"at": "stars", "bg": {"place": "diamond", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "countries", 0.5]], "items": [
+     ["tru", {"x": -640, "s": 1.08, "pose": "hips", "face": "smug"}],
+     ["sot", {"x": -210, "s": 1.08, "pose": "hips", "face": "happy"}],
+     ["ohj", {"x": 220, "s": 1.08, "pose": "hips", "face": "smug"}],
+     ["esc", {"x": 650, "s": 1.08, "pose": "wave", "face": "happy", "flip": 1}],
+     ["text", {"s": "FOR THEIR COUNTRY", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "countries"}]]},
+    {"at": "now", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "twenty-eight", 0.5], ["cc0:error-buzz-soft", "late", 0.5]], "items": [
+     ["ohr", {"x": 0, "s": 1.18, "pose": [["now", "hips"], ["late", "shrug"]], "face": [["now", "happy"], ["late", "worry"]], "y": 20}],
+     ["calendar", {"x": 620, "y": -480, "s": 1.3, "top": "AGE", "big": "28", "at": "twenty-eight", "pop": 1}],
+     ["text", {"s": "1 YEAR LATE!", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "late"}]]},
+    {"at": "teammate", "bg": {"place": "diamond", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "same", 0.5]], "items": [
+     ["ohr", {"x": -260, "s": 1.12, "pose": "arms", "face": "happy"}],
+     ["trr", {"x": 260, "s": 1.12, "pose": "arms", "face": "happy", "flip": 1}],
+     ["text", {"s": "SAME TEAM", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "same"}]]},
+    {"at": "now#2", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-hit-short", "captain", 0.7]], "items": [
+     ["tru", {"x": -200, "s": 1.18, "pose": "cross", "face": "focus", "y": 20}],
+     ["group", {"x": 420, "y": 20, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 26, "h": 900, "col": "#D9A520"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 300, "col": "#F4F6FB"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -648, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -736, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -824, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 110, "y": -704, "w": 200, "h": 156, "col": "#22305E"}]]}],
+     ["text", {"s": "CAPTAIN AMERICA", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "captain"}]]}]},
+  {"type": "toon", "narration": "Quick thing. Ohtani wrote a plan for his whole life. And I've got a plan for the next two seconds. You hit subscribe. That's it. That's the whole plan. It's even easier than his.", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.97], "snd": [["cc0:pencil-write", "plan", 0.5]], "items": [
+     ["host", {"x": -420, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["group", {"x": 480, "y": -280, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 860, "h": 600, "col": "#FFF6E2"}], ["text", {"s": "MY PLAN", "x": 0, "y": -430, "px": 110, "col": "#C8202E", "sw": 0, "pop": 0, "at": "plan"}], ["text", {"s": "1. ...", "x": 0, "y": -280, "px": 96, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "2. DONE.", "x": 0, "y": -130, "px": 96, "col": "#26232F", "sw": 0, "pop": 0}]]}]]},
+    {"at": "you", "bg": "plain", "cam": [0, -640, 0.97], "snd": [["cc0:success-bell", "subscribe", 0.7]], "items": [
+     ["host", {"x": -420, "y": 40, "size": 860}],
+     ["group", {"x": 470, "y": -430, "s": 1, "at": "subscribe", "pop": 1, "items": [["stage", {"x": 0, "y": 18, "w": 940, "h": 306, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 270, "col": "#E02424"}], ["text", {"s": "SUBSCRIBE", "x": 0, "y": -85, "px": 140, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "DONE!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "that's#2"}]]}]},
+  {"type": "toon", "narration": "So the Classic starts. And in their third game, Japan plays against the Czech Republic. And the Czechs aren't normal players. They've got normal jobs. There's a fireman. There are teachers. The manager's a brain doctor. And the pitcher, Ondrej Satoria, works for an electricity company. His fastest ball goes seventy-nine miles an hour. There are kids in high school who throw harder than that.", "chapter": "The electrician", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "japan", 0.5]], "items": [
+     ["ohj", {"x": -700, "s": 1.1, "pose": "cross", "face": "focus"}],
+     ["jp1", {"x": -360, "s": 1.05, "pose": "cross", "face": "focus"}],
+     ["esc", {"x": 360, "s": 1.05, "pose": "wave", "face": "happy", "flip": 1}],
+     ["cz1", {"x": 700, "s": 1.05, "pose": "wave", "face": "happy", "flip": 1}],
+     ["text", {"s": "JAPAN - CZECHIA", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "japan"}]]},
+    {"at": "czechs", "bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "fireman", 0.6], ["cc0:pop-2", "teachers", 0.6], ["cc0:pop-1", "manager's", 0.6]], "items": [
+     ["cz1", {"x": 0, "s": 1.05, "pose": "shrug", "face": "happy", "y": 20, "to": "fireman"}],
+     ["czf", {"x": -700, "s": 1.05, "pose": "hips", "face": "happy", "y": 20, "at": "fireman", "pop": 1}],
+     ["czt", {"x": -240, "s": 1.05, "pose": "point", "face": "happy", "y": 20, "at": "teachers", "pop": 1}],
+     ["czd", {"x": 240, "s": 1.05, "pose": "think", "face": "smug", "y": 20, "at": "manager's", "pop": 1}],
+     ["text", {"s": "DAY JOBS!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "jobs"}]]},
+    {"at": "ondrej", "bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:switch-1", "electricity", 0.7]], "items": [
+     ["stage", {"x": 0, "y": -930, "w": 3200, "h": 10, "col": "#26232F"}],
+     ["stage", {"x": 0, "y": -790, "w": 3200, "h": 10, "col": "#26232F"}],
+     ["group", {"x": 520, "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 1000, "col": "#5A3A26"}], ["stage", {"x": 0, "y": -860, "w": 520, "h": 44, "col": "#5A3A26"}], ["stage", {"x": 0, "y": -720, "w": 420, "h": 40, "col": "#5A3A26"}], ["patch", {"x": -220, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": -80, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": 80, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": 220, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": -170, "y": -776, "w": 18, "h": 26, "col": "#C9D3E2"}], ["patch", {"x": 170, "y": -776, "w": 18, "h": 26, "col": "#C9D3E2"}]]}],
+     ["sae", {"x": -160, "s": 1.15, "pose": "up", "face": "happy", "y": 20}],
+     ["text", {"s": "THE ELECTRICIAN", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "electricity"}]]},
+    {"at": "fastest", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-soft", "seventy-nine", 0.6]], "items": [
+     ["sat", {"x": -320, "s": 1.12, "pose": [["fastest", "windup"], ["seventy-nine", "throw"]], "face": "focus"}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["seventy-nine", "hour", [-140, -560], [1150, -480], 60]}],
+     ["text", {"s": "79 MPH", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "seventy-nine"}],
+     ["ump", {"x": 700, "s": 1.0, "pose": "shrug", "face": "tired", "flip": 1}]]}]},
+  {"type": "toon", "narration": "And look who's coming with the bat. Shohei Ohtani. It's the third inning. Satoria throws. Strike one. He throws again. Strike two. And now he throws his special pitch. He calls it the Worker. Seventy-two miles an hour. And it takes forever. And Ohtani swings, and there's nothing there. Strike three! By an electrician! Somebody just turned off Shohei Ohtani.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "coming", 0.7]], "items": [
+     ["ohj", {"x": [[0, 900], ["shohei", 60]], "s": 1.18, "pose": [[0, "walk"], ["shohei", "bat"]], "face": "smug", "flip": 1}],
+     ["text", {"s": "UH-OH...", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "coming"}]]},
+    {"at": "third", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "one", 0.6], ["cc0:pop-2", "two", 0.6]], "items": [
+     ["sat", {"x": -620, "s": 1.08, "pose": [["third", "stand"], ["satoria", "windup"], ["one", "throw"], ["again", "windup"], ["two", "throw"]], "face": "focus"}],
+     ["ohj", {"x": 560, "s": 1.1, "pose": "bat", "face": [["third", "focus"], ["two", "worry"]], "flip": 1}],
+     ["group", {"x": 0, "y": -130, "s": 0.75, "at": "one", "to": "two", "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -130, "s": 0.75, "at": "two", "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}]]},
+    {"at": "special", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "worker", 0.6]], "items": [
+     ["sat", {"x": -420, "s": 1.15, "pose": "up", "face": "smug", "y": 20}],
+     ["ball", {"kind": "baseball", "size": 200, "x": 460, "y": -520, "spin": 1}],
+     ["text", {"s": "THE WORKER", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "worker"}]]},
+    {"at": "takes", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-long-2s", "takes", 0.5], ["cc0:whoosh-short", "swings", 0.7], ["crowd", "strike#3", 0.7]], "items": [
+     ["ball", {"kind": "baseball", "size": 70, "spin": 9, "trail": 1, "fly": ["takes", "there", [-1000, -520], [900, -430], 50]}],
+     ["ohj", {"x": 300, "s": 1.12, "pose": [["takes", "bat"], ["swings", "swing"]], "face": [["takes", "focus"], ["swings", "shock"]], "flip": 1}],
+     ["text", {"s": "72 MPH...", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "takes", "to": "strike#3"}],
+     ["text", {"s": "STRIKE THREE!", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "strike#3"}]]},
+    {"at": "somebody", "bg": {"place": "dark", "col": "#101828"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:switch-1", "turned", 0.9]], "items": [
+     ["ohj", {"x": 0, "s": 1.2, "pose": "stand", "face": "sleep", "y": 20}],
+     ["group", {"x": 560, "y": -420, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 260, "h": 340, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -90, "w": 90, "h": 160, "col": "#26232F"}], ["stage", {"x": 0, "y": -90, "w": 70, "h": 70, "col": "#C9D3E2"}]]}],
+     ["text", {"s": "OFF.", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "turned"}]]}]},
+  {"type": "toon", "narration": "And is Ohtani angry? No. He posts a photo of the whole Czech team. With one word: Respect. And he asks them for a shirt, signed by everybody. And when he lands in Miami, for the last games, he's wearing a new cap. It's a Czech cap. And within hours, those caps are sold out.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [0, -590, 0.92], "snd": [["cc0:pop-1", "photo", 0.6], ["cc0:success-bell", "respect", 0.6]], "items": [
+     ["group", {"x": 0, "y": -140, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1500, "h": 900, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -190, "w": 1400, "h": 660, "col": "#8FD0F0"}], ["sat", {"x": -480, "s": 0.72, "pose": "cheer", "face": "happy", "y": -200}], ["esc", {"x": -160, "s": 0.72, "pose": "cheer", "face": "happy", "y": -200, "flip": 1}], ["cz1", {"x": 160, "s": 0.72, "pose": "cheer", "face": "happy", "y": -200}], ["czd", {"x": 480, "s": 0.72, "pose": "cheer", "face": "happy", "y": -200, "flip": 1}], ["text", {"s": "RESPECT", "x": 0, "y": -60, "px": 110, "col": "#26232F", "sw": 0, "pop": 0, "at": "respect"}]]}]]},
+    {"at": "asks", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-2", "shirt", 0.6]], "items": [
+     ["ohj", {"x": -260, "s": 1.12, "pose": "hold", "face": "happy", "y": 20}],
+     ["shirt", {"x": 420, "y": -230, "s": 1.5, "col": "#F4F6FB", "num": "CZ", "numc": "#C8202E", "at": "shirt", "pop": 1}]]},
+    {"at": "lands", "bg": {"place": "sea", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-long-2s", "lands", 0.5], ["cc0:stinger-sax-short", "czech#2", 0.6]], "items": [
+     ["patch", {"x": -760, "y": -900, "w": 195.0, "h": 195.0, "col": "#FFE9A0"}],
+     ["patch", {"x": -760, "y": -900, "w": 130, "h": 130, "col": "#FFC21A"}],
+     ["stage", {"x": 0, "y": 80, "w": 3000, "h": 150, "col": "#E9C98A"}],
+     ["ohc", {"x": -100, "s": 1.18, "pose": "wave", "face": "smug", "y": 20}],
+     ["plane", {"x": 620, "y": -860, "s": 0.9}],
+     ["text", {"s": "MIAMI", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "miami", "to": "czech#2"}],
+     ["text", {"s": "NICE CAP!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "czech#2"}]]},
+    {"at": "within", "bg": {"place": "room", "wall": "#5A7A5E", "floor": "#33463A"}, "cam": [0, -600, 0.94], "snd": [["cc0:cash-register-cha-ching", "within", 0.6], ["cc0:stamp-thud", "sold", 0.7]], "items": [
+     ["group", {"x": -560, "y": -440, "s": 1.1, "to": "those", "items": [["patch", {"x": 0, "y": -70, "w": 166, "h": 130, "col": "#26232F"}], ["patch", {"x": 0, "y": -70, "w": 154, "h": 118, "col": "#1F4FA8"}], ["patch", {"x": 110, "y": 14, "w": 190, "h": 40, "col": "#26232F"}], ["patch", {"x": 110, "y": 10, "w": 178, "h": 30, "col": "#1F4FA8"}], ["patch", {"x": 0, "y": -184, "w": 18, "h": 12, "col": "#1F4FA8"}], ["text", {"s": "CZ", "x": -10, "y": -62, "px": 96, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -440, "s": 1.1, "to": "caps", "items": [["patch", {"x": 0, "y": -70, "w": 166, "h": 130, "col": "#26232F"}], ["patch", {"x": 0, "y": -70, "w": 154, "h": 118, "col": "#1F4FA8"}], ["patch", {"x": 110, "y": 14, "w": 190, "h": 40, "col": "#26232F"}], ["patch", {"x": 110, "y": 10, "w": 178, "h": 30, "col": "#1F4FA8"}], ["patch", {"x": 0, "y": -184, "w": 18, "h": 12, "col": "#1F4FA8"}], ["text", {"s": "CZ", "x": -10, "y": -62, "px": 96, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 560, "y": -440, "s": 1.1, "to": "sold", "items": [["patch", {"x": 0, "y": -70, "w": 166, "h": 130, "col": "#26232F"}], ["patch", {"x": 0, "y": -70, "w": 154, "h": 118, "col": "#1F4FA8"}], ["patch", {"x": 110, "y": 14, "w": 190, "h": 40, "col": "#26232F"}], ["patch", {"x": 110, "y": 10, "w": 178, "h": 30, "col": "#1F4FA8"}], ["patch", {"x": 0, "y": -184, "w": 18, "h": 12, "col": "#1F4FA8"}], ["text", {"s": "CZ", "x": -10, "y": -62, "px": 96, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}],
+     ["stage", {"x": 0, "y": -330, "w": 1900, "h": 40, "col": "#6B4326"}],
+     ["group", {"x": 0, "y": -420, "s": 1, "at": "sold", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 1100, "h": 330, "col": "#C2322B"}], ["stage", {"x": 0, "y": -14, "w": 1064, "h": 296, "col": "#F4F6FB"}], ["text", {"s": "SOLD OUT", "x": 0, "y": -117.80000000000001, "px": 170, "col": "#26232F", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "And in that same game, there's Roki Sasaki. He throws a hundred and two miles an hour. And one of those balls hits a Czech player, Willie Escala. Right in the leg. Ouch! And he gets up, and he stays in the game. And two days later, somebody knocks at the hotel. It's Sasaki. And he says sorry. And he brings two bags of candy. So Escala shows him the bruise, and shares the candy with the whole team.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-short", "hundred", 0.6]], "items": [
+     ["sas", {"x": 0, "s": 1.2, "pose": [[0, "stand"], ["throws", "windup"]], "face": "focus", "y": 20}],
+     ["text", {"s": "102 MPH", "x": 0, "y": -1090, "px": 225, "col": "cap", "pop": 1, "at": "hundred"}]]},
+    {"at": "one", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-short", "hits", 0.7], ["cc0:impact-soft-2", "leg", 0.8]], "items": [
+     ["sas", {"x": -460, "s": 1.12, "pose": [["one", "windup"], ["hits", "throw"]], "face": "focus"}],
+     ["esc", {"x": 480, "s": 1.1, "pose": [["one", "bat"], ["ouch", "sad"]], "face": [["one", "focus"], ["ouch", "hurt"]], "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits", "leg", [-280, -560], [460, -150], 20]}],
+     ["text", {"s": "OUCH!", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "ouch"}]]},
+    {"at": "gets", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "stays", 0.5]], "items": [
+     ["esc", {"x": 0, "s": 1.18, "pose": [["gets", "stand"], ["stays", "hips"]], "face": [["gets", "hurt"], ["stays", "smug"]]}],
+     ["text", {"s": "I'M FINE.", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "stays"}]]},
+    {"at": "days", "bg": {"place": "room", "wall": "#7A4A62", "floor": "#3E2434", "window": 820, "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:dry-thud", "knocks", 0.8], ["cc0:dry-thud", "knocks+.3", 0.8]], "items": [
+     ["esh", {"x": 0, "s": 1.15, "pose": [["days", "stand"], ["knocks", "think"]], "face": [["days", "flat"], ["knocks", "shock"]], "y": 20}],
+     ["text", {"s": "KNOCK! KNOCK!", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "knocks"}]]},
+    {"at": "sasaki#2", "bg": {"place": "room", "wall": "#7A4A62", "floor": "#3E2434", "window": 820, "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "brings", 0.6]], "items": [
+     ["sah", {"x": -420, "s": 1.12, "pose": [["sasaki#2", "stand"], ["brings", "hold"]], "face": "shy", "y": 20}],
+     ["esh", {"x": 460, "s": 1.1, "pose": "stand", "face": [["sasaki#2", "flat"], ["brings", "happy"]], "y": 20, "flip": 1}],
+     ["group", {"x": -60, "y": -330, "s": 1.0, "at": "brings", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 240, "h": 280, "col": "#F0628E"}], ["stage", {"x": 0, "y": -270, "w": 270, "h": 40, "col": "#C2325E"}], ["text", {"s": "CANDY", "x": 0, "y": -110, "px": 68, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["patch", {"x": -60, "y": -60, "w": 26, "h": 22, "col": "#FFD23A"}], ["patch", {"x": 10, "y": -40, "w": 26, "h": 22, "col": "#8FE0FF"}], ["patch", {"x": 70, "y": -66, "w": 26, "h": 22, "col": "#8BE08B"}]]}],
+     ["text", {"s": "SORRY...", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "sorry", "to": "brings"}],
+     ["text", {"s": "2 BAGS!", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "brings"}]]},
+    {"at": "bruise", "bg": {"place": "room", "wall": "#7A4A62", "floor": "#3E2434", "window": 820, "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-2", "shares", 0.6]], "items": [
+     ["esh", {"x": 0, "s": 1.12, "pose": "cheer", "face": "happy", "y": 20}],
+     ["cz1", {"x": -560, "s": 1.05, "pose": "cheer", "face": "happy", "y": 20}],
+     ["sat", {"x": 560, "s": 1.05, "pose": "cheer", "face": "happy", "y": 20, "flip": 1}],
+     ["patch", {"x": -860, "y": -260, "w": 42, "h": 34, "col": "#F0628E"}],
+     ["patch", {"x": -290, "y": -340, "w": 42, "h": 34, "col": "#FFD23A"}],
+     ["patch", {"x": 270, "y": -260, "w": 42, "h": 34, "col": "#8FE0FF"}],
+     ["patch", {"x": 850, "y": -340, "w": 42, "h": 34, "col": "#F0628E"}],
+     ["patch", {"x": -830, "y": -450, "w": 42, "h": 34, "col": "#FFD23A"}],
+     ["patch", {"x": -260, "y": -530, "w": 42, "h": 34, "col": "#8FE0FF"}],
+     ["patch", {"x": 300, "y": -450, "w": 42, "h": 34, "col": "#F0628E"}],
+     ["patch", {"x": 880, "y": -530, "w": 42, "h": 34, "col": "#FFD23A"}],
+     ["patch", {"x": -800, "y": -640, "w": 42, "h": 34, "col": "#8FE0FF"}],
+     ["patch", {"x": -230, "y": -720, "w": 42, "h": 34, "col": "#F0628E"}],
+     ["patch", {"x": 330, "y": -640, "w": 42, "h": 34, "col": "#FFD23A"}],
+     ["patch", {"x": 910, "y": -720, "w": 42, "h": 34, "col": "#8FE0FF"}],
+     ["text", {"s": "CANDY!!!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "shares"}]]}]},
+  {"type": "toon", "narration": "And on the other side of the world, in Miami, there's a pitcher from Nicaragua. Duque Hebbert. He's twenty-one. And nobody in America knows him. And his team sends him in, against the Dominican Republic. And look who he gets. Juan Soto. Julio Rodríguez. Rafael Devers. Three superstars. And he strikes out all three of them. And right after the game, the Detroit Tigers give him a contract. One inning! That's the shortest job interview in history.", "chapter": "The shortest job interview", "shots": [
+    {"bg": {"place": "sea", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-long-2s", "world", 0.5]], "items": [
+     ["patch", {"x": -760, "y": -900, "w": 195.0, "h": 195.0, "col": "#FFE9A0"}],
+     ["patch", {"x": -760, "y": -900, "w": 130, "h": 130, "col": "#FFC21A"}],
+     ["stage", {"x": 0, "y": 80, "w": 3000, "h": 150, "col": "#E9C98A"}],
+     ["plane", {"x": [[0, -900], ["duque", 500, "lin"]], "y": -760, "s": 1.2}],
+     ["text", {"s": "MIAMI", "x": 0, "y": -1090, "px": 225, "col": "cap", "pop": 1, "at": "miami"}]]},
+    {"at": "duque", "bg": {"place": "diamond", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "nobody", 0.5]], "items": [
+     ["heb", {"x": 0, "s": 1.15, "pose": "stand", "face": "shy"}],
+     ["text", {"s": "WHO?", "x": 0, "y": -1090, "px": 235, "col": "cap", "pop": 1, "at": "nobody"}]]},
+    {"at": "sends", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:impact-soft-1", "juan", 0.7], ["cc0:impact-soft-2", "julio", 0.7], ["cc0:impact-soft-3", "rafael", 0.7]], "items": [
+     ["heb", {"x": 0, "s": 1.12, "pose": "stand", "face": "worry", "to": "juan"}],
+     ["sot", {"x": -560, "s": 1.08, "pose": "bat", "face": "smug", "at": "juan", "pop": 1}],
+     ["rod", {"x": 0, "s": 1.08, "pose": "bat", "face": "smug", "at": "julio", "pop": 1}],
+     ["dev", {"x": 560, "s": 1.08, "pose": "bat", "face": "smug", "at": "rafael", "pop": 1}],
+     ["text", {"s": "GOOD LUCK...", "x": 0, "y": -1090, "px": 195, "col": "bad", "pop": 1, "at": "superstars"}]]},
+    {"at": "strikes", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:impact-soft-1", "strikes", 0.7], ["cc0:impact-soft-2", "strikes+.4", 0.7], ["cc0:impact-soft-3", "strikes+.8", 0.7], ["crowd", "all", 0.7]], "items": [
+     ["heb", {"x": -600, "s": 1.1, "pose": "throw", "face": "focus"}],
+     ["text", {"s": "1", "x": -60, "y": -420, "px": 420, "col": "#FF4B4B", "pop": 1, "at": "strikes+0.00"}],
+     ["text", {"s": "2", "x": 320, "y": -420, "px": 420, "col": "#FF4B4B", "pop": 1, "at": "strikes+0.40"}],
+     ["text", {"s": "3", "x": 700, "y": -420, "px": 420, "col": "#FF4B4B", "pop": 1, "at": "strikes+0.80"}],
+     ["text", {"s": "ALL THREE!!!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "all"}]]},
+    {"at": "right", "bg": {"place": "room", "wall": "#5A8AB8", "floor": "#2E4A6A", "lockers": "#7AB0DC"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pencil-write", "contract", 0.7]], "items": [
+     ["heb", {"x": -380, "s": 1.12, "pose": [["right", "stand"], ["contract", "cheer"]], "face": [["right", "happy"], ["contract", "happy"]], "y": 20}],
+     ["tig", {"x": 480, "s": 1.1, "pose": "hold", "face": "smug", "y": 20, "flip": 1}],
+     ["group", {"x": 90, "y": -260, "s": 0.62, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 520, "col": "#FFF6E2"}], ["text", {"s": "CONTRACT", "x": 0, "y": -330, "px": 104, "col": "#C8202E", "sw": 0, "pop": 0}], ["text", {"s": "DETROIT", "x": 0, "y": -210, "px": 88, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "SIGN HERE", "x": 0, "y": -90, "px": 88, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "YOU START NOW", "x": 0, "y": -1090, "px": 180, "col": "good", "pop": 1, "at": "shortest"}]]}]},
+  {"type": "toon", "narration": "And now, the pepper grinder. Japan has a new player, Lars Nootbaar. He's from Los Angeles. But his mom's from Japan. And when he was about nine, a Japanese high school team came to America. And some of the players slept at his house. And little Lars was their bat boy. And he thought: these guys are my heroes.", "chapter": "The pepper grinder", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "lars", 0.6]], "items": [
+     ["lar", {"x": 0, "s": 1.18, "pose": "wave", "face": "happy"}],
+     ["text", {"s": "LARS WHO?", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "lars"}]]},
+    {"at": "mom's", "bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "nine", 0.5]], "items": [
+     ["house", {"x": 560, "y": 0, "s": 1.9}],
+     ["mom", {"x": -620, "s": 1.05, "pose": "wave", "face": "happy", "y": 20}],
+     ["lak", {"x": -240, "s": 1.05, "pose": "cheer", "face": "happy", "y": 30}],
+     ["text", {"s": "AGE 9", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "nine"}]]},
+    {"at": "players", "bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "heroes", 0.6]], "items": [
+     ["house", {"x": -760, "y": 0, "s": 1.7}],
+     ["hs1", {"x": -160, "s": 1.05, "pose": "hips", "face": "happy", "y": 20}],
+     ["hs2", {"x": 170, "s": 1.05, "pose": "hips", "face": "happy", "y": 20, "flip": 1}],
+     ["hs3", {"x": 500, "s": 1.05, "pose": "hips", "face": "happy", "y": 20}],
+     ["lak", {"x": 830, "s": 0.8, "pose": "hold", "face": "happy", "y": 40, "flip": 1}],
+     ["group", {"x": 700, "y": -330, "s": 0.8, "items": [["bat", {"x": 0, "y": 0, "r": -30, "col": "#D9A15A"}]]}],
+     ["text", {"s": "MY HEROES!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "heroes"}]]}]},
+  {"type": "toon", "narration": "And now he's on Team Japan. The first one ever who wasn't born there. And Ohtani makes a rule. Whatever this guy does when he gets a hit, we all have to do it. And Nootbaar hits the ball. And he grinds pepper. With his hands. And suddenly a whole country is grinding pepper. Fans bring pepper grinders to the stadium. And one school kid does it at a very serious tournament, and the umpire says: stop that.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["whistle", "rule", 0.5]], "items": [
+     ["lar", {"x": -300, "s": 1.12, "pose": "hips", "face": "happy"}],
+     ["ohj", {"x": 300, "s": 1.12, "pose": [[0, "arms"], ["rule", "up"]], "face": "smug", "flip": 1}],
+     ["text", {"s": "NEW RULE!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "rule"}]]},
+    {"at": "whatever", "bg": {"place": "diamond", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "have", 0.5]], "items": [
+     ["jp1", {"x": -560, "s": 1.08, "pose": "think", "face": "flat"}],
+     ["jp2", {"x": 0, "s": 1.08, "pose": "shrug", "face": "smug"}],
+     ["jp3", {"x": 560, "s": 1.08, "pose": "think", "face": "flat", "flip": 1}],
+     ["text", {"s": "OK... WHATEVER?", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "have"}]]},
+    {"at": "nootbaar", "bg": {"place": "diamond", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crack", "hits", 0.8], ["cc0:stinger-pizzicato-short", "grinds", 0.7]], "items": [
+     ["lar", {"x": -100, "s": 1.15, "pose": [["nootbaar", "bat"], ["hits", "swing"], ["grinds", "push"]], "face": [["nootbaar", "focus"], ["grinds", "happy"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits", "grinds", [120, -480], [1200, -1200], 60]}],
+     ["group", {"x": 360, "y": -500, "s": 1.1, "at": "grinds", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 190, "col": "#6B4326"}], ["patch", {"x": 0, "y": -215, "w": 44, "h": 40, "col": "#8A5A34"}], ["stage", {"x": 0, "y": -250, "w": 110, "h": 90, "col": "#6B4326"}], ["patch", {"x": 0, "y": -370, "w": 34, "h": 34, "col": "#C9D3E2"}], ["patch", {"x": -40, "y": 26, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -10, "y": 50, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 26, "y": 30, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 44, "y": 60, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 4, "y": 80, "w": 9, "h": 9, "col": "#26232F"}]]}],
+     ["text", {"s": "PEPPER?!", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "grinds"}]]},
+    {"at": "suddenly", "bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "country", 0.6]], "items": [
+     ["jf1", {"x": -880, "s": 0.9, "pose": "push", "face": "happy", "y": -20}],
+     ["jf2", {"x": -440, "s": 0.9, "pose": "push", "face": "happy", "y": -20}],
+     ["jf3", {"x": 0, "s": 0.9, "pose": "push", "face": "happy", "y": -20}],
+     ["jf4", {"x": 440, "s": 0.9, "pose": "push", "face": "happy", "y": -20}],
+     ["jf5", {"x": 880, "s": 0.9, "pose": "push", "face": "happy", "y": -20}],
+     ["group", {"x": -672, "y": -400, "s": 0.42, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 190, "col": "#6B4326"}], ["patch", {"x": 0, "y": -215, "w": 44, "h": 40, "col": "#8A5A34"}], ["stage", {"x": 0, "y": -250, "w": 110, "h": 90, "col": "#6B4326"}], ["patch", {"x": 0, "y": -370, "w": 34, "h": 34, "col": "#C9D3E2"}], ["patch", {"x": -40, "y": 26, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -10, "y": 50, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 26, "y": 30, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 44, "y": 60, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 4, "y": 80, "w": 9, "h": 9, "col": "#26232F"}]]}],
+     ["group", {"x": -232, "y": -400, "s": 0.42, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 190, "col": "#6B4326"}], ["patch", {"x": 0, "y": -215, "w": 44, "h": 40, "col": "#8A5A34"}], ["stage", {"x": 0, "y": -250, "w": 110, "h": 90, "col": "#6B4326"}], ["patch", {"x": 0, "y": -370, "w": 34, "h": 34, "col": "#C9D3E2"}], ["patch", {"x": -40, "y": 26, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -10, "y": 50, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 26, "y": 30, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 44, "y": 60, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 4, "y": 80, "w": 9, "h": 9, "col": "#26232F"}]]}],
+     ["group", {"x": 208, "y": -400, "s": 0.42, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 190, "col": "#6B4326"}], ["patch", {"x": 0, "y": -215, "w": 44, "h": 40, "col": "#8A5A34"}], ["stage", {"x": 0, "y": -250, "w": 110, "h": 90, "col": "#6B4326"}], ["patch", {"x": 0, "y": -370, "w": 34, "h": 34, "col": "#C9D3E2"}], ["patch", {"x": -40, "y": 26, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -10, "y": 50, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 26, "y": 30, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 44, "y": 60, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 4, "y": 80, "w": 9, "h": 9, "col": "#26232F"}]]}],
+     ["group", {"x": 648, "y": -400, "s": 0.42, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 190, "col": "#6B4326"}], ["patch", {"x": 0, "y": -215, "w": 44, "h": 40, "col": "#8A5A34"}], ["stage", {"x": 0, "y": -250, "w": 110, "h": 90, "col": "#6B4326"}], ["patch", {"x": 0, "y": -370, "w": 34, "h": 34, "col": "#C9D3E2"}], ["patch", {"x": -40, "y": 26, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -10, "y": 50, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 26, "y": 30, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 44, "y": 60, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 4, "y": 80, "w": 9, "h": 9, "col": "#26232F"}]]}],
+     ["group", {"x": 1088, "y": -400, "s": 0.42, "items": [["stage", {"x": 0, "y": 0, "w": 120, "h": 190, "col": "#6B4326"}], ["patch", {"x": 0, "y": -215, "w": 44, "h": 40, "col": "#8A5A34"}], ["stage", {"x": 0, "y": -250, "w": 110, "h": 90, "col": "#6B4326"}], ["patch", {"x": 0, "y": -370, "w": 34, "h": 34, "col": "#C9D3E2"}], ["patch", {"x": -40, "y": 26, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": -10, "y": 50, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 26, "y": 30, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 44, "y": 60, "w": 9, "h": 9, "col": "#26232F"}], ["patch", {"x": 4, "y": 80, "w": 9, "h": 9, "col": "#26232F"}]]}],
+     ["text", {"s": "EVERYBODY!", "x": 0, "y": -1090, "px": 210, "col": "good", "pop": 1, "at": "country"}]]},
+    {"at": "school", "bg": {"place": "diamond"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["whistle", "stop", 0.8]], "items": [
+     ["kjp", {"x": -340, "s": 1.12, "pose": [["school", "push"], ["stop", "stand"]], "face": [["school", "happy"], ["stop", "shock"]]}],
+     ["ump", {"x": 420, "s": 1.12, "pose": [["school", "cross"], ["stop", "point"]], "face": "angry", "flip": 1}],
+     ["text", {"s": "NO PEPPER!", "x": 0, "y": -1090, "px": 210, "col": "bad", "pop": 1, "at": "stop"}]]}]},
+  {"type": "toon", "narration": "And then Ohtani hits a home run in Tokyo. It flies four hundred and forty-eight feet. And there's a big billboard out there. With a giant face on it. And the ball nearly hits that face. And guess whose face it is. It's Ohtani! He nearly broke his own nose!", "chapter": "The ball that came back", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crack", "hits+.1", 0.9], ["crowd", "flies", 0.6]], "items": [
+     ["ohj", {"x": -160, "s": 1.18, "pose": [[0, "bat"], ["hits", "swing"]], "face": "focus"}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits+.1", "flies", [80, -500], [1200, -1250], 60]}],
+     ["text", {"s": "448 FEET!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "flies"}]]},
+    {"at": "billboard", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-short", "nearly", 0.7]], "items": [
+     ["group", {"x": 0, "y": -20, "s": 1.25, "items": [["stage", {"x": 0, "y": -380, "w": 840, "h": 620, "col": "#26232F"}], ["stage", {"x": 0, "y": -400, "w": 800, "h": 580, "col": "#8FD0F0"}], ["ohb", {"x": 0, "s": 1.55, "pose": "stand", "face": "smug", "y": 330}], ["stage", {"x": 0, "y": 330, "w": 840, "h": 720, "col": "#1E3A2A"}], ["stage", {"x": 0, "y": -380, "w": 840, "h": 30, "col": "#26232F"}]]}],
+     ["ball", {"kind": "baseball", "size": 70, "spin": 9, "trail": 1, "fly": ["nearly", "guess", [-1200, -300], [-250, -1120], 160]}]]},
+    {"at": "guess", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "guess", 0.6]], "items": [
+     ["jf1", {"x": -420, "s": 1.12, "pose": "think", "face": "smug", "y": 20}],
+     ["jf2", {"x": 420, "s": 1.12, "pose": "shrug", "face": "happy", "y": 20, "flip": 1}],
+     ["text", {"s": "WHOSE FACE?", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "guess"}]]},
+    {"at": "it's", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "nose", 0.7]], "items": [
+     ["ohj", {"x": 0, "s": 1.25, "pose": "cover", "face": "shock", "y": 40}],
+     ["text", {"s": "MY NOSE!", "x": 0, "y": -1090, "px": 215, "col": "bad", "pop": 1, "at": "nose"}]]}]},
+  {"type": "toon", "narration": "And a fan catches that ball. And what would you do? I'd put it in my shirt and run. But he gives it to the person next to him. And they take a photo. And they give it to the next one. And it goes all around the outfield, from hand to hand. And hundreds of people could just keep it. And at the end, the ball comes back to him.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "catches", 0.7]], "items": [
+     ["jf1", {"x": -880, "s": 0.95, "pose": "stand", "face": "happy", "y": -20}],
+     ["jf2", {"x": -440, "s": 0.95, "pose": "stand", "face": "happy", "y": -20, "flip": 1}],
+     ["jf3", {"x": 0, "s": 0.95, "pose": "stand", "face": "happy", "y": -20}],
+     ["jf4", {"x": 440, "s": 0.95, "pose": "stand", "face": "happy", "y": -20, "flip": 1}],
+     ["jf5", {"x": 880, "s": 0.95, "pose": "stand", "face": "happy", "y": -20}],
+     ["ball", {"kind": "baseball", "size": 62, "x": [[0, -1100], ["catches", -780]], "y": [[0, -1100], ["catches", -560]]}],
+     ["text", {"s": "GOT IT!", "x": 0, "y": -1090, "px": 220, "col": "good", "pop": 1, "at": "catches"}]]},
+    {"at": "would", "bg": "plain", "cam": [0, -640, 0.97], "snd": [["cc0:whoosh-short", "run", 0.7]], "items": [
+     ["host", {"x": [["would", -420], ["run", -420], ["end", 900]], "y": 40, "size": 860}],
+     ["text", {"s": "BYE!", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "run"}]]},
+    {"at": "gives", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "person", 0.5], ["cc0:pop-2", "photo", 0.5], ["cc0:pop-1", "next#2", 0.5]], "items": [
+     ["jf1", {"x": -880, "s": 0.95, "pose": "hold", "face": "happy", "y": -20}],
+     ["jf2", {"x": -440, "s": 0.95, "pose": "hold", "face": "happy", "y": -20, "flip": 1}],
+     ["jf3", {"x": 0, "s": 0.95, "pose": "hold", "face": "happy", "y": -20}],
+     ["jf4", {"x": 440, "s": 0.95, "pose": "hold", "face": "happy", "y": -20, "flip": 1}],
+     ["jf5", {"x": 880, "s": 0.95, "pose": "hold", "face": "happy", "y": -20}],
+     ["ball", {"kind": "baseball", "size": 62, "x": [["gives", -780], ["person", -780], ["photo", -340], ["next#2", 100]], "y": -430}],
+     ["flash", {"x": -880, "y": -900, "at": "photo", "to": "photo+.3"}],
+     ["text", {"s": "CLICK! CLICK!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "photo"}]]},
+    {"at": "goes", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "around", 0.5], ["cc0:pop-2", "outfield", 0.5], ["cc0:pop-1", "hand", 0.5]], "items": [
+     ["jf1", {"x": -880, "s": 0.8, "pose": "arms", "face": "happy", "y": -90}],
+     ["jf2", {"x": -440, "s": 0.8, "pose": "arms", "face": "happy", "y": -90, "flip": 1}],
+     ["jf3", {"x": 0, "s": 0.8, "pose": "arms", "face": "happy", "y": -90}],
+     ["jf4", {"x": 440, "s": 0.8, "pose": "arms", "face": "happy", "y": -90, "flip": 1}],
+     ["jf5", {"x": 880, "s": 0.8, "pose": "arms", "face": "happy", "y": -90}],
+     ["ball", {"kind": "baseball", "size": 70, "x": [["goes", -1100], ["hand#2", 1100, "lin"]], "y": [["goes", -700], ["outfield", -860], ["hand#2", -700]], "spin": 4}],
+     ["text", {"s": "HAND TO HAND", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "hand"}]]},
+    {"at": "hundreds", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "back", 0.7]], "items": [
+     ["jf1", {"x": -880, "s": 0.95, "pose": "cheer", "face": "happy", "y": -20}],
+     ["jf2", {"x": -440, "s": 0.95, "pose": "cheer", "face": "happy", "y": -20, "flip": 1}],
+     ["jf3", {"x": 0, "s": 0.95, "pose": "cheer", "face": "happy", "y": -20}],
+     ["jf4", {"x": 440, "s": 0.95, "pose": "cheer", "face": "happy", "y": -20, "flip": 1}],
+     ["jf5", {"x": 880, "s": 0.95, "pose": "cheer", "face": "happy", "y": -20}],
+     ["ball", {"kind": "baseball", "size": 62, "x": [["hundreds", 980], ["comes", 980], ["back", -780]], "y": [["hundreds", -430], ["comes", -430], ["back", -560]]}],
+     ["text", {"s": "IT CAME BACK!", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "back"}]]}]},
+  {"type": "toon", "narration": "Meanwhile, America's in trouble. It's the quarterfinal, against Venezuela. It's the eighth inning, and they're losing, seven to five. And the bases are full. And Trea Turner has two strikes. And then this happens. Gone! A grand slam! Nine to seven!", "chapter": "Stop admiring them", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "losing", 0.6]], "items": [
+     ["am1", {"x": -520, "s": 1.05, "pose": "omg", "face": "worry"}],
+     ["am2", {"x": -160, "s": 1.05, "pose": "cover", "face": "worry"}],
+     ["group", {"x": 520, "y": -600, "s": 0.85, "items": [["stage", {"x": 0, "y": 18, "w": 1110, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1060, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "USA", "x": -265, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "VENEZUELA", "x": 245, "y": -250, "px": 78, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "5", "x": -265, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "7", "x": 265, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "UH-OH...", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "losing"}]]},
+    {"at": "bases", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crack", "happens+.1", 0.9], ["crowd", "grand", 0.8]], "items": [
+     ["tur", {"x": -100, "s": 1.15, "pose": [["bases", "bat"], ["happens", "swing"]], "face": [["bases", "focus"], ["happens", "scream"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["happens+.1", "grand", [120, -500], [1200, -1250], 60]}],
+     ["text", {"s": "2 STRIKES...", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "strikes", "to": "happens"}],
+     ["text", {"s": "GRAND SLAM!!!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "grand"}]]}]},
+  {"type": "toon", "narration": "And Japan's in trouble, too. It's the semifinal, against Mexico. Last inning. They're losing, five to four. And Ohtani hits the first ball he sees. And he runs so hard that he loses his helmet. And he stands on second base, and throws up his arms, and yells at his team: come on! And then comes Munetaka Murakami. He's had four tries tonight, and not one hit. And now he hits it off the wall. Japan wins! On the very last swing!", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "losing", 0.6]], "items": [
+     ["jp1", {"x": -560, "s": 1.08, "pose": "cover", "face": "worry"}],
+     ["jp2", {"x": -140, "s": 1.08, "pose": "omg", "face": "worry"}],
+     ["group", {"x": 560, "y": -600, "s": 0.85, "items": [["stage", {"x": 0, "y": 18, "w": 1050, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1000, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "JAPAN", "x": -245, "y": -250, "px": 86, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "MEXICO", "x": 245, "y": -250, "px": 80, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "4", "x": -245, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "5", "x": 245, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "OH NO...", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "losing"}]]},
+    {"at": "ohtani", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crack", "hits+.1", 0.8], ["cc0:dry-thud", "helmet", 0.6]], "items": [
+     ["ohj", {"x": [["ohtani", 0], ["runs", 0], ["loses", 300]], "s": 1.12, "pose": [["ohtani", "bat"], ["hits", "swing"], ["runs", "run"]], "face": "focus", "to": "loses"}],
+     ["ohn", {"x": [["loses", 300], ["end", 700]], "s": 1.12, "pose": "run", "face": "focus", "at": "loses"}],
+     ["group", {"x": [["loses", 300], ["end", -520]], "y": [["loses", -860], ["end", -60]], "s": 0.75, "at": "loses", "items": [["patch", {"x": 0, "y": -70, "w": 166, "h": 130, "col": "#26232F"}], ["patch", {"x": 0, "y": -70, "w": 154, "h": 118, "col": "#22305E"}], ["patch", {"x": 110, "y": 14, "w": 190, "h": 40, "col": "#26232F"}], ["patch", {"x": 110, "y": 10, "w": 178, "h": 30, "col": "#22305E"}], ["patch", {"x": 0, "y": -184, "w": 18, "h": 12, "col": "#22305E"}]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits+.1", "sees", [160, -480], [1200, -1100], 60]}],
+     ["text", {"s": "BYE, HELMET", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "helmet"}]]},
+    {"at": "stands", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "come", 0.7]], "items": [
+     ["stage", {"x": 0, "y": 30, "w": 260, "h": 40, "col": "#F4F6FB"}],
+     ["ohn", {"x": 0, "s": 1.2, "pose": "arms", "face": "scream"}],
+     ["text", {"s": "COME ON!!!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "come"}]]},
+    {"at": "munetaka", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:clock-tick", "tonight", 0.5], ["crack", "hits#2", 0.9]], "items": [
+     ["mur", {"x": -100, "s": 1.15, "pose": [["munetaka", "bat"], ["wall", "swing"]], "face": [["munetaka", "worry"], ["wall", "scream"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits#2", "japan", [120, -480], [1200, -1000], 60]}],
+     ["text", {"s": "0 FOR 4...", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "four#2", "to": "hits#2"}],
+     ["text", {"s": "OFF THE WALL!", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "wall"}]]},
+    {"at": "wins", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "wins", 0.8], ["cc0:stinger-win-brass", "wins", 0.7]], "items": [
+     ["ohj", {"x": -420, "s": 1.1, "pose": "cheer", "face": "happy"}],
+     ["mur", {"x": 0, "s": 1.15, "pose": "cheer", "face": "happy"}],
+     ["lar", {"x": 420, "s": 1.1, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["confetti", {}],
+     ["text", {"s": "JAPAN WINS!!!", "x": 0, "y": -1090, "px": 200, "col": "good", "pop": 1, "at": "wins"}]]}]},
+  {"type": "toon", "narration": "So it's the final. Japan against America. And America's team looks like a video game. And the Japanese players are fans, too. One of them had asked Mike Trout for a signed ball. And Trout signed one for everybody. So before the game, Ohtani stands up in the locker room. And he says: let's stop admiring them. If you admire them, you can't beat them. So just for one day, we throw that away.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-hit-short", "final", 0.7]], "items": [
+     ["group", {"x": -1000, "y": 40, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 26, "h": 900, "col": "#D9A520"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 300, "col": "#F4F6FB"}], ["patch", {"x": 230, "y": -710, "w": 92, "h": 92, "col": "#C8202E"}]]}],
+     ["group", {"x": 620, "y": 40, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 26, "h": 900, "col": "#D9A520"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 300, "col": "#F4F6FB"}], ["stage", {"x": 230, "y": -560, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -648, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -736, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 230, "y": -824, "w": 440, "h": 42, "col": "#C8202E"}], ["stage", {"x": 110, "y": -704, "w": 200, "h": 156, "col": "#22305E"}]]}],
+     ["ohj", {"x": -260, "s": 1.1, "pose": "cross", "face": "focus"}],
+     ["tru", {"x": 260, "s": 1.1, "pose": "cross", "face": "focus", "flip": 1}],
+     ["text", {"s": "THE FINAL", "x": 0, "y": -1090, "px": 215, "col": "cap", "pop": 1, "at": "final"}]]},
+    {"at": "japanese", "bg": {"place": "room", "wall": "#5A8AB8", "floor": "#2E4A6A", "lockers": "#7AB0DC"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pencil-write", "signed", 0.6], ["cc0:pop-1", "everybody", 0.5]], "items": [
+     ["tru", {"x": -500, "s": 1.12, "pose": "hold", "face": "smug", "y": 20}],
+     ["ball", {"kind": "baseball", "size": 62, "x": -120, "y": -420, "at": "everybody+0.00", "pop": 1}],
+     ["ball", {"kind": "baseball", "size": 62, "x": 50, "y": -420, "at": "everybody+0.08", "pop": 1}],
+     ["ball", {"kind": "baseball", "size": 62, "x": 220, "y": -420, "at": "everybody+0.16", "pop": 1}],
+     ["ball", {"kind": "baseball", "size": 62, "x": 390, "y": -420, "at": "everybody+0.24", "pop": 1}],
+     ["ball", {"kind": "baseball", "size": 62, "x": -120, "y": -590, "at": "everybody+0.32", "pop": 1}],
+     ["ball", {"kind": "baseball", "size": 62, "x": 50, "y": -590, "at": "everybody+0.40", "pop": 1}],
+     ["ball", {"kind": "baseball", "size": 62, "x": 220, "y": -590, "at": "everybody+0.48", "pop": 1}],
+     ["ball", {"kind": "baseball", "size": 62, "x": 390, "y": -590, "at": "everybody+0.56", "pop": 1}],
+     ["jp1", {"x": 760, "s": 1.08, "pose": "cheer", "face": "happy", "y": 20, "flip": 1}],
+     ["text", {"s": "ONE FOR YOU...", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "signed", "to": "everybody"}],
+     ["text", {"s": "AND YOU! AND YOU!", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "everybody"}]]},
+    {"at": "before", "bg": {"place": "room", "wall": "#5A8AB8", "floor": "#2E4A6A", "lockers": "#7AB0DC"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "stop", 0.7]], "items": [
+     ["ohj", {"x": -240, "s": 1.2, "pose": [["before", "stand"], ["stop", "point"]], "face": "focus", "y": 20}],
+     ["jp1", {"x": 320, "s": 1.02, "pose": "stand", "face": "shock", "y": 20, "flip": 1}],
+     ["jp2", {"x": 600, "s": 1.02, "pose": "stand", "face": "shock", "y": 20, "flip": 1}],
+     ["jp3", {"x": 880, "s": 1.02, "pose": "stand", "face": "shock", "y": 20, "flip": 1}],
+     ["text", {"s": "STOP ADMIRING THEM", "x": 0, "y": -1090, "px": 160, "col": "cap", "pop": 1, "at": "admiring"}]]},
+    {"at": "if", "bg": {"place": "room", "wall": "#5A8AB8", "floor": "#2E4A6A", "lockers": "#7AB0DC"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-short", "away", 0.7]], "items": [
+     ["ohj", {"x": 0, "s": 1.3, "pose": [["if", "hold"], ["away", "throw"]], "face": "focus", "y": 60}],
+     ["ball", {"kind": "baseball", "size": 62, "x": [["if", 230], ["away", 230], ["end", 1300]], "y": [["if", -560], ["away", -560], ["end", -900]]}],
+     ["text", {"s": "ONE DAY.", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "day"}]]}]},
+  {"type": "toon", "narration": "And it works. After four innings, it's three to one for Japan. And then it's three to two. And Ohtani isn't even a pitcher tonight. He's only there to hit. But from the sixth inning on, he does something strange. He walks out to the bullpen, and warms up. And then he runs back to the dugout, because maybe he has to bat. And then he goes out again. Hit. Pitch. Hit. Pitch. It's like watching one man play tennis against himself.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "three", 0.5], ["cc0:pop-2", "two", 0.6]], "items": [
+     ["group", {"x": 0, "y": -560, "items": [["stage", {"x": 0, "y": 18, "w": 1210, "h": 394, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 1160, "h": 350, "col": "#1E3A2A"}], ["text", {"s": "USA", "x": -290, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "JAPAN", "x": 290, "y": -250, "px": 92, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": -290, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0, "to": "two"}], ["text", {"s": "2", "x": -290, "y": -45, "px": 180, "col": "#F4F6FB", "sw": 0, "pop": 0, "at": "two"}], ["text", {"s": "3", "x": 290, "y": -45, "px": 180, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["tru", {"x": -880, "s": 1.0, "pose": "stand", "face": "worry"}],
+     ["ohj", {"x": 880, "s": 1.0, "pose": "hips", "face": "smug", "flip": 1}],
+     ["text", {"s": "3 TO 2...", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "two"}]]},
+    {"at": "even", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "strange", 0.6]], "items": [
+     ["ohj", {"x": 0, "s": 1.18, "pose": [["even", "bat"], ["strange", "think"]], "face": [["even", "smug"], ["strange", "focus"]]}],
+     ["text", {"s": "JUST A HITTER?", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "only"}]]},
+    {"at": "walks", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "walks", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 2900, "h": 460, "col": "#3A5A4A"}],
+     ["stage", {"x": 0, "y": -400, "w": 2900, "h": 60, "col": "#C9D3E2"}],
+     ["ohj", {"x": [["walks", -700], ["bullpen", 300], ["warms", 300]], "s": 1.12, "pose": [["walks", "walk"], ["warms", "throw"]], "face": "focus", "y": 20}],
+     ["text", {"s": "PITCHER?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "warms"}]]},
+    {"at": "runs", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "runs", 0.4]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 2900, "h": 460, "col": "#3A5A4A"}],
+     ["stage", {"x": 0, "y": -400, "w": 2900, "h": 60, "col": "#C9D3E2"}],
+     ["ohj", {"x": [["runs", 800], ["dugout", -300], ["goes", -300], ["end", 900]], "s": 1.12, "pose": [["runs", "run"], ["maybe", "bat"], ["goes", "run"]], "face": "focus", "y": 20}],
+     ["text", {"s": "HITTER?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "maybe", "to": "goes"}],
+     ["text", {"s": "BOTH?!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "goes"}]]},
+    {"at": "hit#2", "bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "hit#2", 0.6], ["cc0:pop-2", "pitch", 0.6], ["cc0:pop-1", "hit#3", 0.6], ["cc0:pop-2", "pitch#2", 0.6]], "items": [
+     ["ohj", {"x": -620, "s": 1.12, "pose": "swing", "face": "focus"}],
+     ["oht2", {"x": 620, "s": 1.12, "pose": "throw", "face": "focus", "flip": 1}],
+     ["stage", {"x": 0, "y": 0, "w": 24, "h": 420, "col": "#F4F6FB"}],
+     ["ball", {"kind": "baseball", "size": 62, "x": [["hit#2", -420], ["pitch", 420], ["hit#3", -420], ["pitch#2", 420], ["end", -420]], "y": -620, "spin": 6}],
+     ["text", {"s": "OHTANI 1, OHTANI 1", "x": 0, "y": -1090, "px": 150, "col": "cap", "pop": 1, "at": "tennis"}]]}]},
+  {"type": "toon", "narration": "Ninth inning. Three to two. And here he comes. The hitter. To pitch. And he walks the first man. Of course he does. And then Mookie Betts hits one on the ground. Double play! Two outs! And everybody in the stadium knows who's next. If you wrote this in a movie, people would say: come on, that's too much. It's Ohtani. Against Trout.", "chapter": "The last out", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "ninth", 0.7], ["crowd", "comes", 0.6]], "items": [
+     ["ohj", {"x": [[0, -1100], ["comes", 0]], "s": 1.18, "pose": [[0, "walk"], ["comes", "stand"]], "face": "focus"}],
+     ["text", {"s": "9TH INNING", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "ninth"}]]},
+    {"at": "walks", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:error-buzz-soft", "course", 0.5]], "items": [
+     ["ohj", {"x": -420, "s": 1.12, "pose": "shrug", "face": "worry"}],
+     ["am1", {"x": [["walks", 200], ["end", 900, "lin"]], "s": 1.08, "pose": "walk", "face": "smug"}],
+     ["text", {"s": "OF COURSE.", "x": 0, "y": -1090, "px": 200, "col": "bad", "pop": 1, "at": "course"}]]},
+    {"at": "mookie", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crack", "hits", 0.6], ["crowd", "double", 0.8]], "items": [
+     ["ohj", {"x": -560, "s": 1.08, "pose": "throw", "face": [["mookie", "worry"], ["double", "happy"]]}],
+     ["bet", {"x": 420, "s": 1.08, "pose": [["mookie", "bat"], ["hits", "swing"], ["double", "sad"]], "face": "focus", "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["ground", "double", [300, -300], [-900, -60], 10]}],
+     ["group", {"x": 0, "y": -850, "at": "outs", "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "DOUBLE PLAY!", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "double", "to": "outs"}]]},
+    {"at": "knows", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:swell-soft-3s", "knows", 0.7]], "items": [
+     ["tru", {"x": [["knows", 1200], ["next", 0]], "s": 1.2, "pose": [["knows", "walk"], ["next", "bat"]], "face": "focus", "flip": 1}],
+     ["text", {"s": "OH NO. OH YES.", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "next"}]]},
+    {"at": "movie", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:impact-soft-1", "ohtani", 0.8], ["cc0:impact-soft-3", "trout", 0.9]], "items": [
+     ["ohj", {"x": -440, "s": 1.2, "pose": "stand", "face": "focus", "y": 30}],
+     ["tru", {"x": 440, "s": 1.2, "pose": "bat", "face": "focus", "y": 30, "flip": 1}],
+     ["text", {"s": "OHTANI", "x": -440, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "ohtani"}],
+     ["text", {"s": "TROUT", "x": 440, "y": -1090, "px": 170, "col": "bad", "pop": 1, "at": "trout"}]]}]},
+  {"type": "toon", "narration": "First pitch. Ball. Second pitch. A hundred miles an hour. Trout swings. Nothing. Third pitch. Ball. Fourth pitch. A hundred again. Nothing! And the fifth one's a hundred and two, and it's way outside. So now it's full. Three balls. Two strikes. Two outs. Ninth inning. The final. And in Japan, it's a normal Wednesday morning. And they say sixty-two million people are watching. So who's working?", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "ball", 0.5], ["cc0:whoosh-short", "hundred", 0.8], ["crowd", "nothing", 0.6]], "items": [
+     ["ohj", {"x": -620, "s": 1.1, "pose": [[0, "windup"], ["ball", "throw"], ["second", "windup"], ["hundred", "throw"]], "face": "focus"}],
+     ["tru", {"x": 540, "s": 1.1, "pose": [[0, "bat"], ["swings", "swing"]], "face": "focus", "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 60, "spin": 9, "trail": 1, "fly": ["hundred", "swings", [-420, -560], [900, -430], 10]}],
+     ["group", {"x": 0, "y": -130, "s": 0.75, "at": "ball", "to": "nothing", "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "0", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -130, "s": 0.75, "at": "nothing", "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "100 MPH", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "hundred"}]]},
+    {"at": "third", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "ball#2", 0.5], ["cc0:whoosh-short", "hundred#2", 0.8], ["crowd", "nothing#2", 0.7]], "items": [
+     ["ohj", {"x": -620, "s": 1.1, "pose": [["third", "windup"], ["ball#2", "throw"], ["fourth", "windup"], ["hundred#2", "throw"]], "face": "focus"}],
+     ["tru", {"x": 540, "s": 1.1, "pose": [["third", "bat"], ["again", "swing"]], "face": [["third", "focus"], ["nothing#2", "shock"]], "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 60, "spin": 9, "trail": 1, "fly": ["hundred#2", "again+.2", [-420, -560], [900, -430], 10]}],
+     ["group", {"x": 0, "y": -130, "s": 0.75, "at": "ball#2", "to": "nothing#2", "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "1", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 0, "y": -130, "s": 0.75, "at": "nothing#2", "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "100 AGAIN", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "again"}]]},
+    {"at": "fifth", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-short", "hundred#3", 0.8]], "items": [
+     ["ohj", {"x": -560, "s": 1.12, "pose": [["fifth", "windup"], ["hundred#3", "throw"]], "face": "focus"}],
+     ["tru", {"x": 620, "s": 1.12, "pose": "bat", "face": "smug", "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 60, "spin": 9, "trail": 1, "fly": ["hundred#3", "outside", [-380, -560], [1150, -900], 10]}],
+     ["text", {"s": "102. WIDE.", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "outside"}]]},
+    {"at": "full", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "three", 0.6], ["cc0:clock-tick", "strikes", 0.6], ["cc0:clock-tick", "outs", 0.6]], "items": [
+     ["group", {"x": 0, "y": -420, "s": 1.3, "items": [["stage", {"x": 0, "y": 18, "w": 950, "h": 344, "col": "#3A4A34"}], ["stage", {"x": 0, "y": 0, "w": 900, "h": 300, "col": "#1E3A2A"}], ["text", {"s": "BALLS", "x": -280, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "STRIKES", "x": 10, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "OUTS", "x": 310, "y": -215, "px": 58, "col": "#F4F6FB", "sw": 0, "pop": 0}], ["text", {"s": "3", "x": -280, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 10, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}], ["text", {"s": "2", "x": 310, "y": -50, "px": 150, "col": "#FFD23A", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "FULL COUNT", "x": 0, "y": -1090, "px": 205, "col": "bad", "pop": 1, "at": "three"}]]},
+    {"at": "normal", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "normal", 0.5], ["cc0:clock-tick", "million", 0.5]], "items": [
+     ["jf1", {"x": -880, "s": 0.95, "pose": "omg", "face": "worry", "y": 20}],
+     ["jf2", {"x": -550, "s": 0.95, "pose": "omg", "face": "worry", "y": 20}],
+     ["jf3", {"x": -220, "s": 0.95, "pose": "omg", "face": "worry", "y": 20}],
+     ["jf4", {"x": 110, "s": 0.95, "pose": "omg", "face": "worry", "y": 20}],
+     ["tv", {"x": 720, "y": -430, "s": 0.75}],
+     ["ball", {"kind": "baseball", "size": 110, "x": 690, "y": -430, "spin": 5}],
+     ["stage", {"x": 500.0, "y": 0, "w": 40, "h": 240, "col": "#6B4326"}],
+     ["stage", {"x": 940.0, "y": 0, "w": 40, "h": 240, "col": "#6B4326"}],
+     ["stage", {"x": 720, "y": -220, "w": 560, "h": 50, "col": "#8A5A34"}],
+     ["text", {"s": "62 MILLION", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "million", "to": "who's"}],
+     ["text", {"s": "WHO'S WORKING?", "x": 0, "y": -1090, "px": 175, "col": "cap", "pop": 1, "at": "working"}],
+     ["group", {"x": -380, "y": -780, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 460, "h": 130, "col": "#2A3A5A"}], ["stage", {"x": 0, "y": -14, "w": 424, "h": 96, "col": "#F4F6FB"}], ["text", {"s": "OFFICE", "x": 0, "y": -50.2, "px": 80, "col": "#26232F", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "And Trout's waiting for the fast one. And Ohtani blows on his hand. And he throws a slider. It flies straight at the middle. And then it just leaves. It moves seventeen inches to the side. And Trout swings. And he misses. It's over! Trout's had more than six thousand turns at bat. And he'd missed three times like that in only twenty-four of them.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:clock-tick", "waiting", 0.6]], "items": [
+     ["tru", {"x": -60, "s": 1.25, "pose": "bat", "face": "focus", "y": 40, "flip": 1}],
+     ["text", {"s": "FAST ONE, PLEASE", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "fast"}]]},
+    {"at": "ohtani", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:swell-soft-3s", "ohtani", 0.7], ["cc0:whoosh-short", "throws", 0.8]], "items": [
+     ["ohj", {"x": 0, "s": 1.25, "pose": [["ohtani", "think"], ["throws", "throw"]], "face": "focus", "y": 40}],
+     ["text", {"s": "FFFFF...", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "blows", "to": "throws"}]]},
+    {"at": "flies", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-long-2s", "flies", 0.6]], "items": [
+     ["ball", {"kind": "baseball", "size": 120, "x": [["flies", -700], ["leaves", 0], ["side", 800]], "y": [["flies", -700], ["leaves", -560], ["side", -330]], "spin": 9}],
+     ["text", {"s": "17 INCHES!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "seventeen"}]]},
+    {"at": "trout", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-hit-short", "misses", 0.9], ["crowd", "over", 0.9]], "items": [
+     ["tru", {"x": 300, "s": 1.2, "pose": [["trout", "bat"], ["swings", "swing"]], "face": [["trout", "focus"], ["swings", "shock"]], "y": 20, "flip": 1}],
+     ["text", {"s": "K", "x": -480, "y": -400, "px": 520, "col": "#FF4B4B", "pop": 1, "at": "misses"}],
+     ["text", {"s": "IT'S OVER!!!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "over"}]]},
+    {"at": "trout's#2", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:paper-handle-1", "six", 0.6]], "items": [
+     ["tru", {"x": -440, "s": 1.12, "pose": "stand", "face": "sad", "y": 20}],
+     ["group", {"x": 420, "y": -220, "s": 1.05, "at": "six", "pop": 1, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 520, "col": "#FFF6E2"}], ["text", {"s": "TROUT", "x": 0, "y": -330, "px": 104, "col": "#C8202E", "sw": 0, "pop": 0}], ["text", {"s": "6,000+ TURNS", "x": 0, "y": -210, "px": 88, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "ONLY 24", "x": 0, "y": -90, "px": 88, "col": "#26232F", "sw": 0, "pop": 0}]]}]]}]},
+  {"type": "toon", "narration": "And Ohtani throws away his glove. And then his cap. And the whole team lands on top of him. Japan's the champion. And he's the best player of the tournament. Just like on the paper. Only one year late! And one of his teammates says it was like a comic book. And Trout says: he won round one.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "throws", 0.8]], "items": [
+     ["ohj", {"x": 0, "s": 1.2, "pose": "arms", "face": "scream"}],
+     ["mitt", {"x": [[0, 200], ["glove", 200], ["cap", 1000]], "y": [[0, -700], ["glove", -700], ["cap", -1250]], "s": 1.0, "at": "glove"}],
+     ["text", {"s": "YEEEEES!", "x": 0, "y": -1090, "px": 215, "col": "good", "pop": 1, "at": "glove"}]]},
+    {"at": "whole", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-win-brass", "champion", 0.8], ["crowd", "whole", 0.7]], "items": [
+     ["jp3", {"x": -620, "s": 0.95, "pose": "cheer", "face": "happy", "y": -60}],
+     ["mur", {"x": 620, "s": 0.95, "pose": "cheer", "face": "happy", "y": -60, "flip": 1}],
+     ["jp1", {"x": -330, "s": 0.95, "pose": "cheer", "face": "happy", "y": 0}],
+     ["lar", {"x": 330, "s": 0.95, "pose": "cheer", "face": "happy", "y": 0, "flip": 1}],
+     ["ohj", {"x": 0, "s": 0.95, "pose": "cheer", "face": "happy", "y": -130}],
+     ["confetti", {}],
+     ["text", {"s": "CHAMPIONS!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "champion"}]]},
+    {"at": "best", "bg": {"place": "room", "wall": "#D8C79A", "floor": "#8A6A44"}, "cam": [0, -600, 0.94], "snd": [["cc0:success-2", "paper", 0.6], ["cc0:pencil-write", "late", 0.7]], "items": [
+     ["group", {"x": 0, "y": -120, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 1500, "h": 600, "col": "#FFF6E2"}], ["text", {"s": "27: WIN THE CLASSIC", "x": 0, "y": -430, "px": 108, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "27: BEST PLAYER", "x": 0, "y": -280, "px": 108, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "DONE. (28)", "x": 0, "y": -130, "px": 130, "col": "#2F9A6A", "sw": 0, "pop": 0, "at": "late"}]]}],
+     ["text", {"s": "THE PAPER!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "paper"}]]},
+    {"at": "teammates", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["ring", "round", 0.7]], "items": [
+     ["tru", {"x": -300, "s": 1.18, "pose": [["trout", "stand"], ["round", "up"]], "face": [["trout", "sad"], ["round", "smug"]], "y": 20}],
+     ["ball", {"kind": "baseball", "size": 150, "x": 460, "y": -520}],
+     ["text", {"s": "ROUND ONE.", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "round"}]]}]},
+  {"type": "toon", "narration": "And now you're thinking about the electrician, right? Me too. He goes home. And he goes back to work. And three years later, he's back in Tokyo. For his last big tournament. Against Japan. And he throws that slow ball for almost five innings. And how many runs does Japan score against him? Zero. And when he walks off, a whole Japanese stadium stands up for him.", "chapter": "The cap", "shots": [
+    {"bg": "plain", "cam": [0, -640, 0.97], "snd": [["cc0:pop-1", "too", 0.6]], "items": [
+     ["host", {"x": -420, "y": 40, "size": 860}],
+     ["bubble", {"s": "ME TOO!", "x": 420, "y": -1050, "px": 130, "pop": 1, "tail": -1, "at": "too"}]]},
+    {"at": "home", "bg": {"place": "street", "time": "day"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:switch-1", "work", 0.6]], "items": [
+     ["stage", {"x": 0, "y": -930, "w": 3200, "h": 10, "col": "#26232F"}],
+     ["stage", {"x": 0, "y": -790, "w": 3200, "h": 10, "col": "#26232F"}],
+     ["group", {"x": 520, "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 60, "h": 1000, "col": "#5A3A26"}], ["stage", {"x": 0, "y": -860, "w": 520, "h": 44, "col": "#5A3A26"}], ["stage", {"x": 0, "y": -720, "w": 420, "h": 40, "col": "#5A3A26"}], ["patch", {"x": -220, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": -80, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": 80, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": 220, "y": -920, "w": 20, "h": 28, "col": "#C9D3E2"}], ["patch", {"x": -170, "y": -776, "w": 18, "h": 26, "col": "#C9D3E2"}], ["patch", {"x": 170, "y": -776, "w": 18, "h": 26, "col": "#C9D3E2"}]]}],
+     ["sae", {"x": -200, "s": 1.15, "pose": [["home", "wave"], ["work", "grab"]], "face": "happy", "y": 20}],
+     ["text", {"s": "BACK TO WORK", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "work"}]]},
+    {"at": "tokyo", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:whoosh-soft", "slow", 0.6]], "items": [
+     ["sat", {"x": -420, "s": 1.15, "pose": [["tokyo", "stand"], ["throws", "windup"], ["slow", "throw"]], "face": "focus"}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["slow", "innings", [-240, -560], [1150, -460], 70]}],
+     ["text", {"s": "TOKYO, 2026", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "tokyo"}]]},
+    {"at": "many", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-hit-short", "zero", 0.8]], "items": [
+     ["text", {"s": "0", "x": 0, "y": -380, "px": 560, "col": "#FFD23A", "pop": 1, "at": "zero"}],
+     ["jp1", {"x": -640, "s": 1.05, "pose": "shrug", "face": "shock"}],
+     ["jp2", {"x": 640, "s": 1.05, "pose": "shrug", "face": "shock", "flip": 1}],
+     ["text", {"s": "RUNS FOR JAPAN", "x": 0, "y": -1090, "px": 170, "col": "cap", "pop": 1, "at": "zero"}]]},
+    {"at": "walks", "bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["crowd", "stands", 0.9], ["cc0:stinger-win-strings", "stands", 0.7]], "items": [
+     ["jf1", {"x": -940, "s": 0.8, "pose": "cheer", "face": "happy", "y": -60}],
+     ["jf2", {"x": -600, "s": 0.8, "pose": "cheer", "face": "happy", "y": -60}],
+     ["jf4", {"x": 600, "s": 0.8, "pose": "cheer", "face": "happy", "y": -60, "flip": 1}],
+     ["jf5", {"x": 940, "s": 0.8, "pose": "cheer", "face": "happy", "y": -60, "flip": 1}],
+     ["sat", {"x": [["walks", -240], ["end", 200, "lin"]], "s": 1.15, "pose": "wave", "face": "happy", "y": 40}],
+     ["confetti", {}],
+     ["text", {"s": "STAND UP!", "x": 0, "y": -1090, "px": 205, "col": "good", "pop": 1, "at": "stands"}]]}]},
+  {"type": "toon", "narration": "And there's a museum in America, the Baseball Hall of Fame. It's got the greatest players who ever lived. And now it's getting a new cap. It's not from a superstar. It's from a guy who fixes the electricity. And he said it best himself: a Czech electrician's cap is going to end up in the Hall of Fame. And I just love that sentence.", "shots": [
+    {"bg": {"place": "room", "wall": "#7A2E2A", "floor": "#4A2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-calm-pad", "museum", 0.6]], "items": [
+     ["group", {"x": -640, "y": 0, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 380, "col": "#6B4326"}], ["stage", {"x": 0, "y": -380, "w": 560, "h": 520, "col": "#D4EAF6"}], ["group", {"x": -170, "y": -480, "s": 1.3, "items": [["bat", {"x": 0, "y": 0, "r": -25, "col": "#D9A15A"}]]}]]}],
+     ["group", {"x": 640, "y": 0, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 380, "col": "#6B4326"}], ["stage", {"x": 0, "y": -380, "w": 560, "h": 520, "col": "#D4EAF6"}], ["mitt", {"x": 0, "y": -640, "s": 2.0}]]}],
+     ["text", {"s": "HALL OF FAME", "x": 0, "y": -1090, "px": 195, "col": "cap", "pop": 1, "at": "hall"}]]},
+    {"at": "greatest", "bg": {"place": "room", "wall": "#7A2E2A", "floor": "#4A2A1A", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-1", "greatest", 0.5]], "items": [
+     ["group", {"x": -620, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 380, "col": "#6B4326"}], ["stage", {"x": 0, "y": -380, "w": 560, "h": 520, "col": "#D4EAF6"}], ["am1", {"x": 0, "s": 0.62, "pose": "swing", "face": "happy", "y": -390}]]}],
+     ["group", {"x": 0, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 380, "col": "#6B4326"}], ["stage", {"x": 0, "y": -380, "w": 560, "h": 520, "col": "#D4EAF6"}], ["bet", {"x": 0, "s": 0.62, "pose": "swing", "face": "happy", "y": -390}]]}],
+     ["group", {"x": 620, "y": 0, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 380, "col": "#6B4326"}], ["stage", {"x": 0, "y": -380, "w": 560, "h": 520, "col": "#D4EAF6"}], ["tur", {"x": 0, "s": 0.62, "pose": "swing", "face": "happy", "y": -390}]]}],
+     ["text", {"s": "THE GREATEST", "x": 0, "y": -1090, "px": 185, "col": "cap", "pop": 1, "at": "greatest"}]]},
+    {"at": "new", "bg": {"place": "room", "wall": "#7A2E2A", "floor": "#4A2A1A", "panels": 1}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:success-bell", "cap", 0.7]], "items": [
+     ["group", {"x": 120, "y": 0, "s": 1.25, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 380, "col": "#6B4326"}], ["stage", {"x": 0, "y": -380, "w": 560, "h": 520, "col": "#D4EAF6"}], ["group", {"x": -40, "y": -500, "s": 0.85, "at": "cap", "pop": 1, "items": [["patch", {"x": 0, "y": -70, "w": 166, "h": 130, "col": "#26232F"}], ["patch", {"x": 0, "y": -70, "w": 154, "h": 118, "col": "#1F4FA8"}], ["patch", {"x": 110, "y": 14, "w": 190, "h": 40, "col": "#26232F"}], ["patch", {"x": 110, "y": 10, "w": 178, "h": 30, "col": "#1F4FA8"}], ["patch", {"x": 0, "y": -184, "w": 18, "h": 12, "col": "#1F4FA8"}], ["text", {"s": "CZ", "x": -10, "y": -62, "px": 96, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}]]}],
+     ["sae", {"x": -700, "s": 1.1, "pose": [["new", "stand"], ["fixes", "up"]], "face": [["new", "shy"], ["fixes", "happy"]], "y": 20}],
+     ["text", {"s": "THAT'S MY CAP!", "x": 0, "y": -1090, "px": 185, "col": "good", "pop": 1, "at": "fixes"}]]},
+    {"at": "himself", "bg": {"place": "room", "wall": "#7A2E2A", "floor": "#4A2A1A", "panels": 1}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:stinger-win-strings", "himself", 0.7]], "items": [
+     ["glow", {"x": 0, "y": -560, "size": 800, "col": "255,220,140"}],
+     ["group", {"x": 0, "y": 0, "s": 1.4, "items": [["stage", {"x": 0, "y": 0, "w": 620, "h": 380, "col": "#6B4326"}], ["stage", {"x": 0, "y": -380, "w": 560, "h": 520, "col": "#D4EAF6"}], ["group", {"x": -40, "y": -500, "s": 0.85, "items": [["patch", {"x": 0, "y": -70, "w": 166, "h": 130, "col": "#26232F"}], ["patch", {"x": 0, "y": -70, "w": 154, "h": 118, "col": "#1F4FA8"}], ["patch", {"x": 110, "y": 14, "w": 190, "h": 40, "col": "#26232F"}], ["patch", {"x": 110, "y": 10, "w": 178, "h": 30, "col": "#1F4FA8"}], ["patch", {"x": 0, "y": -184, "w": 18, "h": 12, "col": "#1F4FA8"}], ["text", {"s": "CZ", "x": -10, "y": -62, "px": 96, "col": "#F4F6FB", "sw": 0, "pop": 0}]]}]]}]]}]},
+  {"type": "toon", "narration": "So here's my question. What's crazier? The last out, or the electrician? Write it in the comments. I read them all. And one more thing. There was a man in Japan's dugout, right next to Ohtani, who was hiding a very big secret. That's the story of his translator, and it's right here.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "crazier", 0.6]], "items": [
+     ["sae", {"x": -480, "s": 1.15, "pose": "hips", "face": "happy", "y": 20}],
+     ["ohj", {"x": 480, "s": 1.15, "pose": "hips", "face": "smug", "y": 20, "flip": 1}],
+     ["text", {"s": "HIM?", "x": -480, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "electrician"}],
+     ["text", {"s": "OR HIM?", "x": 480, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "last"}]]},
+    {"at": "write", "bg": "plain", "cam": [0, -640, 0.97], "snd": [["cc0:keyboard-typing-1s", "write", 0.6], ["cc0:pop-1", "read", 0.5]], "items": [
+     ["host", {"x": -420, "y": 40, "size": 860}],
+     ["bubble", {"s": "I READ THEM ALL!", "x": 420, "y": -1050, "px": 115, "pop": 1, "tail": -1, "at": "read"}]]},
+    {"at": "more", "bg": {"place": "diamond", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-serious-low", "hiding", 0.7]], "items": [
+     ["stage", {"x": 0, "y": 60, "w": 2900, "h": 460, "col": "#3A5A4A"}],
+     ["stage", {"x": 0, "y": -400, "w": 2900, "h": 60, "col": "#C9D3E2"}],
+     ["ohj", {"x": -300, "s": 1.12, "pose": "hips", "face": "happy", "y": 20}],
+     ["ipj", {"x": 300, "s": 1.1, "pose": [["more", "stand"], ["hiding", "think"]], "face": [["more", "flat"], ["hiding", "shy"]], "y": 20, "flip": 1}],
+     ["text", {"s": "SHHH...", "x": 0, "y": -1090, "px": 205, "col": "cap", "pop": 1, "at": "hiding"}]]},
+    {"at": "that's", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.1], "lin"]], "snd": [["cc0:stinger-hit-short", "translator", 0.6]], "items": [
+     ["ipj", {"x": 0, "s": 1.25, "pose": "think", "face": "worry", "y": 40}],
+     ["text", {"s": "RIGHT HERE", "x": 0, "y": -1090, "px": 195, "col": "good", "pop": 1, "at": "right#2"}]]}]}
+ ]
+}
