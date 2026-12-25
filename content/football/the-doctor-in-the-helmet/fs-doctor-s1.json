@@ -5,65 +5,781 @@
  "id": "fs-doctor-s1",
  "title": "Super Bowl Champion. Then He Changed BEDS. #shorts",
  "summary": "2020: Laurent Duvernay-Tardif won the Super Bowl with Kansas City, then became the first NFL player to skip the season, to work in a care home in Quebec. He is also a doctor.",
- "tags": ["laurent duvernay-tardif", "kansas city chiefs", "super bowl", "doctor", "patrick mahomes", "canada", "nfl stories", "football stories"],
+ "tags": [
+  "laurent duvernay-tardif",
+  "kansas city chiefs",
+  "super bowl",
+  "doctor",
+  "patrick mahomes",
+  "canada",
+  "nfl stories",
+  "football stories"
+ ],
  "sources": [
   "The degree, the refused shirt, the titles (Wikipedia): https://en.wikipedia.org/wiki/Laurent_Duvernay-Tardif",
   "What he did in the care home (NFL.com): https://www.nfl.com/news/with-his-chiefs-in-the-super-bowl-laurent-duvernay-tardif-reflects-on-opting-out",
   "His work clothes in the Hall of Fame (CBC): https://www.cbc.ca/1.5804749"
  ],
- "thumbnail": {"words": [["CHAMPION BY DAY,", "white"], ["DOCTOR BY NIGHT!", "yellow"]], "colors": ["#C2322B", "#0E4A44"], "items": [["ld", {"x": -190, "s": 0.92, "pose": "arms", "face": "yell"}], ["dr", {"x": 185, "s": 0.92, "flip": 1, "pose": "hold", "face": "happy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "CHAMPION BY DAY,",
+    "white"
+   ],
+   [
+    "DOCTOR BY NIGHT!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#C2322B",
+   "#0E4A44"
+  ],
+  "items": [
+   [
+    "ld",
+    {
+     "x": -190,
+     "s": 0.92,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ],
+   [
+    "dr",
+    {
+     "x": 185,
+     "s": 0.92,
+     "flip": 1,
+     "pose": "hold",
+     "face": "happy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ld": {"base": "fb-blue", "c1": "#C2322B", "leg": "#F4F6FB", "hatc": "#C2322B", "num": "76", "numc": "#F4F6FB", "skin": 0, "hats": "#F4F6FB", "sock": "#C2322B", "s": 1.08},
-  "dr": {"base": "man", "c1": "#4FB8B0", "leg": "#4FB8B0", "skin": 0, "hairc": 3, "beard": 1, "s": 1.08},
-  "pm": {"base": "fb-blue", "c1": "#C2322B", "leg": "#F4F6FB", "hatc": "#C2322B", "num": "15", "numc": "#F4F6FB", "skin": 2, "hats": "#F4F6FB", "sock": "#C2322B"},
-  "nf": {"base": "suit", "skin": 0, "hairc": 5},
-  "om": {"base": "woman", "c1": "#C9A0D8", "leg": "#8A93A3", "skin": 0, "hairc": 5, "hat": "bun"},
-  "co": {"base": "coach", "c1": "#C2322B", "skin": 0, "hairc": 5, "tash": 1}
+  "ld": {
+   "base": "fb-blue",
+   "c1": "#C2322B",
+   "leg": "#F4F6FB",
+   "hatc": "#C2322B",
+   "num": "76",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hats": "#F4F6FB",
+   "sock": "#C2322B",
+   "s": 1.08
+  },
+  "dr": {
+   "base": "man",
+   "c1": "#4FB8B0",
+   "leg": "#4FB8B0",
+   "skin": 0,
+   "hairc": 3,
+   "beard": 1,
+   "s": 1.08
+  },
+  "pm": {
+   "base": "fb-blue",
+   "c1": "#C2322B",
+   "leg": "#F4F6FB",
+   "hatc": "#C2322B",
+   "num": "15",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hats": "#F4F6FB",
+   "sock": "#C2322B"
+  },
+  "nf": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 5
+  },
+  "om": {
+   "base": "woman",
+   "c1": "#C9A0D8",
+   "leg": "#8A93A3",
+   "skin": 0,
+   "hairc": 5,
+   "hat": "bun"
+  },
+  "co": {
+   "base": "coach",
+   "c1": "#C2322B",
+   "skin": 0,
+   "hairc": 5,
+   "tash": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He wins the Super Bowl. And two months later, he's changing beds in a home for old people!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#F2B51E", "#7A4A06"]}, "hit": "later", "snd": [["crowd", 0.1, 1], ["cc0:question", "later", 0.7]], "items": [
-     ["ld", {"x": -60, "s": 1.12, "to": "later", "pose": "arms", "face": "yell"}],
-     ["trophy", {"x": 250, "y": 0, "s": 0.85, "to": "later"}],
-     ["confetti", {"at": 0.1, "to": "later"}],
-     ["dr", {"x": -180, "s": 1.05, "at": "later", "pop": 1, "pose": [["later", "hold"]], "face": "happy"}],
-     ["om", {"x": 210, "s": 0.85, "flip": 1, "at": "later", "pose": "wave", "face": "happy"}],
-     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "to": "later"}],
-     ["text", {"s": "WAIT, WHAT?", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "later"}]]}]},
-  {"type": "toon", "narration": "Laurent Duvernay-Tardif is a giant, and he protects Patrick Mahomes. But he's also a real doctor!", "shots": [
-    {"bg": {"place": "gridiron", "time": "night"}, "snd": [["boom", "giant", 0.6], ["cc0:success-bell", "doctor", 0.6]], "items": [
-     ["pm", {"x": 250, "s": 0.92, "flip": 1, "pose": "hips", "face": "happy", "to": "also"}],
-     ["ld", {"x": -60, "s": 1.15, "pose": [[0, "cross"], ["protects", "goalie"], ["also", "think"]], "face": [[0, "focus"], ["also", "smug"]]}],
-     ["text", {"s": "THE GIANT", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "to": "also"}],
-     ["text", {"s": "A DOCTOR?!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "doctor"}]]}]},
-  {"type": "toon", "narration": "He studied medicine while he played! Then he asks the league: can I put doctor on my shirt? The league says no.", "shots": [
-    {"bg": {"place": "room", "wall": "#8A5A34", "floor": "#4A2A1C"}, "snd": [["cc0:page-turn", "medicine", 0.6], ["cc0:error-buzz-soft", "no", 0.7]], "items": [
-     ["ld", {"x": -190, "s": 1.08, "pose": [[0, "hold"], ["asks", "point"], ["no", "sad"]], "face": [[0, "focus"], ["asks", "happy"], ["no", "sad"]]}],
-     ["book", {"x": -60, "y": -420, "s": 0.24, "to": "asks"}],
-     ["nf", {"x": 210, "s": 1, "flip": 1, "at": "asks", "pose": [["asks", "think"], ["no", "cross"]], "face": "flat"}],
-     ["text", {"s": "M.D.?", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "doctor", "to": "no"}],
-     ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "no"}]]}]},
-  {"type": "toon", "narration": "Then comes {2020|twenty twenty}. He could stay at home. But the care homes need help. So he puts on a mask.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "snd": [["cc0:stinger-serious-low", "comes", 0.6], ["cc0:success-1", "mask", 0.5]], "items": [
-     ["dr", {"x": -60, "s": 1.12, "pose": [[0, "think"], ["mask", "hips"]], "face": [[0, "worry"], ["mask", "focus"]]}],
-     ["text", {"s": "HELP!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "help", "to": "mask"}],
-     ["text", {"s": "I'M COMING.", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "mask"}]]}]},
-  {"type": "toon", "narration": "He feeds them. He changes their beds. And he says: it's not the treatment. It's the caring.", "shots": [
-    {"bg": {"place": "room", "wall": "#C98A5A", "floor": "#7A4A2E"}, "snd": [["cc0:pop-1", "feeds", 0.5], ["cc0:success-bell", "caring", 0.5]], "items": [
-     ["om", {"x": 200, "s": 0.88, "flip": 1, "pose": [[0, "hold"], ["caring", "cheer"]], "face": "happy"}],
-     ["dr", {"x": -170, "s": 1.05, "pose": [[0, "hold"], ["changes", "grab"], ["caring", "hold"]], "face": "happy"}],
-     ["text", {"s": "CARING.", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "caring"}]]}]},
-  {"type": "toon", "narration": "Then the new season starts. Millions of dollars! And he says: no. I stay here. The first player to do that!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A3350", "#0E1220"]}, "snd": [["cc0:switch-1", "starts", 0.8], ["cc0:cash-register-cha-ching", "millions", 0.6], ["cc0:success-1", "first", 0.5]], "items": [
-     ["co", {"x": -210, "s": 1.02, "pose": [[0, "phone"], ["no", "omg"]], "face": [[0, "yell"], ["no", "shock"]]}],
-     ["dr", {"x": 200, "s": 1.08, "flip": 1, "pose": [[0, "phone"], ["no", "cross"]], "face": [[0, "flat"], ["no", "focus"]]}],
-     ["text", {"s": "$2,750,000", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "to": "no"}],
-     ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "no"}]]}]},
-  {"type": "toon", "narration": "Today, his doctor's coat hangs in the Football Hall of Fame! So be nice to your nurse tomorrow. Because maybe...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#F2B51E", "#7A4A06"]}, "snd": [["cc0:success-1", "hall", 0.6]], "items": [
-     ["shirt", {"x": 190, "y": -500, "s": 0.9, "col": "#F4F6FB"}],
-     ["dr", {"x": -180, "s": 1.05, "pose": [[0, "point"], ["nurse", "wave"]], "face": "happy"}],
-     ["text", {"s": "HALL OF FAME!", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "to": "nurse"}],
-     ["text", {"s": "BE NICE!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "nurse"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He wins the Super Bowl. And two months later, he's changing beds in a home for old people!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#F2B51E",
+       "#7A4A06"
+      ]
+     },
+     "hit": "later",
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       1
+      ],
+      [
+       "cc0:question",
+       "later",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ld",
+       {
+        "x": -60,
+        "s": 1.12,
+        "to": "later",
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 0.85,
+        "to": "later"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": 0.1,
+        "to": "later"
+       }
+      ],
+      [
+       "dr",
+       {
+        "x": -180,
+        "s": 1.05,
+        "at": "later",
+        "pop": 1,
+        "pose": [
+         [
+          "later",
+          "hold"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "om",
+       {
+        "x": 210,
+        "s": 0.85,
+        "flip": 1,
+        "at": "later",
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "to": "later"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT, WHAT?",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "later"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Laurent Duvernay-Tardif is a giant, and he protects Patrick Mahomes. But he's also a real doctor!",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "boom",
+       "giant",
+       0.6
+      ],
+      [
+       "cc0:success-bell",
+       "doctor",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "pm",
+       {
+        "x": 250,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "hips",
+        "face": "happy",
+        "to": "also"
+       }
+      ],
+      [
+       "ld",
+       {
+        "x": -60,
+        "s": 1.15,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "protects",
+          "goalie"
+         ],
+         [
+          "also",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "also",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE GIANT",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "to": "also"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A DOCTOR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "doctor"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He studied medicine while he played! Then he asks the league: can I put doctor on my shirt? The league says no.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A5A34",
+      "floor": "#4A2A1C"
+     },
+     "snd": [
+      [
+       "cc0:page-turn",
+       "medicine",
+       0.6
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "no",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ld",
+       {
+        "x": -190,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "asks",
+          "point"
+         ],
+         [
+          "no",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "asks",
+          "happy"
+         ],
+         [
+          "no",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "book",
+       {
+        "x": -60,
+        "y": -420,
+        "s": 0.24,
+        "to": "asks"
+       }
+      ],
+      [
+       "nf",
+       {
+        "x": 210,
+        "s": 1,
+        "flip": 1,
+        "at": "asks",
+        "pose": [
+         [
+          "asks",
+          "think"
+         ],
+         [
+          "no",
+          "cross"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "M.D.?",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "doctor",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then comes {2020|twenty twenty}. He could stay at home. But the care homes need help. So he puts on a mask.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2FA8A0",
+       "#0E4A4A"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "comes",
+       0.6
+      ],
+      [
+       "cc0:success-1",
+       "mask",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "dr",
+       {
+        "x": -60,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "mask",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "mask",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELP!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "help",
+        "to": "mask"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I'M COMING.",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "mask"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He feeds them. He changes their beds. And he says: it's not the treatment. It's the caring.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#7A4A2E"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "feeds",
+       0.5
+      ],
+      [
+       "cc0:success-bell",
+       "caring",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "om",
+       {
+        "x": 200,
+        "s": 0.88,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "caring",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "dr",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "changes",
+          "grab"
+         ],
+         [
+          "caring",
+          "hold"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CARING.",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "caring"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the new season starts. Millions of dollars! And he says: no. I stay here. The first player to do that!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A3350",
+       "#0E1220"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:switch-1",
+       "starts",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "millions",
+       0.6
+      ],
+      [
+       "cc0:success-1",
+       "first",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "co",
+       {
+        "x": -210,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "no",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "dr",
+       {
+        "x": 200,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "no",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "no",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$2,750,000",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, his doctor's coat hangs in the Football Hall of Fame! So be nice to your nurse tomorrow. Because maybe...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#F2B51E",
+       "#7A4A06"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "hall",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "shirt",
+       {
+        "x": 190,
+        "y": -500,
+        "s": 0.9,
+        "col": "#F4F6FB"
+       }
+      ],
+      [
+       "dr",
+       {
+        "x": -180,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "nurse",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HALL OF FAME!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "to": "nurse"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BE NICE!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "nurse"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-doctor-s1.narrator.mp3",
+  "words": "fs-doctor-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

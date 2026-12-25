@@ -5,65 +5,1016 @@
  "id": "fs-math-s1",
  "title": "He Hits People All Day. At Night: MATH. #shorts",
  "summary": "John Urschel, 300-pound guard of the Baltimore Ravens, studied for a math PhD at MIT while he played, drove a $9,000 used car, and today he is a professor who solves very old problems.",
- "tags": ["john urschel", "baltimore ravens", "mit", "mathematics", "smartest nfl player", "nfl money", "nfl stories", "football stories"],
+ "tags": [
+  "john urschel",
+  "baltimore ravens",
+  "mit",
+  "mathematics",
+  "smartest nfl player",
+  "nfl money",
+  "nfl stories",
+  "football stories"
+ ],
  "sources": [
   "The $9,000 car and $25,000 a year (Business Insider): https://www.businessinsider.in/a-308-pound-nfl-player-explains-why-he-drives-a-comically-small-used-car-that-cost-him-9000/articleshow/48352138.cms",
   "MIT while playing, the concussion, retiring at 26 (MIT News): https://news.mit.edu/index%2Ephp/2019/student-john-urschel-math-football-0515",
   "His 2026 breakthrough (The Daily Record): https://thedailyrecord.com/2026/10/08/john-urschel-breakthrough-random-matrix-algorithm-mit/"
  ],
- "thumbnail": {"words": [["300 POUNDS OF", "white"], ["PURE MATH!", "yellow"]], "colors": ["#3A2A7A", "#140A30"], "items": [["ju", {"x": -110, "s": 0.98, "pose": "think", "face": "smug"}], ["book", {"x": 190, "y": -300, "s": 0.42, "r": 10}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "300 POUNDS OF",
+    "white"
+   ],
+   [
+    "PURE MATH!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#3A2A7A",
+   "#140A30"
+  ],
+  "items": [
+   [
+    "ju",
+    {
+     "x": -110,
+     "s": 0.98,
+     "pose": "think",
+     "face": "smug"
+    }
+   ],
+   [
+    "book",
+    {
+     "x": 190,
+     "y": -300,
+     "s": 0.42,
+     "r": 10
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ju": {"base": "fb-blue", "c1": "#3A2A7A", "leg": "#F4F6FB", "hatc": "#1E1F29", "num": "64", "numc": "#F4F6FB", "skin": 4, "hats": "#3A2A7A", "sock": "#3A2A7A", "fat": 1, "s": 1.08},
-  "js": {"base": "man", "c1": "#3A2A7A", "leg": "#26232F", "skin": 4, "hairc": 1, "beard": 1, "fat": 1, "s": 1.05},
-  "op": {"base": "fb-blue", "c1": "#26232F", "leg": "#F2B51E", "hatc": "#26232F", "num": "97", "numc": "#F4F6FB", "skin": 0, "hats": "#F2B51E", "sock": "#26232F"},
-  "te": {"base": "fb-blue", "c1": "#3A2A7A", "leg": "#F4F6FB", "hatc": "#1E1F29", "num": "77", "numc": "#F4F6FB", "skin": 0, "hats": "#3A2A7A", "sock": "#3A2A7A"},
-  "pf": {"base": "suit", "skin": 0, "hairc": 5}
+  "ju": {
+   "base": "fb-blue",
+   "c1": "#3A2A7A",
+   "leg": "#F4F6FB",
+   "hatc": "#1E1F29",
+   "num": "64",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hats": "#3A2A7A",
+   "sock": "#3A2A7A",
+   "fat": 1,
+   "s": 1.08
+  },
+  "js": {
+   "base": "man",
+   "c1": "#3A2A7A",
+   "leg": "#26232F",
+   "skin": 4,
+   "hairc": 1,
+   "beard": 1,
+   "fat": 1,
+   "s": 1.05
+  },
+  "op": {
+   "base": "fb-blue",
+   "c1": "#26232F",
+   "leg": "#F2B51E",
+   "hatc": "#26232F",
+   "num": "97",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hats": "#F2B51E",
+   "sock": "#26232F"
+  },
+  "te": {
+   "base": "fb-blue",
+   "c1": "#3A2A7A",
+   "leg": "#F4F6FB",
+   "hatc": "#1E1F29",
+   "num": "77",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hats": "#3A2A7A",
+   "sock": "#3A2A7A"
+  },
+  "pf": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 5
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He weighs three hundred pounds. All day, he crushes people. And at night, he does math. For fun!", "shots": [
-    {"bg": {"place": "gridiron", "time": "night"}, "hit": "crushes", "snd": [["cc0:dry-thud", "crushes", 0.9], ["cc0:success-bell", "math", 0.7]], "items": [
-     ["ju", {"x": -150, "s": 1.12, "pose": [[0, "goalie"], ["crushes", "push"], ["math", "think"]], "face": [[0, "angry"], ["math", "happy"]]}],
-     ["op", {"x": [[0, 220], ["crushes", 220], ["people", 420]], "s": 1, "flip": 1, "to": "night", "pose": [[0, "goalie"], ["crushes", "dive"]], "face": [[0, "angry"], ["crushes", "shock"]]}],
-     ["text", {"s": "2+2", "x": 150, "y": -420, "px": 90, "col": "#FFD84A", "sw": 0, "pop": 0, "at": "math"}],
-     ["text", {"s": "7x8", "x": 330, "y": -560, "px": 110, "col": "#7CE0B0", "sw": 0, "pop": 0, "at": "math"}],
-     ["text", {"s": "3.14", "x": 200, "y": -700, "px": 130, "col": "#FF9A5A", "sw": 0, "pop": 0, "at": "math"}],
-     ["text", {"s": "MATH?!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "math"}]]}]},
-  {"type": "toon", "narration": "John Urschel plays for the Ravens. And he writes math papers that almost nobody understands. There's even a rule with his name!", "shots": [
-    {"bg": {"place": "room", "wall": "#8A5A34", "floor": "#4A2A1C"}, "snd": [["cc0:pencil-write", "writes", 0.8], ["cc0:question", "nobody", 0.6]], "items": [
-     ["js", {"x": -190, "s": 1.08, "pose": [[0, "wave"], ["writes", "hold"], ["name", "arms"]], "face": "happy"}],
-     ["te", {"x": 210, "s": 1.02, "flip": 1, "pose": [[0, "stand"], ["nobody", "think"], ["name", "shrug"]], "face": [[0, "happy"], ["nobody", "worry"]]}],
-     ["text", {"s": "URSCHEL", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "urschel", "to": "nobody"}],
-     ["text", {"s": "HUH???", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "nobody", "to": "name"}],
-     ["text", {"s": "HIS OWN RULE!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "name"}]]}]},
-  {"type": "toon", "narration": "He earns half a million dollars. So what does he drive? A tiny used car, for nine thousand!", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "snd": [["cc0:cash-register-cha-ching", "million", 0.7], ["cc0:pop-2", "tiny", 0.7]], "items": [
-     ["group", {"x": 190, "y": 0, "s": 0.95, "items": [["stage", {"x": -6, "y": -92, "w": 170, "h": 74, "col": "#CFEAF7"}], ["stage", {"x": -6, "y": -92, "w": 10, "h": 74, "col": "#4AA0D8"}], ["stage", {"x": -6, "y": -160, "w": 176, "h": 14, "col": "#4AA0D8"}], ["stage", {"x": 0, "y": -30, "w": 300, "h": 78, "col": "#4AA0D8"}], ["patch", {"x": -88, "y": -32, "w": 34, "h": 34, "col": "#1E1F29"}], ["patch", {"x": -88, "y": -32, "w": 15, "h": 15, "col": "#C9D0DA"}], ["patch", {"x": 88, "y": -32, "w": 34, "h": 34, "col": "#1E1F29"}], ["patch", {"x": 88, "y": -32, "w": 15, "h": 15, "col": "#C9D0DA"}], ["patch", {"x": 138, "y": -74, "w": 12, "h": 14, "col": "#FFE27A"}]], "at": "tiny"}],
-     ["js", {"x": -190, "s": 1.1, "pose": [[0, "arms"], ["tiny", "point"]], "face": "happy"}],
-     ["text", {"s": "$564,000", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "million", "to": "drive"}],
-     ["text", {"s": "$9,000", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "nine"}]]}]},
-  {"type": "toon", "narration": "He loves it! He says: it fits into every parking space. I just go right in there!", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "snd": [["cc0:success-1", "parking", 0.5]], "items": [
-     ["group", {"x": 120, "y": 0, "s": 1.0, "items": [["stage", {"x": -6, "y": -92, "w": 170, "h": 74, "col": "#CFEAF7"}], ["stage", {"x": -6, "y": -92, "w": 10, "h": 74, "col": "#4AA0D8"}], ["stage", {"x": -6, "y": -160, "w": 176, "h": 14, "col": "#4AA0D8"}], ["stage", {"x": 0, "y": -30, "w": 300, "h": 78, "col": "#4AA0D8"}], ["patch", {"x": -88, "y": -32, "w": 34, "h": 34, "col": "#1E1F29"}], ["patch", {"x": -88, "y": -32, "w": 15, "h": 15, "col": "#C9D0DA"}], ["patch", {"x": 88, "y": -32, "w": 34, "h": 34, "col": "#1E1F29"}], ["patch", {"x": 88, "y": -32, "w": 15, "h": 15, "col": "#C9D0DA"}], ["patch", {"x": 138, "y": -74, "w": 12, "h": 14, "col": "#FFE27A"}]]}],
-     ["js", {"x": -260, "s": 1.05, "pose": [[0, "cheer"], ["right", "up"]], "face": "happy"}],
-     ["text", {"s": "PARKING? EASY!", "x": 0, "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "parking"}]]}]},
-  {"type": "toon", "narration": "Then, in training, he gets a hard hit on the head. And suddenly, the math is gone! But it comes back. And he starts at MIT, while he still plays!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A3350", "#0E1220"]}, "hit": "hit", "snd": [["cc0:dry-thud", "hit", 0.9], ["cc0:downlifter-2s", "gone", 0.6], ["cc0:success-1", "mit", 0.7]], "items": [
-     ["js", {"x": -120, "s": 1.1, "pose": [[0, "omg"], ["gone", "think"], ["back", "arms"]], "face": [[0, "hurt"], ["gone", "worry"], ["back", "happy"]]}],
-     ["text", {"s": "2+2=?", "x": 210, "y": -560, "px": 130, "col": "#FF6A5A", "sw": 0, "pop": 0, "at": "gone", "to": "back"}],
-     ["text", {"s": "BONK!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "hit", "to": "gone"}],
-     ["text", {"s": "GONE?!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "gone", "to": "back"}],
-     ["text", {"s": "MIT!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "mit"}]]}]},
-  {"type": "toon", "narration": "At twenty-six, he stops, to protect his brain. Today he's a professor! And in {2026|twenty twenty-six}, he made a big discovery.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A6ED6", "#0E1F4A"]}, "snd": [["cc0:success-bell", "professor", 0.6], ["cc0:success-2", "discovery", 0.6]], "items": [
-     ["js", {"x": -160, "s": 1.1, "pose": [[0, "wave"], ["professor", "point"], ["discovery", "arms"]], "face": "happy"}],
-     ["pf", {"x": 220, "s": 0.98, "flip": 1, "at": "professor", "pose": [["professor", "hold"], ["discovery", "omg"]], "face": [["professor", "flat"], ["discovery", "shock"]]}],
-     ["text", {"s": "AGE 26", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "to": "professor"}],
-     ["text", {"s": "PROFESSOR!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "professor", "to": "discovery"}],
-     ["text", {"s": "DISCOVERY!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "discovery"}]]}]},
-  {"type": "toon", "narration": "So be careful who you call a nerd tomorrow. Maybe...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#7A4AD6", "#241046"]}, "snd": [["boom", "nerd", 0.5]], "items": [
-     ["ju", {"x": -60, "s": 1.15, "pose": [[0, "hold"], ["nerd", "cross"]], "face": [[0, "happy"], ["nerd", "angry"]]}],
-     ["book", {"x": 70, "y": -430, "s": 0.28, "to": "nerd"}],
-     ["text", {"s": "NERD?!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "nerd"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He weighs three hundred pounds. All day, he crushes people. And at night, he does math. For fun!",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "hit": "crushes",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "crushes",
+       0.9
+      ],
+      [
+       "cc0:success-bell",
+       "math",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ju",
+       {
+        "x": -150,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "crushes",
+          "push"
+         ],
+         [
+          "math",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "math",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "op",
+       {
+        "x": [
+         [
+          0,
+          220
+         ],
+         [
+          "crushes",
+          220
+         ],
+         [
+          "people",
+          420
+         ]
+        ],
+        "s": 1,
+        "flip": 1,
+        "to": "night",
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "crushes",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "crushes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2+2",
+        "x": 150,
+        "y": -420,
+        "px": 90,
+        "col": "#FFD84A",
+        "sw": 0,
+        "pop": 0,
+        "at": "math"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7x8",
+        "x": 330,
+        "y": -560,
+        "px": 110,
+        "col": "#7CE0B0",
+        "sw": 0,
+        "pop": 0,
+        "at": "math"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3.14",
+        "x": 200,
+        "y": -700,
+        "px": 130,
+        "col": "#FF9A5A",
+        "sw": 0,
+        "pop": 0,
+        "at": "math"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MATH?!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "math"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "John Urschel plays for the Ravens. And he writes math papers that almost nobody understands. There's even a rule with his name!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A5A34",
+      "floor": "#4A2A1C"
+     },
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "writes",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "nobody",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "js",
+       {
+        "x": -190,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "writes",
+          "hold"
+         ],
+         [
+          "name",
+          "arms"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "te",
+       {
+        "x": 210,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "nobody",
+          "think"
+         ],
+         [
+          "name",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "nobody",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "URSCHEL",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "urschel",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HUH???",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody",
+        "to": "name"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIS OWN RULE!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "name"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He earns half a million dollars. So what does he drive? A tiny used car, for nine thousand!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "tiny",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 0.95,
+        "items": [
+         [
+          "stage",
+          {
+           "x": -6,
+           "y": -92,
+           "w": 170,
+           "h": 74,
+           "col": "#CFEAF7"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -6,
+           "y": -92,
+           "w": 10,
+           "h": 74,
+           "col": "#4AA0D8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -6,
+           "y": -160,
+           "w": 176,
+           "h": 14,
+           "col": "#4AA0D8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -30,
+           "w": 300,
+           "h": 78,
+           "col": "#4AA0D8"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -88,
+           "y": -32,
+           "w": 34,
+           "h": 34,
+           "col": "#1E1F29"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -88,
+           "y": -32,
+           "w": 15,
+           "h": 15,
+           "col": "#C9D0DA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 88,
+           "y": -32,
+           "w": 34,
+           "h": 34,
+           "col": "#1E1F29"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 88,
+           "y": -32,
+           "w": 15,
+           "h": 15,
+           "col": "#C9D0DA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 138,
+           "y": -74,
+           "w": 12,
+           "h": 14,
+           "col": "#FFE27A"
+          }
+         ]
+        ],
+        "at": "tiny"
+       }
+      ],
+      [
+       "js",
+       {
+        "x": -190,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "tiny",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$564,000",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "million",
+        "to": "drive"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$9,000",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "nine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He loves it! He says: it fits into every parking space. I just go right in there!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "parking",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 120,
+        "y": 0,
+        "s": 1.0,
+        "items": [
+         [
+          "stage",
+          {
+           "x": -6,
+           "y": -92,
+           "w": 170,
+           "h": 74,
+           "col": "#CFEAF7"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -6,
+           "y": -92,
+           "w": 10,
+           "h": 74,
+           "col": "#4AA0D8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -6,
+           "y": -160,
+           "w": 176,
+           "h": 14,
+           "col": "#4AA0D8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -30,
+           "w": 300,
+           "h": 78,
+           "col": "#4AA0D8"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -88,
+           "y": -32,
+           "w": 34,
+           "h": 34,
+           "col": "#1E1F29"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -88,
+           "y": -32,
+           "w": 15,
+           "h": 15,
+           "col": "#C9D0DA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 88,
+           "y": -32,
+           "w": 34,
+           "h": 34,
+           "col": "#1E1F29"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 88,
+           "y": -32,
+           "w": 15,
+           "h": 15,
+           "col": "#C9D0DA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 138,
+           "y": -74,
+           "w": 12,
+           "h": 14,
+           "col": "#FFE27A"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "js",
+       {
+        "x": -260,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "right",
+          "up"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PARKING? EASY!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "parking"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, in training, he gets a hard hit on the head. And suddenly, the math is gone! But it comes back. And he starts at MIT, while he still plays!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A3350",
+       "#0E1220"
+      ]
+     },
+     "hit": "hit",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "hit",
+       0.9
+      ],
+      [
+       "cc0:downlifter-2s",
+       "gone",
+       0.6
+      ],
+      [
+       "cc0:success-1",
+       "mit",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "js",
+       {
+        "x": -120,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "gone",
+          "think"
+         ],
+         [
+          "back",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "hurt"
+         ],
+         [
+          "gone",
+          "worry"
+         ],
+         [
+          "back",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2+2=?",
+        "x": 210,
+        "y": -560,
+        "px": 130,
+        "col": "#FF6A5A",
+        "sw": 0,
+        "pop": 0,
+        "at": "gone",
+        "to": "back"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BONK!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "hit",
+        "to": "gone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone",
+        "to": "back"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MIT!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "mit"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At twenty-six, he stops, to protect his brain. Today he's a professor! And in {2026|twenty twenty-six}, he made a big discovery.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A6ED6",
+       "#0E1F4A"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:success-bell",
+       "professor",
+       0.6
+      ],
+      [
+       "cc0:success-2",
+       "discovery",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "js",
+       {
+        "x": -160,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "professor",
+          "point"
+         ],
+         [
+          "discovery",
+          "arms"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "pf",
+       {
+        "x": 220,
+        "s": 0.98,
+        "flip": 1,
+        "at": "professor",
+        "pose": [
+         [
+          "professor",
+          "hold"
+         ],
+         [
+          "discovery",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "professor",
+          "flat"
+         ],
+         [
+          "discovery",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 26",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "to": "professor"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PROFESSOR!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "professor",
+        "to": "discovery"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DISCOVERY!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "discovery"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So be careful who you call a nerd tomorrow. Maybe...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A4AD6",
+       "#241046"
+      ]
+     },
+     "snd": [
+      [
+       "boom",
+       "nerd",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "ju",
+       {
+        "x": -60,
+        "s": 1.15,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "nerd",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "nerd",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "book",
+       {
+        "x": 70,
+        "y": -430,
+        "s": 0.28,
+        "to": "nerd"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NERD?!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "nerd"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "fs-math-s1.narrator.mp3",
+  "words": "fs-math-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
