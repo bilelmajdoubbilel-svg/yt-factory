@@ -5,63 +5,779 @@
  "id": "hb-punch-s1",
  "title": "Jordan PUNCHED Him in the Face. He Says Thanks. #shorts",
  "summary": "Training camp 1995: Michael Jordan punched his teammate Steve Kerr. Kerr got a black eye, and Jordan's trust. In the 1997 Finals, Jordan passed him the ball for the title.",
- "tags": ["michael jordan", "steve kerr", "chicago bulls", "nba finals 1997", "punch", "last dance", "nba history", "basketball stories"],
+ "tags": [
+  "michael jordan",
+  "steve kerr",
+  "chicago bulls",
+  "nba finals 1997",
+  "punch",
+  "last dance",
+  "nba history",
+  "basketball stories"
+ ],
  "sources": [
   "The black eye, 'I passed the test', the shot in the 1997 Finals off Jordan's pass (CBS Sports): https://www.cbssports.com/nba/news/the-last-dance-steve-kerr-says-getting-punched-by-michael-jordan-was-a-good-thing-for-him",
   "'One of the best things that ever happened for me' (NBC Sports): https://www.nbcsports.com/nba/news/steve-kerr-recalls-the-time-jordan-punched-him-at-practice",
   "Jordan apologised shortly after (NBC Sports Bay Area): https://www.nbcsportsbayarea.com/bayarea/warriors/steve-kerr-says-michael-jordan-apologized-shortly-after-practice-fight"
  ],
- "thumbnail": {"words": [["POW!", "red"], ["THANK YOU?!", "white"]], "colors": ["#C2322B", "#2A0A14"], "items": [["mj", {"x": -150, "s": 0.95, "pose": "point", "face": "angry"}], ["sk", {"x": 150, "s": 0.95, "flip": 1, "pose": "omg", "face": "hurt"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "POW!",
+    "red"
+   ],
+   [
+    "THANK YOU?!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#C2322B",
+   "#2A0A14"
+  ],
+  "items": [
+   [
+    "mj",
+    {
+     "x": -150,
+     "s": 0.95,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "sk",
+    {
+     "x": 150,
+     "s": 0.95,
+     "flip": 1,
+     "pose": "omg",
+     "face": "hurt"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "mj": {"base": "bk-white", "num": "23", "numc": "#C2322B", "skin": 4, "hairc": 1, "hat": "bald", "s": 1.02},
-  "mb": {"base": "bk-white", "c1": "#C8262E", "leg": "#C8262E", "num": "23", "numc": "#F4F6FB", "skin": 4, "hairc": 1, "hat": "bald", "s": 1.02},
-  "sk": {"base": "bk-white", "num": "25", "numc": "#C2322B", "skin": 0, "hairc": 3},
-  "skb": {"base": "bk-white", "c1": "#C8262E", "leg": "#C8262E", "num": "25", "numc": "#F4F6FB", "skin": 0, "hairc": 3},
-  "ut": {"base": "bk-white", "c1": "#5A3A8A", "leg": "#5A3A8A", "num": "12", "numc": "#F4F6FB", "skin": 4, "hairc": 1},
-  "ck": {"base": "suit", "skin": 0, "hairc": 2}
+  "mj": {
+   "base": "bk-white",
+   "num": "23",
+   "numc": "#C2322B",
+   "skin": 4,
+   "hairc": 1,
+   "hat": "bald",
+   "s": 1.02
+  },
+  "mb": {
+   "base": "bk-white",
+   "c1": "#C8262E",
+   "leg": "#C8262E",
+   "num": "23",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hairc": 1,
+   "hat": "bald",
+   "s": 1.02
+  },
+  "sk": {
+   "base": "bk-white",
+   "num": "25",
+   "numc": "#C2322B",
+   "skin": 0,
+   "hairc": 3
+  },
+  "skb": {
+   "base": "bk-white",
+   "c1": "#C8262E",
+   "leg": "#C8262E",
+   "num": "25",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3
+  },
+  "ut": {
+   "base": "bk-white",
+   "c1": "#5A3A8A",
+   "leg": "#5A3A8A",
+   "num": "12",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hairc": 1
+  },
+  "ck": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 2
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Michael Jordan hits his teammate in the face. And the teammate says, best thing that ever happened to me.", "shots": [
-    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "hit": "face", "snd": [["cc0:dry-thud", "face", 1], ["cc0:stinger-pizzicato-short", "best", 0.6]], "items": [
-     ["mj", {"x": -200, "s": 1.02, "pose": [[0, "hips"], ["hits", "point"]], "face": "angry"}],
-     ["sk", {"x": 170, "s": 0.97, "flip": 1, "pose": [[0, "stand"], ["face", "omg"], ["best", "up"]], "face": [[0, "flat"], ["face", "hurt"], ["best", "happy"]]}],
-     ["text", {"s": "POW!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "face", "to": "best"}],
-     ["text", {"s": "THANKS!", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "best"}]]}]},
-  {"type": "toon", "narration": "{1995|Nineteen ninety-five}. Jordan is back from baseball, and he's angry. In training, he shouts at everybody.", "shots": [
-    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "hit": "shouts", "items": [
-     ["mj", {"x": -60, "s": 1.05, "pose": [[0, "stand"], ["angry", "hips"], ["shouts", "yell"]], "face": [[0, "flat"], ["angry", "angry"], ["shouts", "yell"]]}],
-     ["bubble", {"s": "FASTER!!", "x": -20, "y": -1080, "px": 140, "pop": 1, "at": "shouts"}]]}]},
-  {"type": "toon", "narration": "Steve Kerr is small and quiet. But today, he shouts back. They push. They fight. And then, a black eye!", "shots": [
-    {"bg": {"place": "room", "wall": "#C9B48A", "floor": "#C98A4A", "panels": 1}, "hit": ["push", "black"], "snd": [["cc0:dry-thud", "push", 0.8], ["cc0:dry-thud", "black", 1]], "items": [
-     ["mj", {"x": -230, "s": 1.02, "pose": [[0, "yell"], ["push", "push"], ["then", "hips"]], "face": "angry"}],
-     ["sk", {"x": 200, "s": 0.96, "flip": 1, "pose": [[0, "stand"], ["shouts", "yell"], ["push", "push"], ["black", "cover"]], "face": [[0, "shy"], ["shouts", "yell"], ["black", "hurt"]]}],
-     ["text", {"s": "NO!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "shouts", "to": "push"}],
-     ["text", {"s": "BLACK EYE", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "black"}]]}]},
-  {"type": "toon", "narration": "Soon after, Jordan says sorry. And something changes. Now, he trusts him. Because Kerr didn't run away.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B1A22", "floor": "#33302A", "lockers": "#4A0F16"}, "hit": "trusts", "snd": [["cc0:success-bell", "trusts", 0.5]], "items": [
-     ["mj", {"x": -200, "s": 1.02, "pose": [[0, "sad"], ["trusts", "hold"]], "face": [[0, "shy"], ["trusts", "happy"]]}],
-     ["sk", {"x": 200, "s": 0.97, "flip": 1, "pose": [[0, "stand"], ["trusts", "hold"]], "face": "smug"}],
-     ["bubble", {"s": "SORRY.", "x": -60, "y": -1070, "px": 150, "pop": 1, "at": "sorry", "to": "now"}],
-     ["text", {"s": "TRUST", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "trusts"}]]}]},
-  {"type": "toon", "narration": "Two years later. The NBA Finals. The last seconds. The whole world knows, Jordan will shoot. But no! He passes. To who?", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "hit": "passes", "snd": [["cc0:clock-tick", "last", 0.7], ["cc0:whoosh-soft", "passes", 0.8]], "items": [
-     ["ut", {"x": -130, "s": 0.97, "pose": "arms", "face": "focus"}],
-     ["mb", {"x": -350, "s": 1, "pose": [[0, "hold"], ["passes", "throw"]], "face": "focus"}],
-     ["skb", {"x": 330, "s": 0.95, "flip": 1, "at": "who", "slide": "r", "pose": "arms", "face": "focus"}],
-     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "passes", "fly": ["passes", "end", [-280, -560], [260, -600], 240]}],
-     ["text", {"s": "5 SECONDS", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "last", "to": "but"}],
-     ["text", {"s": "NO SHOT?!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "no"}]]}]},
-  {"type": "toon", "narration": "Steve Kerr! He shoots. And Chicago is champion!", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "cam": [300, -700, 0.82], "hit": "champion", "snd": [["swish", "and", 0.9], ["crowd", "and", 1]], "items": [
-     ["hoop", {"swish": "and"}],
-     ["skb", {"x": -150, "s": 1, "pose": [[0, "hold"], ["shoots", "shoot"], ["and", "arms"]], "face": [[0, "focus"], ["and", "yell"]]}],
-     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "shoots", "fly": ["shoots", "and", [-70, -920], [620, -1085], 170]}],
-     ["text", {"s": "CHAMPION!", "x": 0, "y": -1290, "px": 165, "col": "good", "pop": 1, "at": "champion"}],
-     ["confetti", {"at": "and"}]]}]},
-  {"type": "toon", "narration": "Today, Kerr has nine championship rings, as a player and as a coach. And it all started with a punch...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "hit": "nine", "items": [
-     ["ck", {"x": -60, "s": 1.05, "pose": [[0, "hips"], ["punch", "shrug"]], "face": "smug"}],
-     ["trophy", {"x": 310, "y": 0, "s": 1}],
-     ["text", {"s": "9 RINGS", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "nine"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Michael Jordan hits his teammate in the face. And the teammate says, best thing that ever happened to me.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C9B48A",
+      "floor": "#C98A4A",
+      "panels": 1
+     },
+     "hit": "face",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "face",
+       1
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "best",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "mj",
+       {
+        "x": -200,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "hits",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "sk",
+       {
+        "x": 170,
+        "s": 0.97,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "face",
+          "omg"
+         ],
+         [
+          "best",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "face",
+          "hurt"
+         ],
+         [
+          "best",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "POW!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "face",
+        "to": "best"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THANKS!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "best"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1995|Nineteen ninety-five}. Jordan is back from baseball, and he's angry. In training, he shouts at everybody.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C9B48A",
+      "floor": "#C98A4A",
+      "panels": 1
+     },
+     "hit": "shouts",
+     "items": [
+      [
+       "mj",
+       {
+        "x": -60,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "angry",
+          "hips"
+         ],
+         [
+          "shouts",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "angry",
+          "angry"
+         ],
+         [
+          "shouts",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "FASTER!!",
+        "x": -20,
+        "y": -1080,
+        "px": 140,
+        "pop": 1,
+        "at": "shouts"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Steve Kerr is small and quiet. But today, he shouts back. They push. They fight. And then, a black eye!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C9B48A",
+      "floor": "#C98A4A",
+      "panels": 1
+     },
+     "hit": [
+      "push",
+      "black"
+     ],
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "push",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "black",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "mj",
+       {
+        "x": -230,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "push",
+          "push"
+         ],
+         [
+          "then",
+          "hips"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "sk",
+       {
+        "x": 200,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "shouts",
+          "yell"
+         ],
+         [
+          "push",
+          "push"
+         ],
+         [
+          "black",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "shouts",
+          "yell"
+         ],
+         [
+          "black",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "shouts",
+        "to": "push"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLACK EYE",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "black"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Soon after, Jordan says sorry. And something changes. Now, he trusts him. Because Kerr didn't run away.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B1A22",
+      "floor": "#33302A",
+      "lockers": "#4A0F16"
+     },
+     "hit": "trusts",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "trusts",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "mj",
+       {
+        "x": -200,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "trusts",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "trusts",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "sk",
+       {
+        "x": 200,
+        "s": 0.97,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "trusts",
+          "hold"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "SORRY.",
+        "x": -60,
+        "y": -1070,
+        "px": 150,
+        "pop": 1,
+        "at": "sorry",
+        "to": "now"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRUST",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "trusts"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Two years later. The NBA Finals. The last seconds. The whole world knows, Jordan will shoot. But no! He passes. To who?",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "hit": "passes",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "last",
+       0.7
+      ],
+      [
+       "cc0:whoosh-soft",
+       "passes",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ut",
+       {
+        "x": -130,
+        "s": 0.97,
+        "pose": "arms",
+        "face": "focus"
+       }
+      ],
+      [
+       "mb",
+       {
+        "x": -350,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "passes",
+          "throw"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "skb",
+       {
+        "x": 330,
+        "s": 0.95,
+        "flip": 1,
+        "at": "who",
+        "slide": "r",
+        "pose": "arms",
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "trail": 1,
+        "spin": 5,
+        "at": "passes",
+        "fly": [
+         "passes",
+         "end",
+         [
+          -280,
+          -560
+         ],
+         [
+          260,
+          -600
+         ],
+         240
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 SECONDS",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "last",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO SHOT?!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Steve Kerr! He shoots. And Chicago is champion!",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": "champion",
+     "snd": [
+      [
+       "swish",
+       "and",
+       0.9
+      ],
+      [
+       "crowd",
+       "and",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "and"
+       }
+      ],
+      [
+       "skb",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "shoots",
+          "shoot"
+         ],
+         [
+          "and",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "and",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "trail": 1,
+        "spin": 5,
+        "at": "shoots",
+        "fly": [
+         "shoots",
+         "and",
+         [
+          -70,
+          -920
+         ],
+         [
+          620,
+          -1085
+         ],
+         170
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "x": 0,
+        "y": -1290,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "champion"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "and"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, Kerr has nine championship rings, as a player and as a coach. And it all started with a punch...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#12265A"
+      ]
+     },
+     "hit": "nine",
+     "items": [
+      [
+       "ck",
+       {
+        "x": -60,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "punch",
+          "shrug"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 310,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "9 RINGS",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "nine"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "hb-punch-s1.narrator.mp3",
+  "words": "hb-punch-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
