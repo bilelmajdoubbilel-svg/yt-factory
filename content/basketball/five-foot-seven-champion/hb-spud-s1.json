@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-spud-s1",
+ "title": "He Was 5'7\". He Won the DUNK Contest. #shorts",
+ "summary": "Dallas, February 8, 1986: Spud Webb, 5 feet 7, told teammate and defending champion Dominique Wilkins he had nothing prepared. Then he scored two perfect 50s and beat him.",
+ "tags": ["spud webb", "dominique wilkins", "slam dunk contest", "1986", "atlanta hawks", "shortest dunk champion", "nba history", "basketball stories"],
+ "sources": [
+  "The scores, the dunks, $12,500 and his salary (Andscape): https://andscape.com/features/the-day-spud-webb-took-flight-at-the-slam-dunk-contest/",
+  "'He never had anything prepared' (Yahoo Sports): https://ca.sports.yahoo.com/blogs/nba-ball-dont-lie/dunk-history--spud-webb-comes-up-big-at-the-1986-slam-dunk-contest-221405548.html"
+ ],
+ "thumbnail": {"words": [["5 FOOT 7.", "white"], ["10/10!", "yellow"]], "colors": ["#C8262E", "#2A0A10"], "items": [["sw", {"x": -165, "s": 0.78, "pose": "up", "face": "yell"}], ["dw", {"x": 165, "s": 1.02, "flip": 1, "pose": "omg", "face": "shock"}]]},
+ "cast": {
+  "sw": {"base": "bk-white", "num": "4", "numc": "#C8262E", "skin": 4, "hairc": 1, "s": 0.74},
+  "dw": {"base": "bk-white", "num": "21", "numc": "#C8262E", "skin": 4, "hairc": 1, "s": 1.08},
+  "j1": {"base": "suit", "skin": 0, "hairc": 5},
+  "kd": {"base": "kid", "c1": "#C8262E", "skin": 4, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He's five foot seven. The basket is ten feet high. And he's in the dunk contest!", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "contest", "snd": [["cc0:question", 0.4, 0.5], ["crowd", "contest", 0.8]], "items": [
+     ["hoop", {}],
+     ["sw", {"x": -150, "s": 0.76, "pose": [[0, "stand"], ["contest", "up"]], "face": [[0, "smug"], ["contest", "happy"]]}],
+     ["text", {"s": "5'7\"", "x": 0, "y": -1330, "px": 280, "col": "cap", "pop": 1, "to": "basket"}],
+     ["text", {"s": "10 FEET!", "x": 0, "y": -1330, "px": 230, "col": "bad", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "{1986|Nineteen eighty-six}. The favorite is Dominique Wilkins. Last year's champion. One foot taller! And he's Spud Webb's teammate.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "snd": [["crowd", "champion", 0.7], ["cc0:pop-1", "spud", 0.6]], "items": [
+     ["dw", {"x": 160, "s": 1.1, "flip": 1, "pose": "arms", "face": "smug"}],
+     ["sw", {"x": -200, "s": 0.76, "at": "spud", "slide": "l", "pose": "wave", "face": "happy"}],
+     ["text", {"s": "CHAMPION", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "to": "spud"}],
+     ["text", {"s": "SPUD", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "spud"}]]}]},
+  {"type": "toon", "narration": "Before the contest, Dominique asks: so, what did you prepare? And Spud says: oh, nothing.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B1A22", "floor": "#33302A", "lockers": "#4A0F16"}, "snd": [["cc0:question", "what", 0.5], ["cc0:pop-2", "nothing", 0.6]], "items": [
+     ["dw", {"x": 190, "s": 1.1, "flip": 1, "pose": [[0, "hips"], ["nothing", "cheer"]], "face": "smug"}],
+     ["sw", {"x": -200, "s": 0.76, "pose": [[0, "stand"], ["nothing", "shrug"]], "face": [[0, "flat"], ["nothing", "shy"]]}],
+     ["bubble", {"s": "NOTHING.", "x": -120, "y": -930, "px": 120, "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "Liar! He runs. He jumps. And he flies! Around in a full circle, and boom! Fifty points out of fifty.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "boom", "snd": [["cc0:whoosh-short", "jumps", 0.7], ["boom", "boom", 0.9], ["crowd", "fifty", 1]], "items": [
+     ["hoop", {}],
+     ["sw", {"x": [[0, -420], ["jumps", -60], ["boom", 430]], "y": [[0, 0], ["jumps", 0], ["flies", -420], ["boom", -500], ["fifty", 0]], "s": 0.76, "pose": [[0, "run"], ["jumps", "up"], ["fifty", "arms"]], "face": [[0, "focus"], ["boom", "yell"]]}],
+     ["text", {"s": "LIAR!", "x": 0, "y": -1330, "px": 250, "col": "bad", "pop": 1, "to": "runs"}],
+     ["text", {"s": "50!", "x": 0, "y": -1330, "px": 300, "col": "good", "pop": 1, "at": "fifty"}]]}]},
+  {"type": "toon", "narration": "Dominique's face... He gets a fifty, too. So now, the last dunk. His hand is too small to hold the ball!", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "snd": [["cc0:stinger-pizzicato-short", 0.2, 0.6], ["cc0:question", "small", 0.4]], "items": [
+     ["dw", {"x": 190, "s": 1.1, "flip": 1, "pose": [[0, "omg"], ["gets", "arms"]], "face": [[0, "shock"], ["gets", "yell"]]}],
+     ["sw", {"x": -200, "s": 0.76, "pose": [[0, "hips"], ["hand", "hold"]], "face": [[0, "smug"], ["hand", "worry"]]}],
+     ["text", {"s": "50 - 50", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "too", "to": "hand"}],
+     ["text", {"s": "TOO SMALL!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "small"}]]}]},
+  {"type": "toon", "narration": "So Spud throws it on the floor. It bounces up, very high. He catches it in the air. Backwards! Another fifty!", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "backwards", "snd": [["cc0:dry-thud", "floor", 0.8], ["boom", "backwards", 0.9], ["crowd", "another", 1]], "items": [
+     ["hoop", {}],
+     ["ball", {"kind": "hoops", "size": 92, "to": "catches", "x": [[0, -160], ["floor", 40], ["high", 430]], "y": [[0, -700], ["floor", -60], ["high", -1290]]}],
+     ["sw", {"x": [[0, -260], ["high", 60], ["catches", 400]], "y": [[0, 0], ["high", 0], ["catches", -470], ["another", 0]], "s": 0.76, "pose": [[0, "grab"], ["high", "run"], ["catches", "up"], ["another", "arms"]], "face": [[0, "focus"], ["another", "yell"]]}],
+     ["text", {"s": "50!!!", "x": 0, "y": -1330, "px": 290, "col": "good", "pop": 1, "at": "fifty"}]]}]},
+  {"type": "toon", "narration": "He beat the champion. And his prize? Twelve thousand five hundred dollars! So the next time a small guy says he's got nothing...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "snd": [["cc0:cash-register-cha-ching", "twelve", 0.8]], "items": [
+     ["sw", {"x": -170, "s": 0.76, "pose": [[0, "arms"], ["next", "shrug"]], "face": [[0, "happy"], ["next", "smug"]]}],
+     ["dw", {"x": 210, "s": 1.1, "flip": 1, "pose": [[0, "shrug"], ["next", "point"]], "face": [[0, "happy"], ["next", "worry"]]}],
+     ["text", {"s": "$12,500", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "twelve", "to": "next"}],
+     ["text", {"s": "CAREFUL!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "nothing"}]]}]}
+ ]
+}

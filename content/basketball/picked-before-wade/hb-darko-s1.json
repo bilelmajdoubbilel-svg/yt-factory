@@ -1,0 +1,77 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-darko-s1",
+ "title": "Picked Right After LeBron. Now He Grows APPLES. #shorts",
+ "summary": "Darko Milicic was pick number 2 in 2003, before Carmelo Anthony, Chris Bosh and Dwyane Wade. He won a ring as a rookie, tried kickboxing, and now runs a 125-acre apple orchard in Serbia.",
+ "tags": ["darko milicic", "2003 nba draft", "lebron james", "dwyane wade", "draft busts", "detroit pistons", "nba history", "basketball stories"],
+ "sources": [
+  "Pick 2, the ring, the broken hand, the kickboxing fight, 125 acres of apples (Wikipedia): https://en.wikipedia.org/wiki/Darko_Mili%C4%8Di%C4%87",
+  "Living as a farmer (theScore): https://www.thescore.com/nba/news/1091477-former-1st-rounder-milicic-now-living-as-a-farmer"
+ ],
+ "thumbnail": {"words": [["NUMBER 2.", "white"], ["APPLES?!", "yellow"]], "colors": ["#2F9A6A", "#0A2A1A"], "items": [["df", {"x": -120, "s": 0.92, "pose": "hold", "face": "happy"}], ["lj", {"x": 215, "s": 0.82, "flip": 1, "pose": "omg", "face": "shock"}]]},
+ "cast": {
+  "dm": {"base": "bk-white", "c1": "#1F4FBF", "leg": "#1F4FBF", "num": "31", "numc": "#F4F6FB", "skin": 0, "hairc": 1, "s": 1.1},
+  "df": {"base": "man", "c1": "#C2322B", "leg": "#3A5A8A", "skin": 0, "hairc": 1, "s": 1.08, "hat": "cap"},
+  "lj": {"base": "bk-white", "c1": "#7A1F2A", "leg": "#7A1F2A", "num": "23", "numc": "#F6B93B", "skin": 4, "hairc": 1, "s": 1.04},
+  "dw": {"base": "bk-white", "num": "3", "numc": "#C8262E", "skin": 4, "hairc": 1},
+  "ca": {"base": "bk-white", "c1": "#8FC8F0", "leg": "#8FC8F0", "num": "15", "numc": "#F6C33A", "skin": 3, "hairc": 1},
+  "cb": {"base": "bk-white", "c1": "#5A2A8E", "leg": "#5A2A8E", "num": "4", "numc": "#F4F6FB", "skin": 4, "hairc": 1, "s": 1.03},
+  "kb": {"base": "man2", "c1": "#1E1F29", "skin": 1, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He was picked right after LeBron James. Today, he's a farmer. He grows apples!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "hit": "today", "snd": [["cc0:success-1", 0.2, 0.5], ["cc0:pop-1", "apples", 0.7]], "items": [
+     ["lj", {"x": -240, "s": 0.98, "to": "today", "pose": "arms", "face": "happy"}],
+     ["dm", {"x": 170, "s": 1, "to": "today", "pose": "arms", "face": "happy"}],
+     ["df", {"x": -60, "s": 1.05, "at": "today", "pose": [["today", "hips"], ["apples", "hold"]], "face": "happy"}],
+     ["patch", {"x": 60, "y": -420, "w": 34, "h": 36, "col": "#D8262B", "at": "apples"}],
+     ["patch", {"x": 122, "y": -450, "w": 34, "h": 36, "col": "#D8262B", "at": "apples"}],
+     ["patch", {"x": 184, "y": -420, "w": 34, "h": 36, "col": "#D8262B", "at": "apples"}],
+     ["text", {"s": "PICK 2", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "to": "today"}],
+     ["text", {"s": "APPLES!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "apples"}]]}]},
+  {"type": "toon", "narration": "The draft of {2003|two thousand three}. Number one: LeBron. Number two: Darko Milicic. Eighteen years old, from Serbia. Detroit is so happy!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "snd": [["cc0:stamp-thud", "lebron", 0.7], ["cc0:stamp-thud", "darko", 0.7]], "items": [
+     ["lj", {"x": -230, "s": 1, "pose": "hips", "face": "smug"}],
+     ["dm", {"x": 170, "s": 1.03, "at": "darko", "slide": "r", "flip": 1, "pose": [["darko", "arms"]], "face": "happy"}],
+     ["text", {"s": "1. LEBRON", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "lebron", "to": "number#2"}],
+     ["text", {"s": "2. DARKO", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "darko"}]]}]},
+  {"type": "toon", "narration": "And who's still sitting there? Carmelo Anthony. Chris Bosh. And Dwyane Wade! Three future legends. Um... Detroit?", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "snd": [["cc0:pop-1", "carmelo", 0.6], ["cc0:pop-1", "chris", 0.6], ["cc0:pop-1", "dwyane", 0.6], ["cc0:question", "um", 0.6]], "items": [
+     ["ca", {"x": -280, "s": 0.98, "at": "carmelo", "pop": 1, "pose": [["carmelo", "stand"], ["um", "shrug"]], "face": "flat"}],
+     ["cb", {"x": 0, "s": 0.98, "at": "chris", "pop": 1, "pose": [["chris", "stand"], ["um", "shrug"]], "face": "flat"}],
+     ["dw", {"x": 280, "s": 0.98, "flip": 1, "at": "dwyane", "pop": 1, "pose": [["dwyane", "stand"], ["um", "shrug"]], "face": "flat"}],
+     ["text", {"s": "HELLO?", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "um"}]]}]},
+  {"type": "toon", "narration": "Darko almost never plays. He sits. And waits. Fans scream his name only when the game is already won.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "snd": [["cc0:clock-tick", "sits", 0.6], ["cc0:clock-tick", "waits", 0.6], ["crowd", "scream", 0.8]], "items": [
+     ["stage", {"x": -60, "y": 0, "w": 340, "h": 215, "col": "#24406E"}],
+     ["dm", {"x": -60, "y": -60, "s": 1.03, "pose": [[0, "sit"], ["scream", "sit"]], "face": [[0, "tired"], ["scream", "worry"]]}],
+     ["bubble", {"s": "DARKO! DARKO!", "x": 60, "y": -1130, "px": 120, "pop": 1, "at": "scream", "tail": 1}],
+     ["text", {"s": "WAITING...", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "waits", "to": "fans"}]]}]},
+  {"type": "toon", "narration": "But now comes the crazy part. In his first year, Detroit wins the title! Darko has a ring. LeBron? He waits nine years.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "snd": [["crowd", "title", 0.9], ["cc0:clock-tick", "nine", 0.6]], "items": [
+     ["dm", {"x": -170, "s": 1.05, "pose": "arms", "face": "yell"}],
+     ["trophy", {"x": 60, "y": -10, "s": 0.8, "at": "title", "pop": 1}],
+     ["lj", {"x": 300, "s": 0.98, "flip": 1, "at": "lebron", "slide": "r", "pose": "think", "face": "sad"}],
+     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "title", "to": "lebron"}],
+     ["text", {"s": "9 YEARS", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "nine"}]]}]},
+  {"type": "toon", "narration": "After basketball, he tries kickboxing. One fight. He loses! So he goes home, and buys land.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "loses", "snd": [["cc0:impact-soft-3", "loses", 0.9]], "items": [
+     ["dm", {"x": -170, "s": 1.02, "to": "home", "pose": [[0, "kick"], ["loses", "lie"]], "face": [[0, "angry"], ["loses", "hurt"]]}],
+     ["kb", {"x": 190, "s": 1, "flip": 1, "to": "home", "pose": [[0, "goalie"], ["loses", "arms"]], "face": "focus"}],
+     ["df", {"x": -60, "s": 1.05, "at": "home", "pose": [["home", "walk"], ["land", "hips"]], "face": "happy"}],
+     ["text", {"s": "POW!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "loses", "to": "home"}],
+     ["text", {"s": "HOME.", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "land"}]]}]},
+  {"type": "toon", "narration": "One hundred twenty-five acres. Apples everywhere! And he says he's happy. So maybe he's not a failure. Maybe he just needed... a tree. Because...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "snd": [["cc0:success-bell", "happy", 0.6]], "items": [
+     ["tree", {"x": 250, "y": 0, "s": 1.4}],
+     ["patch", {"x": 190, "y": -430, "w": 17, "h": 18, "col": "#D8262B"}],
+     ["patch", {"x": 232, "y": -482, "w": 17, "h": 18, "col": "#D8262B"}],
+     ["patch", {"x": 274, "y": -534, "w": 17, "h": 18, "col": "#D8262B"}],
+     ["patch", {"x": 316, "y": -430, "w": 17, "h": 18, "col": "#D8262B"}],
+     ["df", {"x": -170, "s": 1.05, "pose": [[0, "arms"], ["maybe", "shrug"], ["tree", "point"]], "face": "happy"}],
+     ["text", {"s": "125 ACRES", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "to": "happy"}],
+     ["text", {"s": "HAPPY!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "happy"}]]}]}
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-lee-s1",
+ "title": "BRUCE LEE Fought a 7-Foot NBA Star. In a Movie. #shorts",
+ "summary": "Bruce Lee and Kareem Abdul-Jabbar were friends and training partners. In 1972 they filmed a fight for Game of Death, and Lee kicked at Kareem's jaw about 300 times in one day.",
+ "tags": ["kareem abdul-jabbar", "bruce lee", "game of death", "martial arts", "jeet kune do", "los angeles lakers", "nba history", "basketball stories"],
+ "sources": [
+  "The chair, the tape measure, 300 kicks in a day (Black Belt): https://blackbeltmag.com/how-kareem-abdul-jabbar-met-bruce",
+  "The kick by Bruce's wife, the training (Literary Hub): https://lithub.com/when-bruce-lee-trained-with-kareem-abdul-jabbar/",
+  "The film, 1972 and 1978 (Wikipedia): https://en.wikipedia.org/wiki/Game_of_Death"
+ ],
+ "thumbnail": {"words": [["7'2\" VS", "white"], ["BRUCE LEE", "yellow"]], "colors": ["#A81E28", "#1A0A12"], "items": [["bl", {"x": -165, "s": 0.84, "pose": "kick", "face": "yell"}], ["ka", {"x": 175, "s": 1.04, "flip": 1, "pose": "omg", "face": "shock"}]]},
+ "cast": {
+  "bl": {"base": "man", "c1": "#F6C33A", "leg": "#F6C33A", "skin": 1, "hairc": 1, "s": 0.86},
+  "ka": {"base": "man2", "c1": "#E9EEF6", "leg": "#26232F", "skin": 4, "hairc": 1, "s": 1.16},
+  "kl": {"base": "bk-white", "c1": "#F6B93B", "leg": "#F6B93B", "num": "33", "numc": "#4A2A8E", "skin": 4, "hairc": 1, "s": 1.14},
+  "li": {"base": "woman", "c1": "#2F9A6A", "skin": 0, "hairc": 2, "s": 0.92}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Bruce Lee, the king of kung fu... against a basketball giant. Seven foot two!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "against", "snd": [["cc0:impact-soft-3", "against", 0.8], ["cc0:stinger-hit-short", "seven", 0.6]], "items": [
+     ["bl", {"x": -200, "s": 0.86, "pose": [[0, "cross"], ["giant", "kick"]], "face": [[0, "focus"], ["giant", "yell"]]}],
+     ["ka", {"x": 190, "s": 1.18, "flip": 1, "at": "against", "slide": "r", "pose": "goalie", "face": "angry"}],
+     ["text", {"s": "BRUCE LEE", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "to": "against"}],
+     ["text", {"s": "7'2\"!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "seven"}]]}]},
+  {"type": "toon", "narration": "Years before, a student in Los Angeles wants to learn to fight. Today we call him Kareem Abdul-Jabbar. Somebody sends him to Bruce.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C98A5A", "#6A3A1E"]}, "snd": [["cc0:success-bell", "kareem", 0.5]], "items": [
+     ["ka", {"x": 140, "s": 1.18, "flip": 1, "pose": [[0, "hips"], ["sends", "walk"]], "face": "happy"}],
+     ["bl", {"x": -240, "s": 0.86, "at": "bruce", "pose": "hips", "face": "smug"}],
+     ["text", {"s": "KAREEM", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "kareem"}]]}]},
+  {"type": "toon", "narration": "Bruce opens the door. And looks up. And up. He climbs on a chair! Honey, bring the measuring tape!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C98A5A", "#6A3A1E"]}, "snd": [["cc0:pop-1", "climbs", 0.6], ["cc0:slide-1", "tape", 0.6]], "items": [
+     ["ka", {"x": 190, "s": 1.18, "flip": 1, "pose": "shrug", "face": "happy"}],
+     ["stage", {"x": -190, "y": 0, "w": 220, "h": 300, "col": "#8A5A34", "at": "climbs"}],
+     ["bl", {"x": -190, "y": [[0, 0], ["climbs", -300]], "s": 0.86, "pose": [[0, "hips"], ["up", "omg"], ["climbs", "up"]], "face": [[0, "smug"], ["up", "shock"]]}],
+     ["text", {"s": "WOW.", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "up", "to": "climbs"}],
+     ["text", {"s": "TAPE, PLEASE!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "bring"}]]}]},
+  {"type": "toon", "narration": "Then Bruce's wife kicks. Once! And the giant flies backwards. Okay! Teach me that.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C98A5A", "#6A3A1E"]}, "hit": "flies", "snd": [["cc0:impact-soft-3", "kicks", 0.9], ["cc0:whoosh-short", "flies", 0.6]], "items": [
+     ["li", {"x": -190, "s": 0.95, "pose": [[0, "stand"], ["kicks", "kick"], ["okay", "hips"]], "face": [[0, "happy"], ["okay", "smug"]]}],
+     ["ka", {"x": [[0, 150], ["flies", 380], ["okay", 220]], "s": 1.18, "flip": 1, "pose": [[0, "stand"], ["flies", "omg"], ["teach", "point"]], "face": [[0, "happy"], ["flies", "shock"]]}],
+     ["text", {"s": "BAM!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "kicks", "to": "okay"}],
+     ["bubble", {"s": "TEACH ME!", "x": 110, "y": -1290, "px": 130, "pop": 1, "at": "teach", "tail": 1}]]}]},
+  {"type": "toon", "narration": "They become friends. And in {1972|nineteen seventy-two}, they make a movie together. One day, Bruce kicks at Kareem's jaw... three hundred times!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": ["kicks", "jaw"], "snd": [["cc0:switch-1", "movie", 0.7], ["cc0:impact-soft-2", "kicks", 0.8], ["cc0:impact-soft-2", "jaw", 0.8], ["cc0:impact-soft-2", "times", 0.8]], "items": [
+     ["bl", {"x": -200, "s": 0.86, "pose": [[0, "cheer"], ["kicks", "kick"], ["three", "stand"], ["times", "kick"]], "face": [[0, "happy"], ["kicks", "yell"]]}],
+     ["ka", {"x": 190, "s": 1.18, "flip": 1, "pose": [[0, "cheer"], ["kicks", "omg"]], "face": [[0, "happy"], ["kicks", "worry"]]}],
+     ["num", {"v": [["kicks", 1], ["times", 300]], "fmt": "# KICKS", "x": 0, "y": -1110, "px": 200, "col": "bad", "at": "kicks"}]]}]},
+  {"type": "toon", "narration": "Bruce died before the film was finished. He was only thirty-two. But that fight became a legend.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A3350", "#0E1220"]}, "snd": [["cc0:stinger-calm-pad", 0.2, 0.5]], "items": [
+     ["ka", {"x": 0, "s": 1.18, "pose": [[0, "sad"], ["legend", "stand"]], "face": [[0, "sad"], ["legend", "smug"]]}],
+     ["text", {"s": "1973", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "to": "fight"}],
+     ["text", {"s": "A LEGEND", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "legend"}]]}]},
+  {"type": "toon", "narration": "Kareem played for twenty years, and became the NBA's top scorer. So find a good teacher. Even if he only comes up to your...", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "snd": [["swish", "scorer", 0.8], ["cc0:pop-2", "find", 0.6]], "items": [
+     ["kl", {"x": 100, "s": 1.16, "flip": 1, "pose": [[0, "shoot"], ["find", "hips"]], "face": [[0, "focus"], ["find", "smug"]]}],
+     ["bl", {"x": -240, "s": 0.86, "at": "find", "slide": "l", "pose": "cross", "face": "happy"}],
+     ["text", {"s": "20 YEARS", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "to": "find"}],
+     ["text", {"s": "GOOD TEACHER!", "x": 0, "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "teacher"}]]}]}
+ ]
+}

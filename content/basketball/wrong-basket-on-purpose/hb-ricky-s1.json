@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "channel": "basketball",
+ "mood": "tension",
+ "id": "hb-ricky-s1",
+ "title": "He Shot at His OWN Basket. On Purpose. #shorts",
+ "summary": "March 16, 2003: Ricky Davis needed one rebound for a triple-double, so in the last seconds he shot at his own basket and caught the ball. It didn't count, and his team fined him.",
+ "tags": ["ricky davis", "cleveland cavaliers", "triple double", "utah jazz", "weird nba moments", "stat padding", "nba history", "basketball stories"],
+ "sources": [
+  "28 points, 12 assists, 9 rebounds, his own basket, the fine (CBC Sports): https://www.cbc.ca/sports/basketball/cavs-davis-fined-for-trying-to-pad-stats-1.409028",
+  "Utah's anger (Deseret News): https://www.deseret.com/2003/3/17/19710050/jazz-humiliated-by-davis-cavs/"
+ ],
+ "thumbnail": {"words": [["WRONG", "yellow"], ["BASKET!", "white"]], "colors": ["#FF7A1A", "#3A1406"], "items": [["rd", {"x": -190, "s": 0.95, "pose": "shoot", "face": "smug"}], ["co", {"x": 240, "s": 0.76, "flip": 1, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "rd": {"base": "bk-white", "c1": "#1E1F29", "leg": "#1E1F29", "num": "31", "numc": "#FF9A3A", "skin": 4, "hairc": 1},
+  "uj": {"base": "bk-white", "num": "2", "numc": "#4A2A8E", "skin": 4, "hairc": 1, "hat": "bald"},
+  "co": {"base": "coach", "skin": 4, "hairc": 1},
+  "rf": {"base": "ref", "skin": 0, "hairc": 3},
+  "bo": {"base": "suit", "skin": 0, "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This man shoots at the wrong basket. On purpose! And he misses... on purpose, too.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "wrong", "snd": [["clank", "misses", 0.8], ["cc0:question", "purpose#2", 0.6]], "items": [
+     ["hoop", {}],
+     ["rd", {"x": -150, "s": 1.05, "pose": [[0, "dip"], ["shoots", "shoot"], ["misses", "arms"]], "face": [[0, "smug"], ["misses", "happy"]]}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "wrong", "fly": ["wrong", "misses", [-70, -920], [560, -1000], 170]}],
+     ["text", {"s": "WRONG WAY!", "x": 0, "y": -1330, "px": 180, "col": "bad", "pop": 1, "at": "wrong", "to": "misses"}],
+     ["text", {"s": "HUH?!", "x": 0, "y": -1330, "px": 260, "col": "cap", "pop": 1, "at": "misses"}]]}]},
+  {"type": "toon", "narration": "Cleveland, {2003|two thousand three}. Ricky Davis is having a great night. And his team wins easily. Twenty-five points ahead!", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "snd": [["crowd", "wins", 0.7]], "items": [
+     ["rd", {"x": -60, "s": 1.08, "pose": [[0, "hips"], ["wins", "arms"]], "face": [[0, "smug"], ["wins", "yell"]]}],
+     ["text", {"s": "RICKY DAVIS", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "to": "wins"}],
+     ["text", {"s": "+25", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "twenty-five"}]]}]},
+  {"type": "toon", "narration": "But he wants more. He wants a triple-double. Ten points. Ten assists. Ten rebounds! He's never had one.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "snd": [["cc0:success-1", "points", 0.5], ["cc0:success-2", "assists", 0.5], ["cc0:error-buzz-soft", "rebounds", 0.5]], "items": [
+     ["rd", {"x": -60, "s": 1.05, "pose": [[0, "think"], ["triple-double", "up"]], "face": [[0, "focus"], ["triple-double", "happy"]]}],
+     ["text", {"s": "28 POINTS", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "points", "to": "ten#2"}],
+     ["text", {"s": "12 ASSISTS", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "assists", "to": "ten#3"}],
+     ["text", {"s": "9 REBOUNDS", "x": 0, "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "rebounds"}]]}]},
+  {"type": "toon", "narration": "Nine! He needs one more rebound. Two seconds left. So he looks at his own basket. It's right there!", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "snd": [["cc0:clock-tick", "two", 0.8], ["cc0:clock-tick", "left", 0.8], ["cc0:success-bell", "there", 0.5]], "items": [
+     ["hoop", {}],
+     ["rd", {"x": -180, "s": 1.05, "pose": [[0, "stand"], ["looks", "think"], ["there", "point"]], "face": [[0, "worry"], ["looks", "smug"]]}],
+     ["text", {"s": "ONE MORE!", "x": 0, "y": -1330, "px": 200, "col": "cap", "pop": 1, "at": "needs", "to": "two"}],
+     ["text", {"s": "0:02", "x": 0, "y": -1330, "px": 270, "col": "bad", "pop": 1, "at": "two"}]]}]},
+  {"type": "toon", "narration": "He throws it up. It misses. He catches it. Ten rebounds! I did it! Except... that doesn't count.", "shots": [
+    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "count", "snd": [["cc0:success-1", "ten", 0.6], ["cc0:error-buzz-soft", "count", 0.7]], "items": [
+     ["hoop", {}],
+     ["rd", {"x": 100, "s": 1.05, "pose": [[0, "shoot"], ["catches", "grab"], ["did", "arms"], ["count", "omg"]], "face": [[0, "focus"], ["did", "yell"], ["count", "shock"]]}],
+     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "throws", "fly": ["throws", "misses", [180, -920], [560, -1010], 170]}],
+     ["text", {"s": "TEN!!!", "x": 0, "y": -1330, "px": 260, "col": "good", "pop": 1, "at": "ten", "to": "except"}],
+     ["text", {"s": "NOPE.", "x": 0, "y": -1330, "px": 260, "col": "bad", "pop": 1, "at": "count"}]]}]},
+  {"type": "toon", "narration": "The other team is furious. One of them hits him, hard! Foul! And his own bosses? They make him pay.", "shots": [
+    {"bg": {"place": "arena", "flash": 1}, "hit": "hits", "snd": [["cc0:impact-soft-3", "hits", 0.9], ["cc0:cash-register-cha-ching", "pay", 0.7]], "items": [
+     ["uj", {"x": 180, "s": 1.03, "flip": 1, "to": "bosses", "pose": [[0, "cross"], ["hits", "push"]], "face": "angry"}],
+     ["rd", {"x": -170, "s": 1.03, "pose": [[0, "arms"], ["hits", "omg"], ["bosses", "sad"]], "face": [[0, "happy"], ["hits", "hurt"], ["bosses", "shy"]]}],
+     ["bo", {"x": 230, "s": 1, "flip": 1, "at": "bosses", "slide": "r", "pose": "point", "face": "angry"}],
+     ["text", {"s": "BOOM!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "hits", "to": "bosses"}],
+     ["text", {"s": "PAY UP!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "pay"}]]}]},
+  {"type": "toon", "narration": "Twenty-eight, twelve, and nine. Still nine! A fantastic game. And nobody remembers it. Only that... one... shot. Because...", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "snd": [["cc0:paper-handle-1", "twelve", 0.6], ["cc0:pop-2", "shot", 0.6]], "items": [
+     ["rd", {"x": -170, "s": 1.05, "pose": [[0, "shrug"], ["shot", "cover"]], "face": [[0, "shy"], ["shot", "sad"]]}],
+     ["paper", {"x": 200, "y": -420, "w": 400, "h": 440, "head": "28 - 12|- 9 -", "px": 92, "rows": 3, "at": "twelve"}],
+     ["text", {"s": "STILL NINE!", "x": 0, "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "still"}]]}]}
+ ]
+}
