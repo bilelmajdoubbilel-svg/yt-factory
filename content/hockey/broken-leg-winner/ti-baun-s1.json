@@ -1,0 +1,73 @@
+{
+ "format": "short",
+ "channel": "hockey",
+ "mood": "cold",
+ "id": "ti-baun-s1",
+ "title": "BROKEN Leg. He Came Back and Scored. #shorts",
+ "summary": "Stanley Cup Final 1964, Game 6: Bobby Baun of Toronto broke his ankle blocking a shot, was carried off, had it frozen and taped, came back and scored in overtime. Then he played Game 7 too.",
+ "tags": ["bobby baun", "toronto maple leafs", "stanley cup 1964", "broken leg", "detroit red wings", "overtime goal", "hockey stories", "hockey history"],
+ "sources": [
+  "Carried off, frozen with a needle, 1:43 of overtime, ice for two days, a cast for six weeks (NHL.com): https://www.nhl.com/news/bob-baun-dies-at-86-scored-overtime-goal-with-broken-ankle-in-1964-fin-345597266",
+  "'Cream cheese', the deflection off a stick, 'Was it worth it? Sure it was' (NHL.com): https://www.nhl.com/news/bob-baun-scores-legendary-goal-for-maple-leafs-289028524"
+ ],
+ "thumbnail": {"words": [["BROKEN LEG?", "red"], ["PLAY ON!", "yellow"]], "colors": ["#1F3F9A", "#0A1236"], "items": [["bb", {"x": -130, "pose": "arms", "face": "scream"}], ["doc", {"x": 200, "y": 20, "flip": true, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "bb": {"base": "hk-white", "c1": "#1F3F9A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#1F3F9A", "sock": "#1F3F9A", "sock2": "#F4F6FB", "num": "21", "skin": 0, "hairc": 3},
+  "t1": {"base": "hk-white", "c1": "#1F3F9A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#1F3F9A", "sock": "#1F3F9A", "sock2": "#F4F6FB", "num": "7", "skin": 0, "hairc": 1},
+  "t2": {"base": "hk-white", "c1": "#1F3F9A", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#1F3F9A", "sock": "#1F3F9A", "sock2": "#F4F6FB", "num": "9", "skin": 0, "hairc": 1},
+  "d1": {"base": "hk-white", "c1": "#C8262E", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#C8262E", "sock2": "#F4F6FB", "num": "10", "skin": 0, "hairc": 1},
+  "gk": {"base": "goalie-red", "hat": "mask", "c1": "#C8262E", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "num": "1"},
+  "doc": {"base": "doctor", "skin": 0, "glasses": 1},
+  "old": {"base": "man", "c1": "#1F3F9A", "skin": 0, "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "His leg is broken. They carry him off the ice. Then he comes back, and scores the winner.", "shots": [
+    {"bg": {"place": "rink"}, "hit": ["broken", "winner"], "snd": [["crack", "broken", 0.8], ["crowd", "winner", 0.8]], "items": [
+     ["t1", {"x": -300, "s": 1, "pose": "grab", "face": "worry"}],
+     ["t2", {"x": 300, "s": 1, "flip": 1, "pose": "grab", "face": "worry"}],
+     ["bb", {"x": 0, "y": -40, "s": 1, "pose": [[0, "sit"], ["back", "arms"]], "face": [[0, "hurt"], ["back", "yell"]]}],
+     ["text", {"s": "BROKEN!", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "broken", "to": "then"}],
+     ["text", {"s": "WINNER!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "winner"}]]}]},
+  {"type": "toon", "narration": "{1964|Nineteen sixty-four}. One more loss, and Toronto is out. Then Bobby Baun stops a hard shot, with his ankle. Crack.", "shots": [
+    {"bg": {"place": "rink"}, "hit": "crack", "snd": [["puck", "stops", 0.8], ["crack", "crack", 0.9]], "items": [
+     ["d1", {"x": -290, "s": 1, "pose": [[0, "skate"], ["stops", "shoot"]], "face": "focus"}],
+     ["bb", {"x": 200, "s": 1, "flip": 1, "pose": [[0, "push"], ["crack", "crouch"]], "face": [[0, "focus"], ["crack", "hurt"]]}],
+     ["ball", {"kind": "puck", "size": 40, "at": "stops", "trail": 1, "fly": ["stops", "ankle", [-150, -30], [150, -50], 10]}],
+     ["text", {"s": "CRACK!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "crack"}]]}]},
+  {"type": "toon", "narration": "His leg turns to cream cheese, he says later. They freeze it with a needle. They put tape around it. And back out he goes.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "hit": "freeze", "items": [
+     ["stage", {"x": -30, "y": 0, "w": 420, "h": 150, "col": "#8A5A34"}],
+     ["bb", {"x": -70, "y": -10, "s": 1, "pose": "sit", "face": [[0, "hurt"], ["needle", "scream"], ["back", "focus"]]}],
+     ["patch", {"x": 110, "y": -150, "w": 50, "h": 40, "col": "#A9E0FA", "at": "freeze"}],
+     ["doc", {"x": 330, "s": 0.95, "flip": 1, "pose": [[0, "omg"], ["freeze", "grab"]], "face": [[0, "shock"], ["freeze", "focus"]]}],
+     ["text", {"s": "CREAM CHEESE?!", "x": 0, "y": -1110, "px": 130, "col": "cap", "pop": 1, "at": "cream", "to": "freeze"}],
+     ["text", {"s": "FREEZE IT!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "freeze"}]]}]},
+  {"type": "toon", "narration": "Overtime. The puck comes to Baun. He shoots. It hits a stick. And goes in! Toronto is alive!", "shots": [
+    {"bg": {"place": "rink", "flash": 1}, "hit": "in", "snd": [["puck", "shoots", 0.8], ["clank", "hits", 0.5], ["crowd", "in", 1]], "items": [
+     ["goal", {"x": 300, "y": -20, "s": 0.8}],
+     ["gk", {"x": 340, "s": 0.95, "flip": 1, "pose": [[0, "goalie"], ["goes", "sad"]], "face": [[0, "focus"], ["goes", "hurt"]]}],
+     ["d1", {"x": 100, "y": -40, "s": 0.9, "flip": 1, "pose": [[0, "push"], ["goes", "omg"]], "face": [[0, "focus"], ["goes", "shock"]]}],
+     ["bb", {"x": -280, "s": 1, "pose": [[0, "skate"], ["shoots", "shoot"], ["toronto", "arms"]], "face": [[0, "focus"], ["toronto", "yell"]]}],
+     ["ball", {"kind": "puck", "size": 40, "at": "shoots", "trail": 1, "fly": ["shoots", "hits", [-160, -30], [60, -40], 20], "to": "goes"}],
+     ["ball", {"kind": "puck", "size": 40, "at": "goes", "trail": 1, "fly": ["goes", "toronto", [60, -40], [310, -240], 80]}],
+     ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "in"}]]}]},
+  {"type": "toon", "narration": "One more game to go. For two days, he keeps his foot in ice. Then he plays that one too! Toronto wins the Cup.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "snd": [["cc0:clock-tick", "two", 0.5]], "items": [
+     ["stage", {"x": -30, "y": 0, "w": 420, "h": 150, "col": "#8A5A34"}],
+     ["bb", {"x": -70, "y": -10, "s": 1, "pose": "sit", "face": "tired"}],
+     ["bucket", {"x": 150, "y": 20, "s": 1}],
+     ["text", {"s": "2 DAYS OF ICE", "x": 0, "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "two"}]]},
+    {"at": "then", "bg": {"place": "rink", "flash": 1}, "hit": "wins", "snd": [["crowd", "wins", 0.9]], "items": [
+     ["bb", {"x": -100, "s": 1.03, "pose": [["then", "skate"], ["wins", "arms"]], "face": [["then", "focus"], ["wins", "yell"]]}],
+     ["cup", {"x": 280, "y": 0, "s": 1.05, "at": "wins", "pop": 1}],
+     ["confetti", {"at": "wins"}],
+     ["text", {"s": "CHAMPIONS", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "wins"}]]}]},
+  {"type": "toon", "narration": "After that, his leg goes into a cast. For six weeks. Was it worth it? Sure, he says. Even though...", "shots": [
+    {"bg": {"place": "room", "wall": "#A9D3DE", "floor": "#6E8FA0"}, "items": [
+     ["bed", {"x": 60, "y": 0, "s": 1.2}],
+     ["bb", {"x": 40, "y": -190, "s": 0.86, "pose": "lie", "face": "happy"}],
+     ["patch", {"x": 215, "y": -335, "w": 105, "h": 46, "col": "#F4F6FB"}],
+     ["text", {"s": "6 WEEKS", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "six", "to": "was"}],
+     ["text", {"s": "WORTH IT!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "sure"}]]}]}
+ ]
+}
