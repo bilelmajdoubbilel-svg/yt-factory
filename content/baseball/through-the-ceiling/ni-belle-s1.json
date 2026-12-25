@@ -1,1 +1,985 @@
-{"format": "short", "channel": "baseball", "mood": "vintage", "id": "ni-belle-s1", "title": "They Broke In Through The CEILING. For A Bat. #shorts", "summary": "15 July 1994: umpires locked up Albert Belle's bat in Chicago. Teammate Jason Grimsley crawled through the ceiling and swapped it. Belle was suspended for seven games and has always denied using a corked bat.", "tags": ["albert belle", "corked bat", "jason grimsley", "cleveland indians", "1994", "umpires room", "baseball history", "baseball stories"], "sources": ["The locked bat, the ceiling, the flashlight, Paul Sorrento's name, seven games, the confession in 1999, Belle's denial (Wikipedia): https://en.wikipedia.org/wiki/1994_Cleveland_Indians_corked_bat_incident", "The game and the suspension (SABR): https://sabr.org/gamesproj/game/july-15-1994-albert-belles-corked-bat-leads-to-suspension/"], "cast": {"ab": {"base": "bb-grey", "hatc": "#C8262E", "cuff": "#C8262E", "chestc": "#C8262E", "sock": "#C8262E", "numc": "#C8262E", "num": "8", "skin": 4, "s": 1.07}, "jg": {"base": "bb-grey", "hatc": "#C8262E", "cuff": "#C8262E", "chestc": "#C8262E", "sock": "#C8262E", "numc": "#C8262E", "num": "48", "skin": 0, "hairc": 3}, "u": {"base": "umpire", "skin": 0}, "wm": {"base": "bb-white", "hatc": "#26232F", "cuff": "#26232F", "chestc": "#26232F", "sock": "#26232F", "numc": "#26232F", "num": "33", "skin": 0, "hairc": 5}, "cop": {"base": "cop", "skin": 0}, "tm": {"base": "bb-grey", "hatc": "#C8262E", "cuff": "#C8262E", "chestc": "#C8262E", "sock": "#C8262E", "numc": "#C8262E", "num": "13", "skin": 2}}, "thumbnail": {"words": [["BAT", "white"], ["BURGLAR!", "yellow"]], "colors": ["#2A2D36", "#C8262E"], "items": [["bat", {"x": 215, "y": -290, "s": 0.95, "r": -42}], ["jg", {"x": -90, "pose": "shrug", "face": "scream"}]]}, "scenes": [{"type": "toon", "narration": "A player crawls through the ceiling. Flashlight in his mouth. To steal a bat.", "shots": [{"bg": {"place": "room", "wall": "#5A6472", "floor": "#33363E", "lockers": "#454E5C"}, "hit": "steal", "snd": [["cc0:stinger-pizzicato-short", 0.2, 0.7], ["cc0:impact-wood-light", "steal", 0.6]], "items": [["stage", {"x": 0, "y": -640, "w": 1500, "h": 34, "col": "#C9CDD6"}], ["stage", {"x": 0, "y": -676, "w": 1500, "h": 500, "col": "#2A2D36"}], ["jg", {"x": [[0, -420], ["end", 80]], "y": -690, "s": 0.8, "pose": "lie", "flip": 1, "face": "focus"}], ["patch", {"x": [[0, -10], ["end", 490]], "y": -790, "w": 70, "h": 26, "col": "#F6E27A"}], ["bat", {"x": 330, "y": -180, "s": 1, "r": -42}], ["text", {"s": "SHHH!", "x": 0, "y": -420, "px": 230, "col": "cap", "pop": 1, "at": "flashlight"}]]}]}, {"type": "toon", "narration": "Chicago, {1994|nineteen ninety-four}. Albert Belle hits the ball so hard. Too hard, says the other team. Check his bat!", "shots": [{"bg": {"place": "diamond", "time": "night"}, "hit": "hits", "snd": [["crack", "hits", 1], ["whistle", "check", 0.5]], "items": [["ab", {"x": -150, "s": 1.05, "pose": [[0, "bat"], ["hits", "swing"], ["check", "omg"]], "face": [[0, "focus"], ["check", "shock"]]}], ["ball", {"kind": "baseball", "size": 36, "at": "hits", "trail": 1, "fly": ["hits", "too", [-50, -440], [720, -1400], 180]}], ["wm", {"x": 300, "s": 1, "flip": 1, "at": "too", "slide": "r", "pose": [["too", "cross"], ["check", "point"]], "face": "angry"}], ["text", {"s": "CHECK IT!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "check"}]]}]}, {"type": "toon", "narration": "The umpire locks it in his room. And Belle's teammates get nervous. Because they know: there's cork inside!", "shots": [{"bg": {"place": "room", "wall": "#5A6472", "floor": "#33363E", "lockers": "#454E5C"}, "hit": ["locks", "cork"], "snd": [["clank", "locks", 0.8], ["cc0:question", "nervous", 0.5]], "items": [["bat", {"x": 400, "y": -180, "s": 1, "r": -42}], ["u", {"x": 170, "s": 1.02, "pose": [[0, "point"], ["nervous", "cross"]], "face": "flat", "to": "and"}], ["jg", {"x": -250, "s": 1, "at": "and", "pose": [["and", "stand"], ["cork", "omg"]], "face": [["and", "worry"], ["cork", "shock"]]}], ["tm", {"x": 60, "s": 1, "flip": 1, "at": "and", "pose": [["and", "think"], ["cork", "shrug"]], "face": [["and", "worry"], ["cork", "shy"]]}], ["text", {"s": "LOCKED.", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "locks", "to": "because"}], ["text", {"s": "CORK?!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "cork"}]]}]}, {"type": "toon", "narration": "That's cheating! So pitcher Jason Grimsley takes another bat, climbs into the ceiling, and crawls.", "shots": [{"bg": {"place": "room", "wall": "#1F4F8E", "floor": "#2A3550", "lockers": "#173C6E"}, "snd": [["cc0:whoosh-soft", "climbs", 0.7], ["cc0:impact-wood-light", "crawls", 0.5]], "items": [["stage", {"x": 0, "y": -640, "w": 1500, "h": 34, "col": "#C9CDD6"}], ["stage", {"x": 0, "y": -676, "w": 1500, "h": 500, "col": "#2A2D36"}], ["jg", {"x": [[0, -150], ["climbs", -150], ["crawls", -300], ["end", 60]], "y": [[0, 0], ["climbs", 0], ["ceiling", -690]], "s": 0.8, "pose": [[0, "hold"], ["climbs", "up"], ["ceiling", "lie"]], "flip": [[0, 0], ["ceiling", 1]], "face": "focus"}], ["text", {"s": "UP WE GO!", "x": 0, "y": -420, "px": 180, "col": "cap", "pop": 1, "at": "climbs"}]]}]}, {"type": "toon", "narration": "He finds the room. Drops down. Swaps the bats. And crawls back. The perfect crime! Almost.", "shots": [{"bg": {"place": "room", "wall": "#5A6472", "floor": "#33363E", "lockers": "#454E5C"}, "hit": ["drops", "swaps"], "snd": [["cc0:dry-thud", "drops", 0.8], ["cc0:switch-1", "swaps", 0.7], ["cc0:success-1", "perfect", 0.5]], "items": [["stage", {"x": 0, "y": -640, "w": 1500, "h": 34, "col": "#C9CDD6"}], ["stage", {"x": 0, "y": -676, "w": 1500, "h": 500, "col": "#2A2D36"}], ["bat", {"x": 330, "y": -180, "s": 1, "r": -42}], ["jg", {"x": [[0, 60], ["swaps", 200], ["crawls", 200], ["end", -420]], "y": [[0, -690], ["drops", -690], ["swaps", 0], ["crawls", 0], ["perfect", -690]], "s": 0.8, "pose": [[0, "lie"], ["drops", "stand"], ["swaps", "grab"], ["crawls", "up"], ["perfect", "lie"]], "face": [[0, "focus"], ["perfect", "smug"]]}], ["text", {"s": "PERFECT!", "x": 0, "y": -420, "px": 200, "col": "good", "pop": 1, "at": "perfect"}]]}]}, {"type": "toon", "narration": "Because on the new bat, there's a name. Paul Sorrento! Why not another Belle bat? They were all corked, he said later.", "shots": [{"bg": {"place": "room", "wall": "#5A6472", "floor": "#33363E", "lockers": "#454E5C"}, "hit": "sorrento", "snd": [["cc0:error-buzz-soft", "sorrento", 0.7]], "items": [["u", {"x": -20, "s": 1.05, "pose": [[0, "think"], ["sorrento", "omg"]], "face": [[0, "focus"], ["sorrento", "shock"]]}], ["bat", {"x": -330, "y": -330, "s": 2.1, "r": 0}], ["text", {"s": "PAUL SORRENTO", "x": 110, "y": -317, "px": 54, "col": "#FFFFFF", "pop": 1, "at": 0}], ["text", {"s": "SORRENTO?!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "sorrento", "to": "why"}], ["text", {"s": "ALL CORKED!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "corked"}]]}]}, {"type": "toon", "narration": "Police. Fingerprints. Seven games without Belle. And for five years, nobody knows who did it. Until the pitcher says: okay. It was me...", "shots": [{"bg": {"place": "room", "wall": "#5A6472", "floor": "#33363E", "lockers": "#454E5C"}, "snd": [["whistle", 0.1, 0.5], ["cc0:stinger-pizzicato-short", "okay", 0.6]], "items": [["cop", {"x": -330, "s": 1, "pose": [[0, "point"], ["nobody", "shrug"]], "face": "flat"}], ["ab", {"x": 330, "s": 0.98, "flip": 1, "pose": [[0, "cross"], ["seven", "omg"]], "face": [[0, "flat"], ["seven", "angry"]]}], ["jg", {"x": 0, "s": 1, "at": "until", "pop": 1, "pose": [["until", "shrug"], ["okay", "up"]], "face": [["until", "shy"], ["okay", "smug"]]}], ["text", {"s": "7 GAMES", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "seven", "to": "until"}], ["text", {"s": "IT WAS ME.", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "okay"}]]}]}]}
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-belle-s1",
+ "title": "They Broke In Through The CEILING. For A Bat. #shorts",
+ "summary": "15 July 1994: umpires locked up Albert Belle's bat in Chicago. Teammate Jason Grimsley crawled through the ceiling and swapped it. Belle was suspended for seven games and has always denied using a corked bat.",
+ "tags": [
+  "albert belle",
+  "corked bat",
+  "jason grimsley",
+  "cleveland indians",
+  "1994",
+  "umpires room",
+  "baseball history",
+  "baseball stories"
+ ],
+ "sources": [
+  "The locked bat, the ceiling, the flashlight, Paul Sorrento's name, seven games, the confession in 1999, Belle's denial (Wikipedia): https://en.wikipedia.org/wiki/1994_Cleveland_Indians_corked_bat_incident",
+  "The game and the suspension (SABR): https://sabr.org/gamesproj/game/july-15-1994-albert-belles-corked-bat-leads-to-suspension/"
+ ],
+ "cast": {
+  "ab": {
+   "base": "bb-grey",
+   "hatc": "#C8262E",
+   "cuff": "#C8262E",
+   "chestc": "#C8262E",
+   "sock": "#C8262E",
+   "numc": "#C8262E",
+   "num": "8",
+   "skin": 4,
+   "s": 1.07
+  },
+  "jg": {
+   "base": "bb-grey",
+   "hatc": "#C8262E",
+   "cuff": "#C8262E",
+   "chestc": "#C8262E",
+   "sock": "#C8262E",
+   "numc": "#C8262E",
+   "num": "48",
+   "skin": 0,
+   "hairc": 3
+  },
+  "u": {
+   "base": "umpire",
+   "skin": 0
+  },
+  "wm": {
+   "base": "bb-white",
+   "hatc": "#26232F",
+   "cuff": "#26232F",
+   "chestc": "#26232F",
+   "sock": "#26232F",
+   "numc": "#26232F",
+   "num": "33",
+   "skin": 0,
+   "hairc": 5
+  },
+  "cop": {
+   "base": "cop",
+   "skin": 0
+  },
+  "tm": {
+   "base": "bb-grey",
+   "hatc": "#C8262E",
+   "cuff": "#C8262E",
+   "chestc": "#C8262E",
+   "sock": "#C8262E",
+   "numc": "#C8262E",
+   "num": "13",
+   "skin": 2
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "BAT",
+    "white"
+   ],
+   [
+    "BURGLAR!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2A2D36",
+   "#C8262E"
+  ],
+  "items": [
+   [
+    "bat",
+    {
+     "x": 215,
+     "y": -290,
+     "s": 0.95,
+     "r": -42
+    }
+   ],
+   [
+    "jg",
+    {
+     "x": -90,
+     "pose": "shrug",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A player crawls through the ceiling. Flashlight in his mouth. To steal a bat.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6472",
+      "floor": "#33363E",
+      "lockers": "#454E5C"
+     },
+     "hit": "steal",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       0.2,
+       0.7
+      ],
+      [
+       "cc0:impact-wood-light",
+       "steal",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -640,
+        "w": 1500,
+        "h": 34,
+        "col": "#C9CDD6"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -676,
+        "w": 1500,
+        "h": 500,
+        "col": "#2A2D36"
+       }
+      ],
+      [
+       "jg",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "end",
+          80
+         ]
+        ],
+        "y": -690,
+        "s": 0.8,
+        "pose": "lie",
+        "flip": 1,
+        "face": "focus"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": [
+         [
+          0,
+          -10
+         ],
+         [
+          "end",
+          490
+         ]
+        ],
+        "y": -790,
+        "w": 70,
+        "h": 26,
+        "col": "#F6E27A"
+       }
+      ],
+      [
+       "bat",
+       {
+        "x": 330,
+        "y": -180,
+        "s": 1,
+        "r": -42
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHHH!",
+        "x": 0,
+        "y": -420,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "flashlight"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Chicago, {1994|nineteen ninety-four}. Albert Belle hits the ball so hard. Too hard, says the other team. Check his bat!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "hits",
+     "snd": [
+      [
+       "crack",
+       "hits",
+       1
+      ],
+      [
+       "whistle",
+       "check",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "ab",
+       {
+        "x": -150,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "hits",
+          "swing"
+         ],
+         [
+          "check",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "check",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 36,
+        "at": "hits",
+        "trail": 1,
+        "fly": [
+         "hits",
+         "too",
+         [
+          -50,
+          -440
+         ],
+         [
+          720,
+          -1400
+         ],
+         180
+        ]
+       }
+      ],
+      [
+       "wm",
+       {
+        "x": 300,
+        "s": 1,
+        "flip": 1,
+        "at": "too",
+        "slide": "r",
+        "pose": [
+         [
+          "too",
+          "cross"
+         ],
+         [
+          "check",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHECK IT!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "check"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The umpire locks it in his room. And Belle's teammates get nervous. Because they know: there's cork inside!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6472",
+      "floor": "#33363E",
+      "lockers": "#454E5C"
+     },
+     "hit": [
+      "locks",
+      "cork"
+     ],
+     "snd": [
+      [
+       "clank",
+       "locks",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "nervous",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "bat",
+       {
+        "x": 400,
+        "y": -180,
+        "s": 1,
+        "r": -42
+       }
+      ],
+      [
+       "u",
+       {
+        "x": 170,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "nervous",
+          "cross"
+         ]
+        ],
+        "face": "flat",
+        "to": "and"
+       }
+      ],
+      [
+       "jg",
+       {
+        "x": -250,
+        "s": 1,
+        "at": "and",
+        "pose": [
+         [
+          "and",
+          "stand"
+         ],
+         [
+          "cork",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "and",
+          "worry"
+         ],
+         [
+          "cork",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "tm",
+       {
+        "x": 60,
+        "s": 1,
+        "flip": 1,
+        "at": "and",
+        "pose": [
+         [
+          "and",
+          "think"
+         ],
+         [
+          "cork",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          "and",
+          "worry"
+         ],
+         [
+          "cork",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOCKED.",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "locks",
+        "to": "because"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CORK?!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "cork"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That's cheating! So pitcher Jason Grimsley takes another bat, climbs into the ceiling, and crawls.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#1F4F8E",
+      "floor": "#2A3550",
+      "lockers": "#173C6E"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "climbs",
+       0.7
+      ],
+      [
+       "cc0:impact-wood-light",
+       "crawls",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -640,
+        "w": 1500,
+        "h": 34,
+        "col": "#C9CDD6"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -676,
+        "w": 1500,
+        "h": 500,
+        "col": "#2A2D36"
+       }
+      ],
+      [
+       "jg",
+       {
+        "x": [
+         [
+          0,
+          -150
+         ],
+         [
+          "climbs",
+          -150
+         ],
+         [
+          "crawls",
+          -300
+         ],
+         [
+          "end",
+          60
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "climbs",
+          0
+         ],
+         [
+          "ceiling",
+          -690
+         ]
+        ],
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "climbs",
+          "up"
+         ],
+         [
+          "ceiling",
+          "lie"
+         ]
+        ],
+        "flip": [
+         [
+          0,
+          0
+         ],
+         [
+          "ceiling",
+          1
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UP WE GO!",
+        "x": 0,
+        "y": -420,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "climbs"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He finds the room. Drops down. Swaps the bats. And crawls back. The perfect crime! Almost.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6472",
+      "floor": "#33363E",
+      "lockers": "#454E5C"
+     },
+     "hit": [
+      "drops",
+      "swaps"
+     ],
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "drops",
+       0.8
+      ],
+      [
+       "cc0:switch-1",
+       "swaps",
+       0.7
+      ],
+      [
+       "cc0:success-1",
+       "perfect",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -640,
+        "w": 1500,
+        "h": 34,
+        "col": "#C9CDD6"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -676,
+        "w": 1500,
+        "h": 500,
+        "col": "#2A2D36"
+       }
+      ],
+      [
+       "bat",
+       {
+        "x": 330,
+        "y": -180,
+        "s": 1,
+        "r": -42
+       }
+      ],
+      [
+       "jg",
+       {
+        "x": [
+         [
+          0,
+          60
+         ],
+         [
+          "swaps",
+          200
+         ],
+         [
+          "crawls",
+          200
+         ],
+         [
+          "end",
+          -420
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -690
+         ],
+         [
+          "drops",
+          -690
+         ],
+         [
+          "swaps",
+          0
+         ],
+         [
+          "crawls",
+          0
+         ],
+         [
+          "perfect",
+          -690
+         ]
+        ],
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "lie"
+         ],
+         [
+          "drops",
+          "stand"
+         ],
+         [
+          "swaps",
+          "grab"
+         ],
+         [
+          "crawls",
+          "up"
+         ],
+         [
+          "perfect",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "perfect",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PERFECT!",
+        "x": 0,
+        "y": -420,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "perfect"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Because on the new bat, there's a name. Paul Sorrento! Why not another Belle bat? They were all corked, he said later.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6472",
+      "floor": "#33363E",
+      "lockers": "#454E5C"
+     },
+     "hit": "sorrento",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "sorrento",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "u",
+       {
+        "x": -20,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "sorrento",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "sorrento",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bat",
+       {
+        "x": -330,
+        "y": -330,
+        "s": 2.1,
+        "r": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PAUL SORRENTO",
+        "x": 110,
+        "y": -317,
+        "px": 54,
+        "col": "#FFFFFF",
+        "pop": 1,
+        "at": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SORRENTO?!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "sorrento",
+        "to": "why"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL CORKED!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "corked"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Police. Fingerprints. Seven games without Belle. And for five years, nobody knows who did it. Until the pitcher says: okay. It was me...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6472",
+      "floor": "#33363E",
+      "lockers": "#454E5C"
+     },
+     "snd": [
+      [
+       "whistle",
+       0.1,
+       0.5
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "okay",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "cop",
+       {
+        "x": -330,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "ab",
+       {
+        "x": 330,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "seven",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "seven",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "jg",
+       {
+        "x": 0,
+        "s": 1,
+        "at": "until",
+        "pop": 1,
+        "pose": [
+         [
+          "until",
+          "shrug"
+         ],
+         [
+          "okay",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          "until",
+          "shy"
+         ],
+         [
+          "okay",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 GAMES",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "seven",
+        "to": "until"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT WAS ME.",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "okay"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-belle-s1.narrator.mp3",
+  "words": "ni-belle-s1.narrator.words.json",
+  "tempo": 1.0
+ }
+}
