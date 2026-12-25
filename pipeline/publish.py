@@ -183,6 +183,8 @@ def main():
 
     due = [q for q in queue if dt.date.fromisoformat(q["date"]) <= horizon and (not a.only or q["kind"] == a.only)]
     due = [q for q in due if json.loads((ROOT / q["script"]).read_text())["id"] not in done]
+    if not due and a.dry_run and a.only:   # a rehearsal: render the next one of that kind, whatever its date
+        due = [q for q in queue if q["kind"] == a.only and script_id(q) not in done][:1]
     if not due:
         print("nothing due by", horizon)
         return
