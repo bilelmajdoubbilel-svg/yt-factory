@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-finger-s1",
+ "title": "He LOST a Finger. It Made Him a LEGEND. #shorts",
+ "summary": "Mordecai Brown lost a finger in a farm machine as a boy, then broke the others chasing a rabbit. His strange hand threw one of the best curveballs ever, and he won 239 games.",
+ "tags": ["mordecai brown", "three finger brown", "chicago cubs", "ty cobb", "best curveball", "hall of fame", "baseball history", "baseball stories"],
+ "sources": [
+  "The corn shredder, the rabbit, the bent and the paralyzed finger, Ty Cobb's words, 239 wins, 2.01 (CBS Sports): https://www.cbssports.com/mlb/news/just-because-no-one-pitched-like-three-finger-brown",
+  "His two World Series titles (National Baseball Hall of Fame): https://baseballhall.org/hall-of-famers/brown-mordecai"
+ ],
+ "thumbnail": {"words": [["ONLY 3", "yellow"], ["FINGERS?!", "white"]], "colors": ["#2F9A6A", "#06200F"], "items": [["mb", {"x": -140, "pose": "throw", "face": "smug"}], ["ball", {"kind": "baseball", "x": 205, "y": -420, "size": 95}]]},
+ "cast": {
+  "kid": {"base": "kid", "c1": "#C2702B", "skin": 0, "hairc": 3, "leg": "#3E4A66", "s": 0.84},
+  "mb": {"base": "bb-white", "hatc": "#22305E", "cuff": "#22305E", "chestc": "#22305E", "sock": "#22305E", "numc": "#22305E", "num": "3", "skin": 0, "hairc": 3, "s": 1.08},
+  "ty": {"base": "bb-grey", "hatc": "#22305E", "cuff": "#22305E", "chestc": "#22305E", "sock": "#22305E", "numc": "#22305E", "num": "", "skin": 0, "hairc": 4, "s": 1.03},
+  "b1": {"base": "bb-grey", "hatc": "#C2322B", "cuff": "#C2322B", "chestc": "#C2322B", "sock": "#C2322B", "numc": "#C2322B", "num": "", "skin": 0, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This man lost a finger. And it made him one of the greatest pitchers ever!", "shots": [
+    {"bg": {"place": "diamond"}, "hit": ["lost", "greatest"], "snd": [["cc0:pop-1", "lost", 0.7], ["cc0:whoosh-short", "greatest", 0.7]], "items": [
+     ["mb", {"x": -60, "s": 1.12, "pose": [[0, "up"], ["greatest", "throw"]], "face": [[0, "shy"], ["greatest", "focus"]]}],
+     ["ball", {"kind": "baseball", "size": 36, "at": "greatest", "trail": 1, "fly": ["greatest", "ever", [90, -560], [760, -560], 20]}],
+     ["text", {"s": "OOPS!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "lost", "to": "and"}],
+     ["text", {"s": "LEGEND!", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "greatest"}]]}]},
+  {"type": "toon", "narration": "A boy on a farm in Indiana. He's curious. Way too curious! He puts his hand into a machine that cuts corn.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8FD3F4", "#D8F0FA"]}, "hit": "puts", "snd": [["skate", "machine", 0.5]], "items": [
+     ["stage", {"x": 0, "y": 900, "w": 1700, "h": 930, "col": "#7DB04A"}],
+     ["stage", {"x": 210, "y": 0, "w": 330, "h": 330, "col": "#C2322B"}],
+     ["stage", {"x": 210, "y": -330, "w": 220, "h": 130, "col": "#8A2A1E"}],
+     ["patch", {"x": 120, "y": -170, "w": 70, "h": 70, "col": "#8A94A8"}],
+     ["patch", {"x": 120, "y": -170, "w": 26, "h": 26, "col": "#5A6070"}],
+     ["stage", {"x": 330, "y": -320, "w": 14, "h": 90, "col": "#F6C33A"}],
+     ["stage", {"x": 358, "y": -320, "w": 14, "h": 102, "col": "#F6C33A"}],
+     ["stage", {"x": 386, "y": -320, "w": 14, "h": 114, "col": "#F6C33A"}],
+     ["kid", {"x": [["start", -420], ["puts", -110]], "pose": [[0, "walk"], ["curious", "think"], ["puts", "point"]], "face": [[0, "happy"], ["puts", "smug"]]}],
+     ["text", {"s": "NO! DON'T!", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "puts"}]]}]},
+  {"type": "toon", "narration": "One finger, gone. And soon after, he chases a rabbit. He falls. And he breaks the other ones, too!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8FD3F4", "#D8F0FA"]}, "hit": ["gone", "falls"], "snd": [["cc0:pop-2", "gone", 0.6], ["boom", "falls", 0.7]], "items": [
+     ["stage", {"x": 0, "y": 900, "w": 1700, "h": 930, "col": "#7DB04A"}],
+     ["group", {"x": [["start", 120], ["falls", 760]], "y": -10, "s": 0.8, "items": [["patch", {"x": -90, "y": -70, "w": 34, "h": 34, "col": "#F4F6FB"}], ["patch", {"x": 0, "y": -70, "w": 95, "h": 66, "col": "#C9B49A"}], ["patch", {"x": 80, "y": -140, "w": 56, "h": 50, "col": "#C9B49A"}], ["stage", {"x": 60, "y": -180, "w": 26, "h": 110, "col": "#C9B49A", "r": -10}], ["stage", {"x": 100, "y": -180, "w": 26, "h": 110, "col": "#C9B49A", "r": 10}], ["patch", {"x": 98, "y": -148, "w": 13, "h": 15, "col": "#F4F6FB"}], ["patch", {"x": 101, "y": -147, "w": 6, "h": 9, "col": "#26232F"}], ["patch", {"x": 134, "y": -132, "w": 9, "h": 8, "col": "#C2548A"}], ["stage", {"x": -40, "y": 0, "w": 60, "h": 20, "col": "#B39C80"}], ["stage", {"x": 60, "y": 0, "w": 40, "h": 18, "col": "#B39C80"}]]}],
+     ["kid", {"x": [["start", -330], ["falls", -60]], "y": 0, "pose": [[0, "stand"], ["chases", "run"], ["falls", "omg"]], "face": [[0, "hurt"], ["chases", "yell"], ["falls", "scream"]]}],
+     ["text", {"s": "GONE!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "gone", "to": "and"}],
+     ["text", {"s": "CRACK!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "breaks"}]]}]},
+  {"type": "toon", "narration": "Now one finger is bent. Another one can't move. But then he throws a ball. And it does something crazy.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8FD3F4", "#D8F0FA"]}, "snd": [["cc0:whoosh-short", "throws", 0.6], ["cc0:question", "something", 0.6]], "items": [
+     ["stage", {"x": 0, "y": 900, "w": 1700, "h": 930, "col": "#7DB04A"}],
+     ["kid", {"x": -150, "s": 0.98, "pose": [[0, "hold"], ["throws", "throw"], ["crazy", "omg"]], "face": [[0, "sad"], ["throws", "focus"], ["crazy", "shock"]]}],
+     ["ball", {"kind": "baseball", "size": 44, "at": "throws", "trail": 1, "fly": ["throws", "crazy", [-60, -430], [420, -60], 330]}],
+     ["text", {"s": "WAIT...", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "something"}]]}]},
+  {"type": "toon", "narration": "It flies straight. And then, it just drops! Nobody can hit that. Because nobody else has a hand like his.", "shots": [
+    {"bg": {"place": "diamond"}, "hit": "drops", "snd": [["cc0:whoosh-short", "drops", 0.8]], "items": [
+     ["mb", {"x": -260, "s": 1.03, "pose": [[0, "throw"], ["nobody", "hips"]], "face": [[0, "focus"], ["nobody", "smug"]]}],
+     ["b1", {"x": 260, "s": 1, "flip": 1, "pose": [[0, "bat"], ["drops", "swing"], ["nobody", "omg"]], "face": [[0, "focus"], ["nobody", "shock"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "fly": ["start", "drops", [-140, -560], [190, -560], 0], "to": "nobody"}],
+     ["ball", {"kind": "baseball", "size": 46, "at": "drops", "trail": 1, "fly": ["drops", "nobody", [190, -560], [230, -40], 0]}],
+     ["text", {"s": "DROP!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "drops"}]]}]},
+  {"type": "toon", "narration": "Mordecai Brown wins two hundred thirty-nine games. And Ty Cobb called his curveball the best ever.", "shots": [
+    {"bg": {"place": "diamond"}, "hit": "games", "snd": [["crowd", "games", 0.6], ["cc0:success-bell", "best", 0.6]], "items": [
+     ["mb", {"x": -170, "s": 1.08, "pose": [[0, "arms"], ["ty", "hips"]], "face": [[0, "yell"], ["ty", "smug"]]}],
+     ["ty", {"x": 200, "s": 1.03, "flip": 1, "at": "ty", "pop": 1, "pose": "point", "face": "worry"}],
+     ["num", {"v": [["two", 0], ["games", 239]], "fmt": "# WINS", "x": 0, "y": -1110, "px": 190, "at": "two", "to": "ty"}],
+     ["text", {"s": "BEST EVER!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "best"}]]}]},
+  {"type": "toon", "narration": "Fans called him Three Finger Brown. So maybe your weak spot is really your secret weapon. Just ask...", "shots": [
+    {"bg": {"place": "diamond"}, "snd": [["cc0:stinger-win-brass", "secret", 0.5]], "items": [
+     ["mb", {"x": 0, "s": 1.12, "pose": [[0, "wave"], ["secret", "up"]], "face": "smug"}],
+     ["text", {"s": "THREE FINGER", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "three", "to": "weak"}],
+     ["text", {"s": "SECRET WEAPON", "x": 0, "y": -1110, "px": 140, "col": "good", "pop": 1, "at": "secret"}]]}]}
+ ]
+}
