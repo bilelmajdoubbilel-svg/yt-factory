@@ -1,0 +1,596 @@
+{
+ "format": "long",
+ "channel": "baseball",
+ "mood": "vintage",
+ "id": "ni-maris-l1",
+ "title": "The Baseball Record That Made a Star's Hair Fall Out",
+ "summary": "In 1961, Roger Maris chased Babe Ruth's 60 home runs. His own fans booed him, the commissioner moved the finish line in the middle of the season, and his hair came out in clumps. The true story of number 61, a truck driver in the wrong seat, and a star that never existed.",
+ "intro_chapter": "Too many home runs",
+ "tags": ["roger maris", "61 home runs", "mickey mantle", "babe ruth", "yankees 1961", "home run record", "ford frick", "asterisk", "sal durante", "aaron judge 62", "baseball history", "baseball stories", "baseball documentary", "mlb"],
+ "score": [{"scene": 0, "mood": "tension"}, {"scene": 3, "mood": "vintage"}, {"scene": 6, "mood": "bright"}, {"scene": 10, "mood": "drive"}, {"scene": 13, "mood": "cold"}, {"scene": 17, "mood": "tension"}, {"scene": 21, "mood": "drive"}, {"scene": 25, "mood": "bright"}, {"scene": 28, "mood": "vintage"}],
+ "sources": [
+  "The 1961 season, the apartment in Queens, 'forget the average', Frick's rule, the umpire's words, the asterisk myth, 'Nothing. Exactly nothing.' (American Heritage): https://www.americanheritage.com/content/roger-maris-home-run-king-or-not",
+  "'The ordeal of Roger Maris': Doris Day, 18 questions from Japan, autographs at Mass, game 154 in Baltimore (Sports Illustrated, 1961): https://vault.si.com/vault/1961/10/02/pursuit-of-no-60-the-ordeal-of-roger-maris",
+  "Maras and Maris, Fargo, the four returns in one game, MVP in 1960, the separate listing until 1991 (Wikipedia): https://en.wikipedia.org/wiki/Roger_Maris",
+  "The booing of Mantle and Maris, the shared apartment, the hair, 'I'm going nuts, Mick' (History.com): https://www.history.com/articles/roger-maris-mickey-mantle-babe-ruth-home-run-record",
+  "First home run in game 11, 12 by the end of May, 15 in June, 51 on September 1, hiding in the training room, the beer business, the plaque in 1984 (Society for American Baseball Research): https://sabr.org/bioproj/person/roger-maris/",
+  "687 against 684 trips to the plate, Frick as Ruth's ghostwriter and friend, no asterisk in the 1961 statistics, 'too bushed' on September 27 (SABR Journal): https://sabr.org/journal/article/maris-and-ruth-was-the-season-games-differential-the-primary-issue/",
+  "Ford Frick, Ruth's columns and 'Babe Ruth's Own Book of Baseball' (Society for American Baseball Research): https://sabr.org/bioproj/person/ford-frick/",
+  "October 1, 1961: two balls, the third pitch, 23,154 people, teammates pushing him back out, 'make yourself some money' (Society for American Baseball Research): https://sabr.org/gamesproj/game/october-1-1961-roger-maris-surpasses-babe-ruth-61st-home-run",
+  "The letter about 'a bum like Maris' and the empty seats (Sports Illustrated, 2011): https://www.si.com/more-sports/2011/09/30/maris-61",
+  "Sal Durante, his girlfriend's tickets and the switched seats (Fox News): https://www.foxnews.com/sports/decades-later-durante-has-rich-memories-of-maris",
+  "The wedding presents and the ball today (CBS New York, 2022): https://www.cbsnews.com/newyork/news/catching-a-record-breaking-home-run-ball-can-be-life-changing-as-brooklyn-family-found-out-61-years-ago/",
+  "Babe Ruth, born in Baltimore, 60 home runs in 1927, died in 1948 (National Baseball Hall of Fame): https://baseballhall.org/hall-of-famers/ruth-babe",
+  "Mark McGwire, the bat and what he admitted later (Yahoo Sports, 2023): https://ca.sports.yahoo.com/news/exclusive-25-years-later-mark-101105949.html",
+  "Aaron Judge's 62nd and the message from Maris's son (NBC Sports, 2022): https://www.nbcsports.com/mlb/news/yankees-star-judge-hits-62nd-homer-to-break-maris-al-record"
+ ],
+ "thumbnail": {"words": [["TOO MANY", "white"], ["HOME RUNS?!", "yellow"]], "colors": ["#2F6FD0", "#0E1C44"], "items": [["mat", {"x": 84, "s": 1, "pose": "scrub", "face": "shock"}]], "back": []},
+ "cast": {
+  "co1": {"base": "cop", "skin": 0, "hat": "police", "hairc": 3},
+  "mar": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "skin": 0, "hairc": 2, "num": "9"},
+  "mrr": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "skin": 0, "hairc": 2, "num": "9"},
+  "mah": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "skin": 0, "hairc": 2, "num": "9", "hat": ""},
+  "mat": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "skin": 0, "hairc": 2, "num": "9", "hat": "tuft"},
+  "mac": {"base": "man", "c1": "#8A94A8", "leg": "#3A4A66", "skin": 0, "hairc": 2},
+  "mak": {"base": "man", "c1": "#2F9A6A", "leg": "#3A4A66", "skin": 0, "hairc": 2},
+  "maf": {"base": "fb-red", "num": "", "skin": 0, "hairc": 2},
+  "old": {"base": "man", "c1": "#6A8AC8", "leg": "#5A6478", "skin": 0, "hairc": 5},
+  "son": {"base": "man", "c1": "#F4F6FB", "leg": "#3A4A66", "skin": 0, "hairc": 3, "fat": 0.15},
+  "mic": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "skin": 0, "hairc": 4, "k": 1.05, "num": "7"},
+  "mnc": {"base": "man", "c1": "#C9A06A", "leg": "#4A4A5A", "skin": 0, "hairc": 4, "k": 1.05},
+  "mnb": {"base": "man", "c1": "#C9D3E2", "leg": "#C9D3E2", "skin": 0, "hairc": 4, "k": 1.05},
+  "cer": {"base": "man", "c1": "#C2543A", "leg": "#3A3E4E", "skin": 0, "hairc": 0, "k": 1.03, "fat": 0.2},
+  "tm1": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 0, "hairc": 3},
+  "tm2": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "", "skin": 4, "hairc": 1},
+  "rut": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "3", "skin": 0, "hairc": 1, "fat": 0.5},
+  "rub": {"base": "bb-white", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "3", "skin": 0, "hairc": 1, "fat": 0.5},
+  "wid": {"base": "woman", "c1": "#6B3A6A", "skin": 0, "hairc": 5, "hat": "bun"},
+  "pat": {"base": "woman", "c1": "#F0B429", "skin": 0, "hairc": 3},
+  "own": {"base": "suit", "c1": "#4A4A5A", "leg": "#3A3A4A", "tie": "#C2322B", "skin": 0, "hairc": 5},
+  "fri": {"base": "suit", "c1": "#2C3A5A", "leg": "#26304E", "tie": "#C2322B", "skin": 0, "hairc": 5, "glasses": 1, "fat": 0.1},
+  "uni": {"base": "coach", "c1": "#C2322B", "skin": 0, "hairc": 5},
+  "you": {"base": "suit", "c1": "#8A744A", "leg": "#5A4A3A", "tie": "#2F6FD0", "skin": 0, "hairc": 0, "hat": "fedora", "hatc": "#6B5A3A"},
+  "rp1": {"base": "suit", "c1": "#8A744A", "leg": "#5A4A3A", "tie": "#C2322B", "skin": 0, "hairc": 3, "hat": "fedora", "hatc": "#6B5A3A"},
+  "rp2": {"base": "suit", "c1": "#5A6478", "leg": "#3A3E4E", "tie": "#FFD23A", "skin": 0, "hairc": 0, "hat": "fedora", "hatc": "#3A3E4E"},
+  "rp3": {"base": "suit", "c1": "#6B4A2E", "leg": "#3A3A4A", "tie": "#5BE08A", "skin": 0, "hairc": 1},
+  "rp4": {"base": "suit", "c1": "#3A5A4A", "leg": "#3A3A4A", "tie": "#F0B429", "skin": 0, "hairc": 5, "glasses": 1},
+  "sal": {"base": "man", "c1": "#C2322B", "leg": "#3A4A66", "skin": 1, "hairc": 1},
+  "sac": {"base": "suit", "c1": "#26232F", "leg": "#26232F", "tie": "#F4F6FB", "skin": 1, "hairc": 1},
+  "gir": {"base": "woman", "c1": "#F0628E", "skin": 0, "hairc": 0},
+  "gib": {"base": "woman", "c1": "#F4F6FB", "skin": 0, "hairc": 0},
+  "gor": {"base": "man", "c1": "#F4F6FB", "leg": "#3A3A4A", "skin": 0, "hairc": 5, "fat": 0.3, "stache": 1},
+  "wil": {"base": "bb-white", "hatc": "#26232F", "hats": "#F07A2A", "chestc": "#F07A2A", "cuff": "#26232F", "sock": "#F07A2A", "num": "", "skin": 0, "hairc": 3},
+  "ofi": {"base": "bb-white", "hatc": "#26232F", "hats": "#F07A2A", "chestc": "#F07A2A", "cuff": "#26232F", "sock": "#F07A2A", "num": "", "skin": 0, "hairc": 0},
+  "sta": {"base": "bb-grey", "hatc": "#1B2A5A", "hats": "#C2322B", "chestc": "#C2322B", "cuff": "#1B2A5A", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 3},
+  "ump": {"base": "umpire", "skin": 0, "hairc": 5},
+  "mcg": {"base": "bb-white", "hatc": "#C2322B", "hats": "#F4F6FB", "chestc": "#C2322B", "cuff": "#C2322B", "sock": "#C2322B", "num": "", "skin": 0, "hairc": 6, "beard": 0, "k": 1.05, "fat": 0.3},
+  "jud": {"base": "bb-grey", "hatc": "#141C3A", "hats": "#F4F6FB", "chestc": "#141C3A", "cuff": "#141C3A", "sock": "#141C3A", "num": "99", "skin": 3, "hairc": 1, "k": 1.1},
+  "kd1": {"base": "kid", "c1": "#C2322B", "leg": "#3A4A66", "skin": 0, "hairc": 3},
+  "fa1": {"base": "man", "c1": "#2F6FD0", "leg": "#3A4A66", "hat": "cap", "hatc": "#141C3A", "skin": 0, "hairc": 1},
+  "fa2": {"base": "man", "c1": "#8A94A8", "leg": "#3A4A66", "hat": "cap", "hatc": "#141C3A", "skin": 3, "hairc": 1},
+  "fa3": {"base": "woman", "c1": "#C2322B", "skin": 0, "hairc": 4},
+  "fa4": {"base": "man", "c1": "#C9A06A", "leg": "#3A4A66", "hat": "flat", "hatc": "#6B5A3A", "skin": 0, "hairc": 5},
+  "fa5": {"base": "man", "c1": "#141C3A", "leg": "#3A4A66", "hat": "cap", "hatc": "#141C3A", "skin": 1, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This man's hair is falling out. In clumps. But he's not sick. He's hitting home runs. Too many home runs. And a lot of people want him to stop.", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.04], "lin"]], "hit": "falling", "snd": [["cc0:paper-rip", "falling", 0.4], ["cc0:question", "clumps", 0.5]], "items": [
+     ["mat", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["falling", "scrub"]], "face": [[0, "worry"], ["falling", "shock"]]}],
+     ["group", {"x": -150, "y": [[0, -900], ["falling", -900], ["clumps", -10]], "at": "falling", "items": [["patch", {"x": 0, "y": 0, "w": 46, "h": 24, "col": "#8A5A2A"}], ["patch", {"x": 24, "y": -14, "w": 34, "h": 18, "col": "#8A5A2A"}], ["patch", {"x": -22, "y": -12, "w": 30, "h": 16, "col": "#6E4520"}]]}],
+     ["group", {"x": 170, "y": [[0, -900], ["clumps", -900], ["clumps+.7", -6]], "at": "clumps", "items": [["patch", {"x": 0, "y": 0, "w": 46, "h": 24, "col": "#8A5A2A"}], ["patch", {"x": 24, "y": -14, "w": 34, "h": 18, "col": "#8A5A2A"}], ["patch", {"x": -22, "y": -12, "w": 30, "h": 16, "col": "#6E4520"}]]}],
+     ["group", {"x": -60, "y": [[0, -900], ["clumps+.2", -900], ["clumps+.9", -4]], "at": "clumps+.2", "items": [["patch", {"x": 0, "y": 0, "w": 46, "h": 24, "col": "#8A5A2A"}], ["patch", {"x": 24, "y": -14, "w": 34, "h": 18, "col": "#8A5A2A"}], ["patch", {"x": -22, "y": -12, "w": 30, "h": 16, "col": "#6E4520"}]]}],
+     ["text", {"s": "HIS HAIR?!", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "hair"}]]},
+    {"at": "but", "bg": {"place": "diamond", "plate": 1}, "cam": [0, -600, 0.94], "hit": "hitting", "snd": [["crack", "hitting", 1], ["crowd", "home", 0.5]], "items": [
+     ["mar", {"x": -240, "s": 1.14, "pose": [[0, "bat"], ["hitting", "swing"]], "face": [[0, "focus"], ["hitting", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hitting", "end", [-60, -440], [1200, -1080], 240]}],
+     ["text", {"s": "HOME RUN!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "home", "to": "too"}],
+     ["text", {"s": "TOO MANY!", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "too"}]]},
+    {"at": "and", "bg": {"place": "diamond", "flash": 1}, "cam": [0, -600, 0.94], "hit": "stop", "snd": [["cc0:error-buzz-soft", "stop", 0.5]], "items": [
+     ["fa1", {"x": -660, "s": 1.04, "pose": "yell", "face": "angry"}],
+     ["fa3", {"x": 0, "s": 1.04, "pose": "point", "face": "angry"}],
+     ["fa4", {"x": 660, "s": 1.04, "pose": "yell", "face": "angry", "flip": 1}],
+     ["text", {"s": "STOP IT!", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "stop"}]]}]},
+  {"type": "toon", "narration": "This is the story of the most famous record in baseball. A player gets booed, in his own stadium. He hides from the world, in a little room. And when he finally does it, two out of three seats are empty.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stamp-thud", "record", 0.6]], "items": [
+     ["text", {"s": "60", "x": 0, "y": -380, "px": 420, "col": "good", "at": 0, "pop": 1}],
+     ["text", {"s": "THE RECORD", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "record"}]]},
+    {"at": "a", "bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:downlifter-2s", "booed", 0.6]], "items": [
+     ["mar", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["booed", "shrug"]], "face": [[0, "flat"], ["booed", "sad"]]}],
+     ["bubble", {"s": "BOO!", "x": -620, "y": -900, "px": 150, "pop": 1, "at": "booed", "tail": -1}],
+     ["bubble", {"s": "BOOOO!", "x": 640, "y": -820, "px": 150, "pop": 1, "at": "own", "tail": 1}]]},
+    {"at": "he", "bg": {"place": "room", "wall": "#7FA8A8", "floor": "#3E5A5E"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.06], "lin"]], "snd": [["cc0:switch-1", "hides", 0.6]], "items": [
+     ["mah", {"x": 0, "s": 1.1, "pose": "sit", "face": "worry", "y": -60}],
+     ["stage", {"x": 0, "y": 0, "w": 520, "h": 170, "col": "#8A94A8"}],
+     ["text", {"s": "SHHH.", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "hides"}]]},
+    {"at": "and", "bg": {"place": "diamond", "empty": 26}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "empty", 0.6]], "items": [
+     ["mar", {"x": 0, "s": 1.14, "pose": [[0, "run"], ["finally", "arms"], ["empty", "shrug"]], "face": [[0, "happy"], ["empty", "shock"]]}],
+     ["text", {"s": "HELLO?!", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "empty"}]]}]},
+  {"type": "toon", "narration": "And then there's a truck driver. He's nineteen, and he's got no money. He's sitting in somebody else's seat. And in a moment, five thousand dollars will fall into his hand. But first, you've got to meet the man, Roger Maris had to beat. And there's one small problem. He's been dead for thirteen years.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-long-2s", "truck", 0.4], ["cc0:coin-clink", "money", 0.4]], "items": [
+     ["truck", {"x": [[0, -1100], ["nineteen", -160]], "y": 0, "s": 1.25, "col": "#C2322B"}],
+     ["sal", {"x": 620, "s": 1.04, "pose": "wave", "face": "happy", "at": "nineteen", "pop": 1, "flip": 1}],
+     ["text", {"s": "NO MONEY", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "money"}]]},
+    {"at": "he's#3", "bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "hit": "hand", "snd": [["cc0:whoosh-medium-1s", "five", 0.5], ["cc0:cash-register-cha-ching", "hand", 0.6]], "items": [
+     ["sal", {"x": 0, "s": 1.12, "pose": [[0, "sit"], ["hand", "sit"]], "face": [[0, "happy"], ["hand", "shock"]], "y": -60}],
+     ["group", {"x": 0, "y": 40, "items": [["stage", {"x": -460.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -280.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -100.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 80.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 260.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 440.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 0, "y": 0, "w": 1100, "h": 70, "col": "#1E3A6A"}]]}],
+     ["ball", {"kind": "baseball", "size": 70, "spin": 6, "trail": 1, "fly": ["moment", "hand", [900, -1500], [150, -560], 60]}],
+     ["text", {"s": "$5,000", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "five"}]]},
+    {"at": "but", "bg": {"place": "diamond"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "snd": [["cc0:swell-soft-3s", "meet", 0.5]], "items": [
+     ["mar", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["beat", "point"]], "face": [[0, "happy"], ["beat", "focus"]]}],
+     ["text", {"s": "MARIS VS. ...?", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "beat"}]]},
+    {"at": "there's#2", "bg": {"place": "dark", "col": "#8FB8E8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.03], "lin"]], "hit": "dead", "snd": [["cc0:stinger-pizzicato-short", "dead", 0.6]], "items": [
+     ["mar", {"x": -440, "s": 1.06, "pose": "think", "face": [[0, "focus"], ["dead", "shock"]]}],
+     ["rut", {"x": 420, "s": 1.12, "pose": [[0, "hips"], ["dead", "wave"]], "face": "smug", "a": 0.6, "flip": 1}],
+     ["text", {"s": "A GHOST?!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "dead"}]]}]},
+  {"type": "toon", "narration": "Babe Ruth. {1927|nineteen twenty-seven}. He hits sixty home runs, in one season. Nobody has ever done that. He's the biggest star baseball has ever had. And then, one day, he's gone. But the number stays. Sixty. For thirty-four years, nobody can touch it.", "chapter": "Fighting a ghost", "shots": [
+    {"bg": {"place": "diamond", "plate": 1}, "cam": [0, -600, 0.94], "hit": "hits", "snd": [["crack", "hits", 1], ["crowd", "sixty", 0.6]], "items": [
+     ["rub", {"x": -240, "s": 1.14, "pose": [[0, "bat"], ["hits", "swing"]], "face": [[0, "smug"], ["hits", "happy"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits", "season", [-60, -420], [1200, -1080], 240]}],
+     ["text", {"s": "1927", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "1927", "to": "sixty"}],
+     ["text", {"s": "60!", "x": 0, "y": -1090, "px": 300, "col": "cap", "pop": 1, "at": "sixty"}]]},
+    {"at": "he's", "bg": {"place": "diamond", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["crowd", "star", 0.7]], "items": [
+     ["rub", {"x": 0, "s": 1.14, "pose": "wave", "face": "smug"}],
+     ["fa1", {"x": -660, "s": 0.96, "pose": "cheer", "face": "happy", "y": -20}],
+     ["fa3", {"x": 660, "s": 0.96, "pose": "cheer", "face": "happy", "y": -20, "flip": 1}],
+     ["text", {"s": "THE BABE", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "star"}]]},
+    {"at": "but", "bg": {"place": "dark", "col": "#8FB8E8"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "stays", 0.5]], "items": [
+     ["text", {"s": "60", "x": 0, "y": -420, "px": 420, "col": "good", "at": 0, "pop": 1}],
+     ["rut", {"x": 620, "s": 1.0, "pose": "hips", "face": "smug", "a": 0.55, "at": "touch", "pop": 1, "flip": 1}],
+     ["text", {"s": "34 YEARS", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "thirty-four"}]]}]},
+  {"type": "toon", "narration": "Now meet Roger. He's from Fargo, North Dakota. He's quiet. He doesn't like a big show. In high school, he was a football star. In one single game, he ran the ball all the way back, four times. A national record. A big university wanted him. But he said no, and picked baseball.", "shots": [
+    {"bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "fargo", 0.4]], "items": [
+     ["mak", {"x": 0, "s": 1.12, "pose": [[0, "stand"], ["quiet", "shrug"]], "face": [[0, "happy"], ["quiet", "flat"]]}],
+     ["text", {"s": "ROGER MARIS", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "roger", "to": "fargo"}],
+     ["text", {"s": "FARGO", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "fargo"}]]},
+    {"at": "in", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["whistle", "football", 0.4]], "items": [
+     ["maf", {"x": 0, "s": 1.12, "pose": [[0, "hips"], ["star", "cheer"]], "face": "happy"}],
+     ["text", {"s": "FOOTBALL STAR", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "football"}]]},
+    {"at": "in#2", "bg": {"place": "gridiron"}, "cam": [0, -600, 0.94], "snd": [["crowd", "four", 0.7]], "items": [
+     ["maf", {"x": [[0, -1100], ["end", 900]], "s": 1.08, "pose": "run", "face": "focus"}],
+     ["text", {"s": "4", "x": 0, "y": -560, "px": 420, "col": "good", "at": "four", "pop": 1, "to": "national"}],
+     ["text", {"s": "RECORD!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "national"}]]},
+    {"at": "a#3", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "no", 0.5]], "items": [
+     ["uni", {"x": -440, "s": 1.08, "pose": "hold", "face": "happy"}],
+     ["ball", {"kind": "football", "size": 150, "x": -230, "y": -560, "at": 0}],
+     ["mak", {"x": 440, "s": 1.1, "pose": [[0, "stand"], ["no", "bat"]], "face": [[0, "flat"], ["no", "happy"]], "flip": 1}],
+     ["text", {"s": "NO THANKS!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "Even his name has a story. The family used to be called Maras. But baseball fans found a very rude word, that rhymes with it. So the whole family changed one letter. You can stop thinking about it now. And if you can't: subscribe. It's free. And so far, nobody's lost any hair.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pop-1", "maras", 0.4]], "items": [
+     ["mak", {"x": 0, "s": 1.0, "pose": "hold", "face": "happy"}],
+     ["stage", {"x": 0, "y": -380, "w": 1100, "h": 300, "col": "#F4F6FB"}],
+     ["text", {"s": "MARAS", "x": 0, "y": -450, "px": 250, "col": "#26232F", "sw": 0, "pop": 0}]]},
+    {"at": "but", "bg": {"place": "diamond", "flash": 1}, "cam": [0, -600, 0.94], "hit": "rude", "snd": [["cc0:error-buzz-soft", "rude", 0.6]], "items": [
+     ["fa1", {"x": -560, "s": 1.06, "pose": "yell", "face": "happy"}],
+     ["fa4", {"x": 560, "s": 1.06, "pose": "yell", "face": "happy", "flip": 1}],
+     ["stage", {"x": 0, "y": -760, "w": 700, "h": 240, "col": "#26232F", "at": "rude", "pop": 1}],
+     ["text", {"s": "#@%&!", "x": 0, "y": -815, "px": 170, "col": "#FF5A4E", "sw": 0, "pop": 0, "at": "rude"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stamp-thud", "changed", 0.6]], "items": [
+     ["stage", {"x": 0, "y": -420, "w": 1100, "h": 330, "col": "#F4F6FB"}],
+     ["text", {"s": "MARAS", "x": 0, "y": -500, "px": 250, "col": "#C2322B", "sw": 0, "pop": 0, "to": "changed"}],
+     ["text", {"s": "MARIS", "x": 0, "y": -500, "px": 250, "col": "#1F8A4A", "sw": 0, "pop": 0, "at": "changed"}],
+     ["text", {"s": "FIXED!", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "letter"}]]},
+    {"at": "you", "bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-2", "thinking", 0.5]], "items": [
+     ["host", {"x": 0, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["thought", {"x": 640, "y": -820, "s": "#@%&!", "px": 120, "at": "thinking", "pop": 1}]]},
+    {"at": "and#2", "bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:pop-1", "subscribe", 0.6], ["cc0:success-bell", "free", 0.4]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "SUBSCRIBE!", "x": 460, "y": -1040, "px": 170, "pop": 1, "tail": -1, "at": "subscribe"}],
+     ["bubble", {"s": "HAIR: SAFE", "x": 520, "y": -760, "px": 130, "pop": 1, "tail": -1, "at": "hair"}]]}]},
+  {"type": "toon", "narration": "December, {1959|nineteen fifty-nine}. The New York Yankees trade for him. And over there stands Mickey Mantle. Fast. Strong. The golden boy. New York had booed him, for years. But now, finally, they love him. And then this quiet guy from Fargo shows up. And gets voted the best player in the league.", "chapter": "The golden boy", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "snd": [["cc0:switch-1", "trade", 0.4], ["cc0:pop-1", "over", 0.4]], "items": [
+     ["mar", {"x": [[0, -1100], ["trade", -420]], "s": 1.1, "pose": "walk", "face": "happy"}],
+     ["mic", {"x": 480, "s": 1.14, "pose": "hips", "face": "smug", "at": "over", "pop": 1, "flip": 1}],
+     ["text", {"s": "NEW YORK", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "new", "to": "mickey"}],
+     ["text", {"s": "MICKEY MANTLE", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "mickey"}]]},
+    {"at": "fast", "bg": {"place": "diamond", "flash": 1}, "cam": [0, -600, 0.94], "snd": [["crowd", "love", 0.8]], "items": [
+     ["mic", {"x": 0, "s": 1.16, "pose": [[0, "point"], ["love", "cheer"]], "face": "happy"}],
+     ["fa3", {"x": -700, "s": 0.96, "pose": "cheer", "face": "happy", "y": -20, "at": "love", "pop": 1}],
+     ["fa1", {"x": 700, "s": 0.96, "pose": "cheer", "face": "happy", "y": -20, "at": "love", "pop": 1, "flip": 1}],
+     ["text", {"s": "GOLDEN BOY", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "golden"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-bell", "voted", 0.6]], "items": [
+     ["mic", {"x": -520, "s": 1.06, "pose": [[0, "stand"], ["voted", "shrug"]], "face": [[0, "happy"], ["voted", "shock"]]}],
+     ["mar", {"x": 240, "s": 1.12, "pose": [[0, "stand"], ["voted", "wave"]], "face": [[0, "flat"], ["voted", "happy"]], "flip": 1}],
+     ["trophy", {"x": 720, "y": -280, "s": 1.0, "at": "voted", "pop": 1}],
+     ["text", {"s": "MVP: ROGER", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "best"}]]}]},
+  {"type": "toon", "narration": "Spring, {1961|nineteen sixty-one}. And it starts terribly. Ten games. Zero home runs. The team's owner calls him into his office. That's usually bad news. But the owner says: forget your average. Just hit home runs. And Roger does, what his boss tells him.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "hit": "zero", "snd": [["cc0:pop-1", "ten", 0.4], ["cc0:error-buzz-soft", "zero", 0.6]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "GAMES", "v": "10", "at": "ten", "pop": 1}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "HOME RUNS", "v": "0", "at": "zero", "pop": 1}],
+     ["text", {"s": "1961", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "1961"}]]},
+    {"at": "the", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "office", 0.4]], "items": [
+     ["own", {"x": 560, "s": 1.06, "pose": "cross", "face": "angry", "flip": 1}],
+     ["table", {"x": 440, "y": 60, "w": 900, "h": 310, "col": "#8A5A34"}],
+     ["mar", {"x": -440, "s": 1.1, "pose": "stand", "face": "worry"}],
+     ["text", {"s": "UH-OH.", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "bad"}]]},
+    {"at": "but", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "hit", 0.6]], "items": [
+     ["own", {"x": 560, "s": 1.06, "pose": "point", "face": "happy", "flip": 1}],
+     ["table", {"x": 440, "y": 60, "w": 900, "h": 310, "col": "#8A5A34"}],
+     ["mar", {"x": -680, "s": 1.1, "pose": "stand", "face": [[0, "shock"], ["hit", "happy"]]}],
+     ["bubble", {"s": "JUST HIT|HOME RUNS!", "x": 60, "y": -1100, "px": 120, "pop": 1, "at": "hit", "tail": 1}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "plate": 1}, "cam": [0, -600, 0.94], "hit": "does", "snd": [["crack", "does", 1]], "items": [
+     ["mar", {"x": -240, "s": 1.14, "pose": [[0, "bat"], ["does", "swing"]], "face": "focus"}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["does", "end", [-60, -420], [1200, -1080], 240]}],
+     ["text", {"s": "YES, BOSS.", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "boss"}]]}]},
+  {"type": "toon", "narration": "End of April: one. End of May: twelve. End of June: twenty-seven! And Mickey Mantle's right there with him. Two men, on the same team, are hunting the ghost. Together.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0E3A28"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "hit": "twenty-seven", "snd": [["crack", "one", 0.5], ["crack", "twelve", 0.7], ["crack", "twenty-seven", 0.9]], "items": [
+     ["text", {"s": "1", "x": 0, "y": -420, "px": 420, "col": "good", "at": "one", "pop": 1, "to": "twelve"}],
+     ["text", {"s": "12", "x": 0, "y": -420, "px": 420, "col": "good", "at": "twelve", "pop": 1, "to": "twenty-seven"}],
+     ["text", {"s": "27", "x": 0, "y": -420, "px": 420, "col": "good", "at": "twenty-seven", "pop": 1}],
+     ["text", {"s": "APRIL", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": 0, "to": "may"}],
+     ["text", {"s": "MAY", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "may", "to": "june"}],
+     ["text", {"s": "JUNE", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "june"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#8FB8E8"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-long-2s", "hunting", 0.5]], "items": [
+     ["rut", {"x": [[0, 200], ["end", 760]], "s": 1.0, "pose": "run", "face": "worry", "a": 0.6}],
+     ["mar", {"x": [[0, -900], ["end", -420]], "s": 1.04, "pose": "run", "face": "focus"}],
+     ["mic", {"x": [[0, -560], ["end", -40]], "s": 1.08, "pose": "run", "face": "happy"}],
+     ["text", {"s": "GET HIM!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "hunting"}]]}]},
+  {"type": "toon", "narration": "The newspapers love it. And they write: these two hate each other! It's a war! And the truth? They live together. Mantle, Maris, and another teammate. In one apartment in Queens. They sit there, read all about their terrible fight, and laugh.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "hit": "war", "snd": [["cc0:paper-handle-1", "love", 0.6], ["cc0:paper-handle-1", "war", 0.7]], "items": [
+     ["paper", {"x": -420, "y": -560, "w": 900, "h": 760, "top": "THE DAILY NEWS", "head": "THEY HATE|EACH OTHER!", "px": 100, "rows": 3, "at": "love", "drop": 1}],
+     ["paper", {"x": 520, "y": -560, "w": 900, "h": 760, "top": "EXTRA", "head": "IT IS|WAR!", "px": 150, "rows": 3, "at": "war", "drop": 1}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "together", 0.4]], "items": [
+     ["mnc", {"x": -500, "s": 1.08, "pose": "wave", "face": "happy"}],
+     ["mac", {"x": 0, "s": 1.06, "pose": "shrug", "face": "happy"}],
+     ["cer", {"x": 500, "s": 1.08, "pose": "hips", "face": "smug", "flip": 1}],
+     ["text", {"s": "ROOMMATES!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "together"}]]},
+    {"at": "they#3", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "read", 0.4], ["cc0:pop-2", "laugh", 0.6]], "items": [
+     ["sofa", {"x": 0, "y": 0, "s": 1.6}],
+     ["mnc", {"x": -260, "s": 1.0, "pose": "sit", "face": [[0, "flat"], ["laugh", "happy"]], "y": -70}],
+     ["mac", {"x": 260, "s": 1.0, "pose": "sit", "face": [[0, "flat"], ["laugh", "happy"]], "y": -70, "flip": 1}],
+     ["paper", {"x": -20, "y": -300, "w": 420, "h": 360, "top": "EXTRA", "head": "WAR!", "px": 150, "rows": 0}],
+     ["text", {"s": "HA HA HA!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "laugh"}]]}]},
+  {"type": "toon", "narration": "July seventeenth. The boss of all baseball has a problem. His name is Ford Frick. This year, the season's longer. Babe Ruth had a hundred fifty-four games. Now it's a hundred sixty-two. So he makes a new rule. Right in the middle of the season! You want to beat Babe Ruth? You've got a hundred fifty-four games. After that, there'll be a special mark next to your name.", "chapter": "The finish line", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4326", "floor": "#432A18", "panels": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-serious-low", "boss", 0.4]], "items": [
+     ["fri", {"x": 0, "s": 1.12, "pose": [[0, "stand"], ["problem", "think"]], "face": [[0, "smug"], ["problem", "worry"]]}],
+     ["text", {"s": "THE COMMISSIONER", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "boss"}]]},
+    {"at": "this", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "ruth", 0.4], ["cc0:pop-2", "sixty-two", 0.5]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "RUTH", "v": "154", "at": "ruth", "pop": 1}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "NOW", "v": "162", "at": "sixty-two", "pop": 1}],
+     ["text", {"s": "GAMES", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "longer"}]]},
+    {"at": "so", "bg": {"place": "room", "wall": "#6B4326", "floor": "#432A18", "panels": 1}, "cam": [0, -600, 0.94], "hit": "rule", "snd": [["cc0:stamp-thud", "rule", 0.8]], "items": [
+     ["fri", {"x": 0, "s": 1.08, "pose": [[0, "point"], ["special", "hold"]], "face": "smug", "y": -20}],
+     ["table", {"x": 0, "y": 60, "w": 1000, "h": 330, "col": "#8A5A34"}],
+     ["text", {"s": "NEW RULE!", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "rule"}]]},
+    {"at": "you", "bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "games#2", 0.7]], "items": [
+     ["mar", {"x": 0, "s": 1.12, "pose": "shrug", "face": "shock"}],
+     ["text", {"s": "154. OR ELSE.", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "fifty-four#2"}]]},
+    {"at": "after", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:pencil-write", "mark", 0.6]], "items": [
+     ["stage", {"x": 0, "y": -240, "w": 1300, "h": 560, "col": "#FFF6E2"}],
+     ["text", {"s": "MARIS", "x": -120, "y": -470, "px": 230, "col": "#26232F", "sw": 0, "pop": 0}],
+     ["text", {"s": "?", "x": 430, "y": -450, "px": 280, "col": "#C2322B", "sw": 0, "pop": 0, "at": "special"}]]}]},
+  {"type": "toon", "narration": "Now guess, who used to write Babe Ruth's newspaper columns for him. And even a whole book, with Ruth's name on the cover. That's right. Ford Frick. The commissioner was Babe Ruth's ghostwriter. You can't make this up.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:typing-clicks-3s", "write", 0.5]], "items": [
+     ["rut", {"x": -440, "s": 1.12, "pose": "hips", "face": "smug", "a": 0.6}],
+     ["fri", {"x": 440, "s": 1.08, "pose": "read", "face": "focus", "flip": 1}],
+     ["text", {"s": "WHO WROTE THIS?", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "who"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:question", "book", 0.5]], "items": [
+     ["group", {"x": 0, "y": -90, "s": 1.25, "items": [["stage", {"x": 14, "y": 14, "w": 520, "h": 700, "col": "#26232F"}], ["stage", {"x": 0, "y": 0, "w": 520, "h": 700, "col": "#8A2A2A"}], ["stage", {"x": -236, "y": 0, "w": 40, "h": 700, "col": "#5A2A1A"}], ["text", {"s": "BABE", "x": 20, "y": -500, "px": 130, "col": "#FFE7A8", "sw": 0, "pop": 0}], ["text", {"s": "RUTH'S", "x": 20, "y": -370, "px": 110, "col": "#FFE7A8", "sw": 0, "pop": 0}], ["text", {"s": "OWN BOOK", "x": 20, "y": -250, "px": 80, "col": "#FFE7A8", "sw": 0, "pop": 0}]]}],
+     ["text", {"s": "BY... HIM?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "book"}]]},
+    {"at": "that's", "bg": {"place": "dark", "col": "#8FB8E8"}, "cam": [0, -600, 0.94], "hit": "ford", "snd": [["cc0:stinger-hit-short", "ford", 0.7]], "items": [
+     ["fri", {"x": -300, "s": 1.08, "pose": [[0, "read"], ["ghostwriter", "shrug"]], "face": [[0, "focus"], ["ghostwriter", "smug"]]}],
+     ["rut", {"x": 440, "s": 1.12, "pose": "point", "face": "happy", "a": 0.6, "flip": 1}],
+     ["text", {"s": "GHOSTWRITER!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "ghostwriter"}]]}]},
+  {"type": "toon", "narration": "Imagine you're in a race. And right in the middle, your opponent's friend moves the finish line. And one newspaper man says: let's put a star next to his name! An asterisk. Remember that star. There's something very strange about it.", "shots": [
+    {"bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "moves", 0.6], ["cc0:error-buzz-soft", "line", 0.5]], "items": [
+     ["mar", {"x": [[0, -1050], ["end", -100]], "s": 1.06, "pose": "run", "face": [[0, "focus"], ["moves", "shock"]]}],
+     ["group", {"x": [[0, 900], ["moves", 900], ["line", 330]], "y": 0, "items": [["stage", {"x": -20, "y": 0, "w": 34, "h": 900, "col": "#F4F6FB"}], ["stage", {"x": 35, "y": -840, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 105, "y": -840, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 175, "y": -840, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 245, "y": -840, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 35, "y": -770, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 105, "y": -770, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 175, "y": -770, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 245, "y": -770, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 35, "y": -700, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 105, "y": -700, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 175, "y": -700, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 245, "y": -700, "w": 70, "h": 70, "col": "#26232F"}]]}],
+     ["fri", {"x": [[0, 1240], ["moves", 1240], ["line", 640]], "s": 1.02, "pose": "push", "face": "smug", "flip": 1}],
+     ["text", {"s": "HEY!", "x": 0, "y": -1090, "px": 260, "col": "bad", "pop": 1, "at": "line"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "star", 0.6]], "items": [
+     ["you", {"x": -480, "s": 1.08, "pose": [[0, "stand"], ["star", "point"]], "face": "smug"}],
+     ["stage", {"x": 360, "y": -260, "w": 900, "h": 330, "col": "#F4F6FB"}],
+     ["text", {"s": "MARIS 61", "x": 290, "y": -360, "px": 122, "col": "#26232F", "sw": 0, "pop": 0}],
+     ["group", {"x": 700, "y": -520, "s": 0.42, "at": "star", "pop": 1, "items": [["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 60, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 120, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 0, "r": 60, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 0, "r": 120, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}]]}]]},
+    {"at": "remember", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.9]], ["end", [0, -600, 1.05], "lin"]], "snd": [["cc0:stinger-pizzicato-short", "strange", 0.6]], "items": [
+     ["group", {"x": 0, "y": -620, "s": 1.35, "items": [["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 60, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 120, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 0, "r": 60, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 0, "r": 120, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}]]}],
+     ["text", {"s": "REMEMBER ME!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "remember"}]]}]},
+  {"type": "toon", "narration": "End of August: fifty-one. And now, reporters follow him everywhere. Before the game. After the game. One of them asks: who's your favorite female singer? He says: I don't have one. And the man wants to write down Doris Day. And Roger says: how could you write Doris Day, when I tell you, I don't have a favorite?!", "chapter": "Doris Day", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "snd": [["crack", "fifty-one", 0.6], ["cc0:typing-clicks-3s", "follow", 0.5]], "items": [
+     ["mar", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["everywhere", "cover"]], "face": [[0, "happy"], ["everywhere", "worry"]]}],
+     ["rp1", {"x": -640, "s": 1.02, "pose": "read", "face": "happy", "at": "follow", "pop": 1}],
+     ["rp2", {"x": 640, "s": 1.02, "pose": "point", "face": "happy", "at": "everywhere", "pop": 1, "flip": 1}],
+     ["rp3", {"x": -960, "s": 1.0, "pose": "yell", "face": "happy", "at": "before", "pop": 1}],
+     ["rp4", {"x": 960, "s": 1.0, "pose": "read", "face": "happy", "at": "after", "pop": 1, "flip": 1}],
+     ["text", {"s": "51!", "x": 0, "y": -1090, "px": 300, "col": "good", "pop": 1, "at": "fifty-one", "to": "follow"}]]},
+    {"at": "one", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "singer", 0.5]], "items": [
+     ["rp1", {"x": -460, "s": 1.08, "pose": "read", "face": "focus"}],
+     ["mar", {"x": 500, "s": 1.12, "pose": [[0, "stand"], ["don't", "shrug"]], "face": [[0, "shock"], ["don't", "flat"]], "flip": 1}],
+     ["bubble", {"s": "FAVORITE|SINGER?", "x": 0, "y": -1110, "px": 118, "pop": 1, "at": "singer", "tail": -1}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "snd": [["cc0:pencil-write", "write", 0.7]], "items": [
+     ["rp1", {"x": -460, "s": 1.12, "pose": "read", "face": "smug"}],
+     ["stage", {"x": 380, "y": -240, "w": 800, "h": 560, "col": "#FFF6E2"}],
+     ["text", {"s": "SINGER:", "x": 380, "y": -620, "px": 110, "col": "#26232F", "sw": 0, "pop": 0}],
+     ["text", {"s": "DORIS DAY", "x": 380, "y": -430, "px": 118, "col": "#C2322B", "sw": 0, "pop": 0, "at": "doris"}]]},
+    {"at": "and#3", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "hit": "doris#2", "snd": [["cc0:error-buzz-soft", "doris#2", 0.5]], "items": [
+     ["mar", {"x": 0, "s": 1.9, "pose": "stand", "face": "angry", "y": 760}],
+     ["text", {"s": "DORIS DAY?!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "doris#2"}]]}]},
+  {"type": "toon", "narration": "A newspaper in Japan sends a list, with eighteen questions. After five or six, he says: this is driving me nuts. In the restaurant, he can't eat his sandwich in peace. And in church, right in the middle of Mass, people ask for his autograph.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "cam": [0, -600, 0.94], "hit": "nuts", "snd": [["cc0:page-turn", "list", 0.6], ["cc0:stinger-pizzicato-short", "nuts", 0.5]], "items": [
+     ["mar", {"x": -420, "s": 1.1, "pose": [[0, "read"], ["nuts", "scrub"]], "face": [[0, "focus"], ["nuts", "scream"]]}],
+     ["stage", {"x": 520, "y": -20, "w": 620, "h": 1000, "col": "#F4F6FB"}],
+     ["stage", {"x": 480, "y": -110, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -162, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -214, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -266, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -318, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -370, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -422, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -474, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -526, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -578, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -630, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -682, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -734, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -786, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -838, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["stage", {"x": 480, "y": -890, "w": 420, "h": 18, "col": "#8A94A8"}],
+     ["text", {"s": "18 QUESTIONS", "x": -400, "y": -1090, "px": 140, "col": "cap", "pop": 1, "at": "eighteen"}]]},
+    {"at": "in#2", "bg": {"place": "room", "wall": "#A8443A", "floor": "#5A2420", "window": -820}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "can't", 0.5], ["cc0:pop-2", "peace", 0.5]], "items": [
+     ["mac", {"x": 0, "s": 1.06, "pose": "sit", "face": [[0, "happy"], ["can't", "worry"]], "y": -60}],
+     ["table", {"x": 0, "y": 60, "w": 900, "h": 320, "col": "#8A5A34"}],
+     ["group", {"x": 0, "y": -262, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 280, "h": 50, "col": "#D9A15A"}], ["stage", {"x": 0, "y": -44, "w": 300, "h": 26, "col": "#5A9A5A"}], ["stage", {"x": 0, "y": -66, "w": 290, "h": 30, "col": "#C2543A"}], ["stage", {"x": 0, "y": -92, "w": 280, "h": 60, "col": "#D9A15A"}]]}],
+     ["fa1", {"x": -760, "s": 1.0, "pose": "point", "face": "happy", "at": "can't", "pop": 1}],
+     ["fa3", {"x": 760, "s": 1.0, "pose": "wave", "face": "happy", "at": "peace", "pop": 1, "flip": 1}]]},
+    {"at": "and", "bg": {"place": "room", "wall": "#4A3A6A", "floor": "#2A2040"}, "cam": [0, -600, 0.94], "snd": [["cc0:success-bell", "church", 0.4], ["cc0:question", "autograph", 0.5]], "items": [
+     ["group", {"x": -760, "y": -330, "items": [["patch", {"x": 0, "y": -520, "w": 150, "h": 190, "col": "#C9A03A"}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 530, "col": "#C9A03A"}]]}],
+     ["group", {"x": 0, "y": -330, "items": [["patch", {"x": 0, "y": -520, "w": 150, "h": 190, "col": "#3A7AC8"}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 530, "col": "#3A7AC8"}]]}],
+     ["group", {"x": 760, "y": -330, "items": [["patch", {"x": 0, "y": -520, "w": 150, "h": 190, "col": "#C2543A"}], ["stage", {"x": 0, "y": 0, "w": 300, "h": 530, "col": "#C2543A"}]]}],
+     ["mac", {"x": -120, "s": 1.1, "pose": [[0, "stand"], ["autograph", "omg"]], "face": [[0, "focus"], ["autograph", "shock"]]}],
+     ["kd1", {"x": 420, "s": 0.84, "pose": "hold", "face": "happy", "at": "people", "pop": 1, "flip": 1}],
+     ["text", {"s": "NOW?!", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "autograph"}]]}]},
+  {"type": "toon", "narration": "And then there's the mail. One fan writes: I'd hate to see a bum like Maris, break Babe's great record. Even Babe Ruth's widow says: I hope he doesn't do it. And in his own stadium, when he doesn't hit one out? They boo.", "shots": [
+    {"bg": {"place": "room", "wall": "#7A4A62", "floor": "#3E2434", "window": 820, "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:paper-handle-1", "mail", 0.6], ["cc0:pencil-write", "writes", 0.5]], "items": [
+     ["mah", {"x": -520, "s": 1.08, "pose": "read", "face": [[0, "flat"], ["bum", "sad"]]}],
+     ["stage", {"x": 420, "y": -100, "w": 1100, "h": 760, "col": "#FFF6E2"}],
+     ["text", {"s": "A BUM LIKE", "x": 420, "y": -640, "px": 130, "col": "#26232F", "sw": 0, "pop": 0, "at": "bum"}],
+     ["text", {"s": "MARIS", "x": 420, "y": -460, "px": 200, "col": "#C2322B", "sw": 0, "pop": 0, "at": "maris"}],
+     ["text", {"s": "- A FAN", "x": 560, "y": -240, "px": 80, "col": "#26232F", "sw": 0, "pop": 0, "at": "maris"}]]},
+    {"at": "even", "bg": {"place": "plain", "cols": ["#F0628E", "#6A1238"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "hope", 0.5]], "items": [
+     ["wid", {"x": 0, "s": 1.1, "pose": [[0, "stand"], ["hope", "cross"]], "face": [[0, "flat"], ["hope", "smug"]]}],
+     ["bubble", {"s": "I HOPE HE|DOESN'T.", "x": 560, "y": -1030, "px": 140, "pop": 1, "at": "hope", "tail": -1}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "flash": 1}, "cam": [0, -600, 0.91], "hit": "boo", "snd": [["cc0:downlifter-2s", "boo", 0.6]], "items": [
+     ["fa1", {"x": -900, "s": 0.9, "pose": "yell", "face": "angry", "y": -20}],
+     ["fa2", {"x": -450, "s": 0.9, "pose": "yell", "face": "angry", "y": -20}],
+     ["fa3", {"x": 0, "s": 0.9, "pose": "yell", "face": "angry", "y": -20}],
+     ["fa4", {"x": 450, "s": 0.9, "pose": "yell", "face": "angry", "y": -20}],
+     ["fa5", {"x": 900, "s": 0.9, "pose": "yell", "face": "angry", "y": -20}],
+     ["text", {"s": "BOOOOO!", "x": 0, "y": -1090, "px": 280, "col": "bad", "pop": 1, "at": "boo"}]]}]},
+  {"type": "toon", "narration": "And that's when it happens. His hair comes out, in clumps. His wife says: he looks like a bird, that's losing its feathers. He hides in the training room, so nobody can find him. And one day, he says to Mantle: I'm going nuts, Mick. I can't stand much more of this.", "shots": [
+    {"bg": {"place": "room", "wall": "#7FA8A8", "floor": "#3E5A5E"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:paper-rip", "hair", 0.4]], "items": [
+     ["mat", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["hair", "scrub"]], "face": [[0, "tired"], ["hair", "shock"]]}],
+     ["group", {"x": -150, "y": [[0, -900], ["hair", -900], ["clumps", -8]], "at": "hair", "items": [["patch", {"x": 0, "y": 0, "w": 46, "h": 24, "col": "#8A5A2A"}], ["patch", {"x": 24, "y": -14, "w": 34, "h": 18, "col": "#8A5A2A"}], ["patch", {"x": -22, "y": -12, "w": 30, "h": 16, "col": "#6E4520"}]]}],
+     ["group", {"x": 160, "y": [[0, -900], ["clumps", -900], ["clumps+.7", -4]], "at": "clumps", "items": [["patch", {"x": 0, "y": 0, "w": 46, "h": 24, "col": "#8A5A2A"}], ["patch", {"x": 24, "y": -14, "w": 34, "h": 18, "col": "#8A5A2A"}], ["patch", {"x": -22, "y": -12, "w": 30, "h": 16, "col": "#6E4520"}]]}]]},
+    {"at": "his#2", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "bird", 0.5]], "items": [
+     ["pat", {"x": -460, "s": 1.06, "pose": [[0, "stand"], ["bird", "point"]], "face": [[0, "worry"], ["bird", "shock"]]}],
+     ["mat", {"x": 160, "s": 1.1, "pose": "stand", "face": "tired", "flip": 1}],
+     ["bird", {"x": 700, "y": -560, "s": 1.4, "at": "bird", "pop": 1}],
+     ["text", {"s": "A BIRD?!", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "bird"}]]},
+    {"at": "he#2", "bg": {"place": "dark", "col": "#7FA8A8"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.05], "lin"]], "snd": [["cc0:switch-1", "hides", 0.6]], "items": [
+     ["mat", {"x": 0, "s": 1.04, "pose": "sit", "face": "sad", "y": -60}],
+     ["stage", {"x": 0, "y": 0, "w": 520, "h": 170, "col": "#5A6478"}],
+     ["text", {"s": "NOBODY HERE!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "nobody"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "hit": "nuts", "snd": [["cc0:stinger-serious-low", "nuts", 0.6]], "items": [
+     ["mat", {"x": -620, "s": 1.08, "pose": [[0, "think"], ["nuts", "scrub"]], "face": [[0, "tired"], ["nuts", "scream"]]}],
+     ["mic", {"x": 600, "s": 1.1, "pose": "stand", "face": "worry", "flip": 1}],
+     ["bubble", {"s": "I'M GOING NUTS,|MICK!", "x": 40, "y": -1090, "px": 115, "pop": 1, "at": "nuts", "tail": -1}]]}]},
+  {"type": "toon", "narration": "And then, he loses his partner, too. September. Mickey Mantle has fifty-four. And then comes an infection, in his hip. He's out. He lands in the hospital. And from now on, Roger's alone. One man, against a ghost. And against the calendar.", "chapter": "Game 154", "shots": [
+    {"bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "fifty-four", 0.4], ["cc0:error-buzz-soft", "infection", 0.6]], "items": [
+     ["mic", {"x": 0, "s": 1.14, "pose": [[0, "point"], ["infection", "think"]], "face": [[0, "happy"], ["infection", "hurt"]]}],
+     ["text", {"s": "54", "x": -640, "y": -480, "px": 420, "col": "good", "at": "fifty-four", "pop": 1, "to": "infection"}],
+     ["text", {"s": "OUCH.", "x": 0, "y": -1090, "px": 240, "col": "bad", "pop": 1, "at": "infection"}]]},
+    {"at": "he's", "bg": {"place": "room", "wall": "#A8C4CE", "floor": "#5A7480"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:downlifter-2s", "out", 0.6]], "items": [
+     ["bed", {"x": 0, "y": 0, "s": 1.35}],
+     ["mnb", {"x": -40, "s": 1.0, "pose": "lie", "face": "hurt", "y": -330}],
+     ["text", {"s": "OUT!", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "out"}]]},
+    {"at": "and#3", "bg": {"place": "dark", "col": "#8FB8E8"}, "cam": [0, -600, 0.94], "snd": [["cc0:swell-soft-3s", "alone", 0.5], ["cc0:clock-tick", "calendar", 0.6]], "items": [
+     ["mar", {"x": -560, "s": 1.08, "pose": "cross", "face": "focus"}],
+     ["rut", {"x": 20, "s": 1.12, "pose": "hips", "face": "smug", "a": 0.6, "at": "ghost", "pop": 1, "flip": 1}],
+     ["calendar", {"x": 640, "y": -420, "s": 1.15, "top": "GAME", "big": "154", "at": "calendar", "pop": 1}],
+     ["text", {"s": "ALONE", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "alone", "to": "against#2"}]]}]},
+  {"type": "toon", "narration": "September twentieth. Game a hundred fifty-four. The last day, that counts. He has fifty-eight. He needs two, to catch the Babe. And of all the cities in America, they're playing in Baltimore. The city, where Babe Ruth was born.", "shots": [
+    {"bg": {"place": "diamond", "time": "night"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stamp-thud", "fifty-four", 0.6]], "items": [
+     ["mrr", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["last", "bat"]], "face": "focus"}],
+     ["text", {"s": "GAME 154", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "fifty-four"}]]},
+    {"at": "he", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "fifty-eight", 0.5], ["cc0:pop-2", "two", 0.5]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "MARIS", "v": "58", "at": "fifty-eight", "pop": 1}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "RUTH", "v": "60", "at": "two", "pop": 1}]]},
+    {"at": "and", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "hit": "babe#2", "snd": [["cc0:stinger-pizzicato-short", "babe#2", 0.6]], "items": [
+     ["mrr", {"x": -440, "s": 1.1, "pose": "stand", "face": [[0, "focus"], ["born", "shock"]]}],
+     ["rut", {"x": 440, "s": 1.14, "pose": "arms", "face": "happy", "a": 0.6, "at": "babe#2", "pop": 1, "flip": 1}],
+     ["text", {"s": "BALTIMORE", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "baltimore", "to": "babe#2"}],
+     ["text", {"s": "WELCOME!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "city"}]]}]},
+  {"type": "toon", "narration": "Third inning. And... it's gone! Fifty-nine! Only one more. Seventh inning. He hits another one. High. Far. But right at the wall, somebody catches it. Ninth inning. His last chance. And in comes a man, who throws the strangest pitch in baseball: the knuckleball. It wobbles, like a drunk butterfly.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "it's", "snd": [["crack", "it's", 1], ["crowd", "gone", 0.6]], "items": [
+     ["mrr", {"x": -240, "s": 1.12, "pose": [[0, "bat"], ["it's", "swing"]], "face": [[0, "focus"], ["it's", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["it's", "only", [-60, -420], [1200, -1080], 240]}],
+     ["text", {"s": "59!", "x": 0, "y": -1090, "px": 300, "col": "good", "pop": 1, "at": "fifty-nine"}]]},
+    {"at": "seventh", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["crack", "hits", 0.9], ["cc0:dry-thud", "catches", 0.6]], "items": [
+     ["stage", {"x": 700, "y": 0, "w": 900, "h": 420, "col": "#1F6A44"}],
+     ["ofi", {"x": 420, "s": 1.04, "pose": [[0, "run"], ["catches", "grab"]], "face": [[0, "focus"], ["catches", "happy"]], "y": -10, "flip": 1}],
+     ["ball", {"kind": "baseball", "size": 60, "spin": 6, "trail": 1, "fly": ["hits", "catches", [-1100, -500], [330, -700], 420]}],
+     ["text", {"s": "NOOO!", "x": 0, "y": -1090, "px": 250, "col": "bad", "pop": 1, "at": "catches"}]]},
+    {"at": "ninth", "bg": {"place": "diamond", "time": "night"}, "cam": [[0, [0, -600, 0.95]], ["end", [0, -600, 1.08], "lin"]], "snd": [["cc0:swell-soft-3s", "last", 0.5]], "items": [
+     ["mrr", {"x": 0, "s": 1.14, "pose": "bat", "face": "focus"}],
+     ["text", {"s": "LAST CHANCE", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "last"}]]},
+    {"at": "and#2", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:whoosh-soft", "wobbles", 0.6]], "items": [
+     ["wil", {"x": -460, "s": 1.1, "pose": [[0, "windup"], ["knuckleball", "throw"]], "face": "smug"}],
+     ["ball", {"kind": "baseball", "size": 64, "spin": 2, "x": [["knuckleball", -300], ["end", 900]], "y": [["knuckleball", -640], ["wobbles", -420], ["wobbles+.5", -860], ["wobbles+1", -380], ["wobbles+1.5", -800], ["end", -500]], "at": "knuckleball"}],
+     ["text", {"s": "KNUCKLEBALL!", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "knuckleball"}]]}]},
+  {"type": "toon", "narration": "The ball hits his bat, and just rolls away. He's out. The hundred fifty-four games are over. The umpire looks at him, and says: you gave it a good try, son. But there are eight games left. And Roger keeps swinging.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "plate": 1}, "cam": [0, -600, 0.94], "hit": "hits", "snd": [["cc0:impact-wood-light", "hits", 0.8], ["cc0:downlifter-2s", "out", 0.6]], "items": [
+     ["mrr", {"x": -240, "s": 1.12, "pose": [[0, "swing"], ["out", "shrug"]], "face": [[0, "focus"], ["out", "sad"]]}],
+     ["ball", {"kind": "baseball", "size": 64, "spin": 6, "x": [["hits", 0], ["away", 760]], "y": [["hits", -400], ["bat", -40], ["away", -40]], "at": "hits"}],
+     ["text", {"s": "OUT.", "x": 0, "y": -1090, "px": 270, "col": "bad", "pop": 1, "at": "out"}]]},
+    {"at": "umpire", "bg": {"place": "diamond", "time": "night"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-2", "gave", 0.5]], "items": [
+     ["ump", {"x": -620, "s": 1.08, "pose": "point", "face": "flat"}],
+     ["mrr", {"x": 600, "s": 1.08, "pose": "stand", "face": "sad", "flip": 1}],
+     ["bubble", {"s": "YOU GAVE IT A|GOOD TRY, SON.", "x": 20, "y": -1090, "px": 115, "pop": 1, "at": "gave", "tail": -1}]]},
+    {"at": "but", "bg": {"place": "diamond", "plate": 1}, "cam": [0, -600, 0.94], "snd": [["cc0:clock-tick", "eight", 0.5], ["cc0:whoosh-short", "swinging", 0.6]], "items": [
+     ["mar", {"x": -60, "s": 1.14, "pose": [[0, "bat"], ["swinging", "swing"]], "face": "focus"}],
+     ["text", {"s": "8 GAMES LEFT", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "eight"}]]}]},
+  {"type": "toon", "narration": "Six days later: number sixty. He's caught the ghost. And how many people are there, in that giant Yankee Stadium? Nineteen thousand. And the next day, he does something strange. He's one swing away from the record. And he takes the day off. He says, he's too bushed. Too tired.", "chapter": "Sixty-one", "shots": [
+    {"bg": {"place": "diamond", "empty": 26, "plate": 1}, "cam": [0, -600, 0.94], "hit": "sixty", "snd": [["crack", "sixty", 1]], "items": [
+     ["mar", {"x": -240, "s": 1.14, "pose": [[0, "swing"], ["caught", "arms"]], "face": [[0, "yell"], ["caught", "happy"]]}],
+     ["rut", {"x": 560, "s": 1.08, "pose": [[0, "hips"], ["caught", "omg"]], "face": [[0, "smug"], ["caught", "shock"]], "a": 0.6, "flip": 1}],
+     ["text", {"s": "60!", "x": 0, "y": -1090, "px": 300, "col": "good", "pop": 1, "at": "sixty"}]]},
+    {"at": "and", "bg": {"place": "diamond", "empty": 40}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:question", "how", 0.4], ["cc0:pop-1", "nineteen", 0.4]], "items": [
+     ["text", {"s": "19,401 PEOPLE", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "nineteen"}],
+     ["fa5", {"x": 0, "s": 0.9, "pose": "shrug", "face": "flat", "y": -20}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:question", "strange", 0.5], ["cc0:pop-1", "swing", 0.5]], "items": [
+     ["text", {"s": "60", "x": -620, "y": -420, "px": 420, "col": "good", "at": 0, "pop": 1}],
+     ["arrow", {"a": [-230, -560], "b": [230, -560], "col": "cap", "w": 50, "at": "swing"}],
+     ["text", {"s": "61", "x": 620, "y": -420, "px": 420, "col": "good", "at": "record", "pop": 1}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#5A8A8A", "floor": "#33504E", "window": 780}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:stinger-calm-pad", "off", 0.5]], "items": [
+     ["sofa", {"x": 0, "y": 0, "s": 1.6}],
+     ["mac", {"x": 0, "s": 1.06, "pose": "sit", "face": [[0, "tired"], ["tired", "sleep"]], "y": -70}],
+     ["text", {"s": "DAY OFF", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "off", "to": "bushed"}],
+     ["text", {"s": "ZZZ...", "x": 0, "y": -1090, "px": 240, "col": "cap", "pop": 1, "at": "bushed"}]]}]},
+  {"type": "toon", "narration": "October first. The last game of the season. And now, we need our truck driver. Sal Durante, from Brooklyn. He's got no money, so his girlfriend pays for the tickets. At the stadium, they switch seats. And that's the best trade in baseball history.", "shots": [
+    {"bg": {"place": "diamond", "empty": 26}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:swell-soft-3s", "last", 0.5]], "items": [
+     ["text", {"s": "LAST GAME", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "last"}],
+     ["mar", {"x": 0, "s": 1.1, "pose": "stand", "face": "focus"}]]},
+    {"at": "sal", "bg": {"place": "street", "time": "day"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "sal", 0.4], ["cc0:coin-clink", "tickets", 0.5]], "items": [
+     ["truck", {"x": -420, "y": 0, "s": 1.15, "col": "#C2322B"}],
+     ["sal", {"x": 380, "s": 1.08, "pose": "wave", "face": "happy", "flip": 1}],
+     ["gir", {"x": 820, "s": 1.02, "pose": [[0, "stand"], ["tickets", "hold"]], "face": "happy", "flip": 1}],
+     ["stage", {"x": 900, "y": -1000, "w": 300, "h": 150, "col": "#FFD23A", "at": "tickets", "pop": 1}],
+     ["text", {"s": "TICKET", "x": 900, "y": -1050, "px": 74, "col": "#26232F", "sw": 0, "pop": 0, "at": "tickets"}],
+     ["text", {"s": "SAL, 19", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "sal"}]]},
+    {"at": "at", "bg": {"place": "diamond", "empty": 26}, "cam": [0, -600, 0.94], "hit": "switch", "snd": [["cc0:whoosh-short", "switch", 0.6], ["cc0:success-1", "trade", 0.5]], "items": [
+     ["sal", {"x": [[0, -300], ["switch", -300], ["seats", 300]], "s": 1.06, "pose": "sit", "face": "happy", "y": -60}],
+     ["gir", {"x": [[0, 300], ["switch", 300], ["seats", -300]], "s": 1.02, "pose": "sit", "face": "happy", "y": -60}],
+     ["group", {"x": 0, "y": 40, "items": [["stage", {"x": -560.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -380.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -200.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -20.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 160.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 340.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 520.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 0, "y": 0, "w": 1300, "h": 70, "col": "#1E3A6A"}]]}],
+     ["text", {"s": "SWITCH!", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "switch"}]]}]},
+  {"type": "toon", "narration": "Fourth inning. Two bad pitches. Then comes the third one. Roger swings. It flies. Toward right field. Toward the seats. Toward Sal. He jumps up, reaches out. And the ball lands right in his hand. Sixty-one!", "shots": [
+    {"bg": {"place": "diamond", "empty": 26, "plate": 1}, "cam": [0, -600, 0.94], "hit": "swings", "snd": [["cc0:whoosh-short", "third", 0.5], ["crack", "swings", 1]], "items": [
+     ["sta", {"x": 620, "s": 1.0, "pose": [[0, "windup"], ["third", "throw"]], "face": "focus", "flip": 1}],
+     ["mar", {"x": -420, "s": 1.14, "pose": [[0, "bat"], ["swings", "swing"]], "face": [[0, "focus"], ["swings", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["third", "swings", [480, -640], [-260, -480], 30]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["swings", "end", [-240, -480], [1200, -1100], 260]}]]},
+    {"at": "it", "bg": {"place": "plain", "cols": ["#8FD0F0", "#4E9AD0"]}, "cam": [0, -600, 0.94], "snd": [["crowd", "flies", 0.7]], "items": [
+     ["ball", {"kind": "baseball", "size": 150, "spin": 8, "trail": 1, "fly": [0, "end", [-1100, -300], [900, -700], 420]}],
+     ["text", {"s": "GO... GO...", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "right"}]]},
+    {"at": "he", "bg": {"place": "diamond", "empty": 26, "flash": 1}, "cam": [0, -600, 0.94], "hit": "lands", "snd": [["cc0:dry-thud", "lands", 0.8], ["crowd", "sixty-one", 1], ["cc0:stinger-win-brass", "sixty-one", 0.7]], "items": [
+     ["sal", {"x": 0, "s": 1.14, "pose": [[0, "sit"], ["jumps", "grab"], ["sixty-one", "cheer"]], "face": [[0, "shock"], ["sixty-one", "scream"]]}],
+     ["gir", {"x": -560, "s": 1.02, "pose": [[0, "stand"], ["sixty-one", "cheer"]], "face": [[0, "shock"], ["sixty-one", "happy"]]}],
+     ["group", {"x": 0, "y": 40, "items": [["stage", {"x": -560.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -380.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -200.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": -20.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 160.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 340.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 520.0, "y": -60, "w": 150, "h": 230, "col": "#2F5FA8"}], ["stage", {"x": 0, "y": 0, "w": 1300, "h": 70, "col": "#1E3A6A"}]]}],
+     ["ball", {"kind": "baseball", "size": 70, "spin": 8, "trail": 1, "fly": ["jumps", "lands", [1100, -1300], [150, -880], 80], "to": "sixty-one"}],
+     ["text", {"s": "61!!!", "x": 640, "y": -820, "px": 300, "col": "good", "pop": 1, "at": "sixty-one"}]]}]},
+  {"type": "toon", "narration": "Roger Maris runs around the bases. Head down. Like always. He wants to go and sit down. But his teammates won't let him. They push him back out. Wave, Roger! So he waves. Twenty-three thousand people see it. In a stadium, that was two thirds empty.", "shots": [
+    {"bg": {"place": "diamond", "empty": 26}, "cam": [0, -600, 0.94], "snd": [["crowd", "runs", 0.6]], "items": [
+     ["group", {"x": 700, "y": 20, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 230, "h": 60, "col": "#F4F6FB"}]]}],
+     ["mar", {"x": [[0, -1050], ["end", 520]], "s": 1.1, "pose": "run", "face": "shy"}],
+     ["text", {"s": "61", "x": 0, "y": -1090, "px": 260, "col": "good", "pop": 1, "at": "bases"}]]},
+    {"at": "he", "bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "hit": "push", "snd": [["cc0:whoosh-soft", "push", 0.6]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 2100, "h": 150, "col": "#6B4326"}],
+     ["mar", {"x": 60, "s": 1.1, "pose": [[0, "walk"], ["push", "omg"]], "face": [[0, "shy"], ["push", "shock"]], "y": -10}],
+     ["tm2", {"x": -420, "s": 1.08, "pose": "push", "face": "happy", "at": "won't", "pop": 1}],
+     ["tm1", {"x": -800, "s": 1.04, "pose": "push", "face": "happy", "at": "won't+.2", "pop": 1}],
+     ["text", {"s": "GET OUT THERE!", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "push"}]]},
+    {"at": "wave", "bg": {"place": "diamond", "empty": 40}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:stinger-win-strings", "waves", 0.5]], "items": [
+     ["mar", {"x": 0, "s": 1.14, "pose": "wave", "face": "shy"}],
+     ["text", {"s": "23,154", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "twenty-three"}]]}]},
+  {"type": "toon", "narration": "And Sal? The police take him to the locker room. He holds out the ball. Here, it's yours. And Roger Maris, after this whole horrible year, says: keep it, kid. Make yourself some money. And he does. A restaurant owner pays him five thousand dollars. And then? He gives the ball back to Roger.", "chapter": "The star that never was", "shots": [
+    {"bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "holds", 0.4]], "items": [
+     ["co1", {"x": -820, "s": 1.06, "pose": "stand", "face": "flat"}],
+     ["sal", {"x": [[0, -560], ["holds", -200]], "s": 1.04, "pose": [[0, "walk"], ["holds", "hold"]], "face": "happy"}],
+     ["ball", {"kind": "baseball", "size": 80, "x": 10, "y": -560, "at": "holds+.2"}],
+     ["mar", {"x": 600, "s": 1.12, "pose": "stand", "face": "flat", "flip": 1}],
+     ["text", {"s": "HERE. IT'S YOURS.", "x": 0, "y": -1090, "px": 180, "col": "cap", "pop": 1, "at": "here"}]]},
+    {"at": "and#2", "bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [0, -600, 0.94], "hit": "keep", "snd": [["cc0:success-bell", "keep", 0.6]], "items": [
+     ["sal", {"x": -480, "s": 1.04, "pose": "hold", "face": [[0, "happy"], ["keep", "shock"]]}],
+     ["ball", {"kind": "baseball", "size": 80, "x": -270, "y": -560}],
+     ["mar", {"x": 460, "s": 1.12, "pose": [[0, "think"], ["keep", "wave"]], "face": [[0, "tired"], ["keep", "happy"]], "flip": 1}],
+     ["bubble", {"s": "KEEP IT, KID!", "x": 20, "y": -1080, "px": 150, "pop": 1, "at": "keep", "tail": 1}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#A8443A", "floor": "#5A2420", "window": -820}, "cam": [0, -600, 0.94], "hit": "five", "snd": [["cc0:cash-register-cha-ching", "five", 0.8]], "items": [
+     ["sal", {"x": -520, "s": 1.04, "pose": "cheer", "face": [[0, "happy"], ["five", "scream"]]}],
+     ["table", {"x": 60, "y": 20, "w": 700, "h": 300, "col": "#8A5A34"}],
+     ["group", {"x": 60, "y": -300, "s": 1.2, "at": "five", "drop": 1, "items": [["bill", {"x": 14, "y": 0, "s": 0.9}], ["bill", {"x": -14, "y": -46, "s": 0.9}], ["bill", {"x": 14, "y": -92, "s": 0.9}], ["bill", {"x": -14, "y": -138, "s": 0.9}], ["bill", {"x": 14, "y": -184, "s": 0.9}], ["bill", {"x": -14, "y": -230, "s": 0.9}], ["bill", {"x": 14, "y": -276, "s": 0.9}]]}],
+     ["gor", {"x": 660, "s": 1.08, "pose": "hold", "face": "happy", "flip": 1}],
+     ["text", {"s": "$5,000", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "five"}]]},
+    {"at": "and#4", "bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "cam": [0, -600, 0.94], "snd": [["cc0:success-2", "back", 0.5]], "items": [
+     ["gor", {"x": -420, "s": 1.08, "pose": "hold", "face": "happy"}],
+     ["ball", {"kind": "baseball", "size": 80, "x": -190, "y": -590}],
+     ["mar", {"x": 420, "s": 1.12, "pose": [[0, "stand"], ["roger#2", "cheer"]], "face": "happy", "flip": 1}],
+     ["text", {"s": "BACK TO ROGER", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "back"}]]}]},
+  {"type": "toon", "narration": "Sal marries his girlfriend. And wedding presents arrive. From Roger Maris. But what about that star? The famous asterisk? Here's the strange thing. It never existed. No official record book ever printed it. There were just two lines. One for Ruth. One for Maris.", "shots": [
+    {"bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "snd": [["cc0:stinger-win-strings", "marries", 0.5], ["cc0:pop-1", "presents", 0.4]], "items": [
+     ["sac", {"x": -260, "s": 1.1, "pose": "cheer", "face": "happy"}],
+     ["gib", {"x": 200, "s": 1.06, "pose": "cheer", "face": "happy", "flip": 1}],
+     ["parcel", {"x": 720, "y": -20, "s": 1.3, "at": "presents", "pop": 1}],
+     ["text", {"s": "JUST MARRIED", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "marries", "to": "roger"}],
+     ["text", {"s": "FROM ROGER", "x": 0, "y": -1090, "px": 190, "col": "cap", "pop": 1, "at": "roger"}]]},
+    {"at": "but", "bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "cam": [[0, [0, -600, 0.92]], ["end", [0, -600, 1.03], "lin"]], "hit": "never", "snd": [["cc0:question", "star", 0.5], ["cc0:pop-2", "never", 0.8]], "items": [
+     ["group", {"x": 0, "y": -620, "s": 1.35, "to": "never", "items": [["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 60, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 120, "items": [["stage", {"x": 0, "y": 150, "w": 86, "h": 300, "col": "#26232F"}]]}], ["group", {"x": 0, "y": 0, "r": 0, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 0, "r": 60, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}], ["group", {"x": 0, "y": 0, "r": 120, "items": [["stage", {"x": 0, "y": 136, "w": 56, "h": 272, "col": "#FFD23A"}]]}]]}],
+     ["text", {"s": "WHERE IS IT?", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "star", "to": "never"}],
+     ["text", {"s": "NEVER THERE.", "x": 0, "y": -560, "px": 260, "col": "bad", "pop": 1, "at": "never"}]]},
+    {"at": "no", "bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:page-turn", "book", 0.6], ["cc0:pencil-write", "maris#2", 0.5]], "items": [
+     ["stage", {"x": 0, "y": -160, "w": 1500, "h": 780, "col": "#FFF6E2"}],
+     ["text", {"s": "HOME RUN RECORD", "x": 0, "y": -800, "px": 110, "col": "#26232F", "sw": 0, "pop": 0}],
+     ["text", {"s": "RUTH   60   (154)", "x": 0, "y": -560, "px": 130, "col": "#26232F", "sw": 0, "pop": 0, "at": "ruth"}],
+     ["text", {"s": "MARIS   61   (162)", "x": 0, "y": -340, "px": 130, "col": "#1F5FA8", "sw": 0, "pop": 0, "at": "maris#2"}]]}]},
+  {"type": "toon", "narration": "And here's the craziest number of all. To hit sixty, Babe Ruth needed six hundred eighty-seven trips to the plate. And Roger Maris? Six hundred eighty-four. He had more games. But to reach sixty, he needed fewer chances. He wasn't slower. He was faster.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "snd": [["cc0:question", "craziest", 0.4], ["cc0:pop-1", "eighty-seven", 0.5]], "items": [
+     ["rut", {"x": 560, "s": 1.12, "pose": "hips", "face": "smug", "a": 0.6, "flip": 1}],
+     ["board", {"x": -420, "y": -420, "w": 860, "h": 580, "label": "RUTH", "v": "687", "at": "eighty-seven", "pop": 1}],
+     ["text", {"s": "TRIPS TO THE PLATE", "x": 0, "y": -1090, "px": 165, "col": "cap", "pop": 1, "at": "trips"}]]},
+    {"at": "and#2", "bg": {"place": "plain", "cols": ["#3A5AA8", "#101C40"]}, "cam": [0, -600, 0.94], "hit": "eighty-four", "snd": [["cc0:stinger-hit-short", "eighty-four", 0.7]], "items": [
+     ["board", {"x": -500, "y": -420, "w": 820, "h": 560, "label": "RUTH", "v": "687"}],
+     ["board", {"x": 500, "y": -420, "w": 820, "h": 560, "label": "MARIS", "v": "684", "at": "eighty-four", "pop": 1}],
+     ["text", {"s": "684!", "x": 0, "y": -1090, "px": 230, "col": "good", "pop": 1, "at": "eighty-four"}]]},
+    {"at": "he", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "hit": "faster", "snd": [["cc0:whoosh-long-2s", "slower", 0.5], ["cc0:success-3", "faster", 0.6]], "items": [
+     ["rut", {"x": [[0, -900], ["end", -240]], "s": 1.08, "pose": "run", "face": "shock", "a": 0.65}],
+     ["mar", {"x": [[0, -760], ["end", 420]], "s": 1.08, "pose": "run", "face": "happy"}],
+     ["group", {"x": 860, "y": 0, "items": [["stage", {"x": -20, "y": 0, "w": 34, "h": 900, "col": "#F4F6FB"}], ["stage", {"x": 35, "y": -840, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 105, "y": -840, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 175, "y": -840, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 245, "y": -840, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 35, "y": -770, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 105, "y": -770, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 175, "y": -770, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 245, "y": -770, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 35, "y": -700, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 105, "y": -700, "w": 70, "h": 70, "col": "#26232F"}], ["stage", {"x": 175, "y": -700, "w": 70, "h": 70, "col": "#F4F6FB"}], ["stage", {"x": 245, "y": -700, "w": 70, "h": 70, "col": "#26232F"}]]}],
+     ["text", {"s": "FASTER!", "x": 0, "y": -1090, "px": 250, "col": "good", "pop": 1, "at": "faster"}]]}]},
+  {"type": "toon", "narration": "But nobody talks about that. Years later, he's selling beer, in Florida. And he says: do you know what I have to show, for sixty-one home runs? Nothing. Exactly nothing. In {1984|nineteen eighty-four}, the Yankees finally put up a plaque, and retire his number. The next year, he dies. He's fifty-one.", "chapter": "Nothing. Exactly nothing.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A7A5E", "floor": "#33463A"}, "cam": [0, -600, 0.94], "snd": [["cc0:coin-clink", "beer", 0.5]], "items": [
+     ["table", {"x": 420, "y": 20, "w": 900, "h": 300, "col": "#8A5A34"}],
+     ["group", {"x": 200, "y": -286, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 150, "h": 300, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -290, "w": 60, "h": 130, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -410, "w": 72, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -70, "w": 150, "h": 140, "col": "#FFF6E2"}], ["text", {"s": "BEER", "x": 0, "y": -115, "px": 58, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 420, "y": -286, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 150, "h": 300, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -290, "w": 60, "h": 130, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -410, "w": 72, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -70, "w": 150, "h": 140, "col": "#FFF6E2"}], ["text", {"s": "BEER", "x": 0, "y": -115, "px": 58, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["group", {"x": 640, "y": -286, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 150, "h": 300, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -290, "w": 60, "h": 130, "col": "#8A4A1A"}], ["stage", {"x": 0, "y": -410, "w": 72, "h": 34, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -70, "w": 150, "h": 140, "col": "#FFF6E2"}], ["text", {"s": "BEER", "x": 0, "y": -115, "px": 58, "col": "#26232F", "sw": 0, "pop": 0}]]}],
+     ["old", {"x": -420, "s": 1.1, "pose": "stand", "face": "flat"}],
+     ["text", {"s": "FLORIDA", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "florida"}]]},
+    {"at": "and", "bg": {"place": "dark", "col": "#5A78C8"}, "cam": [0, -640, 0.9], "hit": "nothing", "snd": [["cc0:stinger-serious-low", "nothing", 0.6]], "items": [
+     ["old", {"x": 0, "s": 1.9, "pose": "stand", "face": [[0, "flat"], ["nothing", "sad"]], "y": 760}],
+     ["text", {"s": "NOTHING.", "x": 0, "y": -1090, "px": 270, "col": "cap", "pop": 1, "at": "nothing"}]]},
+    {"at": "in#2", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.0], "lin"]], "snd": [["crowd", "plaque", 0.6], ["cc0:stinger-calm-pad", "dies", 0.5]], "items": [
+     ["group", {"x": 360, "y": 20, "s": 1.15, "items": [["stage", {"x": 0, "y": 0, "w": 760, "h": 860, "col": "#8A94A8"}], ["stage", {"x": 0, "y": -50, "w": 640, "h": 740, "col": "#B07A3A"}], ["text", {"s": "9", "x": 0, "y": -330, "px": 400, "col": "#FFE7A8", "sw": 0, "pop": 0}], ["text", {"s": "ROGER MARIS", "x": 0, "y": -160, "px": 68, "col": "#FFE7A8", "sw": 0, "pop": 0}]]}],
+     ["old", {"x": -520, "s": 1.08, "pose": [[0, "stand"], ["number", "wave"]], "face": [[0, "shy"], ["number", "happy"]]}],
+     ["text", {"s": "1984", "x": 0, "y": -1090, "px": 230, "col": "cap", "pop": 1, "at": "1984"}]]}]},
+  {"type": "toon", "narration": "Six years after that, baseball erases one of the two lines. Ruth's line. Now, there's only one record. And it belongs to Roger Maris. But he never finds out. {1998|nineteen ninety-eight}. Mark McGwire is about to break it. And before the game, he takes Roger's old bat, and hugs it. Later, he admits, that he took steroids.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D8B47A", "#6B4A24"]}, "cam": [[0, [0, -600, 0.94]], ["end", [0, -600, 1.0], "lin"]], "hit": "lines", "snd": [["cc0:pencil-write", "erases", 0.7], ["cc0:success-bell", "belongs", 0.5]], "items": [
+     ["stage", {"x": 0, "y": -160, "w": 1500, "h": 780, "col": "#FFF6E2"}],
+     ["text", {"s": "HOME RUN RECORD", "x": 0, "y": -800, "px": 110, "col": "#26232F", "sw": 0, "pop": 0}],
+     ["text", {"s": "RUTH   60   (154)", "x": 0, "y": -560, "px": 130, "col": "#26232F", "sw": 0, "pop": 0, "to": "lines"}],
+     ["text", {"s": "MARIS   61   (162)", "x": 0, "y": -340, "px": 130, "col": "#1F5FA8", "sw": 0, "pop": 0, "to": "only"}],
+     ["text", {"s": "MARIS   61", "x": 0, "y": -450, "px": 220, "col": "#1F8A4A", "sw": 0, "pop": 0, "at": "only"}],
+     ["text", {"s": "FINALLY!", "x": 0, "y": -1090, "px": 210, "col": "cap", "pop": 1, "at": "belongs"}]]},
+    {"at": "but", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.0], "lin"]], "snd": [["cc0:stinger-calm-pad", "never", 0.5]], "items": [
+     ["tree", {"x": -820, "y": -60, "s": 1.2}],
+     ["group", {"x": 160, "y": 0, "s": 1.1, "items": [["patch", {"x": 0, "y": -640, "w": 330, "h": 210, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 0, "w": 660, "h": 650, "col": "#8A94A8"}], ["stage", {"x": 0, "y": 30, "w": 780, "h": 60, "col": "#5A6478"}], ["text", {"s": "9", "x": 0, "y": -300, "px": 420, "col": "#26232F", "sw": 0, "pop": 0}]]}]]},
+    {"at": "1998", "bg": {"place": "diamond"}, "cam": [0, -600, 0.94], "snd": [["cc0:pop-1", "takes", 0.5], ["cc0:stinger-win-strings", "hugs", 0.4]], "items": [
+     ["mcg", {"x": 0, "s": 1.2, "pose": [[0, "stand"], ["hugs", "cross"]], "face": [[0, "focus"], ["hugs", "happy"]]}],
+     ["group", {"x": 150, "y": -420, "s": 1.4, "at": "takes", "pop": 1, "items": [["bat", {"x": 0, "y": 0, "r": 20, "col": "#D9A15A"}]]}],
+     ["text", {"s": "1998", "x": 0, "y": -1090, "px": 220, "col": "cap", "pop": 1, "at": "1998", "to": "hugs"}],
+     ["text", {"s": "ROGER'S BAT", "x": 0, "y": -1090, "px": 200, "col": "cap", "pop": 1, "at": "hugs"}]]},
+    {"at": "later", "bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "cam": [0, -640, 0.9], "hit": "steroids", "snd": [["cc0:error-buzz-soft", "steroids", 0.6]], "items": [
+     ["mcg", {"x": 0, "s": 1.9, "pose": "stand", "face": "sad", "y": 760}],
+     ["text", {"s": "STEROIDS", "x": 0, "y": -1090, "px": 230, "col": "bad", "pop": 1, "at": "steroids"}]]}]},
+  {"type": "toon", "narration": "And in {2022|twenty twenty-two}, Aaron Judge hits number sixty-two. And Roger's son writes: now we can celebrate, a clean home run king! So, what do you think? Eight extra games: does the record still count? Tell me in the comments. And if your hair's falling out right now: maybe, you're just too good.", "shots": [
+    {"bg": {"place": "diamond", "time": "night", "flash": 1}, "cam": [0, -600, 0.94], "hit": "hits", "snd": [["crack", "hits", 1], ["crowd", "sixty-two", 0.9]], "items": [
+     ["jud", {"x": -160, "s": 1.2, "pose": [[0, "bat"], ["hits", "swing"]], "face": [[0, "focus"], ["hits", "yell"]]}],
+     ["ball", {"kind": "baseball", "size": 46, "spin": 9, "trail": 1, "fly": ["hits", "end", [0, -460], [1200, -1100], 250]}],
+     ["text", {"s": "62!", "x": 0, "y": -1090, "px": 300, "col": "good", "pop": 1, "at": "sixty-two"}]]},
+    {"at": "roger's", "bg": {"place": "pitch", "stands": 0, "ads": 0, "box": 0}, "cam": [0, -600, 0.94], "snd": [["cc0:success-1", "clean", 0.5]], "items": [
+     ["son", {"x": -300, "s": 1.1, "pose": "cheer", "face": "happy"}],
+     ["bubble", {"s": "A CLEAN HOME|RUN KING!", "x": 460, "y": -1040, "px": 135, "pop": 1, "at": "clean", "tail": -1}]]},
+    {"at": "so", "bg": "plain", "cam": [0, -640, 0.9], "snd": [["cc0:question", "count", 0.5]], "items": [
+     ["host", {"x": -460, "y": 40, "size": 860, "at": 0, "pop": 1}],
+     ["bubble", {"s": "DOES IT|COUNT?", "x": 460, "y": -1000, "px": 170, "pop": 1, "tail": -1, "at": "count"}]]},
+    {"at": "and#3", "bg": {"place": "room", "wall": "#4A5A78", "floor": "#2C364A", "lockers": "#6A7CA0"}, "cam": [[0, [0, -600, 0.93]], ["end", [0, -600, 1.02], "lin"]], "snd": [["cc0:paper-rip", "falling", 0.3], ["cc0:stinger-win-brass", "good", 0.5]], "items": [
+     ["mat", {"x": 0, "s": 1.14, "pose": [[0, "scrub"], ["maybe", "hips"]], "face": [[0, "shock"], ["maybe", "smug"]]}],
+     ["group", {"x": -170, "y": [[0, -900], ["falling", -900], ["falling+.7", -8]], "at": "falling", "items": [["patch", {"x": 0, "y": 0, "w": 46, "h": 24, "col": "#8A5A2A"}], ["patch", {"x": 24, "y": -14, "w": 34, "h": 18, "col": "#8A5A2A"}], ["patch", {"x": -22, "y": -12, "w": 30, "h": 16, "col": "#6E4520"}]]}],
+     ["text", {"s": "TOO GOOD.", "x": 0, "y": -1090, "px": 250, "col": "cap", "pop": 1, "at": "good"}]]}]}
+ ]
+}
