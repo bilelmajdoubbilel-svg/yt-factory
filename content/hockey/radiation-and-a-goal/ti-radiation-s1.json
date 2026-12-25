@@ -5,70 +5,869 @@
  "id": "ti-radiation-s1",
  "title": "Cancer Treatment at Breakfast. GOAL at Night. #shorts",
  "summary": "2 March 1993: Mario Lemieux had his last radiation treatment in Pittsburgh, played in Philadelphia the same evening and scored. He had missed 23 games and still won the scoring title.",
- "tags": ["mario lemieux", "pittsburgh penguins", "comeback", "philadelphia flyers", "scoring title", "inspiring sports", "hockey stories", "hockey history"],
+ "tags": [
+  "mario lemieux",
+  "pittsburgh penguins",
+  "comeback",
+  "philadelphia flyers",
+  "scoring title",
+  "inspiring sports",
+  "hockey stories",
+  "hockey history"
+ ],
  "sources": [
   "The last radiation treatment, the ovation, the goal and the assist, 12 points behind, 160 points in the end (NHL.com): https://www.nhl.com/news/mario-lemieux-s-return-from-hodgkins-lymphoma-on-march-2-1993-was-amaz-341674890"
  ],
- "thumbnail": {"words": [["CANCER 0", "red"], ["MARIO 1", "yellow"]], "colors": ["#26232F", "#0A0A12"], "items": [["ml", {"x": -60, "pose": "arms", "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "CANCER 0",
+    "red"
+   ],
+   [
+    "MARIO 1",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#26232F",
+   "#0A0A12"
+  ],
+  "items": [
+   [
+    "ml",
+    {
+     "x": -60,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ml": {"base": "hk-white", "c1": "#26232F", "band": "#F5B921", "cuff": "#F5B921", "numc": "#F5B921", "leg": "#26232F", "sock": "#26232F", "sock2": "#F5B921", "num": "66", "skin": 0, "hairc": 1},
-  "mm": {"base": "man", "c1": "#A9C9DE", "leg": "#A9C9DE", "skin": 0, "hairc": 1},
-  "doc": {"base": "doctor", "skin": 0, "glasses": 1},
-  "gk": {"base": "goalie-red", "hat": "mask", "c1": "#F0702A", "band": "#26232F", "cuff": "#26232F", "numc": "#F4F6FB", "num": "33"},
-  "ph": {"base": "hk-white", "c1": "#F0702A", "band": "#26232F", "cuff": "#26232F", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#F0702A", "sock2": "#26232F", "num": "16", "skin": 0, "hairc": 3},
-  "pl": {"base": "hk-white", "c1": "#2F56B8", "band": "#F6C33A", "cuff": "#F6C33A", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#2F56B8", "sock2": "#F6C33A", "num": "16", "skin": 0, "hairc": 3},
-  "f1": {"base": "man", "c1": "#F0702A", "skin": 0, "hat": "toque", "hatc": "#26232F"},
-  "f2": {"base": "woman", "c1": "#F0702A", "skin": 3},
-  "f3": {"base": "man2", "c1": "#26232F", "skin": 1, "hat": "cap", "hatc": "#F0702A"}
+  "ml": {
+   "base": "hk-white",
+   "c1": "#26232F",
+   "band": "#F5B921",
+   "cuff": "#F5B921",
+   "numc": "#F5B921",
+   "leg": "#26232F",
+   "sock": "#26232F",
+   "sock2": "#F5B921",
+   "num": "66",
+   "skin": 0,
+   "hairc": 1
+  },
+  "mm": {
+   "base": "man",
+   "c1": "#A9C9DE",
+   "leg": "#A9C9DE",
+   "skin": 0,
+   "hairc": 1
+  },
+  "doc": {
+   "base": "doctor",
+   "skin": 0,
+   "glasses": 1
+  },
+  "gk": {
+   "base": "goalie-red",
+   "hat": "mask",
+   "c1": "#F0702A",
+   "band": "#26232F",
+   "cuff": "#26232F",
+   "numc": "#F4F6FB",
+   "num": "33"
+  },
+  "ph": {
+   "base": "hk-white",
+   "c1": "#F0702A",
+   "band": "#26232F",
+   "cuff": "#26232F",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#F0702A",
+   "sock2": "#26232F",
+   "num": "16",
+   "skin": 0,
+   "hairc": 3
+  },
+  "pl": {
+   "base": "hk-white",
+   "c1": "#2F56B8",
+   "band": "#F6C33A",
+   "cuff": "#F6C33A",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#2F56B8",
+   "sock2": "#F6C33A",
+   "num": "16",
+   "skin": 0,
+   "hairc": 3
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#F0702A",
+   "skin": 0,
+   "hat": "toque",
+   "hatc": "#26232F"
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#F0702A",
+   "skin": 3
+  },
+  "f3": {
+   "base": "man2",
+   "c1": "#26232F",
+   "skin": 1,
+   "hat": "cap",
+   "hatc": "#F0702A"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "In the morning, his last cancer treatment. In the evening, he scores a goal.", "shots": [
-    {"bg": {"place": "room", "wall": "#A9D3DE", "floor": "#6E8FA0"}, "snd": [["cc0:clock-tick", 0.2, 0.5]], "items": [
-     ["bed", {"x": 60, "y": 0, "s": 1.2}],
-     ["mm", {"x": 40, "y": -190, "s": 0.86, "pose": "lie", "face": "tired"}],
-     ["doc", {"x": -370, "s": 0.95, "pose": "hold", "face": "focus"}],
-     ["text", {"s": "MORNING", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "morning"}]]},
-    {"at": "in#2", "bg": {"place": "rink", "flash": 1}, "hit": "goal", "snd": [["puck", "scores", 0.8], ["crowd", "goal", 0.8]], "items": [
-     ["goal", {"x": 300, "y": -20, "s": 0.8}],
-     ["gk", {"x": 330, "s": 0.95, "flip": 1, "pose": [["in#2", "goalie"], ["goal", "sad"]], "face": [["in#2", "focus"], ["goal", "hurt"]]}],
-     ["ml", {"x": -220, "s": 1, "pose": [["in#2", "skate"], ["scores", "shoot"], ["goal", "arms"]], "face": [["in#2", "focus"], ["goal", "yell"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "scores", "trail": 1, "fly": ["scores", "goal", [-100, -30], [280, -90], 20]}],
-     ["text", {"s": "EVENING", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "evening"}]]}]},
-  {"type": "toon", "narration": "{1993|Nineteen ninety-three}. Mario Lemieux from Pittsburgh is the best player in the world. Then the doctors find cancer. He's twenty-seven.", "shots": [
-    {"bg": {"place": "room", "wall": "#A9D3DE", "floor": "#6E8FA0"}, "hit": "cancer", "snd": [["cc0:stinger-serious-low", "cancer", 0.7]], "items": [
-     ["ml", {"x": -200, "s": 1, "pose": [[0, "hips"], ["cancer", "sad"]], "face": [[0, "smug"], ["then", "worry"], ["cancer", "shock"]]}],
-     ["doc", {"x": 220, "s": 0.98, "flip": 1, "at": "doctors", "slide": "r", "pose": [["doctors", "read"], ["cancer", "shrug"]], "face": "worry"}],
-     ["text", {"s": "NUMBER 1", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "best", "to": "then"}],
-     ["text", {"s": "AGE: 27", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "twenty-seven"}]]}]},
-  {"type": "toon", "narration": "Week after week, he gets radiation. He misses twenty-three games. And the others pass him. He's twelve points behind.", "shots": [
-    {"bg": {"place": "room", "wall": "#A9D3DE", "floor": "#6E8FA0"}, "hit": ["twenty-three", "twelve"], "items": [
-     ["bed", {"x": 60, "y": 0, "s": 1.2}],
-     ["mm", {"x": 40, "y": -190, "s": 0.86, "pose": "lie", "face": [[0, "tired"], ["others", "worry"]]}],
-     ["num", {"v": [["misses", 0], ["twenty-three", 23]], "fmt": "# GAMES", "x": 0, "y": -1110, "px": 175, "col": "bad", "at": "misses", "to": "twelve"}],
-     ["text", {"s": "-12 POINTS", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "twelve"}]]}]},
-  {"type": "toon", "narration": "March second. Early in the day: radiation, one last time. That same night, he puts on his skates. In Philadelphia.", "shots": [
-    {"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "hit": "same", "snd": [["skate", "skates", 0.6]], "items": [
-     ["ml", {"x": 0, "s": 1.03, "pose": [[0, "stand"], ["puts", "hips"]], "face": [[0, "tired"], ["puts", "focus"]]}],
-     ["text", {"s": "LAST TIME", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "last", "to": "that"}],
-     ["text", {"s": "SAME NIGHT!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "same"}]]}]},
-  {"type": "toon", "narration": "There, they usually boo him. But now? Everybody stands up. And claps, and claps. For a player from the other team!", "shots": [
-    {"bg": {"place": "rink"}, "snd": [["crowd", "everybody", 1]], "items": [
-     ["f1", {"x": -330, "y": 20, "s": 0.94, "pose": [[0, "yell"], ["everybody", "cheer"]], "face": [[0, "angry"], ["everybody", "happy"]]}],
-     ["f2", {"x": 0, "y": 20, "s": 0.94, "pose": [[0, "cross"], ["everybody", "cheer"]], "face": [[0, "angry"], ["everybody", "happy"]]}],
-     ["f3", {"x": 330, "y": 20, "s": 0.94, "flip": 1, "pose": [[0, "yell"], ["everybody", "cheer"]], "face": [[0, "angry"], ["everybody", "happy"]]}],
-     ["stage", {"x": 0, "y": 900, "w": 1500, "h": 1260, "col": "#C7D3E6"}],
-     ["stage", {"x": 0, "y": -340, "w": 1500, "h": 30, "col": "#F0702A"}],
-     ["text", {"s": "BOO!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "boo", "to": "but"}],
-     ["text", {"s": "BRAVO!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "claps"}]]}]},
-  {"type": "toon", "narration": "He scores. And he catches everyone. At the end of the season, he's number one. By twelve points!", "shots": [
-    {"bg": {"place": "rink", "flash": 1}, "hit": ["number", "twelve"], "snd": [["crowd", "number", 0.9]], "items": [
-     ["ml", {"x": -190, "s": 1.03, "pose": [[0, "shoot"], ["catches", "skate"], ["number", "arms"]], "face": [[0, "focus"], ["number", "yell"]]}],
-     ["pl", {"x": 300, "s": 0.93, "flip": 1, "at": "catches", "pop": 1, "pose": [["catches", "skate"], ["number", "omg"]], "face": [["catches", "smug"], ["number", "shock"]]}],
-     ["text", {"s": "NUMBER 1", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "number", "to": "twelve"}],
-     ["text", {"s": "+12 POINTS", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "twelve"}],
-     ["confetti", {"at": "number"}]]}]},
-  {"type": "toon", "narration": "So if you're too tired today, think of Mario...", "shots": [
-    {"bg": {"place": "rink"}, "items": [
-     ["ml", {"x": 0, "s": 1.05, "pose": [[0, "hips"], ["think", "up"]], "face": "smug"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "In the morning, his last cancer treatment. In the evening, he scores a goal.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#A9D3DE",
+      "floor": "#6E8FA0"
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.2,
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "bed",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "mm",
+       {
+        "x": 40,
+        "y": -190,
+        "s": 0.86,
+        "pose": "lie",
+        "face": "tired"
+       }
+      ],
+      [
+       "doc",
+       {
+        "x": -370,
+        "s": 0.95,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MORNING",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "morning"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "in#2",
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "scores",
+       0.8
+      ],
+      [
+       "crowd",
+       "goal",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 300,
+        "y": -20,
+        "s": 0.8
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 330,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          "in#2",
+          "goalie"
+         ],
+         [
+          "goal",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          "in#2",
+          "focus"
+         ],
+         [
+          "goal",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ml",
+       {
+        "x": -220,
+        "s": 1,
+        "pose": [
+         [
+          "in#2",
+          "skate"
+         ],
+         [
+          "scores",
+          "shoot"
+         ],
+         [
+          "goal",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          "in#2",
+          "focus"
+         ],
+         [
+          "goal",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "scores",
+        "trail": 1,
+        "fly": [
+         "scores",
+         "goal",
+         [
+          -100,
+          -30
+         ],
+         [
+          280,
+          -90
+         ],
+         20
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVENING",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "evening"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1993|Nineteen ninety-three}. Mario Lemieux from Pittsburgh is the best player in the world. Then the doctors find cancer. He's twenty-seven.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#A9D3DE",
+      "floor": "#6E8FA0"
+     },
+     "hit": "cancer",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "cancer",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ml",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "cancer",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "then",
+          "worry"
+         ],
+         [
+          "cancer",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "doc",
+       {
+        "x": 220,
+        "s": 0.98,
+        "flip": 1,
+        "at": "doctors",
+        "slide": "r",
+        "pose": [
+         [
+          "doctors",
+          "read"
+         ],
+         [
+          "cancer",
+          "shrug"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NUMBER 1",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "best",
+        "to": "then"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE: 27",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty-seven"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Week after week, he gets radiation. He misses twenty-three games. And the others pass him. He's twelve points behind.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#A9D3DE",
+      "floor": "#6E8FA0"
+     },
+     "hit": [
+      "twenty-three",
+      "twelve"
+     ],
+     "items": [
+      [
+       "bed",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "mm",
+       {
+        "x": 40,
+        "y": -190,
+        "s": 0.86,
+        "pose": "lie",
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "others",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "misses",
+          0
+         ],
+         [
+          "twenty-three",
+          23
+         ]
+        ],
+        "fmt": "# GAMES",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "at": "misses",
+        "to": "twelve"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-12 POINTS",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "twelve"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "March second. Early in the day: radiation, one last time. That same night, he puts on his skates. In Philadelphia.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A6EB0",
+      "floor": "#33456E",
+      "lockers": "#3E60A0"
+     },
+     "hit": "same",
+     "snd": [
+      [
+       "skate",
+       "skates",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ml",
+       {
+        "x": 0,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "puts",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "puts",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LAST TIME",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "last",
+        "to": "that"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAME NIGHT!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "same"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "There, they usually boo him. But now? Everybody stands up. And claps, and claps. For a player from the other team!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "snd": [
+      [
+       "crowd",
+       "everybody",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "f1",
+       {
+        "x": -330,
+        "y": 20,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "everybody",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "everybody",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "everybody",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "everybody",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": 330,
+        "y": 20,
+        "s": 0.94,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "everybody",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "everybody",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": 900,
+        "w": 1500,
+        "h": 1260,
+        "col": "#C7D3E6"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -340,
+        "w": 1500,
+        "h": 30,
+        "col": "#F0702A"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "boo",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BRAVO!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "claps"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He scores. And he catches everyone. At the end of the season, he's number one. By twelve points!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": [
+      "number",
+      "twelve"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "number",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ml",
+       {
+        "x": -190,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "catches",
+          "skate"
+         ],
+         [
+          "number",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "number",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "pl",
+       {
+        "x": 300,
+        "s": 0.93,
+        "flip": 1,
+        "at": "catches",
+        "pop": 1,
+        "pose": [
+         [
+          "catches",
+          "skate"
+         ],
+         [
+          "number",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "catches",
+          "smug"
+         ],
+         [
+          "number",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NUMBER 1",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "number",
+        "to": "twelve"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+12 POINTS",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "twelve"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "number"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So if you're too tired today, think of Mario...",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "items": [
+      [
+       "ml",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "think",
+          "up"
+         ]
+        ],
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-radiation-s1.narrator.mp3",
+  "words": "ti-radiation-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

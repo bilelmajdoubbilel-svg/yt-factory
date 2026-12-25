@@ -5,68 +5,906 @@
  "id": "ti-hull-s1",
  "title": "This Goal Won the Cup. Look at His FOOT. #shorts",
  "summary": "19 June 1999, Game 6 in Buffalo: Brett Hull scored in triple overtime with his skate in the crease and Dallas won the Stanley Cup. In Buffalo they still call it 'No Goal'.",
- "tags": ["brett hull", "no goal", "stanley cup 1999", "dallas stars", "buffalo sabres", "dominik hasek", "hockey stories", "hockey history"],
+ "tags": [
+  "brett hull",
+  "no goal",
+  "stanley cup 1999",
+  "dallas stars",
+  "buffalo sabres",
+  "dominik hasek",
+  "hockey stories",
+  "hockey history"
+ ],
  "sources": [
   "Triple overtime, the skate in the crease, the league's explanation, Lindy Ruff, 'No Goal' (Wikipedia): https://en.wikipedia.org/wiki/1999_Stanley_Cup_Final",
   "Video replay dropped on 21 June, 'nothing to do with' Hull's goal (CBS News): https://www.cbsnews.com/news/nhl-axes-video-replay-rule"
  ],
- "thumbnail": {"words": [["GOAL?", "green"], ["NO GOAL?", "red"]], "colors": ["#1E6B45", "#0A2A1C"], "items": [["bh", {"x": -120, "pose": "arms", "face": "scream"}], ["f1", {"x": 200, "y": 20, "flip": true, "pose": "omg", "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "GOAL?",
+    "green"
+   ],
+   [
+    "NO GOAL?",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#1E6B45",
+   "#0A2A1C"
+  ],
+  "items": [
+   [
+    "bh",
+    {
+     "x": -120,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ],
+   [
+    "f1",
+    {
+     "x": 200,
+     "y": 20,
+     "flip": true,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bh": {"base": "hk-white", "c1": "#F4F6FB", "band": "#1E6B45", "cuff": "#1E6B45", "numc": "#1E6B45", "leg": "#26232F", "sock": "#F4F6FB", "sock2": "#1E6B45", "num": "22", "skin": 0, "hairc": 3},
-  "gk": {"base": "goalie-red", "hat": "mask", "c1": "#26232F", "band": "#C8262E", "cuff": "#C8262E", "numc": "#F4F6FB", "num": "39"},
-  "bs": {"base": "hk-white", "c1": "#26232F", "band": "#C8262E", "cuff": "#C8262E", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#26232F", "sock2": "#C8262E", "num": "8", "skin": 0, "hairc": 1},
-  "co": {"base": "suit", "hairc": 1, "skin": 0},
-  "boss": {"base": "suit", "c1": "#5A6B8A", "hairc": 4, "glasses": 1},
-  "f1": {"base": "man", "c1": "#26232F", "skin": 0, "hat": "toque", "hatc": "#C8262E"},
-  "f2": {"base": "woman", "c1": "#C8262E", "skin": 3}
+  "bh": {
+   "base": "hk-white",
+   "c1": "#F4F6FB",
+   "band": "#1E6B45",
+   "cuff": "#1E6B45",
+   "numc": "#1E6B45",
+   "leg": "#26232F",
+   "sock": "#F4F6FB",
+   "sock2": "#1E6B45",
+   "num": "22",
+   "skin": 0,
+   "hairc": 3
+  },
+  "gk": {
+   "base": "goalie-red",
+   "hat": "mask",
+   "c1": "#26232F",
+   "band": "#C8262E",
+   "cuff": "#C8262E",
+   "numc": "#F4F6FB",
+   "num": "39"
+  },
+  "bs": {
+   "base": "hk-white",
+   "c1": "#26232F",
+   "band": "#C8262E",
+   "cuff": "#C8262E",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#26232F",
+   "sock2": "#C8262E",
+   "num": "8",
+   "skin": 0,
+   "hairc": 1
+  },
+  "co": {
+   "base": "suit",
+   "hairc": 1,
+   "skin": 0
+  },
+  "boss": {
+   "base": "suit",
+   "c1": "#5A6B8A",
+   "hairc": 4,
+   "glasses": 1
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#26232F",
+   "skin": 0,
+   "hat": "toque",
+   "hatc": "#C8262E"
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#C8262E",
+   "skin": 3
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This goal wins the Stanley Cup. But look at his foot.", "shots": [
-    {"bg": {"place": "rink", "flash": 1}, "hit": ["goal", "foot"], "snd": [["puck", 0.1, 0.8], ["crowd", "goal", 0.8], ["cc0:stinger-serious-low", "look", 0.5]], "items": [
-     ["goal", {"x": 300, "y": -20, "s": 0.8}],
-     ["gk", {"x": 350, "y": -40, "s": 0.86, "flip": 1, "pose": [[0, "dive"]], "face": "hurt"}],
-     ["patch", {"x": 260, "y": -10, "w": 270, "h": 34, "col": "#6FC1EE"}],
-     ["bh", {"x": 60, "s": 1, "pose": [["start", "shoot"], ["cup", "arms"]], "face": [[0, "focus"], ["cup", "yell"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": 0.1, "trail": 1, "fly": [0.1, "goal", [150, -30], [330, -90], 10]}],
-     ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "goal", "to": "but"}],
-     ["arrow", {"a": [-380, -420], "b": [-10, -60], "bend": -0.2, "w": 34, "col": "#FF4D4D", "at": "look"}],
-     ["text", {"s": "HIS FOOT!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "foot"}]]}]},
-  {"type": "toon", "narration": "{1999|Nineteen ninety-nine}. Dallas against Buffalo. Nobody can end this game. One overtime. Two. Three!", "shots": [
-    {"bg": {"place": "rink"}, "hit": ["one", "two", "three"], "snd": [["cc0:clock-tick", "one", 0.6], ["cc0:clock-tick", "two", 0.6], ["cc0:clock-tick", "three", 0.6]], "items": [
-     ["bh", {"x": -290, "s": 1, "pose": [[0, "skate"], ["two", "crouch"]], "face": [[0, "focus"], ["two", "tired"]]}],
-     ["bs", {"x": 290, "s": 1, "flip": 1, "pose": [[0, "skate"], ["two", "crouch"]], "face": [[0, "focus"], ["two", "tired"]]}],
-     ["num", {"v": [["one", 1], ["two", 2], ["three", 3]], "fmt": "OT #", "x": 0, "y": -1110, "px": 250, "at": "one"}]]}]},
-  {"type": "toon", "narration": "Then Brett Hull is in front of the net. He shoots. Saved! He gets it back. He shoots again. In! Dallas wins the Cup!", "shots": [
-    {"bg": {"place": "rink", "flash": 1}, "hit": ["saved", "in#2"], "snd": [["puck", "shoots", 0.8], ["puck", "again", 0.8], ["crowd", "dallas", 0.9]], "items": [
-     ["goal", {"x": 300, "y": -20, "s": 0.8}],
-     ["patch", {"x": 260, "y": -10, "w": 270, "h": 34, "col": "#6FC1EE"}],
-     ["gk", {"x": 340, "s": 0.95, "flip": 1, "pose": [[0, "goalie"], ["again", "dive"]], "face": [[0, "focus"], ["in#2", "hurt"]]}],
-     ["bh", {"x": [["start", -190], ["back", 30]], "s": 1, "pose": [[0, "skate"], ["shoots", "shoot"], ["gets", "push"], ["again", "shoot"], ["dallas", "arms"]], "face": [[0, "focus"], ["dallas", "yell"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "shoots", "trail": 1, "fly": ["shoots", "saved", [-70, -30], [260, -60], 10], "to": "gets"}],
-     ["ball", {"kind": "puck", "size": 40, "at": "again", "trail": 1, "fly": ["again", "in#2", [140, -30], [330, -60], 10]}],
-     ["text", {"s": "SAVED!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "saved", "to": "gets"}],
-     ["cup", {"x": -330, "y": 0, "s": 0.95, "at": "wins", "pop": 1}],
-     ["confetti", {"at": "wins"}]]}]},
-  {"type": "toon", "narration": "But wait. His skate is in the blue area. That season, there's a strict rule about that: puck first, then the skate.", "shots": [
-    {"bg": {"place": "rink"}, "hit": "skate", "snd": [["cc0:error-buzz-soft", "skate", 0.6]], "items": [
-     ["patch", {"x": 120, "y": -20, "w": 400, "h": 60, "col": "#6FC1EE"}],
-     ["bh", {"x": 60, "s": 1.05, "pose": [[0, "stand"], ["rule", "shrug"]], "face": [[0, "flat"], ["rule", "shy"]]}],
-     ["arrow", {"a": [-380, -460], "b": [-10, -70], "bend": -0.2, "w": 36, "col": "#FF4D4D", "at": "skate"}],
-     ["text", {"s": "NOT ALLOWED?", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "strict"}]]}]},
-  {"type": "toon", "narration": "Buffalo's coach is screaming. But the league says: he had the puck the whole time. It counts!", "shots": [
-    {"bg": {"place": "room", "wall": "#5A5F70", "floor": "#34384A"}, "hit": "counts", "items": [
-     ["co", {"x": -210, "s": 1, "pose": [[0, "yell"], ["counts", "omg"]], "face": [[0, "yell"], ["counts", "scream"]]}],
-     ["boss", {"x": 220, "s": 1, "flip": 1, "pose": [[0, "cross"], ["counts", "up"]], "face": "flat"}],
-     ["text", {"s": "IT COUNTS!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "counts"}]]}]},
-  {"type": "toon", "narration": "Two days later, the league stops checking goals that way. That has nothing to do with Hull, they say.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "snd": [["cc0:stinger-pizzicato-short", "hull", 0.6]], "items": [
-     ["boss", {"x": 0, "s": 1.03, "pose": [[0, "point"], ["nothing", "shrug"]], "face": [[0, "flat"], ["nothing", "shy"]]}],
-     ["text", {"s": "2 DAYS LATER", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "two", "to": "nothing"}],
-     ["text", {"s": "SURE...", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "hull"}]]}]},
-  {"type": "toon", "narration": "In Buffalo, they still call it: no goal. So, what do you say? Watch again.", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "hit": "no", "items": [
-     ["f1", {"x": -190, "s": 1, "pose": [[0, "cross"], ["no", "yell"], ["watch", "point"]], "face": "angry"}],
-     ["f2", {"x": 220, "s": 0.98, "flip": 1, "pose": [[0, "cross"], ["no", "yell"], ["watch", "shrug"]], "face": "angry"}],
-     ["text", {"s": "NO GOAL!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "no"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This goal wins the Stanley Cup. But look at his foot.",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": [
+      "goal",
+      "foot"
+     ],
+     "snd": [
+      [
+       "puck",
+       0.1,
+       0.8
+      ],
+      [
+       "crowd",
+       "goal",
+       0.8
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "look",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 300,
+        "y": -20,
+        "s": 0.8
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 350,
+        "y": -40,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "dive"
+         ]
+        ],
+        "face": "hurt"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 260,
+        "y": -10,
+        "w": 270,
+        "h": 34,
+        "col": "#6FC1EE"
+       }
+      ],
+      [
+       "bh",
+       {
+        "x": 60,
+        "s": 1,
+        "pose": [
+         [
+          "start",
+          "shoot"
+         ],
+         [
+          "cup",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "cup",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": 0.1,
+        "trail": 1,
+        "fly": [
+         0.1,
+         "goal",
+         [
+          150,
+          -30
+         ],
+         [
+          330,
+          -90
+         ],
+         10
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "goal",
+        "to": "but"
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         -380,
+         -420
+        ],
+        "b": [
+         -10,
+         -60
+        ],
+        "bend": -0.2,
+        "w": 34,
+        "col": "#FF4D4D",
+        "at": "look"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIS FOOT!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "foot"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1999|Nineteen ninety-nine}. Dallas against Buffalo. Nobody can end this game. One overtime. Two. Three!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "hit": [
+      "one",
+      "two",
+      "three"
+     ],
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "one",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "two",
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       "three",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bh",
+       {
+        "x": -290,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "two",
+          "crouch"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "bs",
+       {
+        "x": 290,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "two",
+          "crouch"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "one",
+          1
+         ],
+         [
+          "two",
+          2
+         ],
+         [
+          "three",
+          3
+         ]
+        ],
+        "fmt": "OT #",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then Brett Hull is in front of the net. He shoots. Saved! He gets it back. He shoots again. In! Dallas wins the Cup!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": [
+      "saved",
+      "in#2"
+     ],
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.8
+      ],
+      [
+       "puck",
+       "again",
+       0.8
+      ],
+      [
+       "crowd",
+       "dallas",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 300,
+        "y": -20,
+        "s": 0.8
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 260,
+        "y": -10,
+        "w": 270,
+        "h": 34,
+        "col": "#6FC1EE"
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 340,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "again",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "in#2",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "bh",
+       {
+        "x": [
+         [
+          "start",
+          -190
+         ],
+         [
+          "back",
+          30
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "shoots",
+          "shoot"
+         ],
+         [
+          "gets",
+          "push"
+         ],
+         [
+          "again",
+          "shoot"
+         ],
+         [
+          "dallas",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "dallas",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "shoots",
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "saved",
+         [
+          -70,
+          -30
+         ],
+         [
+          260,
+          -60
+         ],
+         10
+        ],
+        "to": "gets"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "again",
+        "trail": 1,
+        "fly": [
+         "again",
+         "in#2",
+         [
+          140,
+          -30
+         ],
+         [
+          330,
+          -60
+         ],
+         10
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAVED!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "saved",
+        "to": "gets"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": -330,
+        "y": 0,
+        "s": 0.95,
+        "at": "wins",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "wins"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But wait. His skate is in the blue area. That season, there's a strict rule about that: puck first, then the skate.",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "hit": "skate",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "skate",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": 120,
+        "y": -20,
+        "w": 400,
+        "h": 60,
+        "col": "#6FC1EE"
+       }
+      ],
+      [
+       "bh",
+       {
+        "x": 60,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "rule",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "rule",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         -380,
+         -460
+        ],
+        "b": [
+         -10,
+         -70
+        ],
+        "bend": -0.2,
+        "w": 36,
+        "col": "#FF4D4D",
+        "at": "skate"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT ALLOWED?",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "strict"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Buffalo's coach is screaming. But the league says: he had the puck the whole time. It counts!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A5F70",
+      "floor": "#34384A"
+     },
+     "hit": "counts",
+     "items": [
+      [
+       "co",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "counts",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "counts",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 220,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "counts",
+          "up"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT COUNTS!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "counts"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Two days later, the league stops checking goals that way. That has nothing to do with Hull, they say.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "hull",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "boss",
+       {
+        "x": 0,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "nothing",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "nothing",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 DAYS LATER",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "nothing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SURE...",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "hull"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In Buffalo, they still call it: no goal. So, what do you say? Watch again.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "no",
+     "items": [
+      [
+       "f1",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "no",
+          "yell"
+         ],
+         [
+          "watch",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 220,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "no",
+          "yell"
+         ],
+         [
+          "watch",
+          "shrug"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-hull-s1.narrator.mp3",
+  "words": "ti-hull-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

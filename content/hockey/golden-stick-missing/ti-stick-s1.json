@@ -5,67 +5,864 @@
  "id": "ti-stick-s1",
  "title": "Canada's Most Famous Stick Is GONE. $10,000 Reward. #shorts",
  "summary": "Sidney Crosby's stick from the golden goal at the 2010 Olympics disappeared after the game. It turned up in Toronto, in a shipment on its way to a museum in Russia. His glove was in a teammate's bag.",
- "tags": ["sidney crosby", "golden goal", "vancouver 2010", "team canada", "olympic hockey", "patrice bergeron", "hockey stories", "hockey history"],
+ "tags": [
+  "sidney crosby",
+  "golden goal",
+  "vancouver 2010",
+  "team canada",
+  "olympic hockey",
+  "patrice bergeron",
+  "hockey stories",
+  "hockey history"
+ ],
  "sources": [
   "Found in Toronto in a shipment to St. Petersburg, sent by mistake, the glove in Bergeron's bag, the $10,000 reward (CTV News): https://bc.ctvnews.ca/sidney-crosby-s-missing-stick-and-glove-found-1.490741",
   "The investigation, Bergeron sitting beside him (NESN): https://nesn.com/2010/03/hockey-canada-finds-sidney-crosbys-missing-equipment-in-patrice-bergerons-bag"
  ],
- "thumbnail": {"words": [["WHERE'S MY", "white"], ["STICK?!", "yellow"]], "colors": ["#C8262E", "#3A0810"], "items": [["sc", {"x": -90, "pose": "omg", "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHERE'S MY",
+    "white"
+   ],
+   [
+    "STICK?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#C8262E",
+   "#3A0810"
+  ],
+  "items": [
+   [
+    "sc",
+    {
+     "x": -90,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "sc": {"base": "hk-white", "c1": "#C8262E", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#C8262E", "sock2": "#F4F6FB", "num": "87", "skin": 0, "hairc": 1},
-  "pb": {"base": "hk-white", "c1": "#C8262E", "band": "#F4F6FB", "cuff": "#F4F6FB", "numc": "#F4F6FB", "leg": "#26232F", "sock": "#C8262E", "sock2": "#F4F6FB", "num": "37", "skin": 0, "hairc": 1},
-  "us": {"base": "hk-white", "c1": "#F4F6FB", "band": "#1D3A6A", "cuff": "#1D3A6A", "numc": "#1D3A6A", "leg": "#1D3A6A", "sock": "#F4F6FB", "sock2": "#1D3A6A", "num": "9", "skin": 0, "hairc": 3},
-  "gk": {"base": "goalie-red", "hat": "mask", "c1": "#F4F6FB", "band": "#1D3A6A", "cuff": "#1D3A6A", "numc": "#1D3A6A", "num": "39"},
-  "cop": {"base": "cop"},
-  "f1": {"base": "man", "c1": "#C8262E", "hat": "toque", "hatc": "#C8262E", "skin": 0},
-  "f2": {"base": "woman", "c1": "#F4F6FB", "skin": 3, "hat": "toque", "hatc": "#C8262E"},
-  "wk": {"base": "worker", "skin": 0}
+  "sc": {
+   "base": "hk-white",
+   "c1": "#C8262E",
+   "band": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#C8262E",
+   "sock2": "#F4F6FB",
+   "num": "87",
+   "skin": 0,
+   "hairc": 1
+  },
+  "pb": {
+   "base": "hk-white",
+   "c1": "#C8262E",
+   "band": "#F4F6FB",
+   "cuff": "#F4F6FB",
+   "numc": "#F4F6FB",
+   "leg": "#26232F",
+   "sock": "#C8262E",
+   "sock2": "#F4F6FB",
+   "num": "37",
+   "skin": 0,
+   "hairc": 1
+  },
+  "us": {
+   "base": "hk-white",
+   "c1": "#F4F6FB",
+   "band": "#1D3A6A",
+   "cuff": "#1D3A6A",
+   "numc": "#1D3A6A",
+   "leg": "#1D3A6A",
+   "sock": "#F4F6FB",
+   "sock2": "#1D3A6A",
+   "num": "9",
+   "skin": 0,
+   "hairc": 3
+  },
+  "gk": {
+   "base": "goalie-red",
+   "hat": "mask",
+   "c1": "#F4F6FB",
+   "band": "#1D3A6A",
+   "cuff": "#1D3A6A",
+   "numc": "#1D3A6A",
+   "num": "39"
+  },
+  "cop": {
+   "base": "cop"
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#C8262E",
+   "hat": "toque",
+   "hatc": "#C8262E",
+   "skin": 0
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#F4F6FB",
+   "skin": 3,
+   "hat": "toque",
+   "hatc": "#C8262E"
+  },
+  "wk": {
+   "base": "worker",
+   "skin": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The most famous hockey stick in Canada is gone. Ten thousand dollars, to whoever finds it!", "shots": [
-    {"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "hit": ["gone", "ten"], "snd": [["cc0:whoosh-short", "gone", 0.7], ["cc0:cash-register-cha-ching", "ten", 0.5]], "items": [
-     ["sc", {"x": -150, "s": 1, "pose": [[0, "omg"], ["ten", "shrug"]], "face": "shock"}],
-     ["group", {"x": 260, "y": 0, "s": 1.1, "r": 0, "items": [["stage", {"x": 0, "y": 0, "w": 34, "h": 560, "col": "#E0A850"}], ["stage", {"x": 62, "y": 0, "w": 150, "h": 40, "col": "#26232F"}], ["stage", {"x": 0, "y": -420, "w": 34, "h": 150, "col": "#F4F6FB"}]], "to": "gone"}],
-     ["text", {"s": "GONE!", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "gone", "to": "ten"}],
-     ["text", {"s": "$10,000", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "ten"}]]}]},
-  {"type": "toon", "narration": "Vancouver, {2010|twenty ten}. Olympic final. Canada against the USA. Overtime! Sidney Crosby shoots. Goal! Gold for Canada!", "shots": [
-    {"bg": {"place": "rink", "flash": 1}, "hit": "goal", "snd": [["puck", "shoots", 0.8], ["crowd", "goal", 0.9]], "items": [
-     ["goal", {"x": 330, "y": -20, "s": 0.74}],
-     ["gk", {"x": 330, "s": 0.92, "flip": 1, "pose": [[0, "goalie"], ["goal", "sad"]], "face": [[0, "focus"], ["goal", "sad"]]}],
-     ["sc", {"x": -250, "s": 1, "pose": [[0, "skate"], ["shoots", "shoot"], ["gold", "arms"]], "face": [[0, "focus"], ["goal", "yell"]]}],
-     ["ball", {"kind": "puck", "size": 40, "at": "shoots", "trail": 1, "fly": ["shoots", "goal", [-130, -30], [260, -60], 20]}],
-     ["text", {"s": "OVERTIME", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "overtime", "to": "shoots"}],
-     ["text", {"s": "GOLD!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "gold"}],
-     ["confetti", {"at": "gold"}]]}]},
-  {"type": "toon", "narration": "Then he looks for his things. His stick is gone. One glove, too. Was it a thief?", "shots": [
-    {"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "hit": "gone", "items": [
-     ["sc", {"x": -170, "s": 1, "pose": [[0, "eyes"], ["gone", "omg"], ["thief", "think"]], "face": [[0, "focus"], ["gone", "shock"], ["thief", "angry"]]}],
-     ["cop", {"x": 250, "s": 0.98, "flip": 1, "at": "thief", "slide": "r", "pose": "point", "face": "angry"}],
-     ["text", {"s": "NO STICK", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "gone", "to": "was"}],
-     ["text", {"s": "THIEF?", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "thief"}]]}]},
-  {"type": "toon", "narration": "An investigation starts. The company that made it offers the money. And all of Canada is looking.", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "snd": [["cc0:coin-clink", "money", 0.5]], "items": [
-     ["f1", {"x": -270, "s": 1, "pose": [[0, "eyes"], ["looking", "point"]], "face": "focus"}],
-     ["f2", {"x": 20, "s": 0.98, "pose": [[0, "think"], ["looking", "eyes"]], "face": "focus"}],
-     ["dog", {"x": 370, "y": 0, "s": 0.9}],
-     ["text", {"s": "$10,000", "x": 0, "y": -1110, "px": 210, "col": "good", "pop": 1, "at": "money"}]]}]},
-  {"type": "toon", "narration": "Ten days later, they find the glove. In a teammate's bag! He sat right next to him.", "shots": [
-    {"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "hit": "bag", "snd": [["cc0:stinger-pizzicato-short", "bag", 0.6]], "items": [
-     ["stage", {"x": 0, "y": 0, "w": 760, "h": 150, "col": "#8A5A34"}],
-     ["sc", {"x": -200, "y": -10, "s": 1, "pose": "sit", "face": [[0, "flat"], ["bag", "angry"]]}],
-     ["pb", {"x": 170, "y": -10, "s": 1, "pose": "sit", "face": [[0, "happy"], ["bag", "shy"]]}],
-     ["text", {"s": "OOPS!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "bag"}]]}]},
-  {"type": "toon", "narration": "And the stick? In a box, on its way to a museum in Russia! By mistake. In Toronto, they stop it just in time.", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "hit": ["russia", "stop"], "snd": [["whistle", "stop", 0.6]], "items": [
-     ["wk", {"x": -280, "s": 1, "pose": [[0, "push"], ["stop", "omg"]], "face": [[0, "happy"], ["stop", "shock"]]}],
-     ["group", {"x": [["start", 60], ["toronto", 180]], "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 300, "col": "#C99A5A"}], ["stage", {"x": 0, "y": -125, "w": 420, "h": 46, "col": "#E8D2A0"}], ["text", {"s": "TO: RUSSIA", "x": 0, "y": -60, "px": 64, "col": "#26232F", "sw": 0, "pop": 0}]]}],
-     ["cop", {"x": 380, "s": 1, "flip": 1, "at": "stop", "slide": "r", "pose": "up", "face": "yell"}],
-     ["text", {"s": "RUSSIA?!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "russia", "to": "stop"}],
-     ["text", {"s": "STOP!", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "stop"}]]}]},
-  {"type": "toon", "narration": "So, no thief. And nobody won the money. The lesson? Always pack your own bag. Because...", "shots": [
-    {"bg": {"place": "room", "wall": "#4A6EB0", "floor": "#33456E", "lockers": "#3E60A0"}, "hit": "money", "items": [
-     ["sc", {"x": -120, "s": 1.03, "pose": [[0, "shrug"], ["pack", "hold"]], "face": "smug"}],
-     ["group", {"x": 150, "y": 0, "s": 1.1, "r": 8, "items": [["stage", {"x": 0, "y": 0, "w": 34, "h": 560, "col": "#E0A850"}], ["stage", {"x": 62, "y": 0, "w": 150, "h": 40, "col": "#26232F"}], ["stage", {"x": 0, "y": -420, "w": 34, "h": 150, "col": "#F4F6FB"}]]}],
-     ["text", {"s": "$0", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "money"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "The most famous hockey stick in Canada is gone. Ten thousand dollars, to whoever finds it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A6EB0",
+      "floor": "#33456E",
+      "lockers": "#3E60A0"
+     },
+     "hit": [
+      "gone",
+      "ten"
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "gone",
+       0.7
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "ten",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "sc",
+       {
+        "x": -150,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "ten",
+          "shrug"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 1.1,
+        "r": 0,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 34,
+           "h": 560,
+           "col": "#E0A850"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 62,
+           "y": 0,
+           "w": 150,
+           "h": 40,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -420,
+           "w": 34,
+           "h": 150,
+           "col": "#F4F6FB"
+          }
+         ]
+        ],
+        "to": "gone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$10,000",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "ten"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Vancouver, {2010|twenty ten}. Olympic final. Canada against the USA. Overtime! Sidney Crosby shoots. Goal! Gold for Canada!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink",
+      "flash": 1
+     },
+     "hit": "goal",
+     "snd": [
+      [
+       "puck",
+       "shoots",
+       0.8
+      ],
+      [
+       "crowd",
+       "goal",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "goal",
+       {
+        "x": 330,
+        "y": -20,
+        "s": 0.74
+       }
+      ],
+      [
+       "gk",
+       {
+        "x": 330,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "goal",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "shoots",
+          "shoot"
+         ],
+         [
+          "gold",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "goal",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 40,
+        "at": "shoots",
+        "trail": 1,
+        "fly": [
+         "shoots",
+         "goal",
+         [
+          -130,
+          -30
+         ],
+         [
+          260,
+          -60
+         ],
+         20
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OVERTIME",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "overtime",
+        "to": "shoots"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOLD!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "gold"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "gold"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then he looks for his things. His stick is gone. One glove, too. Was it a thief?",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A6EB0",
+      "floor": "#33456E",
+      "lockers": "#3E60A0"
+     },
+     "hit": "gone",
+     "items": [
+      [
+       "sc",
+       {
+        "x": -170,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "gone",
+          "omg"
+         ],
+         [
+          "thief",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "gone",
+          "shock"
+         ],
+         [
+          "thief",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 250,
+        "s": 0.98,
+        "flip": 1,
+        "at": "thief",
+        "slide": "r",
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO STICK",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone",
+        "to": "was"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THIEF?",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "thief"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "An investigation starts. The company that made it offers the money. And all of Canada is looking.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "money",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "f1",
+       {
+        "x": -270,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "looking",
+          "point"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 20,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "looking",
+          "eyes"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": 370,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$10,000",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "money"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Ten days later, they find the glove. In a teammate's bag! He sat right next to him.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A6EB0",
+      "floor": "#33456E",
+      "lockers": "#3E60A0"
+     },
+     "hit": "bag",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "bag",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 760,
+        "h": 150,
+        "col": "#8A5A34"
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": -200,
+        "y": -10,
+        "s": 1,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "bag",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "pb",
+       {
+        "x": 170,
+        "y": -10,
+        "s": 1,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "bag",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "bag"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the stick? In a box, on its way to a museum in Russia! By mistake. In Toronto, they stop it just in time.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "hit": [
+      "russia",
+      "stop"
+     ],
+     "snd": [
+      [
+       "whistle",
+       "stop",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "wk",
+       {
+        "x": -280,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "stop",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "stop",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": [
+         [
+          "start",
+          60
+         ],
+         [
+          "toronto",
+          180
+         ]
+        ],
+        "y": 0,
+        "s": 1,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 420,
+           "h": 300,
+           "col": "#C99A5A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -125,
+           "w": 420,
+           "h": 46,
+           "col": "#E8D2A0"
+          }
+         ],
+         [
+          "text",
+          {
+           "s": "TO: RUSSIA",
+           "x": 0,
+           "y": -60,
+           "px": 64,
+           "col": "#26232F",
+           "sw": 0,
+           "pop": 0
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "cop",
+       {
+        "x": 380,
+        "s": 1,
+        "flip": 1,
+        "at": "stop",
+        "slide": "r",
+        "pose": "up",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RUSSIA?!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "russia",
+        "to": "stop"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOP!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "stop"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So, no thief. And nobody won the money. The lesson? Always pack your own bag. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A6EB0",
+      "floor": "#33456E",
+      "lockers": "#3E60A0"
+     },
+     "hit": "money",
+     "items": [
+      [
+       "sc",
+       {
+        "x": -120,
+        "s": 1.03,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "pack",
+          "hold"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 150,
+        "y": 0,
+        "s": 1.1,
+        "r": 8,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 34,
+           "h": 560,
+           "col": "#E0A850"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 62,
+           "y": 0,
+           "w": 150,
+           "h": 40,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -420,
+           "w": 34,
+           "h": 150,
+           "col": "#F4F6FB"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$0",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "money"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ti-stick-s1.narrator.mp3",
+  "words": "ti-stick-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
