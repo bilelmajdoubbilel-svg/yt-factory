@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-miracle-s1",
+ "title": "He Tackled the Wrong Man. Game Over. #shorts",
+ "summary": "January 14, 2018: with 10 seconds left, Minnesota needed a field goal. Stefon Diggs jumped, the last defender missed him and hit his own teammate, and Diggs ran 61 yards for the win.",
+ "tags": ["minneapolis miracle", "stefon diggs", "minnesota vikings", "new orleans saints", "case keenum", "nfl playoffs", "nfl history", "football stories"],
+ "sources": [
+  "The play 'Seven Heaven', the missed tackle, the eight Saints who came back (Wikipedia): https://en.wikipedia.org/wiki/Minneapolis_Miracle",
+  "The first playoff game ever to end that way (NFL.com): https://nfl.com/news/minnesota-miracle-made-all-sorts-of-nfl-history-0ap3000000907045"
+ ],
+ "thumbnail": {"words": [["WRONG MAN!", "white"], ["GAME OVER!", "yellow"]], "colors": ["#5B2A86", "#1E0A30"], "items": [["sd", {"x": -135, "s": 0.96, "pose": "arms", "face": "yell"}], ["d1", {"x": 205, "s": 0.86, "flip": 1, "pose": "omg", "face": "shock"}]]},
+ "cast": {
+  "sd": {"base": "fb-blue", "c1": "#5B2A86", "leg": "#F4F6FB", "hatc": "#5B2A86", "num": "14", "numc": "#F4F6FB", "skin": 4, "hats": "#F4F6FB", "sock": "#5B2A86", "s": 1.02},
+  "qb": {"base": "fb-blue", "c1": "#5B2A86", "leg": "#F4F6FB", "hatc": "#5B2A86", "num": "7", "numc": "#F4F6FB", "skin": 0, "hats": "#F4F6FB", "sock": "#5B2A86"},
+  "d1": {"base": "fb-blue", "c1": "#1E1F29", "leg": "#C9B27A", "hatc": "#C9B27A", "num": "43", "numc": "#C9B27A", "skin": 4, "hats": "#1E1F29", "sock": "#1E1F29"},
+  "d2": {"base": "fb-blue", "c1": "#1E1F29", "leg": "#C9B27A", "hatc": "#C9B27A", "num": "25", "numc": "#C9B27A", "skin": 4, "hats": "#1E1F29", "sock": "#1E1F29"},
+  "co": {"base": "coach", "c1": "#5B2A86", "skin": 0, "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Ten seconds left. Only one man can stop him. And he knocks out his own teammate!", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "hit": "own", "snd": [["cc0:clock-tick", 0.2, 0.8], ["boom", "own", 0.8]], "items": [
+     ["sd", {"x": [[0, -60], ["own", -60], ["teammate", -260]], "s": 1.0, "pose": [[0, "up"], ["own", "run"]], "face": [[0, "focus"], ["own", "yell"]]}],
+     ["d1", {"x": [[0, 420], ["knocks", 160]], "s": 1.0, "flip": 1, "pose": [[0, "run"], ["knocks", "dive"]], "face": [[0, "focus"], ["knocks", "shock"]]}],
+     ["d2", {"x": 330, "s": 1.0, "flip": 1, "at": "own", "pose": "lie", "face": "hurt"}],
+     ["text", {"s": "10 SECONDS", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "to": "knocks"}],
+     ["text", {"s": "OOPS!!!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "own"}]]}]},
+  {"type": "toon", "narration": "January {2018|twenty eighteen}. Minnesota against New Orleans. It's the playoffs. And Minnesota is losing by one point.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "snd": [["crowd", 0.2, 0.7], ["cc0:downlifter-2s", "losing", 0.5]], "items": [
+     ["sd", {"x": -200, "s": 1.05, "pose": [[0, "hips"], ["losing", "sad"]], "face": [[0, "focus"], ["losing", "worry"]]}],
+     ["d1", {"x": 200, "s": 1.03, "flip": 1, "pose": [[0, "cross"], ["losing", "arms"]], "face": [[0, "focus"], ["losing", "happy"]]}],
+     ["text", {"s": "PLAYOFFS!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "to": "losing"}],
+     ["text", {"s": "23 - 24", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "losing"}]]}]},
+  {"type": "toon", "narration": "The plan is simple. Catch the ball, step off the field, stop the clock. Then kick! The play is called: Seven Heaven.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7A4AD6", "#241046"]}, "snd": [["cc0:pop-1", "catch", 0.6], ["cc0:pop-1", "step", 0.6], ["cc0:pop-1", "kick", 0.6], ["cc0:success-bell", "seven", 0.5]], "items": [
+     ["co", {"x": -170, "s": 1.08, "pose": [[0, "point"], ["seven", "up"]], "face": [[0, "focus"], ["seven", "happy"]]}],
+     ["sd", {"x": 200, "s": 1.02, "flip": 1, "pose": [[0, "think"], ["kick", "hips"]], "face": "focus"}],
+     ["text", {"s": "1. CATCH", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "catch", "to": "step"}],
+     ["text", {"s": "2. STEP OFF", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "step", "to": "kick"}],
+     ["text", {"s": "3. KICK", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "kick", "to": "seven"}],
+     ["text", {"s": "7 HEAVEN", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "seven"}]]}]},
+  {"type": "toon", "narration": "The quarterback throws. Stefon Diggs jumps. He has it! And the last defender flies at him like a rocket...", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "snd": [["cc0:whoosh-medium-1s", "throws", 0.8], ["cc0:whoosh-short", "flies", 0.8]], "items": [
+     ["qb", {"x": -330, "s": 0.9, "to": "flies", "pose": [[0, "cock"], ["throws", "throw"]], "face": "focus"}],
+     ["ball", {"kind": "football", "size": 44, "trail": 1, "spin": 9, "at": "throws", "fly": ["throws", "jumps", [-250, -800], [40, -1040], 160]}],
+     ["sd", {"x": 40, "s": 1.02, "y": [[0, 0], ["jumps", -150], ["flies", 0]], "pose": [[0, "up"], ["flies", "hold"]], "face": [[0, "focus"], ["flies", "worry"]]}],
+     ["d1", {"x": [[0, 520], ["flies", 240]], "s": 1.0, "flip": 1, "pose": [[0, "run"], ["flies", "dive"]], "face": "angry"}],
+     ["text", {"s": "GOT IT!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "has", "to": "last"}],
+     ["text", {"s": "OH NO...", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "last"}]]}]},
+  {"type": "toon", "narration": "And misses! He hits his own friend. Diggs looks around. Nobody! So he forgets the plan, and runs.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "hit": "misses", "snd": [["cc0:dry-thud", "misses", 0.9], ["cc0:question", "nobody", 0.5], ["cc0:whoosh-short", "runs", 0.7]], "items": [
+     ["d1", {"x": 260, "s": 0.95, "pose": "lie", "face": "hurt", "y": -10}],
+     ["d2", {"x": 330, "s": 0.95, "flip": 1, "pose": [[0, "omg"], ["friend", "lie"]], "face": "hurt", "y": -60}],
+     ["sd", {"x": [[0, -150], ["runs", -150], ["runs+.6", -420]], "s": 1.05, "pose": [[0, "stand"], ["around", "shrug"], ["runs", "run"]], "face": [[0, "shock"], ["nobody", "happy"]], "flip": 0}],
+     ["text", {"s": "MISSED!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "to": "nobody"}],
+     ["text", {"s": "NOBODY?!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "nobody", "to": "runs"}],
+     ["text", {"s": "RUN!!!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "runs"}]]}]},
+  {"type": "toon", "narration": "Touchdown! Sixty-one yards. And the clock says zero. No playoff game had ever ended like that before!", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "hit": "touchdown", "snd": [["crowd", 0.1, 1], ["whistle", "zero", 0.7]], "items": [
+     ["sd", {"x": 0, "s": 1.12, "pose": "arms", "face": "yell"}],
+     ["confetti", {"at": 0.1}],
+     ["text", {"s": "TOUCHDOWN!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "to": "clock"}],
+     ["text", {"s": "0:00", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "clock"}]]}]},
+  {"type": "toon", "narration": "The other team was gone. But the rules said: one more play! Only eight came back. So never leave early. Not even with only...", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "snd": [["whistle", "one", 0.6], ["cc0:pop-2", "eight", 0.6]], "items": [
+     ["d2", {"x": -315, "y": -170, "s": 0.55, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["d1", {"x": -105, "y": -170, "s": 0.55, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["d2", {"x": 105, "y": -170, "s": 0.55, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["d1", {"x": 315, "y": -170, "s": 0.55, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["d1", {"x": -330, "y": 0, "s": 0.6, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["d2", {"x": -110, "y": 0, "s": 0.6, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["d1", {"x": 110, "y": 0, "s": 0.6, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["d2", {"x": 330, "y": 0, "s": 0.6, "at": "eight", "pose": "sad", "face": "sad"}],
+     ["co", {"x": 0, "s": 1.0, "to": "eight", "pose": "point", "face": "flat"}],
+     ["text", {"s": "ONE MORE!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "to": "eight"}],
+     ["text", {"s": "ONLY 8...", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "eight"}]]}]}
+ ]
+}

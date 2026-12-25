@@ -1,0 +1,72 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-card-s1",
+ "title": "Doctors Said Never. Then a POSTCARD Came. #shorts",
+ "summary": "1969: Steelers rookie Rocky Bleier was wounded by a bullet and a grenade in Vietnam. Doctors said he would not play again. Team owner Art Rooney sent a postcard: 'We need you.' He won four Super Bowls.",
+ "tags": ["rocky bleier", "pittsburgh steelers", "art rooney", "vietnam veteran", "super bowl", "comeback", "nfl history", "football stories"],
+ "sources": [
+  "The wounds, the postcard, the four titles (Wikipedia): https://en.wikipedia.org/wiki/Rocky_Bleier",
+  "100 pieces of metal and shoes of different sizes (Notre Dame): https://strongofheart.nd.edu/profiles/rocky-bleier-2012/"
+ ],
+ "thumbnail": {"words": [["\"YOU WILL NEVER", "white"], ["PLAY AGAIN\"", "yellow"]], "colors": ["#26232F", "#0A0A10"], "items": [["rb", {"x": -120, "s": 0.98, "pose": "hips", "face": "focus"}], ["dc", {"x": 215, "s": 0.84, "flip": 1, "pose": "shrug", "face": "sad"}]]},
+ "cast": {
+  "rb": {"base": "fb-blue", "c1": "#26232F", "leg": "#F2B51E", "hatc": "#26232F", "num": "20", "numc": "#F4F6FB", "skin": 0, "hats": "#F2B51E", "sock": "#26232F"},
+  "so": {"base": "man", "c1": "#5A6B3A", "leg": "#5A6B3A", "skin": 0, "hairc": 3, "hat": "cap", "hatc": "#4A5A2E"},
+  "bl": {"base": "man", "c1": "#DCEBF4", "leg": "#DCEBF4", "skin": 0, "hairc": 3},
+  "dc": {"base": "man2", "c1": "#F4F6FB", "skin": 0, "hairc": 5},
+  "ow": {"base": "suit", "skin": 0, "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The doctors say: you'll never play football again. Then a postcard arrives. With three words on it!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "snd": [["cc0:downlifter-2s", "never", 0.6], ["cc0:paper-handle-1", "postcard", 0.9]], "items": [
+     ["bl", {"x": -150, "s": 1.05, "pose": [[0, "sad"], ["postcard", "hold"]], "face": [[0, "sad"], ["postcard", "shock"]]}],
+     ["dc", {"x": 210, "s": 1, "flip": 1, "to": "then", "pose": "shrug", "face": "sad"}],
+     ["group", {"x": 170, "y": -420, "s": 1.0, "r": 6, "items": [["stage", {"x": 0, "y": 0, "w": 330, "h": 210, "col": "#F2E6C8"}], ["stage", {"x": 60, "y": -20, "w": 6, "h": 170, "col": "#8A7A5A"}], ["text", {"s": "WE", "x": -60, "y": -120, "px": 56, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "NEED", "x": -60, "y": -75, "px": 50, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "YOU", "x": -60, "y": -30, "px": 56, "col": "#C2322B", "sw": 0, "pop": 0}], ["stage", {"x": 120, "y": -120, "w": 60, "h": 70, "col": "#C98A2A"}]], "at": "postcard"}],
+     ["text", {"s": "NEVER AGAIN", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "to": "postcard"}],
+     ["text", {"s": "3 WORDS!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "{1968|Nineteen sixty-eight}. Rocky Bleier is a young runner in Pittsburgh. Pick number four hundred and seventeen! Then the army calls him.", "shots": [
+    {"bg": {"place": "gridiron", "time": "day"}, "snd": [["cc0:pop-2", "pick", 0.5], ["cc0:stamp-thud", "army", 0.8]], "items": [
+     ["rb", {"x": -60, "s": 1.08, "to": "army", "pose": [[0, "run"], ["pick", "shrug"]], "face": [[0, "focus"], ["pick", "shy"]]}],
+     ["so", {"x": -60, "s": 1.08, "at": "army", "pop": 1, "pose": "stand", "face": "worry"}],
+     ["text", {"s": "PICK 417", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "pick", "to": "army"}],
+     ["text", {"s": "THE ARMY", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "army"}]]}]},
+  {"type": "toon", "narration": "Vietnam, {1969|nineteen sixty-nine}. A bullet hits his leg. Then a grenade lands beside him. His right foot is badly hurt.", "shots": [
+    {"bg": {"place": "dark"}, "hit": ["bullet", "grenade"], "snd": [["cc0:stinger-serious-low", 0.2, 0.7], ["cc0:dry-thud", "bullet", 0.8], ["boom", "grenade", 0.9]], "items": [
+     ["so", {"x": -60, "s": 1.08, "pose": [[0, "crouch"], ["bullet", "kneel"], ["foot", "lie"]], "face": [[0, "focus"], ["bullet", "hurt"]]}],
+     ["text", {"s": "VIETNAM", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "to": "bullet"}]]}]},
+  {"type": "toon", "narration": "In the hospital, they take out a hundred pieces of metal. Will he walk? Maybe. Football? Forget it!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2FA8A0", "#0E4A4A"]}, "snd": [["cc0:coin-clink", "hundred", 0.5], ["cc0:error-buzz-soft", "forget", 0.5]], "items": [
+     ["dc", {"x": -210, "s": 1.02, "pose": [[0, "hold"], ["maybe", "shrug"], ["forget", "cross"]], "face": [[0, "focus"], ["forget", "sad"]]}],
+     ["bed", {"x": 170, "y": 0, "s": 1.0}],
+     ["bl", {"x": 170, "y": -150, "s": 0.8, "pose": "lie", "face": [[0, "hurt"], ["forget", "sad"]]}],
+     ["num", {"v": [["take", 0], ["metal", 100]], "fmt": "# PIECES", "x": 0, "y": -1110, "px": 215, "col": "bad", "at": "take", "to": "walk"}],
+     ["text", {"s": "MAYBE...", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "maybe", "to": "football"}],
+     ["text", {"s": "FORGET IT", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "forget"}]]}]},
+  {"type": "toon", "narration": "And then the card comes. From the owner of the Steelers! Rock, the team's not doing well. We need you.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A3350", "#0E1220"]}, "snd": [["cc0:paper-handle-1", 0.4, 0.9], ["cc0:stinger-calm-pad", "need", 0.6]], "items": [
+     ["ow", {"x": -210, "s": 1.02, "at": "owner", "pose": [["owner", "point"]], "face": "happy"}],
+     ["group", {"x": 150, "y": -430, "s": 1.35, "r": 5, "items": [["stage", {"x": 0, "y": 0, "w": 330, "h": 210, "col": "#F2E6C8"}], ["stage", {"x": 60, "y": -20, "w": 6, "h": 170, "col": "#8A7A5A"}], ["text", {"s": "WE", "x": -60, "y": -120, "px": 56, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "NEED", "x": -60, "y": -75, "px": 50, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "YOU", "x": -60, "y": -30, "px": 56, "col": "#C2322B", "sw": 0, "pop": 0}], ["stage", {"x": 120, "y": -120, "w": 60, "h": 70, "col": "#C98A2A"}]]}],
+     ["text", {"s": "DEAR ROCK...", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "rock"}]]}]},
+  {"type": "toon", "narration": "So he comes back. They send him away. He comes back again! With two shoes of different sizes. And he makes the team!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0A2A1A"]}, "snd": [["cc0:error-buzz-soft", "away", 0.5], ["cc0:whoosh-short", "again", 0.7], ["cc0:success-1", "team", 0.6]], "items": [
+     ["rb", {"x": [[0, -330], ["away", -330], ["again", -60]], "s": 1.05, "pose": [[0, "walk"], ["away", "sad"], ["again", "run"], ["team", "arms"]], "face": [[0, "focus"], ["away", "sad"], ["again", "focus"], ["team", "yell"]]}],
+     ["sneaker", {"x": 200, "y": -10, "s": 0.5, "at": "shoes"}],
+     ["sneaker", {"x": 370, "y": -10, "s": 0.32, "at": "shoes"}],
+     ["text", {"s": "OUT!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "away", "to": "again"}],
+     ["text", {"s": "BACK!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "again", "to": "makes"}],
+     ["text", {"s": "STARTER!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "team"}]]}]},
+  {"type": "toon", "narration": "Then he wins the Super Bowl. Four times! So if a friend gives up tomorrow, write him a card. Even if...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#F2B51E", "#7A4A06"]}, "snd": [["crowd", "wins", 1], ["cc0:pencil-write", "write", 0.8]], "items": [
+     ["rb", {"x": -190, "s": 1.05, "pose": [[0, "arms"], ["card", "hold"]], "face": [[0, "yell"], ["card", "happy"]]}],
+     ["trophy", {"x": 100, "y": 0, "s": 0.62, "at": "four", "to": "friend"}],
+     ["trophy", {"x": 270, "y": 0, "s": 0.62, "at": "four", "to": "friend"}],
+     ["trophy", {"x": 100, "y": -260, "s": 0.62, "at": "four", "to": "friend"}],
+     ["trophy", {"x": 270, "y": -260, "s": 0.62, "at": "four", "to": "friend"}],
+     ["group", {"x": 170, "y": -420, "s": 1.0, "r": 6, "items": [["stage", {"x": 0, "y": 0, "w": 330, "h": 210, "col": "#F2E6C8"}], ["stage", {"x": 60, "y": -20, "w": 6, "h": 170, "col": "#8A7A5A"}], ["text", {"s": "WE", "x": -60, "y": -120, "px": 56, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "NEED", "x": -60, "y": -75, "px": 50, "col": "#26232F", "sw": 0, "pop": 0}], ["text", {"s": "YOU", "x": -60, "y": -30, "px": 56, "col": "#C2322B", "sw": 0, "pop": 0}], ["stage", {"x": 120, "y": -120, "w": 60, "h": 70, "col": "#C98A2A"}]], "at": "card"}],
+     ["confetti", {"at": "four", "to": "friend"}],
+     ["text", {"s": "4 TITLES!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "four", "to": "friend"}],
+     ["text", {"s": "WRITE IT!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "write"}]]}]}
+ ]
+}

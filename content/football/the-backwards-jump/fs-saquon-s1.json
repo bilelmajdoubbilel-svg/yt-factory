@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "channel": "football",
+ "mood": "drive",
+ "id": "fs-saquon-s1",
+ "title": "He Jumped Over a Man. BACKWARDS. #shorts",
+ "summary": "November 3, 2024: Saquon Barkley spun around, saw a defender coming at his back and leapfrogged him backwards. His coach called it the best play he had ever seen.",
+ "tags": ["saquon barkley", "philadelphia eagles", "backwards hurdle", "jacksonville jaguars", "nick sirianni", "best nfl plays", "nfl stories", "football stories"],
+ "sources": [
+  "The best play I've ever seen (NFL.com): https://nfl.com/news/eagles-hc-nick-sirianni-on-saquon-barkley-s-reverse-leapfrog-it-was-the-best-play-i-ve-ever-seen",
+  "Third and six, the spin, the jump (ESPN): https://global.espn.com/nfl/story/_/id/42180336/saquon-barkley-reverse-hurdle-leaves-eagles-speechless"
+ ],
+ "thumbnail": {"words": [["HE JUMPED", "white"], ["BACKWARDS?!", "yellow"]], "colors": ["#1F6A4A", "#08261A"], "items": [["sb", {"x": -110, "s": 0.95, "flip": 1, "pose": "arms", "face": "yell"}], ["j1", {"x": 205, "s": 0.82, "flip": 1, "pose": "crouch", "face": "shock"}]]},
+ "cast": {
+  "sb": {"base": "fb-blue", "c1": "#1F5A4A", "leg": "#F4F6FB", "hatc": "#1F5A4A", "num": "26", "numc": "#F4F6FB", "skin": 4, "hats": "#F4F6FB", "sock": "#1F5A4A", "s": 1.03},
+  "j1": {"base": "fb-blue", "c1": "#0E7C86", "leg": "#F4F6FB", "hatc": "#1E1F29", "num": "22", "numc": "#F4F6FB", "skin": 4, "hats": "#0E7C86", "sock": "#0E7C86"},
+  "j2": {"base": "fb-blue", "c1": "#0E7C86", "leg": "#F4F6FB", "hatc": "#1E1F29", "num": "33", "numc": "#F4F6FB", "skin": 4, "hats": "#0E7C86", "sock": "#0E7C86"},
+  "j3": {"base": "fb-blue", "c1": "#0E7C86", "leg": "#F4F6FB", "hatc": "#1E1F29", "num": "5", "numc": "#F4F6FB", "skin": 0, "hats": "#0E7C86", "sock": "#0E7C86"},
+  "co": {"base": "coach", "c1": "#1F5A3A", "skin": 0, "hairc": 3},
+  "fr": {"base": "fb-blue", "c1": "#1F5A4A", "leg": "#F4F6FB", "hatc": "#1F5A4A", "num": "6", "numc": "#F4F6FB", "skin": 4, "hats": "#F4F6FB", "sock": "#1F5A4A"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He jumps over a man. Backwards! Without looking. And his coach can't believe it.", "shots": [
+    {"bg": {"place": "gridiron", "time": "day"}, "hit": "looking", "snd": [["cc0:whoosh-medium-1s", "jumps", 0.9], ["crowd", "backwards", 1]], "items": [
+     ["j1", {"x": [[0, 360], ["jumps", 0], ["backwards", -60], ["looking", -330]], "s": 0.76, "flip": 1, "pose": "crouch", "face": "focus"}],
+     ["sb", {"x": [[0, -120], ["jumps", -60], ["backwards", 60], ["looking", 240]], "y": [[0, 0], ["jumps", -300], ["backwards", -320], ["looking", 0]], "s": 0.86, "flip": 1, "pose": [[0, "dip"], ["jumps", "arms"], ["looking", "hips"]], "face": [[0, "focus"], ["looking", "smug"]]}],
+     ["text", {"s": "BACKWARDS?!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "backwards"}]]}]},
+  {"type": "toon", "narration": "November {2024|twenty twenty-four}, Philadelphia. Saquon Barkley catches a short pass. Nothing special. Very normal.", "shots": [
+    {"bg": {"place": "gridiron", "time": "day"}, "snd": [["cc0:whoosh-short", "barkley", 0.7], ["cc0:pop-1", "normal", 0.5]], "items": [
+     ["sb", {"x": -60, "s": 1.08, "pose": [[0, "up"], ["nothing", "hold"]], "face": [[0, "focus"], ["nothing", "flat"]]}],
+     ["ball", {"kind": "football", "size": 44, "trail": 1, "spin": 9, "at": "barkley", "fly": ["barkley", "short", [-700, -700], [0, -1010], 140]}],
+     ["text", {"s": "BARKLEY", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "barkley", "to": "nothing"}],
+     ["text", {"s": "NORMAL...", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "normal"}]]}]},
+  {"type": "toon", "narration": "The first man comes. He breaks free! The second one? He spins around him! But now he's looking the wrong way.", "shots": [
+    {"bg": {"place": "gridiron", "time": "day"}, "snd": [["cc0:dry-thud", "free", 0.7], ["cc0:whoosh-short", "spins", 0.8], ["cc0:question", "wrong", 0.6]], "items": [
+     ["j1", {"x": [[0, 460], ["first", 180], ["free", 460]], "s": 0.98, "flip": 1, "pose": [[0, "run"], ["free", "dive"]], "face": "focus", "to": "second"}],
+     ["j2", {"x": [[0, 460], ["second", 200]], "s": 0.98, "flip": 1, "at": "second", "pose": [[0, "run"], ["spins", "omg"]], "face": [[0, "focus"], ["spins", "shock"]]}],
+     ["sb", {"x": -100, "s": 1.05, "pose": [[0, "run"], ["spins", "arms"], ["wrong", "shrug"]], "face": [[0, "focus"], ["wrong", "worry"]]}],
+     ["text", {"s": "ONE!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "first", "to": "second"}],
+     ["text", {"s": "TWO!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "second", "to": "wrong"}],
+     ["text", {"s": "WRONG WAY!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "wrong"}]]}]},
+  {"type": "toon", "narration": "And behind his back comes number three. No time to turn! So what does he do? He jumps. Backwards!", "shots": [
+    {"bg": {"place": "gridiron", "time": "day"}, "snd": [["cc0:stinger-serious-low", "three", 0.6], ["cc0:whoosh-medium-1s", "jumps", 0.9]], "items": [
+     ["j3", {"x": [[0, -520], ["three", -330], ["jumps", -60]], "s": 0.78, "pose": [[0, "run"], ["jumps", "crouch"]], "face": "angry"}],
+     ["sb", {"x": [[0, 130], ["jumps", 60]], "y": [[0, 0], ["jumps", 0], ["backwards", -320]], "s": 0.86, "pose": [[0, "dip"], ["time", "omg"], ["jumps", "arms"]], "face": [[0, "worry"], ["jumps", "focus"]]}],
+     ["text", {"s": "THREE!!!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "three", "to": "jumps"}],
+     ["text", {"s": "JUMP!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "jumps"}]]}]},
+  {"type": "toon", "narration": "The man runs under him. Under him! And Barkley lands on his feet and runs on. The whole stadium stands up.", "shots": [
+    {"bg": {"place": "gridiron", "time": "night"}, "snd": [["cc0:whoosh-short", "under#2", 0.8], ["cc0:dry-thud", "lands", 0.6], ["crowd", "whole", 1]], "items": [
+     ["j3", {"x": [[0, 0], ["under#2", 420]], "s": 0.78, "pose": "crouch", "face": "shock"}],
+     ["sb", {"x": [[0, 0], ["lands", -120]], "y": [[0, -320], ["lands", 0]], "s": 0.88, "pose": [[0, "arms"], ["lands", "run"], ["whole", "arms"]], "face": [[0, "focus"], ["whole", "yell"]]}],
+     ["text", {"s": "UNDER HIM!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "under#2", "to": "whole"}],
+     ["text", {"s": "WOOOOW!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "whole"}]]}]},
+  {"type": "toon", "narration": "His coach says: that's the best play I've ever seen. And his teammate says: I ain't never seen nothing like it!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#0A2A1A"]}, "snd": [["cc0:pop-1", "best", 0.6], ["cc0:pop-2", "teammate", 0.6]], "items": [
+     ["co", {"x": -190, "s": 1.05, "pose": "omg", "face": "shock"}],
+     ["fr", {"x": 200, "s": 1.03, "flip": 1, "at": "teammate", "pose": "shrug", "face": "shock"}],
+     ["text", {"s": "BEST EVER?!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "best"}]]}]},
+  {"type": "toon", "narration": "And Barkley? He says it was just instinct. So if somebody's behind you today, don't turn around. Just...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#F2B51E", "#7A4A06"]}, "snd": [["cc0:pop-1", "instinct", 0.5], ["cc0:question", "behind", 0.5]], "items": [
+     ["sb", {"x": -60, "s": 1.1, "pose": [[0, "shrug"], ["behind", "hips"]], "face": [[0, "shy"], ["behind", "smug"]]}],
+     ["text", {"s": "NO BIG DEAL", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "to": "behind"}],
+     ["text", {"s": "JUST...", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "turn"}]]}]}
+ ]
+}
