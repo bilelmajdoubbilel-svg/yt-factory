@@ -5,61 +5,813 @@
  "id": "hb-eyes-s1",
  "title": "Jordan Closed His EYES. On Purpose. In a Real Game. #shorts",
  "summary": "Denver, 1991: rookie Dikembe Mutombo teased Michael Jordan at the free-throw line. Jordan said this one's for you, closed both eyes and made it. He finished with 37 points.",
- "tags": ["michael jordan", "dikembe mutombo", "free throw", "eyes closed", "trash talk", "chicago bulls", "nba history", "basketball stories"],
+ "tags": [
+  "michael jordan",
+  "dikembe mutombo",
+  "free throw",
+  "eyes closed",
+  "trash talk",
+  "chicago bulls",
+  "nba history",
+  "basketball stories"
+ ],
  "sources": [
   "'This one's for you, baby' (Sportscasting): https://www.sportscasting.com/news/michael-jordan-trolled-dikembe-mutombo-shooting-foul-shot-with-his-eyes-closed/",
   "Denver, 1991, 37 points (SPORTbible): https://www.sportbible.com/nba/michael-jordan-chicago-bulls-free-shot-eyes-closed-233234-20240512",
   "Mutombo on the trash talk (BroBible): https://brobible.com/sports/article/dikembe-mutombo-michael-jordan-eyes-free-throw-backstory"
  ],
- "thumbnail": {"words": [["NO EYES.", "yellow"], ["NO PROBLEM.", "white"]], "colors": ["#A81E28", "#1A0A12"], "items": [["mj", {"x": -170, "s": 0.92, "pose": "shoot", "face": "sleep"}], ["dm", {"x": 235, "s": 0.78, "flip": 1, "pose": "omg", "face": "shock"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NO EYES.",
+    "yellow"
+   ],
+   [
+    "NO PROBLEM.",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#A81E28",
+   "#1A0A12"
+  ],
+  "items": [
+   [
+    "mj",
+    {
+     "x": -170,
+     "s": 0.92,
+     "pose": "shoot",
+     "face": "sleep"
+    }
+   ],
+   [
+    "dm",
+    {
+     "x": 235,
+     "s": 0.78,
+     "flip": 1,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "mj": {"base": "bk-white", "c1": "#C8262E", "leg": "#C8262E", "num": "23", "numc": "#F4F6FB", "skin": 4, "hairc": 1, "hat": "bald"},
-  "dm": {"base": "bk-white", "num": "55", "numc": "#1F3A7A", "skin": 5, "hairc": 1, "s": 1.12},
-  "kd": {"base": "kid", "c1": "#C8262E", "skin": 3, "hairc": 1}
+  "mj": {
+   "base": "bk-white",
+   "c1": "#C8262E",
+   "leg": "#C8262E",
+   "num": "23",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hairc": 1,
+   "hat": "bald"
+  },
+  "dm": {
+   "base": "bk-white",
+   "num": "55",
+   "numc": "#1F3A7A",
+   "skin": 5,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "kd": {
+   "base": "kid",
+   "c1": "#C8262E",
+   "skin": 3,
+   "hairc": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Michael Jordan stands at the free-throw line. In a real NBA game. And he closes his eyes!", "shots": [
-    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "closes", "snd": [["cc0:question", "real", 0.5], ["cc0:stinger-hit-short", "closes", 0.7]], "items": [
-     ["hoop", {}],
-     ["mj", {"x": -150, "s": 1.05, "pose": [[0, "stand"], ["closes", "shoot"]], "face": [[0, "focus"], ["closes", "sleep"]]}],
-     ["text", {"s": "WAIT...", "x": 0, "y": -1330, "px": 240, "col": "cap", "pop": 1, "at": "real", "to": "closes"}],
-     ["text", {"s": "NO WAY!", "x": 0, "y": -1330, "px": 240, "col": "bad", "pop": 1, "at": "closes"}]]}]},
-  {"type": "toon", "narration": "Denver, {1991|nineteen ninety-one}. There's a new giant in the league. Dikembe Mutombo. Seven foot two! He blocks everybody.", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "snd": [["cc0:impact-soft-3", "giant", 0.8], ["cc0:impact-soft-2", "blocks", 0.8]], "items": [
-     ["dm", {"x": 60, "s": 1.12, "pose": [[0, "hips"], ["blocks", "up"]], "face": [[0, "smug"], ["blocks", "yell"]]}],
-     ["text", {"s": "7'2\"", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "seven", "to": "blocks"}],
-     ["text", {"s": "BLOCKED!", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "blocks"}]]}]},
-  {"type": "toon", "narration": "And the rookie loves to talk. Hey, Michael! You can't dunk on me! Nobody climbs Mount Mutombo.", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "snd": [["cc0:pop-1", "hey", 0.6]], "items": [
-     ["dm", {"x": 200, "s": 1.08, "flip": 1, "pose": [[0, "hips"], ["hey", "point"]], "face": [[0, "happy"], ["hey", "smug"]]}],
-     ["mj", {"x": -210, "s": 1, "pose": [[0, "stand"], ["dunk", "cross"]], "face": [[0, "flat"], ["dunk", "angry"]]}],
-     ["bubble", {"s": "HEY, MICHAEL!", "x": 120, "y": -1170, "px": 115, "pop": 1, "at": "hey", "to": "nobody", "tail": 1}],
-     ["text", {"s": "MT. MUTOMBO", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "mount"}]]}]},
-  {"type": "toon", "narration": "So Jordan gets two free throws. The first one? Easy. And before the second one, he looks at the rookie.", "shots": [
-    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "snd": [["swish", "easy", 0.9]], "items": [
-     ["hoop", {"swish": "easy"}],
-     ["mj", {"x": -180, "s": 1.02, "pose": [[0, "shoot"], ["second", "stand"], ["looks", "hips"]], "face": [[0, "focus"], ["looks", "smug"]]}],
-     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "first", "fly": ["first", "easy", [-70, -920], [620, -1085], 170]}],
-     ["text", {"s": "1 OF 2", "x": 0, "y": -1330, "px": 230, "col": "good", "pop": 1, "at": "easy"}]]}]},
-  {"type": "toon", "narration": "Hey, Mutombo! This one's for you, baby! He closes both eyes. He throws. And...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#7A1420", "#1A0A12"]}, "snd": [["cc0:pop-1", "hey", 0.6], ["cc0:swell-soft-3s", "closes", 0.6]], "items": [
-     ["mj", {"x": -170, "s": 1.08, "pose": [[0, "point"], ["closes", "shoot"]], "face": [[0, "smug"], ["closes", "sleep"]]}],
-     ["dm", {"x": 230, "s": 1.05, "flip": 1, "pose": [[0, "stand"], ["closes", "omg"]], "face": [[0, "flat"], ["closes", "shock"]]}],
-     ["bubble", {"s": "FOR YOU, BABY!", "x": -40, "y": -1160, "px": 115, "pop": 1, "at": "one's", "to": "closes"}],
-     ["text", {"s": "...", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "throws"}]]}]},
-  {"type": "toon", "narration": "Swish! He opens his eyes. He smiles. And he runs back. Welcome to the NBA!", "shots": [
-    {"bg": {"place": "arena"}, "cam": [300, -700, 0.82], "hit": "swish", "snd": [["swish", "swish", 1], ["crowd", "swish", 1]], "items": [
-     ["hoop", {"swish": "swish"}],
-     ["dm", {"x": 110, "s": 1.0, "flip": 1, "at": "welcome", "slide": "r", "pose": "omg", "face": "shock"}],
-     ["mj", {"x": [[0, -150], ["runs", -330]], "s": 1.05, "pose": [[0, "arms"], ["runs", "run"]], "face": [[0, "sleep"], ["opens", "happy"], ["smiles", "smug"]]}],
-     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": 0.05, "fly": [0.05, "swish", [-70, -920], [620, -1085], 170]}],
-     ["text", {"s": "SWISH!", "x": 0, "y": -1330, "px": 260, "col": "good", "pop": 1, "at": "swish", "to": "welcome"}],
-     ["text", {"s": "WELCOME!", "x": 0, "y": -1330, "px": 210, "col": "cap", "pop": 1, "at": "welcome"}]]}]},
-  {"type": "toon", "narration": "Thirty-seven points that night. And later, the two became friends. So kids, try it at home. But first, open the window... because...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "snd": [["cc0:success-1", "points", 0.5], ["crack", "window", 0.8]], "items": [
-     ["kd", {"x": -170, "s": 0.9, "pose": [[0, "cheer"], ["try", "shoot"], ["window", "omg"]], "face": [[0, "happy"], ["try", "sleep"], ["window", "shock"]]}],
-     ["mj", {"x": 220, "s": 1.03, "flip": 1, "pose": [[0, "arms"], ["try", "shrug"]], "face": [[0, "happy"], ["try", "smug"]]}],
-     ["text", {"s": "37 POINTS", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "to": "friends"}],
-     ["text", {"s": "CRASH!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "window"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Michael Jordan stands at the free-throw line. In a real NBA game. And he closes his eyes!",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": "closes",
+     "snd": [
+      [
+       "cc0:question",
+       "real",
+       0.5
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "closes",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "hoop",
+       {}
+      ],
+      [
+       "mj",
+       {
+        "x": -150,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "closes",
+          "shoot"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "closes",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT...",
+        "x": 0,
+        "y": -1330,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "real",
+        "to": "closes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO WAY!",
+        "x": 0,
+        "y": -1330,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "closes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Denver, {1991|nineteen ninety-one}. There's a new giant in the league. Dikembe Mutombo. Seven foot two! He blocks everybody.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "snd": [
+      [
+       "cc0:impact-soft-3",
+       "giant",
+       0.8
+      ],
+      [
+       "cc0:impact-soft-2",
+       "blocks",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "dm",
+       {
+        "x": 60,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "blocks",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "blocks",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7'2\"",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "seven",
+        "to": "blocks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLOCKED!",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "blocks"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the rookie loves to talk. Hey, Michael! You can't dunk on me! Nobody climbs Mount Mutombo.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "hey",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "dm",
+       {
+        "x": 200,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "hey",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "hey",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "mj",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "dunk",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "dunk",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "HEY, MICHAEL!",
+        "x": 120,
+        "y": -1170,
+        "px": 115,
+        "pop": 1,
+        "at": "hey",
+        "to": "nobody",
+        "tail": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MT. MUTOMBO",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "mount"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So Jordan gets two free throws. The first one? Easy. And before the second one, he looks at the rookie.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "snd": [
+      [
+       "swish",
+       "easy",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "easy"
+       }
+      ],
+      [
+       "mj",
+       {
+        "x": -180,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "second",
+          "stand"
+         ],
+         [
+          "looks",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "looks",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "trail": 1,
+        "spin": 5,
+        "at": "first",
+        "fly": [
+         "first",
+         "easy",
+         [
+          -70,
+          -920
+         ],
+         [
+          620,
+          -1085
+         ],
+         170
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 OF 2",
+        "x": 0,
+        "y": -1330,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "easy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Hey, Mutombo! This one's for you, baby! He closes both eyes. He throws. And...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A1420",
+       "#1A0A12"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "hey",
+       0.6
+      ],
+      [
+       "cc0:swell-soft-3s",
+       "closes",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "mj",
+       {
+        "x": -170,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "closes",
+          "shoot"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "closes",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "dm",
+       {
+        "x": 230,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "closes",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "closes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "FOR YOU, BABY!",
+        "x": -40,
+        "y": -1160,
+        "px": 115,
+        "pop": 1,
+        "at": "one's",
+        "to": "closes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "throws"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Swish! He opens his eyes. He smiles. And he runs back. Welcome to the NBA!",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": "swish",
+     "snd": [
+      [
+       "swish",
+       "swish",
+       1
+      ],
+      [
+       "crowd",
+       "swish",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "swish"
+       }
+      ],
+      [
+       "dm",
+       {
+        "x": 110,
+        "s": 1.0,
+        "flip": 1,
+        "at": "welcome",
+        "slide": "r",
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "mj",
+       {
+        "x": [
+         [
+          0,
+          -150
+         ],
+         [
+          "runs",
+          -330
+         ]
+        ],
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "runs",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sleep"
+         ],
+         [
+          "opens",
+          "happy"
+         ],
+         [
+          "smiles",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "trail": 1,
+        "spin": 5,
+        "at": 0.05,
+        "fly": [
+         0.05,
+         "swish",
+         [
+          -70,
+          -920
+         ],
+         [
+          620,
+          -1085
+         ],
+         170
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SWISH!",
+        "x": 0,
+        "y": -1330,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "swish",
+        "to": "welcome"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WELCOME!",
+        "x": 0,
+        "y": -1330,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "welcome"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Thirty-seven points that night. And later, the two became friends. So kids, try it at home. But first, open the window... because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#12265A"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "points",
+       0.5
+      ],
+      [
+       "crack",
+       "window",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "kd",
+       {
+        "x": -170,
+        "s": 0.9,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "try",
+          "shoot"
+         ],
+         [
+          "window",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "try",
+          "sleep"
+         ],
+         [
+          "window",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "mj",
+       {
+        "x": 220,
+        "s": 1.03,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "try",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "try",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "37 POINTS",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "to": "friends"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CRASH!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "window"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "hb-eyes-s1.narrator.mp3",
+  "words": "hb-eyes-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
