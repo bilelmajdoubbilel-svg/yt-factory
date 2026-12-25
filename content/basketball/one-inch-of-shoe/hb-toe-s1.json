@@ -5,68 +5,748 @@
  "id": "hb-toe-s1",
  "title": "One Inch of SHOE Ended Their Season #shorts",
  "summary": "Game 7, 19 June 2021: Kevin Durant tied the game at the buzzer, but his toe was on the three-point line. Two points instead of three, overtime, and Brooklyn was out. He scored 48. Milwaukee went on to win the title.",
- "tags": ["kevin durant", "brooklyn nets", "milwaukee bucks", "giannis", "game 7", "nba playoffs", "nba history", "basketball stories"],
+ "tags": [
+  "kevin durant",
+  "brooklyn nets",
+  "milwaukee bucks",
+  "giannis",
+  "game 7",
+  "nba playoffs",
+  "nba history",
+  "basketball stories"
+ ],
  "sources": [
   "The toe on the line, a matter of an inch or so, 48 points, 115-111 in overtime, shoes one size larger, five sizes smaller needed (Larry Brown Sports): https://larrybrownsports.com/basketball/kevin-durant-shoe-size-foot-line-shot/580505",
   "'My big ... foot stepped on the line' (CBS Sports): https://www.cbssports.com/nba/news/nets-kevin-durant-on-long-2-pointer-that-sent-game-7-to-overtime-my-big-ass-foot-stepped-on-the-line",
   "Milwaukee won the 2021 title (NBA.com): https://www.nba.com/news/giannis-antetokounmpo-orders-50-piece-nuggets-at-chick-fil-a-to-celebrate-performance"
  ],
- "thumbnail": {"words": [["ONE INCH", "red"], ["TOO BIG", "white"]], "colors": ["#E0A02F", "#3A1A08"], "items": [["kd", {"x": 0, "y": 40, "pose": "omg", "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "ONE INCH",
+    "red"
+   ],
+   [
+    "TOO BIG",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#E0A02F",
+   "#3A1A08"
+  ],
+  "items": [
+   [
+    "kd",
+    {
+     "x": 0,
+     "y": 40,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "kd": {"base": "bk-white", "c1": "#26232F", "leg": "#26232F", "num": "7", "numc": "#fff", "skin": 4, "hairc": 1, "s": 1.12},
-  "pj": {"base": "bk-green", "num": "17", "skin": 4, "hairc": 1},
-  "gia": {"base": "bk-green", "num": "34", "skin": 4, "hairc": 1, "s": 1.12},
-  "ref": {"base": "bk-ref", "hairc": 2},
-  "fan": {"base": "man", "c1": "#26232F", "skin": 0},
-  "fan2": {"base": "woman", "c1": "#26232F", "skin": 3}
+  "kd": {
+   "base": "bk-white",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "num": "7",
+   "numc": "#fff",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "pj": {
+   "base": "bk-green",
+   "num": "17",
+   "skin": 4,
+   "hairc": 1
+  },
+  "gia": {
+   "base": "bk-green",
+   "num": "34",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "ref": {
+   "base": "bk-ref",
+   "hairc": 2
+  },
+  "fan": {
+   "base": "man",
+   "c1": "#26232F",
+   "skin": 0
+  },
+  "fan2": {
+   "base": "woman",
+   "c1": "#26232F",
+   "skin": 3
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "One inch of this shoe, ended a whole season.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#D98A3A", "#7A3E12"]}, "hit": "ended", "snd": [["cc0:stinger-hit-short", "ended", 0.6]], "items": [
-     ["stage", {"x": 270, "y": -120, "w": 70, "h": 560, "col": "#F4F6FB"}],
-     ["sneaker", {"x": -60, "y": -330, "s": 1.25}],
-     ["text", {"s": "1 INCH", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "inch"}],
-     ["arrow", {"a": [270, -960], "b": [262, -560], "bend": 0, "w": 24, "col": "bad", "at": "shoe"}]]}]},
-  {"type": "toon", "narration": "June {2021|twenty twenty-one}. Brooklyn against Milwaukee. Game seven. The loser goes home. Brooklyn is two points behind. No time left.", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "snd": [["cc0:clock-tick", "no", 0.7]], "items": [
-     ["board", {"x": 0, "y": -900, "w": 900, "h": 400, "label": "GAME 7", "v": "107 : 109"}],
-     ["kd", {"x": -240, "s": 0.82, "pose": "dip", "face": "focus"}],
-     ["gia", {"x": 240, "s": 0.82, "flip": 1, "pose": "arms", "face": "focus"}]]}]},
-  {"type": "toon", "narration": "Kevin Durant turns. He shoots. He scores! It's a three! They win! Brooklyn goes crazy!", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "cam": [300, -700, 0.82], "hit": ["scores", "win"], "snd": [["crowd", "scores", 0.9]], "items": [
-     ["hoop", {"swish": "scores"}],
-     ["kd", {"x": -170, "s": 0.93, "pose": [["start", "dip"], ["shoots", "shoot"], ["scores", "up"], ["win", "cheer"]], "face": [[0, "focus"], ["scores", "yell"]]}],
-     ["pj", {"x": 80, "y": 20, "s": 0.86, "flip": 1, "pose": [[0, "arms"], ["scores", "omg"]], "face": [[0, "focus"], ["scores", "shock"]]}],
-     ["ball", {"kind": "hoops", "size": 58, "trail": 1, "spin": 5, "at": "shoots", "fly": ["shoots", "scores", [-90, -950], [620, -1085], 200]}],
-     ["text", {"s": "3 POINTS?", "x": 0, "y": -1290, "px": 160, "col": "good", "pop": 1, "at": "three"}],
-     ["confetti", {"at": "win"}]]}]},
-  {"type": "toon", "narration": "Wait. The referees watch the video. Look at his foot. The toe is on the line. So it's not three points. It's two.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#12265A"]}, "snd": [["whistle", 0.1, 0.6]], "items": [
-     ["ref", {"x": 0, "s": 1, "pose": "think", "face": "focus"}],
-     ["text", {"s": "WAIT...", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1}]]},
-    {"at": "look", "bg": {"place": "plain", "cols": ["#D98A3A", "#7A3E12"]}, "hit": ["toe", "two"], "snd": [["cc0:switch-1", "look", 0.5], ["cc0:error-buzz-soft", "two", 0.6]], "items": [
-     ["stage", {"x": 270, "y": -120, "w": 70, "h": 560, "col": "#F4F6FB"}],
-     ["sneaker", {"x": -60, "y": -330, "s": 1.25}],
-     ["arrow", {"a": [330, -960], "b": [268, -560], "bend": 0, "w": 24, "col": "bad", "at": "toe"}],
-     ["text", {"s": "ON THE LINE", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "toe", "to": "two"}],
-     ["text", {"s": "2 POINTS", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "Overtime. And Milwaukee wins. Durant scored forty-eight points. And he says: my big foot, stepped on the line.", "shots": [
-    {"bg": {"place": "arena"}, "snd": [["cc0:stinger-serious-low", "milwaukee", 0.5]], "items": [
-     ["kd", {"x": -120, "s": 1, "pose": [[0, "sad"], ["forty-eight", "hips"], ["my", "shrug"]], "face": [[0, "sad"], ["my", "tired"]]}],
-     ["gia", {"x": 330, "y": 20, "s": 0.84, "flip": 1, "pose": "cheer", "face": "yell", "to": "my"}],
-     ["text", {"s": "48 POINTS", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "forty-eight", "to": "my"}],
-     ["bubble", {"s": "MY BIG FOOT", "x": -10, "y": -1110, "px": 112, "pop": 1, "at": "my"}]]}]},
-  {"type": "toon", "narration": "Then fans find out: he likes his shoes one size too big! They go crazy. But relax. With his right size, the toe is still on the line.", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "hit": ["big", "still"], "snd": [["cc0:question", "big", 0.5]], "items": [
-     ["fan", {"x": -250, "s": 0.94, "pose": [[0, "phone"], ["crazy", "omg"], ["relax", "shrug"]], "face": [[0, "focus"], ["too", "shock"], ["relax", "sad"]]}],
-     ["fan2", {"x": 250, "s": 0.92, "flip": 1, "pose": [[0, "stand"], ["crazy", "yell"], ["relax", "sad"]], "face": [[0, "flat"], ["too", "shock"], ["relax", "sad"]]}],
-     ["text", {"s": "+1 SIZE", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "size", "to": "with"}],
-     ["text", {"s": "STILL ON IT", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "still"}]]}]},
-  {"type": "toon", "narration": "Milwaukee goes on. And they win the title. All because...", "shots": [
-    {"bg": {"place": "arena", "flash": 1}, "snd": [["crowd", 0.1, 0.8]], "items": [
-     ["gia", {"x": 0, "s": 1, "pose": "lift", "face": "yell"}],
-     ["trophy", {"x": 8, "y": -960, "s": 0.6}],
-     ["pj", {"x": -330, "y": 20, "s": 0.86, "pose": "arms", "face": "yell"}],
-     ["confetti", {}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "One inch of this shoe, ended a whole season.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D98A3A",
+       "#7A3E12"
+      ]
+     },
+     "hit": "ended",
+     "snd": [
+      [
+       "cc0:stinger-hit-short",
+       "ended",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 270,
+        "y": -120,
+        "w": 70,
+        "h": 560,
+        "col": "#F4F6FB"
+       }
+      ],
+      [
+       "sneaker",
+       {
+        "x": -60,
+        "y": -330,
+        "s": 1.25
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 INCH",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "inch"
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         270,
+         -960
+        ],
+        "b": [
+         262,
+         -560
+        ],
+        "bend": 0,
+        "w": 24,
+        "col": "bad",
+        "at": "shoe"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "June {2021|twenty twenty-one}. Brooklyn against Milwaukee. Game seven. The loser goes home. Brooklyn is two points behind. No time left.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "no",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "board",
+       {
+        "x": 0,
+        "y": -900,
+        "w": 900,
+        "h": 400,
+        "label": "GAME 7",
+        "v": "107 : 109"
+       }
+      ],
+      [
+       "kd",
+       {
+        "x": -240,
+        "s": 0.82,
+        "pose": "dip",
+        "face": "focus"
+       }
+      ],
+      [
+       "gia",
+       {
+        "x": 240,
+        "s": 0.82,
+        "flip": 1,
+        "pose": "arms",
+        "face": "focus"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Kevin Durant turns. He shoots. He scores! It's a three! They win! Brooklyn goes crazy!",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "cam": [
+      300,
+      -700,
+      0.82
+     ],
+     "hit": [
+      "scores",
+      "win"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "scores",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "scores"
+       }
+      ],
+      [
+       "kd",
+       {
+        "x": -170,
+        "s": 0.93,
+        "pose": [
+         [
+          "start",
+          "dip"
+         ],
+         [
+          "shoots",
+          "shoot"
+         ],
+         [
+          "scores",
+          "up"
+         ],
+         [
+          "win",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "scores",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "pj",
+       {
+        "x": 80,
+        "y": 20,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "scores",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "scores",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 58,
+        "trail": 1,
+        "spin": 5,
+        "at": "shoots",
+        "fly": [
+         "shoots",
+         "scores",
+         [
+          -90,
+          -950
+         ],
+         [
+          620,
+          -1085
+         ],
+         200
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 POINTS?",
+        "x": 0,
+        "y": -1290,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "three"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "win"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Wait. The referees watch the video. Look at his foot. The toe is on the line. So it's not three points. It's two.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#12265A"
+      ]
+     },
+     "snd": [
+      [
+       "whistle",
+       0.1,
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ref",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "think",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT...",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "look",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D98A3A",
+       "#7A3E12"
+      ]
+     },
+     "hit": [
+      "toe",
+      "two"
+     ],
+     "snd": [
+      [
+       "cc0:switch-1",
+       "look",
+       0.5
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "two",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 270,
+        "y": -120,
+        "w": 70,
+        "h": 560,
+        "col": "#F4F6FB"
+       }
+      ],
+      [
+       "sneaker",
+       {
+        "x": -60,
+        "y": -330,
+        "s": 1.25
+       }
+      ],
+      [
+       "arrow",
+       {
+        "a": [
+         330,
+         -960
+        ],
+        "b": [
+         268,
+         -560
+        ],
+        "bend": 0,
+        "w": 24,
+        "col": "bad",
+        "at": "toe"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ON THE LINE",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "toe",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 POINTS",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Overtime. And Milwaukee wins. Durant scored forty-eight points. And he says: my big foot, stepped on the line.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "milwaukee",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "kd",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "forty-eight",
+          "hips"
+         ],
+         [
+          "my",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "my",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "gia",
+       {
+        "x": 330,
+        "y": 20,
+        "s": 0.84,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "yell",
+        "to": "my"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "48 POINTS",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "forty-eight",
+        "to": "my"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "s": "MY BIG FOOT",
+        "x": -10,
+        "y": -1110,
+        "px": 112,
+        "pop": 1,
+        "at": "my"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then fans find out: he likes his shoes one size too big! They go crazy. But relax. With his right size, the toe is still on the line.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": [
+      "big",
+      "still"
+     ],
+     "snd": [
+      [
+       "cc0:question",
+       "big",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "fan",
+       {
+        "x": -250,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "crazy",
+          "omg"
+         ],
+         [
+          "relax",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "too",
+          "shock"
+         ],
+         [
+          "relax",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "fan2",
+       {
+        "x": 250,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "crazy",
+          "yell"
+         ],
+         [
+          "relax",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "too",
+          "shock"
+         ],
+         [
+          "relax",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+1 SIZE",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "size",
+        "to": "with"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STILL ON IT",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "still"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Milwaukee goes on. And they win the title. All because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena",
+      "flash": 1
+     },
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gia",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "lift",
+        "face": "yell"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 8,
+        "y": -960,
+        "s": 0.6
+       }
+      ],
+      [
+       "pj",
+       {
+        "x": -330,
+        "y": 20,
+        "s": 0.86,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "hb-toe-s1.narrator.mp3",
+  "words": "hb-toe-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
