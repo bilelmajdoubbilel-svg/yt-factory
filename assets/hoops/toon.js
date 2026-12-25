@@ -62,6 +62,8 @@ HOOPS.story(K => {
 
   // ------------------------------------------------------------ people
   const shade = (h, f) => { if (h.length === 4) h = '#' + [...h.slice(1)].map(x => x + x).join(''); const n = parseInt(h.slice(1), 16), g = v => Math.round(clamp(v * f, 0, 255)); return `rgb(${g(n >> 16)},${g(n >> 8 & 255)},${g(n & 255)})`; };
+  // cast option beard: 1 (in hairc): a full beard under the mouth and a moustache over it; long: 1 = hair down to the neck, also under a cap
+  const beard = o => { path('M-50,2 C-56,58 -26,106 16,106 C58,106 80,60 74,10 C70,44 58,72 26,72 C-6,72 -22,42 -26,0Z', o.hairc, INK, 10); path('M-6,34 C8,18 24,20 28,24 C34,20 50,20 60,32 C44,30 36,32 28,34 C18,32 8,32 -6,34Z', o.hairc, null); };
   const HAT = {
     helmet(o) { const h = o.hatc || o.c1; path('M-24,30 C-28,-10 -20,-44 8,-48 L74,-46 C86,-96 40,-126 -4,-124 C-66,-122 -92,-74 -86,-20 C-84,10 -80,44 -58,54 C-40,58 -26,48 -24,30Z', h, INK, 15); path('M-14,-120 C22,-124 58,-104 70,-62 L50,-54 C40,-88 16,-104 -14,-104Z', null, null); path('M-6,-121 C34,-120 62,-94 72,-52', null, o.hats || '#fff', 13); c().beginPath(); c().arc(-54, 6, 9, 0, 7); c().fillStyle = INK; c().fill(); for (const [w, q] of [[15, INK], [7, o.maskc || '#DADDE6']]) path('M-30,34 C10,30 50,30 84,34 M-26,56 C10,62 50,60 82,54 M84,-30 C92,0 92,34 80,58 M46,30 L48,60', null, q, w); },
     leather(o) { const h = o.hatc || '#8A5A34'; path('M-26,30 C-30,-10 -24,-40 6,-46 L72,-46 C80,-92 40,-120 -2,-118 C-62,-116 -84,-70 -80,-18 C-78,12 -72,50 -52,56 C-36,58 -28,48 -26,30Z', h, INK, 14); path('M-4,-116 L-6,-48 M-74,-30 C-40,-60 10,-72 66,-64', null, shade(h, .7), 7); },
@@ -126,7 +128,7 @@ HOOPS.story(K => {
     if (o.chest) flipT(() => text(o.chest, p.flip ? -4 : 4, o.num ? 74 : 106, Math.min(56, 250 / o.chest.length), o.chestc || tr, { sw: 10 })); if (o.num) flipT(() => text(o.num, p.flip ? -2 : 2, o.chest ? 172 : 146, o.chest ? 84 : 98, o.numc || o.chestc || tr, { sw: 12 }));
     if (o.crest) { ctx.beginPath(); ctx.arc(2, 96, 42, 0, 7); ctx.lineWidth = 11; ctx.strokeStyle = INK; ctx.stroke(); ctx.fillStyle = o.crest[0]; ctx.fill(); flipT(() => text(o.crest[1], p.flip ? -2 : 2, 118, 60, o.crest[2] || '#fff', { sw: 0 })); }
     if (o.apron) path('M-44,60 L50,60 L58,226 L-54,226Z', '#FFFDF7', INK, 10);
-    ctx.translate(12, -96); ctx.rotate(P.hr * Math.PI / 180 - a * .6); const hs = o.hs || 1; ctx.scale(hs, hs); if (o.hat === 'long') HAT.long(o); face({ ...F, skin: sk, skin2: sd }, k); if (o.hat && o.hat !== 'long') HAT[o.hat](o); ctx.restore();
+    ctx.translate(12, -96); ctx.rotate(P.hr * Math.PI / 180 - a * .6); const hs = o.hs || 1; ctx.scale(hs, hs); if (o.hat === 'long' || o.long) HAT.long(o); face({ ...F, skin: sk, skin2: sd }, k); if (o.beard) beard(o); if (o.hat && o.hat !== 'long') HAT[o.hat](o); ctx.restore();
     if (o.scarf) path(`M${sh[0] - 34},${sh[1] - 24} C${sh[0]},${sh[1] + 6} ${sh[0] + 40},${sh[1] + 2} ${sh[0] + 56},${sh[1] - 26}`, null, INK, 46), path(`M${sh[0] - 34},${sh[1] - 24} C${sh[0]},${sh[1] + 6} ${sh[0] + 40},${sh[1] + 2} ${sh[0] + 56},${sh[1] - 26}`, null, o.scarf, 30);
     held(false); arm(sN, P.hN, P.ed, true); if (o.back) { ctx.save(); ctx.translate(...sh); prop(o.back[0], o.back[1] || {}, k); ctx.restore(); }
     ctx.restore();
