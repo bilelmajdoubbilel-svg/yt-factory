@@ -5,71 +5,852 @@
  "id": "ni-crash-s1",
  "title": "He Paid $3 MILLION for a Baseball. Then This... #shorts",
  "summary": "Comic artist Todd McFarlane paid just over $3 million for Mark McGwire's 70th home run ball. Three years later Barry Bonds hit 73. The ball may now be worth $250,000. So he bought Bonds' ball, too.",
- "tags": ["mark mcgwire", "barry bonds", "todd mcfarlane", "70 home runs", "73 home runs", "baseball collectibles", "baseball history", "baseball stories"],
+ "tags": [
+  "mark mcgwire",
+  "barry bonds",
+  "todd mcfarlane",
+  "70 home runs",
+  "73 home runs",
+  "baseball collectibles",
+  "baseball history",
+  "baseball stories"
+ ],
  "sources": [
   "The price, the buyer, today's estimates, 'This ball right here is history', Bonds' number 73 ball (CBS Sports): https://www.cbssports.com/mlb/news/mark-mcgwires-70th-home-run-ball-once-sold-for-over-3m-may-be-worth-just-250k-now",
   "The value today (theScore): https://www.thescore.com/mlb/news/1977760",
   "The buyer comes clean (CBS News): https://www.cbsnews.com/news/buyer-of-hr-ball-comes-clean"
  ],
- "thumbnail": {"words": [["$3,000,000", "yellow"], ["OOPS!", "red"]], "colors": ["#2F9A6A", "#06200F"], "items": [["to", {"x": -130, "pose": "omg", "face": "scream"}], ["ball", {"kind": "baseball", "x": 200, "y": -430, "size": 110}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "$3,000,000",
+    "yellow"
+   ],
+   [
+    "OOPS!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#2F9A6A",
+   "#06200F"
+  ],
+  "items": [
+   [
+    "to",
+    {
+     "x": -130,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "baseball",
+     "x": 200,
+     "y": -430,
+     "size": 110
+    }
+   ]
+  ]
+ },
  "cast": {
-  "mm": {"base": "bb-white", "hatc": "#C2322B", "cuff": "#C2322B", "chestc": "#C2322B", "sock": "#C2322B", "numc": "#C2322B", "num": "25", "skin": 0, "hairc": 6, "beard": 1, "s": 1.12},
-  "bo": {"base": "bb-white", "hatc": "#F28A1A", "cuff": "#F28A1A", "chestc": "#F28A1A", "sock": "#F28A1A", "numc": "#F28A1A", "num": "25", "skin": 4, "hairc": 1, "s": 1.1},
-  "to": {"base": "man", "c1": "#1A1626", "skin": 0, "hairc": 3, "beard": 1, "s": 1.05},
-  "ex": {"base": "suit", "skin": 0, "hairc": 5, "glasses": 1}
+  "mm": {
+   "base": "bb-white",
+   "hatc": "#C2322B",
+   "cuff": "#C2322B",
+   "chestc": "#C2322B",
+   "sock": "#C2322B",
+   "numc": "#C2322B",
+   "num": "25",
+   "skin": 0,
+   "hairc": 6,
+   "beard": 1,
+   "s": 1.12
+  },
+  "bo": {
+   "base": "bb-white",
+   "hatc": "#F28A1A",
+   "cuff": "#F28A1A",
+   "chestc": "#F28A1A",
+   "sock": "#F28A1A",
+   "numc": "#F28A1A",
+   "num": "25",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.1
+  },
+  "to": {
+   "base": "man",
+   "c1": "#1A1626",
+   "skin": 0,
+   "hairc": 3,
+   "beard": 1,
+   "s": 1.05
+  },
+  "ex": {
+   "base": "suit",
+   "skin": 0,
+   "hairc": 5,
+   "glasses": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He paid three million dollars for a baseball. And then, the price crashed!", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "crashed", "snd": [["cc0:cash-register-cha-ching", "million", 0.6], ["cc0:downlifter-2s", "price", 0.6]], "items": [
-     ["to", {"x": -150, "s": 1.08, "pose": [[0, "hold"], ["crashed", "omg"]], "face": [[0, "happy"], ["crashed", "scream"]]}],
-     ["stage", {"x": 220, "y": 0, "w": 240, "h": 300, "col": "#5A3A22"}],
-     ["ball", {"kind": "baseball", "size": 80, "x": 220, "y": -370}],
-     ["text", {"s": "$3,000,000", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "three", "to": "crashed"}],
-     ["text", {"s": "CRASH!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "crashed"}]]}]},
-  {"type": "toon", "narration": "{1998|Nineteen ninety-eight}. Mark McGwire hits home run number seventy. Nobody has ever hit that many in one season. And the ball is for sale.", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "hit": "seventy", "snd": [["crack", "hits", 0.9], ["crowd", "seventy", 0.8]], "items": [
-     ["mm", {"x": 0, "pose": [[0, "bat"], ["hits", "swing"], ["nobody", "arms"]], "face": [[0, "focus"], ["nobody", "yell"]]}],
-     ["ball", {"kind": "baseball", "size": 36, "at": "hits", "trail": 1, "fly": ["hits", "seventy", [60, -460], [760, -1200], 200]}],
-     ["text", {"s": "70!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "seventy", "to": "sale"}],
-     ["text", {"s": "FOR SALE", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "sale"}]]}]},
-  {"type": "toon", "narration": "Who buys it? Not a banker. A man who draws comic books! Todd McFarlane pays a bit more than three million dollars.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "man", "snd": [["cc0:pencil-write", "draws", 0.7], ["cc0:cash-register-cha-ching", "dollars", 0.6]], "items": [
-     ["ex", {"x": -250, "s": 0.98, "to": "man", "pose": "hips", "face": "smug"}],
-     ["stage", {"x": 120, "y": -560, "w": 460, "h": 420, "col": "#F4F6FB"}],
-     ["stage", {"x": 120, "y": -600, "w": 400, "h": 340, "col": "#F6C33A"}],
-     ["text", {"s": "POW!", "x": 120, "y": -770, "px": 150, "col": "#C2322B", "sw": 0, "pop": 0}],
-     ["to", {"x": -190, "s": 1.05, "at": "man", "pop": 1, "pose": [["man", "point"], ["pays", "hold"]], "face": "happy"}],
-     ["text", {"s": "COMICS?!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "comic", "to": "three"}],
-     ["num", {"v": [["three", 0], ["dollars", 3000000]], "fmt": "$#", "x": 0, "y": -1110, "px": 185, "at": "three"}]]}]},
-  {"type": "toon", "narration": "For three years, it's the most special ball on Earth. And then comes Barry Bonds. Seventy-one. Seventy-two. Seventy-three!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#FFB53A", "#C25A08"]}, "items": [
-     ["glow", {"x": 0, "y": -520, "s": 1.3}],
-     ["ball", {"kind": "baseball", "size": 170, "x": 0, "y": -520}],
-     ["text", {"s": "THE BALL", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "special"}]]},
-    {"at": "and", "bg": {"place": "diamond", "time": "night"}, "hit": "seventy-three", "snd": [["crack", "seventy-one", 0.7], ["crack", "seventy-two", 0.7], ["crack", "seventy-three", 0.9]], "items": [
-     ["bo", {"x": 0, "pose": [["and", "bat"], ["seventy-one", "swing"], ["seventy-two", "swing"], ["seventy-three", "arms"]], "face": [["and", "focus"], ["seventy-three", "yell"]]}],
-     ["text", {"s": "71", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "seventy-one", "to": "seventy-two"}],
-     ["text", {"s": "72", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "seventy-two", "to": "seventy-three"}],
-     ["text", {"s": "73!!!", "x": 0, "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "seventy-three"}]]}]},
-  {"type": "toon", "narration": "So now he owns the ball from second place. Experts say it may be worth only two hundred fifty thousand dollars.", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "second", "snd": [["cc0:error-buzz-soft", "second", 0.6], ["cc0:downlifter-2s", "only", 0.6]], "items": [
-     ["ex", {"x": -230, "s": 1, "pose": [[0, "think"], ["only", "shrug"]], "face": "worry"}],
-     ["to", {"x": 230, "s": 1.05, "flip": 1, "pose": [[0, "sad"], ["only", "cover"]], "face": "sad"}],
-     ["ball", {"kind": "baseball", "size": 62, "x": 0, "y": -430}],
-     ["text", {"s": "2ND PLACE", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "second", "to": "only"}],
-     ["num", {"v": [["only", 3000000], ["dollars", 250000]], "fmt": "$#", "x": 0, "y": -1110, "px": 190, "at": "only", "col": "bad"}]]}]},
-  {"type": "toon", "narration": "Is he angry? Not really. And guess what he did next. He bought Barry's ball, too!", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "bought", "snd": [["cc0:success-3", "bought", 0.8]], "items": [
-     ["to", {"x": 0, "s": 1.12, "pose": [[0, "shrug"], ["bought", "up"]], "face": [[0, "smug"], ["bought", "yell"]]}],
-     ["ball", {"kind": "baseball", "size": 80, "x": -260, "y": -520}],
-     ["ball", {"kind": "baseball", "size": 80, "x": 260, "y": -520, "at": "bought", "pop": 1}],
-     ["text", {"s": "NOPE!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "really", "to": "bought"}],
-     ["text", {"s": "BOTH!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "bought"}]]}]},
-  {"type": "toon", "narration": "This ball right here is history, he said. And I think of that every time I see a ball for five dollars. Because...", "shots": [
-    {"bg": {"place": "diamond"}, "snd": [["cc0:coin-clink", "five", 0.6]], "items": [
-     ["to", {"x": -170, "s": 1.05, "pose": [[0, "point"], ["five", "omg"]], "face": "happy"}],
-     ["ball", {"kind": "baseball", "size": 110, "x": 200, "y": -440}],
-     ["text", {"s": "HISTORY", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "history", "to": "five"}],
-     ["text", {"s": "$5?", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "five"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He paid three million dollars for a baseball. And then, the price crashed!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "crashed",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.6
+      ],
+      [
+       "cc0:downlifter-2s",
+       "price",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": -150,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "crashed",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "crashed",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 220,
+        "y": 0,
+        "w": 240,
+        "h": 300,
+        "col": "#5A3A22"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 80,
+        "x": 220,
+        "y": -370
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$3,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "three",
+        "to": "crashed"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CRASH!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "crashed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1998|Nineteen ninety-eight}. Mark McGwire hits home run number seventy. Nobody has ever hit that many in one season. And the ball is for sale.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "seventy",
+     "snd": [
+      [
+       "crack",
+       "hits",
+       0.9
+      ],
+      [
+       "crowd",
+       "seventy",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "mm",
+       {
+        "x": 0,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "hits",
+          "swing"
+         ],
+         [
+          "nobody",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "nobody",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 36,
+        "at": "hits",
+        "trail": 1,
+        "fly": [
+         "hits",
+         "seventy",
+         [
+          60,
+          -460
+         ],
+         [
+          760,
+          -1200
+         ],
+         200
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "70!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "seventy",
+        "to": "sale"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOR SALE",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "sale"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Who buys it? Not a banker. A man who draws comic books! Todd McFarlane pays a bit more than three million dollars.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "man",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "draws",
+       0.7
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "dollars",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ex",
+       {
+        "x": -250,
+        "s": 0.98,
+        "to": "man",
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 120,
+        "y": -560,
+        "w": 460,
+        "h": 420,
+        "col": "#F4F6FB"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 120,
+        "y": -600,
+        "w": 400,
+        "h": 340,
+        "col": "#F6C33A"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "POW!",
+        "x": 120,
+        "y": -770,
+        "px": 150,
+        "col": "#C2322B",
+        "sw": 0,
+        "pop": 0
+       }
+      ],
+      [
+       "to",
+       {
+        "x": -190,
+        "s": 1.05,
+        "at": "man",
+        "pop": 1,
+        "pose": [
+         [
+          "man",
+          "point"
+         ],
+         [
+          "pays",
+          "hold"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COMICS?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "comic",
+        "to": "three"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "three",
+          0
+         ],
+         [
+          "dollars",
+          3000000
+         ]
+        ],
+        "fmt": "$#",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "For three years, it's the most special ball on Earth. And then comes Barry Bonds. Seventy-one. Seventy-two. Seventy-three!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#FFB53A",
+       "#C25A08"
+      ]
+     },
+     "items": [
+      [
+       "glow",
+       {
+        "x": 0,
+        "y": -520,
+        "s": 1.3
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 170,
+        "x": 0,
+        "y": -520
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE BALL",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "special"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "seventy-three",
+     "snd": [
+      [
+       "crack",
+       "seventy-one",
+       0.7
+      ],
+      [
+       "crack",
+       "seventy-two",
+       0.7
+      ],
+      [
+       "crack",
+       "seventy-three",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": 0,
+        "pose": [
+         [
+          "and",
+          "bat"
+         ],
+         [
+          "seventy-one",
+          "swing"
+         ],
+         [
+          "seventy-two",
+          "swing"
+         ],
+         [
+          "seventy-three",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          "and",
+          "focus"
+         ],
+         [
+          "seventy-three",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "71",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "seventy-one",
+        "to": "seventy-two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "72",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "seventy-two",
+        "to": "seventy-three"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "73!!!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "bad",
+        "pop": 1,
+        "at": "seventy-three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So now he owns the ball from second place. Experts say it may be worth only two hundred fifty thousand dollars.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "second",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "second",
+       0.6
+      ],
+      [
+       "cc0:downlifter-2s",
+       "only",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ex",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "only",
+          "shrug"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "to",
+       {
+        "x": 230,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "only",
+          "cover"
+         ]
+        ],
+        "face": "sad"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 62,
+        "x": 0,
+        "y": -430
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2ND PLACE",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "second",
+        "to": "only"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "only",
+          3000000
+         ],
+         [
+          "dollars",
+          250000
+         ]
+        ],
+        "fmt": "$#",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "at": "only",
+        "col": "bad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Is he angry? Not really. And guess what he did next. He bought Barry's ball, too!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "bought",
+     "snd": [
+      [
+       "cc0:success-3",
+       "bought",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "bought",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "bought",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 80,
+        "x": -260,
+        "y": -520
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 80,
+        "x": 260,
+        "y": -520,
+        "at": "bought",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOPE!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "really",
+        "to": "bought"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOTH!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "pop": 1,
+        "at": "bought"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "This ball right here is history, he said. And I think of that every time I see a ball for five dollars. Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond"
+     },
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "five",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "five",
+          "omg"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 110,
+        "x": 200,
+        "y": -440
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HISTORY",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "history",
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$5?",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-crash-s1.narrator.mp3",
+  "words": "ni-crash-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

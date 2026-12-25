@@ -5,73 +5,887 @@
  "id": "ni-rat-s1",
  "title": "A RAT Changed Sports TV Forever #shorts",
  "summary": "1975 World Series, Game 6: a cameraman inside Boston's Green Monster had a rat on his leg, so he kept his camera on Carlton Fisk. The shot of Fisk waving his home run fair changed sports TV.",
- "tags": ["carlton fisk", "1975 world series", "fenway park", "green monster", "boston red sox", "tv history", "baseball history", "baseball stories"],
+ "tags": [
+  "carlton fisk",
+  "1975 world series",
+  "fenway park",
+  "green monster",
+  "boston red sox",
+  "tv history",
+  "baseball history",
+  "baseball stories"
+ ],
  "sources": [
   "The cameraman inside the wall, the rat, the talk with the director, the 12th inning, the reaction shots, the foul pole's name (MLB.com): https://www.mlb.com/news/carlton-fisk-home-run-rat-story"
  ],
- "thumbnail": {"words": [["A RAT", "yellow"], ["DID THIS?!", "white"]], "colors": ["#1E6B45", "#06200F"], "items": [["fk", {"x": -130, "pose": "arms", "face": "yell"}], ["rat", {"x": 205, "y": -420, "s": 1.2}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "A RAT",
+    "yellow"
+   ],
+   [
+    "DID THIS?!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1E6B45",
+   "#06200F"
+  ],
+  "items": [
+   [
+    "fk",
+    {
+     "x": -130,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ],
+   [
+    "rat",
+    {
+     "x": 205,
+     "y": -420,
+     "s": 1.2
+    }
+   ]
+  ]
+ },
  "cast": {
-  "fk": {"base": "bb-white", "hatc": "#C2322B", "cuff": "#C2322B", "chestc": "#C2322B", "sock": "#C2322B", "numc": "#C2322B", "num": "27", "skin": 0, "hairc": 0, "s": 1.05},
-  "lo": {"base": "man", "c1": "#3A8FE0", "skin": 0, "hairc": 3, "hat": "cap", "hatc": "#22305E"},
-  "di": {"base": "man", "c1": "#F6F1E6", "skin": 0, "hairc": 5, "glasses": 1},
-  "t1": {"base": "bb-white", "hatc": "#C2322B", "cuff": "#C2322B", "chestc": "#C2322B", "sock": "#C2322B", "numc": "#C2322B", "num": "8", "skin": 0, "hairc": 2},
-  "t2": {"base": "bb-white", "hatc": "#C2322B", "cuff": "#C2322B", "chestc": "#C2322B", "sock": "#C2322B", "numc": "#C2322B", "num": "14", "skin": 4}
+  "fk": {
+   "base": "bb-white",
+   "hatc": "#C2322B",
+   "cuff": "#C2322B",
+   "chestc": "#C2322B",
+   "sock": "#C2322B",
+   "numc": "#C2322B",
+   "num": "27",
+   "skin": 0,
+   "hairc": 0,
+   "s": 1.05
+  },
+  "lo": {
+   "base": "man",
+   "c1": "#3A8FE0",
+   "skin": 0,
+   "hairc": 3,
+   "hat": "cap",
+   "hatc": "#22305E"
+  },
+  "di": {
+   "base": "man",
+   "c1": "#F6F1E6",
+   "skin": 0,
+   "hairc": 5,
+   "glasses": 1
+  },
+  "t1": {
+   "base": "bb-white",
+   "hatc": "#C2322B",
+   "cuff": "#C2322B",
+   "chestc": "#C2322B",
+   "sock": "#C2322B",
+   "numc": "#C2322B",
+   "num": "8",
+   "skin": 0,
+   "hairc": 2
+  },
+  "t2": {
+   "base": "bb-white",
+   "hatc": "#C2322B",
+   "cuff": "#C2322B",
+   "chestc": "#C2322B",
+   "sock": "#C2322B",
+   "numc": "#C2322B",
+   "num": "14",
+   "skin": 4
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "One of the most famous pictures in baseball exists because of a rat!", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "hit": "rat", "snd": [["cc0:switch-1", "pictures", 0.7], ["cc0:stinger-pizzicato-short", "rat", 0.8]], "items": [
-     ["fk", {"x": -120, "s": 1.08, "pose": [[0, "up"], ["rat", "omg"]], "face": [[0, "yell"], ["rat", "shock"]]}],
-     ["rat", {"x": 230, "y": 0, "s": 1.5, "at": "rat", "pop": 1}],
-     ["text", {"s": "BECAUSE OF A...", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "because", "to": "rat"}],
-     ["text", {"s": "RAT!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "rat"}]]}]},
-  {"type": "toon", "narration": "{1975|Nineteen seventy-five}. The World Series, in Boston. Inside the giant green wall, at a little hole, stands a cameraman. Lou.", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "snd": [["crowd", 0.2, 0.4], ["cc0:pop-1", "cameraman", 0.7]], "items": [
-     ["stage", {"x": 0, "y": -60, "w": 1000, "h": 900, "col": "#1E6B45"}],
-     ["stage", {"x": 0, "y": -60, "w": 1000, "h": 14, "col": "#124A2E"}],
-     ["stage", {"x": 0, "y": -360, "w": 430, "h": 430, "col": "#0A0E14"}],
-     ["lo", {"x": -40, "y": -330, "s": 0.52, "at": "cameraman", "pop": 1, "pose": "hold", "face": "focus"}],
-     ["camera", {"x": 110, "y": -470, "s": 0.6, "at": "cameraman"}],
-     ["text", {"s": "37 FEET HIGH", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "giant", "to": "lou"}],
-     ["text", {"s": "HI, LOU!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "lou"}]]}]},
-  {"type": "toon", "narration": "Twelfth inning. Carlton Fisk comes to bat. And Lou feels something on his leg. A rat! As big as a cat!", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "items": [
-     ["fk", {"x": 0, "s": 1.1, "pose": "bat", "face": "focus"}],
-     ["text", {"s": "INNING 12", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "twelfth"}]]},
-    {"at": "and", "bg": {"place": "plain", "cols": ["#0E2A1C", "#06140C"]}, "hit": "rat", "snd": [["cc0:stinger-serious-low", "feels", 0.6]], "items": [
-     ["lo", {"x": -110, "s": 1.06, "pose": [[0, "stand"], ["rat", "omg"]], "face": [[0, "worry"], ["rat", "scream"]]}],
-     ["camera", {"x": 260, "y": -420, "s": 1}],
-     ["rat", {"x": [["feels", -500], ["something", -190]], "y": -20, "s": 1.1}],
-     ["text", {"s": "BIG AS A CAT", "x": 0, "y": -1110, "px": 155, "col": "bad", "pop": 1, "at": "big"}]]}]},
-  {"type": "toon", "narration": "His boss says: Lou, follow the ball! But Lou doesn't dare to move. So he asks: can I stay on Fisk? Go for it!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#8E6BFF", "#2A1460"]}, "hit": "go", "snd": [["cc0:success-1", "go", 0.5]], "items": [
-     ["split", {"a": {"bg": {"place": "plain", "cols": ["#3A5FA8", "#0A0E1E"]}}, "b": {"bg": {"place": "plain", "cols": ["#2F8A5A", "#0A0E1E"]}}}],
-     ["di", {"x": -260, "s": 0.98, "pose": [[0, "yell"], ["go", "up"]], "face": [[0, "yell"], ["go", "happy"]]}],
-     ["lo", {"x": 240, "s": 0.98, "flip": 1, "pose": [[0, "stand"], ["can", "shrug"], ["go", "up"]], "face": [[0, "scream"], ["can", "worry"], ["go", "happy"]]}],
-     ["rat", {"x": 330, "y": -10, "s": 0.8}],
-     ["text", {"s": "FOLLOW IT!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "follow", "to": "but"}],
-     ["text", {"s": "CAN'T MOVE!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "dare", "to": "go"}],
-     ["text", {"s": "GO FOR IT!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "go"}]]}]},
-  {"type": "toon", "narration": "Fisk hits it, high along the line. And everybody sees his face. He jumps! He waves at the ball. Stay fair! Stay fair!", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "items": [
-     ["fk", {"x": 0, "s": 1.1, "pose": [[0, "bat"], ["hits", "swing"]], "face": "focus"}],
-     ["ball", {"kind": "baseball", "size": 36, "at": "hits", "trail": 1, "fly": ["hits", "line", [60, -460], [520, -1250], 160]}]]},
-    {"at": "and", "bg": {"place": "diamond", "time": "night"}, "hit": "stay", "snd": [["crack", 0.0, 0.01], ["crowd", "jumps", 0.6]], "items": [
-     ["fk", {"x": [["and", -160], ["waves", -20], ["stay#2", 120]], "y": [["and", 0], ["jumps", -120], ["he#2", 0], ["stay", -120], ["stay#2", 0]], "s": 1.15, "pose": [["and", "omg"], ["jumps", "up"], ["waves", "arms"], ["stay#2", "up"]], "face": [["and", "shock"], ["jumps", "yell"]]}],
-     ["text", {"s": "STAY FAIR!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "stay"}]]}]},
-  {"type": "toon", "narration": "Home run! Boston wins. And TV learned something new. Don't only film the ball. Film the faces.", "shots": [
-    {"bg": {"place": "diamond", "time": "night"}, "hit": "home", "snd": [["crowd", "home", 0.8]], "items": [
-     ["t1", {"x": -300, "s": 0.97, "pose": "cheer", "face": "yell"}],
-     ["fk", {"x": 0, "s": 1.08, "pose": "arms", "face": "scream"}],
-     ["t2", {"x": 300, "s": 0.97, "flip": 1, "pose": "cheer", "face": "yell"}],
-     ["confetti", {}],
-     ["text", {"s": "HOME RUN!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "home", "to": "and"}],
-     ["text", {"s": "FILM THE FACES", "x": 0, "y": -1110, "px": 135, "col": "cap", "pop": 1, "at": "film#2"}]]}]},
-  {"type": "toon", "narration": "Today, that pole is called Fisk's Pole. And the rat? Nothing! But remember...", "shots": [
-    {"bg": {"place": "diamond"}, "hit": "nothing", "snd": [["cc0:error-buzz-soft", "nothing", 0.5]], "items": [
-     ["stage", {"x": -60, "y": 0, "w": 34, "h": 1000, "col": "#F6C33A"}],
-     ["fk", {"x": -250, "s": 1, "pose": "point", "face": "happy"}],
-     ["rat", {"x": 210, "y": 0, "s": 1.4, "at": "rat", "pop": 1}],
-     ["text", {"s": "FISK'S POLE", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "fisk's", "to": "and"}],
-     ["text", {"s": "NOTHING!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "nothing"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "One of the most famous pictures in baseball exists because of a rat!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "rat",
+     "snd": [
+      [
+       "cc0:switch-1",
+       "pictures",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "rat",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "fk",
+       {
+        "x": -120,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "rat",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "rat",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.5,
+        "at": "rat",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BECAUSE OF A...",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "because",
+        "to": "rat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RAT!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "rat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1975|Nineteen seventy-five}. The World Series, in Boston. Inside the giant green wall, at a little hole, stands a cameraman. Lou.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "crowd",
+       0.2,
+       0.4
+      ],
+      [
+       "cc0:pop-1",
+       "cameraman",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -60,
+        "w": 1000,
+        "h": 900,
+        "col": "#1E6B45"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -60,
+        "w": 1000,
+        "h": 14,
+        "col": "#124A2E"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -360,
+        "w": 430,
+        "h": 430,
+        "col": "#0A0E14"
+       }
+      ],
+      [
+       "lo",
+       {
+        "x": -40,
+        "y": -330,
+        "s": 0.52,
+        "at": "cameraman",
+        "pop": 1,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "camera",
+       {
+        "x": 110,
+        "y": -470,
+        "s": 0.6,
+        "at": "cameraman"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "37 FEET HIGH",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "giant",
+        "to": "lou"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HI, LOU!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "lou"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Twelfth inning. Carlton Fisk comes to bat. And Lou feels something on his leg. A rat! As big as a cat!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fk",
+       {
+        "x": 0,
+        "s": 1.1,
+        "pose": "bat",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "INNING 12",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "twelfth"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#0E2A1C",
+       "#06140C"
+      ]
+     },
+     "hit": "rat",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "feels",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "lo",
+       {
+        "x": -110,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "rat",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "rat",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "camera",
+       {
+        "x": 260,
+        "y": -420,
+        "s": 1
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          "feels",
+          -500
+         ],
+         [
+          "something",
+          -190
+         ]
+        ],
+        "y": -20,
+        "s": 1.1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BIG AS A CAT",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "bad",
+        "pop": 1,
+        "at": "big"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His boss says: Lou, follow the ball! But Lou doesn't dare to move. So he asks: can I stay on Fisk? Go for it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8E6BFF",
+       "#2A1460"
+      ]
+     },
+     "hit": "go",
+     "snd": [
+      [
+       "cc0:success-1",
+       "go",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "split",
+       {
+        "a": {
+         "bg": {
+          "place": "plain",
+          "cols": [
+           "#3A5FA8",
+           "#0A0E1E"
+          ]
+         }
+        },
+        "b": {
+         "bg": {
+          "place": "plain",
+          "cols": [
+           "#2F8A5A",
+           "#0A0E1E"
+          ]
+         }
+        }
+       }
+      ],
+      [
+       "di",
+       {
+        "x": -260,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "go",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "go",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "lo",
+       {
+        "x": 240,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "can",
+          "shrug"
+         ],
+         [
+          "go",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "can",
+          "worry"
+         ],
+         [
+          "go",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 330,
+        "y": -10,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOLLOW IT!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "follow",
+        "to": "but"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAN'T MOVE!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "dare",
+        "to": "go"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GO FOR IT!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "go"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fisk hits it, high along the line. And everybody sees his face. He jumps! He waves at the ball. Stay fair! Stay fair!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fk",
+       {
+        "x": 0,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "hits",
+          "swing"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 36,
+        "at": "hits",
+        "trail": 1,
+        "fly": [
+         "hits",
+         "line",
+         [
+          60,
+          -460
+         ],
+         [
+          520,
+          -1250
+         ],
+         160
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "at": "and",
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "stay",
+     "snd": [
+      [
+       "crack",
+       0.0,
+       0.01
+      ],
+      [
+       "crowd",
+       "jumps",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "fk",
+       {
+        "x": [
+         [
+          "and",
+          -160
+         ],
+         [
+          "waves",
+          -20
+         ],
+         [
+          "stay#2",
+          120
+         ]
+        ],
+        "y": [
+         [
+          "and",
+          0
+         ],
+         [
+          "jumps",
+          -120
+         ],
+         [
+          "he#2",
+          0
+         ],
+         [
+          "stay",
+          -120
+         ],
+         [
+          "stay#2",
+          0
+         ]
+        ],
+        "s": 1.15,
+        "pose": [
+         [
+          "and",
+          "omg"
+         ],
+         [
+          "jumps",
+          "up"
+         ],
+         [
+          "waves",
+          "arms"
+         ],
+         [
+          "stay#2",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          "and",
+          "shock"
+         ],
+         [
+          "jumps",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STAY FAIR!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "stay"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Home run! Boston wins. And TV learned something new. Don't only film the ball. Film the faces.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "night"
+     },
+     "hit": "home",
+     "snd": [
+      [
+       "crowd",
+       "home",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "t1",
+       {
+        "x": -300,
+        "s": 0.97,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "fk",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 300,
+        "s": 0.97,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "yell"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "HOME RUN!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "home",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FILM THE FACES",
+        "x": 0,
+        "y": -1110,
+        "px": 135,
+        "col": "cap",
+        "pop": 1,
+        "at": "film#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, that pole is called Fisk's Pole. And the rat? Nothing! But remember...",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond"
+     },
+     "hit": "nothing",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "nothing",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": -60,
+        "y": 0,
+        "w": 34,
+        "h": 1000,
+        "col": "#F6C33A"
+       }
+      ],
+      [
+       "fk",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.4,
+        "at": "rat",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FISK'S POLE",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "fisk's",
+        "to": "and"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ni-rat-s1.narrator.mp3",
+  "words": "ni-rat-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
