@@ -1,1 +1,853 @@
-{"format": "short", "channel": "chess", "mood": "vintage", "id": "mr-turk-s1", "title": "This Robot Beat Napoleon in 1809. HOW?! #shorts", "summary": "The Mechanical Turk played chess for 84 years and beat Napoleon and Benjamin Franklin. A real chess master was hidden inside, with a candle.", "tags": ["mechanical turk", "napoleon", "chess", "robot", "history", "benjamin franklin", "chess stories", "true story"], "sources": ["The three illegal moves, nineteen moves, the hidden operator, the candle, exhibited for 84 years (Wikipedia): https://en.wikipedia.org/wiki/Mechanical_Turk", "The decoy gears, the sliding seat, the win over Franklin in Paris, the fire of 1854 (HISTORY): https://www.history.com/news/how-a-phony-18th-century-chess-robot-fooled-the-world"], "cast": {"na": {"base": "man", "c1": "#F4F6FB", "leg": "#F4F6FB", "hat": "bicorne", "skin": 0, "hairc": 1, "s": 0.98}, "fr": {"base": "suit", "c1": "#6B4326", "tie": "#F4F6FB", "hairc": 5, "hat": "tuft", "glasses": 1}, "g1": {"base": "suit", "c1": "#2F6FD0", "tie": "#E8B93A", "hairc": 2}, "g2": {"base": "woman", "c1": "#C2186B", "skin": 0, "hairc": 0, "long": 2}, "op": {"base": "man", "c1": "#E0A92E", "leg": "#3A2A1E", "skin": 0, "hairc": 1}}, "thumbnail": {"words": [["ROBOT, 1809", "white"], ["BEAT NAPOLEON", "yellow"]], "colors": ["#8A6A1C", "#241803"], "items": [["automaton", {"x": -190, "y": 0, "s": 0.95}], ["na", {"x": 230, "flip": 1, "pose": "omg", "face": "shock"}]]}, "scenes": [{"type": "toon", "narration": "Napoleon cheats against a robot. And the robot throws the pieces on the floor! In {1809|eighteen oh nine}.", "shots": [{"bg": {"place": "chesshall"}, "hit": "throws", "snd": [["cc0:whoosh-medium-1s", "throws", 0.8], ["cc0:impact-wood-light", "floor", 0.9]], "items": [["automaton", {"x": -190, "y": 0, "s": 1.0, "arm": "throws"}], ["na", {"x": 250, "s": 1.08, "flip": 1, "pose": [[0, "point"], ["throws", "omg"]], "face": [[0, "smug"], ["throws", "shock"]]}], ["chessman", {"kind": "q", "x": [["throws", -250], ["floor", -420]], "y": [["throws", -400], ["floor", 30]], "s": 0.28, "at": "throws"}], ["chessman", {"kind": "r", "x": [["throws", -180], ["floor", -60]], "y": [["throws", -400], ["floor", 30]], "s": 0.28, "at": "throws"}], ["chessman", {"kind": "n", "x": [["throws", -130], ["floor", 60]], "y": [["throws", -400], ["floor", 30]], "s": 0.28, "at": "throws"}], ["chessman", {"kind": "p", "x": [["throws", -210], ["floor", -300]], "y": [["throws", -400], ["floor", 30]], "s": 0.28, "at": "throws"}], ["text", {"s": "CHEATER!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "cheats", "to": "throws"}], ["text", {"s": "1809?!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "1809"}]]}]}, {"type": "toon", "narration": "A robot? Back then? Yes! A wooden man at a box full of gears. They call it the Turk. It plays chess, all by itself.", "shots": [{"bg": {"place": "chesshall"}, "snd": [["cc0:clock-tick", "gears", 0.8], ["cc0:impact-wood-light", "plays", 0.7]], "items": [["automaton", {"x": 0, "y": 0, "s": 1.2, "arm": "plays"}], ["g1", {"x": -390, "y": 50, "s": 0.85, "pose": "think", "face": "shock"}], ["g2", {"x": 390, "y": 50, "s": 0.85, "flip": 1, "pose": "point", "face": "shock"}], ["text", {"s": "THE TURK", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "turk"}]]}]}, {"type": "toon", "narration": "In Paris, it even beats Benjamin Franklin!", "shots": [{"bg": {"place": "chesshall"}, "hit": "beats", "snd": [["cc0:success-bell", "beats", 0.7]], "items": [["automaton", {"x": -200, "y": 0, "s": 0.95, "arm": "beats"}], ["fr", {"x": 240, "s": 1.05, "flip": 1, "pose": [[0, "think"], ["beats", "shrug"]], "face": [[0, "focus"], ["beats", "shock"]]}], ["text", {"s": "0 : 1", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "beats"}]]}]}, {"type": "toon", "narration": "Then comes Napoleon. As the story goes, he makes a forbidden move. The machine puts the piece back.", "shots": [{"bg": {"place": "chesshall"}, "hit": "puts", "snd": [["cc0:pop-1", "move", 0.7], ["cc0:error-1", "puts", 0.8]], "items": [["automaton", {"x": -190, "y": 0, "s": 1.0, "arm": "machine"}], ["na", {"x": [["start", 700], ["story", 250]], "s": 1.08, "flip": 1, "pose": [[0, "walk"], ["story", "hips"], ["makes", "point"]], "face": [[0, "flat"], ["makes", "smug"]]}], ["chessman", {"kind": "n", "x": [["makes", 60], ["machine", 60], ["back", -150]], "y": -392, "s": 0.4, "at": "makes"}], ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "puts"}]]}]}, {"type": "toon", "narration": "He tries again. It takes the piece away! The third time? Sweep! He laughs, plays properly, and loses. In nineteen moves.", "shots": [{"bg": {"place": "chesshall"}, "hit": ["sweep", "loses"], "snd": [["cc0:whoosh-medium-1s", "sweep", 0.9], ["cc0:downlifter-2s", "loses", 0.6]], "items": [["automaton", {"x": -190, "y": 0, "s": 1.0, "arm": "sweep"}], ["na", {"x": 250, "s": 1.08, "flip": 1, "pose": [[0, "point"], ["sweep", "omg"], ["laughs", "hips"], ["loses", "shrug"]], "face": [[0, "smug"], ["sweep", "shock"], ["laughs", "happy"], ["loses", "sad"]]}], ["text", {"s": "AGAIN?", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "again", "to": "sweep"}], ["text", {"s": "SWEEP!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "sweep", "to": "loses"}], ["text", {"s": "19 MOVES", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "loses"}]]}]}, {"type": "toon", "narration": "And how does it think? It doesn't! There's a chess master inside. In the dark. With a candle.", "shots": [{"bg": {"place": "plain", "cols": ["#8A6A1C", "#241803"]}, "hit": "inside", "snd": [["cc0:question", "how", 0.7], ["cc0:impact-wood-light", "inside", 1]], "items": [["automaton", {"x": 0, "y": 20, "s": 1.18, "to": "inside"}], ["automaton", {"x": 0, "y": 20, "s": 1.18, "open": 1, "at": "inside"}], ["op", {"x": -60, "y": -28, "s": 0.37, "pose": "sit", "face": "focus", "at": "inside"}], ["candle", {"x": 170, "y": -28, "s": 0.6, "at": "candle"}], ["text", {"s": "HOW?!", "x": 0, "y": -1160, "px": 250, "col": "cap", "pop": 1, "at": "how", "to": "inside"}], ["text", {"s": "A MAN!", "x": 0, "y": -1160, "px": 240, "col": "bad", "pop": 1, "at": "inside"}]]}]}, {"type": "toon", "narration": "For eighty-four years, they showed the machine. The first famous robot was just a guy in a box. Pretty brave, when...", "shots": [{"bg": {"place": "chesshall"}, "snd": [["cc0:stinger-pizzicato-short", "guy", 0.7]], "items": [["op", {"x": 0, "s": 1.16, "pose": "wave", "face": "happy"}], ["candle", {"x": 260, "y": 0, "s": 0.9}], ["text", {"s": "84 YEARS", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "eighty-four", "to": "guy"}], ["text", {"s": "JUST A GUY", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "guy"}]]}, {"at": "brave", "bg": {"place": "chesshall"}, "items": [["automaton", {"x": -190, "y": 0, "s": 1.0}], ["na", {"x": 250, "s": 1.08, "flip": 1, "pose": "point", "face": "smug"}]]}]}]}
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-turk-s1",
+ "title": "This Robot Beat Napoleon in 1809. HOW?! #shorts",
+ "summary": "The Mechanical Turk played chess for 84 years and beat Napoleon and Benjamin Franklin. A real chess master was hidden inside, with a candle.",
+ "tags": [
+  "mechanical turk",
+  "napoleon",
+  "chess",
+  "robot",
+  "history",
+  "benjamin franklin",
+  "chess stories",
+  "true story"
+ ],
+ "sources": [
+  "The three illegal moves, nineteen moves, the hidden operator, the candle, exhibited for 84 years (Wikipedia): https://en.wikipedia.org/wiki/Mechanical_Turk",
+  "The decoy gears, the sliding seat, the win over Franklin in Paris, the fire of 1854 (HISTORY): https://www.history.com/news/how-a-phony-18th-century-chess-robot-fooled-the-world"
+ ],
+ "cast": {
+  "na": {
+   "base": "man",
+   "c1": "#F4F6FB",
+   "leg": "#F4F6FB",
+   "hat": "bicorne",
+   "skin": 0,
+   "hairc": 1,
+   "s": 0.98
+  },
+  "fr": {
+   "base": "suit",
+   "c1": "#6B4326",
+   "tie": "#F4F6FB",
+   "hairc": 5,
+   "hat": "tuft",
+   "glasses": 1
+  },
+  "g1": {
+   "base": "suit",
+   "c1": "#2F6FD0",
+   "tie": "#E8B93A",
+   "hairc": 2
+  },
+  "g2": {
+   "base": "woman",
+   "c1": "#C2186B",
+   "skin": 0,
+   "hairc": 0,
+   "long": 2
+  },
+  "op": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#3A2A1E",
+   "skin": 0,
+   "hairc": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "ROBOT, 1809",
+    "white"
+   ],
+   [
+    "BEAT NAPOLEON",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8A6A1C",
+   "#241803"
+  ],
+  "items": [
+   [
+    "automaton",
+    {
+     "x": -190,
+     "y": 0,
+     "s": 0.95
+    }
+   ],
+   [
+    "na",
+    {
+     "x": 230,
+     "flip": 1,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Napoleon cheats against a robot. And the robot throws the pieces on the floor! In {1809|eighteen oh nine}.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "throws",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "throws",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "floor",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1.0,
+        "arm": "throws"
+       }
+      ],
+      [
+       "na",
+       {
+        "x": 250,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "throws",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "throws",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "q",
+        "x": [
+         [
+          "throws",
+          -250
+         ],
+         [
+          "floor",
+          -420
+         ]
+        ],
+        "y": [
+         [
+          "throws",
+          -400
+         ],
+         [
+          "floor",
+          30
+         ]
+        ],
+        "s": 0.28,
+        "at": "throws"
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "r",
+        "x": [
+         [
+          "throws",
+          -180
+         ],
+         [
+          "floor",
+          -60
+         ]
+        ],
+        "y": [
+         [
+          "throws",
+          -400
+         ],
+         [
+          "floor",
+          30
+         ]
+        ],
+        "s": 0.28,
+        "at": "throws"
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "n",
+        "x": [
+         [
+          "throws",
+          -130
+         ],
+         [
+          "floor",
+          60
+         ]
+        ],
+        "y": [
+         [
+          "throws",
+          -400
+         ],
+         [
+          "floor",
+          30
+         ]
+        ],
+        "s": 0.28,
+        "at": "throws"
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "p",
+        "x": [
+         [
+          "throws",
+          -210
+         ],
+         [
+          "floor",
+          -300
+         ]
+        ],
+        "y": [
+         [
+          "throws",
+          -400
+         ],
+         [
+          "floor",
+          30
+         ]
+        ],
+        "s": 0.28,
+        "at": "throws"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHEATER!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "cheats",
+        "to": "throws"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1809?!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "1809"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A robot? Back then? Yes! A wooden man at a box full of gears. They call it the Turk. It plays chess, all by itself.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "gears",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "plays",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.2,
+        "arm": "plays"
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -390,
+        "y": 50,
+        "s": 0.85,
+        "pose": "think",
+        "face": "shock"
+       }
+      ],
+      [
+       "g2",
+       {
+        "x": 390,
+        "y": 50,
+        "s": 0.85,
+        "flip": 1,
+        "pose": "point",
+        "face": "shock"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE TURK",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "turk"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In Paris, it even beats Benjamin Franklin!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "beats",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "beats",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -200,
+        "y": 0,
+        "s": 0.95,
+        "arm": "beats"
+       }
+      ],
+      [
+       "fr",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "beats",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "beats",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "beats"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then comes Napoleon. As the story goes, he makes a forbidden move. The machine puts the piece back.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "puts",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "move",
+       0.7
+      ],
+      [
+       "cc0:error-1",
+       "puts",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1.0,
+        "arm": "machine"
+       }
+      ],
+      [
+       "na",
+       {
+        "x": [
+         [
+          "start",
+          700
+         ],
+         [
+          "story",
+          250
+         ]
+        ],
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "story",
+          "hips"
+         ],
+         [
+          "makes",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "makes",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "n",
+        "x": [
+         [
+          "makes",
+          60
+         ],
+         [
+          "machine",
+          60
+         ],
+         [
+          "back",
+          -150
+         ]
+        ],
+        "y": -392,
+        "s": 0.4,
+        "at": "makes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "puts"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He tries again. It takes the piece away! The third time? Sweep! He laughs, plays properly, and loses. In nineteen moves.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": [
+      "sweep",
+      "loses"
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "sweep",
+       0.9
+      ],
+      [
+       "cc0:downlifter-2s",
+       "loses",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1.0,
+        "arm": "sweep"
+       }
+      ],
+      [
+       "na",
+       {
+        "x": 250,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "sweep",
+          "omg"
+         ],
+         [
+          "laughs",
+          "hips"
+         ],
+         [
+          "loses",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "sweep",
+          "shock"
+         ],
+         [
+          "laughs",
+          "happy"
+         ],
+         [
+          "loses",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN?",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "again",
+        "to": "sweep"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SWEEP!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "sweep",
+        "to": "loses"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "19 MOVES",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "loses"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And how does it think? It doesn't! There's a chess master inside. In the dark. With a candle.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8A6A1C",
+       "#241803"
+      ]
+     },
+     "hit": "inside",
+     "snd": [
+      [
+       "cc0:question",
+       "how",
+       0.7
+      ],
+      [
+       "cc0:impact-wood-light",
+       "inside",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 1.18,
+        "to": "inside"
+       }
+      ],
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 1.18,
+        "open": 1,
+        "at": "inside"
+       }
+      ],
+      [
+       "op",
+       {
+        "x": -60,
+        "y": -28,
+        "s": 0.37,
+        "pose": "sit",
+        "face": "focus",
+        "at": "inside"
+       }
+      ],
+      [
+       "candle",
+       {
+        "x": 170,
+        "y": -28,
+        "s": 0.6,
+        "at": "candle"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOW?!",
+        "x": 0,
+        "y": -1160,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "how",
+        "to": "inside"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A MAN!",
+        "x": 0,
+        "y": -1160,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "inside"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "For eighty-four years, they showed the machine. The first famous robot was just a guy in a box. Pretty brave, when...",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "guy",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "op",
+       {
+        "x": 0,
+        "s": 1.16,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "candle",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "84 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "eighty-four",
+        "to": "guy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JUST A GUY",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "guy"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "brave",
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "na",
+       {
+        "x": 250,
+        "s": 1.08,
+        "flip": 1,
+        "pose": "point",
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-turk-s1.narrator.mp3",
+  "words": "mr-turk-s1.narrator.words.json",
+  "tempo": 1.0
+ }
+}
