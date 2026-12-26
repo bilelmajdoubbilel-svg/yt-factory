@@ -5,63 +5,821 @@
  "id": "sc-refund-s1",
  "title": "One Wrong Button Cost Fortnite $245 MILLION #shorts",
  "summary": "The FTC said Fortnite's buttons tricked players, also children, into buying things. Epic Games had to pay 245 million dollars back.",
- "tags": ["fortnite", "ftc refund", "epic games", "v-bucks", "dark patterns", "fortnite refund", "gaming business", "fortnite stories"],
+ "tags": [
+  "fortnite",
+  "ftc refund",
+  "epic games",
+  "v-bucks",
+  "dark patterns",
+  "fortnite refund",
+  "gaming business",
+  "fortnite stories"
+ ],
  "sources": [
   "The confusing buttons, the charge when waking the game from sleep mode, 245 million dollars, 629,000 payments, about 114 dollars each (CBS News): https://www.cbsnews.com/news/epic-games-fortnite-ftc-refund"
  ],
- "thumbnail": {"words": [["ONE BUTTON", "white"], ["$245 MILLION", "yellow"]], "colors": ["#2F6FD0", "#07193C"], "items": [["mo", {"x": -170, "pose": "omg", "face": "scream"}], ["gamepad", {"x": 200, "y": -330, "s": 1.1}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "ONE BUTTON",
+    "white"
+   ],
+   [
+    "$245 MILLION",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#07193C"
+  ],
+  "items": [
+   [
+    "mo",
+    {
+     "x": -170,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "gamepad",
+    {
+     "x": 200,
+     "y": -330,
+     "s": 1.1
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ki": {"base": "kid", "c1": "#3FC1A5", "skin": 1, "hairc": 0, "s": 1.0},
-  "mo": {"base": "woman", "c1": "#C2186B", "skin": 1, "hairc": 0, "s": 1.05},
-  "of": {"base": "suit", "c1": "#26305E", "tie": "#D8262E", "hairc": 5, "s": 1.06},
-  "ep": {"base": "suit", "c1": "#5B3FB0", "tie": "#FFD23A", "hairc": 1, "s": 1.04},
-  "f1": {"base": "man", "c1": "#FF8A3A", "leg": "#26232F", "skin": 3, "hairc": 0}
+  "ki": {
+   "base": "kid",
+   "c1": "#3FC1A5",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.0
+  },
+  "mo": {
+   "base": "woman",
+   "c1": "#C2186B",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.05
+  },
+  "of": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#D8262E",
+   "hairc": 5,
+   "s": 1.06
+  },
+  "ep": {
+   "base": "suit",
+   "c1": "#5B3FB0",
+   "tie": "#FFD23A",
+   "hairc": 1,
+   "s": 1.04
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#FF8A3A",
+   "leg": "#26232F",
+   "skin": 3,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "One wrong button, and your money is gone! That's why Fortnite has to pay two hundred forty-five million dollars.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#07193C"]}, "hit": ["wrong", "two"], "snd": [["cc0:click-mouse", "wrong", 1], ["cc0:cash-register-cha-ching", "two", 0.8]], "items": [
-     ["gamepad", {"x": 0, "y": -420, "s": [["start", 1.2], ["wrong", 1.35], ["end", 1.3]], "to": "fortnite"}],
-     ["ep", {"x": -180, "s": 1.1, "pose": "omg", "face": "shock", "at": "fortnite"}],
-     ["moneybag", {"x": 230, "y": 0, "s": 1.35, "at": "fortnite", "pop": 1}],
-     ["text", {"s": "CLICK.", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "wrong", "to": "fortnite"}],
-     ["text", {"s": "$245 MILLION", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "It starts in thousands of living rooms. A kid is playing. A parent opens the bill. Who bought all this?!", "shots": [
-    {"bg": {"place": "room", "wall": "#C98448", "floor": "#7A4A22"}, "hit": "who", "snd": [["cc0:paper-handle-1", "bill", 0.8], ["cc0:stinger-hit-short", "who", 0.7]], "items": [
-     ["group", {"x": 150, "y": 0, "s": 0.9, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "island"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["ki", {"x": -60, "s": 0.95, "pose": [[0, "hold"], ["who", "shrug"]], "face": [[0, "happy"], ["who", "shy"]]}],
-     ["mo", {"x": -330, "s": 1.05, "pose": [[0, "stand"], ["bill", "read"], ["who", "omg"]], "face": [[0, "flat"], ["bill", "worry"], ["who", "scream"]]}],
-     ["text", {"s": "$$$?!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "who"}]]}]},
-  {"type": "toon", "narration": "America's consumer protection agency takes a look. And it says: these buttons trick people. Even children!", "shots": [
-    {"bg": {"place": "office"}, "hit": "trick", "snd": [["cc0:question", "look", 0.6], ["cc0:impact-wood-light", "trick", 0.9]], "items": [
-     ["of", {"x": -210, "s": 1.1, "pose": [[0, "think"], ["trick", "point"]], "face": [[0, "focus"], ["trick", "angry"]]}],
-     ["gamepad", {"x": 220, "y": -520, "s": 0.95}],
-     ["text", {"s": "TRICK!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "trick"}]]}]},
-  {"type": "toon", "narration": "You only want to wake up the game. One press: bought! You hit the wrong button for a second. Bought!", "shots": [
-    {"bg": {"place": "den"}, "hit": ["bought", "bought#2"], "snd": [["cc0:cash-register-cha-ching", "bought", 0.8], ["cc0:cash-register-cha-ching", "bought#2", 0.9]], "items": [
-     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": [["start", "off"], ["press", "island"]]}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["f1", {"x": -230, "s": 1.08, "pose": [[0, "point"], ["bought", "omg"]], "face": [[0, "tired"], ["bought", "shock"]]}],
-     ["text", {"s": "BOUGHT!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "bought", "to": "you#2"}],
-     ["text", {"s": "BOUGHT!!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "bought#2"}]]}]},
-  {"type": "toon", "narration": "December {2022|twenty twenty-two}. The company agrees to pay. Two hundred forty-five million! No game ever had to refund more.", "shots": [
-    {"bg": {"place": "court"}, "hit": "million", "snd": [["cc0:impact-wood-light", "pay", 1], ["cc0:coins-handful-2", "million", 0.9]], "items": [
-     ["ep", {"x": -210, "s": 1.08, "pose": [[0, "sad"], ["pay", "shrug"]], "face": "shy"}],
-     ["moneybag", {"x": 220, "y": 0, "s": [["start", 0.6], ["pay", 0.6], ["million", 1.5]]}],
-     ["text", {"s": "PAY!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "pay", "to": "two"}],
-     ["text", {"s": "A RECORD", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "no"}]]}]},
-  {"type": "toon", "narration": "Two years later, the money arrives. More than six hundred thousand payments! About a hundred fourteen dollars each.", "shots": [
-    {"bg": {"place": "room", "wall": "#5A6E8A", "floor": "#3A485A"}, "hit": "arrives", "snd": [["cc0:coins-handful-1", "arrives", 0.8], ["cc0:success-2", "hundred#2", 0.7]], "items": [
-     ["mo", {"x": -240, "s": 1.05, "pose": "arms", "face": "yell"}],
-     ["f1", {"x": 240, "s": 1.05, "flip": 1, "pose": "arms", "face": "happy"}],
-     ["bill", {"x": -60, "y": [["money", -1500], ["arrives", -300]], "s": 0.8, "rot": 12}],
-     ["bill", {"x": 80, "y": [["money", -1500], ["arrives", -480]], "s": 0.8, "rot": -14}],
-     ["bill", {"x": 0, "y": [["money", -1500], ["arrives", -120]], "s": 0.8, "rot": 6}],
-     ["text", {"s": "+$114", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "hundred#2"}]]}]},
-  {"type": "toon", "narration": "So look twice before you press. Or hide your credit card! Because...", "shots": [
-    {"bg": {"place": "den"}, "snd": [["cc0:pop-2", "credit", 0.8]], "items": [
-     ["mo", {"x": -220, "s": 1.08, "pose": "point", "face": "angry"}],
-     ["ki", {"x": 200, "flip": 1, "pose": "shrug", "face": "shy"}],
-     ["text", {"s": "HIDE THE CARD!", "x": 0, "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "hide"}]]},
-    {"at": "because", "bg": {"place": "plain", "cols": ["#2F6FD0", "#07193C"]}, "items": [
-     ["gamepad", {"x": 0, "y": -420, "s": 1.2}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "One wrong button, and your money is gone! That's why Fortnite has to pay two hundred forty-five million dollars.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#07193C"
+      ]
+     },
+     "hit": [
+      "wrong",
+      "two"
+     ],
+     "snd": [
+      [
+       "cc0:click-mouse",
+       "wrong",
+       1
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "two",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gamepad",
+       {
+        "x": 0,
+        "y": -420,
+        "s": [
+         [
+          "start",
+          1.2
+         ],
+         [
+          "wrong",
+          1.35
+         ],
+         [
+          "end",
+          1.3
+         ]
+        ],
+        "to": "fortnite"
+       }
+      ],
+      [
+       "ep",
+       {
+        "x": -180,
+        "s": 1.1,
+        "pose": "omg",
+        "face": "shock",
+        "at": "fortnite"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.35,
+        "at": "fortnite",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLICK.",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "wrong",
+        "to": "fortnite"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$245 MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It starts in thousands of living rooms. A kid is playing. A parent opens the bill. Who bought all this?!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98448",
+      "floor": "#7A4A22"
+     },
+     "hit": "who",
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       "bill",
+       0.8
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "who",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 150,
+        "y": 0,
+        "s": 0.9,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "island"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "ki",
+       {
+        "x": -60,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "who",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "who",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "mo",
+       {
+        "x": -330,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "bill",
+          "read"
+         ],
+         [
+          "who",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "bill",
+          "worry"
+         ],
+         [
+          "who",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$$$?!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "who"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "America's consumer protection agency takes a look. And it says: these buttons trick people. Even children!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "trick",
+     "snd": [
+      [
+       "cc0:question",
+       "look",
+       0.6
+      ],
+      [
+       "cc0:impact-wood-light",
+       "trick",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "of",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "trick",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "trick",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "gamepad",
+       {
+        "x": 220,
+        "y": -520,
+        "s": 0.95
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRICK!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "trick"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "You only want to wake up the game. One press: bought! You hit the wrong button for a second. Bought!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": [
+      "bought",
+      "bought#2"
+     ],
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "bought",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "bought#2",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": [
+            [
+             "start",
+             "off"
+            ],
+            [
+             "press",
+             "island"
+            ]
+           ]
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "bought",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "bought",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOUGHT!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "bought",
+        "to": "you#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOUGHT!!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "bought#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "December {2022|twenty twenty-two}. The company agrees to pay. Two hundred forty-five million! No game ever had to refund more.",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "hit": "million",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "pay",
+       1
+      ],
+      [
+       "cc0:coins-handful-2",
+       "million",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ep",
+       {
+        "x": -210,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "pay",
+          "shrug"
+         ]
+        ],
+        "face": "shy"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 220,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          0.6
+         ],
+         [
+          "pay",
+          0.6
+         ],
+         [
+          "million",
+          1.5
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "pay",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A RECORD",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Two years later, the money arrives. More than six hundred thousand payments! About a hundred fourteen dollars each.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A6E8A",
+      "floor": "#3A485A"
+     },
+     "hit": "arrives",
+     "snd": [
+      [
+       "cc0:coins-handful-1",
+       "arrives",
+       0.8
+      ],
+      [
+       "cc0:success-2",
+       "hundred#2",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "mo",
+       {
+        "x": -240,
+        "s": 1.05,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -60,
+        "y": [
+         [
+          "money",
+          -1500
+         ],
+         [
+          "arrives",
+          -300
+         ]
+        ],
+        "s": 0.8,
+        "rot": 12
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 80,
+        "y": [
+         [
+          "money",
+          -1500
+         ],
+         [
+          "arrives",
+          -480
+         ]
+        ],
+        "s": 0.8,
+        "rot": -14
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 0,
+        "y": [
+         [
+          "money",
+          -1500
+         ],
+         [
+          "arrives",
+          -120
+         ]
+        ],
+        "s": 0.8,
+        "rot": 6
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+$114",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "hundred#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So look twice before you press. Or hide your credit card! Because...",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:pop-2",
+       "credit",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "mo",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "ki",
+       {
+        "x": 200,
+        "flip": 1,
+        "pose": "shrug",
+        "face": "shy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIDE THE CARD!",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "hide"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "because",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#07193C"
+      ]
+     },
+     "items": [
+      [
+       "gamepad",
+       {
+        "x": 0,
+        "y": -420,
+        "s": 1.2
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "sc-refund-s1.narrator.mp3",
+  "words": "sc-refund-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
