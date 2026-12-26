@@ -5,62 +5,733 @@
  "id": "jd-arcane-s1",
  "title": "The $250 MILLION Cartoon That Didn't Make Its Money Back #shorts",
  "summary": "Arcane is reported to be the most expensive animated series ever. Netflix and Tencent paid less than half. The boss of the company says that was fine.",
- "tags": ["arcane", "league of legends", "riot games", "netflix", "most expensive series", "skins", "gaming business", "gaming stories"],
+ "tags": [
+  "arcane",
+  "league of legends",
+  "riot games",
+  "netflix",
+  "most expensive series",
+  "skins",
+  "gaming business",
+  "gaming stories"
+ ],
  "sources": [
   "250 million dollars, Netflix and Tencent paid less than half (Bloomberg, via PC Gamer), 'we sell skins to make things like Arcane': https://www.pcgamer.com/movies-tv/riots-co-founder-says-money-isnt-everything-people-think-we-make-things-like-arcane-to-sell-skins-when-in-reality-we-sell-skins-to-make-things-like-arcane",
   "The number includes marketing, the real budget is 60 to 75 percent of it (GamesRadar): https://www.gamesradar.com/entertainment/animation-shows/league-of-legends-co-creator-reveals-the-ballpark-number-for-arcanes-real-budget-and-its-not-even-close-to-the-reported-usd250-million-figure"
  ],
- "thumbnail": {"words": [["$250 MILLION", "yellow"], ["FOR A CARTOON?", "white"]], "colors": ["#7A3FD0", "#180830"], "items": [["bo", {"x": -170, "pose": "shrug", "face": "smug"}], ["monitor", {"x": 190, "y": -90, "s": 1.0, "show": "island"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "$250 MILLION",
+    "yellow"
+   ],
+   [
+    "FOR A CARTOON?",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#7A3FD0",
+   "#180830"
+  ],
+  "items": [
+   [
+    "bo",
+    {
+     "x": -170,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   [
+    "monitor",
+    {
+     "x": 190,
+     "y": -90,
+     "s": 1.0,
+     "show": "island"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bo": {"base": "suit", "c1": "#26232F", "tie": "#A8E85C", "hairc": 0, "s": 1.08},
-  "ar": {"base": "woman", "c1": "#8E6BFF", "skin": 2, "hairc": 0},
-  "nf": {"base": "suit", "c1": "#8A1C2C", "tie": "#F4F6FB", "hairc": 1, "s": 1.04},
-  "f1": {"base": "man", "c1": "#3FC1A5", "skin": 0, "hairc": 1},
-  "f2": {"base": "woman", "c1": "#FF8A3A", "skin": 1, "hairc": 0, "long": 2},
-  "kn": {"base": "man", "c1": "#8C95AB", "leg": "#4A5268", "skin": 0, "hairc": 1}
+  "bo": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#A8E85C",
+   "hairc": 0,
+   "s": 1.08
+  },
+  "ar": {
+   "base": "woman",
+   "c1": "#8E6BFF",
+   "skin": 2,
+   "hairc": 0
+  },
+  "nf": {
+   "base": "suit",
+   "c1": "#8A1C2C",
+   "tie": "#F4F6FB",
+   "hairc": 1,
+   "s": 1.04
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#3FC1A5",
+   "skin": 0,
+   "hairc": 1
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#FF8A3A",
+   "skin": 1,
+   "hairc": 0,
+   "long": 2
+  },
+  "kn": {
+   "base": "man",
+   "c1": "#8C95AB",
+   "leg": "#4A5268",
+   "skin": 0,
+   "hairc": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "It's the most expensive cartoon series ever. Two hundred fifty million dollars! And it doesn't even make its money back.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#7A3FD0", "#180830"]}, "hit": ["million", "back"], "snd": [["cc0:cash-register-cha-ching", "million", 0.8], ["cc0:downlifter-2s", "back", 0.6]], "items": [
-     ["monitor", {"x": 200, "y": -60, "s": 1.25, "show": "island"}],
-     ["bo", {"x": -220, "s": 1.1, "pose": [[0, "hips"], ["back", "shrug"]], "face": [[0, "smug"], ["back", "shy"]]}],
-     ["num", {"v": [["two", 0], ["million", 250]], "fmt": "$# MILLION", "x": 0, "y": -1110, "px": 170, "at": "two", "to": "back"}],
-     ["text", {"s": "NOT BACK!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "back"}]]}]},
-  {"type": "toon", "narration": "It's called Arcane. And it comes from a video game company! Riot, the makers of League of Legends.", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:pop-1", "video", 0.8]], "items": [
-     ["bo", {"x": -200, "s": 1.1, "pose": "point", "face": "happy"}],
-     ["ar", {"x": 230, "s": 1, "flip": 1, "pose": "hold", "face": "focus"}],
-     ["gamepad", {"x": 30, "y": -900, "s": 0.8, "at": "video", "pop": 1}],
-     ["text", {"s": "ARCANE", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "arcane", "to": "video"}]]}]},
-  {"type": "toon", "narration": "Reports say it cost a quarter of a billion, with advertising. But the TV partners, like Netflix, paid less than half of that!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#8A1C2C", "#22050A"]}, "hit": "half", "snd": [["cc0:coin-clink", "quarter", 0.8], ["cc0:error-2", "half", 0.7]], "items": [
-     ["nf", {"x": -220, "s": 1.08, "pose": [[0, "stand"], ["paid", "shrug"]], "face": [[0, "smug"], ["paid", "smug"]]}],
-     ["moneybag", {"x": 230, "y": 0, "s": [["start", 1.5], ["less", 1.5], ["half", 0.7]]}],
-     ["text", {"s": "$250M", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "quarter", "to": "less"}],
-     ["text", {"s": "LESS THAN HALF", "x": 0, "y": -1110, "px": 135, "col": "bad", "pop": 1, "at": "less"}]]}]},
-  {"type": "toon", "narration": "A disaster? No, says the boss: people think we make things like Arcane to sell skins.", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "hit": "disaster", "snd": [["cc0:question", "disaster", 0.7], ["cc0:pop-2", "skins", 0.8]], "items": [
-     ["bo", {"x": -160, "s": 1.12, "pose": [[0, "cross"], ["people", "shrug"]], "face": "smug"}],
-     ["text", {"s": "DISASTER?", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "disaster", "to": "people"}],
-     ["shirt", {"x": 240, "y": -560, "s": 0.9, "at": "skins", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Skins are new clothes for your hero in the game. And people buy them like crazy!", "shots": [
-    {"bg": {"place": "den"}, "hit": "clothes", "snd": [["cc0:success-chime", "clothes", 0.8], ["cc0:coins-handful-2", "crazy", 0.8]], "items": [
-     ["kn", {"x": -250, "s": 1.08, "pose": [[0, "stand"], ["crazy", "arms"]], "face": [[0, "flat"], ["crazy", "yell"]], "c1": "#8C95AB", "to": "clothes"}],
-     ["kn", {"x": -250, "s": 1.08, "pose": [[0, "hips"], ["crazy", "arms"]], "face": [[0, "smug"], ["crazy", "yell"]], "c1": "#FF5FA8", "leg": "#FFD23A", "at": "clothes"}],
-     ["group", {"x": 170, "y": 0, "s": 1, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "map"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["text", {"s": "NEW LOOK!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "clothes", "to": "crazy"}],
-     ["text", {"s": "$ $ $", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "crazy"}]]}]},
-  {"type": "toon", "narration": "In reality, he says, we sell skins to make things like Arcane! Exactly the other way around.", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "hit": "arcane", "snd": [["cc0:success-bell", "arcane", 0.7]], "items": [
-     ["bo", {"x": 0, "s": 1.18, "pose": [[0, "up"], ["other", "hips"]], "face": [[0, "happy"], ["other", "smug"]]}],
-     ["text", {"s": "SKINS PAY FOR IT", "x": 0, "y": -1110, "px": 130, "col": "good", "pop": 1, "at": "skins"}]]}]},
-  {"type": "toon", "narration": "And the real budget was lower, he says. At most a hundred eighty-seven million. Only! So when you buy a skin, you pay for this:", "shots": [
-    {"bg": {"place": "plain", "cols": ["#7A3FD0", "#180830"]}, "hit": "only", "snd": [["cc0:stinger-pizzicato-short", "only", 0.7]], "items": [
-     ["bo", {"x": 0, "s": 1.15, "pose": "shrug", "face": "smug"}],
-     ["text", {"s": "ONLY $187M", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "hundred"}]]},
-    {"at": "so", "bg": {"place": "den"}, "items": [
-     ["monitor", {"x": 200, "y": -60, "s": 1.25, "show": "island"}],
-     ["f1", {"x": -340, "s": 0.95, "pose": "arms", "face": "yell"}],
-     ["f2", {"x": -150, "s": 0.9, "pose": "cheer", "face": "happy"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "It's the most expensive cartoon series ever. Two hundred fifty million dollars! And it doesn't even make its money back.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A3FD0",
+       "#180830"
+      ]
+     },
+     "hit": [
+      "million",
+      "back"
+     ],
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "back",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "monitor",
+       {
+        "x": 200,
+        "y": -60,
+        "s": 1.25,
+        "show": "island"
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -220,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "back",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "back",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "two",
+          0
+         ],
+         [
+          "million",
+          250
+         ]
+        ],
+        "fmt": "$# MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "at": "two",
+        "to": "back"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT BACK!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "back"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's called Arcane. And it comes from a video game company! Riot, the makers of League of Legends.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "video",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "ar",
+       {
+        "x": 230,
+        "s": 1,
+        "flip": 1,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "gamepad",
+       {
+        "x": 30,
+        "y": -900,
+        "s": 0.8,
+        "at": "video",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ARCANE",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "arcane",
+        "to": "video"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Reports say it cost a quarter of a billion, with advertising. But the TV partners, like Netflix, paid less than half of that!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8A1C2C",
+       "#22050A"
+      ]
+     },
+     "hit": "half",
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "quarter",
+       0.8
+      ],
+      [
+       "cc0:error-2",
+       "half",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "nf",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "paid",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "paid",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 230,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          1.5
+         ],
+         [
+          "less",
+          1.5
+         ],
+         [
+          "half",
+          0.7
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$250M",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "quarter",
+        "to": "less"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LESS THAN HALF",
+        "x": 0,
+        "y": -1110,
+        "px": 135,
+        "col": "bad",
+        "pop": 1,
+        "at": "less"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A disaster? No, says the boss: people think we make things like Arcane to sell skins.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "disaster",
+     "snd": [
+      [
+       "cc0:question",
+       "disaster",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "skins",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": -160,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "people",
+          "shrug"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DISASTER?",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "disaster",
+        "to": "people"
+       }
+      ],
+      [
+       "shirt",
+       {
+        "x": 240,
+        "y": -560,
+        "s": 0.9,
+        "at": "skins",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Skins are new clothes for your hero in the game. And people buy them like crazy!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "clothes",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "clothes",
+       0.8
+      ],
+      [
+       "cc0:coins-handful-2",
+       "crazy",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "kn",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "crazy",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "crazy",
+          "yell"
+         ]
+        ],
+        "c1": "#8C95AB",
+        "to": "clothes"
+       }
+      ],
+      [
+       "kn",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "crazy",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "crazy",
+          "yell"
+         ]
+        ],
+        "c1": "#FF5FA8",
+        "leg": "#FFD23A",
+        "at": "clothes"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEW LOOK!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "clothes",
+        "to": "crazy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$ $ $",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "crazy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In reality, he says, we sell skins to make things like Arcane! Exactly the other way around.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "arcane",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "arcane",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "other",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "other",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SKINS PAY FOR IT",
+        "x": 0,
+        "y": -1110,
+        "px": 130,
+        "col": "good",
+        "pop": 1,
+        "at": "skins"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the real budget was lower, he says. At most a hundred eighty-seven million. Only! So when you buy a skin, you pay for this:",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A3FD0",
+       "#180830"
+      ]
+     },
+     "hit": "only",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "only",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": 0,
+        "s": 1.15,
+        "pose": "shrug",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY $187M",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "hundred"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": {
+      "place": "den"
+     },
+     "items": [
+      [
+       "monitor",
+       {
+        "x": 200,
+        "y": -60,
+        "s": 1.25,
+        "show": "island"
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -340,
+        "s": 0.95,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": -150,
+        "s": 0.9,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "jd-arcane-s1.narrator.mp3",
+  "words": "jd-arcane-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
