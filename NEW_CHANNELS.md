@@ -57,6 +57,19 @@ At least 5 of 7 carry a name a casual fan knows. A viewer who has never played m
 - The notice each company asks for is in `channels/<id>.json` `"notice"` and is added to every description.
 - Never "official", never the game's name in the channel's name or picture.
 
+## New things to draw (all channels may use them)
+
+Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is said.
+
+- Places: `hall` (columns, curtain, red runner: summits; `wall` `carpet`), `court`, `office` (`time`), `carpet` (red carpet, flashes), `esport` (final on stage; `cols`
+  [left, right], `screen` 0), `den` (a gamer's room; `led`), `chesshall`, `desert`, `track`.
+- Politics: podium (label, mics 0) flag (y is its lower edge, the pole goes 420 down; kinds us gb fr de it ie be nl ru ua pl es hu ir in il ps cn jp kr eu un tr dk se ch su white cz sk ca)
+  globe (middle) redphone (ring, up) capitol (dome 0, label) gavel (hit) ballot (at) scales (tilt) tank rocket (on) heli ship.
+- Stars: mic star (s) award clapper (s) record (middle) dinoskull. Business: chart (pts 0..1, from, till; middle) store (label, closed, stripe) vhs moneybag safe (open, gold)
+  laptop (s) soda bottle (s) shrimp.
+- Chess: chessman (kind k q r b n p, col, cracked) chessboard (middle; `pos` {"e4": "P"}, `move` [[cue, "e2", "e4"]], `hl`) chair yogurt robot server (label).
+- Games: monitor (show aim win lose grid chart chat off, or words in `s`) keyboard pcmouse gamepad (buzz; middle) gchair chest (open) stormring hole racer (num, roll). Hat `headset`.
+
 ## The runs
 
 | When (owner's time) | What |
