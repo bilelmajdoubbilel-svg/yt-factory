@@ -1,0 +1,72 @@
+{
+ "format": "short",
+ "channel": "valorant",
+ "mood": "cold",
+ "id": "ot-wall-s1",
+ "title": "He Cheated LIVE in a Tournament. And Still Lost! #shorts",
+ "summary": "In August 2020 a Valorant player's aim cheat locked onto an enemy behind a door, live on stream. He missed, lost the match and was banned forever.",
+ "tags": ["valorant", "cheater caught", "aimbot", "caught live", "valorant funny", "banned", "gaming fails", "gaming stories"],
+ "sources": [
+  "The door on Haven, the aim lock on an enemy nobody could see, no kill, the permanent ban (WIN.gg): https://win.gg/news/valorant-player-caught-cheating-live-during-tournament-play/",
+  "Quarterfinal, lost 2-0, 2,000 dollars only for the top four (Epicstream): https://epicstream.com/article/valorant-player-caught-cheating-live-on-stream-in-2000-tournament"
+ ],
+ "thumbnail": {"words": [["CHEATS LIVE", "white"], ["STILL LOSES", "red"]], "colors": ["#C98A4A", "#3A1E08"], "items": [["ch", {"x": 0, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "ch": {"base": "man", "c1": "#8E6BFF", "leg": "#26232F", "hat": "headset", "skin": 0, "hairc": 2, "glasses": 1, "s": 1.08},
+  "e1": {"base": "man", "c1": "#E0A92E", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 2, "hairc": 0, "s": 1.02},
+  "e2": {"base": "man", "c1": "#E0A92E", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 0, "hairc": 1, "s": 1.02},
+  "w1": {"base": "man", "c1": "#3FC1A5", "skin": 3, "hairc": 0},
+  "w2": {"base": "woman", "c1": "#D8262E", "skin": 0, "hairc": 0, "long": 2},
+  "ju": {"base": "suit", "c1": "#26232F", "tie": "#D8262E", "hairc": 5, "glasses": 1, "s": 1.05}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He cheats in a tournament, live on the internet. His aim jumps to a man behind a closed door! And he still misses.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C98A4A", "#3A1E08"]}, "hit": ["jumps", "misses"], "snd": [["cc0:glitch-soft-1", "jumps", 0.9], ["cc0:error-buzz-soft", "misses", 0.9]], "items": [
+     ["e1", {"x": 250, "s": 1.0, "pose": [[0, "crouch"], ["misses", "shrug"]], "face": [[0, "focus"], ["misses", "happy"]]}],
+     ["door", {"x": 60, "y": 0, "s": 1.1}],
+     ["ch", {"x": -290, "s": 1.1, "pose": [[0, "hold"], ["misses", "omg"]], "face": [[0, "smug"], ["misses", "scream"]]}],
+     ["xhair", {"x": 250, "y": -420, "size": 130, "at": "jumps", "pop": 1}],
+     ["text", {"s": "LIVE!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "live", "to": "misses"}],
+     ["text", {"s": "MISSED!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "misses"}]]}]},
+  {"type": "toon", "narration": "August {2020|twenty twenty}. Valorant is still brand new. A tournament, with two thousand dollars to win.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "thousand", "snd": [["crowd", "tournament", 0.6], ["cc0:coins-handful-1", "thousand", 0.8]], "items": [
+     ["w1", {"x": -330, "y": 40, "s": 0.88, "pose": "hold", "face": "happy"}],
+     ["w2", {"x": 330, "y": 40, "s": 0.88, "flip": 1, "pose": "hold", "face": "happy"}],
+     ["moneybag", {"x": 0, "y": 0, "s": 0.8, "at": "thousand", "drop": 1}],
+     ["text", {"s": "$2,000", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "thousand"}]]}]},
+  {"type": "toon", "narration": "One player guards a door. Then an enemy walks up, right in front of him. An easy shot!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C98A4A", "#3A1E08"]}, "snd": [["cc0:pop-1", "enemy", 0.8]], "items": [
+     ["door", {"x": 230, "y": 0, "s": 1.05}],
+     ["ch", {"x": -290, "s": 1.1, "pose": [[0, "hold"], ["front", "point"]], "face": [[0, "focus"], ["front", "yell"]]}],
+     ["e2", {"x": [["start", 900], ["enemy", 60]], "s": 1.0, "flip": 1, "pose": "walk", "face": "happy", "walk": 1}],
+     ["text", {"s": "EASY!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "easy"}]]}]},
+  {"type": "toon", "narration": "But his forbidden program has other plans! It pulls his aim to a different enemy. One nobody can see. Behind the door!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D8262E", "#2A0610"]}, "hit": "different", "snd": [["cc0:whoosh-short", "pulls", 0.9], ["cc0:question", "see", 0.7]], "items": [
+     ["e1", {"x": 260, "s": 1.0, "pose": "crouch", "face": "worry", "at": "see"}],
+     ["door", {"x": 120, "y": 0, "s": 1.1, "at": 0}],
+     ["ch", {"x": -300, "s": 1.1, "pose": [[0, "hold"], ["pulls", "omg"]], "face": [[0, "smug"], ["pulls", "shock"]]}],
+     ["xhair", {"x": [["start", -60], ["pulls", -60], ["different", 270]], "y": -430, "size": 120}],
+     ["text", {"s": "HUH?!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "nobody"}]]}]},
+  {"type": "toon", "narration": "Everybody watching sees it. And the best part? He doesn't even hit! The clip goes around the internet.", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["sees", "hit"], "snd": [["cc0:alert-soft", "sees", 0.9], ["crowd", "hit", 0.8], ["cc0:send-whoosh-up", "clip", 0.8]], "items": [
+     ["w1", {"x": -250, "s": 1.05, "pose": [[0, "point"], ["hit", "arms"]], "face": [[0, "shock"], ["hit", "yell"]]}],
+     ["w2", {"x": 250, "s": 1.05, "flip": 1, "pose": [[0, "omg"], ["hit", "cheer"]], "face": [[0, "shock"], ["hit", "yell"]]}],
+     ["text", {"s": "CHEATER!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "sees", "to": "hit"}],
+     ["text", {"s": "0 HITS", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "hit"}]]}]},
+  {"type": "toon", "narration": "His team loses two to nothing. Out! So his big plan brings him exactly zero dollars.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "zero", "snd": [["cc0:error-1", "two", 0.8], ["cc0:coin-drop", "zero", 0.9]], "items": [
+     ["ch", {"x": -160, "s": 1.12, "pose": [[0, "sad"], ["zero", "shrug"]], "face": "sad"}],
+     ["chest", {"x": 230, "y": 0, "s": 1.0}],
+     ["text", {"s": "0 : 2", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "two", "to": "zero"}],
+     ["text", {"s": "$0", "x": 0, "y": -1110, "px": 370, "col": "bad", "pop": 1, "at": "zero"}]]}]},
+  {"type": "toon", "narration": "He deletes his accounts. And the game bans him, forever. So the worst plan in Valorant goes like this:", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "hit": "bans", "snd": [["cc0:stamp-thud", "bans", 1]], "items": [
+     ["ju", {"x": -250, "s": 1.05, "pose": "point", "face": "angry"}],
+     ["ch", {"x": [["start", 200], ["forever", 900]], "s": 1.05, "flip": 1, "pose": "sad", "face": "sad"}],
+     ["stamp", {"y": 1010, "px": 150, "s": "BANNED", "at": "bans"}]]},
+    {"at": "goes", "bg": {"place": "plain", "cols": ["#C98A4A", "#3A1E08"]}, "items": [
+     ["e1", {"x": 250, "s": 1.0, "pose": "crouch", "face": "focus"}],
+     ["door", {"x": 60, "y": 0, "s": 1.1}],
+     ["ch", {"x": -290, "s": 1.1, "pose": "hold", "face": "smug"}]]}]}
+ ]
+}
