@@ -5,65 +5,790 @@
  "id": "bo-crab-s1",
  "title": "All You Can Eat... Almost Ate the COMPANY #shorts",
  "summary": "In 2003 Red Lobster offered endless crab and lost 3.3 million dollars in seven weeks. Twenty years later it tried again with shrimp.",
- "tags": ["red lobster", "endless crab", "endless shrimp", "business fail", "business stories", "restaurant", "company stories", "true story"],
+ "tags": [
+  "red lobster",
+  "endless crab",
+  "endless shrimp",
+  "business fail",
+  "business stories",
+  "restaurant",
+  "company stories",
+  "true story"
+ ],
  "sources": [
   "3.3 million dollars in seven weeks, the third helping, the 20 dollar shrimp, 11 million (ABC7): https://abc7ny.com/post/is-red-lobster-closing-2024-bankruptcy-endless-shrimp-locations/14819751/",
   "The third and the fourth helping, the president stepped down (The Week): https://theweek.com/speedreads/567777/endless-crab-could-have-bankrupted-red-lobster",
   "The bankruptcy of May 2024 and the other reasons (Fortune): https://fortune.com/2024/05/21/red-lobster-unlimited-shrimp-fiasco-bankruptcy/"
  ],
- "thumbnail": {"words": [["ENDLESS CRAB", "yellow"], ["-$3,300,000", "red"]], "colors": ["#C2321A", "#2A0804"], "items": [["g1", {"x": -190, "pose": "arms", "face": "yell"}], ["crab", {"x": 190, "y": 0, "s": 1.0}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "ENDLESS CRAB",
+    "yellow"
+   ],
+   [
+    "-$3,300,000",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#C2321A",
+   "#2A0804"
+  ],
+  "items": [
+   [
+    "g1",
+    {
+     "x": -190,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ],
+   [
+    "crab",
+    {
+     "x": 190,
+     "y": 0,
+     "s": 1.0
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bs": {"base": "suit", "c1": "#26305E", "tie": "#D8262E", "hairc": 5, "s": 1.06},
-  "b2": {"base": "suit", "c1": "#6B4326", "tie": "#FFD23A", "hairc": 1, "s": 1.03},
-  "g1": {"base": "man", "c1": "#E0A92E", "leg": "#26305E", "skin": 0, "hairc": 2, "s": 1.06},
-  "g2": {"base": "woman", "c1": "#2E9E6B", "skin": 3, "hairc": 0, "long": 2}
+  "bs": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#D8262E",
+   "hairc": 5,
+   "s": 1.06
+  },
+  "b2": {
+   "base": "suit",
+   "c1": "#6B4326",
+   "tie": "#FFD23A",
+   "hairc": 1,
+   "s": 1.03
+  },
+  "g1": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#26305E",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.06
+  },
+  "g2": {
+   "base": "woman",
+   "c1": "#2E9E6B",
+   "skin": 3,
+   "hairc": 0,
+   "long": 2
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Eat as much crab as you want, says the restaurant. And the guests almost eat the whole company!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#C2321A", "#2A0804"]}, "hit": "company", "snd": [["cc0:pop-2", "crab", 0.8], ["cc0:error-1", "company", 0.8]], "items": [
-     ["g1", {"x": -230, "s": 1.12, "pose": [[0, "grab"], ["guests", "arms"]], "face": [[0, "happy"], ["guests", "yell"]]}],
-     ["crab", {"x": 220, "y": -20, "s": 1.05}],
-     ["text", {"s": "ENDLESS!", "x": 0, "y": -1110, "px": 245, "col": "good", "pop": 1, "at": "want", "to": "company"}],
-     ["text", {"s": "OOPS.", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "company"}]]}]},
-  {"type": "toon", "narration": "{2003|Two thousand three}. Red Lobster has an idea: endless crab, for one price. What could go wrong?", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:pop-2", "crab", 0.9], ["cc0:question", "wrong", 0.7]], "items": [
-     ["bs", {"x": -200, "s": 1.12, "pose": [[0, "point"], ["wrong", "hips"]], "face": [[0, "happy"], ["wrong", "smug"]]}],
-     ["crab", {"x": 210, "y": -20, "s": 1.0, "at": "crab", "pop": 1}],
-     ["text", {"s": "1 PRICE", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "price"}]]}]},
-  {"type": "toon", "narration": "The plan: one plate, maybe two, and everybody's full. But the guests just eat, and eat!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#8A6A1C", "#241803"]}, "snd": [["cc0:pop-1", "one", 0.7], ["cc0:pop-1", "two", 0.7], ["cc0:coin-clink", "eat", 0.7], ["cc0:coin-clink", "eat#2", 0.7]], "items": [
-     ["plates", {"x": 250, "y": 0, "s": 1.05, "n": [["one", 1], ["two", 2], ["eat", 7], ["eat#2", 14]]}],
-     ["g1", {"x": -280, "s": 1.0, "pose": [[0, "grab"]], "face": "happy"}],
-     ["g2", {"x": -30, "s": 0.98, "pose": "grab", "face": "happy"}],
-     ["text", {"s": "PLATE 1", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "one", "to": "two"}],
-     ["text", {"s": "PLATE 2", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "two", "to": "eat"}],
-     ["text", {"s": "PLATE 14?!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "eat"}]]}]},
-  {"type": "toon", "narration": "It wasn't the second plate that hurt us, says one boss. It was the third! And the other one says: and the fourth.", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "hit": ["third", "fourth"], "snd": [["cc0:error-1", "third", 0.7], ["cc0:error-2", "fourth", 0.7]], "items": [
-     ["bs", {"x": -220, "s": 1.08, "pose": [[0, "shrug"], ["third", "cover"]], "face": [[0, "worry"], ["third", "sad"]]}],
-     ["b2", {"x": 220, "s": 1.05, "flip": 1, "pose": [[0, "think"], ["fourth", "point"]], "face": [[0, "worry"], ["fourth", "shock"]]}],
-     ["text", {"s": "THE 3RD!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "third", "to": "other"}],
-     ["text", {"s": "THE 4TH!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "fourth"}]]}]},
-  {"type": "toon", "narration": "Seven weeks later, over three million dollars are gone! The president goes, too. And so does the crab.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "three", "snd": [["cc0:downlifter-2s", "three", 0.8], ["cc0:whoosh-short", "crab", 0.7]], "items": [
-     ["bs", {"x": [["start", -180], ["president", -180], ["crab", -700]], "s": 1.1, "pose": [[0, "omg"], ["president", "walk"]], "face": [[0, "scream"], ["president", "sad"]]}],
-     ["crab", {"x": [["start", 230], ["does", 230], ["end", 420]], "y": -20, "s": 0.95}],
-     ["text", {"s": "-$3,300,000", "x": 0, "y": -1110, "px": 160, "col": "bad", "pop": 1, "at": "three"}]]}]},
-  {"type": "toon", "narration": "Lesson learned? No! Twenty years later: endless shrimp, for twenty dollars. Every single day! And this time? Eleven million, gone.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#C2321A", "#2A0804"]}, "hit": "eleven", "snd": [["cc0:pop-2", "shrimp", 0.8], ["cc0:downlifter-2s", "eleven", 0.8]], "items": [
-     ["b2", {"x": -220, "s": 1.1, "pose": [[0, "arms"], ["eleven", "omg"]], "face": [[0, "happy"], ["eleven", "scream"]]}],
-     ["shrimp", {"x": 230, "y": -160, "s": 1.0, "at": "shrimp", "pop": 1}],
-     ["text", {"s": "AGAIN?!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "endless", "to": "twenty#2"}],
-     ["text", {"s": "$20", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "twenty#2", "to": "eleven"}],
-     ["text", {"s": "-$11,000,000", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "eleven"}]]}]},
-  {"type": "toon", "narration": "In {2024|twenty twenty-four}, the chain goes bankrupt. Not only because of the shrimp. But never underestimate hungry people, when you say:", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "snd": [["cc0:impact-wood-light", "bankrupt", 0.9]], "items": [
-     ["door", {"x": 200, "y": 0, "s": 1.1}],
-     ["sign", {"x": 200, "y": -330, "s": "CLOSED", "px": 80, "post": 0, "at": "bankrupt"}],
-     ["b2", {"x": -220, "s": 1.08, "pose": "sad", "face": "sad"}],
-     ["text", {"s": "BANKRUPT", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "bankrupt", "to": "never"}]]},
-    {"at": "never", "bg": {"place": "plain", "cols": ["#C2321A", "#2A0804"]}, "items": [
-     ["g1", {"x": -230, "s": 1.12, "pose": "grab", "face": "happy"}],
-     ["crab", {"x": 220, "y": -20, "s": 1.05}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Eat as much crab as you want, says the restaurant. And the guests almost eat the whole company!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2321A",
+       "#2A0804"
+      ]
+     },
+     "hit": "company",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "crab",
+       0.8
+      ],
+      [
+       "cc0:error-1",
+       "company",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "g1",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "guests",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "guests",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "crab",
+       {
+        "x": 220,
+        "y": -20,
+        "s": 1.05
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ENDLESS!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "good",
+        "pop": 1,
+        "at": "want",
+        "to": "company"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS.",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "company"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{2003|Two thousand three}. Red Lobster has an idea: endless crab, for one price. What could go wrong?",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:pop-2",
+       "crab",
+       0.9
+      ],
+      [
+       "cc0:question",
+       "wrong",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "wrong",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "wrong",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "crab",
+       {
+        "x": 210,
+        "y": -20,
+        "s": 1.0,
+        "at": "crab",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 PRICE",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "price"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The plan: one plate, maybe two, and everybody's full. But the guests just eat, and eat!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8A6A1C",
+       "#241803"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "one",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "two",
+       0.7
+      ],
+      [
+       "cc0:coin-clink",
+       "eat",
+       0.7
+      ],
+      [
+       "cc0:coin-clink",
+       "eat#2",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "plates",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 1.05,
+        "n": [
+         [
+          "one",
+          1
+         ],
+         [
+          "two",
+          2
+         ],
+         [
+          "eat",
+          7
+         ],
+         [
+          "eat#2",
+          14
+         ]
+        ]
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -280,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "grab"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "g2",
+       {
+        "x": -30,
+        "s": 0.98,
+        "pose": "grab",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLATE 1",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLATE 2",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "eat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLATE 14?!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "eat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It wasn't the second plate that hurt us, says one boss. It was the third! And the other one says: and the fourth.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": [
+      "third",
+      "fourth"
+     ],
+     "snd": [
+      [
+       "cc0:error-1",
+       "third",
+       0.7
+      ],
+      [
+       "cc0:error-2",
+       "fourth",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "third",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "third",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": 220,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "fourth",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "fourth",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE 3RD!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "third",
+        "to": "other"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE 4TH!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "fourth"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Seven weeks later, over three million dollars are gone! The president goes, too. And so does the crab.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": "three",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "three",
+       0.8
+      ],
+      [
+       "cc0:whoosh-short",
+       "crab",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": [
+         [
+          "start",
+          -180
+         ],
+         [
+          "president",
+          -180
+         ],
+         [
+          "crab",
+          -700
+         ]
+        ],
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "president",
+          "walk"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "president",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "crab",
+       {
+        "x": [
+         [
+          "start",
+          230
+         ],
+         [
+          "does",
+          230
+         ],
+         [
+          "end",
+          420
+         ]
+        ],
+        "y": -20,
+        "s": 0.95
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-$3,300,000",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Lesson learned? No! Twenty years later: endless shrimp, for twenty dollars. Every single day! And this time? Eleven million, gone.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2321A",
+       "#2A0804"
+      ]
+     },
+     "hit": "eleven",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "shrimp",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "eleven",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "b2",
+       {
+        "x": -220,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "eleven",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "eleven",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "shrimp",
+       {
+        "x": 230,
+        "y": -160,
+        "s": 1.0,
+        "at": "shrimp",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN?!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "endless",
+        "to": "twenty#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$20",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "twenty#2",
+        "to": "eleven"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-$11,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "eleven"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In {2024|twenty twenty-four}, the chain goes bankrupt. Not only because of the shrimp. But never underestimate hungry people, when you say:",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "bankrupt",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "door",
+       {
+        "x": 200,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 200,
+        "y": -330,
+        "s": "CLOSED",
+        "px": 80,
+        "post": 0,
+        "at": "bankrupt"
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANKRUPT",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "bankrupt",
+        "to": "never"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "never",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2321A",
+       "#2A0804"
+      ]
+     },
+     "items": [
+      [
+       "g1",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": "grab",
+        "face": "happy"
+       }
+      ],
+      [
+       "crab",
+       {
+        "x": 220,
+        "y": -20,
+        "s": 1.05
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-crab-s1.narrator.mp3",
+  "words": "bo-crab-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

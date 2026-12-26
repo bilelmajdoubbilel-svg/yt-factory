@@ -5,80 +5,918 @@
  "id": "bo-coke-s1",
  "title": "8,000 Angry Calls a DAY. Over a Soda! #shorts",
  "summary": "In 1985 Coca-Cola replaced its recipe after 190,000 taste tests. America revolted, and 79 days later the old Coke came back.",
- "tags": ["new coke", "coca cola", "business fail", "marketing fail", "1985", "business stories", "company stories", "true story"],
+ "tags": [
+  "new coke",
+  "coca cola",
+  "business fail",
+  "marketing fail",
+  "1985",
+  "business stories",
+  "company stories",
+  "true story"
+ ],
  "sources": [
   "190,000 taste tests, 8,000 calls a day, the drains, the flag, 79 days, number one again (HISTORY): https://www.history.com/articles/why-coca-cola-new-coke-flopped",
   "The 1,000 dollars of old Coke, 900 bottles in the basement (The Coca-Cola Company): https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever"
  ],
- "thumbnail": {"words": [["8,000 CALLS", "white"], ["A DAY!", "yellow"]], "colors": ["#C2321A", "#2A0804"], "items": [["w1", {"x": -170, "pose": "phone", "face": "angry"}], ["bottle", {"x": 210, "y": 0, "z": 1.5, "label": "#FFE28A", "s": "NEW"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "8,000 CALLS",
+    "white"
+   ],
+   [
+    "A DAY!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#C2321A",
+   "#2A0804"
+  ],
+  "items": [
+   [
+    "w1",
+    {
+     "x": -170,
+     "pose": "phone",
+     "face": "angry"
+    }
+   ],
+   [
+    "bottle",
+    {
+     "x": 210,
+     "y": 0,
+     "z": 1.5,
+     "label": "#FFE28A",
+     "s": "NEW"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bs": {"base": "suit", "c1": "#8A1C2C", "tie": "#F4F6FB", "hairc": 5, "s": 1.06},
-  "w1": {"base": "man", "c1": "#2F6FD0", "skin": 0, "hairc": 1, "s": 1.04},
-  "w2": {"base": "woman", "c1": "#E0A92E", "skin": 3, "hairc": 0, "long": 2, "s": 1.02},
-  "op": {"base": "woman", "c1": "#3FC1A5", "skin": 0, "hairc": 2, "hat": "headset", "long": 2}
+  "bs": {
+   "base": "suit",
+   "c1": "#8A1C2C",
+   "tie": "#F4F6FB",
+   "hairc": 5,
+   "s": 1.06
+  },
+  "w1": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.04
+  },
+  "w2": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 3,
+   "hairc": 0,
+   "long": 2,
+   "s": 1.02
+  },
+  "op": {
+   "base": "woman",
+   "c1": "#3FC1A5",
+   "skin": 0,
+   "hairc": 2,
+   "hat": "headset",
+   "long": 2
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Eight thousand angry calls, every single day! Because a company made its soda taste better.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#C2321A", "#2A0804"]}, "hit": ["thousand", "soda"], "snd": [["cc0:notification-1", "eight", 0.8], ["cc0:notification-3", "angry", 0.8], ["cc0:pop-2", "soda", 0.8]], "items": [
-     ["w1", {"x": -250, "s": 1.08, "pose": [[0, "phone"]], "face": "angry"}],
-     ["w2", {"x": 240, "s": 1.05, "flip": 1, "pose": "phone", "face": "yell"}],
-     ["bottle", {"x": 0, "y": 0, "z": 1.3, "at": "soda", "pop": 1, "s": "NEW"}],
-     ["text", {"s": "8,000 CALLS", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "thousand", "to": "better"}],
-     ["text", {"s": "BETTER?!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "better"}]]}]},
-  {"type": "toon", "narration": "{1985|Nineteen eighty-five}. Coca-Cola tests a new, sweeter recipe on almost two hundred thousand people. And most of them like it more!", "shots": [
-    {"bg": {"place": "office"}, "hit": "more", "snd": [["cc0:check-mark", "tests", 0.8], ["cc0:success-1", "more", 0.8]], "items": [
-     ["bs", {"x": -250, "s": 1.08, "pose": [[0, "point"], ["more", "arms"]], "face": [[0, "smug"], ["more", "yell"]]}],
-     ["bottle", {"x": 80, "y": 0, "z": 1.25, "s": "OLD"}],
-     ["bottle", {"x": 330, "y": 0, "z": 1.25, "label": "#FFE28A", "at": "new", "pop": 1, "s": "NEW"}],
-     ["text", {"s": "190,000 TESTS", "x": 0, "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "thousand", "to": "more"}],
-     ["text", {"s": "NEW WINS!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "more"}]]}]},
-  {"type": "toon", "narration": "So the old Coke goes. The new one is here. The bosses are sure: this will be huge!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "new", "snd": [["cc0:stinger-fanfare-short", "huge", 0.7]], "items": [
-     ["bs", {"x": -190, "s": 1.12, "pose": [[0, "point"], ["huge", "arms"]], "face": [[0, "happy"], ["huge", "yell"]]}],
-     ["bottle", {"x": 230, "y": 0, "z": 1.6, "label": "#FFE28A", "at": "new", "drop": 1, "s": "NEW"}],
-     ["confetti", {"at": "huge"}]]}]},
-  {"type": "toon", "narration": "But America loses its mind! People pour it down the drain. One man writes: it's as bad as burning the flag in my yard!", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "hit": "mind", "snd": [["crowd", "mind", 0.7], ["cc0:paper-handle-1", "writes", 0.7]], "items": [
-     ["w1", {"x": -240, "s": 1.08, "pose": [[0, "yell"], ["pour", "dip"], ["writes", "hold"]], "face": "angry"}],
-     ["w2", {"x": 240, "s": 1.05, "flip": 1, "pose": [[0, "omg"], ["pour", "dip"]], "face": "yell"}],
-     ["bottle", {"x": 0, "y": -140, "z": 0.9, "rot": 150, "label": "#FFE28A", "at": "pour", "s": "NEW"}],
-     ["text", {"s": "NOOO!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "mind", "to": "writes"}],
-     ["text", {"s": "DEAR COKE...", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "writes"}]]}]},
-  {"type": "toon", "narration": "One man buys a thousand dollars' worth of the old one. Others hide nine hundred bottles in the basement!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#3A4632", "#10140C"]}, "snd": [["cc0:cash-register-cha-ching", "thousand", 0.7], ["cc0:coin-clink", "bottles", 0.7]], "items": [
-     ["bottle", {"x": -400, "y": -20, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": -285, "y": -28, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": -170, "y": -20, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": -55, "y": -28, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": 60, "y": -20, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": 175, "y": -28, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": 290, "y": -20, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": 405, "y": -28, "z": 0.72, "at": "hide", "to": "end", "s": "OLD"}],
-     ["bottle", {"x": -345, "y": -290, "z": 0.72, "at": "bottles", "s": "OLD"}],
-     ["bottle", {"x": -230, "y": -290, "z": 0.72, "at": "bottles", "s": "OLD"}],
-     ["bottle", {"x": -115, "y": -290, "z": 0.72, "at": "bottles", "s": "OLD"}],
-     ["bottle", {"x": 0, "y": -290, "z": 0.72, "at": "bottles", "s": "OLD"}],
-     ["bottle", {"x": 115, "y": -290, "z": 0.72, "at": "bottles", "s": "OLD"}],
-     ["bottle", {"x": 230, "y": -290, "z": 0.72, "at": "bottles", "s": "OLD"}],
-     ["bottle", {"x": 345, "y": -290, "z": 0.72, "at": "bottles", "s": "OLD"}],
-     ["w1", {"x": 0, "y": 70, "s": 1.08, "pose": [[0, "grab"], ["hide", "eyes"], ["basement", "hips"]], "face": [[0, "focus"], ["basement", "smug"]]}],
-     ["text", {"s": "$1,000!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "thousand", "to": "nine"}],
-     ["text", {"s": "900 BOTTLES", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "nine"}]]}]},
-  {"type": "toon", "narration": "After seventy-nine days, the company gives up. The old Coke is back! And soon, it's number one again.", "shots": [
-    {"bg": {"place": "esport"}, "hit": ["old", "number"], "snd": [["cc0:downlifter-2s", "gives", 0.5], ["crowd", "back", 0.9], ["cc0:stinger-win-brass", "number", 0.6]], "items": [
-     ["bs", {"x": -210, "s": 1.1, "pose": [[0, "sad"], ["back", "shrug"], ["number", "arms"]], "face": [[0, "sad"], ["back", "shy"], ["number", "yell"]]}],
-     ["bottle", {"x": 230, "y": 0, "z": 1.6, "at": "old", "drop": 1, "s": "OLD"}],
-     ["text", {"s": "79 DAYS", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "seventy-nine", "to": "back"}],
-     ["text", {"s": "IT'S BACK!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "back", "to": "number"}],
-     ["text", {"s": "NO. 1", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "number"}]]}]},
-  {"type": "toon", "narration": "So if something's good, leave it alone! Or get ready for...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#C2321A", "#2A0804"]}, "snd": [["cc0:success-bell", "good", 0.7]], "items": [
-     ["w1", {"x": -220, "s": 1.08, "pose": "arms", "face": "happy"}],
-     ["w2", {"x": 220, "s": 1.05, "flip": 1, "pose": "arms", "face": "happy"}],
-     ["bottle", {"x": 0, "y": 0, "z": 1.3, "s": "OLD"}],
-     ["text", {"s": "DON'T TOUCH!", "x": 0, "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "leave"}]]},
-    {"at": "ready", "bg": {"place": "plain", "cols": ["#C2321A", "#2A0804"]}, "items": [
-     ["w1", {"x": -250, "s": 1.08, "pose": "phone", "face": "angry"}],
-     ["w2", {"x": 240, "s": 1.05, "flip": 1, "pose": "phone", "face": "yell"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Eight thousand angry calls, every single day! Because a company made its soda taste better.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2321A",
+       "#2A0804"
+      ]
+     },
+     "hit": [
+      "thousand",
+      "soda"
+     ],
+     "snd": [
+      [
+       "cc0:notification-1",
+       "eight",
+       0.8
+      ],
+      [
+       "cc0:notification-3",
+       "angry",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "soda",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "w1",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "phone"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "w2",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "phone",
+        "face": "yell"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 0,
+        "y": 0,
+        "z": 1.3,
+        "at": "soda",
+        "pop": 1,
+        "s": "NEW"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "8,000 CALLS",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "thousand",
+        "to": "better"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BETTER?!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "better"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1985|Nineteen eighty-five}. Coca-Cola tests a new, sweeter recipe on almost two hundred thousand people. And most of them like it more!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "more",
+     "snd": [
+      [
+       "cc0:check-mark",
+       "tests",
+       0.8
+      ],
+      [
+       "cc0:success-1",
+       "more",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "more",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "more",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 80,
+        "y": 0,
+        "z": 1.25,
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 330,
+        "y": 0,
+        "z": 1.25,
+        "label": "#FFE28A",
+        "at": "new",
+        "pop": 1,
+        "s": "NEW"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "190,000 TESTS",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "thousand",
+        "to": "more"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEW WINS!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "more"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the old Coke goes. The new one is here. The bosses are sure: this will be huge!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "new",
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       "huge",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "huge",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "huge",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 230,
+        "y": 0,
+        "z": 1.6,
+        "label": "#FFE28A",
+        "at": "new",
+        "drop": 1,
+        "s": "NEW"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "huge"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But America loses its mind! People pour it down the drain. One man writes: it's as bad as burning the flag in my yard!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "hit": "mind",
+     "snd": [
+      [
+       "crowd",
+       "mind",
+       0.7
+      ],
+      [
+       "cc0:paper-handle-1",
+       "writes",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "w1",
+       {
+        "x": -240,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "pour",
+          "dip"
+         ],
+         [
+          "writes",
+          "hold"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "w2",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "pour",
+          "dip"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 0,
+        "y": -140,
+        "z": 0.9,
+        "rot": 150,
+        "label": "#FFE28A",
+        "at": "pour",
+        "s": "NEW"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "mind",
+        "to": "writes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DEAR COKE...",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "writes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One man buys a thousand dollars' worth of the old one. Others hide nine hundred bottles in the basement!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3A4632",
+       "#10140C"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "thousand",
+       0.7
+      ],
+      [
+       "cc0:coin-clink",
+       "bottles",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bottle",
+       {
+        "x": -400,
+        "y": -20,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": -285,
+        "y": -28,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": -170,
+        "y": -20,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": -55,
+        "y": -28,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 60,
+        "y": -20,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 175,
+        "y": -28,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 290,
+        "y": -20,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 405,
+        "y": -28,
+        "z": 0.72,
+        "at": "hide",
+        "to": "end",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": -345,
+        "y": -290,
+        "z": 0.72,
+        "at": "bottles",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": -230,
+        "y": -290,
+        "z": 0.72,
+        "at": "bottles",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": -115,
+        "y": -290,
+        "z": 0.72,
+        "at": "bottles",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 0,
+        "y": -290,
+        "z": 0.72,
+        "at": "bottles",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 115,
+        "y": -290,
+        "z": 0.72,
+        "at": "bottles",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 230,
+        "y": -290,
+        "z": 0.72,
+        "at": "bottles",
+        "s": "OLD"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 345,
+        "y": -290,
+        "z": 0.72,
+        "at": "bottles",
+        "s": "OLD"
+       }
+      ],
+      [
+       "w1",
+       {
+        "x": 0,
+        "y": 70,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "hide",
+          "eyes"
+         ],
+         [
+          "basement",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "basement",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "thousand",
+        "to": "nine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "900 BOTTLES",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "nine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "After seventy-nine days, the company gives up. The old Coke is back! And soon, it's number one again.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": [
+      "old",
+      "number"
+     ],
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "gives",
+       0.5
+      ],
+      [
+       "crowd",
+       "back",
+       0.9
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "number",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "back",
+          "shrug"
+         ],
+         [
+          "number",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "back",
+          "shy"
+         ],
+         [
+          "number",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 230,
+        "y": 0,
+        "z": 1.6,
+        "at": "old",
+        "drop": 1,
+        "s": "OLD"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "79 DAYS",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "seventy-nine",
+        "to": "back"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT'S BACK!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "back",
+        "to": "number"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO. 1",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "number"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So if something's good, leave it alone! Or get ready for...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2321A",
+       "#2A0804"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:success-bell",
+       "good",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "w1",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "w2",
+       {
+        "x": 220,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 0,
+        "y": 0,
+        "z": 1.3,
+        "s": "OLD"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DON'T TOUCH!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "good",
+        "pop": 1,
+        "at": "leave"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "ready",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2321A",
+       "#2A0804"
+      ]
+     },
+     "items": [
+      [
+       "w1",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": "phone",
+        "face": "angry"
+       }
+      ],
+      [
+       "w2",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "phone",
+        "face": "yell"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-coke-s1.narrator.mp3",
+  "words": "bo-coke-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,65 +5,823 @@
  "id": "bo-ticket-s1",
  "title": "He Bought ONE Plane Ticket. And Flew 10,000 Times. #shorts",
  "summary": "In the 1980s American Airlines sold unlimited first-class tickets for life for 250,000 dollars. One man used his more than 10,000 times.",
- "tags": ["american airlines", "aairpass", "unlimited ticket", "business stories", "business fail", "steve rothstein", "true story", "travel stories"],
+ "tags": [
+  "american airlines",
+  "aairpass",
+  "unlimited ticket",
+  "business stories",
+  "business fail",
+  "steve rothstein",
+  "true story",
+  "travel stories"
+ ],
  "sources": [
   "The 250,000 dollar price, 28 buyers, more than 10,000 flights, the sandwich in Ontario, two million miles a year, the million dollars a year, 2008 (The Hustle): https://thehustle.co/aairpass-american-airlines-250k-lifetime-ticket/?mod=article_inline",
   "The judge ruled for the airline (The Points Guy): https://thepointsguy.com/news/american-aairpass-steven-rothstein/"
  ],
- "thumbnail": {"words": [["1 TICKET", "white"], ["10,000 FLIGHTS", "yellow"]], "colors": ["#1D7FC2", "#06223A"], "items": [["st", {"x": -150, "pose": "arms", "face": "yell"}], ["plane", {"x": 120, "y": -980, "s": 0.9}], ["suitcase", {"x": 240, "y": 0, "s": 0.9}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "1 TICKET",
+    "white"
+   ],
+   [
+    "10,000 FLIGHTS",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1D7FC2",
+   "#06223A"
+  ],
+  "items": [
+   [
+    "st",
+    {
+     "x": -150,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ],
+   [
+    "plane",
+    {
+     "x": 120,
+     "y": -980,
+     "s": 0.9
+    }
+   ],
+   [
+    "suitcase",
+    {
+     "x": 240,
+     "y": 0,
+     "s": 0.9
+    }
+   ]
+  ]
+ },
  "cast": {
-  "st": {"base": "suit", "c1": "#6B4326", "tie": "#FFD23A", "hairc": 1, "glasses": 1, "s": 1.08},
-  "va": {"base": "suit", "c1": "#2F6F4A", "tie": "#F4F6FB", "hairc": 5, "s": 1.05},
-  "bs": {"base": "suit", "c1": "#26305E", "tie": "#D8262E", "hairc": 0, "s": 1.05},
-  "cl": {"base": "woman", "c1": "#D8262E", "skin": 2, "hairc": 0, "long": 2}
+  "st": {
+   "base": "suit",
+   "c1": "#6B4326",
+   "tie": "#FFD23A",
+   "hairc": 1,
+   "glasses": 1,
+   "s": 1.08
+  },
+  "va": {
+   "base": "suit",
+   "c1": "#2F6F4A",
+   "tie": "#F4F6FB",
+   "hairc": 5,
+   "s": 1.05
+  },
+  "bs": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#D8262E",
+   "hairc": 0,
+   "s": 1.05
+  },
+  "cl": {
+   "base": "woman",
+   "c1": "#D8262E",
+   "skin": 2,
+   "hairc": 0,
+   "long": 2
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He buys one plane ticket. And flies with it ten thousand times! Once, just for a sandwich.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#3FA0E8", "#CDEBFA"]}, "hit": ["ten", "sandwich"], "snd": [["cc0:whoosh-long-2s", "flies", 0.8], ["cc0:pop-2", "sandwich", 0.9]], "items": [
-     ["plane", {"x": [["flies", -900], ["sandwich", 900]], "y": -930, "s": 1.0}],
-     ["st", {"x": -210, "s": 1.12, "pose": [[0, "hold"], ["ten", "arms"], ["sandwich", "grab"]], "face": [[0, "smug"], ["ten", "yell"], ["sandwich", "happy"]]}],
-     ["sandwich", {"x": 230, "y": -300, "s": 1.0, "at": "sandwich", "pop": 1}],
-     ["text", {"s": "x 10,000", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "ten", "to": "sandwich"}]]}]},
-  {"type": "toon", "narration": "The early eighties. American Airlines sells a crazy ticket. First class, for the rest of your life! Price: two hundred fifty thousand dollars.", "shots": [
-    {"bg": {"place": "office"}, "hit": ["life", "two"], "snd": [["cc0:success-bell", "life", 0.8], ["cc0:cash-register-cha-ching", "two", 0.8]], "items": [
-     ["bs", {"x": -220, "s": 1.1, "pose": [[0, "point"], ["life", "arms"]], "face": [[0, "happy"], ["life", "yell"]]}],
-     ["paper", {"x": 220, "y": -420, "w": 360, "h": 260, "head": "TICKET", "px": 78, "rows": 2}],
-     ["text", {"s": "FOR LIFE!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "life", "to": "price"}],
-     ["text", {"s": "$250,000", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "Twenty-eight people buy one. Like Steve Rothstein. And he really uses it.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#3FA0E8", "#CDEBFA"]}, "snd": [["cc0:whoosh-medium-1s", "uses", 0.8]], "items": [
-     ["st", {"x": [["start", -330], ["uses", 330]], "s": 1.08, "pose": "walk", "face": "happy"}],
-     ["plane", {"x": [["start", -700], ["uses", 700]], "y": -940, "s": 0.8}],
-     ["text", {"s": "ONLY 28!", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "twenty-eight", "to": "steve"}],
-     ["text", {"s": "STEVE", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "steve"}]]}]},
-  {"type": "toon", "narration": "For twenty-five years! He flies to Canada, to eat a sandwich. And flies home again.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2E9E6B", "#06281A"]}, "hit": "sandwich", "snd": [["cc0:pop-2", "sandwich", 0.8], ["cc0:whoosh-long-2s", "home", 0.8]], "items": [
-     ["flag", {"kind": "ca", "x": -380, "y": -850, "s": 0.6, "pole": 0}],
-     ["st", {"x": -120, "s": 1.12, "pose": [[0, "grab"], ["home", "wave"]], "face": "happy"}],
-     ["sandwich", {"x": 230, "y": -330, "s": 0.95, "at": "sandwich", "pop": 1, "to": "home"}],
-     ["plane", {"x": [["home", -800], ["end", 700]], "y": -930, "s": 0.95, "at": "home"}],
-     ["text", {"s": "25 YEARS", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "twenty-five", "to": "sandwich"}]]}]},
-  {"type": "toon", "narration": "Another man flies two million miles a year. That's eighty times around the earth. Every year!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#0E1E4A", "#04081A"]}, "hit": "eighty", "snd": [["cc0:whoosh-short", "eighty", 0.8], ["cc0:whoosh-short", "every", 0.8]], "items": [
-     ["globe", {"x": 0, "y": -420, "s": 1.3}],
-     ["plane", {"x": [["start", -420], ["eighty", 420], ["every", -420]], "y": [["start", -760], ["eighty", -760], ["every", -200]], "s": 0.62}],
-     ["va", {"x": -340, "y": 60, "s": 0.82, "pose": "arms", "face": "yell"}],
-     ["text", {"s": "2,000,000 mi", "x": 0, "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "two", "to": "eighty"}],
-     ["text", {"s": "x 80!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "eighty"}]]}]},
-  {"type": "toon", "narration": "Then the airline does the math: each man costs a million dollars a year! So it finds a way out. Thousands of canceled bookings? Fraud!", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "hit": ["million", "fraud"], "snd": [["cc0:calculator-keys", "math", 0.8], ["cc0:downlifter-2s", "million", 0.7], ["cc0:stamp-thud", "fraud", 0.9]], "items": [
-     ["bs", {"x": -210, "s": 1.12, "pose": [[0, "read"], ["million", "omg"], ["fraud", "point"]], "face": [[0, "flat"], ["million", "scream"], ["fraud", "angry"]]}],
-     ["moneybag", {"x": 230, "y": 0, "s": [["start", 1.4], ["million", 1.4], ["year", 0.5]]}],
-     ["text", {"s": "-$1,000,000", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "million", "to": "fraud"}],
-     ["text", {"s": "FRAUD!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "fraud"}]]}]},
-  {"type": "toon", "narration": "{2008|Two thousand eight}, at the airport: sorry, sir. It's over! And a judge agrees. For life? Not quite. So think twice before you sell this:", "shots": [
-    {"bg": {"place": "hall"}, "hit": "over", "snd": [["cc0:error-buzz-soft", "over", 0.9]], "items": [
-     ["cl", {"x": -270, "s": 1.0, "pose": "point", "face": "worry"}],
-     ["st", {"x": 60, "s": 1.08, "flip": 1, "pose": [[0, "hold"], ["over", "cover"]], "face": [[0, "happy"], ["over", "sad"]]}],
-     ["suitcase", {"x": 330, "y": 0, "s": 0.9}],
-     ["text", {"s": "IT'S OVER", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "over", "to": "think"}]]},
-    {"at": "think", "bg": {"place": "plain", "cols": ["#3FA0E8", "#CDEBFA"]}, "items": [
-     ["st", {"x": -210, "s": 1.12, "pose": "arms", "face": "yell"}],
-     ["plane", {"x": [["think", -900], ["end", 500]], "y": -930, "s": 1.0}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He buys one plane ticket. And flies with it ten thousand times! Once, just for a sandwich.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3FA0E8",
+       "#CDEBFA"
+      ]
+     },
+     "hit": [
+      "ten",
+      "sandwich"
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       "flies",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "sandwich",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "plane",
+       {
+        "x": [
+         [
+          "flies",
+          -900
+         ],
+         [
+          "sandwich",
+          900
+         ]
+        ],
+        "y": -930,
+        "s": 1.0
+       }
+      ],
+      [
+       "st",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "ten",
+          "arms"
+         ],
+         [
+          "sandwich",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "ten",
+          "yell"
+         ],
+         [
+          "sandwich",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "sandwich",
+       {
+        "x": 230,
+        "y": -300,
+        "s": 1.0,
+        "at": "sandwich",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "x 10,000",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "sandwich"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The early eighties. American Airlines sells a crazy ticket. First class, for the rest of your life! Price: two hundred fifty thousand dollars.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": [
+      "life",
+      "two"
+     ],
+     "snd": [
+      [
+       "cc0:success-bell",
+       "life",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "two",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -220,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "life",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "life",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 220,
+        "y": -420,
+        "w": 360,
+        "h": 260,
+        "head": "TICKET",
+        "px": 78,
+        "rows": 2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOR LIFE!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "life",
+        "to": "price"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$250,000",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Twenty-eight people buy one. Like Steve Rothstein. And he really uses it.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3FA0E8",
+       "#CDEBFA"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "uses",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "st",
+       {
+        "x": [
+         [
+          "start",
+          -330
+         ],
+         [
+          "uses",
+          330
+         ]
+        ],
+        "s": 1.08,
+        "pose": "walk",
+        "face": "happy"
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          "start",
+          -700
+         ],
+         [
+          "uses",
+          700
+         ]
+        ],
+        "y": -940,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY 28!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty-eight",
+        "to": "steve"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STEVE",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "steve"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "For twenty-five years! He flies to Canada, to eat a sandwich. And flies home again.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2E9E6B",
+       "#06281A"
+      ]
+     },
+     "hit": "sandwich",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "sandwich",
+       0.8
+      ],
+      [
+       "cc0:whoosh-long-2s",
+       "home",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "flag",
+       {
+        "kind": "ca",
+        "x": -380,
+        "y": -850,
+        "s": 0.6,
+        "pole": 0
+       }
+      ],
+      [
+       "st",
+       {
+        "x": -120,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "home",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "sandwich",
+       {
+        "x": 230,
+        "y": -330,
+        "s": 0.95,
+        "at": "sandwich",
+        "pop": 1,
+        "to": "home"
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          "home",
+          -800
+         ],
+         [
+          "end",
+          700
+         ]
+        ],
+        "y": -930,
+        "s": 0.95,
+        "at": "home"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "25 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty-five",
+        "to": "sandwich"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Another man flies two million miles a year. That's eighty times around the earth. Every year!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#0E1E4A",
+       "#04081A"
+      ]
+     },
+     "hit": "eighty",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "eighty",
+       0.8
+      ],
+      [
+       "cc0:whoosh-short",
+       "every",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "globe",
+       {
+        "x": 0,
+        "y": -420,
+        "s": 1.3
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "eighty",
+          420
+         ],
+         [
+          "every",
+          -420
+         ]
+        ],
+        "y": [
+         [
+          "start",
+          -760
+         ],
+         [
+          "eighty",
+          -760
+         ],
+         [
+          "every",
+          -200
+         ]
+        ],
+        "s": 0.62
+       }
+      ],
+      [
+       "va",
+       {
+        "x": -340,
+        "y": 60,
+        "s": 0.82,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2,000,000 mi",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "eighty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "x 80!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "eighty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the airline does the math: each man costs a million dollars a year! So it finds a way out. Thousands of canceled bookings? Fraud!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": [
+      "million",
+      "fraud"
+     ],
+     "snd": [
+      [
+       "cc0:calculator-keys",
+       "math",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "million",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "fraud",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "million",
+          "omg"
+         ],
+         [
+          "fraud",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "million",
+          "scream"
+         ],
+         [
+          "fraud",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 230,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          1.4
+         ],
+         [
+          "million",
+          1.4
+         ],
+         [
+          "year",
+          0.5
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-$1,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "million",
+        "to": "fraud"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FRAUD!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "fraud"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{2008|Two thousand eight}, at the airport: sorry, sir. It's over! And a judge agrees. For life? Not quite. So think twice before you sell this:",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "over",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "over",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cl",
+       {
+        "x": -270,
+        "s": 1.0,
+        "pose": "point",
+        "face": "worry"
+       }
+      ],
+      [
+       "st",
+       {
+        "x": 60,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "over",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "over",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "suitcase",
+       {
+        "x": 330,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT'S OVER",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "over",
+        "to": "think"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "think",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3FA0E8",
+       "#CDEBFA"
+      ]
+     },
+     "items": [
+      [
+       "st",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "plane",
+       {
+        "x": [
+         [
+          "think",
+          -900
+         ],
+         [
+          "end",
+          500
+         ]
+        ],
+        "y": -930,
+        "s": 1.0
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-ticket-s1.narrator.mp3",
+  "words": "bo-ticket-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
