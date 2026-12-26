@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-hook-s1",
+ "title": "He Dragged His Enemy Across the WHOLE MAP. Legal? #shorts",
+ "summary": "At The International 2013 Na'Vi turned a lost game with a trick nobody had ever used in a big match: the fountain hook.",
+ "tags": ["dota 2", "dendi", "fountain hook", "navi", "the international", "esports stories", "gaming stories", "true story"],
+ "sources": [
+  "The trick that turned the whole game, 'a 3000-range kill button', a win they deserved (PC Gamer): https://www.pcgamer.com/the-international-2013-day-three-in-review",
+  "Game 3 against TongFu, never used before by a team, the complaints, 'Is that balanced?' (Sportskeeda): https://www.sportskeeda.com/esports/top-5-controversies-history-dota-2-esports",
+  "How it works, a few milliseconds before the teleport, and its removal (GosuGamers): https://www.gosugamers.net/dota2/features/37498-three-major-bug-fixes-that-affected-the-competitive-scene"
+ ],
+ "thumbnail": {"words": [["IS THIS", "white"], ["CHEATING?!", "red"]], "colors": ["#2F7A3A", "#07210E"], "items": [["vi", {"x": 180, "pose": "omg", "face": "scream"}], ["hook", {"x": -420, "y": -330, "len": 360, "s": 1.0}]]},
+ "cast": {
+  "de": {"base": "man", "c1": "#E0A92E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 2, "s": 1.08},
+  "pu": {"base": "man", "c1": "#E0A92E", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
+  "tf": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "bu": {"base": "man", "c1": "#8FA85A", "leg": "#5B3A22", "skin": 0, "hairc": 1, "w": 1.35, "s": 1.12},
+  "vi": {"base": "man", "c1": "#8E3FD0", "leg": "#3A1C5A", "skin": 1, "hairc": 0},
+  "pr": {"base": "man", "c1": "#F4F0FF", "leg": "#C9B8F0", "skin": 0, "hairc": 5},
+  "f1": {"base": "man", "c1": "#3FC1A5", "skin": 0, "hairc": 1},
+  "f2": {"base": "man", "c1": "#FF8A3A", "skin": 3, "hairc": 0},
+  "ri": {"base": "man", "c1": "#2F9A4F", "leg": "#26232F", "hat": "headset", "num": "4", "numc": "#F4F6FB", "skin": 0, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He throws a hook. And his enemy flies across the whole map! Straight into certain death.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F7A3A", "#07210E"]}, "hit": ["hook", "death"], "snd": [["cc0:whoosh-medium-1s", "hook", 0.9], ["cc0:whoosh-long-2s", "flies", 0.8], ["cc0:impact-soft-3", "death", 1]], "items": [
+     ["fountain", {"x": -330, "y": 0, "s": 0.8, "at": "into"}],
+     ["bu", {"x": -250, "s": 1.05, "pose": [[0, "throw"], ["flies", "hold"]], "face": "yell", "to": "into"}],
+     ["hook", {"x": -90, "y": -430, "s": 0.9, "len": [["start", 20], ["hook", 330], ["flies", 330], ["map", 60]], "to": "into"}],
+     ["vi", {"x": [["start", 330], ["flies", 330], ["map", 60], ["into", -60], ["death", -300]], "y": [["start", 0], ["into", -60], ["death", -140]], "s": 1.02, "flip": 1, "pose": [[0, "stand"], ["hook", "omg"]], "face": [[0, "flat"], ["hook", "scream"]]}],
+     ["text", {"s": "COME HERE!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "hook", "to": "into"}],
+     ["text", {"s": "GOODBYE!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "certain"}]]}]},
+  {"type": "toon", "narration": "August {2013|twenty thirteen}. The world championship in Dota two. The star: Dendi, from Na'Vi. But this game is slipping away.", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["crowd", 0.2, 0.7], ["cc0:downlifter-2s", "slipping", 0.5]], "items": [
+     ["de", {"x": -150, "s": 1.12, "pose": [[0, "wave"], ["slipping", "hold"]], "face": [[0, "happy"], ["slipping", "worry"]]}],
+     ["pu", {"x": 220, "s": 1.02, "flip": 1, "pose": [[0, "wave"], ["slipping", "think"]], "face": [[0, "happy"], ["slipping", "worry"]]}],
+     ["text", {"s": "DENDI", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "dendi", "to": "slipping"}],
+     ["text", {"s": "LOSING...", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "slipping"}]]}]},
+  {"type": "toon", "narration": "Dendi plays a big butcher with a chain. Whoever gets hit is pulled over to him.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5A3A", "#0A1A0C"]}, "hit": "hit", "snd": [["cc0:whoosh-medium-1s", "chain", 0.8], ["cc0:impact-soft-2", "hit", 0.9]], "items": [
+     ["bu", {"x": -250, "s": 1.12, "pose": [[0, "hips"], ["chain", "throw"]], "face": [[0, "smug"], ["chain", "yell"]]}],
+     ["hook", {"x": -80, "y": -440, "s": 0.9, "len": [["chain", 10], ["hit", 330], ["pulled", 330], ["him", 40]], "at": "chain"}],
+     ["vi", {"x": [["start", 330], ["pulled", 330], ["him", 110]], "s": 1, "flip": 1, "pose": [[0, "stand"], ["hit", "omg"]], "face": [[0, "flat"], ["hit", "shock"]]}]]}]},
+  {"type": "toon", "narration": "Then a crazy idea. Dendi throws the hook. And a split second later, his teammate teleports him home!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A5A3A", "#0A1A0C"]}, "hit": "teleports", "snd": [["cc0:whoosh-medium-1s", "throws", 0.8], ["cc0:success-chime", "teleports", 0.7]], "items": [
+     ["pr", {"x": -370, "s": 0.95, "pose": [[0, "think"], ["teleports", "point"]], "face": [[0, "focus"], ["teleports", "yell"]]}],
+     ["glow", {"x": 30, "y": -380, "s": 1.1, "col": "120,220,255", "at": "teleports"}],
+     ["bu", {"x": 30, "s": 1.05, "pose": "throw", "face": "yell", "to": "home"}],
+     ["hook", {"x": 190, "y": -430, "s": 0.8, "len": [["throws", 10], ["hook", 220]], "at": "throws", "to": "home"}],
+     ["text", {"s": "POOF!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "teleports"}]]}]},
+  {"type": "toon", "narration": "So the hook pulls the enemy all the way there. Into the fountain. The place that kills every enemy within seconds!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1C5A7A", "#041622"]}, "hit": "kills", "snd": [["cc0:whoosh-long-2s", 0.2, 0.8], ["cc0:impact-soft-3", "kills", 1]], "items": [
+     ["fountain", {"x": 140, "y": 0, "s": 1.15}],
+     ["bu", {"x": -330, "s": 1, "pose": [[0, "hold"], ["kills", "arms"]], "face": "yell"}],
+     ["vi", {"x": [["start", 760], ["fountain", 150]], "y": [["start", -300], ["fountain", -190]], "rot": [["start", -60], ["fountain", 0]], "s": 0.95, "flip": 1, "pose": "omg", "face": "scream", "to": "within"}],
+     ["text", {"s": "FOUNTAIN", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "fountain", "to": "kills"}],
+     ["text", {"s": "DEAD.", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "kills"}]]}]},
+  {"type": "toon", "narration": "They do it again. And again! And they win. Another pro asks: is that balanced?", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["again", "again#2", "win"], "snd": [["cc0:impact-soft-1", "again", 0.9], ["cc0:impact-soft-2", "again#2", 0.9], ["crowd", "win", 0.9]], "items": [
+     ["de", {"x": -250, "s": 1.05, "pose": [[0, "hold"], ["win", "arms"]], "face": [[0, "focus"], ["win", "yell"]]}],
+     ["tf", {"x": 60, "s": 1, "flip": 1, "pose": "omg", "face": "shock", "to": "another"}],
+     ["ri", {"x": 240, "s": 1.05, "flip": 1, "pose": "shrug", "face": "angry", "at": "another"}],
+     ["bubble", {"x": 120, "y": -1030, "z": 0.92, "s": "IS THAT|BALANCED?", "at": "is"}],
+     ["text", {"s": "AGAIN!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "again", "to": "win"}],
+     ["text", {"s": "WIN!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "win", "to": "is"}]]}]},
+  {"type": "toon", "narration": "Genius, or cheating? Later, the trick was removed from the game. So what do you say? Is it okay when...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#6A4A2A", "#1A0E04"]}, "hit": "removed", "snd": [["cc0:question", "genius", 0.7], ["cc0:stamp-thud", "removed", 1]], "items": [
+     ["f1", {"x": -240, "s": 1.05, "pose": "point", "face": "yell"}],
+     ["f2", {"x": 240, "s": 1.05, "flip": 1, "pose": "shrug", "face": "angry"}],
+     ["text", {"s": "GENIUS!", "x": -220, "y": -1000, "px": 130, "col": "#5DE08A", "sw": 0, "pop": 0, "at": "genius"}],
+     ["text", {"s": "CHEATING!", "x": 190, "y": -850, "px": 120, "col": "#FF5A5A", "sw": 0, "pop": 0, "at": "cheating"}],
+     ["stamp", {"y": 940, "px": 130, "s": "REMOVED", "at": "removed"}]]},
+    {"at": "what", "bg": {"place": "plain", "cols": ["#2F7A3A", "#07210E"]}, "items": [
+     ["bu", {"x": -250, "s": 1.05, "pose": "hips", "face": "smug"}],
+     ["vi", {"x": 300, "s": 1, "flip": 1, "pose": "stand", "face": "flat"}]]}]}
+ ]
+}

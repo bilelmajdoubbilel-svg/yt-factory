@@ -1,0 +1,80 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-spirit-s1",
+ "title": "They Started 0 and 4. Then They Won $18 MILLION. #shorts",
+ "summary": "Team Spirit lost its first four games at The International 10. A few days later the newcomers beat PSG.LGD in the final and took 18.2 million dollars.",
+ "tags": ["dota 2", "team spirit", "the international 10", "ti10", "underdog", "esports stories", "gaming stories", "comeback"],
+ "sources": [
+  "Four of five at their first International, the qualifier 3-2, day one 0-4, day two 0-2, eight straight, the lower bracket, the final 3-2 and 18.21 million (GosuGamers): https://gosugamers.net/dota2/features/54943-team-spirit-the-ti10-road-from-underdogs-to-champions"
+ ],
+ "thumbnail": {"words": [["0 AND 4...", "red"], ["$18 MILLION!", "yellow"]], "colors": ["#2F6FD0", "#07193C"], "items": [["s1", {"x": -120, "pose": "arms", "face": "yell"}], ["moneybag", {"x": 215, "y": 0, "s": 1.2}]]},
+ "cast": {
+  "s1": {"base": "man", "c1": "#C9D3E2", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 1, "s": 1.05},
+  "s2": {"base": "man", "c1": "#C9D3E2", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 2},
+  "s3": {"base": "man", "c1": "#C9D3E2", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
+  "s4": {"base": "man", "c1": "#C9D3E2", "leg": "#26232F", "hat": "headset", "num": "4", "numc": "#F4F6FB", "skin": 0, "hairc": 1, "glasses": 1},
+  "s5": {"base": "man", "c1": "#C9D3E2", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
+  "e1": {"base": "man", "c1": "#1C1F33", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
+  "e2": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "l1": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "s": 1.05},
+  "f1": {"base": "man", "c1": "#3FC1A5", "skin": 0, "hairc": 1},
+  "f2": {"base": "man", "c1": "#FF8A3A", "skin": 3, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Four games. Four losses! That's how their world championship starts. And at the end? Eighteen million dollars!", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["losses", "eighteen"], "snd": [["cc0:error-buzz-soft", "losses", 0.9], ["cc0:success-bell", "eighteen", 0.8]], "items": [
+     ["s1", {"x": 0, "s": 1.12, "pose": [[0, "cover"], ["end", "arms"]], "face": [[0, "sad"], ["end", "yell"]]}],
+     ["s2", {"x": -310, "s": 0.98, "pose": [[0, "sad"], ["end", "arms"]], "face": [[0, "sad"], ["end", "yell"]]}],
+     ["s3", {"x": 310, "s": 0.98, "flip": 1, "pose": [[0, "sad"], ["end", "arms"]], "face": [[0, "tired"], ["end", "yell"]]}],
+     ["text", {"s": "0:4", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "losses", "to": "end"}],
+     ["text", {"s": "$18,000,000", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "eighteen"}]]}]},
+  {"type": "toon", "narration": "{2021|Twenty twenty-one}. Team Spirit. Five young players. Four of them have never played at The International.", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["cc0:pop-1", "four", 0.8]], "items": [
+     ["s4", {"x": -210, "y": -60, "s": 0.8, "pose": "stand", "face": "shy"}],
+     ["s5", {"x": 210, "y": -60, "s": 0.8, "pose": "stand", "face": "shy"}],
+     ["s2", {"x": -370, "y": 40, "s": 0.8, "pose": "stand", "face": "shy"}],
+     ["s1", {"x": 0, "y": 40, "s": 0.8, "pose": "stand", "face": "shy"}],
+     ["s3", {"x": 370, "y": 40, "s": 0.8, "pose": "stand", "face": "shy"}],
+     ["text", {"s": "4 ROOKIES", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "four"}]]}]},
+  {"type": "toon", "narration": "They aren't even invited. They have to win a qualifier. And it ends three to two. That close!", "shots": [
+    {"bg": {"place": "hall"}, "hit": ["invited", "three"], "snd": [["cc0:stamp-thud", "invited", 0.9], ["cc0:success-2", "three", 0.8]], "items": [
+     ["s1", {"x": -240, "s": 1.05, "pose": [[0, "shrug"], ["ends", "arms"]], "face": [[0, "sad"], ["ends", "yell"]]}],
+     ["paper", {"x": 210, "y": -560, "w": 400, "h": 440, "head": "INVITED", "px": 88, "rows": 4}],
+     ["stamp", {"x": 750, "y": 890, "px": 110, "s": "NOPE", "at": "invited"}],
+     ["text", {"s": "3:2", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "Day one: four losses. Day two: two more. Zero wins! Everybody thinks they're going home.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#26304E", "#070B18"]}, "hit": ["four", "two#2"], "snd": [["cc0:error-buzz-soft", "four", 0.8], ["cc0:error-buzz-soft", "two#2", 0.9]], "items": [
+     ["s1", {"x": -200, "s": 1.08, "pose": [[0, "hold"], ["zero", "cover"]], "face": [[0, "worry"], ["zero", "sad"]]}],
+     ["s2", {"x": 230, "s": 1, "flip": 1, "pose": "sad", "face": "tired"}],
+     ["text", {"s": "0:4", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "four", "to": "two#2"}],
+     ["text", {"s": "0:6", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "two#2"}]]}]},
+  {"type": "toon", "narration": "But suddenly, they can't lose anymore. Eight games. Eight wins! They're in the playoffs.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "eight#2", "snd": [["cc0:stinger-energetic-hit", "suddenly", 0.5], ["crowd", "eight#2", 0.9]], "items": [
+     ["s1", {"x": 0, "s": 1.12, "pose": [[0, "think"], ["eight", "arms"]], "face": [[0, "focus"], ["eight", "yell"]]}],
+     ["s3", {"x": -310, "s": 0.95, "pose": [[0, "stand"], ["eight#2", "arms"]], "face": [[0, "flat"], ["eight#2", "happy"]]}],
+     ["s4", {"x": 310, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["eight#2", "arms"]], "face": [[0, "flat"], ["eight#2", "happy"]]}],
+     ["text", {"s": "8:0", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "eight#2"}]]}]},
+  {"type": "toon", "narration": "There, they lose again. One more loss, and it's over! So they knock out one team after the other. Even OG, the two-time champions.", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["knock", "og"], "snd": [["cc0:whoosh-medium-1s", "knock", 0.8], ["cc0:whoosh-medium-1s", "og", 0.9]], "items": [
+     ["s1", {"x": -180, "s": 1.12, "pose": [[0, "hold"], ["knock", "point"]], "face": [[0, "worry"], ["knock", "yell"]]}],
+     ["e2", {"x": [["start", 160], ["knock", 160], ["after", 1200]], "s": 1, "flip": 1, "pose": "omg", "face": "shock"}],
+     ["e1", {"x": [["start", 330], ["even", 330], ["champions", 1300]], "s": 1, "flip": 1, "pose": [[0, "cross"], ["og", "omg"]], "face": [[0, "smug"], ["og", "scream"]]}],
+     ["text", {"s": "LAST CHANCE", "x": 0, "y": -1110, "px": 155, "col": "bad", "pop": 1, "at": "over", "to": "knock"}],
+     ["text", {"s": "NEXT!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "knock"}]]}]},
+  {"type": "toon", "narration": "The final: against the big favorites from China. Three to two! Eighteen million dollars, for five guys who couldn't win a single game. So never laugh at...", "shots": [
+    {"bg": {"place": "esport"}, "hit": "three", "snd": [["crowd", "three", 1], ["cc0:stinger-win-brass", "three", 0.6]], "items": [
+     ["s1", {"x": 0, "s": 1.1, "pose": "lift", "face": "yell", "at": "three"}],
+     ["shield", {"x": 0, "y": -960, "s": 0.6, "at": "three"}],
+     ["s2", {"x": -300, "s": 0.95, "pose": [[0, "hold"], ["three", "arms"]], "face": [[0, "focus"], ["three", "yell"]]}],
+     ["s3", {"x": 300, "s": 0.95, "flip": 1, "pose": [[0, "hold"], ["three", "arms"]], "face": [[0, "focus"], ["three", "yell"]]}],
+     ["l1", {"x": 0, "s": 1.0, "pose": "cross", "face": "smug", "to": "three"}],
+     ["confetti", {"at": "three"}],
+     ["text", {"s": "3:2", "x": 0, "y": -330, "px": 220, "col": "good", "pop": 1, "at": "three", "to": "eighteen"}]]},
+    {"at": "never", "bg": {"place": "esport"}, "items": [
+     ["s1", {"x": 0, "s": 1.12, "pose": "cover", "face": "sad"}],
+     ["s2", {"x": -310, "s": 0.98, "pose": "sad", "face": "sad"}],
+     ["s3", {"x": 310, "s": 0.98, "flip": 1, "pose": "sad", "face": "tired"}]]}]}
+ ]
+}
