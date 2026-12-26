@@ -1,0 +1,77 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-money-s1",
+ "title": "He Said NO to $20 Million. Every YEAR. #shorts",
+ "summary": "Faker, the most famous League of Legends player, turned down a reported 20 million dollars a year to stay with T1. Then he won three world titles in a row.",
+ "tags": ["league of legends", "faker", "t1", "lol esports", "worlds", "esports salary", "esports stories", "gaming stories"],
+ "sources": [
+  "20 million dollars a year from the LPL, 'He doesn't need money, he has money', 10 million from the LCS (Yahoo News Canada): https://ca.news.yahoo.com/league-of-legends-t1-ceo-faker-rejected-lpl-contract-132527217.html",
+  "The arm injury, four weeks out, one win in eight matches without him (GGRecon): https://www.ggrecon.com/articles/faker-comeback-ends-t1-loss-streak-before-lck-playoffs/",
+  "The first three titles in a row, 2023, 2024, 2025 (The Korea Herald): https://www.koreaherald.com/article/10612121"
+ ],
+ "thumbnail": {"words": [["$20 MILLION?", "yellow"], ["NO THANKS", "white"]], "colors": ["#2F6FD0", "#07193C"], "items": [["fa", {"x": -150, "pose": "cross", "face": "smug"}], ["moneybag", {"x": 205, "y": 0, "s": 1.3}]]},
+ "cast": {
+  "fa": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "glasses": 1, "s": 1.08},
+  "b1": {"base": "suit", "c1": "#2F6FD0", "tie": "#FFD23A", "hairc": 1},
+  "b2": {"base": "suit", "c1": "#26232F", "tie": "#D8262E", "skin": 1, "hairc": 0, "s": 1.04},
+  "ce": {"base": "suit", "c1": "#4A4458", "tie": "#A8E85C", "hairc": 0, "tash": 1},
+  "t1": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "t2": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 1, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "They offer him twenty million dollars. Every year! To play a video game. And he says no.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#07193C"]}, "hit": ["million", "no"], "snd": [["cc0:cash-register-cha-ching", "million", 0.8], ["cc0:stinger-hit-short", "no", 0.8]], "items": [
+     ["b2", {"x": 250, "s": 1.05, "flip": 1, "pose": [[0, "point"], ["no", "omg"]], "face": [[0, "happy"], ["no", "shock"]]}],
+     ["fa", {"x": -230, "s": 1.12, "pose": [[0, "stand"], ["no", "cross"]], "face": [[0, "flat"], ["no", "smug"]]}],
+     ["moneybag", {"x": 20, "y": 0, "s": [["start", 0.6], ["twenty", 0.6], ["million", 1.15]], "to": "no"}],
+     ["text", {"s": "$20,000,000", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "million", "to": "no"}],
+     ["text", {"s": "NOPE.", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "His name in the game: Faker. Many call him the best League of Legends player ever.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "faker", "snd": [["crowd", 0.1, 0.8]], "items": [
+     ["fa", {"x": 0, "s": 1.18, "pose": [[0, "wave"], ["best", "hips"]], "face": [[0, "happy"], ["best", "smug"]]}],
+     ["flag", {"kind": "kr", "x": 300, "y": -560, "s": 0.5, "pole": 0}],
+     ["text", {"s": "FAKER", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "faker"}]]}]},
+  {"type": "toon", "narration": "An American team offers ten million a year. No! Then a team from China: twenty million! No again.", "shots": [
+    {"bg": {"place": "office"}, "hit": ["ten", "twenty"], "snd": [["cc0:coin-clink", "ten", 0.8], ["cc0:coins-handful-1", "twenty", 0.8]], "items": [
+     ["b1", {"x": -300, "s": 1, "pose": [[0, "point"], ["no", "sad"]], "face": [[0, "happy"], ["no", "shock"]]}],
+     ["b2", {"x": 300, "s": 1.02, "flip": 1, "pose": [[0, "point"], ["again", "sad"]], "face": [[0, "smug"], ["again", "shock"]], "at": "china"}],
+     ["fa", {"x": 0, "s": 1.08, "pose": [[0, "stand"], ["no", "cross"]], "face": [[0, "flat"], ["no", "smug"]]}],
+     ["flag", {"kind": "us", "x": -290, "y": -815, "s": 0.4, "pole": 0}],
+     ["flag", {"kind": "cn", "x": 290, "y": -815, "s": 0.4, "pole": 0, "at": "china"}],
+     ["text", {"s": "$10M", "x": 0, "y": -1190, "px": 220, "col": "cap", "pop": 1, "at": "ten", "to": "china"}],
+     ["text", {"s": "$20M", "x": 0, "y": -1190, "px": 230, "col": "good", "pop": 1, "at": "twenty"}]]}]},
+  {"type": "toon", "narration": "Why? The boss of his team, T1, says: he doesn't need money. He has money! He believes he can win here.", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "hit": "has", "snd": [["cc0:pop-2", "has", 0.8]], "items": [
+     ["ce", {"x": -210, "s": 1.1, "pose": [[0, "shrug"], ["believes", "point"]], "face": [[0, "happy"], ["believes", "smug"]]}],
+     ["fa", {"x": 240, "s": 1.02, "flip": 1, "pose": "stand", "face": "smug"}],
+     ["bubble", {"x": -60, "y": -1040, "z": 0.9, "s": "HE HAS|MONEY!", "at": "has"}]]}]},
+  {"type": "toon", "narration": "But in {2023|twenty twenty-three}, his arm hurts so much that he has to stop. Without him, T1 loses seven of eight matches!", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["hurts", "seven"], "snd": [["cc0:error-buzz-soft", "hurts", 0.8], ["cc0:downlifter-2s", "loses", 0.6]], "items": [
+     ["fa", {"x": 0, "s": 1.12, "pose": [[0, "hold"], ["hurts", "cover"]], "face": [[0, "focus"], ["hurts", "hurt"]], "to": "without"}],
+     ["t1", {"x": -210, "s": 1.05, "pose": "sad", "face": "sad", "at": "without"}],
+     ["t2", {"x": 220, "s": 1.05, "flip": 1, "pose": "cover", "face": "tired", "at": "without"}],
+     ["text", {"s": "OUCH!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "hurts", "to": "without"}],
+     ["text", {"s": "1 WIN, 7 LOSSES", "x": 0, "y": -1110, "px": 125, "col": "bad", "pop": 1, "at": "seven"}]]}]},
+  {"type": "toon", "narration": "Four weeks later, he's back. And then? World champion! And again. And again! Three in a row. Nobody has ever done that.", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["champion", "again", "again#2"], "snd": [["crowd", "champion", 0.9], ["cc0:success-2", "again", 0.7], ["cc0:success-3", "again#2", 0.7]], "items": [
+     ["t1", {"x": -300, "s": 0.95, "pose": [[0, "stand"], ["champion", "arms"]], "face": "happy"}],
+     ["t2", {"x": 300, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["champion", "arms"]], "face": "happy"}],
+     ["fa", {"x": 0, "s": 1.1, "pose": [[0, "wave"], ["champion", "lift"]], "face": [[0, "smug"], ["champion", "yell"]]}],
+     ["award", {"x": 0, "y": -890, "s": 0.55, "at": "champion"}],
+     ["confetti", {"at": "champion"}],
+     ["text", {"s": "2023", "x": -300, "y": -1010, "px": 120, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "champion"}],
+     ["text", {"s": "2024", "x": 300, "y": -1010, "px": 120, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "again"}],
+     ["text", {"s": "2025", "x": 0, "y": -150, "px": 120, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "again#2"}]]}]},
+  {"type": "toon", "narration": "So what would you take? Three world titles, or the money? Think about it, when...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C8962A", "#2A1B02"]}, "hit": "money", "snd": [["cc0:question", "or", 0.7], ["cc0:pop-1", "titles", 0.8], ["cc0:pop-2", "money", 0.8]], "items": [
+     ["award", {"x": -230, "y": 0, "s": 1.4, "at": "titles", "pop": 1}],
+     ["moneybag", {"x": 230, "y": 0, "s": 1.35, "at": "money", "pop": 1}],
+     ["text", {"s": "OR?", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "or"}]]},
+    {"at": "think", "bg": {"place": "plain", "cols": ["#2F6FD0", "#07193C"]}, "items": [
+     ["b2", {"x": 250, "s": 1.05, "flip": 1, "pose": "point", "face": "happy"}],
+     ["fa", {"x": -230, "s": 1.12, "pose": "stand", "face": "flat"}],
+     ["moneybag", {"x": 20, "y": 0, "s": 0.6}]]}]}
+ ]
+}

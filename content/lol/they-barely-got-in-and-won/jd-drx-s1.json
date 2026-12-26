@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-drx-s1",
+ "title": "They Barely Got In. Then They Won the WHOLE Thing. #shorts",
+ "summary": "DRX had to fight through the play-in round of Worlds 2022, then came back from 0-2 and beat Faker's T1 in the final.",
+ "tags": ["league of legends", "drx", "deft", "worlds 2022", "underdog", "t1", "esports stories", "gaming stories"],
+ "sources": [
+  "The final 3-2, Deft, 26, 'It was only a dream but now I made it', 16,000 spectators in San Francisco (The Korea Times): https://www.koreatimes.co.kr/amp/sports/20221106/koreas-drx-crowned-league-of-legends-world-champions",
+  "The first play-in team ever to win Worlds (Sports Illustrated): https://www.si.com/esports/league-of-legends/drx-shocks-the-world-defeats-t1-to-win-worlds-2022"
+ ],
+ "thumbnail": {"words": [["BARELY IN", "white"], ["CHAMPIONS!", "yellow"]], "colors": ["#2F6FD0", "#07193C"], "items": [["de", {"x": -130, "pose": "lift", "face": "yell"}], ["award", {"x": 200, "y": 0, "s": 1.25}]]},
+ "cast": {
+  "de": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "glasses": 1, "s": 1.06},
+  "d2": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "d3": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 1, "hairc": 2},
+  "fa": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "glasses": 1, "s": 1.04},
+  "ch": {"base": "man", "c1": "#26232F", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#FFD23A", "skin": 1, "hairc": 0},
+  "f1": {"base": "man", "c1": "#3FC1A5", "skin": 0, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "They have to fight just to get in. Nobody gives them a chance! Weeks later, they're world champions.", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["nobody", "champions"], "snd": [["cc0:error-2", "nobody", 0.7], ["crowd", "champions", 1]], "items": [
+     ["de", {"x": [["start", -520], ["fight", 0]], "s": 1.12, "pose": [[0, "walk"], ["chance", "stand"], ["champions", "lift"]], "face": [[0, "shy"], ["champions", "yell"]]}],
+     ["award", {"x": 0, "y": -900, "s": 0.55, "at": "champions", "drop": 1}],
+     ["confetti", {"at": "champions"}],
+     ["text", {"s": "NO CHANCE", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "nobody", "to": "later"}],
+     ["text", {"s": "CHAMPIONS!", "x": 0, "y": -300, "px": 180, "col": "good", "pop": 1, "at": "champions"}]]}]},
+  {"type": "toon", "narration": "{2022|Twenty twenty-two}. The League of Legends world championship. The big teams are already in. DRX from Korea has to play an extra round, just to join.", "shots": [
+    {"bg": {"place": "hall"}, "hit": "extra", "snd": [["cc0:impact-wood-light", "extra", 0.8]], "items": [
+     ["ch", {"x": -280, "s": 1, "pose": "cross", "face": "smug"}],
+     ["fa", {"x": -60, "s": 1, "pose": "cross", "face": "smug"}],
+     ["de", {"x": 290, "s": 1.02, "flip": 1, "pose": "shrug", "face": "worry", "at": "drx"}],
+     ["fence", {"x": 130, "y": 0, "s": 0.7, "at": "drx"}],
+     ["text", {"s": "WAIT OUTSIDE", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "extra"}]]}]},
+  {"type": "toon", "narration": "Their star is Deft. He's twenty-six. In this game, that's old! And he has never won the big one.", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["cc0:question", "old", 0.7], ["cc0:downlifter-2s", "never", 0.5]], "items": [
+     ["de", {"x": 0, "s": 1.15, "pose": [[0, "stand"], ["never", "sad"]], "face": [[0, "flat"], ["never", "sad"]]}],
+     ["text", {"s": "26 = OLD", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "old", "to": "never"}],
+     ["text", {"s": "0 TITLES", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "Quarterfinal, against last year's champions. Zero to two! One more loss, and it's over. They win three in a row!", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["zero", "three"], "snd": [["cc0:error-buzz-soft", "zero", 0.9], ["crowd", "three", 0.9]], "items": [
+     ["de", {"x": -220, "s": 1.08, "pose": [[0, "cover"], ["win", "arms"]], "face": [[0, "sad"], ["win", "yell"]]}],
+     ["ch", {"x": 230, "s": 1.05, "flip": 1, "pose": [[0, "cross"], ["win", "omg"]], "face": [[0, "smug"], ["win", "shock"]]}],
+     ["text", {"s": "0:2", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "zero", "to": "win"}],
+     ["text", {"s": "3:2", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "The final. Sixteen thousand people. And on the other side: T1, with Faker, the biggest star of all.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "faker", "snd": [["crowd", "sixteen", 0.7], ["cc0:stinger-serious-low", "faker", 0.7]], "items": [
+     ["de", {"x": -240, "s": 1.05, "pose": "cross", "face": "focus"}],
+     ["fa", {"x": 240, "s": 1.1, "flip": 1, "pose": "hips", "face": "smug"}],
+     ["text", {"s": "VS", "x": 0, "y": -400, "px": 180, "col": "cap", "pop": 1, "at": "t1"}],
+     ["text", {"s": "16,000", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "sixteen", "to": "faker"}],
+     ["text", {"s": "FAKER!", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "faker"}]]}]},
+  {"type": "toon", "narration": "Game five decides. And DRX wins! It was only a dream, says Deft. But now I made it.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "wins", "snd": [["crowd", "wins", 1], ["cc0:stinger-win-piano", "dream", 0.6]], "items": [
+     ["d2", {"x": -300, "s": 0.95, "pose": [[0, "hold"], ["wins", "arms"]], "face": [[0, "focus"], ["wins", "yell"]]}],
+     ["d3", {"x": 300, "s": 0.95, "flip": 1, "pose": [[0, "hold"], ["wins", "arms"]], "face": [[0, "focus"], ["wins", "yell"]]}],
+     ["de", {"x": 0, "s": 1.1, "pose": [[0, "hold"], ["wins", "lift"]], "face": [[0, "focus"], ["wins", "yell"], ["dream", "happy"]]}],
+     ["award", {"x": 0, "y": -890, "s": 0.55, "at": "wins"}],
+     ["confetti", {"at": "wins"}],
+     ["text", {"s": "3:2", "x": 0, "y": -330, "px": 220, "col": "good", "pop": 1, "at": "wins+.25", "to": "dream"}]]}]},
+  {"type": "toon", "narration": "The first team ever to do it from the extra round. So don't laugh, when...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "snd": [["cc0:success-bell", "first", 0.8]], "items": [
+     ["de", {"x": 0, "s": 1.15, "pose": "arms", "face": "yell"}],
+     ["text", {"s": "THE FIRST!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "first"}],
+     ["award", {"x": 290, "y": 0, "s": 0.9}]]},
+    {"at": "so", "bg": {"place": "esport"}, "items": [
+     ["de", {"x": [["so", -560], ["when", -60]], "s": 1.12, "pose": "walk", "face": "shy"}]]}]}
+ ]
+}

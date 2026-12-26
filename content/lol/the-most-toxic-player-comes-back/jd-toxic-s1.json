@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-toxic-s1",
+ "title": "Banned 22 TIMES. Then 382,000 People Watched Him Return. #shorts",
+ "summary": "Tyler1 lost 22 League of Legends accounts and was banned as a person in 2016. In 2018 he was allowed back and broke a Twitch record.",
+ "tags": ["league of legends", "tyler1", "banned", "twitch record", "loltyler1", "riot games", "streamer stories", "gaming stories"],
+ "sources": [
+  "22 accounts, the ban of 30 April 2016, the nickname, his own tournament with 10,000 dollars, 382,000 viewers, signed by T1 in 2020 (Wikipedia): https://en.wikipedia.org/wiki/Tyler1",
+  "The return watched by 382,000 people (PC Gamer): https://www.pcgamer.com/uk/382000-people-tune-in-to-watch-the-return-of-notoriously-toxic-lol-player"
+ ],
+ "thumbnail": {"words": [["BANNED x22", "red"], ["THEN THIS...", "white"]], "colors": ["#7A3FD0", "#180830"], "items": [["ty", {"x": 0, "pose": "arms", "face": "yell"}]]},
+ "cast": {
+  "ty": {"base": "man", "c1": "#26232F", "leg": "#4A4458", "skin": 0, "hairc": 0, "hat": "headset", "hatc": "#D8262E", "w": 1.3, "s": 1.1},
+  "ri": {"base": "suit", "c1": "#D8262E", "tie": "#FFD23A", "hairc": 1, "s": 1.04},
+  "f1": {"base": "man", "c1": "#3FC1A5", "skin": 0, "hairc": 1},
+  "f2": {"base": "woman", "c1": "#FF8A3A", "skin": 2, "hairc": 0},
+  "f3": {"base": "man", "c1": "#8E6BFF", "skin": 3, "hairc": 0},
+  "fk": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "glasses": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This guy gets banned from a video game. Twenty-two times! And when he comes back, he breaks a world record.", "shots": [
+    {"bg": {"place": "den"}, "hit": ["banned", "twenty-two", "record"], "snd": [["cc0:stamp-thud", "banned", 1], ["cc0:stamp-thud", "twenty-two", 0.9], ["crowd", "record", 0.9]], "items": [
+     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": [["start", "map"], ["banned", "off"], ["comes", "map"]]}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ty", {"x": -230, "s": 1.08, "pose": [[0, "hold"], ["banned", "omg"], ["breaks", "arms"]], "face": [[0, "angry"], ["banned", "yell"], ["breaks", "yell"]]}],
+     ["stamp", {"y": 1010, "px": 150, "s": "BANNED", "at": "banned", "to": "comes"}],
+     ["text", {"s": "x22", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "twenty-two", "to": "comes"}],
+     ["text", {"s": "RECORD!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "record"}]]}]},
+  {"type": "toon", "narration": "Tyler1 plays League of Legends, live. And he screams at everybody! They call him the most toxic player in North America.", "shots": [
+    {"bg": {"place": "den"}, "hit": "screams", "snd": [["cc0:keyboard-typing-fast-4s", 0.2, 0.6], ["cc0:glitch-soft-2", "screams", 0.9]], "items": [
+     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "map"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ty", {"x": -230, "s": 1.08, "pose": [[0, "hold"], ["screams", "yell"]], "face": [[0, "focus"], ["screams", "scream"]]}],
+     ["text", {"s": "AAARGH!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "screams", "to": "most"}],
+     ["text", {"s": "SO TOXIC", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "toxic"}]]}]},
+  {"type": "toon", "narration": "The company closes one account after the other. He always makes a new one! So in {2016|twenty sixteen}, they ban him. As a person!", "shots": [
+    {"bg": {"place": "office"}, "hit": "him", "snd": [["cc0:pop-1", "new", 0.7], ["cc0:impact-wood-light", "him", 1]], "items": [
+     ["ri", {"x": -230, "s": 1.08, "pose": [[0, "point"], ["him", "point"]], "face": "angry"}],
+     ["ty", {"x": 230, "s": 1.02, "flip": 1, "pose": [[0, "shrug"], ["him", "omg"]], "face": [[0, "smug"], ["him", "shock"]]}],
+     ["text", {"s": "NEW ACCOUNT!", "x": 0, "y": -1110, "px": 145, "col": "good", "pop": 1, "at": "new", "to": "him"}],
+     ["text", {"s": "YOU. OUT!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "him"}]]}]},
+  {"type": "toon", "narration": "So he makes his own tournament! With ten thousand dollars of his own. Two hundred thousand people watch.", "shots": [
+    {"bg": {"place": "esport"}, "hit": ["own", "two"], "snd": [["cc0:coins-handful-1", "ten", 0.8], ["crowd", "two", 0.7]], "items": [
+     ["ty", {"x": -60, "s": 1.12, "pose": [[0, "think"], ["own", "arms"]], "face": [[0, "focus"], ["own", "yell"]]}],
+     ["moneybag", {"x": 260, "y": 0, "s": 0.8, "at": "ten", "drop": 1}],
+     ["text", {"s": "MY OWN CUP!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "own", "to": "two"}],
+     ["text", {"s": "200,000!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "two"}]]}]},
+  {"type": "toon", "narration": "January {2018|twenty eighteen}. The company says: okay, come back. And he turns on his camera.", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:success-chime", "okay", 0.8], ["cc0:switch-1", "turns", 0.9]], "items": [
+     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": [["start", "off"], ["turns", "map"]]}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ty", {"x": -230, "s": 1.08, "pose": [[0, "cross"], ["turns", "point"]], "face": [[0, "flat"], ["turns", "smug"]]}],
+     ["text", {"s": "UNBANNED", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "okay"}]]}]},
+  {"type": "toon", "narration": "Three hundred eighty-two thousand people are watching! No single streamer on Twitch ever had more, up to then.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7A3FD0", "#180830"]}, "hit": "people", "snd": [["cc0:riser-short-2s", "three", 0.6], ["crowd", "people", 1]], "items": [
+     ["monitor", {"x": 0, "y": -480, "s": 1.2, "show": "chat"}],
+     ["f1", {"x": -360, "s": 0.8, "pose": "arms", "face": "yell"}],
+     ["f2", {"x": -120, "s": 0.78, "pose": "arms", "face": "happy"}],
+     ["f3", {"x": 120, "s": 0.8, "flip": 1, "pose": "arms", "face": "yell"}],
+     ["f1", {"x": 360, "s": 0.78, "flip": 1, "pose": "omg", "face": "shock"}],
+     ["num", {"v": [["three", 0], ["people", 382]], "fmt": "#,000", "x": 0, "y": -1110, "px": 250, "at": "three", "col": "good"}]]}]},
+  {"type": "toon", "narration": "Two years later, Faker's team hires him. From banned to hired! So don't give up, when...", "shots": [
+    {"bg": {"place": "esport"}, "hit": "hired", "snd": [["cc0:stinger-win-brass", "hired", 0.6]], "items": [
+     ["fk", {"x": -220, "s": 1.05, "pose": "wave", "face": "happy"}],
+     ["ty", {"x": 200, "s": 1.08, "flip": 1, "pose": [[0, "stand"], ["hired", "arms"]], "face": [[0, "smug"], ["hired", "yell"]]}],
+     ["text", {"s": "HIRED!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "hired"}]]},
+    {"at": "so", "bg": {"place": "den"}, "items": [
+     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "off"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ty", {"x": -230, "s": 1.08, "pose": "omg", "face": "yell"}]]}]}
+ ]
+}
