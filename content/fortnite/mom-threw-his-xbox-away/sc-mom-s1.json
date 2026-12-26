@@ -5,62 +5,714 @@
  "id": "sc-mom-s1",
  "title": "His Mom Threw the Xbox OUT. Then He Won a Million. #shorts",
  "summary": "Jaden 'Wolfiez' Ashman's mother once threw an Xbox out and snapped a headset. At 15 he won over a million dollars at the Fortnite World Cup and bought her a house.",
- "tags": ["fortnite", "wolfiez", "fortnite world cup", "gaming stories", "fortnite stories", "mom vs gamer", "esports stories", "true story"],
+ "tags": [
+  "fortnite",
+  "wolfiez",
+  "fortnite world cup",
+  "gaming stories",
+  "fortnite stories",
+  "mom vs gamer",
+  "esports stories",
+  "true story"
+ ],
  "sources": [
   "Eight hours a day, the Xbox and the headset, second place, 2.25 million dollars for two (Digital Trends): https://digitaltrends.com/gaming/fortnite-millionaires-mom-threw-xbox-in-trash-before-world-cup",
   "15 years 229 days, over one million dollars, the partner, the house, 'keep my word to my mum' (Guinness World Records): https://www.guinnessworldrecords.com/records/hall-of-fame/jaden-ashman-youngest-esports-millionaire-from-a-single-tournament"
  ],
- "thumbnail": {"words": [["MOM, NO!", "white"], ["MY XBOX!", "yellow"]], "colors": ["#E37B22", "#401A02"], "items": [["ja", {"x": -110, "pose": "omg", "face": "scream"}], ["gamepad", {"x": 190, "y": -560, "size": 150, "rot": 28}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "MOM, NO!",
+    "white"
+   ],
+   [
+    "MY XBOX!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#E37B22",
+   "#401A02"
+  ],
+  "items": [
+   [
+    "ja",
+    {
+     "x": -110,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "gamepad",
+    {
+     "x": 190,
+     "y": -560,
+     "size": 150,
+     "rot": 28
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ja": {"base": "man", "c1": "#A4DB1A", "leg": "#26232F", "skin": 0, "hairc": 1, "hat": "headset", "s": 1.0},
-  "mo": {"base": "woman", "c1": "#C2186B", "skin": 0, "hairc": 2, "s": 1.08},
-  "du": {"base": "man", "c1": "#A4DB1A", "leg": "#26232F", "skin": 1, "hairc": 1, "hat": "headset"}
+  "ja": {
+   "base": "man",
+   "c1": "#A4DB1A",
+   "leg": "#26232F",
+   "skin": 0,
+   "hairc": 1,
+   "hat": "headset",
+   "s": 1.0
+  },
+  "mo": {
+   "base": "woman",
+   "c1": "#C2186B",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.08
+  },
+  "du": {
+   "base": "man",
+   "c1": "#A4DB1A",
+   "leg": "#26232F",
+   "skin": 1,
+   "hairc": 1,
+   "hat": "headset"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "His mom throws the Xbox out. A few years later, he buys her a house. With video games!", "shots": [
-    {"bg": {"place": "room", "wall": "#E3A15A", "floor": "#8A5A34"}, "hit": "house", "snd": [["cc0:whoosh-short", 0.1, 0.9], ["cc0:success-bell", "house", 0.8]], "items": [
-     ["mo", {"x": -250, "s": 1.12, "pose": [[0, "throw"], ["buys", "omg"]], "face": [[0, "angry"], ["buys", "shock"]]}],
-     ["gamepad", {"s": 0.8, "fly": [0.1, "later", [-150, -560], [560, -700], 240], "spin": 1}],
-     ["ja", {"x": 250, "s": 1.02, "flip": 1, "pose": [[0, "omg"], ["buys", "arms"]], "face": [[0, "shock"], ["buys", "yell"]]}],
-     ["house", {"x": 0, "y": -600, "s": 0.6, "at": "buys", "pop": 1}]]}]},
-  {"type": "toon", "narration": "Jaden Ashman, from London. Fifteen years old. He plays Fortnite for up to eight hours a day!", "shots": [
-    {"bg": {"place": "den"}, "hit": "eight", "snd": [["cc0:keyboard-typing-3s", 0.2, 0.7]], "items": [
-     ["ja", {"x": -240, "s": 1.05, "pose": "hold", "face": "focus"}],
-     ["group", {"x": 150, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "island"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["text", {"s": "8 HOURS!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "eight"}],
-     ["clock", {"x": 300, "y": -820, "size": 110, "min": [["start", 0], ["end", 8]]}]]}]},
-  {"type": "toon", "narration": "His mother is not happy. Homework! School! She snaps a headset in two. And an Xbox? It flies out of the house.", "shots": [
-    {"bg": {"place": "room", "wall": "#E3A15A", "floor": "#8A5A34"}, "hit": "snaps", "snd": [["cc0:click-sharp", "snaps", 1], ["cc0:whoosh-short", "flies", 0.9]], "items": [
-     ["mo", {"x": -120, "s": 1.12, "pose": [[0, "point"], ["snaps", "grab"], ["flies", "throw"]], "face": [[0, "yell"], ["flies", "angry"]]}],
-     ["book", {"x": 290, "y": -330, "w": 130, "h": 170, "rows": 5, "at": "homework", "pop": 1}],
-     ["gamepad", {"s": 0.8, "at": "flies", "fly": ["flies", "end", [0, -560], [700, -820], 200], "spin": 1}],
-     ["text", {"s": "HOMEWORK!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "homework"}]]}]},
-  {"type": "toon", "narration": "But he keeps going. July {2019|twenty nineteen}, New York. The Fortnite World Cup! Forty million people tried to get here.", "shots": [
-    {"bg": {"place": "esport"}, "hit": "cup", "snd": [["crowd", 0.1, 0.7]], "items": [
-     ["ja", {"x": -170, "s": 1.05, "pose": "hips", "face": "shock"}],
-     ["du", {"x": 170, "s": 1.05, "flip": 1, "pose": "wave", "face": "happy"}],
-     ["num", {"v": [["forty", 0], ["million", 40]], "fmt": "# MILLION", "x": 0, "y": -1110, "px": 165, "at": "forty"}]]}]},
-  {"type": "toon", "narration": "He and his partner finish second. And they share over two million dollars! At fifteen!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "two", "snd": [["cc0:stinger-win-brass", "two", 0.8]], "items": [
-     ["ja", {"x": -210, "s": 1.05, "pose": "arms", "face": "yell"}],
-     ["du", {"x": 210, "s": 1.05, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["moneybag", {"x": 0, "y": 0, "s": 1.05, "at": "two", "drop": 1}],
-     ["confetti", {"at": "two"}],
-     ["text", {"s": "$2,250,000", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "He goes into the Guinness book: youngest esports millionaire from a single tournament. And his mom? Gaming is suddenly okay.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "guinness", "snd": [["cc0:stamp-thud", "guinness", 0.8], ["cc0:stinger-pizzicato-short", "suddenly", 0.7]], "items": [
-     ["mo", {"x": -220, "s": 1.12, "pose": [[0, "cross"], ["suddenly", "shrug"]], "face": [[0, "flat"], ["suddenly", "shy"]]}],
-     ["ja", {"x": 220, "s": 1.05, "flip": 1, "pose": "hips", "face": "smug"}],
-     ["paper", {"x": 0, "y": -1080, "w": 400, "h": 230, "head": "RECORD", "px": 92, "rows": 1, "at": "guinness", "drop": 1}]]}]},
-  {"type": "toon", "narration": "About a year later, he keeps his promise. She gets a house! So, parents, think twice before...", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "hit": "house", "snd": [["cc0:stinger-win-piano", "house", 0.7]], "items": [
-     ["house", {"x": 140, "y": 0, "s": 1.45}],
-     ["mo", {"x": -330, "s": 1.05, "pose": "omg", "face": "happy"}],
-     ["ja", {"x": -140, "s": 1, "pose": "point", "face": "happy"}],
-     ["text", {"s": "FOR YOU, MOM!", "x": 0, "y": -1110, "px": 138, "col": "good", "pop": 1, "at": "house"}]]},
-    {"at": "think", "bg": {"place": "room", "wall": "#E3A15A", "floor": "#8A5A34"}, "items": [
-     ["mo", {"x": -250, "s": 1.12, "pose": "throw", "face": "angry"}],
-     ["gamepad", {"x": 20, "y": -930, "s": 0.8, "rot": 20}],
-     ["ja", {"x": 250, "s": 1.02, "flip": 1, "pose": "omg", "face": "shock"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "His mom throws the Xbox out. A few years later, he buys her a house. With video games!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#E3A15A",
+      "floor": "#8A5A34"
+     },
+     "hit": "house",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.1,
+       0.9
+      ],
+      [
+       "cc0:success-bell",
+       "house",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "mo",
+       {
+        "x": -250,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "throw"
+         ],
+         [
+          "buys",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "buys",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "gamepad",
+       {
+        "s": 0.8,
+        "fly": [
+         0.1,
+         "later",
+         [
+          -150,
+          -560
+         ],
+         [
+          560,
+          -700
+         ],
+         240
+        ],
+        "spin": 1
+       }
+      ],
+      [
+       "ja",
+       {
+        "x": 250,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "buys",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "buys",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "house",
+       {
+        "x": 0,
+        "y": -600,
+        "s": 0.6,
+        "at": "buys",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Jaden Ashman, from London. Fifteen years old. He plays Fortnite for up to eight hours a day!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "eight",
+     "snd": [
+      [
+       "cc0:keyboard-typing-3s",
+       0.2,
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ja",
+       {
+        "x": -240,
+        "s": 1.05,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 150,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "island"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "8 HOURS!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "eight"
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 300,
+        "y": -820,
+        "size": 110,
+        "min": [
+         [
+          "start",
+          0
+         ],
+         [
+          "end",
+          8
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His mother is not happy. Homework! School! She snaps a headset in two. And an Xbox? It flies out of the house.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#E3A15A",
+      "floor": "#8A5A34"
+     },
+     "hit": "snaps",
+     "snd": [
+      [
+       "cc0:click-sharp",
+       "snaps",
+       1
+      ],
+      [
+       "cc0:whoosh-short",
+       "flies",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "mo",
+       {
+        "x": -120,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "snaps",
+          "grab"
+         ],
+         [
+          "flies",
+          "throw"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "flies",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "book",
+       {
+        "x": 290,
+        "y": -330,
+        "w": 130,
+        "h": 170,
+        "rows": 5,
+        "at": "homework",
+        "pop": 1
+       }
+      ],
+      [
+       "gamepad",
+       {
+        "s": 0.8,
+        "at": "flies",
+        "fly": [
+         "flies",
+         "end",
+         [
+          0,
+          -560
+         ],
+         [
+          700,
+          -820
+         ],
+         200
+        ],
+        "spin": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOMEWORK!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "homework"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But he keeps going. July {2019|twenty nineteen}, New York. The Fortnite World Cup! Forty million people tried to get here.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "cup",
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ja",
+       {
+        "x": -170,
+        "s": 1.05,
+        "pose": "hips",
+        "face": "shock"
+       }
+      ],
+      [
+       "du",
+       {
+        "x": 170,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "forty",
+          0
+         ],
+         [
+          "million",
+          40
+         ]
+        ],
+        "fmt": "# MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "at": "forty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He and his partner finish second. And they share over two million dollars! At fifteen!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "two",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "two",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ja",
+       {
+        "x": -210,
+        "s": 1.05,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "du",
+       {
+        "x": 210,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.05,
+        "at": "two",
+        "drop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$2,250,000",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He goes into the Guinness book: youngest esports millionaire from a single tournament. And his mom? Gaming is suddenly okay.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": "guinness",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "guinness",
+       0.8
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "suddenly",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "mo",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "suddenly",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "suddenly",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ja",
+       {
+        "x": 220,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -1080,
+        "w": 400,
+        "h": 230,
+        "head": "RECORD",
+        "px": 92,
+        "rows": 1,
+        "at": "guinness",
+        "drop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "About a year later, he keeps his promise. She gets a house! So, parents, think twice before...",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "hit": "house",
+     "snd": [
+      [
+       "cc0:stinger-win-piano",
+       "house",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "house",
+       {
+        "x": 140,
+        "y": 0,
+        "s": 1.45
+       }
+      ],
+      [
+       "mo",
+       {
+        "x": -330,
+        "s": 1.05,
+        "pose": "omg",
+        "face": "happy"
+       }
+      ],
+      [
+       "ja",
+       {
+        "x": -140,
+        "s": 1,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOR YOU, MOM!",
+        "x": 0,
+        "y": -1110,
+        "px": 138,
+        "col": "good",
+        "pop": 1,
+        "at": "house"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "think",
+     "bg": {
+      "place": "room",
+      "wall": "#E3A15A",
+      "floor": "#8A5A34"
+     },
+     "items": [
+      [
+       "mo",
+       {
+        "x": -250,
+        "s": 1.12,
+        "pose": "throw",
+        "face": "angry"
+       }
+      ],
+      [
+       "gamepad",
+       {
+        "x": 20,
+        "y": -930,
+        "s": 0.8,
+        "rot": 20
+       }
+      ],
+      [
+       "ja",
+       {
+        "x": 250,
+        "s": 1.02,
+        "flip": 1,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "sc-mom-s1.narrator.mp3",
+  "words": "sc-mom-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
