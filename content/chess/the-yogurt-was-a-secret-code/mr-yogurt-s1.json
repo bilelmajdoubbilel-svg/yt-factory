@@ -1,0 +1,83 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-yogurt-s1",
+ "title": "He Got a YOGURT. His Rival Called It a Secret Code. #shorts",
+ "summary": "At the 1978 world chess championship the challenger's team protested against a blueberry yogurt, X-rays were taken of the chairs and a hypnotist stared from the front row.",
+ "tags": ["chess", "karpov", "korchnoi", "world chess championship", "chess history", "chess stories", "cold war", "weird sports"],
+ "sources": [
+  "The unordered blueberry yogurt and the protest, the sect members on bail, 6 to 5 after 32 games, 'the dirtiest chess match in history' (Wikipedia): https://en.wikipedia.org/wiki/World_Chess_Championship_1978",
+  "The yogurt compromise, the hypnotherapist in the front row, the mirrored sunglasses, the X-rayed chairs (ESPN): https://africa.espn.com/chess/story/_/id/42441814/world-championship-bizarre-history-hypnotists-toiletgate",
+  "Korchnoi's escape in 1976, the comeback from 5-2 to 5-5 (Wikipedia): https://en.wikipedia.org/wiki/Viktor_Korchnoi"
+ ],
+ "thumbnail": {"words": [["YOGURT", "yellow"], ["= CHEATING?", "white"]], "place": "chesshall", "colors": ["#8A4B22", "#1E0D05"], "items": [["ko", {"x": -140, "pose": "omg", "face": "scream"}], ["yogurt", {"x": 150, "y": -300, "s": 1.25}]]},
+ "cast": {
+  "ka": {"base": "suit", "c1": "#3A4568", "tie": "#C2322B", "hairc": 2, "s": 1},
+  "ko": {"base": "suit", "c1": "#6B5A3A", "tie": "#2F6FD0", "hairc": 5, "s": 1.02},
+  "wt": {"base": "suit", "c1": "#F4F6FB", "leg": "#26232F", "tie": "#26232F", "skin": 3, "hairc": 0},
+  "zu": {"base": "suit", "c1": "#26232F", "tie": "#6B1A8A", "hairc": 0, "s": 1.05},
+  "dr": {"base": "doctor", "skin": 3},
+  "mo": {"base": "man", "c1": "#F28A1A", "leg": "#F28A1A", "skin": 0, "hairc": 1},
+  "wo": {"base": "woman", "c1": "#F28A1A", "leg": "#F28A1A"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The world chess champion gets a blueberry yogurt. And the other side says: that's a secret code!", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": ["yogurt", "secret"], "snd": [["cc0:pop-1", "yogurt", 0.8], ["cc0:error-2", "secret", 0.7]], "items": [
+     ["ka", {"x": 250, "s": 0.98, "flip": 1, "pose": [[0, "sit"], ["yogurt", "read"]], "face": [[0, "focus"], ["yogurt", "happy"]]}],
+     ["ko", {"x": -270, "s": 1.02, "pose": [[0, "cross"], ["side", "point"], ["secret", "omg"]], "face": [[0, "flat"], ["side", "angry"], ["secret", "shock"]]}],
+     ["table", {"x": 0, "y": 0, "w": 330, "h": 250}],
+     ["yogurt", {"x": 0, "y": -270, "s": 0.95, "at": "yogurt", "pop": 1}],
+     ["text", {"s": "SECRET CODE?!", "x": 0, "y": -1110, "px": 140, "col": "bad", "pop": 1, "at": "secret"}]]}]},
+  {"type": "toon", "narration": "{1978|Nineteen seventy-eight}, in the Philippines. Karpov, the hero of the Soviet Union. Against Korchnoi, the man who ran away from it!", "shots": [
+    {"bg": {"place": "hall"}, "hit": "karpov", "items": [
+     ["ka", {"x": 0, "s": 1.1, "pose": "wave", "face": "smug"}],
+     ["flag", {"kind": "su", "x": -470, "y": -520, "s": 0.6}],
+     ["text", {"s": "KARPOV", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "karpov"}]]},
+    {"at": "against", "bg": {"place": "street", "time": "night"}, "snd": [["cc0:whoosh-medium-1s", "man", 0.6]], "items": [
+     ["ko", {"x": [["against", -420], ["end", 260]], "s": 1.05, "pose": "run", "face": "focus"}],
+     ["text", {"s": "KORCHNOI", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "korchnoi"}]]}]},
+  {"type": "toon", "narration": "In the middle of a game, Karpov's team sends him that yogurt. He never ordered it! So what if the flavor is a message?", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "ordered", "snd": [["cc0:bell-ding", 0.3, 0.6]], "items": [
+     ["wt", {"x": [[0, -560], ["yogurt", -150]], "s": 1, "pose": [[0, "walk"], ["yogurt", "hold"]], "face": "happy"}],
+     ["yogurt", {"x": [[0, -460], ["yogurt", -40]], "y": -430, "s": 0.75}],
+     ["ka", {"x": 270, "flip": 1, "s": 1, "pose": [[0, "think"], ["ordered", "shrug"]], "face": [[0, "focus"], ["ordered", "shock"]]}],
+     ["text", {"s": "FOR ME?", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "ordered"}]]},
+    {"at": "what", "bg": {"place": "plain", "cols": ["#6B4A8A", "#1E1030"]}, "cam": [0, -640, 1], "snd": [["cc0:question", "message", 0.7]], "items": [
+     ["yogurt", {"x": 0, "y": -420, "s": 2}],
+     ["text", {"s": "HMMM...", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "message"}]]}]},
+  {"type": "toon", "narration": "The answer? Rules for yogurt! Always the same flavor. Always the same time.", "shots": [
+    {"bg": {"place": "court"}, "hit": "rules", "snd": [["cc0:impact-wood-light", "always", 0.9], ["cc0:impact-wood-light", "always#2", 0.9]], "items": [
+     ["wt", {"x": -250, "s": 1, "pose": "point", "face": "focus"}],
+     ["paper", {"x": 190, "y": -560, "w": 520, "h": 600, "head": "YOGURT|RULES", "px": 100, "rows": 4, "at": "rules", "pop": 1}],
+     ["text", {"s": "SAME FLAVOR", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "same"}]]}]},
+  {"type": "toon", "narration": "It gets weirder. A hypnotist in the front row stares at Korchnoi. For hours! So he puts on mirror sunglasses.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "stares", "snd": [["cc0:stinger-serious-low", "hypnotist", 0.7]], "items": [
+     ["zu", {"x": 0, "y": 520, "s": 1.7, "pose": "stand", "face": "shock", "tweak": {"lean": 4}}],
+     ["text", {"s": "STAAARE", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "stares"}]]},
+    {"at": "so", "bg": {"place": "chesshall"}, "hit": "mirror", "snd": [["cc0:success-bell", "mirror", 0.6]], "items": [
+     ["ko", {"x": 0, "y": 520, "s": 1.7, "pose": "stand", "face": "smug"}],
+     ["shades", {"x": 52, "y": -752, "s": 1.7, "at": "puts", "drop": 1}],
+     ["text", {"s": "NICE TRY!", "x": 0, "y": -1110, "px": 210, "col": "good", "pop": 1, "at": "mirror"}]]}]},
+  {"type": "toon", "narration": "They even X-ray the chairs! And his two meditation teachers? Convicted of attempted murder. And out on bail!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#12305A", "#050A18"]}, "hit": "x-ray", "snd": [["cc0:beep-short", "x-ray", 0.7], ["cc0:beep-short", "chairs", 0.7]], "items": [
+     ["chair", {"x": 0, "y": -60, "s": 1.25}],
+     ["stage", {"x": 0, "y": -60, "w": 470, "h": 900, "col": "#7FD0FF", "a": 0.28}],
+     ["dr", {"x": -380, "s": 0.9, "pose": "think", "face": "focus"}],
+     ["text", {"s": "X-RAY!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "x-ray"}]]},
+    {"at": "teachers-.4", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "murder", "snd": [["cc0:glitch-soft-1", "murder", 0.7]], "items": [
+     ["mo", {"x": -190, "s": 1, "pose": "sit", "face": "happy"}],
+     ["wo", {"x": 190, "s": 1, "flip": 1, "pose": "sit", "face": "happy"}],
+     ["text", {"s": "ON BAIL?!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "bail"}]]}]},
+  {"type": "toon", "narration": "After thirty-two games, Karpov wins. By just one point. And the thing everybody still talks about?", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "wins", "snd": [["cc0:stinger-win-strings", "wins", 0.6]], "items": [
+     ["ka", {"x": -190, "s": 1.05, "pose": "arms", "face": "yell"}],
+     ["ko", {"x": 230, "s": 1, "flip": 1, "pose": "sad", "face": "sad"}],
+     ["text", {"s": "6 : 5", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "one"}]]},
+    {"at": "thing", "bg": {"place": "chesshall"}, "items": [
+     ["ka", {"x": 250, "s": 0.98, "flip": 1, "pose": "read", "face": "happy"}],
+     ["table", {"x": 0, "y": 0, "w": 330, "h": 250}],
+     ["yogurt", {"x": 0, "y": -270, "s": 0.95}],
+     ["ko", {"x": -270, "s": 1.02, "pose": "point", "face": "angry"}]]}]}
+ ]
+}

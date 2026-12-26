@@ -1,0 +1,91 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-hole-s1",
+ "title": "Millions of People Watched a BLACK HOLE for 36 Hours #shorts",
+ "summary": "On 13 October 2019 the whole Fortnite island was sucked into a black hole. For about 36 hours nobody could play. Then the game came back with a new island.",
+ "tags": ["fortnite", "fortnite black hole", "fortnite chapter 2", "the end event", "fortnite stories", "gaming history", "gaming stories", "fortnite event"],
+ "sources": [
+  "Roughly 36 hours of black hole, more than 5.5 million watching on YouTube and Twitch, 250 million registered players, the new island on Tuesday (NPR): https://www.npr.org/2019/10/15/770318763/fortnite-unveils-new-chapter-after-two-day-black-hole-shutdown",
+  "Over six million players, the numbers in the hole, the secret mini-game, Elon Musk's 'Haha' (GamesRadar): https://www.gamesradar.com/fortnites-the-end-event-was-watched-by-over-six-million-people-and-even-elon-musk-is-getting-involved/"
+ ],
+ "thumbnail": {"words": [["WHERE IS", "white"], ["FORTNITE?!", "yellow"]], "colors": ["#7A3FD0", "#120624"], "items": [["k1", {"x": -90, "pose": "omg", "face": "scream"}], ["hole", {"x": 190, "y": -620, "size": 130}]]},
+ "cast": {
+  "k1": {"base": "man", "c1": "#8E6BFF", "leg": "#26232F", "skin": 0, "hairc": 1, "hat": "headset", "s": 1.02},
+  "k2": {"base": "man", "c1": "#A4DB1A", "leg": "#26232F", "skin": 3, "hairc": 0, "s": 1},
+  "k3": {"base": "woman", "c1": "#FF8A3A", "skin": 2, "hairc": 0},
+  "k4": {"base": "kid", "c1": "#3FC1A5", "skin": 1, "hairc": 0, "s": 0.88},
+  "bs": {"base": "suit", "c1": "#26232F", "tie": "#C28BFF", "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Millions of people are staring at a black hole. For a day and a half! And nothing happens.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1C0E3A", "#05020C"]}, "hit": "black", "snd": [["cc0:downlifter-2s", 0.2, 0.7], ["cc0:question", "nothing", 0.6]], "items": [
+     ["hole", {"x": 0, "y": -960, "size": [["start", 120], ["nothing", 330]]}],
+     ["k1", {"x": -330, "s": 0.95, "pose": "omg", "face": "shock"}],
+     ["k2", {"x": -110, "s": 0.93, "pose": "stand", "face": "shock"}],
+     ["k3", {"x": 110, "s": 0.93, "flip": 1, "pose": "think", "face": "worry"}],
+     ["k4", {"x": 330, "flip": 1, "pose": "omg", "face": "shock"}],
+     ["text", {"s": "NOTHING...", "x": 0, "y": -900, "px": 200, "col": "cap", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "October {2019|twenty nineteen}. Fortnite is one of the biggest games in the world. Two hundred fifty million players! Then rockets fly up into the sky.", "shots": [
+    {"bg": {"place": "den"}, "hit": "million", "snd": [["cc0:stinger-energetic-hit", 0.2, 0.6]], "items": [
+     ["k1", {"x": -250, "s": 1.05, "pose": "hold", "face": "happy"}],
+     ["group", {"x": 150, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "island"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["num", {"v": [["two", 0], ["million", 250]], "fmt": "# MILLION", "x": 0, "y": -1110, "px": 165, "at": "two", "col": "good"}]]},
+    {"at": "then", "bg": {"place": "sea", "isle": 1, "time": "dusk"}, "snd": [["cc0:whoosh-long-2s", "rockets", 0.9]], "items": [
+     ["rocket", {"x": -300, "y": [["then", 120], ["end", -1500]], "s": 0.5, "on": 1}],
+     ["rocket", {"x": -100, "y": [["then", 180], ["end", -1500]], "s": 0.5, "on": 1}],
+     ["rocket", {"x": 100, "y": [["then", 240], ["end", -1500]], "s": 0.5, "on": 1}],
+     ["rocket", {"x": 300, "y": [["then", 300], ["end", -1500]], "s": 0.5, "on": 1}]]}]},
+  {"type": "toon", "narration": "A hole opens. And it swallows everything. The houses. The trees. The whole island! And the players, too.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A2A6B", "#120624"]}, "hit": ["opens", "houses", "trees", "players"], "snd": [["cc0:whoosh-reverse-1s", "opens", 0.8], ["cc0:whoosh-short", "houses", 0.8], ["cc0:whoosh-short", "trees", 0.8], ["cc0:sweep-long", "whole", 0.7]], "items": [
+     ["hole", {"x": 0, "y": -900, "size": [["start", 60], ["opens", 240], ["end", 420]]}],
+     ["house", {"x": -300, "y": 0, "s": 0.8, "to": "houses"}],
+     ["house", {"at": "houses", "to": "trees+.1", "x": [["houses", -300], ["trees", 0]], "y": [["houses", 0], ["trees", -860]], "s": [["houses", 0.8], ["trees", 0.1]]}],
+     ["tree", {"x": 300, "y": 0, "s": 0.9, "to": "trees"}],
+     ["tree", {"at": "trees", "to": "whole+.1", "x": [["trees", 300], ["whole", 0]], "y": [["trees", 0], ["whole", -860]], "s": [["trees", 0.9], ["whole", 0.1]]}],
+     ["k1", {"x": 0, "s": 0.95, "pose": [[0, "omg"]], "face": "shock", "to": "players"}],
+     ["k1", {"at": "players", "s": [["players", 0.9], ["end", 0.14]], "x": 0, "y": [["players", 0], ["end", -840]], "pose": "omg", "face": "yell"}]]}]},
+  {"type": "toon", "narration": "Then: darkness. Nobody can play anymore. Not today. Not tomorrow. And the company says: nothing!", "shots": [
+    {"bg": {"place": "den"}, "hit": "nobody", "snd": [["cc0:error-buzz-soft", 0.1, 0.8]], "items": [
+     ["k1", {"x": -250, "s": 1.05, "pose": [[0, "stand"], ["nobody", "omg"]], "face": [[0, "shock"], ["nobody", "yell"]]}],
+     ["group", {"x": 150, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "off"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["text", {"s": "OFFLINE?!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "nobody"}]]},
+    {"at": "company", "bg": {"place": "office", "time": "night"}, "items": [
+     ["bs", {"x": 0, "s": 1.12, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "???", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "says"}]]}]},
+  {"type": "toon", "narration": "Numbers pop up around the hole. Is it a code? And whoever types an old cheat code finds a tiny secret game!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1C0E3A", "#05020C"]}, "hit": "code", "snd": [["cc0:pop-1", "numbers", 0.8], ["cc0:pop-1", "up", 0.8], ["cc0:question", "code", 0.7]], "items": [
+     ["hole", {"x": 0, "y": -560, "size": 230}],
+     ["text", {"s": "11", "x": -330, "y": -900, "px": 110, "col": "#E3C8FF", "sw": 0, "pop": 0, "at": "numbers"}],
+     ["text", {"s": "146", "x": 300, "y": -860, "px": 110, "col": "#E3C8FF", "sw": 0, "pop": 0, "at": "pop"}],
+     ["text", {"s": "15", "x": -320, "y": -220, "px": 110, "col": "#E3C8FF", "sw": 0, "pop": 0, "at": "up"}],
+     ["text", {"s": "62", "x": 310, "y": -240, "px": 110, "col": "#E3C8FF", "sw": 0, "pop": 0, "at": "around"}],
+     ["text", {"s": "A CODE?", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "code"}]]},
+    {"at": "whoever", "bg": {"place": "den"}, "snd": [["cc0:keyboard-typing-1s", "types", 0.9], ["cc0:success-1", "secret", 0.8]], "items": [
+     ["k2", {"x": -250, "s": 1.05, "pose": "point", "face": "happy"}],
+     ["monitor", {"x": 170, "y": -60, "s": 1.35, "show": "grid"}],
+     ["text", {"s": "SECRET GAME!", "x": 0, "y": -1110, "px": 150, "col": "good", "pop": 1, "at": "secret"}]]}]},
+  {"type": "toon", "narration": "Then, after about thirty-six hours: a brand-new island! It was the plan all along.", "shots": [
+    {"bg": {"place": "sea", "time": "morning"}, "hit": "island", "snd": [["cc0:stinger-fanfare-short", "island", 0.7]], "items": [
+     ["glow", {"x": -200, "y": -650, "size": 620}],
+     ["patch", {"x": 0, "y": 70, "w": 560, "h": 150, "col": "#F2D38A", "at": "island", "pop": 1}],
+     ["patch", {"x": 0, "y": 40, "w": 480, "h": 110, "col": "#5DB04A", "at": "island", "pop": 1}],
+     ["tree", {"x": 0, "y": 10, "s": 0.9, "at": "island", "pop": 1}],
+     ["num", {"v": [["thirty-six", 0], ["hours", 36]], "fmt": "# HOURS", "x": 0, "y": -1110, "px": 200, "at": "thirty-six", "to": "island"}],
+     ["text", {"s": "NEW ISLAND!", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "island"}],
+     ["k1", {"x": -250, "y": 60, "s": 0.9, "pose": "arms", "face": "yell", "at": "island", "pop": 1}],
+     ["k2", {"x": 250, "y": 60, "s": 0.9, "flip": 1, "pose": "arms", "face": "happy", "at": "island", "pop": 1}],
+     ["confetti", {"at": "island"}]]}]},
+  {"type": "toon", "narration": "So how do you make the whole world look at your game? Easy. You switch it off. And then...", "shots": [
+    {"bg": {"place": "office"}, "hit": "switch", "snd": [["cc0:switch-1", "switch", 1]], "items": [
+     ["bs", {"x": -60, "s": 1.12, "pose": [[0, "shrug"], ["easy", "up"]], "face": [[0, "happy"], ["easy", "smug"]]}],
+     ["text", {"s": "*CLICK*", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "switch"}]]},
+    {"at": "and", "bg": {"place": "plain", "cols": ["#1C0E3A", "#05020C"]}, "items": [
+     ["hole", {"x": 0, "y": -960, "size": 200}],
+     ["k1", {"x": -330, "s": 0.95, "pose": "stand", "face": "shock"}],
+     ["k2", {"x": -110, "s": 0.93, "pose": "stand", "face": "shock"}],
+     ["k3", {"x": 110, "s": 0.93, "flip": 1, "pose": "think", "face": "worry"}],
+     ["k4", {"x": 330, "flip": 1, "pose": "stand", "face": "shock"}]]}]}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "channel": "cs2",
+ "mood": "drive",
+ "id": "er-delete-s1",
+ "title": "The Referee Wanted to See His Computer. He Started DELETING. #shorts",
+ "summary": "At a 100,000 dollar Counter-Strike final in 2018, a player closed the game and deleted a program in front of the official. His whole team was thrown out.",
+ "tags": ["counter strike", "csgo", "cs2", "optic india", "caught cheating", "esports drama", "esports stories", "gaming stories"],
+ "sources": [
+  "20 minutes of pause, he first refused to show his PC, then closed and deleted a program, the whole team released, a ban in 2017 (PC Gamer): https://www.pcgamer.com/csgo-team-disbanded-after-player-is-caught-cheating",
+  "The anti-cheat alarm, the 100,000 dollar Asia finals, 19 October 2018 (Dexerto): https://www.dexerto.com/csgo/optic-india-disqualified-from-extremesland-csgo-event-after-player-is-caught-with-hacks-194651",
+  "Five-year ban, he had also cheated in the tournament they won that month, no cheats on the others' computers (PC Gamer): https://www.pcgamer.com/csgo-pro-who-cheated-gets-five-year-ban",
+  "'A slight aim advantage' (Kotaku): https://kotaku.com/counter-strike-pro-banned-for-cheating-now-regrets-eve-1830010315"
+ ],
+ "thumbnail": {"words": [["DELETE!", "red"], ["DELETE!", "white"]], "place": "esport", "colors": ["#E37B22", "#3F1A04"], "items": [["ch", {"x": -60, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "ch": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 3, "hairc": 0, "s": 1.05},
+  "t1": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 3, "hairc": 0},
+  "t2": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 2, "hairc": 0},
+  "t3": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "4", "numc": "#F4F6FB", "skin": 3, "hairc": 0},
+  "t4": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 2, "hairc": 0},
+  "rf": {"base": "sc-ref", "s": 1.08},
+  "bs": {"base": "suit", "c1": "#26232F", "tie": "#E37B22", "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The referee wants to see his computer. So he starts deleting files. In front of everybody!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "deleting", "snd": [["whistle", "referee", 0.5], ["cc0:keyboard-typing-fast-4s", "starts", 0.9]], "items": [
+     ["group", {"x": 110, "y": 0, "s": 1.02, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "off"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["rf", {"x": -380, "s": 1, "pose": "point", "face": "angry"}],
+     ["ch", {"x": -120, "s": 1, "pose": [[0, "shrug"], ["starts", "scrub"]], "face": [[0, "shock"], ["starts", "worry"]]}],
+     ["text", {"s": "DELETE! DELETE!", "x": 0, "y": -1110, "px": 140, "col": "bad", "pop": 1, "at": "deleting"}]]}]},
+  {"type": "toon", "narration": "October {2018|twenty eighteen}. The Asia finals of Counter-Strike. A hundred thousand dollars! And a team that just won a big title.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "hundred", "snd": [["crowd", 0.1, 0.8], ["cc0:stinger-energetic-hit", "hundred", 0.6]], "items": [
+     ["t1", {"x": -360, "s": 0.88, "pose": "hips", "face": "smug"}],
+     ["t2", {"x": -185, "s": 0.92, "pose": "arms", "face": "happy"}],
+     ["ch", {"x": 0, "s": 1, "pose": "arms", "face": "yell"}],
+     ["t3", {"x": 185, "s": 0.92, "flip": 1, "pose": "arms", "face": "happy"}],
+     ["t4", {"x": 360, "s": 0.88, "flip": 1, "pose": "hips", "face": "smug"}],
+     ["text", {"s": "$100,000", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "hundred"}]]}]},
+  {"type": "toon", "narration": "Suddenly, the match stops. Ten minutes. Twenty minutes! The anti-cheat system has found something.", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["cc0:clock-tick", "ten", 0.7], ["cc0:clock-tick", "twenty", 0.7]], "items": [
+     ["clock", {"x": 0, "y": -640, "size": 230, "min": [["start", 0], ["end", 1.4]]}],
+     ["text", {"s": "PAUSE", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "stops", "to": "anti-cheat"}]]},
+    {"at": "anti-cheat", "bg": {"place": "plain", "cols": ["#3A1804", "#120702"]}, "hit": "found", "snd": [["cc0:alert-soft", "anti-cheat", 0.8], ["cc0:error-3", "found", 0.8]], "items": [
+     ["monitor", {"x": 0, "y": -330, "z": 1.75, "show": "words", "px": 110, "cols": ["#D8262E", "#4A0810"], "s": [["start", "BEEP!"]]}],
+     ["text", {"s": "FOUND!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "found"}]]}]},
+  {"type": "toon", "narration": "An official walks over. The player won't let him touch it. Then he closes the game. Deletes a program. Too late!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "late", "snd": [["cc0:click-sharp", "closes", 0.9], ["cc0:paper-crumple", "deletes", 0.8], ["whistle", "late", 0.6]], "items": [
+     ["group", {"x": 130, "y": 0, "s": 1, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "code"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["rf", {"x": [["start", -620], ["over", -380]], "s": 1, "pose": [[0, "walk"], ["over", "point"]], "face": "focus"}],
+     ["ch", {"x": -110, "s": 1, "pose": [[0, "stand"], ["won't", "push"], ["deletes", "scrub"]], "face": [[0, "worry"], ["won't", "angry"], ["deletes", "shock"]], "flip": [[0, 0], ["won't", 1], ["closes", 0]]}],
+     ["text", {"s": "TOO LATE!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "late-.2"}]]}]},
+  {"type": "toon", "narration": "It helped him aim. Just a little, he says later. So little that nobody would notice!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#E37B22", "#5A2406"]}, "hit": "aim", "snd": [["cc0:click-mouse", "aim", 0.9], ["cc0:question", "notice", 0.6]], "items": [
+     ["ch", {"x": -230, "s": 1.08, "pose": "shrug", "face": "shy"}],
+     ["monitor", {"x": 200, "y": -120, "s": 1.15, "show": "aim"}],
+     ["text", {"s": "JUST A LITTLE", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "little"}]]}]},
+  {"type": "toon", "narration": "The whole team is thrown out. And that same day, the club lets all five go. Even the four who knew nothing!", "shots": [
+    {"bg": {"place": "office"}, "hit": "five", "snd": [["cc0:dry-thud", "thrown", 0.8], ["cc0:impact-soft-2", "five", 0.8]], "items": [
+     ["bs", {"x": -330, "s": 1.05, "pose": "point", "face": "angry"}],
+     ["t1", {"x": [["go", -60], ["end", 420]], "s": 0.86, "pose": [[0, "omg"], ["go", "walk"]], "face": "shock"}],
+     ["t2", {"x": [["go", 90], ["end", 560]], "s": 0.86, "pose": [[0, "shrug"], ["go", "walk"]], "face": "sad"}],
+     ["t3", {"x": [["go", 240], ["end", 700]], "s": 0.86, "pose": [[0, "omg"], ["go", "walk"]], "face": "shock"}],
+     ["t4", {"x": [["go", 380], ["end", 840]], "s": 0.86, "pose": [[0, "shrug"], ["go", "walk"]], "face": "sad"}],
+     ["text", {"s": "ALL OUT!", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "five"}]]}]},
+  {"type": "toon", "narration": "He gets a five-year ban. And it wasn't his first one! So how do you spot a cheater? Easy.", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "five-year", "snd": [["cc0:stamp-thud", "five-year", 0.9]], "items": [
+     ["ch", {"x": 0, "s": 1.1, "pose": "sad", "face": "sad"}],
+     ["text", {"s": "5 YEARS", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "five-year"}]]},
+    {"at": "how", "bg": {"place": "esport"}, "snd": [["cc0:question", "spot", 0.6]], "items": [
+     ["group", {"x": 110, "y": 0, "s": 1.02, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "off"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["rf", {"x": -380, "s": 1, "pose": "think", "face": "smug"}],
+     ["ch", {"x": -120, "s": 1, "pose": "shrug", "face": "worry"}]]}]}
+ ]
+}

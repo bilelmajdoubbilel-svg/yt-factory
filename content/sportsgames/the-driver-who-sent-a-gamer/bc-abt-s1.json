@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-abt-s1",
+ "title": "A Race Driver CHEATED in a Video Game. It Cost Him His Job. #shorts",
+ "summary": "In 2020 the Formula E driver Daniel Abt let a pro gamer race for him in an online charity race. He was fined 10,000 euros and Audi dropped him.",
+ "tags": ["sim racing", "daniel abt", "formula e", "audi", "racing games", "gaming stories", "esports", "caught cheating"],
+ "sources": [
+  "Third place, a pro sim racer in his seat, the suspicious rivals, 10,000 euros to charity, dropped by Audi, 'a funny story' (TechCrunch): https://techcrunch.com/2020/05/26/daniel-abt-fired-from-audis-formula-e-team-for-using-pro-sim-driver-in-virtual-race",
+  "Disqualified after the online Berlin race, his apology (ESPN): https://www.espn.co.uk/f1/story/_/id/29216587/formula-e-driver-disqualified-getting-impostor-race-him"
+ ],
+ "thumbnail": {"words": [["FIRED FOR", "white"], ["A GAME!", "yellow"]], "colors": ["#0FA3B1", "#04262B"], "items": [["da", {"x": -150, "pose": "omg", "face": "scream"}], ["gamepad", {"x": 150, "y": -300, "size": 165, "rot": 12}]]},
+ "cast": {
+  "da": {"base": "man", "c1": "#D8262E", "leg": "#D8262E", "skin": 0, "hairc": 2, "s": 1.06},
+  "gm": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "18", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
+  "r1": {"base": "man", "c1": "#F4F6FB", "leg": "#F4F6FB", "skin": 0, "hairc": 1},
+  "r2": {"base": "man", "c1": "#2F9A6A", "leg": "#2F9A6A", "skin": 0, "hairc": 0},
+  "bs": {"base": "suit", "c1": "#26232F", "tie": "#D8262E", "hairc": 5, "s": 1.05}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A race driver cheats in a video game. And loses his real job!", "shots": [
+    {"bg": {"place": "den"}, "hit": "loses", "snd": [["cc0:whoosh-short", 0.1, 0.6], ["cc0:stinger-hit-short", "loses", 0.8]], "items": [
+     ["da", {"x": -240, "s": 1.12, "pose": [[0, "hold"], ["loses", "omg"]], "face": [[0, "smug"], ["loses", "shock"]]}],
+     ["group", {"x": 160, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["text", {"s": "FIRED!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "loses"}]]}]},
+  {"type": "toon", "narration": "May {2020|twenty twenty}. The world is in lockdown. So the drivers of Formula E, the electric racing series, race at home. For charity!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#0FA3B1", "#04262B"]}, "snd": [["cc0:pop-1", "drivers", 0.7], ["cc0:pop-2", "race", 0.7]], "items": [
+     ["monitor", {"x": -230, "y": -430, "s": 0.72, "show": "race"}],
+     ["monitor", {"x": 230, "y": -430, "s": 0.72, "show": "race"}],
+     ["monitor", {"x": -230, "y": -40, "s": 0.72, "show": "race"}],
+     ["monitor", {"x": 230, "y": -40, "s": 0.72, "show": "race"}],
+     ["text", {"s": "RACE AT HOME", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "home"}]]}]},
+  {"type": "toon", "narration": "One of them is Daniel Abt, from Audi. Online, he's never been on the podium. But suddenly he comes third!", "shots": [
+    {"bg": {"place": "den"}, "hit": "third", "snd": [["cc0:downlifter-2s", "never", 0.5], ["cc0:success-bell", "third", 0.8]], "items": [
+     ["da", {"x": -240, "s": 1.05, "pose": [[0, "stand"], ["never", "sad"], ["third", "arms"]], "face": [[0, "happy"], ["never", "sad"], ["third", "yell"]]}],
+     ["group", {"x": 160, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["text", {"s": "3RD?!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "third"}]]}]},
+  {"type": "toon", "narration": "His rivals smell something. Why can't they see his face? One calls him, live on stream. Nobody picks up!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#26305E", "#0B1022"]}, "hit": "nobody", "snd": [["cc0:notification-2", "calls", 0.9], ["cc0:notification-2", "stream", 0.7]], "items": [
+     ["r1", {"x": -330, "s": 0.98, "pose": [[0, "think"], ["calls", "phone"]], "face": [[0, "focus"], ["calls", "smug"]]}],
+     ["r2", {"x": -110, "s": 0.96, "pose": "shrug", "face": "shock"}],
+     ["monitor", {"x": 245, "y": -330, "z": 0.95, "show": "words", "px": 88, "cols": ["#3A4352", "#151A24"], "s": [["start", "NO FACE"]]}],
+     ["text", {"s": "RIIING...", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "live"}]]}]},
+  {"type": "toon", "narration": "Then it comes out. It wasn't him! A professional gamer was driving. Eighteen years old!", "shots": [
+    {"bg": {"place": "den"}, "hit": "wasn't", "snd": [["cc0:whoosh-short", "comes", 0.8], ["cc0:stinger-pizzicato-short", "gamer", 0.7]], "items": [
+     ["gm", {"x": -240, "s": 1.05, "pose": "hold", "face": [[0, "focus"], ["wasn't", "shock"]]}],
+     ["group", {"x": 160, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["text", {"s": "NOT HIM!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "wasn't"}]]}]},
+  {"type": "toon", "narration": "It was supposed to be funny, he says. Nobody laughs. Disqualified! And ten thousand euros, to charity.", "shots": [
+    {"bg": {"place": "office"}, "hit": ["disqualified", "ten"], "snd": [["whistle", "disqualified", 0.7], ["cc0:stamp-thud", "ten", 0.8]], "items": [
+     ["bs", {"x": -250, "s": 1.05, "pose": "point", "face": "angry"}],
+     ["da", {"x": 220, "s": 1.05, "flip": 1, "pose": "shrug", "face": "shy"}],
+     ["text", {"s": "OUT!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "disqualified", "to": "ten"}],
+     ["text", {"s": "10,000 EUROS", "x": 0, "y": -1110, "px": 135, "col": "bad", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "And then Audi drops him. From the real car! So be careful when somebody says: it's only a game.", "shots": [
+    {"bg": {"place": "track"}, "hit": "drops", "snd": [["cc0:whoosh-long-2s", "car", 0.8]], "items": [
+     ["racer", {"x": [["start", -40], ["drops", -40], ["careful", 900]], "y": 0, "s": 0.8, "col": "#D8262E", "num": "66"}],
+     ["da", {"x": -330, "s": 1, "pose": [[0, "stand"], ["drops", "omg"]], "face": [[0, "worry"], ["drops", "shock"]]}],
+     ["text", {"s": "BYE, CAR", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "real"}]]},
+    {"at": "somebody", "bg": {"place": "den"}, "items": [
+     ["da", {"x": -240, "s": 1.12, "pose": "hold", "face": "smug"}],
+     ["group", {"x": 160, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}]]}]}
+ ]
+}

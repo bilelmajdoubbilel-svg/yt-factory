@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "celebrity",
+ "mood": "bright",
+ "id": "sr-skull-s1",
+ "title": "Nicolas Cage Bought a Dinosaur Head. It Was STOLEN. #shorts",
+ "summary": "Nicolas Cage paid 276,000 dollars for a tyrannosaur skull, outbidding Leonardo DiCaprio. Seven years later the US government told him it might be stolen from Mongolia, and he gave it back.",
+ "tags": ["nicolas cage", "leonardo dicaprio", "dinosaur skull", "celebrity stories", "hollywood stories", "t rex", "weird purchases", "true story"],
+ "sources": [
+  "276,000 dollars in 2007, a Los Angeles gallery, outbidding DiCaprio, the certificate, Homeland Security in July 2014, given back, not accused of anything, no dinosaur exports since 1924 (Artnet): https://news.artnet.com/market/nicolas-cage-stolen-dinosaur-mongolia-397770",
+  "He seems to have bought it without knowing; the luxury market for dinosaurs (Smithsonian): https://www.smithsonianmag.com/smart-news/nicholas-cage-and-case-stolen-tyrannosaurus-skull-180957614/"
+ ],
+ "thumbnail": {"words": [["YOUR DINO", "white"], ["IS STOLEN!", "yellow"]], "colors": ["#C2186B", "#3A0424"], "items": [["nc", {"x": -140, "pose": "omg", "face": "scream"}], ["dinoskull", {"x": 120, "y": -255, "s": 0.62}]]},
+ "cast": {
+  "nc": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 0, "hairc": 0, "tash": 0, "s": 1.1},
+  "ld": {"base": "suit", "c1": "#26305E", "tie": "#26232F", "hairc": 2, "s": 1.05},
+  "au": {"base": "suit", "c1": "#7A1550", "tie": "#FFD25A", "hairc": 5},
+  "ag": {"base": "suit", "c1": "#26232F", "tie": "#26232F", "skin": 3, "hairc": 0, "s": 1.05},
+  "mg": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "skin": 1, "hairc": 0, "s": 1.02}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The government calls Nicolas Cage: sir, about your dinosaur. It's stolen!", "shots": [
+    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "stolen", "snd": [["cc0:notification-2", 0.1, 0.8], ["cc0:stinger-hit-short", "stolen", 0.8]], "items": [
+     ["dinoskull", {"x": 200, "y": -40, "s": 0.95}],
+     ["nc", {"x": -240, "s": 1.12, "pose": [[0, "phone"], ["stolen", "omg"]], "face": [[0, "happy"], ["dinosaur", "worry"], ["stolen", "shock"]]}],
+     ["text", {"s": "YOUR DINO?", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "dinosaur", "to": "stolen"}],
+     ["text", {"s": "STOLEN!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "stolen"}]]}]},
+  {"type": "toon", "narration": "Rewind! {2007|Two thousand seven}. A gallery in Los Angeles sells the skull of a tyrannosaur. And two movie stars want it.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A1A3A", "floor": "#3A1028", "panels": 1}, "hit": "skull", "snd": [["cc0:whoosh-reverse-1s", 0, 0.8], ["cc0:pop-2", "skull", 0.7]], "items": [
+     ["stage", {"x": 0, "y": 0, "w": 620, "h": 190, "col": "#EDE3CF"}],
+     ["dinoskull", {"x": 0, "y": -190, "s": 1.05}],
+     ["au", {"x": 390, "s": 0.9, "flip": 1, "pose": "point", "face": "happy"}],
+     ["text", {"s": "FOR SALE", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "sells"}]]}]},
+  {"type": "toon", "narration": "Nicolas Cage, and Leonardo DiCaprio! Higher. Higher. Higher! Cage wins. For two hundred seventy-six thousand dollars!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": ["higher", "higher#2", "higher#3", "wins"], "snd": [["cc0:pop-1", "higher", 0.8], ["cc0:pop-1", "higher#2", 0.8], ["cc0:pop-1", "higher#3", 0.8], ["cc0:impact-wood-light", "wins", 1]], "items": [
+     ["nc", {"x": -210, "s": 1.08, "pose": [[0, "stand"], ["higher", "up"], ["higher#2", "stand"], ["higher#3", "up"], ["wins", "arms"]], "face": [[0, "focus"], ["higher#3", "yell"]]}],
+     ["ld", {"x": 220, "s": 1.05, "flip": 1, "pose": [[0, "wave"], ["higher", "stand"], ["higher#2", "up"], ["wins", "sad"]], "face": [[0, "smug"], ["higher#2", "yell"], ["wins", "sad"]]}],
+     ["num", {"v": [["higher", 50000], ["higher#2", 150000], ["higher#3", 200000], ["seventy-six", 276000]], "fmt": "$#", "x": 0, "y": -1110, "px": 180, "at": "higher", "hold": 1}]]}]},
+  {"type": "toon", "narration": "For a head that's about seventy million years old! It even comes with a certificate: this is real.", "shots": [
+    {"bg": {"place": "room", "wall": "#3A2A5A", "floor": "#241A3A"}, "hit": "certificate", "snd": [["cc0:paper-handle-1", "certificate", 0.8], ["cc0:stamp-thud", "real", 0.8]], "items": [
+     ["dinoskull", {"x": -60, "y": -40, "s": 1.1, "shake": ["real", 6, 0.5]}],
+     ["paper", {"x": 260, "y": -560, "w": 360, "h": 400, "head": "REAL!", "px": 110, "rows": 3, "at": "certificate", "drop": 1}],
+     ["text", {"s": "70,000,000 YEARS", "x": 0, "y": -1110, "px": 128, "col": "cap", "pop": 1, "at": "seventy"}]]}]},
+  {"type": "toon", "narration": "Seven years later, his phone rings. Homeland Security! They think the skull was smuggled out of Mongolia.", "shots": [
+    {"bg": {"place": "office"}, "hit": "security", "snd": [["cc0:notification-2", "rings", 0.9], ["cc0:stinger-serious-low", "security", 0.7]], "items": [
+     ["ag", {"x": 0, "s": 1.12, "pose": "phone", "face": "focus"}],
+     ["text", {"s": "RIIING!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "rings"}]]},
+    {"at": "they", "bg": {"place": "desert"}, "snd": [["cc0:whoosh-medium-1s", "smuggled", 0.7]], "items": [
+     ["truck", {"x": [["they", -260], ["end", 330]], "y": 0, "s": 0.85, "col": "#8A7A5A", "label": "???"}],
+     ["dinoskull", {"x": [["they", -370], ["end", 220]], "y": -330, "s": 0.42}],
+     ["text", {"s": "MONGOLIA", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "mongolia"}]]}]},
+  {"type": "toon", "narration": "There, you can't just take a dinosaur home. It's been against the law to export one since {1924|nineteen twenty-four}!", "shots": [
+    {"bg": {"place": "desert"}, "hit": "take", "snd": [["cc0:error-1", "take", 0.7]], "items": [
+     ["mg", {"x": -210, "s": 1.05, "pose": "cross", "face": "angry"}],
+     ["dinoskull", {"x": 230, "y": -10, "s": 0.75}],
+     ["text", {"s": "NOT YOURS!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "take", "to": "since"}],
+     ["text", {"s": "SINCE 1924", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "since"}]]}]},
+  {"type": "toon", "narration": "Cage wasn't accused of anything. And he gave it back! So check your living room. Because one day...", "shots": [
+    {"bg": {"place": "carpet"}, "hit": "back", "snd": [["cc0:stinger-win-piano", "back", 0.6]], "items": [
+     ["nc", {"x": -250, "s": 1.08, "pose": "hold", "face": "sad"}],
+     ["dinoskull", {"x": 20, "y": -330, "s": 0.6}],
+     ["mg", {"x": 290, "s": 1.02, "flip": 1, "pose": "arms", "face": "happy"}],
+     ["text", {"s": "BYE, DINO", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "back"}]]},
+    {"at": "check", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "items": [
+     ["dinoskull", {"x": 200, "y": -40, "s": 0.95}],
+     ["nc", {"x": -240, "s": 1.12, "pose": "hips", "face": "happy"}]]}]}
+ ]
+}
