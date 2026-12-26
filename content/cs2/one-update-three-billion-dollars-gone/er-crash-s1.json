@@ -5,69 +5,859 @@
  "id": "er-crash-s1",
  "title": "One Tiny Update. $3 BILLION Gone Overnight. #shorts",
  "summary": "In October 2025 a small Counter-Strike 2 update made knives and gloves craftable. The market for skins fell from over 6 billion to about 3 billion dollars.",
- "tags": ["counter strike 2", "cs2 skins", "skin market crash", "knife skins", "valve", "gaming economy", "cs2 stories", "gaming stories"],
+ "tags": [
+  "counter strike 2",
+  "cs2 skins",
+  "skin market crash",
+  "knife skins",
+  "valve",
+  "gaming economy",
+  "cs2 stories",
+  "gaming stories"
+ ],
  "sources": [
   "The update, five Covert items for a knife or gloves, from 6.08 to 3.08 billion dollars (Tom's Hardware): https://www.tomshardware.com/video-games/ludicrous-usd6-billion-counter-strike-2-skins-market-crashes-loses-usd3-billion-overnight-game-update-destroys-inventories-collapses-market"
  ],
- "thumbnail": {"words": [["ONE UPDATE", "white"], ["-$3 BILLION", "red"]], "colors": ["#C2521A", "#240B02"], "items": [["ri", {"x": -150, "pose": "omg", "face": "scream"}], ["loot", {"x": 200, "y": -260, "s": 1.5, "col": "#FFB020"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "ONE UPDATE",
+    "white"
+   ],
+   [
+    "-$3 BILLION",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#C2521A",
+   "#240B02"
+  ],
+  "items": [
+   [
+    "ri",
+    {
+     "x": -150,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "loot",
+    {
+     "x": 200,
+     "y": -260,
+     "s": 1.5,
+     "col": "#FFB020"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ri": {"base": "man", "c1": "#E0A92E", "leg": "#26232F", "skin": 0, "hairc": 1, "glasses": 1, "s": 1.08},
-  "va": {"base": "suit", "c1": "#26232F", "tie": "#FF7A2A", "hairc": 5, "beard": 1, "s": 1.05},
-  "k1": {"base": "man", "c1": "#3FC1A5", "skin": 2, "hairc": 0},
-  "k2": {"base": "man", "c1": "#8E6BFF", "skin": 0, "hairc": 2}
+  "ri": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#26232F",
+   "skin": 0,
+   "hairc": 1,
+   "glasses": 1,
+   "s": 1.08
+  },
+  "va": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#FF7A2A",
+   "hairc": 5,
+   "beard": 1,
+   "s": 1.05
+  },
+  "k1": {
+   "base": "man",
+   "c1": "#3FC1A5",
+   "skin": 2,
+   "hairc": 0
+  },
+  "k2": {
+   "base": "man",
+   "c1": "#8E6BFF",
+   "skin": 0,
+   "hairc": 2
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A video game gets a tiny update. And overnight, three billion dollars disappear! No robbery. No hackers.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#C2521A", "#240B02"]}, "hit": "three", "snd": [["cc0:notification-1", "update", 0.8], ["cc0:downlifter-2s", "three", 0.8]], "items": [
-     ["ri", {"x": -200, "s": 1.12, "pose": [[0, "arms"], ["three", "omg"]], "face": [[0, "happy"], ["three", "scream"]]}],
-     ["moneybag", {"x": 230, "y": 0, "s": [["start", 1.4], ["three", 1.4], ["disappear", 0.2]]}],
-     ["text", {"s": "UPDATE...", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "update", "to": "three"}],
-     ["text", {"s": "-$3 BILLION", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "three"}]]}]},
-  {"type": "toon", "narration": "The game is Counter-Strike two. Here, players collect skins: paint for their gear. It only looks good.", "shots": [
-    {"bg": {"place": "den"}, "snd": [["cc0:pop-1", "skins", 0.8], ["cc0:pop-2", "paint", 0.8], ["cc0:pop-1", "gear", 0.8]], "items": [
-     ["k1", {"x": -250, "s": 1.08, "pose": [[0, "hold"], ["skins", "point"], ["looks", "hips"]], "face": [[0, "focus"], ["skins", "happy"], ["looks", "smug"]]}],
-     ["loot", {"x": 80, "y": -560, "s": 0.85, "col": "#FF5FA8", "kind": "knife", "at": "skins", "pop": 1}],
-     ["loot", {"x": 320, "y": -560, "s": 0.85, "col": "#E0A92E", "kind": "glove", "at": "paint", "pop": 1}],
-     ["loot", {"x": 80, "y": -300, "s": 0.85, "col": "#3FC1A5", "kind": "glove", "at": "gear", "pop": 1}],
-     ["loot", {"x": 320, "y": -300, "s": 0.85, "col": "#8E6BFF", "kind": "knife", "at": "gear", "pop": 1}],
-     ["text", {"s": "ONLY PAINT", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "looks"}]]}]},
-  {"type": "toon", "narration": "But some are extremely rare. One skin was sold for over a million dollars! All together, they were worth six billion.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#8A6A1C", "#1E1503"]}, "hit": ["million", "six"], "snd": [["cc0:cash-register-cha-ching", "million", 0.8], ["cc0:coins-handful-2", "six", 0.8]], "items": [
-     ["ri", {"x": -200, "s": 1.1, "pose": [[0, "cross"], ["million", "arms"]], "face": [[0, "smug"], ["million", "yell"]]}],
-     ["loot", {"x": 210, "y": -400, "s": 1.6, "col": "#D8262E", "to": "all"}],
-     ["moneybag", {"x": 220, "y": 0, "s": 1.5, "at": "all", "pop": 1}],
-     ["text", {"s": "$1,000,000", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "million", "to": "all"}],
-     ["text", {"s": "$6 BILLION", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "six"}]]}]},
-  {"type": "toon", "narration": "The rarest of all: knives and gloves. People buy them like gold, and wait until they get more expensive.", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:coin-clink", "gold", 0.8]], "items": [
-     ["ri", {"x": -200, "s": 1.1, "pose": "hips", "face": "smug"}],
-     ["loot", {"x": 170, "y": -560, "s": 1.15, "col": "#FFB020", "at": "knives", "pop": 1}],
-     ["loot", {"x": 170, "y": -250, "s": 1.15, "col": "#FFB020", "kind": "glove", "at": "gloves", "pop": 1}],
-     ["ingots", {"x": 230, "y": 0, "s": 0.85, "at": "gold", "pop": 1}],
-     ["text", {"s": "LIKE GOLD!", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "gold"}]]}]},
-  {"type": "toon", "narration": "Then, October {2025|twenty twenty-five}. The update! From now on, you can swap five red skins for one knife. Suddenly, everybody can have one.", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "hit": "knife", "snd": [["cc0:notification-3", "update", 0.8], ["cc0:success-1", "knife", 0.8]], "items": [
-     ["va", {"x": -210, "s": 1.12, "pose": [[0, "stand"], ["swap", "point"]], "face": [[0, "flat"], ["swap", "smug"]]}],
-     ["loot", {"x": 0, "y": -660, "s": 0.55, "col": "#D8262E", "at": "five", "to": "everybody", "pop": 1}],
-     ["loot", {"x": 160, "y": -660, "s": 0.55, "col": "#D8262E", "at": "five", "to": "everybody", "pop": 1}],
-     ["loot", {"x": 320, "y": -660, "s": 0.55, "col": "#D8262E", "at": "five", "to": "everybody", "pop": 1}],
-     ["loot", {"x": 80, "y": -480, "s": 0.55, "col": "#D8262E", "at": "five", "to": "everybody", "pop": 1}],
-     ["loot", {"x": 240, "y": -480, "s": 0.55, "col": "#D8262E", "at": "five", "to": "everybody", "pop": 1}],
-     ["loot", {"x": 170, "y": -150, "s": 1.0, "col": "#FFB020", "at": "knife", "to": "everybody", "pop": 1}],
-     ["text", {"s": "5 = 1", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "knife"}],
-     ["k2", {"x": 250, "s": 1, "flip": 1, "pose": "arms", "face": "yell", "at": "everybody"}]]}]},
-  {"type": "toon", "narration": "What was rare isn't rare anymore. The prices crash! From six billion to three. In one night!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "crash", "snd": [["cc0:downlifter-2s", "crash", 0.9], ["cc0:impact-soft-3", "night", 0.9]], "items": [
-     ["ri", {"x": -220, "s": 1.12, "pose": [[0, "stand"], ["crash", "cover"]], "face": [[0, "shock"], ["crash", "sad"]]}],
-     ["moneybag", {"x": 220, "y": 0, "s": [["start", 1.5], ["crash", 1.5], ["night", 0.6]]}],
-     ["num", {"v": [["six", 6], ["night", 3]], "fmt": "$# BILLION", "x": 0, "y": -1110, "px": 180, "at": "six", "col": "bad"}]]}]},
-  {"type": "toon", "narration": "And all that for a few painted pixels. So never forget who owns your treasure. Because one day...", "shots": [
-    {"bg": {"place": "den"}, "snd": [["cc0:pop-2", "pixels", 0.7]], "items": [
-     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "off"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["ri", {"x": -230, "s": 1.1, "pose": "sad", "face": "sad"}],
-     ["text", {"s": "PIXELS!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "pixels"}]]},
-    {"at": "because", "bg": {"place": "plain", "cols": ["#C2521A", "#240B02"]}, "items": [
-     ["ri", {"x": -200, "s": 1.12, "pose": "arms", "face": "happy"}],
-     ["moneybag", {"x": 230, "y": 0, "s": 1.4}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A video game gets a tiny update. And overnight, three billion dollars disappear! No robbery. No hackers.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2521A",
+       "#240B02"
+      ]
+     },
+     "hit": "three",
+     "snd": [
+      [
+       "cc0:notification-1",
+       "update",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "three",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ri",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "three",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "three",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 230,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          1.4
+         ],
+         [
+          "three",
+          1.4
+         ],
+         [
+          "disappear",
+          0.2
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UPDATE...",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "update",
+        "to": "three"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-$3 BILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The game is Counter-Strike two. Here, players collect skins: paint for their gear. It only looks good.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "skins",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "paint",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "gear",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "k1",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "skins",
+          "point"
+         ],
+         [
+          "looks",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "skins",
+          "happy"
+         ],
+         [
+          "looks",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 80,
+        "y": -560,
+        "s": 0.85,
+        "col": "#FF5FA8",
+        "kind": "knife",
+        "at": "skins",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 320,
+        "y": -560,
+        "s": 0.85,
+        "col": "#E0A92E",
+        "kind": "glove",
+        "at": "paint",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 80,
+        "y": -300,
+        "s": 0.85,
+        "col": "#3FC1A5",
+        "kind": "glove",
+        "at": "gear",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 320,
+        "y": -300,
+        "s": 0.85,
+        "col": "#8E6BFF",
+        "kind": "knife",
+        "at": "gear",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY PAINT",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "looks"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But some are extremely rare. One skin was sold for over a million dollars! All together, they were worth six billion.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8A6A1C",
+       "#1E1503"
+      ]
+     },
+     "hit": [
+      "million",
+      "six"
+     ],
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.8
+      ],
+      [
+       "cc0:coins-handful-2",
+       "six",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ri",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "million",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "million",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 210,
+        "y": -400,
+        "s": 1.6,
+        "col": "#D8262E",
+        "to": "all"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 1.5,
+        "at": "all",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "million",
+        "to": "all"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$6 BILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The rarest of all: knives and gloves. People buy them like gold, and wait until they get more expensive.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:coin-clink",
+       "gold",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ri",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 170,
+        "y": -560,
+        "s": 1.15,
+        "col": "#FFB020",
+        "at": "knives",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 170,
+        "y": -250,
+        "s": 1.15,
+        "col": "#FFB020",
+        "kind": "glove",
+        "at": "gloves",
+        "pop": 1
+       }
+      ],
+      [
+       "ingots",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.85,
+        "at": "gold",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LIKE GOLD!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "gold"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, October {2025|twenty twenty-five}. The update! From now on, you can swap five red skins for one knife. Suddenly, everybody can have one.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "knife",
+     "snd": [
+      [
+       "cc0:notification-3",
+       "update",
+       0.8
+      ],
+      [
+       "cc0:success-1",
+       "knife",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "va",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "swap",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "swap",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 0,
+        "y": -660,
+        "s": 0.55,
+        "col": "#D8262E",
+        "at": "five",
+        "to": "everybody",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 160,
+        "y": -660,
+        "s": 0.55,
+        "col": "#D8262E",
+        "at": "five",
+        "to": "everybody",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 320,
+        "y": -660,
+        "s": 0.55,
+        "col": "#D8262E",
+        "at": "five",
+        "to": "everybody",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 80,
+        "y": -480,
+        "s": 0.55,
+        "col": "#D8262E",
+        "at": "five",
+        "to": "everybody",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 240,
+        "y": -480,
+        "s": 0.55,
+        "col": "#D8262E",
+        "at": "five",
+        "to": "everybody",
+        "pop": 1
+       }
+      ],
+      [
+       "loot",
+       {
+        "x": 170,
+        "y": -150,
+        "s": 1.0,
+        "col": "#FFB020",
+        "at": "knife",
+        "to": "everybody",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 = 1",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "knife"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 250,
+        "s": 1,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell",
+        "at": "everybody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "What was rare isn't rare anymore. The prices crash! From six billion to three. In one night!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": "crash",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "crash",
+       0.9
+      ],
+      [
+       "cc0:impact-soft-3",
+       "night",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ri",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "crash",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "crash",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 220,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          1.5
+         ],
+         [
+          "crash",
+          1.5
+         ],
+         [
+          "night",
+          0.6
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "six",
+          6
+         ],
+         [
+          "night",
+          3
+         ]
+        ],
+        "fmt": "$# BILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "at": "six",
+        "col": "bad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And all that for a few painted pixels. So never forget who owns your treasure. Because one day...",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:pop-2",
+       "pixels",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "off"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "ri",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PIXELS!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "pixels"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "because",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2521A",
+       "#240B02"
+      ]
+     },
+     "items": [
+      [
+       "ri",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.4
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "er-crash-s1.narrator.mp3",
+  "words": "er-crash-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
