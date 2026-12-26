@@ -56,7 +56,7 @@ def no_angle(text):
     return text.replace("<", "‹").replace(">", "›")
 
 
-def description(script, timeline=None):
+def description(script, timeline=None, notice=None):
     lines = [script.get("summary", script["title"]), ""]
     if timeline and script.get("format") != "short":
         chapters = [(0.0, script.get("intro_chapter", "Intro"))]
@@ -72,6 +72,8 @@ def description(script, timeline=None):
     lines += [f"- {s}" for s in script.get("sources", [])]
     lines += ["", "Narration uses a synthetic (AI) voice. The script is researched from the sources above; "
                   "estimates are labelled on screen."]
+    if notice:   # what a game company asks fan videos to say, or "not financial advice"
+        lines += ["", notice]
     if script.get("format") == "short":
         state = ROOT / "state" / "published.json"
         if script.get("long_video") and state.exists():
@@ -90,7 +92,7 @@ def upload(args):
     body = {
         "snippet": {
             "title": title,
-            "description": description(script, timeline),
+            "description": description(script, timeline, channel.get("notice")),
             "tags": [no_angle(x) for x in (script.get("tags") or []) + channel.get("default_tags", [])],
             "categoryId": channel.get("category_id", "27"),
             "defaultLanguage": "en",

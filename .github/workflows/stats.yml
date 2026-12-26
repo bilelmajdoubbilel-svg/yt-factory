@@ -33,5 +33,15 @@ jobs:
           SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
           SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
           SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN_CELEBRITY }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN_POLITICS }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN_BUSINESS }}
+          TOKEN_CHESS: ${{ secrets.TOKEN_CHESS }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN_FORTNITE }}
+          TOKEN_LOL: ${{ secrets.TOKEN_LOL }}
+          TOKEN_CS2: ${{ secrets.TOKEN_CS2 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN_VALORANT }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN_SPORTSGAMES }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN_DOTA2 }}
           GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
         run: python pipeline/stats.py

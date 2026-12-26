@@ -1,11 +1,14 @@
 name: channel-art
 
-# Says which profile picture each sports channel shows, and puts our cover on the channels named (pipeline/channel_art.py).
+# Says which profile picture each channel shows, and puts our cover or "about" text on the channels named (pipeline/channel_art.py).
 on:
   workflow_dispatch:
     inputs:
       cover:
         description: "channels that get their cover again, e.g. soccer football (empty = only look)"
+        default: ""
+      about:
+        description: "channels that get their about text and tags from channels/<id>.json, e.g. chess lol"
         default: ""
 
 jobs:
@@ -25,6 +28,7 @@ jobs:
       - name: Look and fix
         env:
           COVER: ${{ inputs.cover }}
+          ABOUT: ${{ inputs.about }}
           SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
           SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
           SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
@@ -32,4 +36,14 @@ jobs:
           SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
           SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
           SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
-        run: python pipeline/channel_art.py --cover $COVER
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN_CELEBRITY }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN_POLITICS }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN_BUSINESS }}
+          TOKEN_CHESS: ${{ secrets.TOKEN_CHESS }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN_FORTNITE }}
+          TOKEN_LOL: ${{ secrets.TOKEN_LOL }}
+          TOKEN_CS2: ${{ secrets.TOKEN_CS2 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN_VALORANT }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN_SPORTSGAMES }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN_DOTA2 }}
+        run: python pipeline/channel_art.py --cover $COVER --about $ABOUT

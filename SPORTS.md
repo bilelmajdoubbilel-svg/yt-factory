@@ -2,6 +2,7 @@
 
 Read this first in every planning run, then `content/HOOKS.md` and each channel's `content/<id>/LESSONS.md` if it exists.
 RUNBOOK.md describes the three old channels (money, history, hidden). They are closed: never post to them again.
+Ten more channels (politics, celebrity, business, chess, five games and sports games) start on 4 January 2027: `NEW_CHANNELS.md`.
 
 ## The channels
 

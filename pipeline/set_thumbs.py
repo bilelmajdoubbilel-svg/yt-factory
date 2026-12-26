@@ -18,8 +18,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
+import channels  # noqa: E402
+
 API = "https://www.googleapis.com"
-SPORTS = ["soccer", "baseball", "football", "basketball", "hockey"]
 
 
 def todo(channel, sent, today):
@@ -97,7 +98,7 @@ if __name__ == "__main__":
     ap.add_argument("--wait", type=int, default=300)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
-    for ch in SPORTS if a.channel == "all" else [a.channel]:
+    for ch in channels.ids(only_ready=True) if a.channel == "all" else [a.channel]:
         try:
             run(ch, a.wait, a.dry_run)
         except (Exception, SystemExit) as e:  # noqa: BLE001

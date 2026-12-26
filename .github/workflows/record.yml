@@ -24,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false   # each channel records on its own machine, so a full week is ready in about an hour
       matrix:
-        channel: [basketball, football, baseball, hockey, soccer]
+        channel: [politics, soccer, baseball, chess, business, dota2, cs2, lol, fortnite, sportsgames, valorant, celebrity, football, basketball, hockey]
     steps:
       - uses: actions/checkout@v4
         with:

@@ -1,0 +1,71 @@
+{
+  "id": "dota2",
+  "name": "Buyback Ghost",
+  "handle": "@BuybackGhost",
+  "youtube_channel_id": "",
+  "youtube_token_secret": "TOKEN_DOTA2",
+  "youtube_client": "SPORT",
+  "niche": "True Dota 2 stories: miracle runs, huge prizes, impossible plays. Original drawings, no game footage.",
+  "notice": "Not affiliated with or endorsed by Valve.",
+  "voice": "am_michael",
+  "theme": {
+    "bg": "#1B0408",
+    "panel": "#54101A",
+    "paper": "#F4FFF9",
+    "accent": "#FFC83D",
+    "ink": "#120A14"
+  },
+  "music_dir": "music/shared",
+  "music_volume": 0.13,
+  "category_id": "20",
+  "default_tags": [
+    "dota 2",
+    "the international",
+    "dota",
+    "esports stories"
+  ],
+  "audio_language": "en-US",
+  "schedule": {
+    "long_days": [],
+    "long_per_week": 0,
+    "shorts_per_day": 1
+  },
+  "publish_local": {
+    "tz": "America/New_York",
+    "long": "15:00",
+    "short": "13:00",
+    "why": "First guess of 26 Dec 2026: a free hour between the other channels. Compare after 4 weeks and move it on its own numbers."
+  },
+  "host": "pipeline/more_art.py dota2",
+  "ready": false,
+  "gemini_fallback": false,
+  "ready_note": "Off until the owner has made the channel and its token, the token check passes and they have said yes to the first video. Planned start: Monday 4 January 2027.",
+  "own_voice": {
+    "name": "narrator",
+    "tempo": 1.0
+  },
+  "look": "hoops",
+  "toon": {
+    "theme": {
+      "bg": "#7A1A26",
+      "bg2": "#1B0408",
+      "hi": "#FFC83D",
+      "cream": "#F4FFF9",
+      "led": "#FFC83D",
+      "cap": "#FFC83D",
+      "panel": "#54101A",
+      "screen": "#120205",
+      "crowd": [
+        "#3E0A12",
+        "#54111B",
+        "#2B060C",
+        "#6C1925",
+        "#FFC83D",
+        "#240509"
+      ]
+    },
+    "display": "dota2-display.woff2",
+    "host": "host-dota2.png"
+  },
+  "about": "True Dota 2 stories: miracle runs, huge prizes and the plays nobody believed. The newest story every Monday. Sources in every description. Animated, with an AI voice. Not affiliated with Valve."
+}

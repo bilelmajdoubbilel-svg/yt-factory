@@ -19,8 +19,10 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SPORTS = ["soccer", "baseball", "football", "basketball", "hockey"]
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+import channels  # noqa: E402
+
+CHANNELS = channels.ids()
 
 
 def one(value):
@@ -187,7 +189,7 @@ def reserve(channel, names):
 
 def week(monday):
     first = dt.date.fromisoformat(monday)
-    for channel in SPORTS:
+    for channel in CHANNELS:
         items = json.load(open(os.path.join(ROOT, "content", channel, "queue.json"), encoding="utf-8"))
         for i in range(7):
             day = (first + dt.timedelta(i)).isoformat()

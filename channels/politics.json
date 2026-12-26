@@ -1,0 +1,71 @@
+{
+  "id": "politics",
+  "name": "Red Phone",
+  "handle": "@RedPhoneNews",
+  "youtube_channel_id": "",
+  "youtube_token_secret": "TOKEN_POLITICS",
+  "youtube_client": "SPORT",
+  "niche": "World politics in under a minute: who said what, what was decided, what happens next. No side taken, every line sourced.",
+  "notice": "Independent. Not affiliated with any government, party or news agency. Drawings, not real pictures.",
+  "voice": "am_michael",
+  "theme": {
+    "bg": "#060F26",
+    "panel": "#17305F",
+    "paper": "#F6F1E4",
+    "accent": "#FF5147",
+    "ink": "#120A14"
+  },
+  "music_dir": "music/shared",
+  "music_volume": 0.13,
+  "category_id": "25",
+  "default_tags": [
+    "world news",
+    "politics",
+    "geopolitics",
+    "news explained"
+  ],
+  "audio_language": "en-US",
+  "schedule": {
+    "long_days": [],
+    "long_per_week": 0,
+    "shorts_per_day": 1
+  },
+  "publish_local": {
+    "tz": "America/New_York",
+    "long": "15:00",
+    "short": "07:00",
+    "why": "First guess of 26 Dec 2026: a free hour between the other channels. Compare after 4 weeks and move it on its own numbers."
+  },
+  "host": "pipeline/more_art.py politics",
+  "ready": false,
+  "gemini_fallback": false,
+  "ready_note": "Off until the owner has made the channel and its token, the token check passes and they have said yes to the first video. Planned start: Monday 4 January 2027.",
+  "own_voice": {
+    "name": "narrator",
+    "tempo": 1.0
+  },
+  "look": "hoops",
+  "toon": {
+    "theme": {
+      "bg": "#1F3B73",
+      "bg2": "#060F26",
+      "hi": "#FF5147",
+      "cream": "#F6F1E4",
+      "led": "#FF5147",
+      "cap": "#FF5147",
+      "panel": "#17305F",
+      "screen": "#040A1A",
+      "crowd": [
+        "#16305F",
+        "#1F3F7A",
+        "#0F2349",
+        "#2B5296",
+        "#C9CED9",
+        "#0B1B3A"
+      ]
+    },
+    "display": "politics-display.woff2",
+    "host": "host-politics.png"
+  },
+  "about": "The world's biggest political news in under a minute. Summits, deals, elections and conflicts: who said what, and what happens next. No side taken, sources in every description. Animated, with an AI voice. Independent, not affiliated with any government or party."
+}

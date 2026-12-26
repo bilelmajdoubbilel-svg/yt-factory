@@ -12,7 +12,7 @@ on:
         description: only this kind (empty = everything due)
         default: ""
       channel:
-        description: channel id (file name in channels/), basketball | football | baseball | hockey | soccer | all (in the order of their slots)
+        description: channel id (file name in channels/), for example basketball, or all (in the order of their slots)
         default: basketball
       privacy:
         description: "empty = upload now, scheduled for the queue's slot (private until then). Or private / unlisted / public"
@@ -70,7 +70,7 @@ jobs:
       max-parallel: 1
       fail-fast: false   # one channel's failure must not cancel the others
       matrix:
-        channel: ${{ github.event_name == 'workflow_dispatch' && inputs.channel != 'all' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON('["soccer","baseball","football","basketball","hockey"]') }}
+        channel: ${{ github.event_name == 'workflow_dispatch' && inputs.channel != 'all' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON('["politics","soccer","baseball","chess","business","dota2","cs2","lol","fortnite","sportsgames","valorant","celebrity","football","basketball","hockey"]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -141,6 +141,16 @@ jobs:
           SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
           SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
           SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN_CELEBRITY }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN_POLITICS }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN_BUSINESS }}
+          TOKEN_CHESS: ${{ secrets.TOKEN_CHESS }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN_FORTNITE }}
+          TOKEN_LOL: ${{ secrets.TOKEN_LOL }}
+          TOKEN_CS2: ${{ secrets.TOKEN_CS2 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN_VALORANT }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN_SPORTSGAMES }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN_DOTA2 }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
@@ -168,6 +178,16 @@ jobs:
           SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
           SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
           SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN_CELEBRITY }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN_POLITICS }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN_BUSINESS }}
+          TOKEN_CHESS: ${{ secrets.TOKEN_CHESS }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN_FORTNITE }}
+          TOKEN_LOL: ${{ secrets.TOKEN_LOL }}
+          TOKEN_CS2: ${{ secrets.TOKEN_CS2 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN_VALORANT }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN_SPORTSGAMES }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN_DOTA2 }}
         run: python pipeline/set_thumbs.py --channel "${{ matrix.channel }}"
 
       - name: Keep the rendered files for 7 days

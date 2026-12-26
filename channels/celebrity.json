@@ -1,0 +1,72 @@
+{
+  "id": "celebrity",
+  "name": "Star Receipts",
+  "handle": "@StarReceipts",
+  "youtube_channel_id": "",
+  "youtube_token_secret": "TOKEN_CELEBRITY",
+  "youtube_client": "SPORT",
+  "niche": "American celebrity news and true stories as animated Shorts. Only what the person said, a court or official body published, or two solid outlets report.",
+  "notice": "Not affiliated with anyone shown. Drawings, not real pictures.",
+  "voice": "am_michael",
+  "theme": {
+    "bg": "#3A0424",
+    "panel": "#8E0D4C",
+    "paper": "#FFF5E8",
+    "accent": "#FFD25A",
+    "ink": "#120A14"
+  },
+  "music_dir": "music/shared",
+  "music_volume": 0.13,
+  "category_id": "24",
+  "default_tags": [
+    "celebrity news",
+    "hollywood",
+    "rappers",
+    "actors",
+    "pop culture"
+  ],
+  "audio_language": "en-US",
+  "schedule": {
+    "long_days": [],
+    "long_per_week": 0,
+    "shorts_per_day": 1
+  },
+  "publish_local": {
+    "tz": "America/New_York",
+    "long": "15:00",
+    "short": "19:00",
+    "why": "First guess of 26 Dec 2026: a free hour between the other channels. Compare after 4 weeks and move it on its own numbers."
+  },
+  "host": "pipeline/more_art.py celebrity",
+  "ready": false,
+  "gemini_fallback": false,
+  "ready_note": "Off until the owner has made the channel and its token, the token check passes and they have said yes to the first video. Planned start: Monday 4 January 2027.",
+  "own_voice": {
+    "name": "narrator",
+    "tempo": 1.0
+  },
+  "look": "hoops",
+  "toon": {
+    "theme": {
+      "bg": "#C2186B",
+      "bg2": "#3A0424",
+      "hi": "#FFD25A",
+      "cream": "#FFF5E8",
+      "led": "#FFD25A",
+      "cap": "#FFD25A",
+      "panel": "#8E0D4C",
+      "screen": "#2A0719",
+      "crowd": [
+        "#5E0A3A",
+        "#7A1550",
+        "#430729",
+        "#9C2466",
+        "#FFD25A",
+        "#35061F"
+      ]
+    },
+    "display": "celebrity-display.woff2",
+    "host": "host-celebrity.png"
+  },
+  "about": "Celebrity news with the receipts. What really happened, who said it and where, in under a minute. Plus the wildest true stories behind the famous names. Sources in every description. Animated, with an AI voice. Not affiliated with anyone shown."
+}

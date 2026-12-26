@@ -1,0 +1,70 @@
+# The ten channels that start on Monday 4 January 2027
+
+Everything in `SPORTS.md` (script format, drawing, layout, thumbnails, hooks, weekly steps) is valid here too. This file says only what is
+different. `channels/<id>.json` holds each channel's settings. `"ready": false` means: it is recorded, but nothing is uploaded.
+
+## The channels
+
+| id | Channel | Short, US Eastern | Owner's time (UTC+1) | id prefix | mood | Calendar colour | Host |
+|---|---|---|---|---|---|---|---|
+| politics | Red Phone | 7:00 am | 1 pm | `rp-` | tension | 9 | red rotary phone |
+| chess | Mad Rook | 11:00 am | 5 pm | `mr-` | vintage | 8 | rook with a broken crown |
+| business | Billion Oops | 12:00 pm | 6 pm | `bo-` | drive | 2 | cracked piggy bank |
+| dota2 | Buyback Ghost | 1:00 pm | 7 pm | `bg-` | tension | 4 | ghost with a gold coin |
+| cs2 | Eco Round | 2:00 pm | 8 pm | `er-` | drive | 6 | computer mouse in camo |
+| lol | Jungle Diff | 3:00 pm | 9 pm | `jd-` | bright | 5 | bush with an explorer hat |
+| fortnite | Storm Circle | 4:00 pm | 10 pm | `sc-` | bright | 3 | purple storm cloud |
+| sportsgames | Broken Controller | 5:00 pm | 11 pm | `bc-` | drive | 11 | angry gamepad |
+| valorant | One Tap | 6:00 pm | midnight | `ot-` | cold | 1 | pink target |
+| celebrity | Star Receipts | 7:00 pm | 1 am next day | `sr-` | bright | 4 | receipt with star glasses |
+
+Shorts only for now, one a day. No long videos until a channel's own numbers show what its viewers like.
+
+## What the owner asked for (26 December 2026)
+
+- Daily Shorts; every Monday the newest interesting story. Celebrity: mostly news, sometimes a story. Politics: mostly the important news of the
+  last weeks (Israel and Palestine, Europe, Russia, China, the United States), the rest stories. All ten start together on 4 January.
+- Channel names are two words.
+- A channel goes live only after the owner has made it, its token passes `check-tokens`, and they have said yes to its first video.
+
+## What to choose
+
+| Channel | Choose | Avoid |
+|---|---|---|
+| politics | the week's biggest decision, summit, vote, deal or court ruling, told through one strange true detail; Cold War and border stories | opinion, "who is right", polls as facts, anything only one side reports |
+| celebrity | news about names everybody knows, confirmed by the person, a court or two solid outlets; true old stories (Nicolas Cage's dinosaur) | rumours, "sources say", health, children, relationships nobody announced, looks and bodies |
+| business | brands Americans grew up with, a number that shocks, a decision that looked clever | money advice, share tips, accusations no court has decided |
+| chess | Carlsen, Niemann, Nakamura, Fischer, Kasparov, Botez; feuds and odd moments | move notation nobody can follow; one position at most |
+| fortnite, lol, cs2, valorant, dota2 | world finals, famous players, bans, miracles, prize money; explain the game in one plain sentence | skin gambling, betting sites, leaks, private life of players, minors by name unless they are public champions |
+| sportsgames | EA FC, NBA 2K, F1 sim racing: gamers who became real pros, famous people playing, glitches | gambling with packs as something fun |
+
+At least 5 of 7 carry a name a casual fan knows. A viewer who has never played must understand the story.
+
+## Rules for news about real people and politics
+
+- Every line rests on a page that was opened, with its address in `sources`. A claim is said as a claim: who said it, where, on which day.
+- Politics takes no side. Two sides disagree: give both in the same breath, in the same tone. No jokes about victims, no blood, no weapons
+  as fun. War news is calm: what was decided, what happens next. No heroes, no villains, no nicknames.
+- The cartoon of a real person is a plain figure with the right clothes and hair, never an insulting drawing, never a scene that did not happen shown
+  as if it did. No invented quotes in bubbles or on thumbnails: a bubble holds real words from a source or a sound ("?!").
+- Celebrity: accused is not guilty. Say what the police, the court or the person said. Deaths and illness only when the family or an official said so, no jokes.
+- Say "as of <date>" in the summary, and give the date or a fixed moment in the video when it can change.
+- Look again on the day before it goes out: is it still true? If not, take it out and let the reserve fill the day.
+
+## Rules for the games
+
+- Own drawings only: no game footage, maps, logos, characters, weapons skins, no map or champion copied. A monitor shows our own simple shapes.
+- The notice each company asks for is in `channels/<id>.json` `"notice"` and is added to every description.
+- Never "official", never the game's name in the channel's name or picture.
+
+## The runs
+
+| When (owner's time) | What |
+|---|---|
+| Monday, Wednesday, Friday morning | celebrity and politics news for the next two or three days |
+| Saturday morning | Monday's news Short for the five sports channels |
+| Sunday morning | Monday's newest story for business, chess, fortnite, lol, cs2, valorant, sportsgames, dota2 |
+| Thursday morning | stories for all fifteen channels, two weeks ahead, reserves of at least two each, lessons |
+
+A video must be on main and recorded before the publish run of 20:09 UTC on the day before it goes out; the robot also runs at 12:17 and 15:43 UTC.
+News for a channel that is not ready is not made.

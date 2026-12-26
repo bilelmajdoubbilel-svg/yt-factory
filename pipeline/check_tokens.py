@@ -38,7 +38,7 @@ def main():
     for f in sorted((ROOT / "channels").glob("*.json")):
         cfg = json.loads(f.read_text())
         want, secret = cfg.get("youtube_channel_id"), cfg.get("youtube_token_secret")
-        if not want or not secret or cfg.get("retired"):
+        if not secret or cfg.get("retired") or (not want and not os.environ.get(secret)):
             continue
         name = cfg.get("name", f.stem)
         refresh = os.environ.get(secret, "")
@@ -53,6 +53,11 @@ def main():
             items = r.json().get("items", [])
             got = items[0]["id"] if items else None
             title = items[0]["snippet"]["title"] if items else "no channel"
+            if not want:   # a new channel: write this id into channels/<id>.json "youtube_channel_id"
+                if title.strip().lower() != name.lower():
+                    raise RuntimeError(f"{secret} controls '{title}' ({got}), not {name}: wrong channel picked on the consent screen?")
+                rows.append(f"NEW   {f.stem}: {secret} -> {title} ({got})")
+                want = got
             if got != want:
                 raise RuntimeError(f"{secret} controls '{title}' ({got}), not {name} ({want}): make the token again "
                                    f"and choose {name} on the consent screen")
