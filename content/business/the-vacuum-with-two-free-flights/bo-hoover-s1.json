@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-hoover-s1",
+ "title": "Buy a VACUUM, Get Two Flights to America. Oops. #shorts",
+ "summary": "In 1992 Hoover offered British customers two free flights to the US for 100 pounds of shopping. Hundreds of thousands applied and it cost the company about 50 million pounds.",
+ "tags": ["hoover", "marketing fail", "business stories", "free flights", "worst marketing ever", "true story", "company stories", "money stories"],
+ "sources": [
+  "100 pounds for two return tickets, about 50,000 expected and 300,000 came, the pressure group, the sale in 1995 (Wikipedia): https://en.wikipedia.org/wiki/Hoover_free_flights_promotion",
+  "The risk adviser's no, about 50 million pounds for tickets, 220,000 flew, three bosses fired, the van held for 13 days (Today I Found Out): https://www.todayifoundout.com/?p=50253"
+ ],
+ "thumbnail": {"words": [["VACUUM =", "white"], ["2 FLIGHTS?!", "yellow"]], "colors": ["#D8262E", "#3A0408"], "items": [["bs", {"x": -140, "pose": "omg", "face": "scream"}], ["vacuum", {"x": 190, "y": 0, "s": 0.95, "col": "#3A8FE0"}]]},
+ "cast": {
+  "bs": {"base": "suit", "c1": "#26305E", "tie": "#D8262E", "hairc": 1, "s": 1.06},
+  "rk": {"base": "suit", "c1": "#7A7F92", "tie": "#26232F", "hairc": 5, "shades": 1},
+  "w1": {"base": "woman", "c1": "#FF8A3A", "skin": 0, "hairc": 2},
+  "m1": {"base": "man", "c1": "#3FC1A5", "skin": 3, "hairc": 0},
+  "m2": {"base": "man", "c1": "#8E6BFF", "skin": 0, "hairc": 4},
+  "fa": {"base": "man", "c1": "#5A7A3A", "leg": "#3A5FA8", "hat": "flat", "hatc": "#6B5A3A", "skin": 0, "hairc": 5, "s": 1.08},
+  "rp": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "cap", "hatc": "#D8262E", "skin": 0, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Buy a vacuum cleaner, and fly to America. Twice! What could possibly go wrong?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#4FB3F2", "#CDEBFA"]}, "hit": "twice", "snd": [["cc0:whoosh-long-2s", 0.1, 0.7], ["cc0:success-1", "twice", 0.7]], "items": [
+     ["plane", {"x": [["start", -700], ["wrong", 500]], "y": -900, "s": 1}],
+     ["vacuum", {"x": 190, "y": 0, "s": 1.15, "on": 1}],
+     ["bs", {"x": -200, "s": 1.12, "pose": "arms", "face": "yell"}],
+     ["text", {"s": "2 FLIGHTS!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "twice"}]]}]},
+  {"type": "toon", "narration": "Britain, {1992|nineteen ninety-two}. Hoover has an idea. Spend a hundred pounds, and get two free tickets to the USA!", "shots": [
+    {"bg": {"place": "room", "wall": "#3A5A9A", "floor": "#26304E"}, "hit": "hundred", "snd": [["cc0:pop-1", "idea", 0.7], ["cc0:success-1", "usa", 0.7]], "items": [
+     ["vacuum", {"x": -390, "y": 0, "s": 0.72, "col": "#C2322B"}],
+     ["vacuum", {"x": -200, "y": 0, "s": 0.72, "col": "#3A8FE0"}],
+     ["vacuum", {"x": 200, "y": 0, "s": 0.72, "col": "#5DB04A"}],
+     ["vacuum", {"x": 390, "y": 0, "s": 0.72, "col": "#E0A92E"}],
+     ["bs", {"x": 0, "s": 1.02, "pose": "up", "face": "smug"}],
+     ["flag", {"kind": "us", "x": 300, "y": -760, "s": 0.6, "pole": 0, "at": "usa", "pop": 1}],
+     ["text", {"s": "£100 = 2 TICKETS", "x": 0, "y": -1110, "px": 125, "col": "cap", "pop": 1, "at": "hundred"}]]}]},
+  {"type": "toon", "narration": "But the tickets alone cost about six hundred! A risk expert warns them. Hoover does it anyway.", "shots": [
+    {"bg": {"place": "office"}, "hit": "warns", "snd": [["cc0:error-1", "six", 0.7]], "items": [
+     ["rk", {"x": -230, "s": 1.05, "pose": [[0, "stand"], ["warns", "point"]], "face": "worry"}],
+     ["bs", {"x": 230, "s": 1.06, "flip": 1, "pose": [[0, "stand"], ["anyway", "shrug"]], "face": [[0, "flat"], ["anyway", "smug"]]}],
+     ["text", {"s": "£600 TICKETS?!", "x": 0, "y": -1110, "px": 140, "col": "bad", "pop": 1, "at": "six"}]]}]},
+  {"type": "toon", "narration": "They expect fifty thousand customers. About three hundred thousand come! And they don't want a vacuum. They want America.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "hit": "three", "snd": [["crowd", "three", 0.7], ["cc0:dry-thud", "don't", 0.7]], "items": [
+     ["w1", {"x": -330, "s": 0.95, "pose": "arms", "face": "yell"}],
+     ["m1", {"x": -130, "s": 0.98, "pose": "up", "face": "happy"}],
+     ["m2", {"x": 80, "s": 0.98, "pose": "arms", "face": "yell"}],
+     ["vacuum", {"x": 340, "y": 40, "s": 0.7, "at": "don't", "drop": 1}],
+     ["num", {"v": [["fifty", 50000], ["three", 300000]], "fmt": "#", "x": 0, "y": -1110, "px": 215, "at": "fifty", "hold": 1}]]}]},
+  {"type": "toon", "narration": "Many never get their tickets. One man's washing machine breaks, too. And the repairman calls him an idiot. Big mistake!", "shots": [
+    {"bg": {"place": "room", "wall": "#8FB08A", "floor": "#5A6E58"}, "hit": "mistake", "snd": [["cc0:dry-thud", "breaks", 0.7]], "items": [
+     ["washer", {"x": 0, "y": 0, "s": 1, "on": 1}],
+     ["fa", {"x": -300, "s": 1.05, "pose": "cross", "face": "angry"}],
+     ["rp", {"x": 300, "s": 1.02, "flip": 1, "pose": [[0, "stand"], ["calls", "point"]], "face": [[0, "smug"], ["calls", "yell"]]}],
+     ["text", {"s": "IDIOT?!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "idiot"}]]}]},
+  {"type": "toon", "narration": "He blocks the van on his farm. For thirteen days! And says: at least I don't have to walk home.", "shots": [
+    {"bg": {"place": "road", "time": "day"}, "hit": "thirteen", "snd": [["cc0:stinger-pizzicato-short", "home", 0.8]], "items": [
+     ["truck", {"x": 140, "y": 0, "s": 1, "col": "#D8262E", "label": "VAN"}],
+     ["fa", {"x": -310, "y": 40, "s": 1.05, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "13 DAYS", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "thirteen"}]]}]},
+  {"type": "toon", "narration": "Three bosses get fired. The tickets cost around fifty million pounds! And then the European company is sold. All for one slogan...", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "hit": "fifty", "snd": [["cc0:stamp-thud", "fired", 0.8], ["cc0:downlifter-2s", "million", 0.7]], "items": [
+     ["bs", {"x": 0, "s": 1.1, "pose": "omg", "face": "shock"}],
+     ["text", {"s": "-£50,000,000", "x": 0, "y": -1110, "px": 155, "col": "bad", "pop": 1, "at": "fifty"}]]},
+    {"at": "slogan", "bg": {"place": "plain", "cols": ["#4FB3F2", "#CDEBFA"]}, "items": [
+     ["plane", {"x": 200, "y": -900, "s": 1}],
+     ["vacuum", {"x": 190, "y": 0, "s": 1.15}],
+     ["bs", {"x": -200, "s": 1.12, "pose": "arms", "face": "yell"}]]}]}
+ ]
+}

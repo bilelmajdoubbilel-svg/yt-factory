@@ -1,0 +1,61 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-deepblue-s1",
+ "title": "A Computer BUG May Have Beaten the World Champion #shorts",
+ "summary": "In 1997 the computer Deep Blue made a move that made no sense. Years later an engineer said it was a software bug that picked a move at random.",
+ "tags": ["kasparov", "deep blue", "chess", "ibm", "man vs machine", "chess stories", "computer history", "true story"],
+ "sources": [
+  "The bug, the random move after 43 moves of game one, 'it may have made Kasparov misunderstand the capabilities of Deep Blue' (NBC News): https://www.nbcnews.com/tech/tech-news/glitch-may-have-helped-supercomputer-beat-chess-champ-historic-match-flna6206532",
+  "The win of 1996, the rematch, he stood up and left, the suspicion against IBM (TIME): https://time.com/3705316/deep-blue-kasparov/"
+ ],
+ "thumbnail": {"words": [["GENIUS MOVE", "white"], ["OR A BUG?", "yellow"]], "colors": ["#1C4FA0", "#050F26"], "items": [["ka", {"x": -140, "pose": "omg", "face": "scream"}], ["robot", {"x": 200, "y": 0, "s": 1.0}]]},
+ "cast": {
+  "ka": {"base": "suit", "c1": "#26232F", "tie": "#D8262E", "hairc": 0, "s": 1.1},
+  "en": {"base": "man", "c1": "#F4F6FB", "leg": "#26305E", "skin": 0, "hairc": 1, "shades": 0},
+  "e2": {"base": "man", "c1": "#F4F6FB", "leg": "#26305E", "skin": 1, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The chess champion of the world gets scared of a computer. Because of a mistake in its software!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1C4FA0", "#050F26"]}, "hit": "scared", "snd": [["cc0:glitch-soft-1", "scared", 0.9], ["cc0:error-3", "mistake", 0.8]], "items": [
+     ["ka", {"x": -220, "s": 1.12, "pose": [[0, "cross"], ["scared", "omg"]], "face": [[0, "smug"], ["scared", "shock"]]}],
+     ["robot", {"x": 220, "y": 0, "s": 1.25}],
+     ["text", {"s": "ERROR!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "mistake"}]]}]},
+  {"type": "toon", "narration": "{1996|Nineteen ninety-six}. Garry Kasparov plays Deep Blue, a giant computer. The human wins! One year later comes the rematch.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "wins", "snd": [["cc0:success-bell", "wins", 0.8]], "items": [
+     ["ka", {"x": -260, "s": 1.1, "pose": [[0, "think"], ["wins", "arms"]], "face": [[0, "focus"], ["wins", "yell"]]}],
+     ["server", {"x": 240, "y": 0, "s": 1.1}],
+     ["text", {"s": "HUMAN WINS!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "wins"}]]}]},
+  {"type": "toon", "narration": "Game one. After forty-three moves, the computer moves its rook. It makes no sense at all.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "sense", "snd": [["cc0:impact-wood-light", "rook", 0.9], ["cc0:question", "sense", 0.7]], "items": [
+     ["chessboard", {"x": 0, "y": -560, "w": 820, "pos": {"g1": "K", "f2": "P", "g2": "P", "h2": "P", "a7": "R", "g8": "k", "f7": "p", "g7": "p", "h7": "p", "d5": "r", "b4": "q"}, "mv": ["d5", "d1", "rook"], "hl": [["rook", ["d5", "d1"]]]}],
+     ["text", {"s": "HUH?!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "sense"}]]}]},
+  {"type": "toon", "narration": "Kasparov wins the game. But he can't stop thinking. What did this machine see that I didn't see?", "shots": [
+    {"bg": {"place": "room", "wall": "#26305E", "floor": "#141A38"}, "snd": [["cc0:clock-tick", 0.3, 0.7], ["cc0:question", "what", 0.7]], "items": [
+     ["ka", {"x": 0, "s": 1.18, "pose": "think", "face": "worry"}],
+     ["text", {"s": "?", "x": -330, "y": -820, "px": 260, "col": "#6CC4FF", "sw": 0, "pop": 0, "at": "what"}],
+     ["text", {"s": "?", "x": 330, "y": -900, "px": 320, "col": "#6CC4FF", "sw": 0, "pop": 0, "at": "what"}],
+     ["text", {"s": "?", "x": -300, "y": -380, "px": 180, "col": "#6CC4FF", "sw": 0, "pop": 0, "at": "what"}],
+     ["text", {"s": "?", "x": 340, "y": -420, "px": 200, "col": "#6CC4FF", "sw": 0, "pop": 0, "at": "what"}],
+     ["text", {"s": "WHAT DID IT SEE?", "x": 0, "y": -1110, "px": 128, "col": "cap", "pop": 1, "at": "machine"}]]}]},
+  {"type": "toon", "narration": "Then the machine wins game two. He suspects a human is helping it! And in the last game, he walks out. It's over.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": ["human", "over"], "snd": [["cc0:stinger-serious-low", "last", 0.7]], "items": [
+     ["robot", {"x": 250, "y": 0, "s": 1.1}],
+     ["ka", {"x": [["start", -200], ["walks", -200], ["end", -760]], "s": 1.1, "pose": [[0, "omg"], ["human", "point"], ["walks", "walk"]], "face": [[0, "shock"], ["human", "angry"], ["walks", "sad"]]}],
+     ["text", {"s": "HUMAN?!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "human", "to": "over"}],
+     ["text", {"s": "MACHINE WINS", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "over"}]]}]},
+  {"type": "toon", "narration": "Fifteen years later, an engineer talks about that rook. It was a bug! The computer was stuck. So it picked a move at random.", "shots": [
+    {"bg": {"place": "office"}, "hit": "bug", "snd": [["cc0:error-buzz-soft", "bug", 0.8], ["cc0:pop-1", "random", 0.8]], "items": [
+     ["en", {"x": -240, "s": 1.08, "pose": [[0, "phone"], ["bug", "shrug"]], "face": [[0, "flat"], ["bug", "shy"]]}],
+     ["monitor", {"x": 180, "y": -150, "s": 1.25, "show": "code"}],
+     ["text", {"s": "RANDOM!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "random"}]]}]},
+  {"type": "toon", "narration": "He looked for a genius plan. There was none! So next time you're afraid of a clever machine...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1C4FA0", "#050F26"]}, "hit": "none", "snd": [["cc0:stinger-pizzicato-short", "none", 0.8]], "items": [
+     ["robot", {"x": 0, "y": 0, "s": 1.5}],
+     ["text", {"s": "UHM...", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "none"}]]},
+    {"at": "next", "bg": {"place": "plain", "cols": ["#1C4FA0", "#050F26"]}, "items": [
+     ["ka", {"x": -220, "s": 1.12, "pose": "cross", "face": "smug"}],
+     ["robot", {"x": 220, "y": 0, "s": 1.25}]]}]}
+ ]
+}

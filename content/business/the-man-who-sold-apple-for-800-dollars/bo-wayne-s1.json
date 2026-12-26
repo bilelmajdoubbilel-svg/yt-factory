@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-wayne-s1",
+ "title": "He Sold His Share of Apple for 800 DOLLARS #shorts",
+ "summary": "Ronald Wayne was the third founder of Apple. He left after 12 days and got 800 dollars for his 10 percent. Today that share would be worth hundreds of billions.",
+ "tags": ["apple", "steve jobs", "ronald wayne", "business stories", "worst deals ever", "money stories", "true story", "company stories"],
+ "sources": [
+  "10 percent, 12 days, 800 dollars, then 1,500 dollars, the 15,000 dollar loan and the shop that didn't pay, the 2 million dollar contract, his quotes, 75 to 360 billion dollars (Fortune): https://fortune.com/2025/12/12/apple-cofounder-ronald-wayne-sold-10-percent-stake-early-today-worth-400-billion-steve-jobs-steve-wozniak/"
+ ],
+ "thumbnail": {"words": [["SOLD FOR", "white"], ["$800?!", "red"]], "colors": ["#2F9A4F", "#06280F"], "items": [["rw", {"x": -120, "pose": "omg", "face": "scream"}], ["apple", {"x": 190, "y": -180, "s": 0.95}]]},
+ "cast": {
+  "rw": {"base": "man", "c1": "#7A5A3A", "leg": "#3A2A1E", "skin": 0, "hairc": 1, "tash": 1, "s": 1.08},
+  "ro": {"base": "man", "c1": "#5A7A8A", "leg": "#3A3E4E", "skin": 0, "hairc": 5, "tash": 1, "s": 1.05},
+  "jo": {"base": "man", "c1": "#D9A85A", "leg": "#3A5FA8", "skin": 0, "hairc": 1},
+  "wo": {"base": "man", "c1": "#5DB04A", "leg": "#3A5FA8", "skin": 0, "hairc": 1, "w": 1.12, "s": 0.97},
+  "au": {"base": "suit", "c1": "#7A1550", "tie": "#FFD25A", "hairc": 5}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This man owns ten percent of Apple. He sells it. For eight hundred dollars!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A4F", "#06280F"]}, "hit": "eight", "snd": [["cc0:pop-2", "ten", 0.7], ["cc0:coin-clink", "eight", 0.9]], "items": [
+     ["apple", {"x": [["start", 200], ["sells", 200], ["end", 900]], "y": -420, "s": 1.15}],
+     ["rw", {"x": -200, "s": 1.12, "pose": [[0, "arms"], ["sells", "push"]], "face": [[0, "happy"], ["sells", "smug"]]}],
+     ["text", {"s": "10%", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "ten", "to": "eight"}],
+     ["text", {"s": "$800", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "eight"}]]}]},
+  {"type": "toon", "narration": "April {1976|nineteen seventy-six}. Steve Jobs and Steve Wozniak start a computer company. And their friend Ronald Wayne is the adult in the room.", "shots": [
+    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#5A4030"}, "hit": "wayne", "snd": [["cc0:pop-1", "jobs", 0.7], ["cc0:pop-1", "wozniak", 0.7], ["cc0:pop-2", "wayne", 0.7]], "items": [
+     ["jo", {"x": -330, "s": 1, "pose": "wave", "face": "happy"}],
+     ["wo", {"x": -120, "s": 0.97, "pose": "arms", "face": "happy"}],
+     ["rw", {"x": 230, "s": 1.1, "flip": 1, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "41 YEARS OLD", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "adult"}]]}]},
+  {"type": "toon", "narration": "He types up the contract himself. Forty-five percent for each Steve. Ten for him. The name: Apple!", "shots": [
+    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#5A4030"}, "hit": "ten", "snd": [["cc0:keyboard-typing-fast-4s", 0.1, 0.7], ["cc0:pop-2", "apple", 0.8]], "items": [
+     ["rw", {"x": -250, "s": 1.08, "pose": "point", "face": "happy"}],
+     ["paper", {"x": 230, "y": -500, "w": 400, "h": 600, "head": "", "px": 20, "rows": 0}],
+     ["text", {"s": "45%", "x": 230, "y": -640, "px": 130, "col": "#26232F", "sw": 0, "pop": 0, "at": "forty-five"}],
+     ["text", {"s": "45%", "x": 230, "y": -480, "px": 130, "col": "#26232F", "sw": 0, "pop": 0, "at": "each"}],
+     ["text", {"s": "10%", "x": 230, "y": -320, "px": 130, "col": "#D8262E", "sw": 0, "pop": 0, "at": "ten"}],
+     ["apple", {"x": 230, "y": -960, "s": 0.45, "at": "apple", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Then Jobs borrows fifteen thousand dollars. For an order from a shop that's known for not paying!", "shots": [
+    {"bg": {"place": "office"}, "hit": "known", "snd": [["cc0:dry-thud", "fifteen", 0.7]], "items": [
+     ["jo", {"x": -230, "s": 1.05, "pose": "shrug", "face": "smug"}],
+     ["rw", {"x": 230, "s": 1.08, "flip": 1, "pose": [[0, "stand"], ["known", "omg"]], "face": [[0, "worry"], ["known", "shock"]]}],
+     ["text", {"s": "-$15,000", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "fifteen"}]]}]},
+  {"type": "toon", "narration": "And Wayne has a house. A car. Savings! If this goes wrong, he pays. So after twelve days, he's out.", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "hit": "twelve", "snd": [["cc0:pop-1", "house", 0.8], ["cc0:pop-1", "car", 0.8], ["cc0:dry-thud", "out", 0.8]], "items": [
+     ["house", {"x": -280, "y": 0, "s": 0.85, "at": "house", "pop": 1}],
+     ["car", {"x": 170, "y": 0, "s": 0.85, "at": "car", "pop": 1}],
+     ["rw", {"x": [["start", -20], ["twelve", -20], ["end", 700]], "s": 1.02, "pose": [[0, "stand"], ["twelve", "walk"]], "face": "worry"}],
+     ["text", {"s": "12 DAYS", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "twelve"}]]}]},
+  {"type": "toon", "narration": "Today, his ten percent could be worth over three hundred billion dollars. Billion! Even the old contract sold for two million.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "billion", "snd": [["cc0:riser-short-2s", "could", 0.6], ["cc0:cash-register-cha-ching", "billion", 0.9]], "items": [
+     ["apple", {"x": 0, "y": -330, "s": [["start", 0.5], ["billion", 2.1]]}],
+     ["num", {"v": [["ten", 800], ["billion", 300000000000]], "fmt": "$#", "x": 0, "y": -1110, "px": 115, "at": "ten", "hold": 1, "col": "good"}]]}]},
+  {"type": "toon", "narration": "But he says he'd probably be the richest man in the cemetery. So, is it really the worst deal ever?", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "snd": [["cc0:stinger-pizzicato-short", "cemetery", 0.7]], "items": [
+     ["ro", {"x": 0, "s": 1.12, "pose": "shrug", "face": "happy"}],
+     ["text", {"s": "RELAXED.", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "richest"}]]},
+    {"at": "so", "bg": {"place": "plain", "cols": ["#2F9A4F", "#06280F"]}, "items": [
+     ["apple", {"x": 200, "y": -420, "s": 1.15}],
+     ["rw", {"x": -200, "s": 1.12, "pose": "arms", "face": "happy"}]]}]}
+ ]
+}

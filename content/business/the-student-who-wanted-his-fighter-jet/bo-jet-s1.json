@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-jet-s1",
+ "title": "He Sent Pepsi a Check. And Asked for His FIGHTER JET. #shorts",
+ "summary": "A 1996 Pepsi ad showed a fighter jet for 7 million points. A student found the loophole, sent more than 700,000 dollars and ended up in court.",
+ "tags": ["pepsi", "harrier jet", "pepsi points", "business stories", "marketing fail", "true story", "funny lawsuits", "company stories"],
+ "sources": [
+  "The ad, 7,000,000 points at 10 cents each, the check of 700,008.50 dollars with 15 labels, the 37.4 million dollar jet, the court's reasons, 700 million points (Wikipedia, Leonard v. Pepsico): https://en.wikipedia.org/wiki/Leonard_v._Pepsico,_Inc."
+ ],
+ "thumbnail": {"words": [["WHERE IS", "white"], ["MY JET?!", "yellow"]], "colors": ["#1D62D8", "#061A44"], "items": [["st", {"x": -120, "pose": "omg", "face": "yell"}], ["jet", {"x": 130, "y": -215, "s": 0.62}]]},
+ "cast": {
+  "st": {"base": "man", "c1": "#3FC1A5", "leg": "#26305E", "skin": 0, "hairc": 1, "s": 1.08},
+  "bs": {"base": "suit", "c1": "#26305E", "tie": "#D8262E", "hairc": 5, "s": 1.05},
+  "ju": {"base": "man", "c1": "#26232F", "leg": "#26232F", "skin": 0, "hairc": 5, "s": 1.05},
+  "kd": {"base": "kid", "c1": "#FFD23A", "skin": 0, "hairc": 2}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A student sends Pepsi a check. And writes: I'd like my fighter jet, please!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1D62D8", "#061A44"]}, "hit": "jet", "snd": [["cc0:paper-handle-1", 0.1, 0.8], ["cc0:whoosh-long-2s", "fighter", 0.9]], "items": [
+     ["jet", {"x": [["fighter", -900], ["please", 60]], "y": -930, "s": 1.05}],
+     ["st", {"x": -120, "s": 1.12, "pose": [[0, "hold"], ["fighter", "up"]], "face": [[0, "smug"], ["fighter", "yell"]]}],
+     ["paper", {"x": 170, "y": -420, "w": 250, "h": 280, "head": "PEPSI", "px": 62, "rows": 3, "to": "fighter"}]]}]},
+  {"type": "toon", "narration": "{1996|Nineteen ninety-six}. In an ad, you collect points. For a T-shirt. For a jacket. And at the end, a kid flies to school. In a jet!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3FA0E8", "#CDEBFA"]}, "hit": "jet", "snd": [["cc0:pop-1", "t-shirt", 0.8], ["cc0:pop-1", "jacket", 0.8], ["cc0:whoosh-long-2s", "end", 0.8]], "items": [
+     ["shirt", {"x": -250, "y": -560, "s": 0.8, "at": "t-shirt", "pop": 1, "to": "end"}],
+     ["shirt", {"x": 250, "y": -560, "s": 0.8, "c1": "#26232F", "at": "jacket", "pop": 1, "to": "end"}],
+     ["jet", {"x": [["end", -700], ["jet", 0]], "y": -560, "s": 1.15, "at": "end"}],
+     ["kd", {"x": 0, "s": 1, "pose": "arms", "face": "yell"}],
+     ["text", {"s": "COLLECT POINTS!", "x": 0, "y": -1110, "px": 130, "col": "cap", "pop": 1, "at": "points", "to": "kid"}],
+     ["text", {"s": "7,000,000!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "kid"}]]}]},
+  {"type": "toon", "narration": "Seven million points! Impossible, right? But John Leonard reads the rules. You can also buy points. For ten cents each!", "shots": [
+    {"bg": {"place": "room", "wall": "#4E5B74", "floor": "#3A4254"}, "hit": "buy", "snd": [["cc0:paper-handle-1", 0.2, 0.7], ["cc0:success-1", "buy", 0.8]], "items": [
+     ["st", {"x": -180, "s": 1.1, "pose": [[0, "think"], ["buy", "up"]], "face": [[0, "focus"], ["buy", "shock"]]}],
+     ["paper", {"x": 240, "y": -560, "w": 360, "h": 440, "head": "RULES", "px": 88, "rows": 6}],
+     ["text", {"s": "10 CENTS!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "He does the math. Seven hundred thousand dollars, for a jet worth over thirty-seven million!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#15603A", "#052414"]}, "hit": ["thousand", "thirty-seven"], "snd": [["cc0:cash-register-cha-ching", "thousand", 0.8]], "items": [
+     ["moneybag", {"x": -280, "y": 0, "s": 0.6}],
+     ["jet", {"x": 160, "y": -240, "s": 0.85}],
+     ["num", {"v": [["seven", 0], ["thousand", 700000]], "fmt": "$#", "x": 0, "y": -1110, "px": 190, "at": "seven", "to": "thirty-seven", "col": "cap"}],
+     ["text", {"s": "$37,400,000", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "thirty-seven"}]]}]},
+  {"type": "toon", "narration": "So he finds investors, and really sends the money. Pepsi answers: that was a joke! And he goes to court.", "shots": [
+    {"bg": {"place": "office"}, "hit": "joke", "snd": [["cc0:stinger-pizzicato-short", "joke", 0.8]], "items": [
+     ["bs", {"x": -230, "s": 1.08, "pose": [[0, "read"], ["joke", "shrug"]], "face": [[0, "shock"], ["joke", "worry"]]}],
+     ["st", {"x": 240, "s": 1.02, "flip": 1, "pose": [[0, "point"], ["court", "cross"]], "face": [[0, "happy"], ["joke", "angry"]]}],
+     ["text", {"s": "A JOKE?!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "joke"}]]}]},
+  {"type": "toon", "narration": "The judge thinks about it. A jet? For school? No sensible person would believe that! Leonard loses.", "shots": [
+    {"bg": {"place": "court"}, "hit": "loses", "snd": [["cc0:impact-wood-light", "loses", 1]], "items": [
+     ["ju", {"x": -150, "s": 1.12, "pose": [[0, "think"], ["no", "point"]], "face": [[0, "focus"], ["no", "flat"]]}],
+     ["gavel", {"x": 270, "y": -150, "s": 0.95, "hit": "loses"}],
+     ["text", {"s": "NO JET.", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "loses"}]]}]},
+  {"type": "toon", "narration": "And Pepsi? It changes the ad. Now the jet costs a hundred times more: seven hundred million points! So don't be surprised when...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1D62D8", "#061A44"]}, "hit": "million", "snd": [["cc0:riser-short-2s", "hundred", 0.6], ["cc0:pop-2", "million", 0.8]], "items": [
+     ["jet", {"x": 0, "y": -420, "s": 1.3}],
+     ["num", {"v": [["seven", 7000000], ["million", 700000000]], "fmt": "#", "x": 0, "y": -1110, "px": 145, "at": "seven", "hold": 1}]]},
+    {"at": "don't", "bg": {"place": "plain", "cols": ["#1D62D8", "#061A44"]}, "items": [
+     ["jet", {"x": 60, "y": -930, "s": 1.05}],
+     ["st", {"x": -120, "s": 1.12, "pose": "hold", "face": "smug"}],
+     ["paper", {"x": 170, "y": -420, "w": 250, "h": 280, "head": "PEPSI", "px": 62, "rows": 3}]]}]}
+ ]
+}

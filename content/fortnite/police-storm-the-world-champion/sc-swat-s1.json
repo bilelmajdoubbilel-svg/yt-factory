@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-swat-s1",
+ "title": "The Fortnite Champion Is Live. Then the POLICE Arrive. #shorts",
+ "summary": "Two weeks after winning 3 million dollars, Kyle 'Bugha' Giersdorf was swatted while streaming. A police officer from his own neighborhood recognised him.",
+ "tags": ["fortnite", "bugha", "fortnite world cup", "swatting", "gaming stories", "fortnite stories", "esports stories", "true story"],
+ "sources": [
+  "The false call, armed police, about 30 minutes, the officer from the neighborhood, his words (NBC News): https://www.nbcnews.com/news/us-news/fortnite-world-champion-kyle-bugha-giersdorf-swatted-during-livestream-n1041736",
+  "The stream goes on without him, the 3 million dollar title at 16 (PC Gamer): https://www.pcgamer.com/fortnites-16-year-old-solo-champion-was-swatted-during-a-stream"
+ ],
+ "thumbnail": {"words": [["POLICE!", "red"], ["WHILE LIVE", "white"]], "colors": ["#2A3FA8", "#070B2A"], "items": [["ky", {"x": -60, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "ky": {"base": "man", "c1": "#8E6BFF", "leg": "#26232F", "skin": 0, "hairc": 0, "hat": "headset", "s": 1.05},
+  "o1": {"base": "cop", "s": 1.05, "hat": "cap", "hatc": "#26305E", "skin": 0, "hairc": 0},
+  "o2": {"base": "cop", "s": 1.05, "hat": "cap", "hatc": "#26305E", "skin": 3, "hairc": 0},
+  "da": {"base": "man", "c1": "#5A7A8A", "skin": 0, "hairc": 1},
+  "t1": {"base": "man", "c1": "#3FC1A5", "leg": "#26232F", "skin": 0, "hairc": 2, "hat": "headset"},
+  "t2": {"base": "man", "c1": "#FF8A3A", "leg": "#26232F", "skin": 2, "hairc": 0, "hat": "headset"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The world champion of Fortnite is live on the internet. Suddenly, armed police surround his house!", "shots": [
+    {"bg": {"place": "den"}, "hit": "armed", "snd": [["cc0:alert-soft", "armed", 0.9]], "items": [
+     ["glow", {"x": 0, "y": -800, "size": 900, "col": "80,120,255", "at": "armed"}],
+     ["ky", {"x": -240, "s": 1.12, "pose": [[0, "hold"], ["suddenly", "omg"]], "face": [[0, "focus"], ["suddenly", "shock"]]}],
+     ["group", {"x": 150, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "island"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["text", {"s": "LIVE", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "live", "to": "suddenly"}],
+     ["text", {"s": "POLICE!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "armed"}]]}]},
+  {"type": "toon", "narration": "August {2019|twenty nineteen}. Kyle Giersdorf, known as Bugha, is sixteen. Two weeks ago, he won three million dollars!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "three", "snd": [["crowd", 0, 0.7], ["cc0:stinger-win-brass", "won", 0.7]], "items": [
+     ["ky", {"x": -60, "s": 1.12, "pose": "arms", "face": "yell"}],
+     ["moneybag", {"x": 270, "y": 0, "s": 0.9}],
+     ["confetti", {}],
+     ["text", {"s": "$3,000,000", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "He's playing at home with two friends. Thousands are watching. Then his dad walks in: the police are here. With guns!", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:dry-thud", "walks", 0.8]], "items": [
+     ["group", {"x": 230, "y": 0, "s": 1, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "island"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ky", {"x": -40, "s": 1.05, "pose": [[0, "hold"], ["guns", "shrug"]], "face": [[0, "focus"], ["dad", "shock"]]}],
+     ["da", {"x": [["dad", -640], ["walks", -340]], "s": 1.05, "pose": [[0, "walk"], ["police", "omg"]], "face": "worry", "at": "dad"}]]}]},
+  {"type": "toon", "narration": "Somebody called them. And lied. He pretended to be Kyle, and said he had killed his father!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A0A14", "#0A0206"]}, "hit": "lied", "snd": [["cc0:stinger-serious-low", "pretended", 0.8]], "items": [
+     ["man", {"x": 0, "s": 1.18, "pose": "phone", "face": "smug", "c1": "#15121E", "leg": "#15121E"}],
+     ["text", {"s": "A LIE!", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "lied"}]]}]},
+  {"type": "toon", "narration": "That's called swatting. It's a crime. And it's dangerous: the officers expect a killer behind that door.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "snd": [["cc0:clock-tick", "behind", 0.8]], "items": [
+     ["house", {"x": 170, "y": 0, "s": 1.25}],
+     ["o1", {"x": -330, "s": 1.02, "pose": "stand", "face": "focus"}],
+     ["o2", {"x": -150, "s": 1.02, "pose": "point", "face": "focus"}],
+     ["text", {"s": "A CRIME!", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "crime"}]]}]},
+  {"type": "toon", "narration": "Then comes the lucky part. One of the officers lives in the neighborhood. He knows this face! That's the Fortnite kid!", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "hit": "knows", "snd": [["cc0:success-1", "knows", 0.8]], "items": [
+     ["house", {"x": 330, "y": 0, "s": 1}],
+     ["o2", {"x": -260, "s": 1.05, "pose": [[0, "stand"], ["knows", "point"]], "face": [[0, "focus"], ["knows", "shock"]]}],
+     ["ky", {"x": 60, "s": 1.05, "flip": 1, "pose": "up", "face": "worry"}],
+     ["text", {"s": "IT'S BUGHA!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "fortnite"}]]}]},
+  {"type": "toon", "narration": "Everybody's safe. Half an hour later, he sits down again. And he keeps playing! So if you're watching a stream and hear a knock...", "shots": [
+    {"bg": {"place": "den"}, "hit": "again", "snd": [["cc0:keyboard-typing-1s", "again", 0.8], ["cc0:dry-thud", "knock", 0.9]], "items": [
+     ["ky", {"x": -240, "s": 1.12, "pose": "hold", "face": "happy"}],
+     ["group", {"x": 150, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "island"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["text", {"s": "30 MINUTES", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "half"}]]}]}
+ ]
+}
