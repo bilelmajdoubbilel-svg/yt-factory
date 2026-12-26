@@ -5,80 +5,927 @@
  "id": "bg-og-s1",
  "title": "His Teammates Quit. 3 Months Later His Team Won 11 MILLION. #shorts",
  "summary": "Two teammates left OG for a rival in 2018. The rest found a player almost nobody knew, went through the qualifiers, beat the old friends and won The International.",
- "tags": ["dota 2", "og", "n0tail", "ti8", "the international", "topson", "esports stories", "gaming stories"],
+ "tags": [
+  "dota 2",
+  "og",
+  "n0tail",
+  "ti8",
+  "the international",
+  "topson",
+  "esports stories",
+  "gaming stories"
+ ],
  "sources": [
   "The two who left for Evil Geniuses, the qualifiers, the win against them, a Cinderella story (Vice): https://www.vice.com/en/article/this-year-dota-2-gave-us-a-cinderella-story-for-the-ages",
   "The final against PSG.LGD, 3 to 2 after 1 to 2 (PC Gamer): https://www.pcgamer.com/the-international-2018-dota-2-results-og-vs-psg",
   "The new player's earnings before and after, more than 11 million dollars (WIN.gg): https://win.gg/news/how-the-underdogs-at-og-won-dollar-11-million/"
  ],
- "thumbnail": {"words": [["HIS FRIENDS QUIT", "white"], ["THEY WON $11M", "yellow"]], "colors": ["#C8322B", "#2C0806"], "items": [["no", {"x": -120, "pose": "arms", "face": "yell"}], ["moneybag", {"x": 215, "y": -215, "s": 0.8}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "HIS FRIENDS QUIT",
+    "white"
+   ],
+   [
+    "THEY WON $11M",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#C8322B",
+   "#2C0806"
+  ],
+  "items": [
+   [
+    "no",
+    {
+     "x": -120,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ],
+   [
+    "moneybag",
+    {
+     "x": 215,
+     "y": -215,
+     "s": 0.8
+    }
+   ]
+  ]
+ },
  "cast": {
-  "no": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 2, "s": 1.06},
-  "je": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
-  "e1": {"base": "man", "c1": "#3A5BD0", "leg": "#26232F", "hat": "headset", "num": "7", "numc": "#F4F6FB", "skin": 0, "hairc": 2},
-  "e2": {"base": "man", "c1": "#3A5BD0", "leg": "#26232F", "hat": "headset", "num": "8", "numc": "#F4F6FB", "skin": 3, "hairc": 0},
-  "tp": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
-  "an": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "4", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
-  "ce": {"base": "man", "c1": "#2F9A6A", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 0, "hairc": 0}
+  "no": {
+   "base": "man",
+   "c1": "#2F9A6A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.06
+  },
+  "je": {
+   "base": "man",
+   "c1": "#2F9A6A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1
+  },
+  "e1": {
+   "base": "man",
+   "c1": "#3A5BD0",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "7",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2
+  },
+  "e2": {
+   "base": "man",
+   "c1": "#3A5BD0",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "8",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0
+  },
+  "tp": {
+   "base": "man",
+   "c1": "#2F9A6A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1
+  },
+  "an": {
+   "base": "man",
+   "c1": "#2F9A6A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "4",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "ce": {
+   "base": "man",
+   "c1": "#2F9A6A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "5",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "His teammates quit on him. Three months later, he beats them. And his team wins eleven million dollars!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "wins", "snd": [["cc0:whoosh-medium-1s", 0.1, 0.7], ["cc0:stinger-win-brass", "wins", 0.8]], "items": [
-     ["e1", {"x": [["start", -300], ["three", -700]], "s": 0.95, "flip": 1, "pose": "walk", "face": "smug"}],
-     ["e2", {"x": [["start", -120], ["three", -560]], "s": 0.95, "flip": 1, "pose": "walk", "face": "flat"}],
-     ["no", {"x": 230, "s": 1.08, "pose": [[0, "omg"], ["beats", "hips"], ["wins", "arms"]], "face": [[0, "sad"], ["beats", "smug"], ["wins", "yell"]]}],
-     ["moneybag", {"x": -140, "y": 0, "s": 1.25, "at": "wins", "drop": 1}],
-     ["text", {"s": "$11 MILLION", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "eleven"}]]}]},
-  {"type": "toon", "narration": "May {2018|twenty eighteen}. The game: Dota two. The player: Notail, from the team OG. Then two of his guys leave. For a rival!", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "hit": "leave", "snd": [["cc0:dry-thud", "leave", 0.8]], "items": [
-     ["no", {"x": -250, "s": 1.05, "pose": [[0, "stand"], ["leave", "omg"]], "face": [[0, "happy"], ["leave", "shock"]]}],
-     ["e1", {"x": [["start", 110], ["leave", 110], ["end", 720]], "s": 0.95, "pose": [[0, "stand"], ["leave", "walk"]], "face": "smug"}],
-     ["e2", {"x": [["start", 290], ["leave", 290], ["end", 900]], "s": 0.95, "pose": [[0, "stand"], ["leave", "walk"]], "face": "flat"}],
-     ["text", {"s": "BYE!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "leave"}]]}]},
-  {"type": "toon", "narration": "The biggest tournament of the year is close. And he doesn't even have a full team!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "full", "snd": [["cc0:question", "full", 0.7]], "items": [
-     ["no", {"x": -330, "s": 0.95, "pose": "shrug", "face": "worry"}],
-     ["je", {"x": -160, "s": 0.95, "pose": "think", "face": "worry"}],
-     ["text", {"s": "?", "x": 20, "y": -330, "px": 300, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "doesn't"}],
-     ["text", {"s": "?", "x": 190, "y": -330, "px": 300, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "doesn't"}],
-     ["text", {"s": "?", "x": 360, "y": -330, "px": 300, "col": "#FFD23A", "sw": 0, "pop": 0, "at": "doesn't"}],
-     ["text", {"s": "2 OUT OF 5", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "full"}]]}]},
-  {"type": "toon", "narration": "One comes back from a break. The coach has to play himself! And Topson? Hardly anyone knows him. Career earnings: about four thousand dollars.", "shots": [
-    {"bg": {"place": "esport"}, "hit": ["coach", "topson"], "snd": [["cc0:pop-1", "coach", 0.8], ["cc0:pop-2", "topson", 0.8]], "items": [
-     ["an", {"x": -300, "s": 0.95, "pose": "wave", "face": "happy"}],
-     ["ce", {"x": -100, "s": 0.95, "pose": "shrug", "face": "shock", "at": "coach", "pop": 1}],
-     ["tp", {"x": 200, "s": 1.08, "flip": 1, "pose": "wave", "face": "shy", "at": "topson", "pop": 1}],
-     ["text", {"s": "WHO?", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "hardly", "to": "four"}],
-     ["text", {"s": "$4,000", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "four"}]]}]},
-  {"type": "toon", "narration": "One ranking puts them last! But they win. And win. Until they meet the old friends.", "shots": [
-    {"bg": {"place": "esport"}, "hit": "old", "snd": [["crowd", 0.1, 0.7], ["cc0:stinger-pizzicato-short", "old", 0.8]], "items": [
-     ["no", {"x": -300, "s": 1, "pose": "cross", "face": "focus"}],
-     ["tp", {"x": -130, "s": 0.92, "pose": "hips", "face": "smug"}],
-     ["e1", {"x": 300, "s": 1, "flip": 1, "pose": [[0, "cross"], ["friends", "shrug"]], "face": [[0, "smug"], ["friends", "shock"]]}],
-     ["e2", {"x": 130, "s": 0.92, "flip": 1, "pose": "stand", "face": "worry"}],
-     ["text", {"s": "AWKWARD!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "old"}]]}]},
-  {"type": "toon", "narration": "Two to one. The old friends are out! And the final? One to two down. They turn it around. World champions!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "two", "snd": [["cc0:success-bell", "two", 0.8]], "items": [
-     ["e1", {"x": -250, "s": 1, "pose": "sad", "face": "sad"}],
-     ["e2", {"x": -60, "s": 0.95, "pose": "omg", "face": "shock"}],
-     ["no", {"x": 260, "s": 1.05, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["text", {"s": "2 : 1", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "two"}]]},
-    {"at": "final", "bg": {"place": "esport"}, "hit": "world", "snd": [["crowd", "world", 0.9]], "items": [
-     ["no", {"x": 0, "s": 1.06, "pose": "arms", "face": "yell"}],
-     ["tp", {"x": -230, "s": 0.95, "pose": "arms", "face": "shock"}],
-     ["an", {"x": 230, "s": 0.95, "flip": 1, "pose": "arms", "face": "happy"}],
-     ["ce", {"x": -410, "s": 0.88, "pose": "arms", "face": "yell"}],
-     ["je", {"x": 410, "s": 0.88, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["confetti", {"at": "world"}],
-     ["num", {"v": [["one", 1], ["around", 3]], "fmt": "# : 2", "x": 0, "y": -1110, "px": 290, "at": "one", "hold": 1, "col": "good"}]]}]},
-  {"type": "toon", "narration": "Topson goes from four thousand dollars to over two million! So before you quit on a friend, wait three months.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "million", "snd": [["cc0:cash-register-cha-ching", "million", 0.9]], "items": [
-     ["tp", {"x": -230, "s": 1.1, "pose": [[0, "stand"], ["million", "arms"]], "face": [[0, "shock"], ["million", "yell"]]}],
-     ["moneybag", {"x": 200, "y": 0, "s": [["start", 0.3], ["million", 1.3]]}],
-     ["num", {"v": [["four", 4000], ["million", 2000000]], "fmt": "$#", "x": 0, "y": -1110, "px": 165, "at": "four", "hold": 1, "col": "good"}]]},
-    {"at": "before", "bg": {"place": "esport"}, "items": [
-     ["e1", {"x": -300, "s": 0.95, "flip": 1, "pose": "walk", "face": "smug"}],
-     ["e2", {"x": -120, "s": 0.95, "flip": 1, "pose": "walk", "face": "flat"}],
-     ["no", {"x": 230, "s": 1.08, "pose": "cross", "face": "smug"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "His teammates quit on him. Three months later, he beats them. And his team wins eleven million dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "wins",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       0.1,
+       0.7
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "wins",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "e1",
+       {
+        "x": [
+         [
+          "start",
+          -300
+         ],
+         [
+          "three",
+          -700
+         ]
+        ],
+        "s": 0.95,
+        "flip": 1,
+        "pose": "walk",
+        "face": "smug"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": [
+         [
+          "start",
+          -120
+         ],
+         [
+          "three",
+          -560
+         ]
+        ],
+        "s": 0.95,
+        "flip": 1,
+        "pose": "walk",
+        "face": "flat"
+       }
+      ],
+      [
+       "no",
+       {
+        "x": 230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "beats",
+          "hips"
+         ],
+         [
+          "wins",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "beats",
+          "smug"
+         ],
+         [
+          "wins",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": -140,
+        "y": 0,
+        "s": 1.25,
+        "at": "wins",
+        "drop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$11 MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "eleven"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "May {2018|twenty eighteen}. The game: Dota two. The player: Notail, from the team OG. Then two of his guys leave. For a rival!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "leave",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "leave",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "no",
+       {
+        "x": -250,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "leave",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "leave",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": [
+         [
+          "start",
+          110
+         ],
+         [
+          "leave",
+          110
+         ],
+         [
+          "end",
+          720
+         ]
+        ],
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "leave",
+          "walk"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": [
+         [
+          "start",
+          290
+         ],
+         [
+          "leave",
+          290
+         ],
+         [
+          "end",
+          900
+         ]
+        ],
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "leave",
+          "walk"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "leave"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The biggest tournament of the year is close. And he doesn't even have a full team!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "full",
+     "snd": [
+      [
+       "cc0:question",
+       "full",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "no",
+       {
+        "x": -330,
+        "s": 0.95,
+        "pose": "shrug",
+        "face": "worry"
+       }
+      ],
+      [
+       "je",
+       {
+        "x": -160,
+        "s": 0.95,
+        "pose": "think",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "x": 20,
+        "y": -330,
+        "px": 300,
+        "col": "#FFD23A",
+        "sw": 0,
+        "pop": 0,
+        "at": "doesn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "x": 190,
+        "y": -330,
+        "px": 300,
+        "col": "#FFD23A",
+        "sw": 0,
+        "pop": 0,
+        "at": "doesn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "x": 360,
+        "y": -330,
+        "px": 300,
+        "col": "#FFD23A",
+        "sw": 0,
+        "pop": 0,
+        "at": "doesn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 OUT OF 5",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "full"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One comes back from a break. The coach has to play himself! And Topson? Hardly anyone knows him. Career earnings: about four thousand dollars.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": [
+      "coach",
+      "topson"
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "coach",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "topson",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "an",
+       {
+        "x": -300,
+        "s": 0.95,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "ce",
+       {
+        "x": -100,
+        "s": 0.95,
+        "pose": "shrug",
+        "face": "shock",
+        "at": "coach",
+        "pop": 1
+       }
+      ],
+      [
+       "tp",
+       {
+        "x": 200,
+        "s": 1.08,
+        "flip": 1,
+        "pose": "wave",
+        "face": "shy",
+        "at": "topson",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO?",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "hardly",
+        "to": "four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$4,000",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "four"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One ranking puts them last! But they win. And win. Until they meet the old friends.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "old",
+     "snd": [
+      [
+       "crowd",
+       0.1,
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "old",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "no",
+       {
+        "x": -300,
+        "s": 1,
+        "pose": "cross",
+        "face": "focus"
+       }
+      ],
+      [
+       "tp",
+       {
+        "x": -130,
+        "s": 0.92,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 300,
+        "s": 1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "friends",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "friends",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 130,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "stand",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AWKWARD!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "old"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Two to one. The old friends are out! And the final? One to two down. They turn it around. World champions!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "two",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "two",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "e1",
+       {
+        "x": -250,
+        "s": 1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": -60,
+        "s": 0.95,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "no",
+       {
+        "x": 260,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "final",
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "world",
+     "snd": [
+      [
+       "crowd",
+       "world",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "no",
+       {
+        "x": 0,
+        "s": 1.06,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "tp",
+       {
+        "x": -230,
+        "s": 0.95,
+        "pose": "arms",
+        "face": "shock"
+       }
+      ],
+      [
+       "an",
+       {
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "ce",
+       {
+        "x": -410,
+        "s": 0.88,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "je",
+       {
+        "x": 410,
+        "s": 0.88,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "world"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "one",
+          1
+         ],
+         [
+          "around",
+          3
+         ]
+        ],
+        "fmt": "# : 2",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "at": "one",
+        "hold": 1,
+        "col": "good"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Topson goes from four thousand dollars to over two million! So before you quit on a friend, wait three months.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": "million",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "tp",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "million",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "million",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 200,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          0.3
+         ],
+         [
+          "million",
+          1.3
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "four",
+          4000
+         ],
+         [
+          "million",
+          2000000
+         ]
+        ],
+        "fmt": "$#",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "at": "four",
+        "hold": 1,
+        "col": "good"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "before",
+     "bg": {
+      "place": "esport"
+     },
+     "items": [
+      [
+       "e1",
+       {
+        "x": -300,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "walk",
+        "face": "smug"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": -120,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "walk",
+        "face": "flat"
+       }
+      ],
+      [
+       "no",
+       {
+        "x": 230,
+        "s": 1.08,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-og-s1.narrator.mp3",
+  "words": "bg-og-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
