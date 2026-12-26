@@ -5,55 +5,665 @@
  "id": "bc-clown-s1",
  "title": "The F1 Champion Led the Race. Then His Car VANISHED. #shorts",
  "summary": "In January 2023 Max Verstappen led the virtual 24 Hours of Le Mans until his car was disconnected. He called the race a clown show and quit.",
- "tags": ["max verstappen", "f1", "le mans virtual", "sim racing", "rage quit", "gaming stories", "racing stories", "esports"],
+ "tags": [
+  "max verstappen",
+  "f1",
+  "le mans virtual",
+  "sim racing",
+  "rage quit",
+  "gaming stories",
+  "racing stories",
+  "esports"
+ ],
  "sources": [
   "The lead, the disconnected cars, the security breach, the rule that needs four cars, 14th place, 'a clown show', 'game over' (Motor Sport Magazine): https://www.motorsportmagazine.com/articles/e-sports/esports/frustrated-verstappen-brands-virtual-le-mans-a-clown-show-was-it-justified"
  ],
- "thumbnail": {"words": [["CLOWN SHOW!", "yellow"], ["HE QUITS", "white"]], "colors": ["#D8262E", "#3A0408"], "items": [["mv", {"x": -130, "pose": "omg", "face": "yell"}], ["wheel", {"x": 190, "y": -190, "s": 0.95, "hub": "#1C2F6B"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "CLOWN SHOW!",
+    "yellow"
+   ],
+   [
+    "HE QUITS",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#D8262E",
+   "#3A0408"
+  ],
+  "items": [
+   [
+    "mv",
+    {
+     "x": -130,
+     "pose": "omg",
+     "face": "yell"
+    }
+   ],
+   [
+    "wheel",
+    {
+     "x": 190,
+     "y": -190,
+     "s": 0.95,
+     "hub": "#1C2F6B"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "mv": {"base": "man", "c1": "#1C2F6B", "leg": "#1C2F6B", "skin": 0, "hairc": 2, "s": 1.1},
-  "tm": {"base": "man", "c1": "#1C2F6B", "leg": "#1C2F6B", "skin": 0, "hairc": 0},
-  "of": {"base": "suit", "c1": "#26232F", "tie": "#D8262E", "hairc": 5, "s": 1.05}
+  "mv": {
+   "base": "man",
+   "c1": "#1C2F6B",
+   "leg": "#1C2F6B",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.1
+  },
+  "tm": {
+   "base": "man",
+   "c1": "#1C2F6B",
+   "leg": "#1C2F6B",
+   "skin": 0,
+   "hairc": 0
+  },
+  "of": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#D8262E",
+   "hairc": 5,
+   "s": 1.05
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The Formula One world champion is leading. Suddenly, his car disappears. Disconnected!", "shots": [
-    {"bg": {"place": "track"}, "hit": "disappears", "snd": [["cc0:whoosh-long-2s", 0.1, 0.8], ["cc0:glitch-soft-1", "disappears", 1]], "items": [
-     ["proto", {"x": [["start", -500], ["suddenly", 60]], "y": 60, "s": 1.05, "col": "#1C2F6B", "num": "1", "to": "disappears"}],
-     ["smoke", {"x": 60, "y": -60, "s": 0.8, "at": "disappears"}],
-     ["text", {"s": "P1", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "leading", "to": "disappears"}],
-     ["text", {"s": "WHERE IS HE?!", "x": 0, "y": -1110, "px": 140, "col": "bad", "pop": 1, "at": "disappears"}]]}]},
-  {"type": "toon", "narration": "January {2023|twenty twenty-three}. The twenty-four hours of Le Mans. But on the computer! Max Verstappen really wants to win this.", "shots": [
-    {"bg": {"place": "den"}, "snd": [["cc0:clock-tick", "hours", 0.8]], "items": [
-     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["mv", {"x": -230, "s": 1.1, "pose": "hold", "face": "focus"}],
-     ["text", {"s": "24 HOURS", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "twenty-four"}],
-     ["clock", {"x": 310, "y": -840, "size": 110, "min": [["start", 0], ["end", 18]]}]]}]},
-  {"type": "toon", "narration": "In the middle of the night, seven cars vanish at once. The server! The race is stopped.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#D8262E", "#2A0408"]}, "hit": "server", "snd": [["cc0:glitch-soft-2", "vanish", 0.9], ["cc0:alert-soft", "stopped", 0.8]], "items": [
-     ["server", {"x": 0, "y": 0, "s": 1.15, "shake": ["server", 7, 1]}],
-     ["smoke", {"x": 60, "y": -560, "s": 0.9, "at": "server"}],
-     ["text", {"s": "ERROR!", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "server"}]]}]},
-  {"type": "toon", "narration": "Then it hits Max. In the lead! The seven others got their laps back. He doesn't. You need at least four lost cars for that.", "shots": [
-    {"bg": {"place": "office", "time": "night"}, "hit": "doesn't", "snd": [["cc0:error-1", "doesn't", 0.8]], "items": [
-     ["of", {"x": 230, "s": 1.05, "flip": 1, "pose": "shrug", "face": "flat"}],
-     ["mv", {"x": -220, "s": 1.12, "pose": [[0, "omg"], ["doesn't", "point"]], "face": [[0, "shock"], ["doesn't", "angry"]]}],
-     ["text", {"s": "NOPE.", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "doesn't"}]]}]},
-  {"type": "toon", "narration": "From first to fourteenth. Now he's really angry. You cannot call this an event, he says. A clown show!", "shots": [
-    {"bg": {"place": "den"}, "hit": "clown", "snd": [["cc0:stinger-pizzicato-short", "clown", 0.9]], "items": [
-     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["mv", {"x": -230, "s": 1.12, "pose": [[0, "stand"], ["clown", "up"]], "face": [[0, "angry"], ["clown", "yell"]]}],
-     ["num", {"v": [["first", 1], ["fourteenth", 14]], "fmt": "P#", "x": 0, "y": -1110, "px": 300, "at": "first", "to": "clown", "hold": 1, "col": "bad"}],
-     ["text", {"s": "CLOWN SHOW!", "x": 0, "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "clown"}]]}]},
-  {"type": "toon", "narration": "He drives into the pits and gets out. That's it. Game over!", "shots": [
-    {"bg": {"place": "track"}, "hit": "over", "snd": [["cc0:switch-1", "over", 0.9]], "items": [
-     ["proto", {"x": 250, "y": 20, "s": 0.85, "col": "#1C2F6B", "num": "1"}],
-     ["mv", {"x": [["start", -60], ["end", -640]], "s": 1.08, "flip": 1, "pose": "walk", "face": "angry"}],
-     ["text", {"s": "GAME OVER", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "game"}]]}]},
-  {"type": "toon", "narration": "So the fastest man in the world was stopped by the thing that stops all of us. A bad connection! Because even if...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#26232F", "#0B0A12"]}, "hit": "connection", "snd": [["cc0:error-buzz-soft", "connection", 0.8]], "items": [
-     ["monitor", {"x": 0, "y": -230, "z": 1.8, "show": "words", "px": 52, "cols": ["#3A4352", "#151A24"], "s": [["start", "NO CONNECTION"]]}],
-     ["text", {"s": "LOADING...", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "connection"}]]},
-    {"at": "even", "bg": {"place": "track"}, "items": [
-     ["proto", {"x": -100, "y": 60, "s": 1.05, "col": "#1C2F6B", "num": "1"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "The Formula One world champion is leading. Suddenly, his car disappears. Disconnected!",
+   "shots": [
+    {
+     "bg": {
+      "place": "track"
+     },
+     "hit": "disappears",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0.1,
+       0.8
+      ],
+      [
+       "cc0:glitch-soft-1",
+       "disappears",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "proto",
+       {
+        "x": [
+         [
+          "start",
+          -500
+         ],
+         [
+          "suddenly",
+          60
+         ]
+        ],
+        "y": 60,
+        "s": 1.05,
+        "col": "#1C2F6B",
+        "num": "1",
+        "to": "disappears"
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 60,
+        "y": -60,
+        "s": 0.8,
+        "at": "disappears"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "P1",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "leading",
+        "to": "disappears"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHERE IS HE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "bad",
+        "pop": 1,
+        "at": "disappears"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "January {2023|twenty twenty-three}. The twenty-four hours of Le Mans. But on the computer! Max Verstappen really wants to win this.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "hours",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "race"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "24 HOURS",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty-four"
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 310,
+        "y": -840,
+        "size": 110,
+        "min": [
+         [
+          "start",
+          0
+         ],
+         [
+          "end",
+          18
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In the middle of the night, seven cars vanish at once. The server! The race is stopped.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D8262E",
+       "#2A0408"
+      ]
+     },
+     "hit": "server",
+     "snd": [
+      [
+       "cc0:glitch-soft-2",
+       "vanish",
+       0.9
+      ],
+      [
+       "cc0:alert-soft",
+       "stopped",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "server",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.15,
+        "shake": [
+         "server",
+         7,
+         1
+        ]
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 60,
+        "y": -560,
+        "s": 0.9,
+        "at": "server"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ERROR!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "server"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then it hits Max. In the lead! The seven others got their laps back. He doesn't. You need at least four lost cars for that.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "doesn't",
+     "snd": [
+      [
+       "cc0:error-1",
+       "doesn't",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "of",
+       {
+        "x": 230,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "shrug",
+        "face": "flat"
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "doesn't",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "doesn't",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOPE.",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "doesn't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "From first to fourteenth. Now he's really angry. You cannot call this an event, he says. A clown show!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "clown",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "clown",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "race"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "clown",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "clown",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "first",
+          1
+         ],
+         [
+          "fourteenth",
+          14
+         ]
+        ],
+        "fmt": "P#",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "at": "first",
+        "to": "clown",
+        "hold": 1,
+        "col": "bad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLOWN SHOW!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "clown"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He drives into the pits and gets out. That's it. Game over!",
+   "shots": [
+    {
+     "bg": {
+      "place": "track"
+     },
+     "hit": "over",
+     "snd": [
+      [
+       "cc0:switch-1",
+       "over",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "proto",
+       {
+        "x": 250,
+        "y": 20,
+        "s": 0.85,
+        "col": "#1C2F6B",
+        "num": "1"
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": [
+         [
+          "start",
+          -60
+         ],
+         [
+          "end",
+          -640
+         ]
+        ],
+        "s": 1.08,
+        "flip": 1,
+        "pose": "walk",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GAME OVER",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "game"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the fastest man in the world was stopped by the thing that stops all of us. A bad connection! Because even if...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26232F",
+       "#0B0A12"
+      ]
+     },
+     "hit": "connection",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "connection",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "monitor",
+       {
+        "x": 0,
+        "y": -230,
+        "z": 1.8,
+        "show": "words",
+        "px": 52,
+        "cols": [
+         "#3A4352",
+         "#151A24"
+        ],
+        "s": [
+         [
+          "start",
+          "NO CONNECTION"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOADING...",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "connection"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "even",
+     "bg": {
+      "place": "track"
+     },
+     "items": [
+      [
+       "proto",
+       {
+        "x": -100,
+        "y": 60,
+        "s": 1.05,
+        "col": "#1C2F6B",
+        "num": "1"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-clown-s1.narrator.mp3",
+  "words": "bc-clown-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

@@ -5,56 +5,757 @@
  "id": "bc-quit-s1",
  "title": "He RAGE QUIT a Video Game. Then a Tweet Cost Him a Sponsor. #shorts",
  "summary": "In April 2020 NASCAR driver Bubba Wallace left an online race after a crash. His sponsor Blue-Emu dropped him on the same day, in public.",
- "tags": ["bubba wallace", "nascar", "rage quit", "iracing", "sim racing", "gaming stories", "racing stories", "blue emu"],
+ "tags": [
+  "bubba wallace",
+  "nascar",
+  "rage quit",
+  "iracing",
+  "sim racing",
+  "gaming stories",
+  "racing stories",
+  "blue emu"
+ ],
  "sources": [
   "Virtual Bristol, 150 laps, the crash on lap 11, 'This is why I don't take this serious', 'interested in drivers, not quitters', 'Bye bye Bubba' (CBS Sports): https://www.cbssports.com/nascar/news/bubba-wallace-loses-sponsorship-after-rage-quitting-during-nascar-iracing-event"
  ],
- "thumbnail": {"words": [["RAGE QUIT", "white"], ["= NO SPONSOR", "red"]], "colors": ["#2F6FD0", "#07193C"], "items": [["bw", {"x": -130, "pose": "omg", "face": "yell"}], ["wheel", {"x": 190, "y": -190, "s": 0.95}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "RAGE QUIT",
+    "white"
+   ],
+   [
+    "= NO SPONSOR",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#07193C"
+  ],
+  "items": [
+   [
+    "bw",
+    {
+     "x": -130,
+     "pose": "omg",
+     "face": "yell"
+    }
+   ],
+   [
+    "wheel",
+    {
+     "x": 190,
+     "y": -190,
+     "s": 0.95
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bw": {"base": "man", "c1": "#2F6FD0", "leg": "#2F6FD0", "skin": 3, "hairc": 0, "s": 1.08},
-  "cl": {"base": "man", "c1": "#E0A92E", "leg": "#E0A92E", "skin": 0, "hairc": 5},
-  "sp": {"base": "suit", "c1": "#2A5FA8", "tie": "#FFD23A", "hairc": 5, "s": 1.05},
-  "f1": {"base": "man", "c1": "#3FC1A5", "skin": 0, "hairc": 1}
+  "bw": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "leg": "#2F6FD0",
+   "skin": 3,
+   "hairc": 0,
+   "s": 1.08
+  },
+  "cl": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#E0A92E",
+   "skin": 0,
+   "hairc": 5
+  },
+  "sp": {
+   "base": "suit",
+   "c1": "#2A5FA8",
+   "tie": "#FFD23A",
+   "hairc": 5,
+   "s": 1.05
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#3FC1A5",
+   "skin": 0,
+   "hairc": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A race driver gets angry at a video game. He quits. And his real sponsor quits, too!", "shots": [
-    {"bg": {"place": "den"}, "hit": ["quits", "sponsor"], "snd": [["cc0:switch-1", "quits", 0.9], ["cc0:stinger-hit-short", "sponsor", 0.8]], "items": [
-     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": [["start", "race"], ["quits", "off"]]}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["bw", {"x": -230, "s": 1.12, "pose": [[0, "hold"], ["quits", "throw"], ["real", "omg"]], "face": [[0, "angry"], ["quits", "yell"], ["real", "shock"]]}],
-     ["text", {"s": "I QUIT!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "quits", "to": "real"}],
-     ["text", {"s": "ME TOO!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "sponsor"}]]}]},
-  {"type": "toon", "narration": "April {2020|twenty twenty}. All real races are canceled. So the NASCAR drivers race on the computer. Live!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#07193C"]}, "snd": [["cc0:pop-1", "computer", 0.7]], "items": [
-     ["monitor", {"x": -230, "y": -430, "s": 0.72, "show": "race"}],
-     ["monitor", {"x": 230, "y": -430, "s": 0.72, "show": "race"}],
-     ["monitor", {"x": -230, "y": -40, "s": 0.72, "show": "race"}],
-     ["monitor", {"x": 230, "y": -40, "s": 0.72, "show": "race"}],
-     ["text", {"s": "LIVE!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "live"}]]}]},
-  {"type": "toon", "narration": "Bubba Wallace is one of them. On lap eleven, another driver pushes him into the wall.", "shots": [
-    {"bg": {"place": "track"}, "hit": "wall", "snd": [["cc0:whoosh-long-2s", 0.2, 0.7], ["cc0:impact-soft-3", "wall", 1]], "items": [
-     ["stock", {"x": [["start", -700], ["lap", -120], ["end", -60]], "y": 60, "s": 1, "col": "#2F6FD0", "num": "43", "rot": [["pushes", 0], ["wall", -14]]}],
-     ["stock", {"x": [["start", -1200], ["pushes", -420], ["end", -380]], "y": 150, "s": 1, "col": "#E0A92E", "num": "14"}],
-     ["text", {"s": "LAP 11", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "eleven"}]]}]},
-  {"type": "toon", "narration": "He says: this is why I don't take this serious. Peace out! And switches the game off.", "shots": [
-    {"bg": {"place": "den"}, "hit": "switches", "snd": [["cc0:switch-1", "switches", 1]], "items": [
-     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": [["start", "race"], ["switches", "off"]]}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["bw", {"x": -230, "s": 1.1, "pose": [[0, "shrug"], ["peace", "wave"]], "face": [[0, "angry"], ["peace", "smug"]]}],
-     ["text", {"s": "PEACE OUT!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "peace"}]]}]},
-  {"type": "toon", "narration": "It's only a game, he thinks. But his sponsor is watching! A company that makes cream for sore muscles.", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:question", "watching", 0.7], ["cc0:pop-2", "cream", 0.7]], "items": [
-     ["sp", {"x": -180, "s": 1.1, "pose": [[0, "cross"], ["watching", "point"]], "face": [[0, "happy"], ["watching", "shock"]]}],
-     ["jar", {"x": 250, "y": 0, "s": 1.2, "label": "CREAM", "at": "cream", "pop": 1}],
-     ["text", {"s": "WATCHING...", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "watching"}]]}]},
-  {"type": "toon", "narration": "And it writes, for all to see: we're interested in drivers, not quitters. Bye bye, Bubba!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#26232F", "#0B0A12"]}, "hit": "bye", "snd": [["cc0:keyboard-typing-1s", "writes", 0.8], ["cc0:send-whoosh-up", "bye", 0.9]], "items": [
-     ["monitor", {"x": 0, "y": -260, "z": 1.95, "show": "words", "px": 54, "cols": ["#2A5FA8", "#0A1C3A"], "s": [["start", "DRIVERS,"], ["not", "NOT QUITTERS"]]}],
-     ["text", {"s": "BYE BYE!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "bye"}]]}]},
-  {"type": "toon", "narration": "One click. One sponsor less. And he jokes that he ruined people's day, by quitting a video game! So before you hit that button...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#07193C"]}, "hit": "less", "snd": [["cc0:click-mouse", "click", 1]], "items": [
-     ["bw", {"x": 0, "s": 1.15, "pose": "shrug", "face": "smug"}],
-     ["text", {"s": "-1 SPONSOR", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "less"}]]},
-    {"at": "so", "bg": {"place": "den"}, "items": [
-     ["group", {"x": 170, "y": 0, "s": 1.05, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["bw", {"x": -230, "s": 1.12, "pose": "hold", "face": "angry"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A race driver gets angry at a video game. He quits. And his real sponsor quits, too!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": [
+      "quits",
+      "sponsor"
+     ],
+     "snd": [
+      [
+       "cc0:switch-1",
+       "quits",
+       0.9
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "sponsor",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": [
+            [
+             "start",
+             "race"
+            ],
+            [
+             "quits",
+             "off"
+            ]
+           ]
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "bw",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "quits",
+          "throw"
+         ],
+         [
+          "real",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "quits",
+          "yell"
+         ],
+         [
+          "real",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I QUIT!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "quits",
+        "to": "real"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ME TOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "sponsor"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "April {2020|twenty twenty}. All real races are canceled. So the NASCAR drivers race on the computer. Live!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#07193C"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "computer",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "monitor",
+       {
+        "x": -230,
+        "y": -430,
+        "s": 0.72,
+        "show": "race"
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 230,
+        "y": -430,
+        "s": 0.72,
+        "show": "race"
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": -230,
+        "y": -40,
+        "s": 0.72,
+        "show": "race"
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 230,
+        "y": -40,
+        "s": 0.72,
+        "show": "race"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LIVE!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "live"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Bubba Wallace is one of them. On lap eleven, another driver pushes him into the wall.",
+   "shots": [
+    {
+     "bg": {
+      "place": "track"
+     },
+     "hit": "wall",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0.2,
+       0.7
+      ],
+      [
+       "cc0:impact-soft-3",
+       "wall",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "stock",
+       {
+        "x": [
+         [
+          "start",
+          -700
+         ],
+         [
+          "lap",
+          -120
+         ],
+         [
+          "end",
+          -60
+         ]
+        ],
+        "y": 60,
+        "s": 1,
+        "col": "#2F6FD0",
+        "num": "43",
+        "rot": [
+         [
+          "pushes",
+          0
+         ],
+         [
+          "wall",
+          -14
+         ]
+        ]
+       }
+      ],
+      [
+       "stock",
+       {
+        "x": [
+         [
+          "start",
+          -1200
+         ],
+         [
+          "pushes",
+          -420
+         ],
+         [
+          "end",
+          -380
+         ]
+        ],
+        "y": 150,
+        "s": 1,
+        "col": "#E0A92E",
+        "num": "14"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LAP 11",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "eleven"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He says: this is why I don't take this serious. Peace out! And switches the game off.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "switches",
+     "snd": [
+      [
+       "cc0:switch-1",
+       "switches",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": [
+            [
+             "start",
+             "race"
+            ],
+            [
+             "switches",
+             "off"
+            ]
+           ]
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "bw",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "peace",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "peace",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PEACE OUT!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "peace"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's only a game, he thinks. But his sponsor is watching! A company that makes cream for sore muscles.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "watching",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "cream",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "sp",
+       {
+        "x": -180,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "watching",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "watching",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "jar",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 1.2,
+        "label": "CREAM",
+        "at": "cream",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WATCHING...",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "watching"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And it writes, for all to see: we're interested in drivers, not quitters. Bye bye, Bubba!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26232F",
+       "#0B0A12"
+      ]
+     },
+     "hit": "bye",
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "writes",
+       0.8
+      ],
+      [
+       "cc0:send-whoosh-up",
+       "bye",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "monitor",
+       {
+        "x": 0,
+        "y": -260,
+        "z": 1.95,
+        "show": "words",
+        "px": 54,
+        "cols": [
+         "#2A5FA8",
+         "#0A1C3A"
+        ],
+        "s": [
+         [
+          "start",
+          "DRIVERS,"
+         ],
+         [
+          "not",
+          "NOT QUITTERS"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE BYE!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "bye"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One click. One sponsor less. And he jokes that he ruined people's day, by quitting a video game! So before you hit that button...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#07193C"
+      ]
+     },
+     "hit": "less",
+     "snd": [
+      [
+       "cc0:click-mouse",
+       "click",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "bw",
+       {
+        "x": 0,
+        "s": 1.15,
+        "pose": "shrug",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-1 SPONSOR",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "less"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": {
+      "place": "den"
+     },
+     "items": [
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.05,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "race"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "bw",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": "hold",
+        "face": "angry"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-quit-s1.narrator.mp3",
+  "words": "bc-quit-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }

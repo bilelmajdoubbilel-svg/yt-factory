@@ -5,68 +5,849 @@
  "id": "bc-ignored-s1",
  "title": "They Heard She's a GIRL. So Nobody Passed the Ball. #shorts",
  "summary": "Chiquita Evans was frozen out at the NBA 2K League tryouts. One year later she became the first woman drafted into the league.",
- "tags": ["nba 2k", "chiquita evans", "nba 2k league", "women in gaming", "basketball stories", "gaming stories", "warriors gaming", "true story"],
+ "tags": [
+  "nba 2k",
+  "chiquita evans",
+  "nba 2k league",
+  "women in gaming",
+  "basketball stories",
+  "gaming stories",
+  "warriors gaming",
+  "true story"
+ ],
  "sources": [
   "The shoe store job, 72,000 applicants, 'As soon as I would get on the mic', 'It was like I was nonexistent', 'This girl sucks', pick 56 on 5 March 2019, 33,000 to 37,000 dollars (Andscape): https://andscape.com/features/chiquita-evans-is-a-trailblazer-as-the-first-black-woman-drafted-in-the-nba-2k-league/",
   "No passes once they knew, 'quit like eight games in' (Fortune): https://fortune.com/2019/04/30/chiquita-evans-nba-2k-first-female-player/"
  ],
- "thumbnail": {"words": [["NO PASS", "red"], ["FOR A GIRL?", "white"]], "colors": ["#7A3FD0", "#180830"], "items": [["ev", {"x": -150, "pose": "cross", "face": "angry"}], ["ball", {"x": 200, "y": -330, "size": 150, "kind": "hoops"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NO PASS",
+    "red"
+   ],
+   [
+    "FOR A GIRL?",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#7A3FD0",
+   "#180830"
+  ],
+  "items": [
+   [
+    "ev",
+    {
+     "x": -150,
+     "pose": "cross",
+     "face": "angry"
+    }
+   ],
+   [
+    "ball",
+    {
+     "x": 200,
+     "y": -330,
+     "size": 150,
+     "kind": "hoops"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ev": {"base": "woman", "c1": "#F2B632", "leg": "#26232F", "skin": 3, "hairc": 0, "hat": "headset", "long": 2, "s": 1.06},
-  "b1": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
-  "b2": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 3, "hairc": 0},
-  "b3": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
-  "sp": {"base": "suit", "c1": "#26232F", "tie": "#F2B632", "hairc": 5, "s": 1.04}
+  "ev": {
+   "base": "woman",
+   "c1": "#F2B632",
+   "leg": "#26232F",
+   "skin": 3,
+   "hairc": 0,
+   "hat": "headset",
+   "long": 2,
+   "s": 1.06
+  },
+  "b1": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1
+  },
+  "b2": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0
+  },
+  "b3": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "sp": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#F2B632",
+   "hairc": 5,
+   "s": 1.04
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "They hear she's a girl. And suddenly, nobody passes her the ball! One year later, she makes history.", "shots": [
-    {"bg": {"place": "arena"}, "hit": ["nobody", "history"], "snd": [["cc0:whoosh-short", "nobody", 0.8], ["crowd", "history", 0.8]], "items": [
-     ["b1", {"x": -320, "s": 0.95, "pose": "throw", "face": "smug"}],
-     ["b2", {"x": 320, "s": 0.95, "flip": 1, "pose": "hold", "face": "smug"}],
-     ["ball", {"x": [["start", -200], ["nobody", 200], ["ball", -200]], "y": -520, "size": 60, "kind": "hoops", "to": "later"}],
-     ["ev", {"x": 0, "s": 1.12, "pose": [[0, "wave"], ["nobody", "shrug"], ["history", "arms"]], "face": [[0, "happy"], ["nobody", "angry"], ["history", "yell"]]}],
-     ["text", {"s": "NO PASS!", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "nobody", "to": "later"}],
-     ["text", {"s": "HISTORY!", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "history"}]]}]},
-  {"type": "toon", "narration": "Chiquita Evans works in a shoe store. But at night, she's really good at NBA 2K.", "shots": [
-    {"bg": {"place": "room", "wall": "#C98448", "floor": "#7A4A22"}, "snd": [["cc0:pop-1", "shoe", 0.7], ["cc0:keyboard-typing-1s", "night", 0.7]], "items": [
-     ["sneaker", {"x": -10, "y": -440, "s": 1.0, "to": "night"}],
-     ["ev", {"x": -250, "s": 1.08, "pose": [[0, "point"], ["night", "hold"]], "face": [[0, "tired"], ["night", "focus"]]}],
-     ["group", {"x": 170, "y": 0, "s": 1.0, "at": "night", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "hoop"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["text", {"s": "SHOES!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "shoe", "to": "night"}],
-     ["text", {"s": "SO GOOD!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "good"}]]}]},
-  {"type": "toon", "narration": "{2018|Twenty eighteen}. The pro league try-out. Seventy-two thousand players! She makes the first cut. Then she turns on her mic.", "shots": [
-    {"bg": {"place": "esport"}, "snd": [["cc0:click-sharp", "mic", 0.9]], "items": [
-     ["ev", {"x": 0, "s": 1.12, "pose": [[0, "hips"], ["mic", "phone"]], "face": [[0, "focus"], ["mic", "happy"]]}],
-     ["text", {"s": "72,000!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "seventy-two", "to": "mic"}],
-     ["mic", {"x": 230, "y": -560, "s": 0.8, "at": "mic", "pop": 1}],
-     ["text", {"s": "HELLO?", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "mic"}]]}]},
-  {"type": "toon", "narration": "It's a girl! And now, no more passes. It was like I was nonexistent, she says. After eight games, she quits.", "shots": [
-    {"bg": {"place": "arena"}, "hit": "quits", "snd": [["cc0:error-1", "girl", 0.8], ["cc0:downlifter-2s", "quits", 0.6]], "items": [
-     ["b1", {"x": -310, "s": 0.95, "pose": "point", "face": "yell"}],
-     ["b3", {"x": 310, "s": 0.95, "flip": 1, "pose": [[0, "point"], ["passes", "cross"]], "face": [[0, "shock"], ["passes", "smug"]]}],
-     ["ev", {"x": 0, "s": 1.05, "pose": [[0, "stand"], ["passes", "shrug"], ["quits", "sad"]], "face": [[0, "flat"], ["passes", "angry"], ["quits", "sad"]]}],
-     ["text", {"s": "IT'S A GIRL!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "girl", "to": "quits"}],
-     ["text", {"s": "I QUIT.", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "quits"}]]}]},
-  {"type": "toon", "narration": "A year later, she's back. And a teammate says: this girl sucks. She's not going to make it, but I am.", "shots": [
-    {"bg": {"place": "esport"}, "hit": "sucks", "snd": [["cc0:pop-2", "this", 0.8]], "items": [
-     ["ev", {"x": -210, "s": 1.12, "pose": "cross", "face": [[0, "focus"], ["sucks", "angry"]]}],
-     ["b2", {"x": 240, "s": 1.05, "flip": 1, "pose": "point", "face": "smug"}],
-     ["bubble", {"x": 130, "y": -1020, "z": 0.95, "s": "THIS GIRL|SUCKS", "at": "this"}]]}]},
-  {"type": "toon", "narration": "Draft day. Round one, two, three. Not her. Then, pick fifty-six: the Warriors want her!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "warriors", "snd": [["cc0:error-2", "not", 0.6], ["crowd", "warriors", 1]], "items": [
-     ["sp", {"x": -260, "s": 1.05, "pose": [[0, "stand"], ["warriors", "point"]], "face": [[0, "flat"], ["warriors", "yell"]]}],
-     ["ev", {"x": 200, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["not", "sad"], ["warriors", "arms"]], "face": [[0, "shy"], ["not", "sad"], ["warriors", "yell"]]}],
-     ["confetti", {"at": "warriors"}],
-     ["text", {"s": "NOT YOU", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "not", "to": "fifty-six"}],
-     ["text", {"s": "PICK 56!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "fifty-six"}]]}]},
-  {"type": "toon", "narration": "The first woman ever drafted into the league. From a shoe store to a pro contract! So just pass the ball. Even when...", "shots": [
-    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "snd": [["cc0:stinger-win-brass", "first", 0.6]], "items": [
-     ["ev", {"x": 0, "s": 1.18, "pose": "arms", "face": "yell"}],
-     ["text", {"s": "THE FIRST!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "first"}],
-     ["ball", {"x": 270, "y": -420, "size": 95, "kind": "hoops", "at": "pass", "drop": 1}]]},
-    {"at": "even", "bg": {"place": "arena"}, "items": [
-     ["b1", {"x": -320, "s": 0.95, "pose": "hold", "face": "smug"}],
-     ["b2", {"x": 320, "s": 0.95, "flip": 1, "pose": "hold", "face": "smug"}],
-     ["ev", {"x": 0, "s": 1.12, "pose": "wave", "face": "happy"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "They hear she's a girl. And suddenly, nobody passes her the ball! One year later, she makes history.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "hit": [
+      "nobody",
+      "history"
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "nobody",
+       0.8
+      ],
+      [
+       "crowd",
+       "history",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "b1",
+       {
+        "x": -320,
+        "s": 0.95,
+        "pose": "throw",
+        "face": "smug"
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": 320,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "hold",
+        "face": "smug"
+       }
+      ],
+      [
+       "ball",
+       {
+        "x": [
+         [
+          "start",
+          -200
+         ],
+         [
+          "nobody",
+          200
+         ],
+         [
+          "ball",
+          -200
+         ]
+        ],
+        "y": -520,
+        "size": 60,
+        "kind": "hoops",
+        "to": "later"
+       }
+      ],
+      [
+       "ev",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ],
+         [
+          "history",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "nobody",
+          "angry"
+         ],
+         [
+          "history",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PASS!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "nobody",
+        "to": "later"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HISTORY!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "history"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Chiquita Evans works in a shoe store. But at night, she's really good at NBA 2K.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98448",
+      "floor": "#7A4A22"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "shoe",
+       0.7
+      ],
+      [
+       "cc0:keyboard-typing-1s",
+       "night",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "sneaker",
+       {
+        "x": -10,
+        "y": -440,
+        "s": 1.0,
+        "to": "night"
+       }
+      ],
+      [
+       "ev",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "night",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "night",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.0,
+        "at": "night",
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "hoop"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHOES!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "shoe",
+        "to": "night"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO GOOD!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "good"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{2018|Twenty eighteen}. The pro league try-out. Seventy-two thousand players! She makes the first cut. Then she turns on her mic.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:click-sharp",
+       "mic",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ev",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "mic",
+          "phone"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "mic",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "72,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "seventy-two",
+        "to": "mic"
+       }
+      ],
+      [
+       "mic",
+       {
+        "x": 230,
+        "y": -560,
+        "s": 0.8,
+        "at": "mic",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELLO?",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "mic"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's a girl! And now, no more passes. It was like I was nonexistent, she says. After eight games, she quits.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "hit": "quits",
+     "snd": [
+      [
+       "cc0:error-1",
+       "girl",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "quits",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "b1",
+       {
+        "x": -310,
+        "s": 0.95,
+        "pose": "point",
+        "face": "yell"
+       }
+      ],
+      [
+       "b3",
+       {
+        "x": 310,
+        "s": 0.95,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "passes",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "passes",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ev",
+       {
+        "x": 0,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "passes",
+          "shrug"
+         ],
+         [
+          "quits",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "passes",
+          "angry"
+         ],
+         [
+          "quits",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT'S A GIRL!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "girl",
+        "to": "quits"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I QUIT.",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "quits"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A year later, she's back. And a teammate says: this girl sucks. She's not going to make it, but I am.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "sucks",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "this",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ev",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": "cross",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "sucks",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "point",
+        "face": "smug"
+       }
+      ],
+      [
+       "bubble",
+       {
+        "x": 130,
+        "y": -1020,
+        "z": 0.95,
+        "s": "THIS GIRL|SUCKS",
+        "at": "this"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Draft day. Round one, two, three. Not her. Then, pick fifty-six: the Warriors want her!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "warriors",
+     "snd": [
+      [
+       "cc0:error-2",
+       "not",
+       0.6
+      ],
+      [
+       "crowd",
+       "warriors",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "sp",
+       {
+        "x": -260,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "warriors",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "warriors",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ev",
+       {
+        "x": 200,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "not",
+          "sad"
+         ],
+         [
+          "warriors",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "not",
+          "sad"
+         ],
+         [
+          "warriors",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "warriors"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT YOU",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "not",
+        "to": "fifty-six"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PICK 56!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "fifty-six"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The first woman ever drafted into the league. From a shoe store to a pro contract! So just pass the ball. Even when...",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "first",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ev",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "first"
+       }
+      ],
+      [
+       "ball",
+       {
+        "x": 270,
+        "y": -420,
+        "size": 95,
+        "kind": "hoops",
+        "at": "pass",
+        "drop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "even",
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "b1",
+       {
+        "x": -320,
+        "s": 0.95,
+        "pose": "hold",
+        "face": "smug"
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": 320,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "hold",
+        "face": "smug"
+       }
+      ],
+      [
+       "ev",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-ignored-s1.narrator.mp3",
+  "words": "bc-ignored-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
