@@ -5,78 +5,903 @@
  "id": "bo-netflix-s1",
  "title": "He Was Offered Netflix for $50 Million. He Tried Not to LAUGH. #shorts",
  "summary": "In 2000 the founders of Netflix offered their company to Blockbuster for 50 million dollars. Blockbuster said no. Ten years later it was bankrupt.",
- "tags": ["netflix", "blockbuster", "business stories", "marc randolph", "reed hastings", "biggest business mistakes", "startup stories", "video store"],
+ "tags": [
+  "netflix",
+  "blockbuster",
+  "business stories",
+  "marc randolph",
+  "reed hastings",
+  "biggest business mistakes",
+  "startup stories",
+  "video store"
+ ],
  "sources": [
   "The 5 am private plane they could not afford, T-shirts and flip-flops, 'struggling not to laugh', the quiet ride home (Yahoo, from Marc Randolph's book): https://www.yahoo.com/news/blockbuster-ceo-struggled-not-laugh-191553438.html",
   "9,000 stores at its peak, bankrupt in 2010, the last store in Bend, Oregon (CNBC): https://www.cnbc.com/2020/09/22/how-netflix-almost-lost-the-movie-rental-wars-to-blockbuster.html",
   "Blockbuster's no, 9,000 stores down to one (Fortune): https://fortune.com/2023/04/14/netflix-cofounder-marc-randolph-recalls-blockbuster-rejecting-chance-to-buy-it/",
   "Netflix worth almost 400 billion dollars in January 2026 (Fortune): https://fortune.com/2026/01/10/netflix-warner-bros-paramount-acquisistion-blockbuster-reed-hastings-marc-randolph/"
  ],
- "thumbnail": {"words": [["NETFLIX?!", "white"], ["HAHAHA", "yellow"]], "colors": ["#2F6FD0", "#0A1636"], "items": [["bs", {"x": -20, "pose": "cover", "face": "happy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NETFLIX?!",
+    "white"
+   ],
+   [
+    "HAHAHA",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#0A1636"
+  ],
+  "items": [
+   [
+    "bs",
+    {
+     "x": -20,
+     "pose": "cover",
+     "face": "happy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bs": {"base": "suit", "c1": "#26305E", "tie": "#FFD23A", "hairc": 5, "s": 1.12},
-  "n1": {"base": "man", "c1": "#D8262E", "leg": "#C9B48A", "skin": 0, "hat": "bald", "s": 1.05},
-  "n2": {"base": "man", "c1": "#F4F6FB", "leg": "#5A6E8A", "skin": 0, "hairc": 1, "beard": 1, "s": 1.02}
+  "bs": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#FFD23A",
+   "hairc": 5,
+   "s": 1.12
+  },
+  "n1": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#C9B48A",
+   "skin": 0,
+   "hat": "bald",
+   "s": 1.05
+  },
+  "n2": {
+   "base": "man",
+   "c1": "#F4F6FB",
+   "leg": "#5A6E8A",
+   "skin": 0,
+   "hairc": 1,
+   "beard": 1,
+   "s": 1.02
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This boss is trying not to laugh. Somebody just offered him Netflix! For fifty million dollars!", "shots": [
-    {"bg": {"place": "office"}, "hit": "fifty", "snd": [["cc0:stinger-pizzicato-short", "laugh", 0.6], ["cc0:cash-register-cha-ching", "fifty", 0.7]], "items": [
-     ["bs", {"x": 0, "s": 1.18, "pose": [[0, "stand"], ["laugh", "cover"], ["fifty", "omg"]], "face": [[0, "smug"], ["laugh", "happy"], ["fifty", "happy"]], "shake": ["laugh", 12, 1]}],
-     ["text", {"s": "PFFF...", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "laugh", "to": "netflix"}],
-     ["text", {"s": "$50 MILLION?!", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "fifty"}]]}]},
-  {"type": "toon", "narration": "It's the year {2000|two thousand}. Blockbuster has thousands of video stores. Netflix is tiny. It sends DVDs by mail!", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "hit": "thousands", "snd": [["cc0:stinger-energetic-hit", "thousands", 0.6]], "items": [
-     ["store", {"x": 0, "y": -60, "label": "VIDEO", "z": 1, "wall": "#EFE3C6"}],
-     ["bs", {"x": 330, "y": 70, "s": 0.85, "flip": 1, "pose": "hips", "face": "smug"}],
-     ["text", {"s": "THE GIANT", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "thousands"}]]},
-    {"at": "netflix", "bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "items": [
-     ["table", {"x": 120, "y": 0, "w": 560, "h": 260}],
-     ["n1", {"x": -270, "s": 1, "pose": "hold", "face": "worry"}],
-     ["patch", {"x": 20, "y": -330, "w": 46, "h": 46, "col": "#C9D3E2"}],
-     ["patch", {"x": 125, "y": -330, "w": 46, "h": 46, "col": "#C9D3E2"}],
-     ["patch", {"x": 230, "y": -330, "w": 46, "h": 46, "col": "#C9D3E2"}],
-     ["patch", {"x": 20, "y": -330, "w": 13, "h": 13, "col": "#2B2140"}],
-     ["patch", {"x": 125, "y": -330, "w": 13, "h": 13, "col": "#2B2140"}],
-     ["patch", {"x": 230, "y": -330, "w": 13, "h": 13, "col": "#2B2140"}],
-     ["stage", {"x": 120, "y": -290, "w": 420, "h": 14, "col": "#D8262E"}],
-     ["text", {"s": "TINY", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "tiny"}]]}]},
-  {"type": "toon", "narration": "For months, Netflix begs for a meeting. Then Blockbuster says: sure. Tomorrow morning. In Texas!", "shots": [
-    {"bg": {"place": "room", "wall": "#6B4A2E", "floor": "#3E2A1A", "panels": 1}, "hit": "tomorrow", "snd": [["cc0:notification-2", "begs", 0.6], ["cc0:error-1", "tomorrow", 0.7]], "items": [
-     ["n1", {"x": -190, "s": 1.05, "pose": [[0, "phone"], ["tomorrow", "omg"]], "face": [[0, "worry"], ["sure", "happy"], ["tomorrow", "shock"]]}],
-     ["n2", {"x": 220, "flip": 1, "pose": [[0, "think"], ["tomorrow", "omg"]], "face": [[0, "tired"], ["tomorrow", "shock"]]}],
-     ["text", {"s": "TOMORROW?!", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "tomorrow"}]]}]},
-  {"type": "toon", "narration": "So they rent a private plane they can't afford. And they walk in, in T-shirts and flip-flops!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#7FC4EE", "#1D4F8A"]}, "snd": [["cc0:whoosh-long-2s", 0, 0.7]], "items": [
-     ["plane", {"x": [["start", -420], ["afford", 120]], "y": -640, "s": 1.3, "bob": 16}],
-     ["text", {"s": "CAN'T AFFORD IT", "x": 0, "y": -1110, "px": 130, "col": "bad", "pop": 1, "at": "afford"}]]},
-    {"at": "walk", "bg": {"place": "office"}, "hit": "flip-flops", "items": [
-     ["bs", {"x": 300, "flip": 1, "s": 1, "pose": "cross", "face": "flat"}],
-     ["n1", {"x": [["walk", -560], ["flip-flops", -300]], "s": 0.98, "pose": [["walk", "walk"], ["flip-flops", "wave"]], "face": "happy"}],
-     ["n2", {"x": [["walk", -760], ["flip-flops", -60]], "s": 0.96, "pose": [["walk", "walk"], ["flip-flops", "shrug"]], "face": "happy"}],
-     ["text", {"s": "FLIP-FLOPS!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "flip-flops"}]]}]},
-  {"type": "toon", "narration": "How much? Fifty million. And the Netflix founder sees the corner of the boss's mouth go up. He's fighting a laugh!", "shots": [
-    {"bg": {"place": "office"}, "hit": "fifty", "items": [
-     ["n2", {"x": -280, "s": 1, "pose": "point", "face": "focus"}],
-     ["n1", {"x": -90, "s": 0.98, "pose": "think", "face": "worry"}],
-     ["bs", {"x": 250, "flip": 1, "s": 1.05, "pose": "stand", "face": "flat"}],
-     ["text", {"s": "$50 MILLION", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "fifty"}]]},
-    {"at": "corner", "bg": {"place": "office"}, "snd": [["cc0:stinger-pizzicato-short", "fighting", 0.7]], "items": [
-     ["bs", {"x": 0, "y": 560, "s": 1.75, "flip": 1, "pose": [["boss's", "stand"], ["fighting", "cover"]], "face": [["boss's", "smug"], ["fighting", "happy"]], "shake": ["fighting", 10, 1]}]]}]},
-  {"type": "toon", "narration": "Nobody says a word on the way home. Then the plan: if they won't buy us, we have to beat them!", "shots": [
-    {"bg": {"place": "room", "wall": "#1C2440", "time": "night", "window": -300}, "hit": "beat", "snd": [["cc0:stinger-serious-low", 0.1, 0.5], ["cc0:success-3", "beat", 0.7]], "items": [
-     ["n1", {"x": -200, "s": 1.05, "pose": [[0, "sad"], ["plan", "yell"]], "face": [[0, "sad"], ["plan", "angry"]]}],
-     ["n2", {"x": 200, "s": 1.02, "flip": 1, "pose": [[0, "sad"], ["beat", "up"]], "face": [[0, "sad"], ["beat", "yell"]]}],
-     ["text", {"s": "...", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "word", "to": "plan"}],
-     ["text", {"s": "BEAT THEM!", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "beat"}]]}]},
-  {"type": "toon", "narration": "Ten years later, Blockbuster is bankrupt. Of nine thousand stores, one is left. And Netflix? Worth almost four hundred billion! So who's laughing now?", "shots": [
-    {"bg": {"place": "street", "time": "dusk"}, "hit": "left", "snd": [["cc0:downlifter-2s", "nine", 0.6]], "items": [
-     ["store", {"x": 0, "y": -60, "label": "VIDEO", "closed": 1, "dark": 1}],
-     ["bs", {"x": 330, "y": 70, "s": 0.88, "flip": 1, "pose": "sad", "face": "sad"}],
-     ["num", {"v": [["nine", 9000], ["left", 1]], "fmt": "#", "x": 0, "y": -1110, "px": 250, "at": "nine", "col": "bad"}]]},
-    {"at": "netflix", "bg": {"place": "carpet"}, "hit": "worth", "snd": [["cc0:stinger-win-brass", "worth", 0.6]], "items": [
-     ["n1", {"x": -180, "s": 1.05, "pose": "arms", "face": "happy"}],
-     ["n2", {"x": 190, "s": 1.03, "flip": 1, "pose": "arms", "face": "happy"}],
-     ["confetti", {"at": "worth"}],
-     ["text", {"s": "$400 BILLION", "x": 0, "y": -1110, "px": 150, "col": "good", "pop": 1, "at": "worth"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This boss is trying not to laugh. Somebody just offered him Netflix! For fifty million dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "fifty",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "laugh",
+       0.6
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "fifty",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "laugh",
+          "cover"
+         ],
+         [
+          "fifty",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "laugh",
+          "happy"
+         ],
+         [
+          "fifty",
+          "happy"
+         ]
+        ],
+        "shake": [
+         "laugh",
+         12,
+         1
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PFFF...",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "laugh",
+        "to": "netflix"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$50 MILLION?!",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "fifty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's the year {2000|two thousand}. Blockbuster has thousands of video stores. Netflix is tiny. It sends DVDs by mail!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "hit": "thousands",
+     "snd": [
+      [
+       "cc0:stinger-energetic-hit",
+       "thousands",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 0,
+        "y": -60,
+        "label": "VIDEO",
+        "z": 1,
+        "wall": "#EFE3C6"
+       }
+      ],
+      [
+       "bs",
+       {
+        "x": 330,
+        "y": 70,
+        "s": 0.85,
+        "flip": 1,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE GIANT",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "thousands"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "netflix",
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 120,
+        "y": 0,
+        "w": 560,
+        "h": 260
+       }
+      ],
+      [
+       "n1",
+       {
+        "x": -270,
+        "s": 1,
+        "pose": "hold",
+        "face": "worry"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 20,
+        "y": -330,
+        "w": 46,
+        "h": 46,
+        "col": "#C9D3E2"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 125,
+        "y": -330,
+        "w": 46,
+        "h": 46,
+        "col": "#C9D3E2"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 230,
+        "y": -330,
+        "w": 46,
+        "h": 46,
+        "col": "#C9D3E2"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 20,
+        "y": -330,
+        "w": 13,
+        "h": 13,
+        "col": "#2B2140"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 125,
+        "y": -330,
+        "w": 13,
+        "h": 13,
+        "col": "#2B2140"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 230,
+        "y": -330,
+        "w": 13,
+        "h": 13,
+        "col": "#2B2140"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 120,
+        "y": -290,
+        "w": 420,
+        "h": 14,
+        "col": "#D8262E"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TINY",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "tiny"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "For months, Netflix begs for a meeting. Then Blockbuster says: sure. Tomorrow morning. In Texas!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6B4A2E",
+      "floor": "#3E2A1A",
+      "panels": 1
+     },
+     "hit": "tomorrow",
+     "snd": [
+      [
+       "cc0:notification-2",
+       "begs",
+       0.6
+      ],
+      [
+       "cc0:error-1",
+       "tomorrow",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -190,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "tomorrow",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "sure",
+          "happy"
+         ],
+         [
+          "tomorrow",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "n2",
+       {
+        "x": 220,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "tomorrow",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "tomorrow",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOMORROW?!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "tomorrow"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So they rent a private plane they can't afford. And they walk in, in T-shirts and flip-flops!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7FC4EE",
+       "#1D4F8A"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "plane",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "afford",
+          120
+         ]
+        ],
+        "y": -640,
+        "s": 1.3,
+        "bob": 16
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAN'T AFFORD IT",
+        "x": 0,
+        "y": -1110,
+        "px": 130,
+        "col": "bad",
+        "pop": 1,
+        "at": "afford"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "walk",
+     "bg": {
+      "place": "office"
+     },
+     "hit": "flip-flops",
+     "items": [
+      [
+       "bs",
+       {
+        "x": 300,
+        "flip": 1,
+        "s": 1,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "n1",
+       {
+        "x": [
+         [
+          "walk",
+          -560
+         ],
+         [
+          "flip-flops",
+          -300
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          "walk",
+          "walk"
+         ],
+         [
+          "flip-flops",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "n2",
+       {
+        "x": [
+         [
+          "walk",
+          -760
+         ],
+         [
+          "flip-flops",
+          -60
+         ]
+        ],
+        "s": 0.96,
+        "pose": [
+         [
+          "walk",
+          "walk"
+         ],
+         [
+          "flip-flops",
+          "shrug"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FLIP-FLOPS!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "flip-flops"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "How much? Fifty million. And the Netflix founder sees the corner of the boss's mouth go up. He's fighting a laugh!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "fifty",
+     "items": [
+      [
+       "n2",
+       {
+        "x": -280,
+        "s": 1,
+        "pose": "point",
+        "face": "focus"
+       }
+      ],
+      [
+       "n1",
+       {
+        "x": -90,
+        "s": 0.98,
+        "pose": "think",
+        "face": "worry"
+       }
+      ],
+      [
+       "bs",
+       {
+        "x": 250,
+        "flip": 1,
+        "s": 1.05,
+        "pose": "stand",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$50 MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "fifty"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "corner",
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "fighting",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": 0,
+        "y": 560,
+        "s": 1.75,
+        "flip": 1,
+        "pose": [
+         [
+          "boss's",
+          "stand"
+         ],
+         [
+          "fighting",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          "boss's",
+          "smug"
+         ],
+         [
+          "fighting",
+          "happy"
+         ]
+        ],
+        "shake": [
+         "fighting",
+         10,
+         1
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nobody says a word on the way home. Then the plan: if they won't buy us, we have to beat them!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#1C2440",
+      "time": "night",
+      "window": -300
+     },
+     "hit": "beat",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       0.1,
+       0.5
+      ],
+      [
+       "cc0:success-3",
+       "beat",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -200,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "plan",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "plan",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "n2",
+       {
+        "x": 200,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "beat",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "beat",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "...",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "word",
+        "to": "plan"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BEAT THEM!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "beat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Ten years later, Blockbuster is bankrupt. Of nine thousand stores, one is left. And Netflix? Worth almost four hundred billion! So who's laughing now?",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "dusk"
+     },
+     "hit": "left",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "nine",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 0,
+        "y": -60,
+        "label": "VIDEO",
+        "closed": 1,
+        "dark": 1
+       }
+      ],
+      [
+       "bs",
+       {
+        "x": 330,
+        "y": 70,
+        "s": 0.88,
+        "flip": 1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "nine",
+          9000
+         ],
+         [
+          "left",
+          1
+         ]
+        ],
+        "fmt": "#",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "at": "nine",
+        "col": "bad"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "netflix",
+     "bg": {
+      "place": "carpet"
+     },
+     "hit": "worth",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "worth",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -180,
+        "s": 1.05,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "n2",
+       {
+        "x": 190,
+        "s": 1.03,
+        "flip": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "worth"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$400 BILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "worth"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-netflix-s1.narrator.mp3",
+  "words": "bo-netflix-s1.narrator.words.json",
+  "tempo": 1.0
+ }
 }
