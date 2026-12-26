@@ -1,0 +1,74 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-bike-s1",
+ "title": "He Sold His Bike to Play More. Then He Got a MILLION. #shorts",
+ "summary": "Sumail Hassan from Karachi sold his bicycle to buy more hours in front of a computer. At 16 he won The International and passed one million dollars in prize money.",
+ "tags": ["dota 2", "sumail", "evil geniuses", "the international", "youngest millionaire", "esports stories", "gaming stories", "true story"],
+ "sources": [
+  "Born in Karachi, 'I sold my bicycle just to play for more hours', the small flat in Illinois, the call from Evil Geniuses (EarlyGame): https://earlygame.com/the-life-and-times-of-sumail-part-1",
+  "The move to Chicago in 2014, the team in January 2015, 6,634,661 dollars at The International 5, over a million each, the Guinness record (ABC7): https://abc7ny.com/post/the-17-year-old-esports-millionaire/1466548/"
+ ],
+ "thumbnail": {"words": [["SOLD MY BIKE", "white"], ["GOT $1M!", "yellow"]], "colors": ["#2F9A6A", "#052418"], "items": [["sg", {"x": -110, "pose": "arms", "face": "yell"}], ["moneybag", {"x": 215, "y": -215, "s": 0.8}]]},
+ "cast": {
+  "su": {"base": "kid", "c1": "#5DB04A", "skin": 2, "hairc": 0, "s": 1.05},
+  "sg": {"base": "man", "c1": "#26305E", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 2, "hairc": 0, "s": 1.05},
+  "g1": {"base": "man", "c1": "#26305E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 2},
+  "g2": {"base": "man", "c1": "#26305E", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
+  "sh": {"base": "man", "c1": "#E0A92E", "skin": 2, "hairc": 0, "tash": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A boy sells his bicycle, so he can play video games longer. A few years later, he's a millionaire. At sixteen!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A6A", "#052418"]}, "hit": "millionaire", "snd": [["cc0:coin-drop", "sells", 0.8], ["cc0:success-bell", "millionaire", 0.8]], "items": [
+     ["bike", {"x": [["start", 200], ["sells", 200], ["games", 900]], "y": 0, "s": 1}],
+     ["su", {"x": -200, "s": 1.05, "pose": "push", "face": "focus", "to": "years"}],
+     ["sg", {"x": -160, "s": 1.15, "pose": "arms", "face": "yell", "at": "years"}],
+     ["moneybag", {"x": 220, "y": 0, "s": 1.15, "at": "millionaire", "drop": 1}],
+     ["text", {"s": "BYE, BIKE!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "sells", "to": "years"}],
+     ["text", {"s": "$1,000,000", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "millionaire"}]]}]},
+  {"type": "toon", "narration": "Karachi, Pakistan. Sumail Hassan starts to play Dota as a little kid. And he can't stop.", "shots": [
+    {"bg": {"place": "street", "time": "dusk"}, "snd": [["cc0:keyboard-typing-3s", 0.3, 0.7]], "items": [
+     ["group", {"x": 170, "y": 0, "s": 1, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "map"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["su", {"x": -180, "s": 1.05, "pose": "hold", "face": "happy"}],
+     ["flag", {"kind": "pk", "x": 130, "y": -800, "s": 0.6, "pole": 0}],
+     ["text", {"s": "CAN'T STOP", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "can't"}]]}]},
+  {"type": "toon", "narration": "But he wants more hours. And hours cost money! What he has is a bike. So... goodbye!", "shots": [
+    {"bg": {"place": "room", "wall": "#C98448", "floor": "#7A4A22"}, "hit": "goodbye", "snd": [["cc0:coin-clink", "cost", 0.8], ["cc0:coins-handful-1", "goodbye", 0.8]], "items": [
+     ["sh", {"x": 300, "s": 1, "flip": 1, "pose": [[0, "cross"], ["goodbye", "wave"]], "face": "flat"}],
+     ["su", {"x": -280, "s": 1.05, "pose": [[0, "shrug"], ["bike", "point"]], "face": [[0, "sad"], ["bike", "shock"]]}],
+     ["bike", {"x": 20, "y": 0, "s": 0.8, "at": "bike", "pop": 1}],
+     ["text", {"s": "PAY!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "cost", "to": "bike"}]]}]},
+  {"type": "toon", "narration": "{2014|Twenty fourteen}. His family moves to America. Eight people in one small apartment! He keeps playing.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A6E8A", "floor": "#3A485A"}, "snd": [["cc0:pop-1", "eight", 0.7], ["cc0:keyboard-typing-1s", "playing", 0.8]], "items": [
+     ["man", {"x": -420, "s": 0.72, "c1": "#C2186B", "skin": 2, "hairc": 0, "pose": "cross", "face": "flat"}],
+     ["man", {"x": -300, "s": 0.72, "c1": "#E0A92E", "skin": 2, "hairc": 0, "pose": "stand", "face": "tired"}],
+     ["man", {"x": 300, "s": 0.72, "c1": "#3FC1A5", "skin": 2, "hairc": 0, "pose": "shrug", "face": "worry"}],
+     ["man", {"x": 420, "s": 0.72, "c1": "#8E6BFF", "skin": 2, "hairc": 0, "pose": "stand", "face": "tired"}],
+     ["group", {"x": 60, "y": 60, "s": 0.8, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "map"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["su", {"x": -130, "y": 60, "s": 0.95, "pose": "hold", "face": "focus"}],
+     ["text", {"s": "8 PEOPLE!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "eight"}]]}]},
+  {"type": "toon", "narration": "Then one of the biggest teams calls: Evil Geniuses. He's fifteen. His first tournament goes badly. The next one? They win over a million!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "win", "snd": [["cc0:downlifter-2s", "badly", 0.5], ["cc0:success-bell", "win", 0.8]], "items": [
+     ["g1", {"x": -330, "s": 0.95, "pose": "hips", "face": "smug"}],
+     ["g2", {"x": 330, "s": 0.95, "flip": 1, "pose": "hips", "face": "smug"}],
+     ["sg", {"x": 0, "s": 1.05, "pose": [[0, "wave"], ["badly", "sad"], ["win", "arms"]], "face": [[0, "shy"], ["badly", "sad"], ["win", "yell"]]}],
+     ["text", {"s": "15 YEARS OLD", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "fifteen", "to": "win"}],
+     ["text", {"s": "$1,200,000", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "win"}]]}]},
+  {"type": "toon", "narration": "Six months later: the world championship. They win that too! Six point six million dollars, for five players.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "six#2", "snd": [["crowd", "win", 0.8], ["cc0:stinger-win-brass", "win", 0.6]], "items": [
+     ["g1", {"x": -290, "s": 0.95, "pose": "arms", "face": "yell"}],
+     ["g2", {"x": 290, "s": 0.95, "flip": 1, "pose": "arms", "face": "yell"}],
+     ["sg", {"x": 0, "s": 1.08, "pose": "lift", "face": "yell"}],
+     ["shield", {"x": 0, "y": -960, "s": 0.6}],
+     ["confetti", {}],
+     ["text", {"s": "$6,634,661", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "six#2"}]]}]},
+  {"type": "toon", "narration": "Guinness writes it down: the youngest player with a million in prize money. Not bad for one bicycle! It all starts when...", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "guinness", "snd": [["cc0:stamp-thud", "guinness", 0.8]], "items": [
+     ["sg", {"x": -180, "s": 1.1, "pose": "arms", "face": "happy"}],
+     ["paper", {"x": 230, "y": -560, "w": 360, "h": 440, "head": "RECORD", "px": 84, "rows": 4, "at": "guinness", "drop": 1}]]},
+    {"at": "it", "bg": {"place": "plain", "cols": ["#2F9A6A", "#052418"]}, "items": [
+     ["bike", {"x": 200, "y": 0, "s": 1}],
+     ["su", {"x": -200, "s": 1.05, "pose": "push", "face": "focus"}]]}]}
+ ]
+}
