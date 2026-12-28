@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "celebrity",
+ "mood": "bright",
+ "id": "sr-dolly-s1",
+ "title": "Elvis Wanted Her Song. Dolly Said NO. #shorts",
+ "summary": "Elvis Presley wanted to record I Will Always Love You. His manager asked for half of the song. Dolly Parton said no, and cried all night.",
+ "tags": ["dolly parton", "elvis presley", "whitney houston", "i will always love you", "music stories", "celebrity stories", "country music", "true story"],
+ "sources": [
+  "The number one hit of 1974, the manager's call the night before, 'the most important copyright', crying all night, 'enough money to buy Graceland' (American Songwriter): https://americansongwriter.com/dolly-parton-reveals-why-she-refused-to-let-elvis-presley-record-i-will-always-love-you/",
+  "About 10 million dollars in royalties from the 1992 version in the 1990s (Just Jared): https://www.justjared.com/2026/08/31/how-much-did-dolly-parton-earn-from-whitney-houstons-i-will-always-you-royalties-explained/",
+  "Dolly Parton died on 25 August 2026, aged 80 (NPR): https://npr.org/2026/08/25/nx-s1-3650175/dolly-parton-obituary"
+ ],
+ "thumbnail": {"words": [["ELVIS ASKED.", "white"], ["SHE SAID NO", "yellow"]], "colors": ["#7A2A8A", "#1A0422"], "items": [["dp", {"x": -190, "pose": "cross", "face": "smug"}], ["el", {"x": 210, "flip": 1, "s": 1.04, "pose": "omg", "face": "shock"}]]},
+ "cast": {
+  "dp": {"base": "woman", "c1": "#E0559A", "leg": "#E0559A", "gown": "#E0559A", "skin": 0, "hairc": 4, "long": 2, "s": 1.08},
+  "el": {"base": "man", "c1": "#F4F6FB", "leg": "#F4F6FB", "skin": 0, "hairc": 1, "scarf": "#D8262E", "s": 1.1},
+  "mg": {"base": "suit", "c1": "#6B4326", "tie": "#FFD23A", "hat": "fedora", "hairc": 5, "fat": 1, "s": 1.06},
+  "wh": {"base": "woman", "c1": "#F4F6FB", "leg": "#F4F6FB", "gown": "#F4F6FB", "skin": 3, "hairc": 1, "long": 1, "s": 1.1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Elvis wants her song. And she tells him no! Then she cries all night.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7A2A8A", "#1A0422"]}, "hit": "no", "snd": [["cc0:whoosh-soft", 0, 0.7], ["cc0:stamp-thud", "no", 1], ["cc0:downlifter-2s", "cries", 0.6]], "items": [
+     ["el", {"x": 230, "s": 1.08, "flip": 1, "pose": [[0, "point"], ["no", "omg"]], "face": [[0, "happy"], ["no", "shock"]]}],
+     ["dp", {"x": -220, "s": 1.08, "pose": [[0, "stand"], ["no", "cross"], ["cries", "cover"]], "face": [[0, "happy"], ["no", "focus"], ["cries", "sad"]]}],
+     ["text", {"s": "NO!", "x": 0, "y": -1110, "px": 360, "col": "bad", "pop": 1, "at": "no", "to": "cries"}],
+     ["text", {"s": "ALL NIGHT", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "cries"}]]}]},
+  {"type": "toon", "narration": "{1974|Nineteen seventy-four}. Dolly Parton writes a goodbye song: I Will Always Love You. It goes to number one. And Elvis wants to sing it!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C98A3A", "#2A1604"]}, "hit": ["one", "elvis"], "snd": [["cc0:success-bell", "one", 0.8], ["cc0:stinger-win-brass", "elvis", 0.7]], "items": [
+     ["guitar", {"x": 180, "y": 0, "s": 1.05, "r": 8, "to": "elvis"}],
+     ["dp", {"x": -190, "s": 1.12, "pose": [[0, "hold"], ["one", "arms"]], "face": [[0, "happy"], ["one", "yell"]]}],
+     ["el", {"x": 220, "s": 1.1, "flip": 1, "pose": "point", "face": "smug", "at": "elvis"}],
+     ["text", {"s": "NUMBER 1", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "one", "to": "elvis"}],
+     ["text", {"s": "ELVIS!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "elvis"}]]}]},
+  {"type": "toon", "narration": "She's so happy! But the night before the recording, his manager calls: we want half of the song.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A2A6A", "#0C0620"]}, "hit": "half", "snd": [["cc0:notification-1", "calls", 0.9], ["cc0:error-buzz-soft", "half", 0.9]], "items": [
+     ["dp", {"x": -230, "s": 1.08, "pose": [[0, "arms"], ["calls", "phone"]], "face": [[0, "yell"], ["half", "shock"]]}],
+     ["mg", {"x": 230, "s": 1.08, "flip": 1, "pose": "phone", "face": [[0, "flat"], ["half", "smug"]], "at": "manager"}],
+     ["text", {"s": "HALF?!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "half"}]]}]},
+  {"type": "toon", "narration": "Half? This is my most important song, says Dolly. I can't do that. And the Elvis version never happens.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7A2A8A", "#1A0422"]}, "hit": ["can't", "never"], "snd": [["cc0:impact-soft-2", "can't", 0.8], ["cc0:error-3", "never", 0.8]], "items": [
+     ["dp", {"x": -170, "s": 1.14, "pose": [[0, "hips"], ["can't", "cross"]], "face": [[0, "shock"], ["can't", "focus"]]}],
+     ["record", {"x": 230, "y": -520, "size": 170, "at": "elvis", "pop": 1}],
+     ["cross", {"x": 230, "y": -520, "s": 1.0, "at": "never"}],
+     ["text", {"s": "I CAN'T.", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "can't", "to": "never"}],
+     ["text", {"s": "NEVER", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "never"}]]}]},
+  {"type": "toon", "narration": "Was it the biggest mistake of her life? She cries. And waits. For eighteen years!", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:question", "mistake", 0.7], ["cc0:clock-tick", "waits", 0.9]], "items": [
+     ["dp", {"x": -170, "s": 1.08, "pose": [[0, "cover"], ["waits", "think"]], "face": [[0, "sad"], ["waits", "tired"]]}],
+     ["clock", {"x": 230, "y": -620, "s": 1.0, "spin": 2}],
+     ["text", {"s": "MISTAKE?", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "mistake", "to": "eighteen"}],
+     ["text", {"s": "18 YEARS", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "eighteen"}]]}]},
+  {"type": "toon", "narration": "Then, {1992|nineteen ninety-two}: Whitney Houston sings it for a movie. A monster hit! And Dolly gets paid. Around ten million dollars, say reports.", "shots": [
+    {"bg": {"place": "hall"}, "hit": ["hit", "ten"], "snd": [["cc0:stinger-win-strings", "whitney", 0.6], ["crowd", "hit", 0.6], ["cc0:cash-register-cha-ching", "ten", 0.9]], "items": [
+     ["wh", {"x": 0, "s": 1.16, "pose": [[0, "hold"], ["hit", "arms"]], "face": "yell", "to": "dolly"}],
+     ["mic", {"x": 150, "y": -560, "s": 0.8, "to": "dolly"}],
+     ["dp", {"x": -200, "s": 1.1, "pose": "arms", "face": "yell", "at": "dolly"}],
+     ["moneybag", {"x": 230, "y": 0, "s": 1.2, "at": "paid", "pop": 1}],
+     ["text", {"s": "MEGA HIT!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "hit", "to": "ten"}],
+     ["text", {"s": "$10,000,000", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "Enough to buy Graceland, she joked. Elvis's own house! Dolly died this August, at eighty. And nobody forgets the day when:", "shots": [
+    {"bg": {"place": "plain", "cols": ["#4FA3E0", "#BFE3F7"]}, "snd": [["cc0:success-chime", "graceland", 0.7]], "items": [
+     ["house", {"x": 190, "y": 0, "s": 1.3, "col": "#F4E8D0"}],
+     ["dp", {"x": -220, "s": 1.08, "pose": [[0, "point"], ["house", "wave"]], "face": "happy", "to": "dolly"}],
+     ["text", {"s": "GRACELAND?", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "graceland", "to": "dolly"}]]},
+    {"at": "dolly", "bg": {"place": "plain", "cols": ["#3A2A6A", "#0C0620"]}, "items": [
+     ["glow", {"x": 0, "y": -500, "col": "255,214,120", "size": 620}],
+     ["guitar", {"x": 0, "y": 0, "s": 1.2}],
+     ["text", {"s": "DOLLY", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1}]]}]}
+ ]
+}

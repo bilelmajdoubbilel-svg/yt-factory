@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "cs2",
+ "mood": "drive",
+ "id": "er-angel-s1",
+ "title": "This Shot Got Him Painted as an ANGEL #shorts",
+ "summary": "At ESL Cologne 2016 s1mple dropped off a ledge and won a round with two no-scope shots. A map maker painted him on the wall, and he got the painting tattooed.",
+ "tags": ["s1mple", "counter strike", "cs2", "csgo", "noscope", "esl cologne", "esports stories", "true story"],
+ "sources": [
+  "Liquid against Fnatic in the semifinal, 10-4, the two no-scopes, the graffiti by a maker of the map, the falling angel, the tattoo from the brother (PC Gamer): https://pcgamer.com/cache-s1mple-tribute"
+ ],
+ "thumbnail": {"words": [["HE FELL.", "white"], ["2 NO-SCOPES!", "yellow"]], "colors": ["#C9861E", "#2A1804"], "items": [["wings", {"x": 0, "y": -470, "s": 0.95}], ["sp", {"x": 0, "s": 1.1, "pose": "arms", "face": "yell"}]]},
+ "cast": {
+  "sp": {"base": "man", "c1": "#2A4A7A", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "hairc": 2, "s": 1.08},
+  "e1": {"base": "man", "c1": "#E07A1E", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
+  "e2": {"base": "man", "c1": "#E07A1E", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 0, "hairc": 4},
+  "fm": {"base": "man", "c1": "#5A2AA8", "leg": "#26232F", "skin": 0, "hairc": 3, "beard": 1, "s": 1.06},
+  "br": {"base": "man", "c1": "#2E9E6B", "leg": "#26305E", "skin": 0, "hairc": 2, "s": 1.06}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He jumps off a ledge, and fires two impossible shots. So they paint him as an angel. Inside the game!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C9861E", "#2A1804"]}, "hit": ["two", "angel"], "snd": [["cc0:whoosh-medium-1s", "jumps", 0.8], ["cc0:dry-thud", "two", 0.9], ["cc0:success-chime", "angel", 0.8]], "items": [
+     ["wings", {"x": 0, "y": -480, "s": 1.0, "at": "angel"}],
+     ["sp", {"x": 0, "y": [["start", -520], ["ledge", -380], ["fires", 0]], "s": 1.1, "pose": [[0, "dive"], ["fires", "point"], ["angel", "arms"]], "face": [[0, "yell"], ["fires", "focus"], ["angel", "happy"]]}],
+     ["text", {"s": "2 SHOTS", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "two", "to": "angel"}],
+     ["text", {"s": "ANGEL?!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "angel"}]]}]},
+  {"type": "toon", "narration": "{2016|Twenty sixteen}, Cologne. A semifinal: Liquid against Fnatic. And Liquid has a teenager who calls himself s1mple.", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["crowd", 0, 0.4], ["cc0:stinger-hit-short", "semifinal", 0.7]], "items": [
+     ["sp", {"x": -230, "s": 1.1, "pose": [[0, "stand"], ["teenager", "wave"]], "face": [[0, "focus"], ["teenager", "smug"]]}],
+     ["e1", {"x": 150, "s": 0.98, "flip": 1, "pose": "cross", "face": "angry"}],
+     ["e2", {"x": 350, "s": 0.98, "flip": 1, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "SEMIFINAL", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "semifinal", "to": "teenager"}],
+     ["text", {"s": "S1MPLE", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "calls"}]]}]},
+  {"type": "toon", "narration": "He has the big sniper rifle. That means: stand still, look through the scope, aim, shoot.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#4A5A3A", "#141A0C"]}, "snd": [["cc0:click-sharp", "still", 0.7], ["cc0:click-sharp", "look", 0.7], ["cc0:dry-thud", "shoot", 0.9]], "items": [
+     ["xhair", {"x": 150, "y": -560, "size": 230, "at": "look"}],
+     ["sp", {"x": -250, "s": 1.08, "pose": [[0, "stand"], ["still", "point"]], "face": "focus"}],
+     ["e1", {"x": 190, "s": 0.62, "y": -330, "at": "look", "pose": "stand", "face": "flat"}],
+     ["text", {"s": "1. STOP", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "still", "to": "look"}],
+     ["text", {"s": "2. LOOK", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "look", "to": "aim"}],
+     ["text", {"s": "3. SHOOT", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "shoot"}]]}]},
+  {"type": "toon", "narration": "No time! He drops down. Bang! No scope. One is gone. And far, far away? Bang! Also without a scope!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A3A1E", "#260C04"]}, "hit": ["bang", "bang#2"], "snd": [["cc0:whoosh-short", "drops", 0.8], ["cc0:dry-thud", "bang", 1], ["cc0:dry-thud", "bang#2", 1]], "items": [
+     ["sp", {"x": -270, "y": [["start", -520], ["drops", -520], ["bang", 0]], "s": 1.06, "pose": [["start", "crouch"], ["bang", "point"]], "face": [[0, "yell"], ["bang", "focus"]]}],
+     ["e1", {"x": [["start", 300], ["bang", 300], ["bang+.15", 150]], "s": 0.95, "flip": 1, "pose": [[0, "run"], ["bang", "lie"]], "face": [[0, "angry"], ["bang", "shock"]], "to": "far"}],
+     ["e2", {"x": 260, "y": -260, "s": 0.5, "flip": 1, "at": "far", "pose": [["far", "run"], ["bang#2", "lie"]], "face": [["far", "angry"], ["bang#2", "shock"]]}],
+     ["text", {"s": "BANG!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "bang", "to": "far"}],
+     ["text", {"s": "BANG AGAIN!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "bang#2"}]]}]},
+  {"type": "toon", "narration": "Nobody can believe it. The crowd goes crazy, and Liquid wins both maps.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "wins", "snd": [["crowd", "crowd", 0.8], ["cc0:success-1", "wins", 0.8]], "items": [
+     ["sp", {"x": 0, "s": 1.12, "pose": "arms", "face": "yell"}],
+     ["confetti", {"x": 0, "y": 0, "at": "wins"}],
+     ["text", {"s": "2 : 0", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "wins"}]]}]},
+  {"type": "toon", "narration": "Then a maker of the map paints something on the wall, right there: a falling angel. With a rifle that has no scope!", "shots": [
+    {"bg": {"place": "room", "wall": "#8A7A5E", "floor": "#4A3E2A"}, "hit": "angel", "snd": [["cc0:whoosh-soft", "paints", 0.8], ["cc0:success-bell", "angel", 0.8]], "items": [
+     ["wings", {"x": 130, "y": -640, "s": 0.7, "at": "angel"}],
+     ["sp", {"x": 130, "y": -330, "s": 0.72, "pose": "arms", "face": "focus", "at": "angel"}],
+     ["fm", {"x": -280, "s": 1.05, "pose": [[0, "walk"], ["paints", "point"]], "face": "happy"}],
+     ["text", {"s": "ON THE WALL", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "wall"}]]}]},
+  {"type": "toon", "narration": "And s1mple? He gets the angel tattooed on his arm. A birthday present from his brother! So he'll never forget the day when:", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A4A7A", "#08101E"]}, "snd": [["cc0:pop-2", "arm", 0.8], ["cc0:success-chime", "birthday", 0.8]], "items": [
+     ["sp", {"x": -190, "s": 1.1, "pose": [[0, "stand"], ["arm", "up"]], "face": [[0, "smug"], ["arm", "yell"]]}],
+     ["br", {"x": 210, "s": 1.05, "flip": 1, "pose": "arms", "face": "happy", "at": "brother"}],
+     ["wings", {"x": -190, "y": -900, "s": 0.35, "at": "arm", "to": "birthday"}],
+     ["text", {"s": "TATTOO!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "tattooed", "to": "birthday"}],
+     ["text", {"s": "HAPPY BIRTHDAY", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "birthday"}]]},
+    {"at": "forget", "bg": {"place": "plain", "cols": ["#C9861E", "#2A1804"]}, "items": [
+     ["wings", {"x": 0, "y": -480, "s": 1.0}],
+     ["sp", {"x": 0, "s": 1.1, "pose": "arms", "face": "yell"}]]}]}
+ ]
+}

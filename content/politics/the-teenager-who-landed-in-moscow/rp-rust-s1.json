@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "politics",
+ "mood": "tension",
+ "id": "rp-rust-s1",
+ "title": "A Teen Parked His PLANE at the Kremlin #shorts",
+ "summary": "In 1987, in the middle of the Cold War, a German teenager flew a tiny plane past the Soviet air defense and landed next to Red Square.",
+ "tags": ["mathias rust", "cold war", "moscow", "red square", "kremlin", "soviet union", "history", "true story"],
+ "sources": [
+  "18 years old, about 50 hours, Helsinki, 'Stockholm', the radar, no order to shoot, the bridge at 7 pm, the autographs, four years, the pardon, the fired ministers and hundreds of officers (Wikipedia): https://en.wikipedia.org/wiki/Mathias_Rust",
+  "The fighter jet beside him, the movie, the bread, the trial, the release on 3 August 1988 (Smithsonian Air & Space): https://www.smithsonianmag.com/air-space-magazine/the-notorious-flight-of-mathias-rust-7101888/"
+ ],
+ "thumbnail": {"words": [["TEEN LANDS", "white"], ["IN MOSCOW!", "yellow"]], "colors": ["#C2262E", "#2A0408"], "items": [["basil", {"x": 230, "y": 0, "s": 0.8}], ["cessna", {"x": -120, "y": -700, "s": 0.8, "r": 6}], ["mr", {"x": -230, "s": 1.02, "pose": "wave", "face": "happy"}]]},
+ "cast": {
+  "mr": {"base": "man", "c1": "#D8322E", "leg": "#D8322E", "skin": 0, "hairc": 1, "glasses": 1, "s": 1.08},
+  "so": {"base": "man", "c1": "#5A6B3A", "leg": "#46532E", "skin": 0, "hairc": 1, "hat": "peak", "hatc": "#46532E", "s": 1.05},
+  "ge": {"base": "suit", "c1": "#5A6B3A", "tie": "#26232F", "hat": "peak", "hatc": "#46532E", "hairc": 5, "s": 1.08},
+  "wo": {"base": "woman", "c1": "#E0A92E", "skin": 0, "hairc": 4, "long": 2},
+  "m1": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "skin": 0, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A teenager lands his plane right next to the Kremlin. In the middle of the Cold War!", "shots": [
+    {"bg": {"place": "street", "time": "day", "cols": ["#8A8FA0"]}, "hit": ["next", "war"], "snd": [["cc0:whoosh-long-2s", 0, 0.8], ["cc0:dry-thud", "next", 0.9]], "items": [
+     ["basil", {"x": 250, "y": -60, "s": 0.85}],
+     ["cessna", {"x": [["start", -700], ["next", -190]], "y": [["start", -900], ["next", -120]], "s": 0.95}],
+     ["text", {"s": "PARKED!", "x": 0, "y": -1110, "px": 255, "col": "cap", "pop": 1, "at": "next", "to": "war"}],
+     ["text", {"s": "COLD WAR!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "war"}]]}]},
+  {"type": "toon", "narration": "{1987|Nineteen eighty-seven}. Mathias Rust is eighteen, from West Germany. He has about fifty hours in the air. And one crazy idea.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#4FA3E0", "#BFE3F7"]}, "snd": [["cc0:pop-1", "eighteen", 0.8], ["cc0:success-chime", "idea", 0.7]], "items": [
+     ["mr", {"x": -220, "s": 1.14, "pose": [[0, "wave"], ["idea", "up"]], "face": [[0, "shy"], ["idea", "yell"]]}],
+     ["cessna", {"x": 190, "y": -150, "s": 0.72}],
+     ["text", {"s": "18!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "eighteen", "to": "fifty"}],
+     ["text", {"s": "50 HOURS", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "fifty", "to": "idea"}]]}]},
+  {"type": "toon", "narration": "He takes off in Finland. I'm off to Stockholm, he says. Then he turns the radio off, and flies to the Soviet Union!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#4FA3E0", "#BFE3F7"]}, "hit": "soviet", "snd": [["cc0:switch-1", "radio", 1], ["cc0:stinger-serious-low", "soviet", 0.8]], "items": [
+     ["cessna", {"x": [["start", -500], ["turns", 140], ["end", 120]], "y": [["start", -160], ["turns", -520], ["end", -560]], "s": 1.1}],
+     ["flag", {"kind": "fi", "x": -420, "y": -900, "s": 0.55, "pole": 0, "to": "turns"}],
+     ["flag", {"kind": "su", "x": 60, "y": -1000, "s": 0.62, "pole": 0, "at": "soviet"}],
+     ["text", {"s": "RADIO OFF", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "radio", "to": "soviet"}]]}]},
+  {"type": "toon", "narration": "The radar sees him. A fighter jet pulls up, right beside him. The pilot looks over. And flies away!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3F7FC0", "#A9D3F0"]}, "hit": "radar", "snd": [["cc0:beep-short", "radar", 0.9], ["cc0:whoosh-long-2s", "fighter", 0.9], ["cc0:whoosh-short", "away", 0.8]], "items": [
+     ["radar", {"x": 0, "y": -430, "s": 1.25, "to": "fighter"}],
+     ["cessna", {"x": -170, "y": -330, "s": 0.95, "at": "fighter"}],
+     ["jet", {"x": [["start", 900], ["fighter", 900], ["beside", 130], ["away", 130], ["end", 1100]], "y": [["start", -700], ["away", -700], ["end", -1100]], "s": 0.72, "at": "fighter"}],
+     ["text", {"s": "SPOTTED!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "radar", "to": "fighter"}],
+     ["text", {"s": "BYE?!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "away"}]]}]},
+  {"type": "toon", "narration": "Nobody gives the order to shoot. And on the ground, they take him for one of their own.", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "snd": [["cc0:error-buzz-soft", "order", 0.8], ["cc0:question", "own", 0.8]], "items": [
+     ["ge", {"x": -220, "s": 1.12, "pose": [[0, "phone"], ["order", "shrug"]], "face": [[0, "worry"], ["order", "shock"]]}],
+     ["so", {"x": 230, "s": 1.05, "flip": 1, "pose": [[0, "stand"], ["own", "shrug"]], "face": [[0, "worry"], ["own", "happy"]]}],
+     ["text", {"s": "NO ORDER", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "order", "to": "own"}],
+     ["text", {"s": "ONE OF US?", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "own"}]]}]},
+  {"type": "toon", "narration": "Around seven, he lands on a bridge, and rolls up to Red Square. People want autographs! Some think it's a movie.", "shots": [
+    {"bg": {"place": "street", "time": "day", "cols": ["#8A8FA0"]}, "hit": "autographs", "snd": [["crowd", "people", 0.5], ["cc0:pop-2", "autographs", 0.8]], "items": [
+     ["basil", {"x": 300, "y": -60, "s": 0.75}],
+     ["mr", {"x": -20, "s": 1.05, "pose": [[0, "wave"], ["autographs", "hold"]], "face": "happy"}],
+     ["wo", {"x": -350, "s": 0.95, "pose": [[0, "wave"], ["autographs", "cheer"]], "face": "yell"}],
+     ["m1", {"x": 310, "s": 0.95, "flip": 1, "pose": [[0, "stand"], ["autographs", "point"]], "face": "happy"}],
+     ["text", {"s": "AUTOGRAPH?", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "autographs", "to": "movie"}],
+     ["text", {"s": "A MOVIE?", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "movie"}]]}]},
+  {"type": "toon", "narration": "He gets four years, but is home after fourteen months. The defense minister is fired. And hundreds of officers, too! Because:", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "hit": "fired", "snd": [["cc0:stamp-thud", "four", 0.8], ["cc0:stinger-hit-short", "fired", 0.9]], "items": [
+     ["ge", {"x": -120, "s": 1.15, "pose": [[0, "stand"], ["fired", "omg"]], "face": [[0, "worry"], ["fired", "scream"]]}],
+     ["so", {"x": 270, "s": 0.98, "flip": 1, "pose": [[0, "stand"], ["hundreds", "sad"]], "face": [[0, "worry"], ["hundreds", "sad"]]}],
+     ["text", {"s": "4 YEARS", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "four", "to": "fired"}],
+     ["text", {"s": "FIRED!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "fired"}]]},
+    {"at": "because", "bg": {"place": "street", "time": "day", "cols": ["#8A8FA0"]}, "items": [
+     ["basil", {"x": 250, "y": -60, "s": 0.85}],
+     ["cessna", {"x": -190, "y": -120, "s": 0.95}]]}]}
+ ]
+}
