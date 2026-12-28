@@ -1,0 +1,64 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-candy-s1",
+ "title": "M&M's Said NO to a SPIELBERG Movie. Big Mistake! #shorts",
+ "summary": "The makers of E.T. asked to use M&M's. The answer was no, so Hershey's Reese's Pieces got the part, and sales jumped within two weeks.",
+ "tags": ["reeses pieces", "m and ms", "et movie", "steven spielberg", "business stories", "candy", "true story"],
+ "sources": [
+  "The question to Mars, the no, Hershey's million, sales up 65 percent, 85 percent or tripled (Snopes): https://www.snopes.com/fact-check/say-no-to-et/"
+ ],
+ "thumbnail": {"words": [["THEY SAID NO", "white"], ["TO SPIELBERG!", "yellow"]], "colors": ["#6A3FB0", "#160A30"], "items": [["alien", {"x": 160, "y": -280, "s": 0.85, "yum": 1}], ["mb", {"x": -200, "pose": "cross", "face": "angry"}]]},
+ "cast": {
+  "mb": {"base": "suit", "c1": "#5A3A1E", "tie": "#F2C23A", "hairc": 5, "s": 1.1},
+  "hb": {"base": "woman", "c1": "#E8742A", "skin": 1, "hairc": 0, "s": 1.08},
+  "kid": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 3, "hs": 1.15, "s": 0.8},
+  "dir": {"base": "man", "c1": "#3A3E4E", "skin": 0, "hairc": 3, "beard": 1, "glasses": 1, "hat": "cap", "s": 1.06}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "{M&M's|M and M's} says no to a Steven Spielberg movie. What a mistake!", "shots": [
+    {"bg": {"place": "office"}, "hit": "no", "snd": [["cc0:stamp-thud", "no", 0.9], ["cc0:downlifter-2s", "mistake", 0.7]], "items": [
+     ["mb", {"x": -190, "s": 1.14, "pose": [[0, "cross"], ["mistake", "omg"]], "face": [[0, "smug"], ["mistake", "shock"]]}],
+     ["dir", {"x": 240, "s": 1.08, "flip": 1, "pose": [[0, "stand"], ["no", "shrug"]], "face": [[0, "happy"], ["no", "sad"]]}],
+     ["text", {"s": "NO!", "x": 0, "y": -1110, "px": 360, "col": "bad", "pop": 1, "at": "no", "to": "mistake"}],
+     ["text", {"s": "OOPS!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "mistake"}]]}]},
+  {"type": "toon", "narration": "Because one little alien is about to make candy famous. Just not theirs!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#6A3FB0", "#160A30"]}, "snd": [["cc0:pop-1", "alien", 0.8], ["cc0:success-1", "famous", 0.7]], "items": [
+     ["alien", {"x": 0, "y": -20, "s": 1.45, "yum": 1}],
+     ["candy", {"x": 0, "y": -20, "n": 7, "at": "candy", "cols": ["#E8742A", "#F2C23A", "#6B4326"]}],
+     ["text", {"s": "FAMOUS!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "famous", "to": "not"}],
+     ["text", {"s": "NOT YOURS!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "not"}]]}]},
+  {"type": "toon", "narration": "In {E.T.,|E T,} a boy leaves a trail of candy, so the alien follows him home. The filmmakers ask for {M&M's|M and M's}. The answer is no! And why? To this day, nobody knows for sure.", "when": "HOLLYWOOD, 1982", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "hit": "no", "snd": [["cc0:pop-1", "trail", 0.7], ["cc0:error-1", "no", 0.8], ["cc0:question", "why", 0.8]], "items": [
+     ["house", {"x": 330, "y": 0, "s": 0.8}],
+     ["candy", {"x": 60, "y": 0, "n": 9, "gap": 62, "at": "trail"}],
+     ["kid", {"x": 190, "s": 0.95, "flip": 1, "pose": [[0, "wave"], ["no", "shrug"]], "face": [[0, "happy"], ["no", "sad"]]}],
+     ["alien", {"x": [["start", -420], ["candy", -420], ["home", -190]], "y": 0, "s": 0.95, "col": "#6FBF73"}],
+     ["text", {"s": "M&M's?", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "ask", "to": "answer"}],
+     ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 360, "col": "bad", "pop": 1, "at": "no", "to": "why"}],
+     ["text", {"s": "WHY?!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "why"}]]}]},
+  {"type": "toon", "narration": "So they ask the rival, Hershey. It has a candy that's still pretty new: Reese's Pieces. Hershey says yes! Not one cent for the scene. But a million dollars for ads.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#E8742A", "#3A1604"]}, "hit": "yes", "snd": [["cc0:success-2", "yes", 0.8], ["cc0:coin-drop", "million", 0.8]], "items": [
+     ["hb", {"x": 0, "s": 1.18, "pose": [[0, "think"], ["yes", "up"], ["million", "arms"]], "face": [[0, "flat"], ["yes", "happy"]]}],
+     ["candy", {"x": 0, "y": -20, "n": 9, "pile": 1, "at": "pieces"}],
+     ["moneybag", {"x": 290, "y": 0, "s": 0.85, "at": "million", "pop": 1}],
+     ["text", {"s": "YES!", "x": 0, "y": -1110, "px": 350, "col": "good", "pop": 1, "at": "yes", "to": "not"}],
+     ["text", {"s": "$0", "x": 0, "y": -1110, "px": 350, "col": "cap", "pop": 1, "at": "not", "to": "million"}],
+     ["text", {"s": "$1,000,000", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "million"}]]}]},
+  {"type": "toon", "narration": "Two weeks after the movie starts, the candy flies off the shelves. Sixty-five percent more, say some. Three times as much, say others!", "shots": [
+    {"bg": {"place": "street"}, "hit": "three", "snd": [["cc0:whoosh-medium-1s", "flies", 0.7], ["cc0:cash-register-cha-ching", "sixty-five", 0.8], ["cc0:success-1", "three", 0.8]], "items": [
+     ["store", {"x": 0, "y": -20, "s": 1.05, "label": "CANDY", "col": "#E8742A"}],
+     ["kid", {"x": -260, "s": 0.95, "pose": "cheer", "face": "happy"}],
+     ["alien", {"x": 240, "y": 0, "s": 0.9, "yum": 1}],
+     ["candy", {"x": 0, "y": -10, "n": 5, "at": "flies"}],
+     ["text", {"s": "+65%", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "sixty-five", "to": "three"}],
+     ["text", {"s": "3 TIMES!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "Today, companies pay big money for a scene like that. So if a little alien ever asks for your candy, say yes!", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "hit": "yes", "snd": [["cc0:pop-2", "alien", 0.7], ["cc0:success-chime", "yes", 0.8]], "items": [
+     ["mb", {"x": -210, "s": 1.1, "pose": [[0, "cover"], ["yes", "hold"]], "face": [[0, "sad"], ["yes", "happy"]]}],
+     ["alien", {"x": 220, "y": 0, "s": 1.1, "yum": 1}],
+     ["text", {"s": "BIG MONEY", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "big", "to": "ever"}],
+     ["text", {"s": "SAY YES!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "yes"}]]}]}
+ ]
+}
