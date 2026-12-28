@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "politics",
+ "mood": "tension",
+ "id": "rp-emu-s1",
+ "title": "Australia Fought a War Against BIRDS. The Birds Won. #shorts",
+ "summary": "In November 1932 Australia sent soldiers with two machine guns and 10,000 rounds against 20,000 emus that were eating farmers' wheat. The emus got away.",
+ "tags": ["emu war", "australia", "1932", "funny history", "history", "world politics", "true story"],
+ "sources": [
+  "20,000 emus, two Lewis guns, 10,000 rounds, the jam, the withdrawal, 'the invulnerability of tanks' (Wikipedia): https://en.wikipedia.org/wiki/Emu_War"
+ ],
+ "thumbnail": {"words": [["ARMY 0", "white"], ["BIRDS 1", "yellow"]], "colors": ["#D8902E", "#2E1A06"], "items": [["mj", {"x": -190, "pose": "omg", "face": "shock"}], ["emu", {"x": 245, "y": -265, "s": 0.95, "flip": 1}]]},
+ "cast": {
+  "mj": {"base": "cop", "c1": "#5A6E3E", "leg": "#4A5A34", "hat": "cap", "hatc": "#4A5A34", "skin": 0, "s": 1.1},
+  "s2": {"base": "cop", "c1": "#5A6E3E", "leg": "#4A5A34", "hat": "leather", "hatc": "#4A5A34", "skin": 0, "s": 1.04, "hairc": 2},
+  "fm": {"base": "man", "c1": "#8A6A3A", "skin": 1, "hairc": 5, "hat": "fedora", "hatc": "#8A6A3A", "s": 1.1},
+  "mi": {"base": "suit", "c1": "#26305E", "tie": "#8A6A3A", "hairc": 3, "s": 1.1},
+  "jo": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The army marches in with machine guns. Against birds. And the birds win!", "shots": [
+    {"bg": {"place": "desert"}, "hit": "win", "snd": [["whistle", 0, 0.7], ["cc0:stinger-win-brass", "win", 0.7]], "items": [
+     ["mj", {"x": -240, "s": 1.08, "pose": [[0, "point"], ["win", "omg"]], "face": [[0, "yell"], ["win", "shock"]]}],
+     ["emu", {"x": 130, "y": 0, "s": 1.05, "seed": 1}],
+     ["emu", {"x": 310, "y": -20, "s": 0.85, "seed": 3}],
+     ["text", {"s": "ATTACK!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "to": "win"}],
+     ["text", {"s": "BIRDS: 1", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "win"}]]}]},
+  {"type": "toon", "narration": "They even had a plan. The birds had a better one.", "shots": [
+    {"bg": {"place": "desert"}, "snd": [["cc0:pop-1", "better", 0.8]], "items": [
+     ["emu", {"x": -190, "y": 0, "s": 1.0, "seed": 2}],
+     ["emu", {"x": 40, "y": 0, "s": 1.2, "seed": 5}],
+     ["emu", {"x": 270, "y": 0, "s": 0.95, "seed": 7}],
+     ["text", {"s": "SPLIT UP!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "better"}]]}]},
+  {"type": "toon", "narration": "Twenty thousand emus discover the farmers' wheat. They eat everything and wreck the fences. The farmers are desperate. So the government sends soldiers!", "when": "AUSTRALIA, 1932", "shots": [
+    {"bg": {"place": "farm"}, "snd": [["cc0:question", "emus", 0.7], ["whistle", "soldiers", 0.7]], "items": [
+     ["fm", {"x": -240, "s": 1.1, "pose": [[0, "arms"], ["desperate", "cover"]], "face": [[0, "scream"], ["desperate", "sad"]]}],
+     ["emu", {"x": 90, "y": 0, "s": 1.0, "seed": 1}],
+     ["emu", {"x": 290, "y": -20, "s": 0.9, "seed": 4}],
+     ["text", {"s": "20,000 EMUS!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "twenty", "to": "soldiers"}],
+     ["text", {"s": "SEND THE ARMY!", "x": 0, "y": -1110, "px": 145, "col": "bad", "pop": 1, "at": "soldiers"}]]}]},
+  {"type": "toon", "narration": "Two machine guns, ten thousand bullets. They wait for a thousand birds. Now! And then the gun jams. After twelve birds!", "shots": [
+    {"bg": {"place": "desert"}, "snd": [["whistle", "now", 0.7], ["cc0:click-sharp", "jams", 1]], "items": [
+     ["mj", {"x": -250, "s": 1.04, "pose": [[0, "crouch"], ["now", "yell"], ["jams", "omg"]], "face": [[0, "focus"], ["now", "yell"], ["jams", "shock"]]}],
+     ["group", {"x": 60, "y": -280, "s": 0.75, "items": [["stage", {"x": -190, "y": 10, "w": 130, "h": 74, "col": "#6E7F4A"}], ["stage", {"x": -20, "y": -10, "w": 260, "h": 52, "col": "#6E7F4A"}], ["stage", {"x": 200, "y": -26, "w": 230, "h": 20, "col": "#2A2F38"}], ["stage", {"x": 325, "y": -18, "w": 34, "h": 36, "col": "#2A2F38"}], ["stage", {"x": -90, "y": 56, "w": 34, "h": 70, "col": "#2A2F38"}], ["stage", {"x": -10, "y": -78, "w": 170, "h": 34, "col": "#2A2F38"}], ["stage", {"x": -10, "y": -58, "w": 24, "h": 22, "col": "#2A2F38"}], ["patch", {"x": 80, "y": -95, "w": 22, "h": 40, "col": "#8FD8FF"}]]}],
+     ["emu", {"x": 330, "y": -30, "s": 0.7, "seed": 6}],
+     ["text", {"s": "NOW!!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "now", "to": "jams"}],
+     ["text", {"s": "*CLICK*", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "jams"}]]}]},
+  {"type": "toon", "narration": "The emus split into small groups and run in every direction. The major is stunned. They face machine guns, he says, like tanks!", "shots": [
+    {"bg": {"place": "desert"}, "snd": [["cc0:whoosh-medium-1s", "split", 0.8]], "items": [
+     ["emu", {"x": [["start", -350], ["end", 520]], "y": 0, "s": 0.9, "run": 1, "seed": 2}],
+     ["emu", {"x": [["start", 300], ["end", -560]], "y": -40, "s": 0.8, "flip": 1, "run": 1, "seed": 5}],
+     ["mj", {"x": 0, "s": 1.14, "pose": [[0, "think"], ["tanks", "arms"]], "face": [[0, "worry"], ["tanks", "scream"]]}],
+     ["text", {"s": "WHERE NOW?!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "direction", "to": "tanks"}],
+     ["text", {"s": "LIKE TANKS!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "tanks"}]]}]},
+  {"type": "toon", "narration": "After just a few days, a quarter of the bullets are gone. And almost all the birds are still there! The papers laugh. The army packs up and goes home. Tries again. And gives up for good.", "shots": [
+    {"bg": {"place": "desert"}, "snd": [["cc0:paper-rip", "papers", 0.7], ["cc0:downlifter-2s", "gives", 0.7]], "items": [
+     ["mj", {"x": -200, "s": 1.1, "pose": [[0, "shrug"], ["packs", "sad"], ["gives", "cover"]], "face": [[0, "shy"], ["packs", "sad"], ["gives", "worry"]]}],
+     ["suitcase", {"x": 30, "y": 0, "s": 0.7, "at": "packs", "pop": 1}],
+     ["emu", {"x": 260, "y": 0, "s": 1.1, "seed": 3}],
+     ["text", {"s": "-2,500 BULLETS", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "quarter", "to": "gives"}],
+     ["text", {"s": "WE'RE OUT.", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "gives"}]]}]},
+  {"type": "toon", "narration": "And the best part: the emu's on Australia's coat of arms. It was there long before this war. They really should've known.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D8902E", "#2E1A06"]}, "snd": [["cc0:stinger-fanfare-short", "coat", 0.9]], "items": [
+     ["shield", {"x": 0, "y": -430, "s": 1.9}],
+     ["emu", {"x": 0, "y": -190, "s": 0.8, "seed": 2}],
+     ["text", {"s": "THE BOSS", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "coat"}]]}]}
+ ]
+}
