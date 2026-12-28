@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "channel": "cs2",
+ "mood": "drive",
+ "id": "er-kenny-s1",
+ "title": "Did They Slow Down the Gun Because of HIM? #shorts",
+ "summary": "In early 2015 Valve slowed down players who aim with the AWP, the big sniper rifle. Many saw it as an answer to kennyS from France. His numbers dropped, he adapted, and in the same year he won the Major.",
+ "tags": ["cs2", "csgo", "kennys", "awp nerf", "titan", "envyus", "cs stories"],
+ "sources": [
+  "The aggressive style, 'kennyS's gun', the slower scope, many saw it as a response, the Major in Cluj-Napoca, the farewell in Paris 2023 (Refrag): https://refrag.gg/blog/kennys-profile-of-a-legend",
+  "What the change did to the AWP (Esports Edition): https://esportsedition.com/csgo/awp-movement-nerf"
+ ],
+ "thumbnail": {"words": [["TOO GOOD?", "white"], ["SLOWER!", "red"]], "colors": ["#3FA05A", "#08240F"], "items": [["ke", {"x": -190, "pose": "point", "face": "smug"}], ["xhair", {"x": 200, "y": -560, "s": 0.8}]]},
+ "cast": {
+  "ke": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 1, "hairc": 1, "s": 1.12},
+  "e1": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 0},
+  "e2": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 3, "hairc": 0},
+  "ca": {"base": "suit", "c1": "#26305E", "tie": "#E0A92E", "hairc": 2, "s": 1.06},
+  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1},
+  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The makers slow down his favorite gun. For the whole world! And everybody looks at one guy.", "shots": [
+    {"bg": {"place": "den"}, "hit": "slow", "snd": [["cc0:downlifter-2s", "slow", 0.8], ["cc0:question", "everybody", 0.7]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.9, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ke", {"x": -190, "s": 1.14, "pose": [[0, "hold"], ["everybody", "shrug"]], "face": [[0, "focus"], ["everybody", "shy"]]}],
+     ["xhair", {"x": 210, "y": -640, "s": 0.5}],
+     ["text", {"s": "SLOWER!", "x": 0, "y": -1110, "px": 255, "col": "bad", "pop": 1, "at": "slow", "to": "everybody"}],
+     ["text", {"s": "BECAUSE OF HIM?", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "everybody"}]]}]},
+  {"type": "toon", "narration": "Because what he does with it, normal people can't even follow with their eyes.", "when": "EARLY 2015", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["cc0:whoosh-short", "does", 0.9], ["cc0:whoosh-short", "people", 0.9]], "items": [
+     ["ke", {"x": [["start", -420], ["does", -420], ["does+.4", 330], ["people", 330], ["people+.4", -60]], "s": 1.1, "pose": "run", "face": "smug", "trail": 1}],
+     ["fa", {"x": -280, "s": 0.98, "pose": "omg", "face": "shock", "at": "people", "pop": 1}],
+     ["text", {"s": "WHERE'S HE GOING?", "x": 0, "y": -1110, "px": 125, "col": "cap", "pop": 1, "at": "normal"}]]}]},
+  {"type": "toon", "narration": "Kenny is nineteen, from France. The gun is the big sniper rifle. One hit is enough. But it's slow. So you hide with it, and wait. And wait.", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["crowd", "kenny", 0.6]], "items": [
+     ["ke", {"x": 0, "s": 1.16, "pose": "wave", "face": "happy"}],
+     ["text", {"s": "KENNYS, 19", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "kenny"}]]},
+    {"at": "gun", "bg": {"place": "desert"}, "snd": [["cc0:tick-soft", "wait", 0.9], ["cc0:tick-soft", "wait#2", 0.9]], "items": [
+     ["stage", {"x": -190, "y": 0, "w": 300, "h": 420, "col": "#9A7440"}],
+     ["e1", {"x": 120, "s": 1.04, "flip": 1, "pose": [[0, "crouch"], ["wait", "sit"]], "face": [[0, "focus"], ["wait", "tired"]]}],
+     ["group", {"x": -60, "y": -330, "s": 0.72, "flip": 1, "items": [["stage", {"x": -190, "y": 10, "w": 130, "h": 74, "col": "#6E7F4A"}], ["stage", {"x": -20, "y": -10, "w": 260, "h": 52, "col": "#6E7F4A"}], ["stage", {"x": 200, "y": -26, "w": 230, "h": 20, "col": "#2A2F38"}], ["stage", {"x": 325, "y": -18, "w": 34, "h": 36, "col": "#2A2F38"}], ["stage", {"x": -90, "y": 56, "w": 34, "h": 70, "col": "#2A2F38"}], ["stage", {"x": -10, "y": -78, "w": 170, "h": 34, "col": "#2A2F38"}], ["stage", {"x": -10, "y": -58, "w": 24, "h": 22, "col": "#2A2F38"}], ["patch", {"x": 80, "y": -95, "w": 22, "h": 40, "col": "#8FD8FF"}]]}],
+     ["text", {"s": "HIDE...", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "hide", "to": "wait"}],
+     ["text", {"s": "ZZZ...", "x": 0, "y": -1110, "px": 285, "col": "cap", "pop": 1, "at": "wait"}]]}]},
+  {"type": "toon", "narration": "Kenny doesn't wait. He storms out! One step, one shot, next. The commentators have a new name for it: Kenny's gun.", "shots": [
+    {"bg": {"place": "desert"}, "hit": "shot", "snd": [["cc0:whoosh-short", "storms", 0.9], ["cc0:stinger-energetic-hit", "shot", 0.7]], "items": [
+     ["ke", {"x": [["start", -500], ["storms", -420], ["shot", 40]], "s": 1.12, "pose": [[0, "run"], ["shot", "point"]], "face": [[0, "yell"], ["shot", "smug"]]}],
+     ["e1", {"x": 280, "s": 1.0, "flip": 1, "pose": [[0, "stand"], ["shot", "omg"]], "face": [[0, "flat"], ["shot", "shock"]], "to": "next"}],
+     ["text", {"s": "CHARGE!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "storms", "to": "shot"}],
+     ["text", {"s": "NEXT!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "next"}]]},
+    {"at": "commentators", "bg": {"place": "esport"}, "snd": [["crowd", "kenny's", 0.7]], "items": [
+     ["ca", {"x": -190, "s": 1.1, "pose": "yell", "face": "scream"}],
+     ["ke", {"x": 200, "s": 1.08, "flip": 1, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "KENNY'S GUN", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "new"}]]}]},
+  {"type": "toon", "narration": "Then the update. With the scope up, you now walk as if through glue. And many say: that's because of him! His numbers drop.", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:error-buzz-soft", "update", 0.8], ["cc0:downlifter-2s", "drop", 0.7]], "items": [
+     ["group", {"x": 220, "y": 0, "s": 0.9, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "UPDATE"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ke", {"x": -180, "s": 1.12, "pose": [[0, "stand"], ["glue", "push"], ["drop", "sad"]], "face": [[0, "flat"], ["glue", "hurt"], ["drop", "sad"]]}],
+     ["patch", {"x": -180, "y": 10, "w": 420, "h": 90, "col": "#8FD14A", "at": "glue", "to": "many"}],
+     ["text", {"s": "UPDATE!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "update", "to": "glue"}],
+     ["text", {"s": "GLUE!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "glue", "to": "many"}],
+     ["chart", {"x": 60, "y": -1000, "s": 0.5, "pts": [[0, 0.9], [0.3, 0.8], [0.6, 0.35], [1, 0.2]], "at": "drop", "from": "drop"}]]}]},
+  {"type": "toon", "narration": "Over? No! If he can't be faster, he'll be smarter. And that same year, he wins the Major. The biggest title there is!", "when": "CLUJ-NAPOCA, 2015", "shots": [
+    {"bg": {"place": "esport"}, "hit": "wins", "snd": [["cc0:success-1", "smarter", 0.7], ["crowd", "wins", 0.9]], "items": [
+     ["ke", {"x": 0, "s": 1.16, "pose": [[0, "cross"], ["smarter", "think"], ["wins", "arms"]], "face": [[0, "focus"], ["smarter", "smug"], ["wins", "scream"]]}],
+     ["trophy", {"x": 280, "y": 0, "s": 0.9, "at": "wins", "pop": 1}],
+     ["confetti", {"at": "wins"}],
+     ["text", {"s": "OVER?", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "to": "faster"}],
+     ["text", {"s": "SMARTER!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "smarter", "to": "wins"}],
+     ["text", {"s": "MAJOR!", "x": 0, "y": -1110, "px": 270, "col": "good", "pop": 1, "at": "wins"}]]}]},
+  {"type": "toon", "narration": "Eight years later, he says goodbye on stage. The whole hall stands up. They could take his speed. But not his gun's name.", "when": "PARIS, 2023", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["crowd", "hall", 0.9]], "items": [
+     ["fa", {"x": -340, "s": 0.98, "pose": "cheer", "face": "sad"}],
+     ["fb", {"x": 340, "s": 0.98, "flip": 1, "pose": "cheer", "face": "sad"}],
+     ["ke", {"x": 0, "s": 1.16, "pose": [[0, "wave"], ["not", "arms"]], "face": [[0, "sad"], ["not", "happy"]]}],
+     ["text", {"s": "GOODBYE!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "goodbye", "to": "take"}],
+     ["text", {"s": "KENNY'S GUN", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "not"}]]}]}
+ ]
+}
