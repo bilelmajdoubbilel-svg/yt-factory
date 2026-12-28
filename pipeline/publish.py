@@ -2,7 +2,8 @@
 make its thumbnail, upload it scheduled for its slot, and log it in state/published.json.
 
 Usage: python publish.py --channel money [--dry-run] [--privacy private] [--only long|short]
-Queue items: {"script": path, "kind": "long"|"short", "date": "YYYY-MM-DD"}.
+Queue items: {"script": path, "kind": "long"|"short", "date": "YYYY-MM-DD"}, and "stand_in": true for a story that only
+goes out when no news Short is queued for its day by the evening before (pipeline/story.py queue swaps them).
 Slots come from channels/<id>.json "publish_local" (audience clock, e.g. America/Toronto) or "publish_hour_utc".
 Items are uploaded two days ahead and scheduled for their slot, so a failed run can retry the next day.
 If the queue fell behind (the first unpublished item is in the past), every unpublished date slides
@@ -119,13 +120,18 @@ def render_failed(q, sid, queue, state, qpath):
 
 
 def waits(cfg, q, now, hours=26):
-    """True while a script is not yet read in the channel's own voice and there is still time to wait for the recording."""
+    """True while something better may still come and there is time for it: the recording in the channel's own voice, or,
+    for a "stand_in" (the story kept ready for a news day), the news itself. Neither waits past the last upload run of
+    the evening before (20:09 UTC)."""
     own, d = (cfg.get("own_voice") or {}).get("name"), json.loads((ROOT / q["script"]).read_text())
-    if not own or d.get("keep_recording") or (d.get("recording") or {}).get("audio") == f"{d['id']}.{own}.mp3":
+    voiced = not own or d.get("keep_recording") or (d.get("recording") or {}).get("audio") == f"{d['id']}.{own}.mp3"
+    if voiced and not q.get("stand_in"):
         return False
-    if slot_time(cfg, q["kind"], dt.date.fromisoformat(q["date"])) - now < dt.timedelta(hours=hours):
+    day = dt.date.fromisoformat(q["date"])
+    evening = dt.datetime.combine(day - dt.timedelta(days=1), dt.time(18), dt.timezone.utc)
+    if now >= evening and slot_time(cfg, q["kind"], day) - now < dt.timedelta(hours=hours + (6 if q.get("stand_in") else 0)):
         return False
-    print(f"{d['id']}: waits for its recording ({own})", file=sys.stderr)
+    print(f"{d['id']}: waits for " + (f"its recording ({own})" if not voiced else "the news of its day"), file=sys.stderr)
     return True
 
 

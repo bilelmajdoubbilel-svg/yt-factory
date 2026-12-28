@@ -87,5 +87,10 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
 | Sunday morning | Monday's newest story for business, chess, fortnite, lol, cs2, valorant, sportsgames, dota2 |
 | Thursday morning | stories for all fifteen channels, two weeks ahead, reserves of at least two each, lessons |
 
+**Stand-ins.** Every Monday has a finished story in the queue with `"stand_in": true`. The upload robot holds it back until the run of the
+evening before (20:09 UTC). Queue the news on the same day with `python3 pipeline/story.py queue <channel> <id>=<date>`: the stand-in then
+moves to the reserve by itself. Push the news before 20:09 UTC on Sunday (politics is first: 7 am US Eastern on Monday). When a new week is
+planned, add `"stand_in": true` to its Monday story by hand.
+
 A video must be on main and recorded before the publish run of 20:09 UTC on the day before it goes out; the robot also runs at 12:17 and 15:43 UTC.
 News for a channel that is not ready is not made.

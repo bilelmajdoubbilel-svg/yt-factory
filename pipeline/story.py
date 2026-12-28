@@ -165,7 +165,10 @@ def queue(channel, pairs):
             sys.exit(f"{name}: found {len(found)} scripts")
         script = os.path.relpath(found[0], ROOT)
         kind = "short" if json.load(open(found[0], encoding="utf-8"))["format"] == "short" else "long"
-        items = [i for i in items if i["script"] != script] + [{"script": script, "kind": kind, "date": date}]
+        out = [i for i in items if i.get("stand_in") and i["date"] == date and i["kind"] == kind and i["script"] != script]
+        items = [i for i in items if i["script"] != script and i not in out] + [{"script": script, "kind": kind, "date": date}]
+        for i in out:   # the news is here: its stand-in goes back to the reserve
+            reserve(channel, [os.path.splitext(os.path.basename(i["script"]))[0]])
     items.sort(key=lambda i: (i["date"], i["kind"]))
     with open(path, "w", encoding="utf-8") as f:
         f.write(json.dumps(items, indent=1) + "\n")
