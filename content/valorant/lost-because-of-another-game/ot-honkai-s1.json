@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "channel": "valorant",
+ "mood": "cold",
+ "id": "ot-honkai-s1",
+ "title": "They Lost Without One SHOT. He Was Playing Another Game. #shorts",
+ "summary": "In May 2023 the team Ghost CommandoS had to forfeit a league match in Hong Kong and Taiwan because one player had not installed the tournament version in time. He was playing Honkai: Star Rail.",
+ "tags": ["valorant", "honkai star rail", "forfeit", "vcl", "esports fail", "funny esports", "valorant stories"],
+ "sources": [
+  "The forfeit on 2 May, the opponent in the playoffs because of it, all the other defeats (Yahoo): https://malaysia.news.yahoo.com/valorant-team-forfeits-a-match-as-one-of-its-players-was-too-busy-playing-honkai-star-rail-065501062.html",
+  "The version everybody has to install, the fan's verdict (COGconnected): https://cogconnected.com/?p=329837"
+ ],
+ "thumbnail": {"words": [["0 SHOTS", "white"], ["LOST!", "red"]], "colors": ["#6E3FD0", "#16063A"], "items": [["pl", {"x": -180, "pose": "hold", "face": "happy"}], ["gamepad", {"x": 205, "y": -420, "s": 1.1}]]},
+ "cast": {
+  "pl": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "s": 1.14},
+  "t1": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "t2": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 1, "hairc": 1},
+  "op": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "hat": "headset", "num": "7", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "s": 1.06},
+  "rf": {"base": "suit", "c1": "#26232F", "skin": 1, "hairc": 0, "s": 1.08},
+  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A pro team loses its match without firing one shot. Because one player is busy with a different game!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "loses", "snd": [["cc0:dry-thud", "loses", 0.9], ["cc0:pop-1", "player", 0.8]], "items": [
+     ["t1", {"x": -300, "s": 1.0, "pose": [[0, "stand"], ["loses", "omg"]], "face": [[0, "focus"], ["loses", "shock"]]}],
+     ["t2", {"x": -60, "s": 1.0, "pose": [[0, "stand"], ["loses", "omg"]], "face": [[0, "focus"], ["loses", "scream"]]}],
+     ["pl", {"x": 260, "s": 1.1, "flip": 1, "pose": "hold", "face": "happy", "at": "player", "pop": 1}],
+     ["gamepad", {"x": 250, "y": -900, "s": 0.6, "at": "different"}],
+     ["text", {"s": "0 SHOTS", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "without", "to": "busy"}],
+     ["text", {"s": "BUSY!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "busy"}]]}]},
+  {"type": "toon", "narration": "And thanks to him, the other team even makes the playoffs!", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["crowd", "playoffs", 0.8]], "items": [
+     ["op", {"x": 0, "s": 1.16, "pose": [[0, "shrug"], ["playoffs", "arms"]], "face": [[0, "shock"], ["playoffs", "scream"]]}],
+     ["confetti", {"at": "playoffs"}],
+     ["text", {"s": "THANK YOU!", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "playoffs"}]]}]},
+  {"type": "toon", "narration": "Before the match, everybody has to install a special version of Valorant. It isn't hard. You click on it. And then you wait.", "when": "HONG KONG, 2023", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:click-sharp", "click", 1], ["cc0:clock-tick", "wait", 1]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.95, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "INSTALL"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["t1", {"x": -190, "s": 1.12, "pose": [[0, "point"], ["wait", "cross"]], "face": [[0, "focus"], ["wait", "flat"]]}],
+     ["text", {"s": "CLICK.", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "click", "to": "wait"}],
+     ["text", {"s": "WAIT...", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "wait"}]]}]},
+  {"type": "toon", "narration": "But one of them has discovered something new. A brand new game with a space train: Honkai Star Rail. And you know how that goes. Just five more minutes!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#4A2A9A", "#0E0630"]}, "snd": [["cc0:whoosh-medium-1s", "train", 0.8], ["cc0:clock-tick", "five", 0.9]], "items": [
+     ["rays", {"x": 0, "y": -500, "s": 0.7}],
+     ["pl", {"x": -160, "s": 1.16, "pose": [[0, "stand"], ["discovered", "hold"], ["five", "wave"]], "face": [[0, "flat"], ["discovered", "shock"], ["train", "happy"]]}],
+     ["rocket", {"x": [["start", 700], ["train", 260], ["five", 230]], "y": -200, "s": 0.6, "at": "train"}],
+     ["text", {"s": "OOOH!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "discovered", "to": "five"}],
+     ["text", {"s": "5 MORE MIN!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "five"}]]}]},
+  {"type": "toon", "narration": "Then the match begins. Four are ready. And one's flying through space. Not installed? Then you can't play. Forfeit!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "forfeit", "snd": [["cc0:countdown-beeps-3-2-1", "begins", 0.6], ["whistle", "forfeit", 0.8]], "items": [
+     ["rf", {"x": 210, "s": 1.12, "flip": 1, "pose": [[0, "stand"], ["forfeit", "point"]], "face": [[0, "flat"], ["forfeit", "angry"]]}],
+     ["t1", {"x": -330, "s": 1.0, "pose": [[0, "cross"], ["forfeit", "omg"]], "face": [[0, "worry"], ["forfeit", "scream"]]}],
+     ["t2", {"x": -90, "s": 1.0, "pose": [[0, "cross"], ["forfeit", "cover"]], "face": [[0, "worry"], ["forfeit", "scream"]]}],
+     ["text", {"s": "4 OF 5", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "four", "to": "installed"}],
+     ["text", {"s": "FORFEIT!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "forfeit"}]]}]},
+  {"type": "toon", "narration": "And the rest of the season? They lose every single match. But they do show up for those!", "shots": [
+    {"bg": {"place": "hall"}, "snd": [["cc0:dry-thud", "lose", 0.8], ["cc0:success-1", "show", 0.7]], "items": [
+     ["t1", {"x": -260, "s": 1.04, "pose": [[0, "sad"], ["show", "wave"]], "face": [[0, "sad"], ["show", "happy"]]}],
+     ["t2", {"x": 0, "s": 1.04, "pose": [[0, "sad"], ["show", "cheer"]], "face": [[0, "sad"], ["show", "happy"]]}],
+     ["pl", {"x": 270, "s": 1.04, "flip": 1, "pose": [[0, "sad"], ["show", "wave"]], "face": [[0, "shy"], ["show", "happy"]]}],
+     ["text", {"s": "LOST. LOST. LOST.", "x": 0, "y": -1110, "px": 135, "col": "bad", "pop": 1, "at": "lose", "to": "show"}],
+     ["text", {"s": "WE'RE HERE!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "show"}]]}]},
+  {"type": "toon", "narration": "One fan writes: he was clearly making the better life decision. Honestly? I've been late for less.", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:notification-1", "writes", 0.8]], "items": [
+     ["pl", {"x": 0, "s": 1.2, "pose": [[0, "hold"], ["honestly", "shrug"]], "face": [[0, "happy"], ["honestly", "smug"]]}],
+     ["text", {"s": "GOOD CHOICE!", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "better", "to": "honestly"}],
+     ["text", {"s": "SAME.", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "late"}]]}]}
+ ]
+}

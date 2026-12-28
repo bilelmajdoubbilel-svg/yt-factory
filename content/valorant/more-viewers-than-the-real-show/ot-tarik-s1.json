@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "channel": "valorant",
+ "mood": "cold",
+ "id": "ot-tarik-s1",
+ "title": "He Just WATCHES. And Beats the Official Broadcast. #shorts",
+ "summary": "At the Valorant tournament LOCK//IN in February 2023 the watch party of tarik peaked at 161,600 viewers. The official Valorant stream peaked at 106,700.",
+ "tags": ["valorant", "tarik", "watch party", "co-stream", "vct", "twitch", "valorant stories"],
+ "sources": [
+  "161,600 against 106,700 viewers, 2.8 against 2.4 million hours (Dexerto): https://dexerto.com/valorant/tarik-dethrones-official-vct-lock-in-stream-with-valorant-watch-party-2068000",
+  "215,600 viewers at the world final in August (Dot Esports): https://dotesports.com/valorant/news/tarik-hits-all-time-viewer-peak-during-valorant-champions-2023-grand-finals",
+  "The head of the league on co-streams (GGRecon): https://ggrecon.com/articles/head-of-vct-we-dont-care-about-borrowed-viewership-claims-from-co-streams"
+ ],
+ "thumbnail": {"words": [["161,600", "yellow"], ["ON HIS COUCH", "white"]], "colors": ["#C2322B", "#2A0608"], "items": [["ta", {"x": -190, "pose": "yell", "face": "yell"}], ["tv", {"x": 210, "y": -520, "s": 0.55}]]},
+ "cast": {
+  "ta": {"base": "man", "c1": "#26232F", "skin": 2, "hairc": 0, "hat": "headset", "s": 1.14},
+  "k1": {"base": "suit", "c1": "#26305E", "skin": 0, "hairc": 2, "hat": "headset", "s": 1.06},
+  "k2": {"base": "woman", "c1": "#C2322B", "skin": 3, "hairc": 0, "hat": "headset", "s": 1.02},
+  "bo": {"base": "suit", "c1": "#4A4F5E", "tie": "#C2322B", "hairc": 3, "glasses": 1, "s": 1.1},
+  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1},
+  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He's just sitting in his room, watching. And more people tune in to him than to the real show!", "shots": [
+    {"bg": {"place": "den"}, "hit": "more", "snd": [["cc0:stinger-energetic-hit", "more", 0.8]], "items": [
+     ["group", {"x": 220, "y": 0, "s": 0.95, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ta", {"x": -180, "s": 1.16, "pose": [[0, "cross"], ["more", "arms"]], "face": [[0, "focus"], ["more", "scream"]]}],
+     ["text", {"s": "JUST WATCHING", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "to": "more"}],
+     ["text", {"s": "MORE THAN TV?!", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "more"}]]}]},
+  {"type": "toon", "narration": "One guy with a webcam beats a whole studio!", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["cc0:question", "studio", 0.8]], "items": [
+     ["k1", {"x": -240, "s": 1.06, "pose": [[0, "point"], ["studio", "omg"]], "face": [[0, "happy"], ["studio", "shock"]]}],
+     ["k2", {"x": 0, "s": 1.02, "pose": [[0, "wave"], ["studio", "omg"]], "face": [[0, "happy"], ["studio", "shock"]]}],
+     ["camera", {"x": 280, "y": 0, "s": 1.0}],
+     ["text", {"s": "1 VS. EVERYONE", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "one"}]]}]},
+  {"type": "toon", "narration": "The first big Valorant tournament of the year, in Brazil. A stage, cameras, commentators, everything's there. And at home sits Tarik. He used to be a pro in another game. Now he watches, and talks.", "when": "FEBRUARY 2023", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["crowd", "stage", 0.8]], "items": [
+     ["k1", {"x": -190, "s": 1.1, "pose": "point", "face": "yell"}],
+     ["k2", {"x": 180, "s": 1.06, "flip": 1, "pose": "arms", "face": "scream"}],
+     ["flag", {"kind": "br", "x": 330, "y": -620, "s": 0.42}],
+     ["text", {"s": "THE BIG SHOW", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "stage"}]]},
+    {"at": "home", "bg": {"place": "den"}, "snd": [["cc0:whoosh-soft", "home", 0.7]], "items": [
+     ["group", {"x": 220, "y": 0, "s": 0.95, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ta", {"x": -180, "s": 1.16, "pose": [[0, "wave"], ["talks", "yell"]], "face": [[0, "happy"], ["talks", "yell"]]}],
+     ["text", {"s": "TARIK", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "used", "to": "talks"}],
+     ["text", {"s": "BLA BLA BLA!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "talks"}]]}]},
+  {"type": "toon", "narration": "He yells, he laughs, he complains. Just like your loudest friend on the couch.", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:pop-1", "yells", 0.8], ["cc0:pop-2", "laughs", 0.8]], "items": [
+     ["sofa", {"x": 60, "y": 0, "s": 1.0}],
+     ["ta", {"x": 60, "y": -40, "s": 1.08, "pose": [[0, "yell"], ["laughs", "cheer"], ["complains", "omg"], ["just", "shrug"]], "face": [[0, "yell"], ["laughs", "happy"], ["complains", "angry"], ["just", "smug"]]}],
+     ["text", {"s": "NOOO!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "yells", "to": "laughs"}],
+     ["text", {"s": "HAHAHA!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "laughs", "to": "complains"}],
+     ["text", {"s": "COME ON!!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "complains", "to": "just"}],
+     ["text", {"s": "YOU KNOW HIM.", "x": 0, "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "friend"}]]}]},
+  {"type": "toon", "narration": "The official channel's best moment: a hundred and six thousand viewers. Tarik's: a hundred and sixty-one thousand! That's a whole stadium more.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C2322B", "#2A0608"]}, "hit": "sixty-one", "snd": [["cc0:success-1", "six", 0.7], ["cc0:success-4", "sixty-one", 0.9]], "items": [
+     ["k1", {"x": -230, "s": 1.0, "pose": [[0, "cheer"], ["sixty-one", "omg"]], "face": [[0, "happy"], ["sixty-one", "shock"]]}],
+     ["ta", {"x": 200, "s": 1.14, "flip": 1, "pose": [[0, "cross"], ["sixty-one", "arms"]], "face": [[0, "smug"], ["sixty-one", "scream"]]}],
+     ["text", {"s": "106,700", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "six", "to": "tarik's"}],
+     ["text", {"s": "161,600", "x": 0, "y": -1110, "px": 275, "col": "good", "pop": 1, "at": "sixty-one", "to": "stadium"}],
+     ["text", {"s": "+54,900!", "x": 0, "y": -1110, "px": 245, "col": "good", "pop": 1, "at": "stadium"}]]}]},
+  {"type": "toon", "narration": "So the league shuts him down, right? No! They let him do it. A viewer's a viewer.", "shots": [
+    {"bg": {"place": "office"}, "snd": [["cc0:question", "right", 0.7], ["cc0:success-chime", "no", 0.8]], "items": [
+     ["bo", {"x": -190, "s": 1.14, "pose": [[0, "point"], ["no", "shrug"], ["let", "wave"]], "face": [[0, "angry"], ["no", "happy"]]}],
+     ["ta", {"x": 210, "s": 1.1, "flip": 1, "pose": [[0, "omg"], ["no", "cheer"]], "face": [[0, "worry"], ["no", "happy"]]}],
+     ["text", {"s": "SHUT DOWN?", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "shuts", "to": "no"}],
+     ["text", {"s": "NOPE!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "no"}]]}]},
+  {"type": "toon", "narration": "Half a year later comes the world final. And Tarik breaks his own record. Two hundred and fifteen thousand people. All watching a man who's watching.", "shots": [
+    {"bg": {"place": "den"}, "snd": [["crowd", "record", 0.8]], "items": [
+     ["group", {"x": 220, "y": 0, "s": 0.95, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "win"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["ta", {"x": -180, "s": 1.18, "pose": [[0, "arms"], ["watching", "cross"]], "face": [[0, "scream"], ["watching", "focus"]]}],
+     ["text", {"s": "215,600!", "x": 0, "y": -1110, "px": 245, "col": "good", "pop": 1, "at": "two", "to": "watching"}],
+     ["text", {"s": "WATCHING.", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "watching#2"}]]}]}
+ ]
+}

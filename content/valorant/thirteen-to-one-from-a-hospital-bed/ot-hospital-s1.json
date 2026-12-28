@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "channel": "valorant",
+ "mood": "cold",
+ "id": "ot-hospital-s1",
+ "title": "He's in the HOSPITAL. And He's Winning 13 to 1. #shorts",
+ "summary": "In October 2022 Nishil Shah of Old Dominion University played his first College Valorant match from a hospital bed. The match was not moved, and his team won 13-1 and 13-3. He recovered.",
+ "tags": ["valorant", "nishil", "college valorant", "hospital", "old dominion", "comeback", "valorant stories"],
+ "sources": [
+  "The first match, the diagnosis, the laptop cover as a mouse pad, 60 fps, the change of the IV, 13-1 and 13-3, 'is fine now' (PC Gamer): https://www.pcgamer.com/from-his-hospital-bed-this-young-valorant-player-demolished-the-opposing-team",
+  "The match could not be moved (Yahoo): https://malaysia.news.yahoo.com/collegiate-valorant-player-competed-from-hospital-bed-still-won-2-0-165404057.html"
+ ],
+ "thumbnail": {"words": [["IN HOSPITAL", "white"], ["13 : 1 ?!", "yellow"]], "colors": ["#1E8FA8", "#04222C"], "items": [["ni", {"x": -180, "pose": "hold", "face": "smug"}], ["laptop", {"x": 200, "y": -270, "s": 1.0}]]},
+ "cast": {
+  "ni": {"base": "man", "c1": "#3FA8E0", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 3, "hairc": 0, "s": 1.12},
+  "m1": {"base": "man", "c1": "#3FA8E0", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
+  "m2": {"base": "man", "c1": "#3FA8E0", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 4, "hairc": 0},
+  "nu": {"base": "doctor", "s": 1.06},
+  "op": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "hat": "headset", "num": "7", "numc": "#F4F6FB", "skin": 0, "hairc": 2, "s": 1.04}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He's lying in the hospital. And he's destroying the other team. Thirteen to one!", "shots": [
+    {"bg": {"place": "room", "wall": "#CFE6EC", "floor": "#5A8A9A"}, "hit": "thirteen", "snd": [["cc0:beep-short", 0, 0.8], ["cc0:success-3", "thirteen", 0.9]], "items": [
+     ["bed", {"x": 60, "y": 0, "s": 0.95}],
+     ["ni", {"x": 60, "y": -150, "s": 0.92, "pose": [[0, "sit"], ["thirteen", "arms"]], "face": [[0, "focus"], ["thirteen", "scream"]]}],
+     ["laptop", {"x": 280, "y": -190, "s": 0.8}],
+     ["text", {"s": "13 : 1", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "thirteen"}]]}]},
+  {"type": "toon", "narration": "And his mouse pad is his sister's laptop cover!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1E8FA8", "#04222C"]}, "snd": [["cc0:stinger-pizzicato-short", "sister's", 0.8]], "items": [
+     ["ni", {"x": -170, "s": 1.16, "pose": [[0, "hold"], ["sister's", "shrug"]], "face": [[0, "focus"], ["sister's", "smug"]]}],
+     ["pcmouse", {"x": 210, "y": -470, "s": 1.7}],
+     ["stage", {"x": 210, "y": -380, "w": 380, "h": 50, "col": "#F26FB4"}],
+     ["text", {"s": "PRO GEAR!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "mouse", "to": "sister's"}],
+     ["text", {"s": "THANKS, SIS!", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "sister's"}]]}]},
+  {"type": "toon", "narration": "Nishil plays Valorant for his university. His very first big match is coming up. And instead, he ends up in the emergency room. His pancreas is inflamed.", "when": "VIRGINIA, 2022", "shots": [
+    {"bg": {"place": "hall"}, "snd": [["cc0:success-1", "first", 0.6], ["cc0:error-buzz-soft", "emergency", 0.9]], "items": [
+     ["ni", {"x": -170, "s": 1.14, "pose": [[0, "wave"], ["instead", "grab"]], "face": [[0, "happy"], ["instead", "hurt"]]}],
+     ["nu", {"x": 210, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["emergency", "point"]], "face": "worry", "at": "instead", "pop": 1}],
+     ["text", {"s": "FIRST MATCH!", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "first", "to": "instead"}],
+     ["text", {"s": "EMERGENCY!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "emergency"}]]}]},
+  {"type": "toon", "narration": "His team asks if they can move the match. They can't. So Nishil plays. From his bed! The picture stutters, the internet's terrible.", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:stamp-thud", "can't", 1], ["cc0:glitch-soft-1", "stutters", 0.9]], "items": [
+     ["m1", {"x": -220, "s": 1.06, "pose": [[0, "phone"], ["can't", "omg"]], "face": [[0, "worry"], ["can't", "shock"]], "to": "nishil"}],
+     ["m2", {"x": 200, "s": 1.04, "flip": 1, "pose": [[0, "stand"], ["can't", "sad"]], "face": [[0, "worry"], ["can't", "sad"]], "to": "nishil"}],
+     ["bed", {"x": 20, "y": 0, "s": 0.95, "at": "nishil"}],
+     ["ni", {"x": 20, "y": -150, "s": 0.92, "at": "nishil", "pose": "sit", "face": [[0, "focus"], ["stutters", "angry"]]}],
+     ["static", {"at": "stutters", "to": "internet's"}],
+     ["text", {"s": "MOVE IT?", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "move", "to": "can't"}],
+     ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 340, "col": "bad", "pop": 1, "at": "can't", "to": "nishil"}],
+     ["text", {"s": "I'LL PLAY!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "plays", "to": "stutters"}],
+     ["text", {"s": "LAAAAG", "x": 0, "y": -1110, "px": 255, "col": "bad", "pop": 1, "at": "stutters"}]]}]},
+  {"type": "toon", "narration": "First game: thirteen to one! Then a short break. Not for tactics. Somebody has to change his IV.", "shots": [
+    {"bg": {"place": "room", "wall": "#CFE6EC", "floor": "#5A8A9A"}, "snd": [["cc0:success-3", "thirteen", 0.8], ["cc0:switch-1", "break", 0.8]], "items": [
+     ["ni", {"x": 140, "s": 1.12, "flip": 1, "pose": [[0, "arms"], ["break", "sit"], ["somebody", "hold"]], "face": [[0, "scream"], ["break", "flat"], ["somebody", "worry"]]}],
+     ["nu", {"x": -220, "s": 1.08, "pose": "point", "face": "focus", "at": "somebody", "pop": 1}],
+     ["text", {"s": "13 : 1", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "to": "break"}],
+     ["text", {"s": "BREAK!", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "break", "to": "somebody"}],
+     ["text", {"s": "NEW IV BAG", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "iv"}]]}]},
+  {"type": "toon", "narration": "Second game: thirteen to three. Two to nothing. Over! And the best part? He's healthy again, too.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "over", "snd": [["crowd", "over", 0.9]], "items": [
+     ["op", {"x": 290, "s": 1.0, "flip": 1, "pose": "omg", "face": "shock", "to": "best"}],
+     ["ni", {"x": -60, "s": 1.18, "pose": [[0, "point"], ["over", "arms"]], "face": [[0, "smug"], ["over", "scream"]]}],
+     ["m1", {"x": -340, "s": 0.96, "pose": "cheer", "face": "scream", "at": "over"}],
+     ["confetti", {"at": "over"}],
+     ["text", {"s": "13 : 3", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "to": "over"}],
+     ["text", {"s": "VICTORY!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "over", "to": "healthy"}],
+     ["text", {"s": "HEALTHY!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "healthy"}]]}]},
+  {"type": "toon", "narration": "The makers of the game send him a gift: a tiny charm for his gun. And I can't even win when I'm perfectly healthy.", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:notification-1", "gift", 0.8], ["cc0:error-buzz-soft", "even", 0.7]], "items": [
+     ["ni", {"x": -170, "s": 1.14, "pose": [[0, "hold"], ["even", "shrug"]], "face": "happy"}],
+     ["parcel", {"x": 190, "y": 0, "s": 1.0, "at": "gift", "pop": 1}],
+     ["text", {"s": "A GIFT!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "gift", "to": "even"}],
+     ["text", {"s": "ME: 0 WINS", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "even"}]]}]}
+ ]
+}
