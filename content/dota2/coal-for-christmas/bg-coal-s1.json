@@ -1,0 +1,81 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-coal-s1",
+ "title": "He Opens His Christmas PRESENT. He's Banned FOREVER! #shorts",
+ "summary": "In December 2023 Valve gave smurfs and other rule breakers in Dota 2 a present with a Highly Toxic Lump of Coal: a permanent ban. A well-known streamer opened his live.",
+ "tags": ["dota 2", "valve", "smurf", "frostivus", "banned", "streamer", "dota stories"],
+ "sources": [
+  "The present, the coal and its text, tens of thousands of accounts, 90,000 in September (PC Gamer): https://pcgamer.com/valve-lures-thousands-of-dota-cheaters-into-bans-with-fake-christmas-presents-as-it-declares-this-year-is-gonna-be-a-bloodbath",
+  "The streamer, 'are they serious?', the behavior booster (GamesRadar): https://www.gamesradar.com/uk/what-i-got-banned-dota-2-pro-finds-out-on-stream-that-hes-been-perma-banned-in-valves-christmas-culling-then-admits-to-buying-a-behavior-score-boost/",
+  "He denies smurfing and admits paying for a better score (TechSpot): https://www.techspot.com/news/101228-valve-bans-dota-2-players-lump-coal-christmas.html"
+ ],
+ "thumbnail": {"words": [["MERRY", "white"], ["YOU'RE OUT", "yellow"]], "colors": ["#1E6A4A", "#04180E"], "items": [["st", {"x": -200, "pose": "omg", "face": "shock"}], ["gift", {"x": 205, "y": -265, "s": 0.95, "open": 0}]]},
+ "cast": {
+  "st": {"base": "man", "c1": "#8E5AD8", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 0, "hairc": 1, "s": 1.14},
+  "nw": {"base": "man", "c1": "#6CC4FF", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 1, "hairc": 2, "s": 0.94},
+  "sm": {"base": "man", "c1": "#26232F", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 0, "hairc": 0, "s": 1.12},
+  "lw": {"base": "suit", "c1": "#26305E", "tie": "#D8262E", "hairc": 3, "s": 1.08},
+  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This gamer opens his Christmas present. Live, in front of everybody. And inside is a lifetime ban!", "shots": [
+    {"bg": {"place": "den", "time": "night"}, "hit": "ban", "snd": [["cc0:success-chime", "present", 0.8], ["cc0:error-buzz-soft", "ban", 1]], "items": [
+     ["gift", {"x": 190, "y": 0, "s": 1.3, "open": "inside", "shineOut": "#7CFF5A"}],
+     ["st", {"x": -200, "s": 1.14, "pose": [[0, "cheer"], ["ban", "omg"]], "face": [[0, "happy"], ["ban", "scream"]]}],
+     ["text", {"s": "FOR ME?!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "present", "to": "inside"}],
+     ["text", {"s": "BANNED!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "ban"}]]}]},
+  {"type": "toon", "narration": "And that week, tens of thousands get thrown out like him!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#1E6A4A", "#04180E"]}, "snd": [["cc0:pop-1", "tens", 0.8], ["cc0:pop-2", "thousands", 0.8]], "items": [
+     ["gift", {"x": -300, "y": 0, "s": 0.85}],
+     ["gift", {"x": 0, "y": 0, "s": 0.85, "col": "#2F6FD0", "at": "tens", "pop": 1}],
+     ["gift", {"x": 300, "y": 0, "s": 0.85, "col": "#8E5AD8", "at": "tens+.2", "pop": 1}],
+     ["gift", {"x": -150, "y": -430, "s": 0.85, "col": "#E0A92E", "col2": "#D8262E", "at": "thousands", "pop": 1}],
+     ["gift", {"x": 150, "y": -430, "s": 0.85, "col": "#3FA05A", "at": "thousands+.2", "pop": 1}],
+     ["text", {"s": "10,000S!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "thousands"}]]}]},
+  {"type": "toon", "narration": "It's the winter party in Dota two. There are presents in the game! But Valve, the maker, has a list. Like Santa. Nice, or naughty.", "when": "DECEMBER 2023", "shots": [
+    {"bg": {"place": "sea", "time": "dusk"}, "snd": [["cc0:success-bell", "presents", 0.8]], "items": [
+     ["patch", {"x": 0, "y": 80, "w": 640, "h": 190, "col": "#F2D38A"}],
+     ["patch", {"x": 0, "y": 50, "w": 590, "h": 150, "col": "#5DB04A"}],
+     ["tree", {"x": -260, "y": 0, "s": 0.95}],
+     ["gift", {"x": 240, "y": 0, "s": 0.8, "at": "presents", "pop": 1}],
+     ["nw", {"x": 20, "s": 1.0, "pose": "cheer", "face": "happy"}],
+     ["snow", {"n": 40}],
+     ["text", {"s": "PRESENTS!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "presents"}]]},
+    {"at": "valve", "bg": {"place": "office", "time": "night"}, "snd": [["cc0:pencil-write", "list", 0.9]], "items": [
+     ["lw", {"x": -230, "s": 1.08, "pose": "read", "face": [[0, "flat"], ["naughty", "smug"]]}],
+     ["paper", {"x": 200, "y": -560, "w": 480, "h": 640, "top": "THE LIST", "head": "NAUGHTY!"}],
+     ["text", {"s": "NAUGHTY.", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "naughty"}]]}]},
+  {"type": "toon", "narration": "Naughty are the smurfs: good players with a secret second account, so they can beat up beginners.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "beat", "snd": [["cc0:pop-1", "secret", 0.8], ["cc0:dry-thud", "beat", 0.9]], "items": [
+     ["sm", {"x": -190, "s": 1.16, "pose": [[0, "cross"], ["beat", "point"]], "face": "smug"}],
+     ["nw", {"x": 230, "s": 0.84, "flip": 1, "pose": [[0, "wave"], ["beat", "omg"]], "face": [[0, "happy"], ["beat", "shock"]]}],
+     ["sign", {"x": -190, "y": -1010, "s": "BEGINNER", "px": 70, "post": 0, "w": 430, "at": "secret", "pop": 1}],
+     ["text", {"s": "SMURF!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "beat"}]]}]},
+  {"type": "toon", "narration": "Their present looks like all the others. Click! A lump of coal. Highly toxic, it says. And: your account has been permanently banned. Are they serious? asks the streamer. They are!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#26305E", "#070A18"]}, "hit": "lump", "snd": [["cc0:click-sharp", "click", 1], ["cc0:dry-thud", "lump", 1]], "items": [
+     ["gift", {"x": 0, "y": 0, "s": 1.4, "open": "click", "shineOut": "#7CFF5A", "to": "lump"}],
+     ["coal", {"x": 0, "y": 0, "s": 1.7, "toxic": 1, "at": "lump", "pop": 1}],
+     ["text", {"s": "CLICK!", "x": 0, "y": -1110, "px": 275, "col": "cap", "pop": 1, "at": "click", "to": "lump"}],
+     ["text", {"s": "COAL?!", "x": 0, "y": -1110, "px": 275, "col": "cap", "pop": 1, "at": "lump"}]]},
+    {"at": "permanently", "bg": {"place": "den"}, "snd": [["cc0:error-1", "permanently", 0.9]], "items": [
+     ["group", {"x": 200, "y": 0, "s": 0.92, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "BANNED"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["st", {"x": -190, "s": 1.14, "pose": [[0, "omg"], ["they", "cover"]], "face": [[0, "shock"], ["they", "sad"]]}],
+     ["text", {"s": "SERIOUS?!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "serious", "to": "they"}],
+     ["text", {"s": "YES.", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "they#2"}]]}]},
+  {"type": "toon", "narration": "I'm no smurf, he says. But he admits: he paid somebody to be nice in the game for him. So that his score goes up!", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:question", "admits", 0.8], ["cc0:cash-register-cha-ching", "paid", 0.8]], "items": [
+     ["st", {"x": -190, "s": 1.14, "pose": [[0, "arms"], ["admits", "shrug"]], "face": [[0, "yell"], ["admits", "shy"]]}],
+     ["moneybag", {"x": 210, "y": 0, "s": 0.95, "at": "paid", "pop": 1}],
+     ["text", {"s": "NOT ME!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "no", "to": "admits"}],
+     ["text", {"s": "HE PAID.", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "paid"}]]}]},
+  {"type": "toon", "narration": "Paying a stranger to be friendly for you. That's got to be the saddest gift of that whole Christmas.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "snd": [["cc0:stinger-pizzicato-short", "saddest", 0.8]], "items": [
+     ["snow", {"n": 40}],
+     ["fb", {"x": -210, "s": 1.08, "pose": [[0, "think"], ["saddest", "shrug"]], "face": [[0, "focus"], ["saddest", "shy"]]}],
+     ["coal", {"x": 200, "y": 0, "s": 1.2, "toxic": 1}],
+     ["text", {"s": "BE NICE: $$$", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "friendly", "to": "saddest"}],
+     ["text", {"s": "MERRY XMAS.", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "saddest"}]]}]}
+ ]
+}

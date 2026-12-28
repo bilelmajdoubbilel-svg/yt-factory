@@ -1,8 +1,9 @@
 # The ten channels that start on Monday 4 January 2027
 
 Everything in `SPORTS.md` (the rules since 28 December, script format, drawing, layout, thumbnails, hooks, weekly steps) is valid here too. This file says only what is
-YouTube's rules and our checklist: `YOUTUBE_RULES.md`, read it before writing.
 different. `channels/<id>.json` holds each channel's settings. `"ready": false` means: it is recorded, but nothing is uploaded.
+
+YouTube's rules and our checklist: `YOUTUBE_RULES.md`, read it before writing.
 
 ## The channels
 
