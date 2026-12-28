@@ -88,6 +88,12 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
   weeds (`n` `gap`, `gone` cue). stock is a NASCAR car, racer an open wheel car, car an old family car: never mix them up.
   A person with `"glasses": 2` wears a red blindfold. Things turn with `r` (degrees, key frames allowed); `rot` does nothing.
   `{"place": "track", "empty": 1}` (also arena and the stadiums) shows empty stands: an empty place needs empty seats.
+- What the robot does by itself in every film since 28 December (nothing to write in a script, a script's own word always wins):
+  haircuts and clothes (`dress()` in look_hoops.py; own choice: `"hv"` 0 to 6, `"top"` hoodie jacket shirt stripes vest knit pocket or "", `"back2"` pony bob; stories from
+  before 1965 get shirts and waistcoats; give the same person in two outfits the same `skin` and `hairc`, then the hair stays the same);
+  gestures in several versions, always moving (`"act": 1..4` picks one, `"act": 0` is the still pose); three real camera sizes in a long shot (wide, closer, face);
+  a headline of the thumbnail's words from the first frame until the first big word of scene 1 (`"hook": 0` in the script leaves it out).
+  So the thumbnail's words are now also the first thing a viewer reads: they must be a hook, in two short lines, and must not repeat the first big word.
 - `"sil": true` belongs on the thing in the scene, not in the cast.
 - `paper` with no words and every thing that carries words is sized with `z`, not `s`.
 - Own music (since 28 December): `pipeline/score.py` writes a new piece for every video, played by the free sound font FluidR3_GM (MIT licence).
