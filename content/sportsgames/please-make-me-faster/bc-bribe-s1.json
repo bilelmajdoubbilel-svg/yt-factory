@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-bribe-s1",
+ "title": "NBA Stars Try to BRIBE Him. For One Number. #shorts",
+ "summary": "Ronnie Singh of NBA 2K says players have offered him rare shoes for a better rating. In Madden, Odell Beckham Jr. filmed himself racing his teammates to prove he was faster. He went from the 70s to the low 90s.",
+ "tags": ["nba 2k", "ronnie 2k", "odell beckham jr", "madden", "ratings", "kevin durant", "gaming stories"],
+ "sources": [
+  "'We've had some bribing', 'Play better', Durant's 96 (BroBible): https://brobible.com/sports/article/ronnie-2k-reveals-player-bribes-improve-nba-2k-ratings-roasted-klay-thompson",
+  "Beckham's film, the 70s and the low 90s, Emmitt Smith was too fast (Bleacher Report): https://bleacherreport.com/articles/2700213-odell-beckham-jr-once-filmed-himself-racing-teammates-to-bump-his-madden-rating"
+ ],
+ "thumbnail": {"words": [["A BRIBE?!", "red"], ["FOR +1", "yellow"]], "colors": ["#2F6FD0", "#07193C"], "items": [["p1", {"x": -190, "pose": "hold", "face": "shy"}], ["sneaker", {"x": 235, "y": -250, "s": 0.8}]]},
+ "cast": {
+  "ro": {"base": "man", "c1": "#26232F", "skin": 2, "hairc": 0, "s": 1.12},
+  "p1": {"base": "bk-blue", "c1": "#2F6FD0", "leg": "#2F6FD0", "num": "12", "skin": 4, "hairc": 0, "s": 1.1},
+  "p2": {"base": "bk-blue", "c1": "#C2322B", "leg": "#C2322B", "num": "30", "skin": 3, "hairc": 0, "s": 1.1},
+  "od": {"base": "fb-blue", "c1": "#2A4A9A", "leg": "#F4F6FB", "hatc": "#2A4A9A", "num": "13", "numc": "#F4F6FB", "skin": 3, "hats": "#F4F6FB", "sock": "#2A4A9A", "s": 1.1},
+  "t1": {"base": "fb-blue", "c1": "#2A4A9A", "leg": "#F4F6FB", "hatc": "#2A4A9A", "num": "20", "numc": "#F4F6FB", "skin": 4, "hats": "#F4F6FB", "sock": "#2A4A9A", "s": 1.02},
+  "em": {"base": "suit", "c1": "#26305E", "skin": 4, "hairc": 0, "s": 1.1},
+  "nk": {"base": "man", "c1": "#3FA05A", "skin": 0, "hairc": 1, "glasses": 1, "hat": "headset", "s": 1.1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Millionaires secretly offer him gifts. Just so he'll change one number in a video game!", "shots": [
+    {"bg": {"place": "hall"}, "snd": [["cc0:coins-clink-sequence", "gifts", 0.8]], "items": [
+     ["p1", {"x": -210, "s": 1.12, "pose": [[0, "hold"], ["number", "kneel"]], "face": [[0, "shy"], ["number", "worry"]]}],
+     ["moneybag", {"x": -20, "y": 0, "s": 0.5}],
+     ["ro", {"x": 220, "s": 1.12, "flip": 1, "pose": [[0, "cross"], ["number", "omg"]], "face": [[0, "smug"], ["number", "shock"]]}],
+     ["text", {"s": "PSST...", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "to": "number"}],
+     ["text", {"s": "+1, PLEASE!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "number"}]]}]},
+  {"type": "toon", "narration": "And one of them even sends a video as proof!", "shots": [
+    {"bg": {"place": "den"}, "snd": [["cc0:notification-1", "video", 0.9]], "items": [
+     ["smart", {"x": 200, "y": -300, "s": 0.95}],
+     ["nk", {"x": -170, "s": 1.14, "pose": [[0, "phone"], ["proof", "omg"]], "face": [[0, "focus"], ["proof", "shock"]]}],
+     ["text", {"s": "PROOF?!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "proof"}]]}]},
+  {"type": "toon", "narration": "In NBA 2K, every real player gets a grade. And the pros check it like a school report. Kevin Durant? Ninety-six. And he complains!", "shots": [
+    {"bg": {"place": "arena"}, "snd": [["cc0:success-1", "ninety-six", 0.7], ["cc0:error-buzz-soft", "complains", 0.8]], "items": [
+     ["p1", {"x": -190, "s": 1.12, "pose": [[0, "phone"], ["check", "read"]], "face": [[0, "focus"], ["check", "worry"]]}],
+     ["p2", {"x": 190, "s": 1.12, "flip": 1, "pose": [[0, "stand"], ["ninety-six", "shrug"], ["complains", "point"]], "face": [[0, "flat"], ["complains", "angry"]]}],
+     ["text", {"s": "GRADES!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "grade", "to": "ninety-six"}],
+     ["text", {"s": "96 / 100", "x": 0, "y": -1110, "px": 255, "col": "good", "pop": 1, "at": "ninety-six", "to": "complains"}],
+     ["text", {"s": "ONLY 96?!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "complains"}]]}]},
+  {"type": "toon", "narration": "Ronnie is the face of the game. We've had some bribing, he says on TV. Rare sneakers, all kinds of things. His answer to all of them: you want a better rating? Play better.", "shots": [
+    {"bg": {"place": "hall"}, "hit": "play", "snd": [["cc0:pop-1", "sneakers", 0.9], ["cc0:stamp-thud", "play", 0.9]], "items": [
+     ["ro", {"x": -150, "s": 1.16, "pose": [[0, "wave"], ["bribing", "shrug"], ["play", "cross"]], "face": [[0, "happy"], ["bribing", "shy"], ["play", "smug"]]}],
+     ["sneaker", {"x": 220, "y": 0, "s": 1.1, "at": "sneakers", "pop": 1}],
+     ["text", {"s": "BRIBES!", "x": 0, "y": -1110, "px": 275, "col": "bad", "pop": 1, "at": "bribing", "to": "answer"}],
+     ["text", {"s": "PLAY BETTER.", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "play"}]]}]},
+  {"type": "toon", "narration": "In football, Odell Beckham's angry about his speed. The game makers say: prove it. So he races teammates with better grades, films it, and sends it in!", "shots": [
+    {"bg": {"place": "gridiron"}, "snd": [["whistle", "races", 0.8]], "items": [
+     ["od", {"x": [["start", -300], ["races", -300], ["end", 330]], "s": 1.12, "pose": [[0, "cross"], ["races", "run"]], "face": [[0, "angry"], ["races", "yell"]]}],
+     ["t1", {"x": [["start", -420], ["races", -420], ["end", 20]], "s": 1.02, "pose": [[0, "stand"], ["races", "run"]], "face": [[0, "smug"], ["races", "shock"]]}],
+     ["text", {"s": "PROVE IT!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "prove", "to": "races"}],
+     ["text", {"s": "FASTER!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "films"}]]}]},
+  {"type": "toon", "narration": "By the end of the season, he's gone from the seventies to over ninety. And only one single star ever complained the other way around.", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "snd": [["cc0:success-4", "ninety", 0.9]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "90+"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["nk", {"x": -190, "s": 1.14, "pose": [[0, "hold"], ["ninety", "cheer"], ["only", "think"]], "face": [[0, "focus"], ["ninety", "happy"], ["only", "worry"]]}],
+     ["text", {"s": "70-SOMETHING", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "seventies", "to": "ninety"}],
+     ["text", {"s": "90+!", "x": 0, "y": -1110, "px": 335, "col": "good", "pop": 1, "at": "ninety", "to": "only"}],
+     ["text", {"s": "EXCEPT ONE...", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "only"}]]}]},
+  {"type": "toon", "narration": "Emmitt Smith. He said: you've made me too fast! The only honest man in sports. Give that guy a hundred.", "shots": [
+    {"bg": {"place": "hall"}, "hit": "hundred", "snd": [["cc0:stinger-win-brass", "give", 0.8]], "items": [
+     ["em", {"x": -60, "s": 1.18, "pose": [[0, "stand"], ["fast", "shrug"], ["give", "arms"]], "face": [[0, "flat"], ["fast", "shy"], ["give", "happy"]]}],
+     ["trophy", {"x": 260, "y": 0, "s": 0.9, "at": "give", "pop": 1}],
+     ["text", {"s": "TOO FAST!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "fast", "to": "give"}],
+     ["text", {"s": "100!", "x": 0, "y": -1110, "px": 345, "col": "good", "pop": 1, "at": "hundred"}]]}]}
+ ]
+}
