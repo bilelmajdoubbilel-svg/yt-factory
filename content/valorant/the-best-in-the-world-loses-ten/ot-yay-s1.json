@@ -5,66 +5,865 @@
  "id": "ot-yay-s1",
  "title": "World's Best in December. Then a YEAR Without a Win. #shorts",
  "summary": "In December 2022 yay was named best esports athlete at The Game Awards. In February 2023 he and Cloud9 parted ways, and he did not win a professional match for a year.",
- "tags": ["valorant", "yay", "el diablo", "cloud9", "the game awards", "bleed esports", "valorant stories"],
+ "tags": [
+  "valorant",
+  "yay",
+  "el diablo",
+  "cloud9",
+  "the game awards",
+  "bleed esports",
+  "valorant stories"
+ ],
  "sources": [
   "Best esports athlete on 9 December 2022, ahead of Faker and s1mple (Esports.gg): https://esports.gg/news/valorant/yay-best-esports-athlete-the-game-awards",
   "Cloud9 and yay part ways (The SportsRush): https://thesportsrush.com/cloud9-valorant-and-yay-part-ways-after-five-months-of-contract-el-diablo-is-now-a-free-agent/",
   "Ten defeats in a row, no win in 365 days (Dot Esports): https://dotesports.com/valorant/news/l-diablo-yays-year-plus-valorant-losing-streak-continues-as-bleed-exit-pacific-kickoff",
   "'Blame me', the blurry vision (Dot Esports): https://dotesports.com/valorant/news/blame-me-valorant-star-yay-says-blurry-vision-cost-his-team-at-vct-pacific"
  ],
- "thumbnail": {"words": [["WORLD'S BEST", "yellow"], ["0 WINS", "red"]], "colors": ["#2F6FD0", "#07193C"], "items": [["ya", {"x": -180, "pose": "sad", "face": "sad"}], ["award", {"x": 200, "y": -265, "s": 1.0}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WORLD'S BEST",
+    "yellow"
+   ],
+   [
+    "0 WINS",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#07193C"
+  ],
+  "items": [
+   [
+    "ya",
+    {
+     "x": -180,
+     "pose": "sad",
+     "face": "sad"
+    }
+   ],
+   [
+    "award",
+    {
+     "x": 200,
+     "y": -265,
+     "s": 1.0
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ya": {"base": "man", "c1": "#3FA8E0", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 0, "s": 1.14},
-  "r1": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "hat": "headset", "num": "7", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
-  "r2": {"base": "man", "c1": "#E0A92E", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#26232F", "skin": 0, "hairc": 2},
-  "bo": {"base": "suit", "c1": "#2F6FD0", "tie": "#F4F6FB", "hairc": 1, "s": 1.1},
-  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1},
-  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+  "ya": {
+   "base": "man",
+   "c1": "#3FA8E0",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0,
+   "s": 1.14
+  },
+  "r1": {
+   "base": "man",
+   "c1": "#C2322B",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "7",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "r2": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#26232F",
+   "skin": 0,
+   "hairc": 2
+  },
+  "bo": {
+   "base": "suit",
+   "c1": "#2F6FD0",
+   "tie": "#F4F6FB",
+   "hairc": 1,
+   "s": 1.1
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "fb": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He's voted the best esports athlete in the world. And then he doesn't win one match for a whole year!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "doesn't", "snd": [["crowd", 0, 0.8], ["cc0:downlifter-2s", "doesn't", 0.8]], "items": [
-     ["ya", {"x": -150, "s": 1.16, "pose": [[0, "arms"], ["doesn't", "sad"]], "face": [[0, "scream"], ["doesn't", "sad"]]}],
-     ["award", {"x": 210, "y": 0, "s": 1.1, "to": "year"}],
-     ["confetti", {"to": "doesn't"}],
-     ["text", {"s": "NUMBER 1!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "to": "doesn't"}],
-     ["text", {"s": "0 WINS", "x": 0, "y": -1110, "px": 275, "col": "bad", "pop": 1, "at": "doesn't"}]]}]},
-  {"type": "toon", "narration": "At some point, he can't even see his opponents clearly anymore!", "shots": [
-    {"bg": {"place": "den"}, "snd": [["cc0:glitch-soft-2", "clearly", 0.9]], "items": [
-     ["group", {"x": 210, "y": 0, "s": 0.95, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["ya", {"x": -190, "s": 1.16, "pose": [[0, "hold"], ["clearly", "cover"]], "face": [[0, "focus"], ["clearly", "hurt"]]}],
-     ["text", {"s": "BLURRY!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "clearly"}]]}]},
-  {"type": "toon", "narration": "His nickname is El Diablo, the devil. At the Game Awards, he beats the biggest legends out there. Faker! S1mple! And he's the only one from Valorant.", "when": "DECEMBER 2022", "shots": [
-    {"bg": {"place": "hall"}, "snd": [["cc0:stinger-fanfare-short", "beats", 0.9]], "items": [
-     ["ya", {"x": 0, "s": 1.18, "pose": [[0, "cross"], ["beats", "arms"]], "face": [[0, "smug"], ["beats", "scream"]]}],
-     ["r1", {"x": -300, "s": 1.0, "pose": [[0, "cross"], ["faker", "omg"]], "face": [[0, "flat"], ["faker", "shock"]]}],
-     ["r2", {"x": 300, "s": 1.0, "flip": 1, "pose": [[0, "cross"], ["s1mple", "omg"]], "face": [[0, "flat"], ["s1mple", "shock"]]}],
-     ["text", {"s": "EL DIABLO", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "el", "to": "beats"}],
-     ["text", {"s": "THE WINNER!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "beats"}]]}]},
-  {"type": "toon", "narration": "His new club has a super team. Two months later, they part ways. Goodbye! And most other teams are already full.", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:dry-thud", "part", 0.9]], "items": [
-     ["bo", {"x": -210, "s": 1.12, "pose": [[0, "arms"], ["goodbye", "wave"]], "face": [[0, "happy"], ["goodbye", "flat"]]}],
-     ["ya", {"x": [["start", 170], ["goodbye", 170], ["goodbye+1.5", 420]], "s": 1.1, "pose": [[0, "wave"], ["part", "omg"], ["goodbye", "walk"]], "face": [[0, "happy"], ["part", "shock"], ["goodbye", "sad"]]}],
-     ["text", {"s": "SUPER TEAM!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "super", "to": "part"}],
-     ["text", {"s": "GOODBYE!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "goodbye", "to": "full"}],
-     ["text", {"s": "ALL FULL.", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "full"}]]}]},
-  {"type": "toon", "narration": "So he joins a small team. Seven matches, seven losses. Then a new club, all the way in Asia. Lost. Lost again. That's ten in a row!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A3A5A", "#0A1020"]}, "hit": "ten", "snd": [["cc0:dry-thud", "losses", 0.9], ["cc0:dry-thud", "lost", 0.9], ["cc0:dry-thud", "ten", 1]], "items": [
-     ["ya", {"x": 0, "s": 1.2, "pose": [[0, "hold"], ["losses", "sad"], ["asia", "walk"], ["lost", "sad"], ["ten", "cover"]], "face": [[0, "focus"], ["losses", "sad"], ["asia", "focus"], ["lost", "sad"]]}],
-     ["text", {"s": "7 LOSSES", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "seven", "to": "asia"}],
-     ["text", {"s": "8... 9...", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "lost", "to": "ten"}],
-     ["text", {"s": "10!", "x": 0, "y": -1110, "px": 360, "col": "bad", "pop": 1, "at": "ten"}]]}]},
-  {"type": "toon", "narration": "In the last match, his eyes suddenly go blurry. The fans are brutal. And he? He says: blame me.", "shots": [
-    {"bg": {"place": "esport"}, "snd": [["cc0:glitch-soft-2", "blurry", 0.8], ["crowd", "brutal", 0.7]], "items": [
-     ["ya", {"x": -120, "s": 1.16, "pose": [[0, "hold"], ["blurry", "cover"], ["blame", "stand"]], "face": [[0, "focus"], ["blurry", "hurt"], ["blame", "focus"]]}],
-     ["fa", {"x": 300, "s": 1.0, "flip": 1, "pose": "yell", "face": "yell", "at": "fans", "to": "blame"}],
-     ["text", {"s": "BOOO!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "brutal", "to": "blame"}],
-     ["text", {"s": "BLAME ME.", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "blame"}]]}]},
-  {"type": "toon", "narration": "Between the award and ten losses in a row? Just fourteen months. But I'd still want the guy who says: blame me.", "shots": [
-    {"bg": {"place": "street"}, "snd": [["cc0:stinger-win-vibraphone", "still", 0.7]], "items": [
-     ["ya", {"x": -130, "s": 1.16, "pose": [[0, "stand"], ["still", "wave"]], "face": [[0, "flat"], ["still", "happy"]]}],
-     ["award", {"x": 230, "y": 0, "s": 1.0}],
-     ["text", {"s": "14 MONTHS", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "fourteen", "to": "still"}],
-     ["text", {"s": "ON MY TEAM!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "still"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He's voted the best esports athlete in the world. And then he doesn't win one match for a whole year!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "doesn't",
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "doesn't",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ya",
+       {
+        "x": -150,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "doesn't",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "doesn't",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "award",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.1,
+        "to": "year"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "to": "doesn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NUMBER 1!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "to": "doesn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 WINS",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "bad",
+        "pop": 1,
+        "at": "doesn't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At some point, he can't even see his opponents clearly anymore!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:glitch-soft-2",
+       "clearly",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 0.95,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "aim"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "ya",
+       {
+        "x": -190,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "clearly",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "clearly",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLURRY!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "clearly"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His nickname is El Diablo, the devil. At the Game Awards, he beats the biggest legends out there. Faker! S1mple! And he's the only one from Valorant.",
+   "when": "DECEMBER 2022",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       "beats",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ya",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "beats",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "beats",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "r1",
+       {
+        "x": -300,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "faker",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "faker",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "r2",
+       {
+        "x": 300,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "s1mple",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "s1mple",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EL DIABLO",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "el",
+        "to": "beats"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE WINNER!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "beats"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His new club has a super team. Two months later, they part ways. Goodbye! And most other teams are already full.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "part",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "goodbye",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "goodbye",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "ya",
+       {
+        "x": [
+         [
+          "start",
+          170
+         ],
+         [
+          "goodbye",
+          170
+         ],
+         [
+          "goodbye+1.5",
+          420
+         ]
+        ],
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "part",
+          "omg"
+         ],
+         [
+          "goodbye",
+          "walk"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "part",
+          "shock"
+         ],
+         [
+          "goodbye",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SUPER TEAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "super",
+        "to": "part"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOODBYE!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "goodbye",
+        "to": "full"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL FULL.",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "full"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he joins a small team. Seven matches, seven losses. Then a new club, all the way in Asia. Lost. Lost again. That's ten in a row!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A3A5A",
+       "#0A1020"
+      ]
+     },
+     "hit": "ten",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "losses",
+       0.9
+      ],
+      [
+       "cc0:dry-thud",
+       "lost",
+       0.9
+      ],
+      [
+       "cc0:dry-thud",
+       "ten",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "ya",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "losses",
+          "sad"
+         ],
+         [
+          "asia",
+          "walk"
+         ],
+         [
+          "lost",
+          "sad"
+         ],
+         [
+          "ten",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "losses",
+          "sad"
+         ],
+         [
+          "asia",
+          "focus"
+         ],
+         [
+          "lost",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 LOSSES",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "seven",
+        "to": "asia"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "8... 9...",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "lost",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10!",
+        "x": 0,
+        "y": -1110,
+        "px": 360,
+        "col": "bad",
+        "pop": 1,
+        "at": "ten"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In the last match, his eyes suddenly go blurry. The fans are brutal. And he? He says: blame me.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:glitch-soft-2",
+       "blurry",
+       0.8
+      ],
+      [
+       "crowd",
+       "brutal",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ya",
+       {
+        "x": -120,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "blurry",
+          "cover"
+         ],
+         [
+          "blame",
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "blurry",
+          "hurt"
+         ],
+         [
+          "blame",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "fa",
+       {
+        "x": 300,
+        "s": 1.0,
+        "flip": 1,
+        "pose": "yell",
+        "face": "yell",
+        "at": "fans",
+        "to": "blame"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "brutal",
+        "to": "blame"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLAME ME.",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "blame"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Between the award and ten losses in a row? Just fourteen months. But I'd still want the guy who says: blame me.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:stinger-win-vibraphone",
+       "still",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ya",
+       {
+        "x": -130,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "still",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "still",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "award",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 MONTHS",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "fourteen",
+        "to": "still"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ON MY TEAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "still"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ot-yay-s1.sidearm.mp3",
+  "words": "ot-yay-s1.sidearm.words.json",
+  "tempo": 1.0
+ }
 }

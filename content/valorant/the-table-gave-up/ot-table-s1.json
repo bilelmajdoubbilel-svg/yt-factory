@@ -5,73 +5,834 @@
  "id": "ot-table-s1",
  "title": "The Final STOPPED. The Coach Had Hit His Table? #shorts",
  "summary": "In the VCT Pacific final on 12 May 2024 the match was paused for a technical problem at the desk of Paper Rex coach Alecks, who is known for hitting tables. No video proves that he caused it. Paper Rex won 3-2.",
- "tags": ["valorant", "paper rex", "alecks", "vct pacific", "gen.g", "funny esports", "valorant stories"],
+ "tags": [
+  "valorant",
+  "paper rex",
+  "alecks",
+  "vct pacific",
+  "gen.g",
+  "funny esports",
+  "valorant stories"
+ ],
  "sources": [
   "The pause, the coach under his desk, the loose cable, no proof, Riot's compilation (Mein-MMO): https://mein-mmo.de/en/final-in-esports-must-be-interrupted-blame-it-on-a-coach-who-constantly-bangs-the-table,1125015/",
   "Paper Rex beat Gen.G 3-2 on 12 May 2024 (VLR): https://www.vlr.gg/347756/paper-rex-reclaim-regional-title-with-3-2-win-over-gen-g"
  ],
- "thumbnail": {"words": [["BANG!", "yellow"], ["GAME OVER?", "white"]], "colors": ["#D8762E", "#331404"], "items": [["co", {"x": -170, "pose": "yell", "face": "yell"}], ["table", {"x": 180, "y": -265, "w": 420, "h": 200}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "BANG!",
+    "yellow"
+   ],
+   [
+    "GAME OVER?",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#D8762E",
+   "#331404"
+  ],
+  "items": [
+   [
+    "co",
+    {
+     "x": -170,
+     "pose": "yell",
+     "face": "yell"
+    }
+   ],
+   [
+    "table",
+    {
+     "x": 180,
+     "y": -265,
+     "w": 420,
+     "h": 200
+    }
+   ]
+  ]
+ },
  "cast": {
-  "co": {"base": "coach", "c1": "#26232F", "skin": 1, "hairc": 0, "s": 1.14},
-  "p1": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
-  "p2": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 2, "hairc": 0},
-  "op": {"base": "man", "c1": "#E0A92E", "leg": "#26232F", "hat": "headset", "num": "7", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "s": 1.04},
-  "wo": {"base": "worker", "s": 1.04},
-  "w2": {"base": "worker", "c1": "#8E5AD8", "s": 1.0},
-  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1},
-  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+  "co": {
+   "base": "coach",
+   "c1": "#26232F",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.14
+  },
+  "p1": {
+   "base": "man",
+   "c1": "#C2322B",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "p2": {
+   "base": "man",
+   "c1": "#C2322B",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hairc": 0
+  },
+  "op": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "7",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.04
+  },
+  "wo": {
+   "base": "worker",
+   "s": 1.04
+  },
+  "w2": {
+   "base": "worker",
+   "c1": "#8E5AD8",
+   "s": 1.0
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "fb": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The final suddenly stops. And the whole internet is sure: the coach hit his table too hard!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "hit", "snd": [["cc0:switch-1", "stops", 1], ["cc0:dry-thud", "hit", 1]], "items": [
-     ["table", {"x": 140, "y": 0, "w": 520, "h": 230}],
-     ["co", {"x": -200, "s": 1.16, "pose": [[0, "yell"], ["hit", "bat"]], "face": [[0, "angry"], ["hit", "yell"]]}],
-     ["rays", {"x": 140, "y": -260, "s": 0.6, "at": "hit"}],
-     ["text", {"s": "STOP!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "to": "coach"}],
-     ["text", {"s": "BANG!", "x": 0, "y": -1110, "px": 320, "col": "cap", "pop": 1, "at": "hit"}]]}]},
-  {"type": "toon", "narration": "And now several technicians are crawling around under it!", "shots": [
-    {"bg": {"place": "esport"}, "snd": [["cc0:question", "crawling", 0.8]], "items": [
-     ["table", {"x": 60, "y": 0, "w": 640, "h": 300}],
-     ["wo", {"x": -90, "s": 0.9, "pose": "crouch", "face": "focus"}],
-     ["w2", {"x": 200, "s": 0.88, "flip": 1, "pose": "crouch", "face": "worry"}],
-     ["text", {"s": "WHERE'S THE CABLE?", "x": 0, "y": -1110, "px": 125, "col": "cap", "pop": 1, "at": "crawling"}]]}]},
-  {"type": "toon", "narration": "Paper Rex against Gen.G. The coach of Paper Rex is famous for one thing. When his team plays badly, the table has to suffer. Bang! There's even a fan account for it.", "when": "SEOUL, 2024", "shots": [
-    {"bg": {"place": "esport"}, "hit": "bang", "snd": [["cc0:dry-thud", "bang", 1], ["cc0:notification-1", "fan", 0.8]], "items": [
-     ["table", {"x": 150, "y": 0, "w": 520, "h": 230}],
-     ["co", {"x": -190, "s": 1.16, "pose": [[0, "cross"], ["badly", "cover"], ["bang", "bat"], ["fan", "shrug"]], "face": [[0, "focus"], ["badly", "angry"], ["bang", "yell"], ["fan", "shy"]]}],
-     ["text", {"s": "OH NO...", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "badly", "to": "bang"}],
-     ["text", {"s": "BANG!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "bang", "to": "fan"}],
-     ["text", {"s": "FAN ACCOUNT!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "fan"}]]}]},
-  {"type": "toon", "narration": "The final's super close. Then the picture freezes. Technical problem! Everybody looks at the players. Who's got the broken computer? None of them.", "shots": [
-    {"bg": {"place": "esport"}, "snd": [["cc0:glitch-soft-1", "freezes", 1], ["cc0:question", "who's", 0.7]], "items": [
-     ["p1", {"x": -300, "s": 1.0, "pose": [[0, "hold"], ["freezes", "shrug"]], "face": [[0, "focus"], ["freezes", "shock"]]}],
-     ["p2", {"x": -40, "s": 1.0, "pose": [[0, "hold"], ["freezes", "shrug"]], "face": [[0, "focus"], ["freezes", "shock"]]}],
-     ["op", {"x": 280, "s": 1.02, "flip": 1, "pose": [[0, "hold"], ["freezes", "shrug"]], "face": [[0, "focus"], ["freezes", "shock"]]}],
-     ["text", {"s": "SO CLOSE!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "to": "freezes"}],
-     ["text", {"s": "FROZEN!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "freezes", "to": "who's"}],
-     ["text", {"s": "WHO?!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "who's"}]]}]},
-  {"type": "toon", "narration": "The camera swings over to the coach's desk. And he's gone! He's under the table, with the technicians. Looking for a loose cable.", "shots": [
-    {"bg": {"place": "esport"}, "hit": "gone", "snd": [["cc0:whoosh-short", "swings", 0.9], ["cc0:pop-1", "under", 0.9]], "items": [
-     ["camera", {"x": -300, "y": 0, "s": 0.9, "to": "under"}],
-     ["table", {"x": 100, "y": 0, "w": 640, "h": 300}],
-     ["co", {"x": 20, "s": 0.92, "pose": "crouch", "face": "shy", "at": "under"}],
-     ["wo", {"x": 290, "s": 0.86, "flip": 1, "pose": "crouch", "face": "focus", "at": "under"}],
-     ["text", {"s": "GONE?!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "gone", "to": "under"}],
-     ["text", {"s": "HELLO!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "under"}]]}]},
-  {"type": "toon", "narration": "There's no video that proves he did it. But the fans have made up their minds. And the league itself posts a film with his best tantrums.", "shots": [
-    {"bg": {"place": "street"}, "snd": [["cc0:pop-2", "fans", 0.8]], "items": [
-     ["fa", {"x": -230, "s": 1.08, "pose": [[0, "shrug"], ["fans", "point"]], "face": [[0, "flat"], ["fans", "happy"]]}],
-     ["fb", {"x": 60, "s": 1.06, "pose": [[0, "cross"], ["fans", "point"]], "face": "smug"}],
-     ["smart", {"x": 310, "y": -300, "s": 0.6, "at": "film"}],
-     ["text", {"s": "NO PROOF!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "proves", "to": "fans"}],
-     ["text", {"s": "IT WAS HIM!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "fans", "to": "film"}],
-     ["text", {"s": "BEST OF BANG", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "film"}]]}]},
-  {"type": "toon", "narration": "And the final? His team wins, three to two! The coach is happy. The table hasn't commented yet.", "shots": [
-    {"bg": {"place": "esport"}, "hit": "wins", "snd": [["crowd", "wins", 0.9]], "items": [
-     ["table", {"x": 200, "y": 0, "w": 460, "h": 220}],
-     ["co", {"x": -170, "s": 1.18, "pose": [[0, "cross"], ["wins", "arms"], ["table", "shrug"]], "face": [[0, "focus"], ["wins", "scream"], ["table", "shy"]]}],
-     ["confetti", {"at": "wins"}],
-     ["text", {"s": "3 : 2!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "wins", "to": "table"}],
-     ["text", {"s": "NO COMMENT", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "table"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "The final suddenly stops. And the whole internet is sure: the coach hit his table too hard!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "hit",
+     "snd": [
+      [
+       "cc0:switch-1",
+       "stops",
+       1
+      ],
+      [
+       "cc0:dry-thud",
+       "hit",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 140,
+        "y": 0,
+        "w": 520,
+        "h": 230
+       }
+      ],
+      [
+       "co",
+       {
+        "x": -200,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "hit",
+          "bat"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "hit",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "rays",
+       {
+        "x": 140,
+        "y": -260,
+        "s": 0.6,
+        "at": "hit"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOP!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "to": "coach"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANG!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "cap",
+        "pop": 1,
+        "at": "hit"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And now several technicians are crawling around under it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "crawling",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 60,
+        "y": 0,
+        "w": 640,
+        "h": 300
+       }
+      ],
+      [
+       "wo",
+       {
+        "x": -90,
+        "s": 0.9,
+        "pose": "crouch",
+        "face": "focus"
+       }
+      ],
+      [
+       "w2",
+       {
+        "x": 200,
+        "s": 0.88,
+        "flip": 1,
+        "pose": "crouch",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHERE'S THE CABLE?",
+        "x": 0,
+        "y": -1110,
+        "px": 125,
+        "col": "cap",
+        "pop": 1,
+        "at": "crawling"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Paper Rex against Gen.G. The coach of Paper Rex is famous for one thing. When his team plays badly, the table has to suffer. Bang! There's even a fan account for it.",
+   "when": "SEOUL, 2024",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "bang",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "bang",
+       1
+      ],
+      [
+       "cc0:notification-1",
+       "fan",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 150,
+        "y": 0,
+        "w": 520,
+        "h": 230
+       }
+      ],
+      [
+       "co",
+       {
+        "x": -190,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "badly",
+          "cover"
+         ],
+         [
+          "bang",
+          "bat"
+         ],
+         [
+          "fan",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "badly",
+          "angry"
+         ],
+         [
+          "bang",
+          "yell"
+         ],
+         [
+          "fan",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH NO...",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "badly",
+        "to": "bang"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANG!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "bang",
+        "to": "fan"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FAN ACCOUNT!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "fan"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The final's super close. Then the picture freezes. Technical problem! Everybody looks at the players. Who's got the broken computer? None of them.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "freezes",
+       1
+      ],
+      [
+       "cc0:question",
+       "who's",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "p1",
+       {
+        "x": -300,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "freezes",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "freezes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": -40,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "freezes",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "freezes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "op",
+       {
+        "x": 280,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "freezes",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "freezes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO CLOSE!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "to": "freezes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FROZEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "freezes",
+        "to": "who's"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO?!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "who's"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The camera swings over to the coach's desk. And he's gone! He's under the table, with the technicians. Looking for a loose cable.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "gone",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "swings",
+       0.9
+      ],
+      [
+       "cc0:pop-1",
+       "under",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "camera",
+       {
+        "x": -300,
+        "y": 0,
+        "s": 0.9,
+        "to": "under"
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 100,
+        "y": 0,
+        "w": 640,
+        "h": 300
+       }
+      ],
+      [
+       "co",
+       {
+        "x": 20,
+        "s": 0.92,
+        "pose": "crouch",
+        "face": "shy",
+        "at": "under"
+       }
+      ],
+      [
+       "wo",
+       {
+        "x": 290,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "crouch",
+        "face": "focus",
+        "at": "under"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "gone",
+        "to": "under"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELLO!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "under"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "There's no video that proves he did it. But the fans have made up their minds. And the league itself posts a film with his best tantrums.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:pop-2",
+       "fans",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "fa",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "fans",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "fans",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "fb",
+       {
+        "x": 60,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "fans",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "smart",
+       {
+        "x": 310,
+        "y": -300,
+        "s": 0.6,
+        "at": "film"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PROOF!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "proves",
+        "to": "fans"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT WAS HIM!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "fans",
+        "to": "film"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BEST OF BANG",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "film"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the final? His team wins, three to two! The coach is happy. The table hasn't commented yet.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "wins",
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 200,
+        "y": 0,
+        "w": 460,
+        "h": 220
+       }
+      ],
+      [
+       "co",
+       {
+        "x": -170,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "wins",
+          "arms"
+         ],
+         [
+          "table",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "wins",
+          "scream"
+         ],
+         [
+          "table",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "wins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 : 2!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "wins",
+        "to": "table"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO COMMENT",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "table"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ot-table-s1.sidearm.mp3",
+  "words": "ot-table-s1.sidearm.words.json",
+  "tempo": 1.0
+ }
 }
