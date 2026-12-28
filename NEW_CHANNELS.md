@@ -82,6 +82,13 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
 - Added on 28 December: place `farm` (wheat, a fence, a barn; `crop` "grass", `time`); spider (a metal one) sax (middle) cheque (middle; `to` `a` amount `d` date)
   bstone (a border stone; `a` the year) castle cod (a fish; middle). `chart` pts are evenly spaced heights, never pairs: `[.07, .45, .85, 1]`.
   `"sil": true` on a person draws a flat dark shadow: use it for a private person, a child, or somebody nobody can identify.
+- Added on 28 December, evening: gift coal mtrap (a mouse trap) tile (a letter tile; `a` `px`) hen dragon (happy, up) manatee medal (`kind` gold silver bronze, `a`)
+  cereal (a box; `a` "OBAMA|O'S") sub (a submarine; `a`) candy (`n` `gap` `cols` `pile`) alien (`yum`) roundcar (`go`) gravy hippo (`up` 0..1, `sad`, `mud`)
+  jack boxglove sack (`a`); pongbox (our own first arcade box; `off`, `full` 0..1 coins) cartr (a cartridge; `a` `broken` `happy` `lab`) hammer (`hit` cue)
+  weeds (`n` `gap`, `gone` cue). stock is a NASCAR car, racer an open wheel car, car an old family car: never mix them up.
+  A person with `"glasses": 2` wears a red blindfold. Things turn with `r` (degrees, key frames allowed); `rot` does nothing.
+  `{"place": "track", "empty": 1}` (also arena and the stadiums) shows empty stands: an empty place needs empty seats.
+- `"sil": true` belongs on the thing in the scene, not in the cast.
 - `paper` with no words and every thing that carries words is sized with `z`, not `s`.
 - Own music (since 28 December): `pipeline/score.py` writes a new piece for every video, played by the free sound font FluidR3_GM (MIT licence).
   `toon.music.band` is the channel's band (BANDS in that file); keys, chords, grooves, tune and tempo come from the video's id. The piece knows the scenes:
