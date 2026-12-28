@@ -1,6 +1,6 @@
 # The ten channels that start on Monday 4 January 2027
 
-Everything in `SPORTS.md` (script format, drawing, layout, thumbnails, hooks, weekly steps) is valid here too. This file says only what is
+Everything in `SPORTS.md` (the rules since 28 December, script format, drawing, layout, thumbnails, hooks, weekly steps) is valid here too. This file says only what is
 different. `channels/<id>.json` holds each channel's settings. `"ready": false` means: it is recorded, but nothing is uploaded.
 
 ## The channels
@@ -68,6 +68,9 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
 - Stars: mic star (s) award clapper (s) record (middle) dinoskull. Business: chart (pts 0..1, from, till; middle) store (label, closed, stripe) vhs moneybag safe (open, gold)
   laptop (s) soda bottle (s) shrimp.
 - Chess: chessman (kind k q r b n p, col, cracked) chessboard (middle; `pos` {"e4": "P"}, `move` [[cue, "e2", "e4"]], `hl`) chair yogurt robot server (label).
+- Added on 27 December: hotdog crab suitcase sandwich hook proto stock ingots; automaton toilet bug bicorne fountain; scar emu cat sword pcards teletype gconsole tube brick;
+  cessna dress rock guitar basil radar wings kepi peak gown; loot pccard xhair wall2 crystal steps smart (a phone). Flags also az rs ca cz id eg iq jo sa qa th au nz cu.
+  `calendar` takes `top` and `big`, `coin` takes `a` ("$").
 - Games: monitor (show aim win lose grid chart chat off, or words in `s`) keyboard pcmouse gamepad (buzz; middle) gchair chest (open) stormring hole racer (num, roll). Hat `headset`.
 
 ## The runs

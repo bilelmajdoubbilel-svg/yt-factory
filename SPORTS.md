@@ -4,6 +4,40 @@ Read this first in every planning run, then `content/HOOKS.md` and each channel'
 RUNBOOK.md describes the three old channels (money, history, hidden). They are closed: never post to them again.
 Ten more channels (politics, celebrity, business, chess, five games and sports games) start on 4 January 2027: `NEW_CHANNELS.md`.
 
+## The rules since 28 December 2026 (they beat anything older below)
+
+Why: YouTube takes ads away from channels that look machine-made, and the owner asked for better animation, more views and no risk with ads.
+Sources: https://support.google.com/youtube/answer/1311392 (what is never paid), https://support.google.com/youtube/answer/6162278 (ad-friendly),
+https://support.google.com/youtube/answer/2801999 (cartoons and children).
+
+**The words**
+
+- Line 1 is the craziest true thing in 5 to 10 words. **Line 2 is a second shock or the obstacle, never the date, the place or "this is <name>".**
+  Our viewers left exactly there. Put the date or place on the screen instead: `"when": "MAY 1999"` on the scene that needs it (small tag, top left).
+- A clear story every time: somebody wants something, something is in the way, it turns, it pays off. If the middle can be cut without missing it, cut it.
+- Change the shape from day to day on one channel: a mistake that gets worse, a countdown, a mystery with a solution, two rivals, a rule that backfires, a
+  person nobody believed. Never two in a row with the same shape or the same kind of ending. No "So next time..." moral at the end more than once a week.
+- Somebody is telling this: one short opinion, joke or aside from the storyteller in every video. Facts stay facts.
+- Bring the viewer something the source does not say in one line: a sum we made (say it is ours), a comparison, a link between two stories.
+- Never the same script, or a light rewrite of it, on two channels.
+
+**What never goes out**: shock for its own sake, animals or children in distress, fake deaths, a person drawn doing what they did not do, advice about money,
+health, law or votes. No blood or killing in the thumbnail or the first 7 seconds. No strong swearing in a title. Weapons, alcohol and gambling never next to
+anybody under 18. We make cartoons for adults: every upload says "not made for kids", and titles, tags and thumbnails must not look like children's videos.
+
+**The picture**: each channel has its own drawing style (`toon.style` in `channels/<id>.json`, drawn by `assets/hoops/styles.js`), its own voice
+(`own_voice`), its own thumbnail backdrop and its own "who makes this" text (`about`, `made`). Never copy one channel's onto another.
+Places are 3D (`world.js`, three.js) and a director films every shot longer than about two seconds from several sides by itself. To steer it, on a shot:
+`"one": 1` keeps one camera, `"flat": 1` no 3D, `"glide"` / `"dolly"` / `"yaw"` set the move, `"cam": 0` on a person keeps the camera away from the face.
+The camera stays back while big (`px` over 290) or low words are up, so they never lie on a face.
+
+**The voices**: `record.yml` runs on every push of a script and every four hours. `publish.py` holds a video back until it is recorded in its channel's own voice,
+and uses the free spare voice only when less than 26 hours are left. A Short takes minutes, a long video about 90 minutes.
+Do not change the words of a file while it is being recorded; after that, delete its `recording` key so it is read again.
+
+**Proof**: keep every script, source list and drawing in this repo. They show how a video was made if YouTube ever asks. Never delete a published video to look cleaner.
+If ads are refused or removed, answer within 7 days (the warning) or 21 days (the decision) with a short unlisted video that shows the process.
+
 ## The channels
 
 | id | Channel | Short, US Eastern | Owner's time (UTC+1) | id prefix | mood | Calendar colour |
@@ -45,7 +79,7 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
 - One of the seven Shorts a week on every channel is about something new in that sport this month (24 Dec 2026): the News Short, every
   Monday from 4 January 2027 (the owner moved it from Saturday on 25 December). A run of its own makes it every Saturday morning, so no
   story goes on a Monday. The other six are free choice, true stories as before.
-- Crazy hooks, funny animation, Voice 1 (`narrator`). They liked this look and voice: keep both.
+- Crazy hooks, funny animation. On 28 December 2026 they asked for much better animation, a different voice and different characters on every channel.
 - Free only. Nothing that costs money, runs on credits or expires. Never copy a real person's voice.
 - Never publish what they have said no to. Secrets stay in GitHub secrets, and private stats stay out of this public repo.
 
@@ -62,11 +96,11 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
 4. **Check facts.** Open at least one solid page per story (Wikipedia page, league site, newspaper, SABR, Hall of Fame) and
    copy the exact address into `sources` with what it proves. Never write an address from memory. If two sources
    disagree, say "about" or leave it out. No rumours, nothing about private life, no quote you did not read.
-5. **Write** `content/<id>/<slug>/<prefix><name>-s1.json` (format below), 90 to 115 spoken words, 35 to 48 seconds.
+5. **Write** `content/<id>/<slug>/<prefix><name>-s1.json` (format below), 90 to 130 spoken words, 35 to 55 seconds.
 6. **Look.** `python3 pipeline/story.py check <files>`, two scripts at a time, then open `build/sheets/<id>.png`. Fix faces hidden by bubbles,
    words running off paper, anything behind the captions, empty frames, a first frame that does not show the hook. Write the `thumbnail` and look at it too (see Thumbnails).
 7. **Queue** `python3 pipeline/story.py queue <id> <name>=<date> ...`, commit, push to main. The `record` workflow adds the
-   voice within the hour (one job per channel, about 7 minutes per Short) and pushes "Record new scripts".
+   voice (one job per channel, about 7 minutes per Short) and pushes "Record new scripts".
    Once a script is recorded, changing its words needs a new recording: delete its `recording` key.
 8. **Calendar.** One event per video at its posting time (time zone America/New_York), title `<Channel>: <title>` without #shorts,
    10 minutes, free, no reminders, colour above. Update the planned events instead of adding second ones.
@@ -95,14 +129,14 @@ The Saturday run writes all five; they are uploaded by Sunday evening and go out
   `python3 pipeline/story.py reserve <id> <name> ...`. The Thursday planning run counts them and refills.
 - Compare them with the story Shorts in LESSONS.md: they may start faster and die sooner.
 
-## Long videos (16:9, 6 to 8 minutes)
+## Long videos (16:9, 8 to 12 minutes)
 
 Why they matter: from 1 February 2027 a new channel needs 8,000 watch hours in a year, or 20 million Shorts views in
 90 days, to earn. Turn the Short that did best into the long one: the same story with the before, the after and two
 related stories. Copy the layout of the first one, `content/basketball/granny-shot/hb-granny-l1.json`. Same storyteller and
 script format as a Short (below), with these differences:
 
-- `"format": "long"`, name ends in `-l1`, queue it with the same `queue` command. 1,000 to 1,250 spoken words, 35 to 40 scenes,
+- `"format": "long"`, name ends in `-l1`, queue it with the same `queue` command. 1,300 to 1,900 spoken words, 25 to 50 scenes,
   80 to 100 shots of 2 to 8 seconds. The title is 45 to 65 characters, has no hashtag, and does not give the answer away.
 - **Structure**: the hook in 25 seconds (the impossible picture, the question, one promise of what is coming), then 7 or 8 chapters.
   A scene that opens a chapter has `"chapter": "Granny style"`; `intro_chapter` at the top names the part before the first one. The robot
@@ -177,6 +211,7 @@ thumbnail of an uploaded video, start the `thumbs` workflow.
 - Big words go at y -1100. A scoreboard goes at y -920 with people at s .92. A bubble goes at y -1110 with cam y -720.
 - The first frame shows the impossible picture, not a man standing still. The last shot is the first shot again, and the last
   line runs into the first line.
+- `stamp` is placed on the screen, not in the scene (x 540, y 830 is the middle). An apostrophe in a comment of `toon.js` breaks the thumbnails.
 - Logos, team names on shirts and real faces are never drawn. Colours and numbers are enough.
 
 ## Story bank (facts not all checked yet)
