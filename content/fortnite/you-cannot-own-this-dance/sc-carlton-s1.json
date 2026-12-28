@@ -1,0 +1,73 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-carlton-s1",
+ "title": "He Sued Fortnite Over a DANCE. The Answer Hurts! #shorts",
+ "summary": "Alfonso Ribeiro, Carlton in The Fresh Prince of Bel-Air, sued the makers of Fortnite over his famous dance. The US Copyright Office called it a simple dance routine. He dropped the lawsuit.",
+ "tags": ["fortnite", "carlton dance", "alfonso ribeiro", "fresh prince", "copyright", "2 milly", "backpack kid", "fortnite dances"],
+ "sources": [
+  "The lawsuit, the 1991 episode, 'without permission or credit' (6abc): https://6abc.com/amp/post/fresh-prince-star-sues-maker-of-fortnite-over-carlton-dance/4921222/",
+  "The refusal, 'simple dance routine', swaying hips, 2 Milly (Deseret News): https://www.deseret.com/2019/2/16/20666001/the-carlton-dance-doesn-t-receive-copyright-in-fortnite-lawsuit-here-s-why/",
+  "The dropped lawsuits, Backpack Kid, Orange Shirt Kid, 'purely procedural' (Game Informer): https://www.gameinformer.com/2019/03/11/lawsuits-against-fortnite-dances-dropped-temporarily"
+ ],
+ "thumbnail": {"words": [["MY DANCE!", "white"], ["GIVE IT BACK", "red"]], "colors": ["#C2186B", "#2E0418"], "items": [["ca", {"x": -190, "pose": "point", "face": "angry"}], ["fg", {"x": 200, "flip": 1, "pose": "cheer", "face": "happy"}]]},
+ "cast": {
+  "ca": {"base": "man", "c1": "#F2D7A0", "leg": "#8A6A3A", "skin": 4, "hairc": 1, "s": 1.1},
+  "ep": {"base": "suit", "c1": "#5B3FB0", "tie": "#FFD23A", "hairc": 1, "s": 1.06},
+  "ju": {"base": "suit", "c1": "#26232F", "tie": "#F4F6FB", "hairc": 5, "glasses": 1, "s": 1.08},
+  "ra": {"base": "man", "c1": "#C2322B", "leg": "#26232F", "skin": 5, "hairc": 1, "hat": "cap", "hatc": "#C2322B"},
+  "bk": {"base": "kid", "c1": "#3A5BC2", "skin": 0, "hairc": 3},
+  "fg": {"base": "man", "c1": "#8E5AD8", "leg": "#26232F", "skin": 2, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "That's my dance! He sues Fortnite. And the answer from the government really hurts.", "shots": [
+    {"bg": {"place": "street"}, "hit": "sues", "snd": [["cc0:stinger-steel-drums-short", 0, 0.6], ["cc0:stamp-thud", "sues", 0.9]], "items": [
+     ["ca", {"x": -210, "s": 1.12, "pose": [[0, "point"], ["hurts", "sad"]], "face": [[0, "angry"], ["hurts", "hurt"]]}],
+     ["fg", {"x": 220, "s": 1.04, "flip": 1, "pose": [[0, "cheer"], ["sues", "hips"], ["answer", "cheer"]], "face": "happy"}],
+     ["text", {"s": "MY DANCE!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "to": "sues"}],
+     ["text", {"s": "SUED!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "sues"}]]}]},
+  {"type": "toon", "narration": "In the nineties, a whole country laughs about Carlton, the cousin in The Fresh Prince. Because of this dance: the hips swing, the arms fly!", "shots": [
+    {"bg": {"place": "room", "wall": "#7A5A8A", "floor": "#2A1A34"}, "snd": [["crowd", "laughs", 0.5], ["cc0:stinger-sax-short", "dance", 0.8]], "items": [
+     ["ca", {"x": 0, "s": 1.16, "pose": [[0, "stand"], ["dance", "cheer"], ["hips", "hips"], ["swing", "cheer"], ["arms", "arms"]], "face": [[0, "smug"], ["dance", "happy"]]}],
+     ["text", {"s": "CARLTON!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "carlton", "to": "hips"}],
+     ["text", {"s": "SWING IT!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "hips"}]]}]},
+  {"type": "toon", "narration": "Many years later, kids everywhere do it in Fortnite. You can buy it there, for your figure. And actor Alfonso Ribeiro? He says: nobody asked me!", "shots": [
+    {"bg": {"place": "sea", "time": "dusk"}, "snd": [["cc0:purchase-coins", "buy", 0.8], ["cc0:error-buzz-soft", "nobody", 0.7]], "items": [
+     ["patch", {"x": 0, "y": 80, "w": 640, "h": 190, "col": "#F2D38A"}],
+     ["patch", {"x": 0, "y": 50, "w": 590, "h": 150, "col": "#5DB04A"}],
+     ["fg", {"x": -230, "s": 1.02, "pose": [[0, "cheer"], ["everywhere", "hips"], ["buy", "cheer"]], "face": "happy"}],
+     ["ca", {"x": 230, "s": 1.08, "flip": 1, "pose": [[0, "stand"], ["nobody", "shrug"]], "face": [[0, "shock"], ["nobody", "angry"]], "at": "actor"}],
+     ["text", {"s": "FOR SALE", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "buy", "to": "nobody"}],
+     ["text", {"s": "ASK ME!", "x": 0, "y": -1110, "px": 245, "col": "bad", "pop": 1, "at": "nobody"}]]}]},
+  {"type": "toon", "narration": "So he sues. And he's not alone: rapper 2 Milly sues. And Backpack Kid sues too!", "shots": [
+    {"bg": {"place": "court"}, "snd": [["cc0:pop-1", "rapper", 0.8], ["cc0:pop-2", "backpack", 0.8]], "items": [
+     ["ca", {"x": -300, "s": 1.0, "pose": "point", "face": "angry"}],
+     ["ra", {"x": 0, "s": 1.0, "pose": "point", "face": "angry", "at": "rapper", "pop": 1}],
+     ["bk", {"x": 290, "s": 1.04, "pose": "point", "face": "angry", "at": "backpack", "pop": 1}],
+     ["text", {"s": "+ 2 MILLY", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "rapper", "to": "backpack"}],
+     ["text", {"s": "+ BACKPACK KID", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "backpack"}]]}]},
+  {"type": "toon", "narration": "To own a dance, you need the Copyright Office. They watch it closely. The verdict? Just a simple dance routine. Refused!", "shots": [
+    {"bg": {"place": "office"}, "hit": "refused", "snd": [["cc0:question", "watch", 0.6], ["cc0:stamp-thud", "refused", 1]], "items": [
+     ["ju", {"x": 0, "s": 1.14, "pose": [[0, "stand"], ["watch", "eyes"], ["verdict", "read"], ["refused", "cross"]], "face": [[0, "flat"], ["watch", "focus"], ["refused", "smug"]]}],
+     ["stamp", {"x": 540, "y": 830, "s": "REFUSED", "px": 150, "col": "#D8262E", "r": -10, "at": "refused"}],
+     ["text", {"s": "TOO SIMPLE.", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "simple", "to": "refused"}]]}]},
+  {"type": "toon", "narration": "Too simple! Ouch. A few weeks later, one after the other drops the lawsuit. Their lawyers say: only for now.", "shots": [
+    {"bg": {"place": "court"}, "snd": [["cc0:impact-soft-1", "ouch", 0.8], ["cc0:downlifter-2s", "drops", 0.6]], "items": [
+     ["ca", {"x": -240, "s": 1.08, "pose": [[0, "omg"], ["drops", "sad"]], "face": [[0, "hurt"], ["drops", "sad"]]}],
+     ["ra", {"x": 60, "s": 1.0, "pose": [[0, "stand"], ["after", "sad"]], "face": "sad"}],
+     ["bk", {"x": 320, "s": 1.0, "pose": [[0, "stand"], ["other", "sad"]], "face": "sad"}],
+     ["text", {"s": "OUCH!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "ouch", "to": "drops"}],
+     ["text", {"s": "DROPPED", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "drops"}]]}]},
+  {"type": "toon", "narration": "So this dance belongs, more or less, to everybody. And if you hear somebody shout at a party:", "shots": [
+    {"bg": {"place": "room", "wall": "#3A2A5A", "floor": "#140A28"}, "snd": [["cc0:stinger-steel-drums-short", "everybody", 0.7]], "items": [
+     ["fg", {"x": -300, "s": 0.98, "pose": "cheer", "face": "happy"}],
+     ["bk", {"x": 0, "s": 1.02, "pose": "hips", "face": "happy"}],
+     ["ra", {"x": 300, "s": 0.98, "pose": "arms", "face": "happy"}],
+     ["confetti", {}],
+     ["text", {"s": "EVERYBODY!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "everybody"}]]},
+    {"at": "shout", "bg": {"place": "street"}, "items": [
+     ["ca", {"x": -210, "s": 1.12, "pose": "point", "face": "angry"}],
+     ["fg", {"x": 220, "s": 1.04, "flip": 1, "pose": "cheer", "face": "happy"}]]}]}
+ ]
+}
