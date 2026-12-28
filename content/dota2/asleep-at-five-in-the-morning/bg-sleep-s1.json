@@ -5,69 +5,833 @@
  "id": "bg-sleep-s1",
  "title": "They Lost in 41 SECONDS. Their Player Was ASLEEP! #shorts",
  "summary": "In April 2025 the Peruvian substitute Parker fell asleep during the draft of an online match against OG. It was about 5 AM for him. After a ten-minute pause his team gave up, 41 seconds into the game.",
- "tags": ["dota 2", "og", "mosquito clan", "parker", "fissure", "esports", "dota stories"],
+ "tags": [
+  "dota 2",
+  "og",
+  "mosquito clan",
+  "parker",
+  "fissure",
+  "esports",
+  "dota stories"
+ ],
  "sources": [
   "The substitute, 5 AM, the ten-minute pause, 41 seconds, no second substitute (Esports.net): https://www.esports.net/news/dota/parker-dota-2-sleep/",
   "Around 5 AM in Peru, what his team wrote about his energy (Esports Insider): https://esportsinsider.com/2025/04/pro-dota-2-player-falls-asleep-during-esports-tournament",
   "He could not be woken before the start (Hawk Live): https://hawk.live/posts/og-won-match-in-30-seconds-parker-fell-asleep-and-let-his-team-down"
  ],
- "thumbnail": {"words": [["41 SECONDS", "yellow"], ["ZZZ...", "white"]], "colors": ["#1E3A6A", "#050A18"], "items": [["pa", {"x": -190, "pose": "stand", "face": "sleep"}], ["clock", {"x": 200, "y": -480, "size": 190, "min": [[0, 0]]}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "41 SECONDS",
+    "yellow"
+   ],
+   [
+    "ZZZ...",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1E3A6A",
+   "#050A18"
+  ],
+  "items": [
+   [
+    "pa",
+    {
+     "x": -190,
+     "pose": "stand",
+     "face": "sleep"
+    }
+   ],
+   [
+    "clock",
+    {
+     "x": 200,
+     "y": -480,
+     "size": 190,
+     "min": [
+      [
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  ]
+ },
  "cast": {
-  "pa": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 2, "hairc": 0, "s": 1.12},
-  "m1": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 1},
-  "m2": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 2},
-  "m3": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 3, "hairc": 0},
-  "m4": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "4", "numc": "#F4F6FB", "skin": 0, "hairc": 3},
-  "og": {"base": "man", "c1": "#26305E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 1, "s": 1.08},
-  "rf": {"base": "man", "c1": "#2B2838", "skin": 1, "hairc": 0, "hat": "headset"}
+  "pa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "5",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hairc": 0,
+   "s": 1.12
+  },
+  "m1": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 1
+  },
+  "m2": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2
+  },
+  "m3": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0
+  },
+  "m4": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "4",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3
+  },
+  "og": {
+   "base": "man",
+   "c1": "#26305E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.08
+  },
+  "rf": {
+   "base": "man",
+   "c1": "#2B2838",
+   "skin": 1,
+   "hairc": 0,
+   "hat": "headset"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The match is starting. And one of the five players is fast asleep! And nobody can wake him up.", "shots": [
-    {"bg": {"place": "den", "time": "night"}, "hit": "asleep", "snd": [["cc0:beep-short", "starting", 0.9], ["cc0:downlifter-2s", "asleep", 0.8]], "items": [
-     ["group", {"x": 200, "y": 0, "s": 0.92, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "map"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["pa", {"x": -190, "s": 1.14, "pose": [[0, "stand"]], "face": [[0, "tired"], ["asleep", "sleep"]]}],
-     ["thought", {"x": 190, "y": -930, "s": "ZZZ", "px": 110, "at": "asleep", "pop": 1}],
-     ["text", {"s": "GO GO GO!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "starting", "to": "asleep"}]]}]},
-  {"type": "toon", "narration": "And of all teams, they're up against OG. Two-time world champions! Parker lives in Peru. For him, it's five in the morning. And he isn't even on this team. He's just the substitute!", "when": "APRIL 2025", "shots": [
-    {"bg": {"place": "esport"}, "snd": [["cc0:stinger-serious-low", "og", 0.8]], "items": [
-     ["og", {"x": -170, "s": 1.14, "pose": "cross", "face": "smug"}],
-     ["trophy", {"x": 210, "y": 0, "s": 1.0, "at": "champions", "pop": 1}],
-     ["text", {"s": "VS. OG", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "og", "to": "champions"}],
-     ["text", {"s": "2 X CHAMPION", "x": 0, "y": -1110, "px": 130, "col": "bad", "pop": 1, "at": "champions"}]]},
-    {"at": "parker", "bg": {"place": "den", "time": "night"}, "one": 1, "snd": [["cc0:clock-tick", "five", 0.9]], "items": [
-     ["clock", {"x": 230, "y": -620, "size": 190, "min": [[0, 0], ["substitute", 3]], "h": 5}],
-     ["pa", {"x": -180, "s": 1.14, "pose": [[0, "stand"], ["substitute", "shrug"]], "face": "tired"}],
-     ["text", {"s": "5:00 AM", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "five", "to": "substitute"}],
-     ["text", {"s": "SUBSTITUTE", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "substitute"}]]}]},
-  {"type": "toon", "narration": "The teams pick their heroes. Parker? Nothing. The referee stops the clock. Ten minutes! Parker! PARKER! Still nothing.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A5AA0", "#081430"]}, "hit": "parker#2", "snd": [["cc0:question", "parker", 0.8], ["cc0:clock-tick", "ten", 0.9], ["cc0:error-buzz-soft", "still", 0.8]], "items": [
-     ["m1", {"x": -250, "s": 1.04, "pose": [[0, "point"], ["parker#2", "yell"]], "face": [[0, "happy"], ["parker", "worry"], ["parker#2", "scream"]]}],
-     ["m2", {"x": 250, "s": 1.04, "flip": 1, "pose": [[0, "think"], ["parker#2", "yell"]], "face": [[0, "focus"], ["parker", "worry"], ["parker#2", "scream"]]}],
-     ["clock", {"x": 0, "y": -190, "size": 135, "min": [["ten", 0], ["end", 10]], "at": "ten", "pop": 1}],
-     ["text", {"s": "PARKER?", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "parker", "to": "ten"}],
-     ["text", {"s": "10 MINUTES!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "ten", "to": "parker#2"}],
-     ["text", {"s": "PARKER!!!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "parker#2"}]]}]},
-  {"type": "toon", "narration": "Four against five. Against OG. So they type two letters: GG. We give up. After forty-one seconds!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "forty-one", "snd": [["cc0:keyboard-typing-1s", "type", 0.9], ["cc0:stinger-serious-low", "forty-one", 0.8]], "items": [
-     ["m1", {"x": -360, "s": 0.86, "pose": "sad", "face": "sad"}],
-     ["m2", {"x": -130, "s": 0.86, "pose": "stand", "face": "worry"}],
-     ["m3", {"x": 130, "s": 0.86, "pose": "shrug", "face": "shy"}],
-     ["m4", {"x": 360, "s": 0.86, "flip": 1, "pose": "sad", "face": "sad"}],
-     ["text", {"s": "4 VS. 5", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "four", "to": "letters"}],
-     ["text", {"s": "GG.", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "letters", "to": "forty-one"}],
-     ["text", {"s": "0:41", "x": 0, "y": -1110, "px": 340, "col": "bad", "pop": 1, "at": "forty-one"}]]}]},
-  {"type": "toon", "narration": "Can we bring in another substitute? No, says the organizer. He IS the substitute! Game two? Lost, too.", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:error-buzz-soft", "no", 0.9], ["cc0:dry-thud", "lost", 0.9]], "items": [
-     ["m1", {"x": -200, "s": 1.08, "pose": [[0, "arms"], ["no", "omg"]], "face": [[0, "shy"], ["no", "shock"]]}],
-     ["rf", {"x": 200, "s": 1.08, "flip": 1, "pose": [[0, "stand"], ["no", "cross"]], "face": [[0, "flat"], ["no", "angry"]]}],
-     ["text", {"s": "ANOTHER ONE?", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "another", "to": "no"}],
-     ["text", {"s": "NO.", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "no", "to": "two"}],
-     ["text", {"s": "0 : 2", "x": 0, "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "His team isn't even mad. He had no energy left, they write. Honestly? At five in the morning, I'd have been asleep at the loading screen.", "shots": [
-    {"bg": {"place": "den", "time": "night"}, "snd": [["cc0:stinger-calm-pad", "energy", 0.8]], "items": [
-     ["bed", {"x": 60, "y": 0, "s": 0.95}],
-     ["pa", {"x": 10, "y": -190, "s": 0.9, "pose": "lie", "face": "sleep"}],
-     ["thought", {"x": 230, "y": -820, "s": "ZZZ", "px": 110}],
-     ["text", {"s": "GOOD NIGHT!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "honestly"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "The match is starting. And one of the five players is fast asleep! And nobody can wake him up.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den",
+      "time": "night"
+     },
+     "hit": "asleep",
+     "snd": [
+      [
+       "cc0:beep-short",
+       "starting",
+       0.9
+      ],
+      [
+       "cc0:downlifter-2s",
+       "asleep",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 200,
+        "y": 0,
+        "s": 0.92,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "pa",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "asleep",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "thought",
+       {
+        "x": 190,
+        "y": -930,
+        "s": "ZZZ",
+        "px": 110,
+        "at": "asleep",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GO GO GO!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "starting",
+        "to": "asleep"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And of all teams, they're up against OG. Two-time world champions! Parker lives in Peru. For him, it's five in the morning. And he isn't even on this team. He's just the substitute!",
+   "when": "APRIL 2025",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "og",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "og",
+       {
+        "x": -170,
+        "s": 1.14,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.0,
+        "at": "champions",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "VS. OG",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "og",
+        "to": "champions"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 X CHAMPION",
+        "x": 0,
+        "y": -1110,
+        "px": 130,
+        "col": "bad",
+        "pop": 1,
+        "at": "champions"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "parker",
+     "bg": {
+      "place": "den",
+      "time": "night"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "five",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "clock",
+       {
+        "x": 230,
+        "y": -620,
+        "size": 190,
+        "min": [
+         [
+          0,
+          0
+         ],
+         [
+          "substitute",
+          3
+         ]
+        ],
+        "h": 5
+       }
+      ],
+      [
+       "pa",
+       {
+        "x": -180,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "substitute",
+          "shrug"
+         ]
+        ],
+        "face": "tired"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5:00 AM",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "five",
+        "to": "substitute"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SUBSTITUTE",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "substitute"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The teams pick their heroes. Parker? Nothing. The referee stops the clock. Ten minutes! Parker! PARKER! Still nothing.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A5AA0",
+       "#081430"
+      ]
+     },
+     "hit": "parker#2",
+     "snd": [
+      [
+       "cc0:question",
+       "parker",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "ten",
+       0.9
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "still",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "m1",
+       {
+        "x": -250,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "parker#2",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "parker",
+          "worry"
+         ],
+         [
+          "parker#2",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "m2",
+       {
+        "x": 250,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "parker#2",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "parker",
+          "worry"
+         ],
+         [
+          "parker#2",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 0,
+        "y": -190,
+        "size": 135,
+        "min": [
+         [
+          "ten",
+          0
+         ],
+         [
+          "end",
+          10
+         ]
+        ],
+        "at": "ten",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PARKER?",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "parker",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 MINUTES!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "parker#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PARKER!!!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "parker#2"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Four against five. Against OG. So they type two letters: GG. We give up. After forty-one seconds!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "forty-one",
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "type",
+       0.9
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "forty-one",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "m1",
+       {
+        "x": -360,
+        "s": 0.86,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "m2",
+       {
+        "x": -130,
+        "s": 0.86,
+        "pose": "stand",
+        "face": "worry"
+       }
+      ],
+      [
+       "m3",
+       {
+        "x": 130,
+        "s": 0.86,
+        "pose": "shrug",
+        "face": "shy"
+       }
+      ],
+      [
+       "m4",
+       {
+        "x": 360,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4 VS. 5",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "four",
+        "to": "letters"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GG.",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "letters",
+        "to": "forty-one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0:41",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty-one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Can we bring in another substitute? No, says the organizer. He IS the substitute! Game two? Lost, too.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "no",
+       0.9
+      ],
+      [
+       "cc0:dry-thud",
+       "lost",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "m1",
+       {
+        "x": -200,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "no",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "rf",
+       {
+        "x": 200,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "no",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "no",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ANOTHER ONE?",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "another",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 2",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "bad",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His team isn't even mad. He had no energy left, they write. Honestly? At five in the morning, I'd have been asleep at the loading screen.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:stinger-calm-pad",
+       "energy",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bed",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 0.95
+       }
+      ],
+      [
+       "pa",
+       {
+        "x": 10,
+        "y": -190,
+        "s": 0.9,
+        "pose": "lie",
+        "face": "sleep"
+       }
+      ],
+      [
+       "thought",
+       {
+        "x": 230,
+        "y": -820,
+        "s": "ZZZ",
+        "px": 110
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOOD NIGHT!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "honestly"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-sleep-s1.tavern.mp3",
+  "words": "bg-sleep-s1.tavern.words.json",
+  "tempo": 1.0
+ }
 }

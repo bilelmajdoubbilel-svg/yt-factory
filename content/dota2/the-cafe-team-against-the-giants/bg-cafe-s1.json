@@ -5,77 +5,866 @@
  "id": "bg-cafe-s1",
  "title": "An INTERNET CAFE's Team vs. the World's Big Favorites #shorts",
  "summary": "At The International 2016 TNC from the Philippines, owned by a chain of internet cafes, knocked out OG, the big favorites, 2-0. Fans call it the Miracle of TI6.",
- "tags": ["dota 2", "tnc", "og", "the international 6", "philippines", "underdog", "dota stories"],
+ "tags": [
+  "dota 2",
+  "tnc",
+  "og",
+  "the international 6",
+  "philippines",
+  "underdog",
+  "dota stories"
+ ],
  "sources": [
   "The favorites, the prediction of 16th place, 20,000 gold behind at 58 minutes, the bubble (PC Gamer): https://www.pcgamer.com/ti6-day-2",
   "Two of three majors for OG, about 500,000 dollars at worst (Rappler): https://www.rappler.com/technology/features/142591-international-6-tnc-vs-og-recap",
   "The internet cafes, the 'Miracle of TI6' (Wikipedia): https://en.wikipedia.org/wiki/TNC_Pro_Team",
   "The earlier defeat against OG in the groups (Philstar): https://www.philstar.com/sports/2016/08/10/1612050/sports"
  ],
- "thumbnail": {"words": [["CAFE TEAM", "yellow"], ["VS. GIANTS", "white"]], "colors": ["#1E3A6A", "#050A18"], "items": [["t1", {"x": -220, "pose": "yell", "face": "yell", "s": 0.74}], ["o1", {"x": 180, "pose": "cross", "face": "smug", "s": 1.12, "flip": 1}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "CAFE TEAM",
+    "yellow"
+   ],
+   [
+    "VS. GIANTS",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1E3A6A",
+   "#050A18"
+  ],
+  "items": [
+   [
+    "t1",
+    {
+     "x": -220,
+     "pose": "yell",
+     "face": "yell",
+     "s": 0.74
+    }
+   ],
+   [
+    "o1",
+    {
+     "x": 180,
+     "pose": "cross",
+     "face": "smug",
+     "s": 1.12,
+     "flip": 1
+    }
+   ]
+  ]
+ },
  "cast": {
-  "t1": {"base": "man", "c1": "#F2C21A", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#26232F", "skin": 2, "hairc": 0, "s": 1.12},
-  "t2": {"base": "man", "c1": "#F2C21A", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#26232F", "skin": 2, "hairc": 0},
-  "o1": {"base": "man", "c1": "#26305E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 0, "hairc": 1, "s": 1.2},
-  "o2": {"base": "man", "c1": "#26305E", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 2, "s": 1.14},
-  "ex": {"base": "suit", "c1": "#5A5F70", "tie": "#D8262E", "hairc": 3, "s": 1.08},
-  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1}
+  "t1": {
+   "base": "man",
+   "c1": "#F2C21A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#26232F",
+   "skin": 2,
+   "hairc": 0,
+   "s": 1.12
+  },
+  "t2": {
+   "base": "man",
+   "c1": "#F2C21A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#26232F",
+   "skin": 2,
+   "hairc": 0
+  },
+  "o1": {
+   "base": "man",
+   "c1": "#26305E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.2
+  },
+  "o2": {
+   "base": "man",
+   "c1": "#26305E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.14
+  },
+  "ex": {
+   "base": "suit",
+   "c1": "#5A5F70",
+   "tie": "#D8262E",
+   "hairc": 3,
+   "s": 1.08
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This team belongs to an internet café. And today, at the world championship, it meets the big favorites!", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "hit": "favorites", "snd": [["cc0:pop-1", "café", 0.8], ["cc0:stinger-serious-low", "favorites", 0.8]], "items": [
-     ["store", {"x": 0, "y": 0, "s": 1.05, "label": "INTERNET CAFE"}],
-     ["t1", {"x": -210, "s": 1.02, "pose": [[0, "wave"], ["favorites", "omg"]], "face": [[0, "happy"], ["favorites", "shock"]]}],
-     ["text", {"s": "CAFE TEAM!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "café", "to": "favorites"}],
-     ["text", {"s": "VS. GIANTS", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "favorites"}]]}]},
-  {"type": "toon", "narration": "Experts say: they'll finish sixteenth. That's last!", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:downlifter-2s", "sixteenth", 0.8]], "items": [
-     ["ex", {"x": -180, "s": 1.12, "pose": [[0, "point"], ["last", "shrug"]], "face": "flat"}],
-     ["chart", {"x": 210, "y": -420, "s": 0.8, "pts": [0.9, 0.7, 0.5, 0.3, 0.1], "from": "finish", "till": "last"}],
-     ["text", {"s": "16TH", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "sixteenth"}]]}]},
-  {"type": "toon", "narration": "TNC, from the Philippines. And over there, OG: winners of two of the last three majors. A few days ago, these guys already crushed them. Lose now, and you fly home!", "when": "SEATTLE, 2016", "shots": [
-    {"bg": {"place": "esport"}, "snd": [["cc0:stinger-serious-low", "og", 0.8]], "items": [
-     ["flag", {"kind": "ph", "x": -330, "y": -560, "s": 0.55, "at": "philippines"}],
-     ["t1", {"x": -240, "s": 0.96, "pose": "stand", "face": "worry"}],
-     ["t2", {"x": -60, "s": 0.9, "pose": "stand", "face": "worry"}],
-     ["o1", {"x": 230, "s": 1.24, "flip": 1, "pose": "cross", "face": "smug", "at": "og"}],
-     ["text", {"s": "TNC", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "tnc", "to": "og"}],
-     ["text", {"s": "OG: THE KINGS", "x": 0, "y": -1110, "px": 160, "col": "bad", "pop": 1, "at": "og"}]]},
-    {"at": "lose", "bg": {"place": "plain", "cols": ["#7A1F2A", "#1A0608"]}, "snd": [["cc0:dry-thud", "lose", 0.9]], "items": [
-     ["suitcase", {"x": 210, "y": 0, "s": 1.2}],
-     ["t1", {"x": -180, "s": 1.12, "pose": "shiver", "face": "worry"}],
-     ["text", {"s": "LOSE = HOME", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "lose"}]]}]},
-  {"type": "toon", "narration": "Game one: TNC attacks like crazy. And wins! Lucky, right?", "shots": [
-    {"bg": {"place": "esport"}, "hit": "wins", "snd": [["crowd", "wins", 0.8]], "items": [
-     ["t1", {"x": -180, "s": 1.14, "pose": [[0, "run"], ["wins", "arms"]], "face": [[0, "yell"], ["wins", "scream"]]}],
-     ["o1", {"x": 220, "s": 1.14, "flip": 1, "pose": [[0, "cross"], ["wins", "omg"]], "face": [[0, "smug"], ["wins", "shock"]]}],
-     ["text", {"s": "1 : 0", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "wins"}]]}]},
-  {"type": "toon", "narration": "Game two. Almost an hour in, OG is twenty thousand gold ahead. That's it, everybody thinks. Bye bye, café!", "shots": [
-    {"bg": {"place": "esport"}, "snd": [["cc0:coins-handful-1", "twenty", 0.9], ["cc0:downlifter-2s", "bye", 0.8]], "items": [
-     ["coin", {"x": 250, "y": -380, "s": 1.0, "at": "twenty", "pop": 1}],
-     ["o1", {"x": -130, "s": 1.18, "pose": [[0, "cross"], ["bye", "wave"]], "face": "smug"}],
-     ["text", {"s": "+20,000", "x": 0, "y": -1110, "px": 255, "col": "bad", "pop": 1, "at": "twenty", "to": "bye"}],
-     ["text", {"s": "BYE BYE.", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "bye"}]]}]},
-  {"type": "toon", "narration": "Then one TNC player throws a giant bubble. Inside, time stands still! OG can't move. And suddenly, the giants are out. Two to zero!", "shots": [
-    {"bg": {"place": "sea", "time": "dusk"}, "snd": [["cc0:whoosh-medium-1s", "throws", 0.8], ["cc0:glitch-soft-2", "time", 0.9]], "items": [
-     ["patch", {"x": 0, "y": 80, "w": 640, "h": 190, "col": "#F2D38A"}],
-     ["patch", {"x": 0, "y": 50, "w": 590, "h": 150, "col": "#5DB04A"}],
-     ["t2", {"x": -290, "s": 1.02, "pose": [[0, "run"], ["throws", "throw"]], "face": "yell"}],
-     ["stormring", {"x": 170, "y": -40, "s": 1.2, "at": "bubble", "pop": 1}],
-     ["o1", {"x": 110, "s": 1.0, "flip": 1, "pose": [[0, "walk"], ["bubble", "omg"]], "face": "shock"}],
-     ["o2", {"x": 300, "s": 0.96, "flip": 1, "pose": [[0, "walk"], ["bubble", "arms"]], "face": "scream"}],
-     ["text", {"s": "FREEZE!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "time"}]]},
-    {"at": "suddenly", "bg": {"place": "esport"}, "hit": "two", "snd": [["crowd", "two", 1], ["cc0:success-3", "zero", 0.8]], "items": [
-     ["t1", {"x": -160, "s": 1.14, "pose": "arms", "face": "scream"}],
-     ["t2", {"x": 170, "s": 1.08, "flip": 1, "pose": "cheer", "face": "scream"}],
-     ["confetti", {"at": "two"}],
-     ["text", {"s": "2 : 0 !!!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "Fans call it the miracle of T.I. six. The café team gets about half a million dollars. I did the math: at a dollar an hour, that's fifty-seven years online.", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "hit": "years", "snd": [["cc0:cash-register-cha-ching", "half", 0.8], ["cc0:calculator-keys", "math", 0.8]], "items": [
-     ["store", {"x": 60, "y": 0, "s": 1.0, "label": "INTERNET CAFE"}],
-     ["t1", {"x": -230, "s": 1.08, "pose": [[0, "arms"], ["math", "think"], ["years", "point"]], "face": [[0, "scream"], ["math", "focus"], ["years", "smug"]]}],
-     ["text", {"s": "THE MIRACLE", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "miracle", "to": "half"}],
-     ["text", {"s": "$500,000", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "half", "to": "years"}],
-     ["text", {"s": "57 YEARS!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "years"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This team belongs to an internet café. And today, at the world championship, it meets the big favorites!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "favorites",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "café",
+       0.8
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "favorites",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.05,
+        "label": "INTERNET CAFE"
+       }
+      ],
+      [
+       "t1",
+       {
+        "x": -210,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "favorites",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "favorites",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAFE TEAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "café",
+        "to": "favorites"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "VS. GIANTS",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "favorites"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Experts say: they'll finish sixteenth. That's last!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "sixteenth",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ex",
+       {
+        "x": -180,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "last",
+          "shrug"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "chart",
+       {
+        "x": 210,
+        "y": -420,
+        "s": 0.8,
+        "pts": [
+         0.9,
+         0.7,
+         0.5,
+         0.3,
+         0.1
+        ],
+        "from": "finish",
+        "till": "last"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "16TH",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "sixteenth"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "TNC, from the Philippines. And over there, OG: winners of two of the last three majors. A few days ago, these guys already crushed them. Lose now, and you fly home!",
+   "when": "SEATTLE, 2016",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "og",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "flag",
+       {
+        "kind": "ph",
+        "x": -330,
+        "y": -560,
+        "s": 0.55,
+        "at": "philippines"
+       }
+      ],
+      [
+       "t1",
+       {
+        "x": -240,
+        "s": 0.96,
+        "pose": "stand",
+        "face": "worry"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": -60,
+        "s": 0.9,
+        "pose": "stand",
+        "face": "worry"
+       }
+      ],
+      [
+       "o1",
+       {
+        "x": 230,
+        "s": 1.24,
+        "flip": 1,
+        "pose": "cross",
+        "face": "smug",
+        "at": "og"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TNC",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "tnc",
+        "to": "og"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OG: THE KINGS",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "bad",
+        "pop": 1,
+        "at": "og"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "lose",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A1F2A",
+       "#1A0608"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "lose",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "suitcase",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "t1",
+       {
+        "x": -180,
+        "s": 1.12,
+        "pose": "shiver",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOSE = HOME",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "lose"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Game one: TNC attacks like crazy. And wins! Lucky, right?",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "wins",
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "t1",
+       {
+        "x": -180,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "wins",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "wins",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "o1",
+       {
+        "x": 220,
+        "s": 1.14,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "wins",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "wins",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 : 0",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "wins"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Game two. Almost an hour in, OG is twenty thousand gold ahead. That's it, everybody thinks. Bye bye, café!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:coins-handful-1",
+       "twenty",
+       0.9
+      ],
+      [
+       "cc0:downlifter-2s",
+       "bye",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "coin",
+       {
+        "x": 250,
+        "y": -380,
+        "s": 1.0,
+        "at": "twenty",
+        "pop": 1
+       }
+      ],
+      [
+       "o1",
+       {
+        "x": -130,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "bye",
+          "wave"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+20,000",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "bad",
+        "pop": 1,
+        "at": "twenty",
+        "to": "bye"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE BYE.",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "bye"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then one TNC player throws a giant bubble. Inside, time stands still! OG can't move. And suddenly, the giants are out. Two to zero!",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "time": "dusk"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "throws",
+       0.8
+      ],
+      [
+       "cc0:glitch-soft-2",
+       "time",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 80,
+        "w": 640,
+        "h": 190,
+        "col": "#F2D38A"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 50,
+        "w": 590,
+        "h": 150,
+        "col": "#5DB04A"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": -290,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "throws",
+          "throw"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "stormring",
+       {
+        "x": 170,
+        "y": -40,
+        "s": 1.2,
+        "at": "bubble",
+        "pop": 1
+       }
+      ],
+      [
+       "o1",
+       {
+        "x": 110,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "bubble",
+          "omg"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "o2",
+       {
+        "x": 300,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "bubble",
+          "arms"
+         ]
+        ],
+        "face": "scream"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FREEZE!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "time"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "suddenly",
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "two",
+     "snd": [
+      [
+       "crowd",
+       "two",
+       1
+      ],
+      [
+       "cc0:success-3",
+       "zero",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "t1",
+       {
+        "x": -160,
+        "s": 1.14,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 170,
+        "s": 1.08,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "scream"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 : 0 !!!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fans call it the miracle of T.I. six. The café team gets about half a million dollars. I did the math: at a dollar an hour, that's fifty-seven years online.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "years",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "half",
+       0.8
+      ],
+      [
+       "cc0:calculator-keys",
+       "math",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.0,
+        "label": "INTERNET CAFE"
+       }
+      ],
+      [
+       "t1",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "math",
+          "think"
+         ],
+         [
+          "years",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "math",
+          "focus"
+         ],
+         [
+          "years",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE MIRACLE",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "miracle",
+        "to": "half"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$500,000",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "half",
+        "to": "years"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "57 YEARS!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "years"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-cafe-s1.tavern.mp3",
+  "words": "bg-cafe-s1.tavern.words.json",
+  "tempo": 1.0
+ }
 }
