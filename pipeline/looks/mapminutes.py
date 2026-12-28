@@ -766,14 +766,14 @@ def build_music(script, assets, total, tl):
     cues = script.get("score") or ([{"scene": 0, "mood": script.get("mood", "explore")}] if script.get("format") == "short" else
                                    [{"scene": 0, "mood": script.get("open_mood", "wonder")}] +
                                    [{"scene": i, "mood": script.get("body_mood", "explore")} for i, s in enumerate(script["scenes"]) if s["type"] == "chapter"])
-    segs, used = [], {}
+    segs, used, own = [], {}, script.get("own_music") or {}      # own_music: {"tracks": [...], "speed": 1.05} from channels/<id>.json
     h = int(hashlib.md5(script["id"].encode()).hexdigest(), 16)
     for k, c in enumerate(cues):
         t0 = starts[min(c["scene"], len(starts) - 1)] if k else 0.0
         t1 = starts[min(cues[k + 1]["scene"], len(starts) - 1)] if k + 1 < len(cues) else total
         if t1 - t0 < 3:
             continue
-        opts = MOODS.get(c.get("mood"), MOODS["explore"])
+        opts = (own.get("tracks") if script.get("format") == "short" else None) or MOODS.get(c.get("mood"), MOODS["explore"])
         n = used.get(c.get("mood"), 0)
         used[c.get("mood")] = n + 1
         segs.append((t0, t1, c.get("track") or opts[(n + h) % len(opts)]))
@@ -782,7 +782,7 @@ def build_music(script, assets, total, tl):
         seg = assets / f"music_seg{k}.wav"
         dur = (t1 - t0) + (1.6 if k + 1 < len(segs) else 0)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(lib / name), "-t", f"{dur:.2f}",
-                        "-af", "loudnorm=I=-27:TP=-3:LRA=11", "-ar", "44100", "-ac", "2", str(seg)], check=True)
+                        "-af", f"aresample=44100,asetrate={round(44100 * own.get('speed', 1))},aresample=44100,loudnorm=I=-27:TP=-3:LRA=11", "-ar", "44100", "-ac", "2", str(seg)], check=True)
         parts.append(seg)
     raw, out = assets / "music_raw.wav", assets / "music.wav"
     if len(parts) == 1:

@@ -28,7 +28,7 @@ SIZE = {"short": (1080, 1920), "long": (1920, 1080)}      # what engine.js calls
 SR = 44100
 MOODS = {"tension": ["music-energetic-jazz-funk.mp3", "music-funky-house.mp3"],
          "drive": ["music-energetic-22s.mp3", "music-funky-house.mp3"], "vintage": ["music-energetic-jazz-funk.mp3", "music-lofi-lobby.mp3"],
-         "cold": ["music-tension-22s.mp3", "music-funky-house.mp3"], "bright": ["music-happy-clap-17s.mp3", "music-energetic-jazz-funk.mp3"]}
+         "cold": ["music-tension-22s.mp3", "music-funky-house.mp3", "music-tension-soft.mp3"], "bright": ["music-happy-clap-17s.mp3", "music-energetic-jazz-funk.mp3"]}
 
 
 def norm(w):
@@ -223,7 +223,7 @@ def main(script_path, build_dir, channel_path):
     data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {}), "wide": wide, "id": script["id"]}
     (build / "captions.srt").write_text(C.srt(C.caption_groups(tl, 8, 46)))
     M.MOODS.update(MOODS)
-    music = M.build_music(script, assets, total, tl)
+    music = M.build_music(dict(script, own_music=look.get("music")), assets, total, tl)
     clips = []
     for spec, sc in zip(script["scenes"], tl["scenes"]):
         cues = [(n, None, t, v) for n, t, v in shot_sounds(spec["shots"], sc)] if "shots" in spec else plan(spec)
