@@ -5,76 +5,1042 @@
  "id": "er-donk-s1",
  "title": "At FOUR He Picks Up the Mouse. At 17 He's the Best ALIVE! #shorts",
  "summary": "Danil 'donk' Kryshkovets started Counter-Strike at four. At 17 he became the youngest Major champion, the youngest Major MVP and the youngest player of the year.",
- "tags": ["counter-strike", "cs2", "donk", "team spirit", "major", "esports", "csgo stories"],
+ "tags": [
+  "counter-strike",
+  "cs2",
+  "donk",
+  "team spirit",
+  "major",
+  "esports",
+  "csgo stories"
+ ],
  "sources": [
   "Age four and the brother, scouted at 14, Katowice, Shanghai, player of the year, a million at 19 (Wikipedia): https://en.wikipedia.org/wiki/Donk_(gamer)",
   "Four aces in Shanghai, 'I don't think I am, no' (Insider Gaming): https://insider-gaming.com/donk-counter-strike-history/"
  ],
- "thumbnail": {"words": [["AGE 4", "white"], ["TO NO. 1", "yellow"]], "colors": ["#1E3A6A", "#050A18"], "items": [["d4", {"x": -240, "pose": "cheer", "face": "happy", "s": 0.62}], ["dk", {"x": 170, "pose": "cross", "face": "smug", "s": 1.12}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "AGE 4",
+    "white"
+   ],
+   [
+    "TO NO. 1",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1E3A6A",
+   "#050A18"
+  ],
+  "items": [
+   [
+    "d4",
+    {
+     "x": -240,
+     "pose": "cheer",
+     "face": "happy",
+     "s": 0.62
+    }
+   ],
+   [
+    "dk",
+    {
+     "x": 170,
+     "pose": "cross",
+     "face": "smug",
+     "s": 1.12
+    }
+   ]
+  ]
+ },
  "cast": {
-  "d4": {"base": "kid", "c1": "#6CC4FF", "skin": 0, "hairc": 2, "hs": 1.45, "s": 0.56},
-  "br": {"base": "man", "c1": "#3FA05A", "skin": 0, "hairc": 2, "s": 0.98},
-  "d14": {"base": "man", "c1": "#26232F", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 0, "hairc": 2, "s": 0.92, "hs": 1.12},
-  "dk": {"base": "man", "c1": "#26232F", "leg": "#26232F", "hat": "headset", "num": "7", "numc": "#F4F6FB", "skin": 0, "hairc": 2, "s": 1.08},
-  "e1": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
-  "e2": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 3},
-  "e3": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 3, "hairc": 0},
-  "rp": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0},
-  "sc": {"base": "coach"}
+  "d4": {
+   "base": "kid",
+   "c1": "#6CC4FF",
+   "skin": 0,
+   "hairc": 2,
+   "hs": 1.45,
+   "s": 0.56
+  },
+  "br": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 0,
+   "hairc": 2,
+   "s": 0.98
+  },
+  "d14": {
+   "base": "man",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "s": 0.92,
+   "hs": 1.12
+  },
+  "dk": {
+   "base": "man",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "7",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.08
+  },
+  "e1": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "e2": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3
+  },
+  "e3": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0
+  },
+  "rp": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  },
+  "sc": {
+   "base": "coach"
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He isn't even allowed to vote yet. And he's the best Counter-Strike player in the world!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "best", "snd": [["cc0:pop-1", 0, 0.8], ["cc0:stinger-win-brass", "best", 0.8]], "items": [
-     ["dk", {"x": -60, "s": 1.16, "pose": [[0, "stand"], ["best", "cross"]], "face": [[0, "shy"], ["best", "smug"]]}],
-     ["trophy", {"x": 280, "y": 0, "s": 1.0, "at": "best", "pop": 1}],
-     ["text", {"s": "JUST 17", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "to": "best"}],
-     ["text", {"s": "NO. 1!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "best"}]]}]},
-  {"type": "toon", "narration": "Four years old. Other kids are learning to tie their shoes. His big brother shows him Counter-Strike!", "when": "AGE 4", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:stinger-win-vibraphone", "brother", 0.7]], "items": [
-     ["group", {"x": 240, "y": 0, "s": 0.8, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["br", {"x": -270, "s": 0.98, "pose": "point", "face": "happy"}],
-     ["d4", {"x": 20, "s": 0.58, "pose": [[0, "stand"], ["counter-strike", "cheer"]], "face": [[0, "shy"], ["counter-strike", "scream"]]}],
-     ["text", {"s": "LOOK HERE!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "brother"}]]}]},
-  {"type": "toon", "narration": "A scout discovers him on the internet and brings him to the academy of a top team. Two years of practice!", "when": "AGE 14", "shots": [
-    {"bg": {"place": "den"}, "snd": [["cc0:notification-1", "scout", 0.8], ["cc0:keyboard-typing-1s", "practice", 0.9]], "items": [
-     ["group", {"x": 220, "y": 0, "s": 0.88, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["d14", {"x": -60, "s": 0.92, "pose": "hold", "face": "focus"}],
-     ["sc", {"x": -330, "s": 1.0, "pose": [[0, "think"], ["academy", "point"]], "face": [[0, "focus"], ["academy", "happy"]]}],
-     ["text", {"s": "FOUND YOU!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "scout", "to": "two"}],
-     ["text", {"s": "2 YEARS", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "two"}]]}]},
-  {"type": "toon", "narration": "A huge tournament in Poland. The stars wonder: who's that kid? Then he starts playing. And equals the highest score ever measured at a tournament that size!", "when": "AGE 17", "shots": [
-    {"bg": {"place": "esport"}, "hit": "playing", "snd": [["cc0:question", "who's", 0.8], ["cc0:stinger-energetic-hit", "playing", 0.7]], "items": [
-     ["dk", {"x": -210, "s": 1.1, "pose": [[0, "wave"], ["playing", "point"]], "face": [[0, "shy"], ["playing", "angry"]]}],
-     ["e1", {"x": 170, "s": 1.0, "flip": 1, "pose": [[0, "cross"], ["playing", "omg"]], "face": [[0, "smug"], ["playing", "shock"]]}],
-     ["e2", {"x": 370, "s": 0.94, "flip": 1, "pose": [[0, "shrug"], ["playing", "omg"]], "face": [[0, "smug"], ["playing", "scream"]]}],
-     ["text", {"s": "WHO?", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "who's", "to": "playing"}],
-     ["text", {"s": "RECORD!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "highest"}]]}]},
-  {"type": "toon", "narration": "The world championship in Shanghai. Four times, he takes out all five opponents by himself! Youngest champion ever.", "when": "STILL 17", "shots": [
-    {"bg": {"place": "desert"}, "one": 1, "snd": [["cc0:dry-thud", "takes", 0.8], ["cc0:dry-thud", "out", 0.8], ["cc0:dry-thud", "five", 0.8], ["cc0:stinger-win-brass", "youngest", 0.8]], "items": [
-     ["dk", {"x": -260, "s": 1.1, "pose": "point", "face": "angry"}],
-     ["e1", {"x": 60, "s": 0.9, "flip": 1, "pose": [[0, "stand"], ["takes", "omg"]], "face": [[0, "focus"], ["takes", "shock"]]}],
-     ["e2", {"x": 230, "s": 0.9, "flip": 1, "pose": [[0, "stand"], ["out", "omg"]], "face": [[0, "focus"], ["out", "shock"]]}],
-     ["e3", {"x": 390, "s": 0.9, "flip": 1, "pose": [[0, "stand"], ["five", "omg"]], "face": [[0, "focus"], ["five", "shock"]]}],
-     ["text", {"s": "1 VS. 5", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "four", "to": "youngest"}],
-     ["text", {"s": "4 TIMES!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "himself", "to": "youngest"}],
-     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "youngest"}]]}]},
-  {"type": "toon", "narration": "A reporter asks: are you one of the three best in the world? I don't think I am, no, he says. Come on!", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:question", "best", 0.8], ["cc0:error-1", "come", 0.6]], "items": [
-     ["rp", {"x": -230, "s": 1.06, "pose": "point", "face": "happy"}],
-     ["mic", {"x": -20, "y": -560, "s": 0.6}],
-     ["dk", {"x": 210, "s": 1.1, "flip": 1, "pose": [[0, "think"], ["don't", "shrug"]], "face": [[0, "focus"], ["don't", "shy"]]}],
-     ["text", {"s": "TOP 3?", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "three", "to": "don't"}],
-     ["text", {"s": "NAH.", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "don't"}]]}]},
-  {"type": "toon", "narration": "Weeks later, he's voted player of the year. Youngest ever. By nineteen, he's won a million dollars! So, dear big brothers: share your computer.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#1E3A6A", "#050A18"]}, "snd": [["cc0:stinger-fanfare-short", "player", 0.8], ["cc0:cash-register-cha-ching", "million", 0.8]], "items": [
-     ["dk", {"x": -190, "s": 1.12, "pose": [[0, "cheer"]], "face": "happy"}],
-     ["moneybag", {"x": 210, "y": 0, "s": 1.2, "at": "million", "pop": 1}],
-     ["text", {"s": "NO. 1!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "player", "to": "million"}],
-     ["text", {"s": "$1,000,000", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "million"}]]},
-    {"at": "so", "bg": {"place": "den"}, "one": 1, "snd": [["cc0:success-bell", "brothers", 0.8]], "items": [
-     ["group", {"x": 240, "y": 0, "s": 0.8, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["br", {"x": -270, "s": 0.98, "pose": [[0, "hips"]], "face": "smug"}],
-     ["d4", {"x": 20, "s": 0.58, "pose": "cheer", "face": "happy"}],
-     ["text", {"s": "THANKS, BRO!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "brothers"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He isn't even allowed to vote yet. And he's the best Counter-Strike player in the world!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "best",
+     "snd": [
+      [
+       "cc0:pop-1",
+       0,
+       0.8
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "best",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "dk",
+       {
+        "x": -60,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "best",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "best",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 280,
+        "y": 0,
+        "s": 1.0,
+        "at": "best",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JUST 17",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "to": "best"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO. 1!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "best"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Four years old. Other kids are learning to tie their shoes. His big brother shows him Counter-Strike!",
+   "when": "AGE 4",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:stinger-win-vibraphone",
+       "brother",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 0.8,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "aim"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "br",
+       {
+        "x": -270,
+        "s": 0.98,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "d4",
+       {
+        "x": 20,
+        "s": 0.58,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "counter-strike",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "counter-strike",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOOK HERE!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "brother"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A scout discovers him on the internet and brings him to the academy of a top team. Two years of practice!",
+   "when": "AGE 14",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:notification-1",
+       "scout",
+       0.8
+      ],
+      [
+       "cc0:keyboard-typing-1s",
+       "practice",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 0.88,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "aim"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "d14",
+       {
+        "x": -60,
+        "s": 0.92,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": -330,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "academy",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "academy",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOUND YOU!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "scout",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A huge tournament in Poland. The stars wonder: who's that kid? Then he starts playing. And equals the highest score ever measured at a tournament that size!",
+   "when": "AGE 17",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "playing",
+     "snd": [
+      [
+       "cc0:question",
+       "who's",
+       0.8
+      ],
+      [
+       "cc0:stinger-energetic-hit",
+       "playing",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "dk",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "playing",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "playing",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 170,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "playing",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "playing",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 370,
+        "s": 0.94,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "playing",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "playing",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO?",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "who's",
+        "to": "playing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RECORD!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "highest"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The world championship in Shanghai. Four times, he takes out all five opponents by himself! Youngest champion ever.",
+   "when": "STILL 17",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "takes",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "out",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "five",
+       0.8
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "youngest",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "dk",
+       {
+        "x": -260,
+        "s": 1.1,
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 60,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "takes",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "takes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 230,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "out",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "out",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e3",
+       {
+        "x": 390,
+        "s": 0.9,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "five",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "five",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 VS. 5",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "four",
+        "to": "youngest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4 TIMES!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "himself",
+        "to": "youngest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "youngest"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A reporter asks: are you one of the three best in the world? I don't think I am, no, he says. Come on!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "best",
+       0.8
+      ],
+      [
+       "cc0:error-1",
+       "come",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "rp",
+       {
+        "x": -230,
+        "s": 1.06,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "mic",
+       {
+        "x": -20,
+        "y": -560,
+        "s": 0.6
+       }
+      ],
+      [
+       "dk",
+       {
+        "x": 210,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "don't",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "don't",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOP 3?",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "three",
+        "to": "don't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NAH.",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "don't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Weeks later, he's voted player of the year. Youngest ever. By nineteen, he's won a million dollars! So, dear big brothers: share your computer.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E3A6A",
+       "#050A18"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       "player",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "dk",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.2,
+        "at": "million",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO. 1!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "player",
+        "to": "million"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "million"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "so",
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-bell",
+       "brothers",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 0.8,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "aim"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "br",
+       {
+        "x": -270,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "hips"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "d4",
+       {
+        "x": 20,
+        "s": 0.58,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THANKS, BRO!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "brothers"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "er-donk-s1.lastround.mp3",
+  "words": "er-donk-s1.lastround.words.json",
+  "tempo": 1.0
+ }
 }
