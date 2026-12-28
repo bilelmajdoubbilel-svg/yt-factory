@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       key:
-        description: "a public key (PEM, base64): the private numbers come back as an artifact that only its owner can open"
+        description: "a public key (PEM, base64): the private numbers come back in the log, locked for that key's owner"
         default: ""
 
 jobs:
@@ -52,10 +52,7 @@ jobs:
         run: |
           if [ -z "$KEY" ]; then python pipeline/stats.py; exit; fi
           python pipeline/stats.py --local "$RUNNER_TEMP/s"
-          cd "$RUNNER_TEMP" && echo "$KEY" | base64 -d > pub.pem && openssl rand -hex 32 > pass && mkdir locked
-          openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:pass -in s/stats-network.json -out locked/stats.enc
-          openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in pass -out locked/pass.enc
+          cd "$RUNNER_TEMP" && echo "$KEY" | base64 -d > pub.pem && openssl rand -hex 32 > pass
+          echo "LOCKED-KEY $(openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in pass | base64 -w0)"
+          gzip -9c s/stats-network.json | openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:pass | base64 -w900 | sed 's/^/LOCKED-DATA /'
           rm -rf s pass
-      - if: inputs.key != ''
-        uses: actions/upload-artifact@v4
-        with: { name: stats, path: "${{ runner.temp }}/locked", retention-days: 1 }
