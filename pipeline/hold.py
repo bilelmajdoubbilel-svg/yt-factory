@@ -10,6 +10,7 @@ import datetime as dt
 import json
 import os
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,7 +50,11 @@ def main():
                 print("  refused:", r.status_code, r.text[:300])
                 failed = True
                 continue
-            now = status()
+            for _ in range(6):  # YouTube shows the old time for some seconds after the change
+                time.sleep(5)
+                now = status()
+                if now and not now.get("publishAt"):
+                    break
         if now and now["privacyStatus"] == "private" and not now.get("publishAt"):
             x["held"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
             print("  off the schedule")
