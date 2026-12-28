@@ -6,6 +6,8 @@ Ten more channels (politics, celebrity, business, chess, five games and sports g
 
 ## The rules since 28 December 2026 (they beat anything older below)
 
+YouTube's own rules and our checklist are in `YOUTUBE_RULES.md`: read it before writing. New Shorts vary in shape: 25 to 59 seconds, 4 to 10 scenes.
+
 Why: YouTube takes ads away from channels that look machine-made, and the owner asked for better animation, more views and no risk with ads.
 Sources: https://support.google.com/youtube/answer/1311392 (what is never paid), https://support.google.com/youtube/answer/6162278 (ad-friendly),
 https://support.google.com/youtube/answer/2801999 (cartoons and children).
