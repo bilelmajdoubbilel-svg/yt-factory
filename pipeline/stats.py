@@ -110,6 +110,50 @@ def channel_report(cfg, published, today):
     return out
 
 
+def deep(cfg, published, today):
+    """Why the views stop: one compact block per channel for the network file. Everything here is private (Drive only)."""
+    h = {"Authorization": f"Bearer {yt_token(os.environ[cfg['youtube_token_secret']], cfg.get('youtube_client', 'YT'))}"}
+    mine = {p["video_id"]: p for p in published if p.get("channel") == cfg["id"] and p.get("video_id")}
+    ids, span = list(mine), {"startDate": cfg.get("analytics_start", "2026-12-20"), "endDate": today.isoformat()}
+    out = {"name": cfg.get("name"), "videos": []}
+    if not ids:
+        return out
+    some = "video==" + ",".join(ids[:200])
+    def ask(**kw):
+        try:
+            return analytics(h, **span, **kw)
+        except (PermissionError, requests.HTTPError) as e:
+            out.setdefault("missing", []).append(str(e)[:160])
+            return []
+    out["countries"] = [[r["country"], r["views"], round(r["averageViewPercentage"], 1)] for r in
+                        ask(dimensions="country", metrics="views,averageViewPercentage", sort="-views", maxResults=12)]
+    out["who"] = [[r["ageGroup"], r["gender"], r["viewerPercentage"]] for r in ask(dimensions="ageGroup,gender", metrics="viewerPercentage")]
+    per = {r["video"]: r for r in ask(dimensions="video", filters=some, sort="-views", maxResults=200,
+           metrics="views,engagedViews,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained")}
+    live = {}
+    for i in range(0, len(ids), 50):
+        r = requests.get(f"{DATA}/videos", headers=h, timeout=30, params={"part": "statistics,snippet,contentDetails,status", "id": ",".join(ids[i:i + 50])}).json()
+        live.update({v["id"]: v for v in r.get("items", [])})
+    for vid, p in mine.items():
+        v = live.get(vid)
+        if not v or v["status"].get("privacyStatus") != "public":
+            continue
+        secs = iso_seconds(v["contentDetails"].get("duration")) or 1
+        a = {k: x for k, x in per.get(vid, {}).items() if k != "video"}
+        one = {"id": p["id"], "title": v["snippet"]["title"], "out": v["snippet"]["publishedAt"], "seconds": secs,
+               "views_now": int(v["statistics"].get("viewCount", 0)), "likes_now": int(v["statistics"].get("likeCount", 0)), **a}
+        one["by_day"] = [[r["day"][5:], r["views"]] for r in ask(dimensions="day", filters=f"video=={vid}", metrics="views", sort="day")]
+        one["from"] = {r["insightTrafficSourceType"]: r["views"] for r in ask(dimensions="insightTrafficSourceType", filters=f"video=={vid}", metrics="views")}
+        c = ask(dimensions="elapsedVideoTimeRatio", filters=f"video=={vid}", metrics="audienceWatchRatio,relativeRetentionPerformance")
+        if c:
+            at = lambda t: min(c, key=lambda r: abs(r["elapsedVideoTimeRatio"] * secs - t))
+            one["stay"] = {f"{t}s": round(at(t)["audienceWatchRatio"], 3) for t in (1, 2, 3, 5, 8, 12, 20, 30, 40) if t < secs}
+            one["stay"]["end"] = round(c[-1]["audienceWatchRatio"], 3)
+            one["against_others"] = [round(sum(r["relativeRetentionPerformance"] for r in c[a:b]) / 25, 2) for a, b in ((0, 25), (25, 50), (50, 75), (75, 100))]
+        out["videos"].append(one)
+    return out
+
+
 def save(report, file_id, local):
     if local:
         Path(local).mkdir(parents=True, exist_ok=True)
@@ -138,6 +182,7 @@ def main():
     ap.add_argument("--local", help="write reports to this folder instead of Drive")
     a = ap.parse_args()
     files = json.loads((ROOT / "config" / "stats.json").read_text())["files"]
+    network = {"channel": "network", "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "channels": {}}
     sp = ROOT / "state" / "published.json"
     published = json.loads(sp.read_text()) if sp.exists() else []
     today = dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)
@@ -151,13 +196,16 @@ def main():
         try:
             rep = channel_report(cfg, published, today)
             can_save = a.local or (files.get(cfg["id"]) and drive_auth.configured())
-            where = save(rep, files.get(cfg["id"]), a.local) if can_save else "nowhere (no Drive file for it yet)"
+            where = save(rep, files.get(cfg["id"]), a.local) if can_save else "the network file"
+            network["channels"][cfg["id"]] = {"subscribers": rep["subscribers"], "views": rep["views"], **deep(cfg, published, today)}
             # public numbers only in the log (the repo and its logs are public)
             lines.append(f"OK    {cfg['name']}: {rep['subscribers']} subscribers, {rep['views']} views, "
                          f"{len(rep['items'])} tracked videos, analytics {rep['analytics'].split(':')[0]}, saved to {where}")
         except Exception as e:  # noqa: BLE001
             bad += 1
             lines.append(f"FAIL  {cfg.get('name', f.stem)}: {str(e)[:200]}")
+    if files.get("network") and drive_auth.configured() or a.local:
+        save(network, files.get("network"), a.local)
     report = "\n".join(lines) or "no channel with a token"
     print(report)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
