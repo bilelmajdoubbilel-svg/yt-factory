@@ -1,0 +1,74 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-shoes-s1",
+ "title": "Two Brothers Fight. Then the Whole TOWN Splits! #shorts",
+ "summary": "Adi and Rudi Dassler made shoes together in one small German town. They fell out, and started Adidas and Puma on two sides of the same river.",
+ "tags": ["adidas", "puma", "dassler brothers", "sneakers", "business stories", "family feud", "true story"],
+ "sources": [
+  "The factory, Jesse Owens, one shared house, 1948 and 1949, two sides of the river, bakers and gravestone cutters, the cemetery (HISTORY): https://www.history.com/articles/adidas-puma-rivalry-dassler",
+  "The town of bent necks (Wikipedia): https://en.wikipedia.org/wiki/Dassler_brothers_feud"
+ ],
+ "thumbnail": {"words": [["BROTHERS", "white"], ["AT WAR!", "yellow"]], "colors": ["#3A2A6E", "#0C0620"], "items": [["ad", {"x": -220, "pose": "point", "face": "angry"}], ["ru", {"x": 220, "flip": 1, "pose": "point", "face": "yell"}]]},
+ "cast": {
+  "ad": {"base": "suit", "c1": "#2F6FD0", "tie": "#F4F6FB", "hairc": 2, "s": 1.06},
+  "ru": {"base": "suit", "c1": "#C2322B", "tie": "#26232F", "hairc": 0, "s": 1.06},
+  "jo": {"base": "man", "c1": "#F4F6FB", "leg": "#F4F6FB", "skin": 3, "hairc": 0, "s": 1.05},
+  "t1": {"base": "man", "c1": "#5A9BD8", "leg": "#26305E", "skin": 0, "hairc": 1},
+  "t2": {"base": "woman", "c1": "#E0707A", "skin": 0, "hairc": 4}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Two brothers get into a fight. And a whole town splits in two! Because of shoes.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#3A2A6E", "#0C0620"]}, "hit": "splits", "snd": [["cc0:error-buzz-soft", "fight", 0.7], ["cc0:dry-thud", "splits", 1], ["cc0:question", "shoes", 0.7]], "items": [
+     ["ad", {"x": [["start", -150], ["splits", -150], ["splits+.4", -290]], "s": 1.08, "pose": "point", "face": "angry"}],
+     ["ru", {"x": [["start", 150], ["splits", 150], ["splits+.4", 290]], "s": 1.08, "flip": 1, "pose": "point", "face": "yell"}],
+     ["bolt", {"x": 0, "y": -330, "s": 1.2, "at": "splits"}],
+     ["text", {"s": "FIGHT!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "fight", "to": "shoes"}],
+     ["text", {"s": "SHOES?!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "shoes"}]]}]},
+  {"type": "toon", "narration": "Germany, the twenties. Adi and Rudi Dassler make sports shoes together, in a small town.", "shots": [
+    {"bg": {"place": "street"}, "snd": [["cc0:pop-2", "shoes", 0.8]], "items": [
+     ["ad", {"x": -250, "s": 1.06, "pose": [[0, "wave"], ["make", "hold"]], "face": "happy"}],
+     ["ru", {"x": 250, "s": 1.06, "flip": 1, "pose": [[0, "wave"], ["make", "arms"]], "face": "happy"}],
+     ["sneaker", {"x": 0, "y": -60, "s": 0.62, "col": "#6B4326", "col2": "#3A2A1E", "at": "shoes", "pop": 1}],
+     ["text", {"s": "ADI + RUDI", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "adi"}]]}]},
+  {"type": "toon", "narration": "And good ones! In {1936|nineteen thirty-six}, Jesse Owens wins Olympic gold in Dassler shoes.", "shots": [
+    {"bg": {"place": "track"}, "hit": "gold", "snd": [["crowd", "wins", 0.7], ["cc0:success-1", "gold", 0.8]], "items": [
+     ["jo", {"x": [["start", -600], ["wins", 0]], "s": 1.12, "pose": [[0, "run"], ["gold", "arms"]], "face": [[0, "focus"], ["gold", "yell"]]}],
+     ["confetti", {"at": "gold"}],
+     ["text", {"s": "JESSE OWENS", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "jesse", "to": "gold"}],
+     ["text", {"s": "GOLD!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "gold"}]]}]},
+  {"type": "toon", "narration": "But at home, it gets loud. Two brothers, two wives, one house! And what was the big fight about? Nobody knows for sure.", "shots": [
+    {"bg": {"place": "room", "wall": "#8A6A4E", "floor": "#4A3420"}, "snd": [["cc0:dry-thud", "loud", 0.8], ["cc0:question", "nobody", 0.8]], "items": [
+     ["ad", {"x": -240, "s": 1.06, "pose": [[0, "point"], ["knows", "shrug"]], "face": [[0, "angry"], ["knows", "flat"]]}],
+     ["ru", {"x": 240, "s": 1.06, "flip": 1, "pose": [[0, "yell"], ["knows", "shrug"]], "face": [[0, "yell"], ["knows", "flat"]]}],
+     ["text", {"s": "ONE HOUSE!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "one", "to": "nobody"}],
+     ["text", {"s": "???", "x": 0, "y": -1110, "px": 320, "col": "cap", "pop": 1, "at": "nobody"}]]}]},
+  {"type": "toon", "narration": "So they split. Adi starts Adidas. Rudi starts Puma. On two sides of the same river!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#5DBB4E", "#1E5A2A"]}, "hit": ["adidas", "puma"], "snd": [["cc0:stamp-thud", "adidas", 0.9], ["cc0:stamp-thud", "puma", 0.9]], "items": [
+     ["patch", {"x": 0, "y": -300, "w": 70, "h": 900, "col": "#3A8FD0"}],
+     ["store", {"x": -290, "y": -590, "s": 0.6, "label": "ADIDAS", "at": "adidas"}],
+     ["store", {"x": 290, "y": -590, "s": 0.6, "label": "PUMA", "at": "puma"}],
+     ["ad", {"x": -290, "y": 60, "s": 0.8, "pose": "cross", "face": "angry", "at": "adi"}],
+     ["ru", {"x": 290, "y": 60, "s": 0.8, "flip": 1, "pose": "cross", "face": "angry", "at": "rudi"}],
+     ["text", {"s": "ADIDAS", "x": 0, "y": -1170, "px": 200, "col": "cap", "pop": 1, "at": "adidas", "to": "puma"}],
+     ["text", {"s": "PUMA", "x": 0, "y": -1170, "px": 210, "col": "cap", "pop": 1, "at": "puma"}]]}]},
+  {"type": "toon", "narration": "Now everybody has to choose. Even the bakers take a side! And before people say hello, they look down: what shoes are you wearing?", "shots": [
+    {"bg": {"place": "street"}, "snd": [["cc0:clock-tick", "choose", 0.7], ["cc0:error-1", "down", 0.8]], "items": [
+     ["t1", {"x": -230, "s": 1.06, "pose": [[0, "wave"], ["down", "point"]], "face": [[0, "happy"], ["down", "angry"]]}],
+     ["t2", {"x": 230, "s": 1.04, "flip": 1, "pose": [[0, "wave"], ["down", "hips"]], "face": [[0, "happy"], ["down", "smug"]]}],
+     ["arrow", {"a": [-10, -620], "b": [190, -110], "at": "down"}],
+     ["text", {"s": "CHOOSE!", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "choose", "to": "down"}],
+     ["text", {"s": "YOUR SHOES?!", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "down"}]]}]},
+  {"type": "toon", "narration": "They never make up. Even in the cemetery, they lie at opposite ends. Two giants, one small town. All that, because:", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "snd": [["cc0:stinger-serious-low", "cemetery", 0.7]], "items": [
+     ["ad", {"x": [["start", -180], ["lie", -180], ["ends", -380]], "s": 1.0, "flip": 1, "pose": "cross", "face": "angry"}],
+     ["ru", {"x": [["start", 180], ["lie", 180], ["ends", 380]], "s": 1.0, "pose": "cross", "face": "angry"}],
+     ["arrow", {"a": [-60, -330], "b": [-210, -330], "at": "opposite"}],
+     ["arrow", {"a": [60, -330], "b": [210, -330], "at": "opposite"}],
+     ["text", {"s": "OPPOSITE ENDS", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "opposite"}]]},
+    {"at": "giants", "bg": {"place": "plain", "cols": ["#3A2A6E", "#0C0620"]}, "items": [
+     ["ad", {"x": -150, "s": 1.08, "pose": "point", "face": "angry"}],
+     ["ru", {"x": 150, "s": 1.08, "flip": 1, "pose": "point", "face": "yell"}]]}]}
+ ]
+}
