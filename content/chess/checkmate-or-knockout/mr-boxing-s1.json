@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-boxing-s1",
+ "title": "In This Sport You Win by CHECKMATE. Or by KNOCKOUT! #shorts",
+ "summary": "Chessboxing switches between chess and boxing every three minutes. It started in a comic book in 1992, got its first real match in 2003, and filled an arena in Los Angeles in 2022.",
+ "tags": ["chessboxing", "chess", "boxing", "ludwig", "weird sports", "chess stories", "true story"],
+ "sources": [
+  "The rules, the comic, the first title fight won on time, 317,000 viewers in 2022 (Wikipedia): https://en.wikipedia.org/wiki/Chess_boxing",
+  "The headphones, the first match in Amsterdam, the chess teacher's quote (Smithsonian): https://www.smithsonianmag.com/arts-culture/tko-by-checkmate-inside-the-world-of-chessboxing-60033035/"
+ ],
+ "thumbnail": {"words": [["CHESS +", "white"], ["BOXING?!", "yellow"]], "colors": ["#8A2430", "#1E0408"], "items": [["boxglove", {"x": -160, "y": -310, "s": 1.15}], ["chessman", {"x": 170, "y": -290, "s": 1.5, "kind": "k"}]]},
+ "cast": {
+  "b1": {"base": "man", "c1": "#C2322B", "skin": 1, "hairc": 0, "s": 1.08},
+  "b2": {"base": "man", "c1": "#2F6FD0", "skin": 4, "hairc": 0, "s": 1.08},
+  "dr": {"base": "man", "c1": "#4A5A6A", "skin": 0, "hairc": 5, "glasses": 1, "s": 1.05},
+  "ru": {"base": "man", "c1": "#3FA05A", "skin": 1, "hairc": 4, "s": 1.08},
+  "lu": {"base": "man", "c1": "#E8B93A", "skin": 0, "hairc": 3, "s": 1.06},
+  "te": {"base": "man", "c1": "#8E5AD8", "skin": 1, "hairc": 0, "s": 1.08, "glasses": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Three minutes of chess. Three minutes of boxing. Back to chess. This sport is real!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A2430", "#1E0408"]}, "hit": "boxing", "snd": [["cc0:bell-ding", "boxing", 0.9], ["cc0:bell-ding", "back", 0.8]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 300, "h": 230, "to": "boxing"}],
+     ["chessman", {"x": 0, "y": -252, "s": 0.6, "kind": "k", "to": "boxing"}],
+     ["b1", {"x": -220, "s": 1.12, "pose": [[0, "think"], ["boxing", "throw"], ["back", "think"], ["real", "cheer"]], "face": [[0, "focus"], ["boxing", "angry"], ["back", "focus"], ["real", "happy"]]}],
+     ["b2", {"x": 220, "s": 1.12, "flip": 1, "pose": [[0, "think"], ["boxing", "keeper"], ["back", "think"], ["real", "cheer"]], "face": [[0, "focus"], ["boxing", "angry"], ["back", "focus"], ["real", "happy"]]}],
+     ["text", {"s": "CHESS", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "chess", "to": "boxing"}],
+     ["text", {"s": "BOXING", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "boxing", "to": "back"}],
+     ["text", {"s": "CHESS?!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "back", "to": "real"}],
+     ["text", {"s": "IT'S REAL!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "real"}]]}]},
+  {"type": "toon", "narration": "And there are two ways to win. Checkmate. Or knockout!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#26305E", "#070A18"]}, "hit": "knockout", "snd": [["cc0:impact-wood-light", "checkmate", 1], ["cc0:dry-thud", "knockout", 1]], "items": [
+     ["chessman", {"x": -190, "y": 0, "s": 2.0, "kind": "k", "at": "checkmate", "pop": 1}],
+     ["boxglove", {"x": 190, "y": -60, "s": 1.5, "at": "knockout", "pop": 1}],
+     ["text", {"s": "1. CHECKMATE", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "checkmate", "to": "knockout"}],
+     ["text", {"s": "2. KNOCKOUT", "x": 0, "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "knockout"}]]}]},
+  {"type": "toon", "narration": "It all starts in a comic book. An artist draws two men who box first, and then play chess. Just a story!", "when": "FRANCE, 1992", "shots": [
+    {"bg": {"place": "office"}, "snd": [["cc0:pencil-write", "draws", 0.8]], "items": [
+     ["dr", {"x": -230, "s": 1.1, "pose": "hold", "face": [[0, "focus"], ["just", "smug"]]}],
+     ["paper", {"x": 170, "y": -560, "z": 0.7, "h": 560, "top": "COMIC", "head": "BOX!|THEN...|CHESS?", "at": "draws", "pop": 1}],
+     ["text", {"s": "JUST A STORY", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "just"}]]}]},
+  {"type": "toon", "narration": "But eleven years later, an artist from the Netherlands thinks: I'll do that for real. He gets into the ring himself! And he wins the first title. How? His rival's chess clock runs out!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A2430", "#1E0408"]}, "hit": "wins", "snd": [["cc0:bell-ding", "ring", 0.9], ["cc0:success-1", "wins", 0.7], ["cc0:error-buzz-soft", "runs", 0.8]], "items": [
+     ["ru", {"x": -210, "s": 1.12, "pose": [[0, "point"], ["ring", "throw"], ["wins", "cheer"]], "face": [[0, "smug"], ["ring", "angry"], ["wins", "happy"]]}],
+     ["b2", {"x": 230, "s": 1.1, "flip": 1, "at": "ring", "pose": [[0, "keeper"], ["how", "omg"]], "face": [[0, "angry"], ["how", "shock"]]}],
+     ["clock", {"x": 30, "y": -760, "size": 130, "min": [["start", 0], ["clock", 0], ["end", 2]], "at": "clock", "pop": 1}],
+     ["text", {"s": "FOR REAL!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "real", "to": "wins"}],
+     ["text", {"s": "TIME'S UP!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "runs"}]]}]},
+  {"type": "toon", "narration": "Eleven rounds. During the chess they wear headphones, so nobody can shout a good move. Your heart's racing. Your hands are shaking. And now: think!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#26305E", "#070A18"]}, "hit": "think", "snd": [["cc0:switch-1", "headphones", 0.8], ["cc0:clock-tick", "think", 0.9]], "items": [
+     ["te", {"x": 0, "s": 1.2, "hat": "headset", "pose": [[0, "hold"], ["heart's", "omg"], ["think", "think"]], "face": [[0, "focus"], ["heart's", "scream"], ["think", "worry"]]}],
+     ["chessman", {"x": -300, "y": 0, "s": 1.1, "kind": "n"}],
+     ["chessman", {"x": 300, "y": 0, "s": 1.1, "kind": "q", "col": "b"}],
+     ["text", {"s": "11 ROUNDS", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "eleven", "to": "headphones"}],
+     ["text", {"s": "NO HELP!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "headphones", "to": "heart's"}],
+     ["text", {"s": "NOW THINK!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "think"}]]}]},
+  {"type": "toon", "narration": "In 2022, the streamer Ludwig puts on a show in Los Angeles. More than three hundred thousand people watch it live!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "three", "snd": [["crowd", "three", 0.6], ["cc0:success-2", "three", 0.8]], "items": [
+     ["lu", {"x": 0, "s": 1.18, "pose": [[0, "up"], ["three", "cheer"]], "face": "happy"}],
+     ["text", {"s": "LUDWIG!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "ludwig", "to": "three"}],
+     ["text", {"s": "300,000+ LIVE!", "x": 0, "y": -1110, "px": 150, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "My favorite chessboxer is a chess teacher. He thought boxing would be the easy part. And later? I was absolutely wrong, he says!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A2430", "#1E0408"]}, "hit": "later", "snd": [["cc0:whoosh-short", "later", 0.8], ["cc0:dry-thud", "later+.3", 1]], "items": [
+     ["te", {"x": -170, "s": 1.16, "pose": [[0, "cross"], ["wrong", "cover"]], "face": [[0, "smug"], ["later", "hurt"]]}],
+     ["boxglove", {"x": [["start", 700], ["later", 700], ["later+.3", 110]], "y": -560, "s": 0.95, "r": -80}],
+     ["text", {"s": "EASY!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "easy", "to": "later"}],
+     ["text", {"s": "WRONG!", "x": 0, "y": -1110, "px": 275, "col": "bad", "pop": 1, "at": "wrong"}]]}]}
+ ]
+}

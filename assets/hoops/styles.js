@@ -40,7 +40,7 @@ function maker(P) {
     P.eyes(K, o, t, { lid, lk, blink, sk, sd, big: o.eye || 1 });
     if (P.brow) P.brow(K, o, t, hc);
     if (P.nose) K.path(P.nose, P.nosef ? (P.nosef === 1 ? sk : P.nosef) : null, P.nosef ? K.INK : P.nosec || sd, P.nosew || 7);
-    if (o.glasses) { q.lineWidth = 7; q.strokeStyle = K.INK; q.fillStyle = 'rgba(190,230,255,.28)'; q.beginPath(); q.roundRect(-22, -36, 48, 50, P.head === HEAD.block ? 6 : 20); q.moveTo(30, -18); q.roundRect(28, -36, 44, 50, P.head === HEAD.block ? 6 : 20); q.fill(); q.stroke(); q.beginPath(); q.moveTo(-22, -14); q.lineTo(-52, -4); q.stroke(); }
+    if (o.glasses === 2) { const b = q; b.lineWidth = 9; b.lineJoin = 'round'; b.strokeStyle = K.INK; b.fillStyle = '#C2322B'; b.beginPath(); b.moveTo(-62, -40); b.lineTo(84, -40); b.lineTo(84, 20); b.lineTo(-62, 20); b.closePath(); b.fill(); b.stroke(); b.beginPath(); b.moveTo(-62, -14); b.lineTo(-104, -34); b.lineTo(-92, 2); b.lineTo(-118, 26); b.lineTo(-62, 10); b.closePath(); b.fill(); b.stroke(); } else if (o.glasses) { q.lineWidth = 7; q.strokeStyle = K.INK; q.fillStyle = 'rgba(190,230,255,.28)'; q.beginPath(); q.roundRect(-22, -36, 48, 50, P.head === HEAD.block ? 6 : 20); q.moveTo(30, -18); q.roundRect(28, -36, 44, 50, P.head === HEAD.block ? 6 : 20); q.fill(); q.stroke(); q.beginPath(); q.moveTo(-22, -14); q.lineTo(-52, -4); q.stroke(); }
     const [mx, my, mz, mw] = P.mouth || [26, 48, 1, 8];
     if (o.stache !== false && o.stache && o.hair !== 'kid') K.path(`M${mx - 26},${my - 11} C${mx - 10},${my - 19} ${mx + 12},${my - 19} ${mx + 26},${my - 11}`, null, '#1B1018', 7);
     mouth(K, o, t, mx, my, mz || 1, mw || 8, P.mc || {});

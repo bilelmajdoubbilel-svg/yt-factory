@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-hippo-s1",
+ "title": "Mid-Game He Thinks About a HIPPO. Then He WINS! #shorts",
+ "summary": "In a Soviet championship game Mikhail Tal got stuck on the question of how to pull a hippo out of a swamp. When he gave up on the hippo, he played the winning sacrifice.",
+ "tags": ["mikhail tal", "chess", "funny chess", "chess stories", "hippo", "world chess champion", "true story"],
+ "sources": [
+  "Tal's story, the 40 minutes in the newspaper, the game against Vasiukov (Chess.com): https://www.chess.com/forum/view/chess-players/can-michael-tal-get-a-hippopotamus-out-of-a-swamp-and-still-beat-gm-vasiukov",
+  "The youngest world champion of his time (Wikipedia): https://www.wikipedia.org/wiki/Mikhail_Tal",
+  "Jacks, levers, a helicopter, the knight sacrifice: https://yourdayli.blogspot.com/2024/04/inside-mikhail-tals-chess-mind-hippo.html"
+ ],
+ "thumbnail": {"words": [["CHESS?", "white"], ["NO. A HIPPO!", "yellow"]], "colors": ["#5A7A3A", "#14200A"], "items": [["mt", {"x": -190, "pose": "think", "face": "focus"}], ["hippo", {"x": 150, "y": -300, "s": 0.72, "up": 0.6}]]},
+ "cast": {
+  "mt": {"base": "suit", "c1": "#4A3A5A", "tie": "#C2322B", "hairc": 1, "s": 1.12},
+  "op": {"base": "suit", "c1": "#3A5A6A", "tie": "#26232F", "hairc": 3, "s": 1.06},
+  "rd": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1},
+  "p2": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0},
+  "p3": {"base": "man", "c1": "#8E5AD8", "skin": 4, "hairc": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A chess genius sits at the board, and he can only think about one thing. A hippo in a swamp!", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "hippo", "snd": [["cc0:pop-2", "hippo", 0.9]], "items": [
+     ["table", {"x": -60, "y": 0, "w": 520, "h": 230}],
+     ["chessman", {"x": -120, "y": -252, "s": 0.5, "kind": "n"}],
+     ["chessman", {"x": 40, "y": -252, "s": 0.5, "kind": "k", "col": "b"}],
+     ["mt", {"x": -300, "s": 1.12, "pose": "think", "face": [[0, "focus"], ["hippo", "shock"]]}],
+     ["thought", {"x": 150, "y": -830, "w": 460, "h": 330, "at": "hippo", "items": []}],
+     ["hippo", {"x": 150, "y": -720, "s": 0.5, "up": 0.6, "at": "hippo", "pop": 1}],
+     ["text", {"s": "A HIPPO?!", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "hippo"}]]}]},
+  {"type": "toon", "narration": "The whole room goes quiet. Everybody thinks: he's working out something brilliant!", "shots": [
+    {"bg": {"place": "hall"}, "snd": [["cc0:pencil-write", "working", 0.6]], "items": [
+     ["rd", {"x": 0, "s": 1.0, "pose": "think", "face": "focus"}],
+     ["p2", {"x": -250, "s": 1.04, "pose": "think", "face": "focus"}],
+     ["p3", {"x": 250, "s": 1.04, "flip": 1, "pose": "think", "face": [[0, "focus"], ["brilliant", "happy"]]}],
+     ["text", {"s": "SHHH!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "quiet", "to": "brilliant"}],
+     ["text", {"s": "GENIUS!", "x": 0, "y": -1110, "px": 270, "col": "good", "pop": 1, "at": "brilliant"}]]}]},
+  {"type": "toon", "narration": "It's Mikhail Tal, once the youngest world champion ever. He wants to give away a knight, to attack. But there are too many possibilities. And then a children's rhyme pops into his head: how hard it is to pull a hippo out of a swamp.", "when": "SOVIET UNION, 1960s", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "rhyme", "snd": [["cc0:tick-soft", "knight", 0.7], ["cc0:question", "rhyme", 0.8]], "items": [
+     ["mt", {"x": -220, "s": 1.14, "pose": [[0, "cross"], ["knight", "think"], ["rhyme", "omg"]], "face": [[0, "smug"], ["many", "worry"], ["rhyme", "shock"]]}],
+     ["chessman", {"x": 200, "y": -60, "s": 1.15, "kind": "n", "at": "knight", "to": "rhyme"}],
+     ["hippo", {"x": 170, "y": -40, "s": 0.8, "up": 0.35, "at": "rhyme", "pop": 1}],
+     ["text", {"s": "TOO MANY!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "many", "to": "rhyme"}],
+     ["text", {"s": "HOW HARD...", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "hard"}]]}]},
+  {"type": "toon", "narration": "Now he can't stop. How would you do it? With a car jack? With a lever? With a helicopter?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#6E8A4A", "#1E2A10"]}, "hit": "helicopter", "snd": [["cc0:pop-1", "jack", 0.8], ["cc0:pop-2", "lever", 0.8], ["cc0:whoosh-medium-1s", "helicopter", 0.8]], "items": [
+     ["hippo", {"x": 0, "y": -90, "s": 1.15, "up": [["start", 0], ["helicopter", 0.1], ["end", 0.7]]}],
+     ["jack", {"x": -300, "y": -60, "s": 0.8, "at": "jack", "to": "helicopter", "pop": 1}],
+     ["bat", {"x": 290, "y": -180, "s": 1.3, "r": -30, "at": "lever", "to": "helicopter"}],
+     ["heli", {"x": 0, "y": -740, "s": 0.95, "at": "helicopter", "pop": 1}],
+     ["text", {"s": "JACK?", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "jack", "to": "lever"}],
+     ["text", {"s": "LEVER?", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "lever", "to": "helicopter"}],
+     ["text", {"s": "HELICOPTER?!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "helicopter"}]]}]},
+  {"type": "toon", "narration": "Nothing works. So he gives up. Fine! Then the hippo just stays in there.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#6E8A4A", "#1E2A10"]}, "hit": "fine", "snd": [["cc0:downlifter-2s", "gives", 0.8]], "items": [
+     ["hippo", {"x": 140, "y": -90, "s": 1.1, "up": [["start", 0.5], ["fine", 0]], "sad": 1}],
+     ["mt", {"x": -280, "s": 1.08, "pose": [[0, "think"], ["fine", "shrug"]], "face": [[0, "worry"], ["fine", "angry"]]}],
+     ["text", {"s": "FINE!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "fine"}]]}]},
+  {"type": "toon", "narration": "And suddenly, the hippo is gone. His head is clear! He stops calculating, and just gives the knight away. And wins!", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "wins", "snd": [["cc0:pop-1", "gone", 0.7], ["cc0:impact-wood-light", "knight", 0.9], ["cc0:success-2", "wins", 0.9]], "items": [
+     ["table", {"x": 60, "y": 0, "w": 460, "h": 230}],
+     ["chessman", {"x": 40, "y": -252, "s": 0.6, "kind": "n", "to": "wins"}],
+     ["mt", {"x": -240, "s": 1.14, "pose": [[0, "omg"], ["stops", "grab"], ["wins", "cheer"]], "face": [[0, "happy"], ["stops", "focus"], ["wins", "happy"]]}],
+     ["op", {"x": 310, "s": 1.04, "flip": 1, "pose": [[0, "think"], ["wins", "cover"]], "face": [[0, "focus"], ["wins", "sad"]]}],
+     ["text", {"s": "CLEAR!", "x": 0, "y": -1110, "px": 285, "col": "good", "pop": 1, "at": "clear", "to": "stops"}],
+     ["text", {"s": "HE WINS!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "wins"}]]}]},
+  {"type": "toon", "narration": "The next day, the newspaper writes: Tal thought for forty minutes, and then made a perfectly calculated move. If only they knew!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C9A25A", "#3A2408"]}, "hit": "knew", "snd": [["cc0:paper-shuffle", "newspaper", 0.7], ["cc0:stinger-pizzicato-short", "knew", 0.8]], "items": [
+     ["rd", {"x": -250, "s": 1.1, "pose": "read", "face": [[0, "focus"], ["knew", "happy"]]}],
+     ["paper", {"x": 130, "y": -560, "z": 0.75, "top": "CHESS NEWS", "head": "40 MINUTES|OF DEEP|THINKING", "at": "newspaper", "pop": 1}],
+     ["hippo", {"x": 190, "y": -10, "s": 0.62, "up": 0.7, "at": "knew", "pop": 1}],
+     ["text", {"s": "IF ONLY...", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "only"}]]}]}
+ ]
+}
