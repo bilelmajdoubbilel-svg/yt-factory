@@ -32,6 +32,12 @@ A channel with a video taken down goes into `state/paused.json` and gets nothing
 | Engagement (3399767), links (9054257) | Ask to subscribe at most, nothing in return for it; links only to the sources |
 | Copyright (2814000) | Our own drawings, CC0 music and sounds from `music/` and `assets/sfx-cc0/`. Three strikes close linked channels too |
 
+## The safest choice wins (the owner, 28 December 2026: "remove all risk even if it is 1%")
+- `state/shelf.json` lists finished stories that stay off the channels, with the reason. `pipeline/story.py` refuses to queue them.
+  Main theme violence, crime, betting, drugs, terror, or an open quarrel between living people: straight to the shelf.
+- No kill, dead, hell, bomb, gun, blood or war in a new title or picture when another word tells it too.
+- `python3 pipeline/risk.py` lists every waiting script by risky words, worst first. Run it before a week is queued and read the top ones.
+
 ## If a warning comes
 1. The channel is paused at once (`state/paused.json`), the others go on only if the reason cannot apply to them.
 2. Read the mail: which video, which rule. Do not delete the video, do not upload it again.

@@ -154,12 +154,20 @@ def check(path):
     return f"{'ERRORS' if errors else 'ok'} {doc['id']}: {seconds:.1f} s, {len(times)} stills, {' '.join(files)}{note}" + "".join("\n   " + e for e in errors)
 
 
+def shelved(name):
+    """Stories that are finished but stay off the channels: too close to a rule or to what advertisers avoid."""
+    why = json.load(open(os.path.join(ROOT, "state", "shelf.json"), encoding="utf-8")).get(name)
+    if why:
+        sys.exit(f"{name} is on the shelf ({why}), see YOUTUBE_RULES.md")
+
+
 def queue(channel, pairs):
     path = os.path.join(ROOT, "content", channel, "queue.json")
     items = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
     for pair in pairs:
         name, date = pair.split("=")
         dt.date.fromisoformat(date)
+        shelved(name)
         found = glob.glob(os.path.join(ROOT, "content", channel, "*", name + ".json"))
         if len(found) != 1:
             sys.exit(f"{name}: found {len(found)} scripts")
@@ -180,6 +188,7 @@ def reserve(channel, names):
     path = os.path.join(ROOT, "content", channel, "reserve.json")
     items = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
     for name in names:
+        shelved(name)
         found = glob.glob(os.path.join(ROOT, "content", channel, "*", name + ".json"))
         if len(found) != 1:
             sys.exit(f"{name}: found {len(found)} scripts")
