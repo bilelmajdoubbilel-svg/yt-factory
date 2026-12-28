@@ -1,0 +1,82 @@
+{
+ "format": "short",
+ "channel": "cs2",
+ "mood": "drive",
+ "id": "er-dust-s1",
+ "title": "This Famous Map Is a COPY. Of a Game Nobody Could Play! #shorts",
+ "summary": "Dust, one of the most famous maps in Counter-Strike, was built in 1999 by a 16-year-old from screenshots of Team Fortress 2, a game that only came out in 2007 and looked completely different.",
+ "tags": ["counter-strike", "dust", "dust 2", "map", "valve", "team fortress 2", "csgo stories"],
+ "sources": [
+  "The maker's own story: 16 years old, the screenshots, the guilt, the skipped breakfast, Valve buys the game (Dave Johnston): https://www.johnsto.co.uk/design/making-dust",
+  "Team Fortress 2: shown in 1999, cartoon look in 2006, released in October 2007 (Wikipedia): https://en.wikipedia.org/wiki/Team_Fortress_2",
+  "Released eight years after Dust (SVG): https://www.svg.com/1001318/counter-strikes-most-iconic-map-exists-because-of-another-classic-game"
+ ],
+ "thumbnail": {"words": [["IT'S A", "white"], ["COPY!", "yellow"]], "colors": ["#D89A3A", "#3A2204"], "items": [["da", {"x": -190, "pose": "cover", "face": "shy", "s": 1.1}], ["paper", {"x": 160, "y": -540, "w": 310, "h": 440, "top": "MAP", "head": "DUST"}]]},
+ "cast": {
+  "da": {"base": "man", "c1": "#2F6FD0", "skin": 0, "hairc": 1, "hs": 1.12, "s": 0.98},
+  "e1": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "e2": {"base": "man", "c1": "#2F6FD0", "leg": "#26232F", "hat": "headset", "num": "", "numc": "#F4F6FB", "skin": 0, "hairc": 2},
+  "va": {"base": "suit", "c1": "#26305E", "tie": "#E0A92E", "skin": 0, "hairc": 3},
+  "lw": {"base": "suit", "c1": "#8A2A3A", "tie": "#F4F6FB", "skin": 2, "hairc": 0},
+  "ck": {"base": "worker", "s": 1.1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Millions of players know this map by heart. And it's a copy! Of a game that didn't even exist yet.", "shots": [
+    {"bg": {"place": "desert"}, "hit": "copy", "snd": [["cc0:stinger-energetic-hit", "copy", 0.7]], "items": [
+     ["e1", {"x": -250, "s": 1.02, "pose": [[0, "run"], ["copy", "omg"]], "face": [[0, "focus"], ["copy", "shock"]]}],
+     ["e2", {"x": 250, "s": 1.02, "flip": 1, "pose": [[0, "run"], ["copy", "omg"]], "face": [[0, "focus"], ["copy", "shock"]]}],
+     ["text", {"s": "DUST!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "to": "copy"}],
+     ["text", {"s": "A COPY?!", "x": 0, "y": -1110, "px": 245, "col": "bad", "pop": 1, "at": "copy"}]]}]},
+  {"type": "toon", "narration": "And the forger? He's sixteen. He should be doing his homework.", "shots": [
+    {"bg": {"place": "den", "time": "night"}, "snd": [["cc0:keyboard-typing-1s", 0, 0.8], ["cc0:question", "homework", 0.8]], "items": [
+     ["group", {"x": 200, "y": 0, "s": 0.92, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["da", {"x": -200, "s": 1.12, "pose": [[0, "hold"], ["homework", "shrug"]], "face": [[0, "focus"], ["homework", "shy"]]}],
+     ["book", {"x": -20, "y": -30, "s": 0.32, "at": "homework", "pop": 1}],
+     ["text", {"s": "AGE 16", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "sixteen", "to": "homework"}],
+     ["text", {"s": "HOMEWORK?", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "homework"}]]}]},
+  {"type": "toon", "narration": "Dave sees pictures of a new game: Team Fortress two. Sand, sun, huge arches! He wants in there. But you can't play it yet. So he builds the place himself. From the pictures!", "when": "ENGLAND, 1999", "shots": [
+    {"bg": {"place": "room"}, "snd": [["cc0:success-chime", "sand", 0.7], ["cc0:error-buzz-soft", "can't", 0.8]], "items": [
+     ["monitor", {"x": 200, "y": -420, "s": 1.05, "show": "aim"}],
+     ["table", {"x": 200, "y": 0, "w": 560, "h": 300}],
+     ["da", {"x": -210, "s": 1.1, "pose": [[0, "point"], ["wants", "cheer"], ["can't", "sad"]], "face": [[0, "happy"], ["can't", "sad"]]}],
+     ["text", {"s": "WOW!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "sand", "to": "can't"}],
+     ["text", {"s": "NOT YET.", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "can't"}]]},
+    {"at": "so", "bg": {"place": "desert"}, "one": 1, "snd": [["cc0:drop-item", "place", 0.9], ["cc0:drop-item", "himself", 0.9]], "items": [
+     ["da", {"x": -120, "s": 1.12, "pose": "hold", "face": "focus"}],
+     ["brick", {"x": 230, "y": 0, "s": 2}],
+     ["brick", {"x": 230, "y": -170, "s": 2, "at": "place", "pop": 1}],
+     ["brick", {"x": 230, "y": -340, "s": 2, "at": "himself", "pop": 1}],
+     ["text", {"s": "I'LL BUILD IT", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "builds"}]]}]},
+  {"type": "toon", "narration": "The arches, he lifts straight from the screenshots. And then he gets scared. What if the company's angry?", "shots": [
+    {"bg": {"place": "den", "time": "night"}, "snd": [["cc0:click-sharp", "lifts", 1], ["cc0:stinger-serious-low", "scared", 0.8]], "items": [
+     ["da", {"x": -200, "s": 1.12, "pose": [[0, "grab"], ["scared", "omg"]], "face": [[0, "smug"], ["scared", "worry"]]}],
+     ["lw", {"x": 250, "s": 1.1, "flip": 1, "sil": true, "pose": "point", "face": "angry", "at": "company's", "pop": 1}],
+     ["text", {"s": "CTRL+C", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "lifts", "to": "scared"}],
+     ["text", {"s": "UH-OH.", "x": 0, "y": -1110, "px": 275, "col": "bad", "pop": 1, "at": "scared"}]]}]},
+  {"type": "toon", "narration": "But the makers of Counter-Strike want it. In November, Dust comes out. Dave skips breakfast just to download it!", "shots": [
+    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:stinger-fanfare-short", "dust", 0.8], ["cc0:whoosh-short", "skips", 0.8]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.9, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "99 %"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["da", {"x": -200, "s": 1.12, "pose": [[0, "wave"], ["skips", "cheer"]], "face": [[0, "happy"], ["skips", "scream"]]}],
+     ["sandwich", {"x": 20, "y": -40, "s": 0.6, "at": "breakfast", "pop": 1}],
+     ["text", {"s": "IT'S OUT!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "dust", "to": "skips"}],
+     ["text", {"s": "NO TIME TO EAT", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "skips"}]]}]},
+  {"type": "toon", "narration": "And then somebody buys Counter-Strike, with his map in it. Who? The company he copied from!", "shots": [
+    {"bg": {"place": "office"}, "hit": "company", "snd": [["cc0:cash-register-cha-ching", "buys", 0.8], ["cc0:stinger-energetic-hit", "company", 0.7]], "items": [
+     ["va", {"x": -210, "s": 1.12, "pose": [[0, "hold"], ["company", "point"]], "face": [[0, "happy"], ["company", "smug"]]}],
+     ["moneybag", {"x": 40, "y": 0, "s": 0.7, "at": "buys", "pop": 1}],
+     ["da", {"x": 280, "s": 1.0, "flip": 1, "pose": [[0, "stand"], ["company", "omg"]], "face": [[0, "happy"], ["company", "shock"]]}],
+     ["text", {"s": "SOLD!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "buys", "to": "who"}],
+     ["text", {"s": "THEM?!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "company"}]]}]},
+  {"type": "toon", "narration": "And the game from the pictures? Comes out in 2007. As a colorful cartoon! No trace of the old look.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#E05A8A", "#3A0820"]}, "snd": [["cc0:stinger-pizzicato-short", "cartoon", 0.9]], "items": [
+     ["ck", {"x": -170, "s": 1.16, "pose": "cheer", "face": "scream"}],
+     ["firework", {"x": 230, "y": -700, "s": 1.0}],
+     ["star", {"x": 260, "y": -420, "s": 1.0}],
+     ["text", {"s": "CARTOON?!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "cartoon"}]]}]},
+  {"type": "toon", "narration": "So the copy was done first. Eight years before the original!", "shots": [
+    {"bg": {"place": "desert"}, "snd": [["cc0:stinger-win-vibraphone", "eight", 0.8]], "items": [
+     ["da", {"x": -180, "s": 1.14, "pose": [[0, "hips"], ["eight", "cheer"]], "face": [[0, "smug"], ["eight", "happy"]]}],
+     ["calendar", {"x": 220, "y": -420, "s": 1.05, "top": "EARLY BY", "big": "8 YRS", "at": "eight", "pop": 1}],
+     ["text", {"s": "COPY: 1ST!", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "first"}]]}]}
+ ]
+}
