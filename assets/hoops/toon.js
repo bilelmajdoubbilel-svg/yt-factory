@@ -596,7 +596,9 @@ HOOPS.story(K => {
     const bg = typeof v.bg === 'string' ? { place: v.bg } : v.bg || { place: 'plain' }; if (!PLACE[bg.place]) throw new Error('no place called ' + bg.place); const I = d3 ? deep(v, k, m, X, Y, Z, r, seg) : null;
     if (!I) { aim(X, Y, Z, r, k); PLACE[bg.place](bg, k); (v.items || []).forEach(i => item(i, k)); }
     else {
-      const F = K.F, main = c(), all = v.items || [];
+      const F = K.F, main = c(), far = i => { const x = F.cx + (V(i[1].x, 0) - X) * Z, y = F.cy + (V(i[1].y, 0) - Y) * Z; return x < F.w * .12 || x > F.w * .88 || y < F.h * .1; };
+      // a cut to a face leaves out the scoreboard, and any sheet or picture of which only a corner would show
+      const all = (v.items || []).filter(i => !base || !(/^(board|tv)$/.test(i[0]) || /^(paper|cross|calendar|cheque|clock|map|cup)$/.test(i[0]) && !i[1].ui && far(i)));
       if (I.place !== 'sea' && LK.cast !== 0) {              // shadows on the ground, all together so they never add up
         const w = Math.round(F.w / 3), h = Math.round(F.h / 3), e = sheetOf('shade', w, h), z = e.getContext('2d'); z.setTransform(1, 0, 0, 1, 0, 0); z.globalCompositeOperation = 'source-over'; z.globalAlpha = 1; z.clearRect(0, 0, w, h); const B0 = B; K.swap(z); B = new DOMMatrix([1 / 3, 0, 0, 1 / 3, 0, 0]); aim(X, Y, Z, r, k); const sy = Math.max(.42, I.sun[1]); G.cast = [clamp(I.sun[0] / sy, -.95, .95), .3]; all.forEach(i => { if (i[0] === 'man' || i[0] === 'group' && (i[1].items || []).some(j => j[0] === 'man')) item(i, k); }); G.cast = null; B = B0; z.setTransform(1, 0, 0, 1, 0, 0); z.globalCompositeOperation = 'source-in'; z.fillStyle = LK.shade || '#1C1040'; z.fillRect(0, 0, w, h); K.swap(main); main.setTransform(1, 0, 0, 1, 0, 0); main.globalAlpha = .34; main.drawImage(e, 0, 0, F.w, F.h); main.globalAlpha = 1;
       }
