@@ -71,6 +71,11 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
 - Added on 27 December: hotdog crab suitcase sandwich hook proto stock ingots; automaton toilet bug bicorne fountain; scar emu cat sword pcards teletype gconsole tube brick;
   cessna dress rock guitar basil radar wings kepi peak gown; loot pccard xhair wall2 crystal steps smart (a phone). Flags also az rs ca cz id eg iq jo sa qa th au nz cu.
   `calendar` takes `top` and `big`, `coin` takes `a` ("$").
+- Added on 28 December: place `farm` (wheat, a fence, a barn; `crop` "grass", `time`); spider (a metal one) sax (middle) cheque (middle; `to` `a` amount `d` date)
+  bstone (a border stone; `a` the year) castle cod (a fish; middle). `chart` pts are evenly spaced heights, never pairs: `[.07, .45, .85, 1]`.
+  `"sil": true` on a person draws a flat dark shadow: use it for a private person, a child, or somebody nobody can identify.
+- `paper` with no words and every thing that carries words is sized with `z`, not `s`.
+- Own music: `channels/<id>.json` `toon.music` = {"tracks": [files of music/shared], "speed": 1.0}. No two channels share a first track.
 - Games: monitor (show aim win lose grid chart chat off, or words in `s`) keyboard pcmouse gamepad (buzz; middle) gchair chest (open) stormring hole racer (num, roll). Hat `headset`.
 
 ## The runs
