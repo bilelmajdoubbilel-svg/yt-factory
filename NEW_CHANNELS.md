@@ -1,4 +1,10 @@
-# The ten channels that start on Monday 4 January 2027
+# The ten newer channels
+
+**Start plan (the owner's choice of 28 December 2026, "three first, then two every two weeks", with "remove all risk"):**
+Billion Oops, Mad Rook and Broken Controller on 4 January 2027; Jungle Diff and Storm Circle on 18 January; One Tap and Buyback
+Ghost on 1 February; Eco Round and Star Receipts on 15 February; Red Phone on 1 March (the most sensitive subjects last, when the
+others have a clean record). `"start"` in channels/<id>.json holds the day; `publish.py` keeps a new channel back as long as any
+channel is in state/paused.json. When a start is missed, move that channel's queue (and every later start) by two weeks.
 
 Everything in `SPORTS.md` (the rules since 28 December, script format, drawing, layout, thumbnails, hooks, weekly steps) is valid here too. This file says only what is
 different. `channels/<id>.json` holds each channel's settings. `"ready": false` means: it is recorded, but nothing is uploaded.
@@ -25,7 +31,7 @@ Shorts only for now, one a day. No long videos until a channel's own numbers sho
 ## What the owner asked for (26 December 2026)
 
 - Daily Shorts; every Monday the newest interesting story. Celebrity: mostly news, sometimes a story. Politics: mostly the important news of the
-  last weeks (Israel and Palestine, Europe, Russia, China, the United States), the rest stories. All ten start together on 4 January.
+  last weeks (Israel and Palestine, Europe, Russia, China, the United States), the rest stories. 
 - Channel names are two words.
 - A channel goes live only after the owner has made it, its token passes `check-tokens`, and they have said yes to its first video.
 

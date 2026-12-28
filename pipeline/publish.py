@@ -14,7 +14,8 @@ A script that fails to render three times, while other videos go out fine, moves
 so one broken script can never stop its channel.
 If nothing is queued for the next 7 days and GEMINI_API_KEY is set, write.py drafts a new topic.
 --check only prints "due=true|false" (for the workflow, to skip installs on quiet days).
-A channel publishes only when channels/<id>.json has "ready": true (its own host and look are approved),
+A channel publishes only when channels/<id>.json has "ready": true (its own host and look are approved) and its
+"start" day, if it has one, has come while no channel is paused,
 so a new channel can never go out in another channel's style. The Gemini fallback writer runs only for
 channels with "gemini_fallback": true.
 """
@@ -165,6 +166,13 @@ def main():
             print("due=false")
         print(f"::warning::{a.channel} is paused in state/paused.json, nothing published", file=sys.stderr)
         return
+    if not a.test and cfg.get("start") and not done:      # a new channel begins on its start day, and only while every channel is clean
+        others = json.loads(paused.read_text()) if paused.exists() else {}
+        if others or str(horizon) < cfg["start"]:
+            if a.check:
+                print("due=false")
+            print(f"{a.channel}: starts on {cfg['start']}" + (f", waits because {', '.join(others)} is paused" if others else ""), file=sys.stderr)
+            return
     if not a.test and not a.privacy:
         filled = fill_gaps(a.channel, cfg, queue, done, dt.datetime.now(dt.timezone.utc))
         if filled is not queue and not a.check and not a.dry_run:
