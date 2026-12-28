@@ -104,6 +104,11 @@ jobs:
           echo "$HOME/ffmpeg/bin" >> "$GITHUB_PATH"
           "$HOME/ffmpeg/bin/ffmpeg" -hide_banner -version | head -1
 
+      - name: Instruments for our own music   # without them the video takes a CC0 track of music/shared
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: timeout 240 sudo apt-get install -y -qq --no-install-recommends fluidsynth fluid-soundfont-gm
+
       - name: Voice model cache
         if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
         uses: actions/cache@v4

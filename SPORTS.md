@@ -143,7 +143,8 @@ script format as a Short (below), with these differences:
 - **Structure**: the hook in 25 seconds (the impossible picture, the question, one promise of what is coming), then 7 or 8 chapters.
   A scene that opens a chapter has `"chapter": "Granny style"`; `intro_chapter` at the top names the part before the first one. The robot
   writes them into the description. Each chapter ends on a new question. Say the twist about halfway, not at the end.
-- **Music**: `"score": [{"scene": 0, "mood": "tension"}, {"scene": 4, "mood": "drive"}]`, a new mood with every chapter.
+- **Music**: written for each video by `pipeline/score.py` (see "Own music" in NEW_CHANNELS.md), a new part with every chapter. The old `"score"` moods
+  only count when the instruments are missing.
 - **Picture**: 1920x1080. With the default camera x from -1300 to 1300 is visible, y from -1190 to 60. Fill the width: two or three people and a
   thing, or one person beside a big board. Big words still go at y -1100, captions are at the bottom (keep feet and words out of the
   lowest 60 px). Pictures inside a `tv` or a `thought` keep the upright frame of a Short.

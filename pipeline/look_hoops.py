@@ -8,6 +8,7 @@ alone (how to write one: SPORTS.md); other scene types are listed at the top of 
 channels/<id>.json "toon" gives a channel its own colours, fonts, host and drawing style: {"theme", "display", "text", "host", "style"}.
 """
 import json
+import random
 import re
 import shutil
 import sys
@@ -125,7 +126,7 @@ def shot_sounds(shots, sc):
         raise SystemExit(f"{sc['id']}: shots are not in the order of the words: {at}")
     for i, s in enumerate(shots):
         s0, s1 = at[i], at[i + 1] if i + 1 < len(shots) else d
-        out.append(("cc0:whoosh-short" if i % 2 else "cc0:whoosh-soft", s0 - .06, .24))
+        out.append(("cut", s0, 0))
         for snd in s.get("snd", []):
             name, t, vol = (snd + [0, .4])[:3] if len(snd) < 3 else snd
             out.append((name, when(t, words, s0, s1), vol))
@@ -191,6 +192,33 @@ def styled(style):
     return "".join(f'    <script src="assets/{f}"></script>\n' for f in ("three.min.js", "world.js", "styles.js")) + f'    <script>STYLES.use({json.dumps(style)});</script>\n'
 
 
+def cutter(names, seed):
+    """The sound of a cut: one of the channel's own few, never the same twice in a row, all equally loud, loudest on the cut."""
+    r, last, facts = random.Random(seed), None, {}
+    for n in names:
+        x, rate = sf.read(M.SFX / f"{n}.wav", always_2d=True)
+        k = int(.05 * rate)
+        loud = [float(np.sqrt(np.mean(x[i:i + k] ** 2))) for i in range(0, max(1, len(x) - k), k)]
+        facts[n] = (min(.4, int(np.argmax(loud)) * .05), min(.6, 10 ** (-31.5 / 20) / max(loud)))
+
+    def pick():
+        nonlocal last
+        last = r.choice([n for n in names if n != last] or names)
+        return f"cc0:{last}", *facts[last]
+    return pick
+
+
+def own_piece(script, cfg, assets, total, tl):
+    """The piece score.py writes for this video, when the channel has a band. A script may name the scene of the "turn"."""
+    import score
+    if not cfg.get("band") or not score.ready():
+        return None
+    starts, long = [s["start"] for s in tl["scenes"]], script["format"] != "short"
+    if long:
+        starts = [0.0] + [t for t, s in zip(starts, script["scenes"]) if s.get("chapter") and t > 8]
+    return score.write(cfg["band"], script["id"], starts, total, assets / "music.wav", long, script.get("turn"), assets / "voice.wav")
+
+
 def main(script_path, build_dir, channel_path):
     script = json.loads(Path(script_path).read_text())
     look = json.loads(Path(channel_path).read_text()).get("toon", {})
@@ -222,20 +250,34 @@ def main(script_path, build_dir, channel_path):
     groups = C.caption_groups(tl, *((7, 40) if wide else (3, 15)))
     data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {}), "wide": wide, "id": script["id"]}
     (build / "captions.srt").write_text(C.srt(C.caption_groups(tl, 8, 46)))
-    M.MOODS.update(MOODS)
-    music = M.build_music(dict(script, own_music=look.get("music")), assets, total, tl)
-    clips = []
+    music = own_piece(script, look.get("music") or {}, assets, total, tl)
+    if music:
+        import score
+        about = music.about
+    else:
+        M.MOODS.update(MOODS)
+        about = M.build_music(dict(script, own_music=look.get("music")), assets, total, tl)
+    clips, stings, cut = [], [], cutter(look.get("cuts") or ["whoosh-soft", "whoosh-short"], script["id"])
     for spec, sc in zip(script["scenes"], tl["scenes"]):
         cues = [(n, None, t, v) for n, t, v in shot_sounds(spec["shots"], sc)] if "shots" in spec else plan(spec)
         for name, word, off, vol in cues:
             t0 = 0 if word is None else next((w["start"] for w in sc["words"] if norm(w["text"]) == norm(word)), None)
             if t0 is None:
                 raise SystemExit(f"sound cue '{word}' not in scene {sc['id']}")
+            if name == "cut":
+                name, lead, vol = cut()
+                off -= lead
+            if music and score.STINGS.get(name):
+                stings.append((max(0, sc["start"] + t0 + off), name, vol))
+                continue
             if name.startswith("cc0:"):
                 name = name[4:]
                 shutil.copy(M.SFX / f"{name}.wav", assets / "sfx" / f"{name}.wav")
             st = max(0, sc["start"] + t0 + off)
             clips.append((round(st, 3), round(min(sf.info(assets / "sfx" / f"{name}.wav").duration, total - st - .02), 3), name, vol))
+    if stings:
+        score.stings(music, stings, total, assets / "sfx" / "stings.wav")
+        clips.append((0, total, "stings", 1))
     clips.sort()
     ends, audio = [], []
     for k, (st, du, name, vol) in enumerate(clips):      # one track per overlapping sound
@@ -285,7 +327,7 @@ def main(script_path, build_dir, channel_path):
     (build / "sounds.json").write_text(json.dumps({"total": total, "size": [W, H], "clips": sounds}))      # for film.py
     (build / "hyperframes.json").write_text(json.dumps({"paths": {"blocks": "compositions", "assets": "assets"}}, indent=1))
     (build / "meta.json").write_text(json.dumps({"id": script["id"], "name": script["title"]}, indent=1))
-    print(f"hoops: {len(tl['scenes'])} scenes, {len(clips)} effects, {total:.1f}s, music={music}")
+    print(f"hoops: {len(tl['scenes'])} scenes, {len(clips)} effects, {total:.1f}s, music={about}")
 
 
 if __name__ == "__main__":

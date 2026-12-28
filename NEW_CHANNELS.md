@@ -83,7 +83,12 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
   bstone (a border stone; `a` the year) castle cod (a fish; middle). `chart` pts are evenly spaced heights, never pairs: `[.07, .45, .85, 1]`.
   `"sil": true` on a person draws a flat dark shadow: use it for a private person, a child, or somebody nobody can identify.
 - `paper` with no words and every thing that carries words is sized with `z`, not `s`.
-- Own music: `channels/<id>.json` `toon.music` = {"tracks": [files of music/shared], "speed": 1.0}. No two channels share a first track.
+- Own music (since 28 December): `pipeline/score.py` writes a new piece for every video, played by the free sound font FluidR3_GM (MIT licence).
+  `toon.music.band` is the channel's band (BANDS in that file); keys, chords, grooves, tune and tempo come from the video's id. The piece knows the scenes:
+  held breath under the hook, beat drops with scene 2, two beats of silence before the turn, whole band on the turn, last chord leads back to the start.
+  `"turn": 4` in a script names the scene of the turn (counted from 0); without it about two thirds in. `tracks` is only the fallback without the font.
+  Musical cues (`cc0:success-*`, `cc0:stinger-*`) are played by the same instruments in the right key. Try one: `python3 pipeline/score.py ragtime /tmp/x.wav`.
+- Own cuts: `toon.cuts`, three or four sounds of `assets/sfx-cc0` per channel. Music sits 17 dB under the speech, 9 dB in the pauses.
 - Games: monitor (show aim win lose grid chart chat off, or words in `s`) keyboard pcmouse gamepad (buzz; middle) gchair chest (open) stormring hole racer (num, roll). Hat `headset`.
 
 ## The runs
