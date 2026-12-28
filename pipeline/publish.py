@@ -159,6 +159,12 @@ def main():
             print("due=false")
         print(f"{a.channel}: not ready yet (\"ready\": false in channels/{a.channel}.json), nothing published", file=sys.stderr)
         return
+    paused = STATE.parent / "paused.json"      # written by pipeline/health.py when YouTube took a video down
+    if not a.test and paused.exists() and a.channel in json.loads(paused.read_text()):
+        if a.check:
+            print("due=false")
+        print(f"::warning::{a.channel} is paused in state/paused.json, nothing published", file=sys.stderr)
+        return
     if not a.test and not a.privacy:
         filled = fill_gaps(a.channel, cfg, queue, done, dt.datetime.now(dt.timezone.utc))
         if filled is not queue and not a.check and not a.dry_run:
