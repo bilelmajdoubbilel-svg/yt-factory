@@ -17,10 +17,11 @@ A = ROOT / "assets" / "hoops"
 sys.path.insert(0, str(ROOT / "pipeline"))
 
 
-def page_html(jobs):
-    """One page that can draw every job; fonts differ per channel, so each job loads its own display font first."""
+def page_html(jobs, style=None):
+    """One page that can draw every job of one drawing style; fonts differ per channel, so each job loads its own display font first."""
+    new = "".join(f'<script src="{(A / f).as_uri()}"></script>' for f in ("three.min.js", "world.js", "styles.js")) + f"<script>STYLES.use({json.dumps(style)});</script>" if style else ""
     return f"""<!doctype html><meta charset="utf-8"><style>body{{margin:0;background:#000}}canvas{{display:block}}</style>
-<script src="{(A / 'engine.js').as_uri()}"></script><script src="{(A / 'toon.js').as_uri()}"></script><script src="{(A / 'thumb.js').as_uri()}"></script>
+{new}<script src="{(A / 'engine.js').as_uri()}"></script><script src="{(A / 'toon.js').as_uri()}"></script><script src="{(A / 'thumb.js').as_uri()}"></script>
 <canvas id="c"></canvas><script>
 const JOBS = {json.dumps(jobs)};
 async function run(i) {{
@@ -47,7 +48,7 @@ def job(script_path, wide=None):
     if isinstance(thumb.get("place"), str):
         thumb["place"] = expand({"bg": thumb["place"], "items": []}, cast)["bg"]
     wide = script["format"] != "short" if wide is None else wide
-    return {"id": script["id"], "thumb": thumb, "cast": cast, "theme": look.get("theme", {}), "size": [1280, 720] if wide else [1080, 1920],
+    return {"id": script["id"], "thumb": thumb, "cast": cast, "theme": look.get("theme", {}), "style": look.get("style"), "size": [1280, 720] if wide else [1080, 1920],
             "display": (A / "fonts" / look.get("display", "hoops-display.woff2")).as_uri(),
             "text": (A / "fonts" / look.get("text", "hoops-text.woff2")).as_uri(), "host": (A / look.get("host", "host.png")).as_uri()}
 
@@ -56,23 +57,26 @@ def draw(jobs):
     """-> one PIL image per job"""
     from PIL import Image
     from playwright.sync_api import sync_playwright
-    out = []
+    out = [None] * len(jobs)
     with sync_playwright() as p, tempfile.TemporaryDirectory() as tmp:
-        args = ["--allow-file-access-from-files"]
+        args = ["--allow-file-access-from-files", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
         try:
             browser = p.chromium.launch(args=args)
         except Exception:   # Claude's cloud machines keep their own Chromium here
             browser = p.chromium.launch(args=args, executable_path="/opt/pw-browsers/chromium")
-        page = browser.new_page(viewport={"width": 1280, "height": 1920})
-        index = Path(tmp) / "index.html"
-        index.write_text(page_html(jobs))
-        page.goto(index.as_uri())
-        for i, j in enumerate(jobs):
-            try:
-                page.evaluate("run", i)
-            except Exception as e:  # noqa: BLE001
-                raise SystemExit(f"{j['id']}: {str(e)[:400]}")
-            out.append(Image.open(io.BytesIO(page.locator("#c").screenshot(type="png"))).convert("RGB"))
+        for style in dict.fromkeys(j.get("style") for j in jobs):
+            mine = [i for i, j in enumerate(jobs) if j.get("style") == style]
+            page = browser.new_page(viewport={"width": 1280, "height": 1920})
+            index = Path(tmp) / f"{style}.html"
+            index.write_text(page_html([jobs[i] for i in mine], style))
+            page.goto(index.as_uri())
+            for n, i in enumerate(mine):
+                try:
+                    page.evaluate("run", n)
+                except Exception as e:  # noqa: BLE001
+                    raise SystemExit(f"{jobs[i]['id']}: {str(e)[:400]}")
+                out[i] = Image.open(io.BytesIO(page.locator("#c").screenshot(type="png"))).convert("RGB")
+            page.close()
         browser.close()
     return out
 

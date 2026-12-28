@@ -346,7 +346,7 @@ function draw(t) {
   S[s.type](k, d, cue, s.data || {}, s);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) { ctx.globalAlpha = LK.name ? LK.vig ?? .5 : 1; ctx.drawImage(G.vig, 0, 0, F.w, F.h); ctx.globalAlpha = 1; }
   const cut = i > 0 ? k : 9; if (LK.cut) { if (cut < .3 && s.type === 'toon') { ctx.save(); LK.cut(KIT, cut, i * 3 + 1); ctx.restore(); } } else if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, F.w, F.h); }   // a flash on the cut
-  if (LK.post) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.save(); LK.post(KIT, t); ctx.restore(); }
+  if (LK.post && !HOOPS.bare) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.save(); LK.post(KIT, t); ctx.restore(); }
   captions(t);
 }
 window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; F = tl.wide ? WIDE : TALL; Object.assign(C, tl.theme || {}); build(); }, draw };
