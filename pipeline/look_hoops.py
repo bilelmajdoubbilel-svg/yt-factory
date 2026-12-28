@@ -288,6 +288,9 @@ def main(script_path, build_dir, channel_path):
     for spec, sc in zip(script["scenes"], tl["scenes"]):
         sc["data"] = {"shots": [expand(x, wardrobe(script)) for x in spec["shots"]], **({"when": spec["when"]} if spec.get("when") else {})} if "shots" in spec else spec.get("data", {})
         sc["type"] = "toon" if "shots" in spec else sc.get("type", spec.get("type"))
+    words = (script.get("thumbnail") or {}).get("words")
+    if not wide and words and "shots" in script["scenes"][0] and script.get("hook") != 0:   # "hook": 0 in a script opens without them
+        tl["scenes"][0]["data"]["hook"] = [w if isinstance(w, list) else [w, "white"] for w in words]
     tl["scenes"][-1]["duration"] = round(total - tl["scenes"][-1]["start"], 3)
     groups = C.caption_groups(tl, *((7, 40) if wide else (3, 15)))
     data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {}), "wide": wide, "id": script["id"]}
