@@ -83,6 +83,9 @@ def main():
         me = right_channel(cfg, h)
         pic, gap = whose(me["snippet"]["thumbnails"]["medium"]["url"])
         print(f"{c}: {me['snippet']['title']} shows the profile picture of: {pic} (difference {gap})" + ("" if pic == c else "  <-- WRONG"))
+        now = requests.get(f"{API}/youtube/v3/channels", params={"part": "brandingSettings", "mine": "true"}, headers=h, timeout=30).json()["items"][0]["brandingSettings"]
+        text = now.get("channel", {}).get("description", "")
+        print(f"   cover: {'yes' if now.get('image', {}).get('bannerExternalUrl') else 'NONE'}; about text: {'ours' if text == cfg.get('about') else repr(text[:160])}")
         if c in a.cover:
             scopes = requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": token}, timeout=30).json().get("scope", "")
             print("   allowed to:", " ".join(s.rsplit("/", 1)[-1] for s in scopes.split()))
