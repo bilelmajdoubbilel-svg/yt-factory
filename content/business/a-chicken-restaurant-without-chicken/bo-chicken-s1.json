@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-chicken-s1",
+ "title": "KFC Runs Out of CHICKEN. People Call the Police! #shorts",
+ "summary": "In February 2018 KFC switched its delivery company in Britain, and about 750 of 900 restaurants had to close because no chicken arrived. The apology became one of the most famous ads of the decade.",
+ "tags": ["kfc", "kfc chicken shortage", "fast food", "business stories", "best apology ever", "funny business", "true story"],
+ "sources": [
+  "750 of about 900 closed, the new delivery company, the empty bucket, 'It's not ideal', the awards (AOL): https://www.aol.com/articles/kfc-turned-massive-chicken-shortage-174148176.html",
+  "The police post, trucks waiting up to 10 hours at one warehouse (Yahoo): https://uk.style.yahoo.com/police-urge-people-stop-calling-214525971.html"
+ ],
+ "thumbnail": {"words": [["NO CHICKEN", "white"], ["AT KFC?!", "yellow"]], "colors": ["#C2322B", "#2A0806"], "items": [["chbucket", {"x": 190, "y": -265, "s": 1.15}], ["cu", {"x": -190, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "cu": {"base": "man", "c1": "#F2B632", "skin": 0, "hairc": 2, "s": 1.08},
+  "cp": {"base": "man", "c1": "#26305E", "leg": "#26305E", "hat": "police", "skin": 2, "hairc": 0, "s": 1.08},
+  "wk": {"base": "woman", "c1": "#C2322B", "skin": 1, "hairc": 1, "hat": "cap", "hatc": "#C2322B"},
+  "dr": {"base": "man", "c1": "#3A6A8A", "skin": 3, "hairc": 0, "hat": "cap", "hatc": "#26305E"},
+  "ad": {"base": "suit", "c1": "#26232F", "tie": "#D8262E", "hairc": 5, "glasses": 1, "s": 1.08}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A chicken restaurant runs out of chicken. And people call the police!", "shots": [
+    {"bg": {"place": "street"}, "hit": ["out", "police"], "snd": [["cc0:error-buzz-soft", "out", 0.8], ["cc0:notification-1", "police", 0.8]], "items": [
+     ["store", {"x": 190, "y": -30, "s": 0.95, "label": "KFC", "col": "#C2322B"}],
+     ["cu", {"x": -230, "s": 1.12, "pose": [[0, "stand"], ["out", "omg"], ["police", "phone"]], "face": [[0, "happy"], ["out", "shock"], ["police", "yell"]]}],
+     ["text", {"s": "NO CHICKEN?!", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "out", "to": "police"}],
+     ["text", {"s": "HELLO, POLICE?", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "police"}]]}]},
+  {"type": "toon", "narration": "And the police really have to post: please stop calling us. This is not a police matter!", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "hit": "stop", "snd": [["cc0:beep-short", "really", 0.7]], "items": [
+     ["table", {"x": 120, "y": 0, "w": 560, "h": 230}],
+     ["phone", {"x": 130, "y": -252, "s": 0.7, "ring": 1}],
+     ["cp", {"x": -210, "s": 1.12, "pose": [[0, "phone"], ["stop", "cover"]], "face": [[0, "tired"], ["stop", "angry"]]}],
+     ["text", {"s": "STOP CALLING!", "x": 0, "y": -1110, "px": 160, "col": "bad", "pop": 1, "at": "stop"}]]}]},
+  {"type": "toon", "narration": "KFC has just switched to a new delivery company. And then, nothing works. The trucks pile up in front of one single warehouse. Some drivers wait ten hours!", "when": "BRITAIN, FEBRUARY 2018", "shots": [
+    {"bg": {"place": "road", "time": "day", "snow": 0}, "one": 1, "snd": [["cc0:error-1", "nothing", 0.7], ["cc0:clock-tick", "ten", 0.8]], "items": [
+     ["truck", {"x": 280, "y": -90, "s": 0.62}],
+     ["truck", {"x": 60, "y": -30, "s": 0.78, "at": "pile"}],
+     ["dr", {"x": -290, "s": 1.04, "pose": [[0, "stand"], ["ten", "shrug"]], "face": [[0, "flat"], ["ten", "tired"]]}],
+     ["text", {"s": "NEW COMPANY", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "new", "to": "nothing"}],
+     ["text", {"s": "STUCK!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "pile", "to": "ten"}],
+     ["text", {"s": "10 HOURS", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "One store after another goes dark. Out of nine hundred, about seven hundred fifty are closed. Five out of six!", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "one": 1, "snd": [["cc0:switch-1", "dark", 0.9], ["cc0:stamp-thud", "seven", 0.9]], "items": [
+     ["store", {"x": 0, "y": -30, "s": 1.1, "label": "CLOSED", "col": "#4A4F5E", "dark": 1}],
+     ["wk", {"x": -330, "s": 0.98, "pose": "shrug", "face": "sad"}],
+     ["text", {"s": "750 CLOSED", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "seven", "to": "five"}],
+     ["text", {"s": "5 OUT OF 6!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "five"}]]}]},
+  {"type": "toon", "narration": "So what do you do? Send in the lawyers? KFC buys a whole page in the newspaper. An empty bucket. And on it, their own three letters. In the wrong order! Figure it out yourself.", "shots": [
+    {"bg": {"place": "office"}, "snd": [["cc0:question", "lawyers", 0.7], ["cc0:paper-rip", "newspaper", 0.7], ["cc0:stinger-pizzicato-short", "wrong", 0.8]], "items": [
+     ["ad", {"x": -230, "s": 1.12, "pose": [[0, "think"], ["buys", "point"], ["wrong", "shrug"]], "face": [[0, "focus"], ["buys", "smug"], ["wrong", "shy"]]}],
+     ["chbucket", {"x": 200, "y": -160, "s": 1.05, "at": "empty", "pop": 1}],
+     ["text", {"s": "LAWYERS?", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "lawyers", "to": "buys"}],
+     ["text", {"s": "3 LETTERS...", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "three", "to": "figure"}],
+     ["text", {"s": "OOPS!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "figure"}]]}]},
+  {"type": "toon", "narration": "Below it, it says: a chicken restaurant without any chicken. It's not ideal. And the whole country laughs. With them!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C2322B", "#2A0806"]}, "snd": [["cc0:stinger-pizzicato-short", "ideal", 0.7]], "items": [
+     ["cu", {"x": -210, "s": 1.12, "pose": [[0, "read"], ["laughs", "arms"]], "face": [[0, "focus"], ["laughs", "happy"]]}],
+     ["cp", {"x": 230, "s": 1.06, "flip": 1, "pose": [[0, "cross"], ["laughs", "hips"]], "face": [[0, "flat"], ["laughs", "happy"]]}],
+     ["text", {"s": "NOT IDEAL.", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "ideal", "to": "laughs"}],
+     ["text", {"s": "HA HA HA!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "laughs"}]]}]},
+  {"type": "toon", "narration": "Honestly? Best apology ever. No excuses, one joke, sorry. It even won awards. For having no chicken!", "shots": [
+    {"bg": {"place": "hall"}, "hit": "awards", "snd": [["cc0:stinger-fanfare-short", "awards", 0.8]], "items": [
+     ["award", {"x": 200, "y": 0, "s": 1.2, "at": "awards", "pop": 1}],
+     ["ad", {"x": -190, "s": 1.14, "pose": [[0, "stand"], ["awards", "arms"]], "face": [[0, "shy"], ["awards", "yell"]]}],
+     ["confetti", {"at": "awards"}],
+     ["text", {"s": "SORRY!", "x": 0, "y": -1110, "px": 295, "col": "cap", "pop": 1, "at": "sorry", "to": "awards"}],
+     ["text", {"s": "AWARDS?!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "awards"}]]}]}
+ ]
+}
