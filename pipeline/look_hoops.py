@@ -12,6 +12,7 @@ import random
 import re
 import shutil
 import sys
+import zlib
 from pathlib import Path
 
 import numpy as np
@@ -152,7 +153,48 @@ def wardrobe(script):
         if o.get("base") and o["base"] not in cast:
             raise SystemExit(f"cast {name}: no outfit called {o['base']}")
         cast[name] = {**cast.get(o.get("base"), {}), **o}
+    dress(script, cast)
     return cast
+
+
+PLAIN = ("num", "chest", "suit", "tie", "crest", "buttons", "vstripes", "hstripes", "band", "sash", "apron", "gown", "scarf", "pads", "fat", "top", "gloveN", "gloveF", "hat2")
+
+
+def dress(script, cast):
+    """Give every person of a story an own haircut and own clothes, so nobody looks like the next one. What a script says itself always wins.
+
+    The choice hangs on the story's id: the same story always gets the same people. Stories from before 1965 wear shirts, waistcoats and partings."""
+    years = [int(y) for sc in script["scenes"] for y in re.findall(r"\b(1[0-9]{3}|20[0-9]{2})\b", str(sc.get("when") or (sc.get("data") or {}).get("when") or ""))]
+    old = bool(years) and min(years) < 1965
+    pick = random.Random(zlib.crc32(script["id"].encode()))
+
+    def bag(things):                                      # like drawing from a bag: every kind once before any comes twice
+        left = []
+        while True:
+            left = left or pick.sample(things, len(things))
+            yield left.pop()
+    men, women, tops = bag([0, 4, 1, 0] if old else [0, 1, 2, 3, 4, 5, 6]), bag(["", "bun", "locks"] if old else ["", "bun", "pony", "bob", "locks"]), \
+        bag(["shirt", "vest", ""] if old else ["hoodie", "jacket", "shirt", "stripes", "vest", "knit", "pocket", ""])
+    shots = [set(re.findall(r'"([\w-]+)"', json.dumps(x.get("items", [])))) for sc in script["scenes"] for x in sc.get("shots", [])]
+    known = []                                            # (name, what they look like, hair, clothes) of everybody dressed so far
+    for name, o in script.get("cast", {}).items():
+        base, c = (o if isinstance(o, str) else o.get("base")), cast[name]
+        own = o if isinstance(o, dict) else {}
+        if c.get("hair") or c.get("long") or c.get("gown"):
+            continue
+        me = (base == "woman", c.get("skin"), c.get("hairc"), c.get("c1"))
+        # the same skin and hair, and never in one picture together (or the same shirt too): the same person, younger or in other clothes
+        twin = next((k for k in known if k[1][:3] == me[:3] and (k[1] == me or not any({name, k[0]} <= x for x in shots))), None)
+        hair = top = None
+        if base == "woman" and "hat" not in own:
+            hair = twin[2] if twin and twin[2] is not None else next(women)
+            c.update({"bun": {"hat": "bun"}, "locks": {"hat": None, "long": 2}, "pony": {"hat": None, "back2": "pony"}, "bob": {"hat": None, "back2": "bob"}}.get(hair, {}))
+        elif base != "woman" and c.get("hat") in (None, "", "headset") and "hv" not in own:
+            calm = bool(c.get("suit") or c.get("hairc") == 5)  # no spikes over a suit or on grey hair
+            hair = c["hv"] = twin[2] if twin and twin[2] is not None else next(h for h in men if not calm or h in (0, 1, 2, 4))
+        if base in ("man", "man2", "woman") and "leg" not in own and not any(c.get(k) for k in PLAIN):
+            top = c["top"] = twin[3] if twin and twin[1] == me and twin[3] is not None else next(tops)
+        known.append((name, me, hair, top))
 
 
 PLACE_WORDS = {"snow": ("snow", 1), "window": ("window", 260), "panels": ("panels", 1), "lockers": ("lockers", "#4A6FA0"), "outdoor": ("outdoor", 1),
