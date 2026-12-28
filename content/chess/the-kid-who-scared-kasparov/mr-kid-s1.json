@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-kid-s1",
+ "title": "A 13-Year-Old Almost BEAT Garry Kasparov #shorts",
+ "summary": "In March 2004 Garry Kasparov, the number one in the world, played a 13-year-old boy in Reykjavik and was lucky to get a draw. The boy was Magnus Carlsen.",
+ "tags": ["magnus carlsen", "garry kasparov", "chess prodigy", "reykjavik 2004", "chess stories", "child prodigy", "true story"],
+ "sources": [
+  "Reykjavik 2004, 25 minutes, lucky to escape, the second game (ChessBase): https://en.chessbase.com/post/boy-meets-beast-in-reykjavik",
+  "13 years old, close to beating Kasparov (The Week in Chess): https://theweekinchess.com/malcolmpein/13-year-old-magnus-carlsen-close-to-beating-kasparov"
+ ],
+ "thumbnail": {"words": [["AGE 13", "yellow"], ["VS. NO. 1", "white"]], "colors": ["#2E6A8A", "#071A24"], "items": [["kd", {"x": -210, "s": 0.86, "pose": "cross", "face": "smug"}], ["gk", {"x": 190, "flip": 1, "pose": "omg", "face": "shock"}]]},
+ "cast": {
+  "gk": {"base": "suit", "c1": "#5A4A3A", "tie": "#D8262E", "hairc": 0, "s": 1.12},
+  "kd": {"base": "man", "c1": "#D8262E", "leg": "#26305E", "skin": 0, "hairc": 3, "s": 0.74},
+  "mc": {"base": "suit", "c1": "#26232F", "tie": "#5CC8FF", "hairc": 1, "s": 1.1},
+  "f1": {"base": "suit", "c1": "#3A6A8A", "tie": "#F4F6FB", "hairc": 2}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The best chess player in the world is sweating. Because of a kid. He's thirteen!", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "kid", "snd": [["cc0:pop-2", "kid", 0.9], ["cc0:question", "thirteen", 0.7]], "items": [
+     ["gk", {"x": 220, "s": 1.12, "flip": 1, "pose": [[0, "think"], ["kid", "omg"]], "face": [[0, "worry"], ["kid", "shock"]]}],
+     ["kd", {"x": -240, "s": 0.8, "pose": [[0, "stand"], ["thirteen", "cross"]], "face": "smug", "at": "kid", "pop": 1}],
+     ["text", {"s": "NUMBER 1", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "best", "to": "kid"}],
+     ["text", {"s": "13?!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "thirteen"}]]}]},
+  {"type": "toon", "narration": "Iceland, {2004|two thousand four}. Garry Kasparov, number one for twenty years. And across from him sits a boy from Norway.", "shots": [
+    {"bg": {"place": "chesshall"}, "snd": [["cc0:clock-tick", "across", 0.7]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 420, "h": 260}],
+     ["chessboard", {"x": 0, "y": -400, "w": 200, "pos": {"a2": "P", "b2": "P", "c2": "P", "d2": "P", "e2": "P", "f2": "P", "g2": "P", "h2": "P", "a7": "p", "b7": "p", "c7": "p", "d7": "p", "e7": "p", "f7": "p", "g7": "p", "h7": "p", "a1": "R", "b1": "N", "c1": "B", "d1": "Q", "e1": "K", "f1": "B", "g1": "N", "h1": "R", "a8": "r", "b8": "n", "c8": "b", "d8": "q", "e8": "k", "f8": "b", "g8": "n", "h8": "r"}}],
+     ["gk", {"x": 310, "s": 1.08, "flip": 1, "pose": "think", "face": "angry"}],
+     ["kd", {"x": -300, "s": 0.78, "pose": [[0, "think"], ["norway", "wave"]], "face": "happy"}],
+     ["text", {"s": "KASPAROV", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "garry", "to": "boy"}],
+     ["text", {"s": "A BOY!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "boy"}]]}]},
+  {"type": "toon", "narration": "Twenty-five minutes for each player. And the kid attacks! Kasparov has to defend himself. Against a child!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2E6A8A", "#071A24"]}, "hit": "attacks", "snd": [["cc0:whoosh-short", "attacks", 0.9], ["cc0:stinger-hit-short", "child", 0.7]], "items": [
+     ["kd", {"x": -240, "s": 0.82, "pose": [[0, "stand"], ["attacks", "point"]], "face": [[0, "focus"], ["attacks", "yell"]]}],
+     ["gk", {"x": 220, "s": 1.1, "flip": 1, "pose": [[0, "cross"], ["attacks", "push"], ["child", "omg"]], "face": [[0, "flat"], ["attacks", "worry"], ["child", "shock"]]}],
+     ["text", {"s": "ATTACK!", "x": 0, "y": -1110, "px": 245, "col": "good", "pop": 1, "at": "attacks"}]]}]},
+  {"type": "toon", "narration": "The boy could even win! But the clock is ticking, and he can't find the way. It's a draw. Kasparov was lucky!", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "draw", "snd": [["cc0:clock-tick", "clock", 0.9], ["cc0:success-bell", "draw", 0.7]], "items": [
+     ["clock", {"x": 0, "y": -520, "size": 170}],
+     ["kd", {"x": -280, "s": 0.8, "pose": [[0, "think"], ["draw", "shrug"]], "face": [[0, "focus"], ["draw", "happy"]]}],
+     ["gk", {"x": 280, "s": 1.06, "flip": 1, "pose": [[0, "think"], ["lucky", "cover"]], "face": "worry"}],
+     ["text", {"s": "1/2 : 1/2", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "draw"}]]}]},
+  {"type": "toon", "narration": "Game two? Now Kasparov is wide awake, and he crushes him. Too bad, kid!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#D83A3A", "#5A0A14"]}, "hit": "crushes", "snd": [["cc0:dry-thud", "crushes", 0.9]], "items": [
+     ["gk", {"x": 220, "s": 1.1, "flip": 1, "pose": [[0, "cross"], ["crushes", "swing"]], "face": "angry"}],
+     ["kd", {"x": -240, "s": 0.8, "pose": [[0, "stand"], ["crushes", "cover"], ["bad", "cross"]], "face": [[0, "worry"], ["crushes", "sad"], ["bad", "angry"]]}],
+     ["text", {"s": "REVENGE!", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "crushes"}]]}]},
+  {"type": "toon", "narration": "And the boy's name? Magnus Carlsen! Six years later, he's number one himself.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": ["magnus", "six"], "snd": [["cc0:stinger-energetic-hit", "magnus", 0.8], ["cc0:success-1", "six", 0.8]], "items": [
+     ["kd", {"x": -120, "s": 0.86, "pose": "arms", "face": "yell", "to": "six"}],
+     ["mc", {"x": 0, "s": 1.16, "pose": "arms", "face": "yell", "at": "six", "pop": 1}],
+     ["confetti", {"at": "six"}],
+     ["text", {"s": "MAGNUS!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "magnus", "to": "number"}],
+     ["text", {"s": "NUMBER 1", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "number"}]]}]},
+  {"type": "toon", "narration": "So be nice to the small kid at the board. It could be the next champion. And someday you'll tell everybody:", "shots": [
+    {"bg": {"place": "chesshall"}, "snd": [["cc0:pop-1", "small", 0.7]], "items": [
+     ["f1", {"x": 200, "s": 1.08, "flip": 1, "pose": [[0, "point"], ["next", "omg"]], "face": [[0, "smug"], ["next", "shock"]]}],
+     ["kd", {"x": -220, "s": 0.8, "pose": "wave", "face": "happy"}],
+     ["text", {"s": "BE NICE!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "nice"}]]},
+    {"at": "someday", "bg": {"place": "chesshall"}, "items": [
+     ["gk", {"x": 220, "s": 1.12, "flip": 1, "pose": "think", "face": "worry"}]]}]}
+ ]
+}

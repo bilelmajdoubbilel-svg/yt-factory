@@ -1,0 +1,77 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-gold-s1",
+ "title": "This Chess Move Made People Throw GOLD at Him #shorts",
+ "summary": "In 1912 Frank Marshall put his queen where three pieces could take it. He said the spectators threw gold coins on the board. His wife did not believe it.",
+ "tags": ["frank marshall", "gold coins game", "levitsky", "chess history", "best chess moves", "chess stories", "legend"],
+ "sources": [
+  "Breslau 1912, the queen on g3, the gold pieces, the wife who disclaims even a shower of pennies, the bets (Wikipedia): https://www.wikipedia.org/wiki/Levitsky_versus_Marshall"
+ ],
+ "thumbnail": {"words": [["1 MOVE.", "white"], ["GOLD RAIN!", "yellow"]], "colors": ["#6A3A8A", "#160A20"], "items": [["fm", {"x": -170, "pose": "arms", "face": "yell"}], ["moneybag", {"x": 220, "y": -265, "s": 1.0}]]},
+ "cast": {
+  "fm": {"base": "suit", "c1": "#5A3A6E", "tie": "#E8B93A", "hairc": 2, "s": 1.12},
+  "lv": {"base": "suit", "c1": "#3A3E4E", "tie": "#D8262E", "hairc": 5, "beard": 1, "s": 1.06},
+  "wf": {"base": "woman", "c1": "#2E9E6B", "skin": 0, "hairc": 1, "long": 2, "s": 1.04},
+  "g1": {"base": "suit", "c1": "#6B4326", "tie": "#F4F6FB", "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "One move. And the people throw gold coins on the chessboard! That's how he tells it.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "gold", "snd": [["cc0:impact-wood-light", "move", 0.9], ["cc0:coins-handful-1", "gold", 0.9]], "items": [
+     ["fm", {"x": -190, "s": 1.12, "pose": [[0, "point"], ["gold", "arms"]], "face": [[0, "focus"], ["gold", "yell"]]}],
+     ["table", {"x": 230, "y": 0, "w": 420, "h": 260}],
+     ["coin", {"x": 60, "y": [["gold", -1300], ["coins+0.0", -300]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["coin", {"x": 108, "y": [["gold", -1340], ["coins+0.12", -330]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["coin", {"x": 156, "y": [["gold", -1380], ["coins+0.24", -360]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["coin", {"x": 204, "y": [["gold", -1420], ["coins+0.36", -300]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["coin", {"x": 252, "y": [["gold", -1460], ["coins+0.48", -330]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["coin", {"x": 300, "y": [["gold", -1500], ["coins+0.6", -360]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["coin", {"x": 348, "y": [["gold", -1540], ["coins+0.72", -300]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["coin", {"x": 396, "y": [["gold", -1580], ["coins+0.84", -330]], "s": 0.6, "a": "$", "at": "gold"}],
+     ["text", {"s": "1 MOVE", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "one", "to": "gold"}],
+     ["text", {"s": "GOLD!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "gold"}]]}]},
+  {"type": "toon", "narration": "{1912|Nineteen twelve}. Frank Marshall from America against Stefan Levitsky from Russia. A pretty normal game. Until move twenty-three.", "shots": [
+    {"bg": {"place": "chesshall"}, "snd": [["cc0:stinger-serious-low", "until", 0.7]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 420, "h": 260}],
+     ["chessboard", {"x": 0, "y": -400, "w": 200, "pos": {"a2": "P", "b2": "P", "c2": "P", "d2": "P", "e2": "P", "f2": "P", "g2": "P", "h2": "P", "a7": "p", "b7": "p", "c7": "p", "d7": "p", "e7": "p", "f7": "p", "g7": "p", "h7": "p", "a1": "R", "b1": "N", "c1": "B", "d1": "Q", "e1": "K", "f1": "B", "g1": "N", "h1": "R", "a8": "r", "b8": "n", "c8": "b", "d8": "q", "e8": "k", "f8": "b", "g8": "n", "h8": "r"}}],
+     ["fm", {"x": -310, "s": 1.06, "pose": "think", "face": "focus"}],
+     ["lv", {"x": 310, "s": 1.03, "flip": 1, "pose": "think", "face": "flat"}],
+     ["text", {"s": "MARSHALL", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "frank", "to": "normal"}],
+     ["text", {"s": "MOVE 23", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "twenty-three"}]]}]},
+  {"type": "toon", "narration": "He takes his queen, the strongest piece. And puts it exactly where three others can take it!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#6A3A8A", "#160A20"]}, "hit": "three", "snd": [["cc0:impact-wood-light", "puts", 1], ["cc0:question", "three", 0.7]], "items": [
+     ["chessboard", {"x": 0, "y": -500, "w": 620, "pos": {"g8": "k", "g3": "q", "f2": "P", "h2": "P", "g1": "K", "f8": "r", "e2": "Q", "a7": "p", "g7": "p", "h7": "p", "a2": "P"}, "hl": ["f2", "h2", "g3"]}],
+     ["text", {"s": "FREE QUEEN?!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "queen"}]]}]},
+  {"type": "toon", "narration": "Take it with one pawn? Checkmate. With the other pawn? Checkmate, too! Don't take it? Also lost. Every way is wrong!", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": ["checkmate", "checkmate#2"], "snd": [["cc0:error-1", "checkmate", 0.8], ["cc0:error-2", "checkmate#2", 0.8]], "items": [
+     ["lv", {"x": -190, "s": 1.12, "pose": [[0, "think"], ["every", "omg"]], "face": [[0, "worry"], ["every", "scream"]]}],
+     ["chessman", {"kind": "q", "x": 230, "y": 0, "s": 1.4, "col": "#26232F"}],
+     ["text", {"s": "CHECKMATE", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "checkmate", "to": "checkmate#2"}],
+     ["text", {"s": "CHECKMATE!!", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "checkmate#2", "to": "every"}],
+     ["text", {"s": "NO WAY OUT", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "every"}]]}]},
+  {"type": "toon", "narration": "Levitsky looks at the board. And gives up.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "gives", "snd": [["cc0:downlifter-2s", "gives", 0.7]], "items": [
+     ["lv", {"x": 0, "s": 1.16, "pose": [[0, "think"], ["gives", "up"]], "face": [[0, "shock"], ["gives", "sad"]]}],
+     ["text", {"s": "I GIVE UP.", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "gives"}]]}]},
+  {"type": "toon", "narration": "Then, Marshall says, they showered him with gold! His wife says: gold? I didn't even see pennies!", "shots": [
+    {"bg": {"place": "chesshall"}, "snd": [["cc0:coins-handful-2", "gold", 0.8], ["cc0:pop-1", "pennies", 0.8]], "items": [
+     ["fm", {"x": -220, "s": 1.08, "pose": [[0, "arms"], ["wife", "shrug"]], "face": [[0, "yell"], ["wife", "shy"]]}],
+     ["wf", {"x": 230, "s": 1.04, "flip": 1, "pose": [[0, "cross"], ["pennies", "shrug"]], "face": "flat", "at": "wife"}],
+     ["coin", {"x": -420, "y": [["gold", -1200], ["end", -60]], "s": 0.55, "a": "$", "at": "gold", "to": "wife"}],
+     ["coin", {"x": -310, "y": [["gold", -1230], ["end", -60]], "s": 0.55, "a": "$", "at": "gold", "to": "wife"}],
+     ["coin", {"x": -200, "y": [["gold", -1260], ["end", -60]], "s": 0.55, "a": "$", "at": "gold", "to": "wife"}],
+     ["coin", {"x": -90, "y": [["gold", -1290], ["end", -60]], "s": 0.55, "a": "$", "at": "gold", "to": "wife"}],
+     ["coin", {"x": 20, "y": [["gold", -1320], ["end", -60]], "s": 0.55, "a": "$", "at": "gold", "to": "wife"}],
+     ["text", {"s": "GOLD!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "gold", "to": "wife"}],
+     ["text", {"s": "NO PENNIES!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "pennies"}]]}]},
+  {"type": "toon", "narration": "Maybe it was just paid bets. Nobody knows! But the move is real, and you can still play through it today. Isn't it worth gold? Because:", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A6A1C", "#241803"]}, "snd": [["cc0:success-bell", "real", 0.7]], "items": [
+     ["glow", {"x": 0, "y": -320, "size": 560, "col": "255,235,150"}],
+     ["chessman", {"kind": "q", "x": 0, "y": 0, "s": 1.9, "col": "#26232F"}],
+     ["text", {"s": "STILL REAL!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "real"}]]},
+    {"at": "worth", "bg": {"place": "chesshall"}, "items": [
+     ["fm", {"x": -190, "s": 1.12, "pose": "point", "face": "focus"}],
+     ["table", {"x": 230, "y": 0, "w": 420, "h": 260}]]}]}
+ ]
+}
