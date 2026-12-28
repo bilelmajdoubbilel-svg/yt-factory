@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-wrist-s1",
+ "title": "With Him: 6 Wins. Without Him: ONE. All Because of an Arm. #shorts",
+ "summary": "In July 2023 Faker had to stop because of his arm. T1 were 6-2 before and won one of eight without him. In August he returned, in November T1 were world champions.",
+ "tags": ["league of legends", "faker", "t1", "arm injury", "worlds 2023", "lck", "lol stories"],
+ "sources": [
+  "The break from 5 July, substitute Poby, five losses in a row ended (GGRecon): https://www.ggrecon.com/articles/faker-comeback-ends-t1-loss-streak-before-lck-playoffs/",
+  "6-2 before, 1-7 without him (Dot Esports): https://dotesports.com/?p=903901",
+  "3-0 against Weibo Gaming in Seoul on 19 November 2023, first title since 2016 (Sportskeeda): https://sportskeeda.com/pop-culture/who-t1-s-faker-all-need-know-league-legends-worlds-2023-championship-winner"
+ ],
+ "thumbnail": {"words": [["WITH HIM: 6", "yellow"], ["WITHOUT: 1", "red"]], "colors": ["#A61C24", "#1E0406"], "items": [["fk", {"x": -190, "pose": "grab", "face": "hurt"}], ["dr", {"x": 210, "flip": 1, "pose": "read", "face": "shock", "s": 1.0}]]},
+ "cast": {
+  "fk": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "glasses": 1, "s": 1.14},
+  "po": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 1, "hairc": 1, "s": 1.0},
+  "t3": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 1, "hairc": 0},
+  "t4": {"base": "man", "c1": "#D8262E", "leg": "#26232F", "hat": "headset", "num": "4", "numc": "#F4F6FB", "skin": 1, "hairc": 1},
+  "dr": {"base": "doctor", "skin": 1, "hairc": 0, "s": 1.08},
+  "en": {"base": "man", "c1": "#3FA05A", "leg": "#26232F", "hat": "headset", "num": "7", "numc": "#F4F6FB", "skin": 1, "hairc": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "One arm hurts. And suddenly, the best team in the country can't win anymore!", "shots": [
+    {"bg": {"place": "den"}, "hit": "hurts", "snd": [["cc0:error-buzz-soft", "hurts", 0.9], ["cc0:downlifter-2s", "can't", 0.7]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.9, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "map"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["fk", {"x": -190, "s": 1.14, "pose": [[0, "hold"], ["hurts", "grab"]], "face": [[0, "focus"], ["hurts", "hurt"]]}],
+     ["text", {"s": "OUCH!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "hurts", "to": "suddenly"}],
+     ["text", {"s": "GAME OVER?", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "can't"}]]}]},
+  {"type": "toon", "narration": "With him: six wins, two losses. T1 is flying. And at the wheel sits Faker, ten years in the business.", "when": "SEOUL, SUMMER 2023", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:success-1", "wins", 0.8]], "items": [
+     ["t3", {"x": -290, "s": 1.0, "pose": "arms", "face": "happy"}],
+     ["fk", {"x": 20, "s": 1.14, "pose": "point", "face": "smug"}],
+     ["t4", {"x": 330, "s": 1.0, "pose": "arms", "face": "happy"}],
+     ["text", {"s": "WITH HIM", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "to": "t1"}],
+     ["text", {"s": "6 : 2", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "t1"}]]}]},
+  {"type": "toon", "narration": "Then the doctor says: break. Now! In comes Poby, from the second team. Good luck, kid.", "shots": [
+    {"bg": {"place": "office"}, "snd": [["cc0:stamp-thud", "break", 0.9]], "items": [
+     ["dr", {"x": -230, "s": 1.08, "pose": [[0, "read"], ["break", "point"]], "face": [[0, "focus"], ["break", "yell"]]}],
+     ["fk", {"x": 200, "s": 1.12, "flip": 1, "pose": [[0, "grab"]], "face": "sad"}],
+     ["text", {"s": "BREAK!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "break"}]]},
+    {"at": "comes", "bg": {"place": "esport"}, "snd": [["cc0:pop-1", "comes", 0.8]], "items": [
+     ["po", {"x": 0, "s": 1.12, "pose": [[0, "walk"], ["luck", "shiver"]], "face": [[0, "shy"], ["luck", "worry"]]}],
+     ["text", {"s": "ME?!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Without him: lost. Lost. Lost! One win in eight matches. The same team. The same game. Only one chair is different.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "one", "one": 1, "snd": [["cc0:error-1", "lost", 0.9], ["cc0:error-1", "lost#2", 0.9], ["cc0:error-1", "lost#3", 0.9]], "items": [
+     ["t3", {"x": -290, "s": 1.0, "pose": "omg", "face": "sad"}],
+     ["po", {"x": 20, "s": 1.06, "pose": "down", "face": "sad"}],
+     ["t4", {"x": 330, "s": 1.0, "pose": "omg", "face": "shock"}],
+     ["dark", {"v": 0.3}],
+     ["text", {"s": "WITHOUT", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "to": "one"}],
+     ["text", {"s": "1 : 7", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "one"}]]},
+    {"at": "chair", "bg": {"place": "den"}, "snd": [["cc0:tick-soft", "chair", 0.8]], "items": [
+     ["gchair", {"x": 0, "y": 0, "s": 1.5}],
+     ["text", {"s": "HIS CHAIR", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1}]]}]},
+  {"type": "toon", "narration": "Do the math: with him, they win three out of four. Without him, one out of eight. That's what one man's worth!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#A61C24", "#1E0406"]}, "snd": [["cc0:calculator-keys", "math", 0.8], ["cc0:success-bell", "three", 0.7], ["cc0:error-buzz-soft", "without", 0.8]], "items": [
+     ["fk", {"x": 0, "s": 1.14, "pose": [[0, "cross"], ["worth", "point"]], "face": [[0, "flat"], ["worth", "smug"]]}],
+     ["text", {"s": "75%", "x": 0, "y": -1110, "px": 340, "col": "good", "pop": 1, "at": "three", "to": "without"}],
+     ["text", {"s": "12%", "x": 0, "y": -1110, "px": 340, "col": "bad", "pop": 1, "at": "without", "to": "worth"}],
+     ["text", {"s": "ONE MAN!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "worth"}]]}]},
+  {"type": "toon", "narration": "After four weeks, he's back. First match: won! And in November, in front of the home crowd, T1 takes the world title. For the first time in seven years.", "shots": [
+    {"bg": {"place": "esport"}, "snd": [["crowd", "won", 0.8]], "items": [
+     ["fk", {"x": [["start", -620], ["back", -60], ["end", -60]], "s": 1.14, "pose": [[0, "run"], ["won", "arms"]], "face": [[0, "focus"], ["won", "scream"]]}],
+     ["text", {"s": "HE'S BACK!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "back", "to": "won"}],
+     ["text", {"s": "WON!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "won"}]]},
+    {"at": "november", "bg": {"place": "esport"}, "hit": "title", "snd": [["cc0:stinger-win-brass", "title", 0.9]], "items": [
+     ["t3", {"x": -300, "s": 0.98, "pose": "cheer", "face": "scream"}],
+     ["fk", {"x": -20, "s": 1.12, "pose": "arms", "face": "scream"}],
+     ["trophy", {"x": 290, "y": 0, "s": 1.15}],
+     ["confetti", {}],
+     ["text", {"s": "CHAMPIONS!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "title"}]]}]},
+  {"type": "toon", "narration": "So be nice to your wrist. You never know who's counting on it.", "shots": [
+    {"bg": {"place": "room"}, "snd": [["cc0:success-chime", "nice", 0.7]], "items": [
+     ["dr", {"x": -190, "s": 1.1, "pose": [[0, "point"]], "face": "happy"}],
+     ["fk", {"x": 200, "s": 1.12, "flip": 1, "pose": [[0, "wave"]], "face": "happy"}],
+     ["text", {"s": "BE NICE!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "nice"}]]}]}
+ ]
+}
