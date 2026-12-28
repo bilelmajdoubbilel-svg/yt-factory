@@ -1,1 +1,710 @@
-{"format": "short", "channel": "politics", "mood": "tension", "id": "rp-phone-s1", "title": "The Red Phone in the White House? It NEVER Existed. #shorts", "summary": "The famous hotline between Washington and Moscow was agreed on 20 June 1963, after the Cuban missile crisis. It was never a red telephone: it was a teletype, later a fax, and since 2008 it has been email.", "tags": ["red phone", "white house", "kremlin", "cold war", "hotline", "1963", "history", "world politics"], "sources": ["Nearly 12 hours for one message, the first test, the bulldozer, the plough, fax in 1986, email since 2008 (Wikipedia): https://en.wikipedia.org/wiki/Moscow%E2%80%93Washington_hotline", "There never was a red phone, what the tests say, no Winnie the Pooh (Smithsonian): https://www.smithsonianmag.com/history/there-never-was-such-a-thing-as-a-red-phone-in-the-white-house-1129598/"], "cast": {"pr": {"base": "suit", "c1": "#26305E", "tie": "#C2322B", "hairc": 1, "s": 1.12}, "op": {"base": "cop", "c1": "#5A6E3E", "leg": "#4A5A34", "hat": "cap", "hatc": "#4A5A34", "skin": 0, "s": 1.1}, "ru": {"base": "suit", "c1": "#5A4A3E", "tie": "#C2322B", "hairc": 5, "s": 1.1}, "fm": {"base": "man", "c1": "#3F6FA8", "leg": "#3F6FA8", "skin": 0, "hairc": 2, "hat": "flat", "hatc": "#6B4A2E", "s": 1.06}}, "thumbnail": {"words": [["THE RED PHONE", "white"], ["IS A LIE", "red"]], "colors": ["#26305E", "#070A18"], "items": [["redphone", {"x": 190, "y": -330, "s": 1.15}], ["pr", {"x": -190, "pose": "point", "face": "shock"}]]}, "scenes": [{"type": "toon", "narration": "You know the red phone that's supposed to stop a nuclear war? It never existed!", "shots": [{"bg": {"place": "office"}, "hit": "never", "snd": [["ring", 0, 0.8], ["cc0:error-buzz-soft", "never", 0.9]], "items": [["table", {"x": 0, "y": 0, "w": 700, "h": 250}], ["redphone", {"x": 120, "y": -250, "s": 1.0, "ring": 1, "to": "never"}], ["pr", {"x": -230, "s": 1.12, "pose": [[0, "point"], ["never", "omg"]], "face": [[0, "focus"], ["never", "shock"]]}], ["text", {"s": "RING!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "to": "never"}], ["text", {"s": "FAKE!", "x": 0, "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "never"}]]}]}, {"type": "toon", "narration": "What's really there is much weirder. And a farmer once plowed right through it!", "shots": [{"bg": {"place": "farm"}, "snd": [["cc0:paper-rip", "right", 1]], "items": [["tractor", {"x": [["start", -420], ["end", 300]], "y": 0, "s": 1.0, "roll": 6}], ["bolt", {"x": 60, "y": -300, "s": 0.7, "at": "right"}], ["text", {"s": "SNAP!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "right"}]]}]}, {"type": "toon", "narration": "The Soviet leader writes to the American president. And it takes almost twelve hours until the message is decoded! In a nuclear crisis.", "shots": [{"bg": {"place": "office", "time": "night"}, "snd": [["cc0:clock-tick", "twelve", 1]], "items": [["pr", {"x": -150, "s": 1.14, "pose": [[0, "stand"], ["twelve", "think"], ["crisis", "omg"]], "face": [[0, "worry"], ["twelve", "tired"], ["crisis", "scream"]]}], ["clock", {"x": 210, "y": -480, "s": 0.9}], ["text", {"s": "12 HOURS?!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "twelve", "to": "crisis"}], ["text", {"s": "TOO SLOW!", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "crisis"}]]}], "when": "OCTOBER 1962"}, {"type": "toon", "narration": "So they get a direct line. But no phone! You could mishear things. It's a clattering typewriter. And the first message to Moscow: the quick brown fox jumped over the lazy dog's back.", "shots": [{"bg": {"place": "office"}, "snd": [["cc0:keyboard-typing-1s", "typewriter", 1], ["cc0:question", "fox", 0.8]], "items": [["teletype", {"x": 170, "y": 0, "z": 1.0, "s": "THE QUICK|BROWN FOX"}], ["ru", {"x": -210, "s": 1.12, "pose": [[0, "cross"], ["fox", "shrug"]], "face": [[0, "focus"], ["fox", "shock"]]}], ["text", {"s": "NO PHONE!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "no", "to": "quick"}], ["text", {"s": "WHAT FOX?!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "fox"}]]}]}, {"type": "toon", "narration": "They test it every single hour. The Americans send Shakespeare. The Russians send Chekhov. But Winnie the Pooh is off limits. Bear jokes might go down badly.", "shots": [{"bg": {"place": "office", "time": "night"}, "snd": [["cc0:tick-soft", "hour", 0.8], ["cc0:error-buzz-soft", "limits", 0.8]], "items": [["op", {"x": -190, "s": 1.1, "pose": [[0, "hold"], ["bear", "cover"]], "face": [[0, "happy"], ["bear", "shy"]]}], ["book", {"x": 130, "y": -400, "s": 0.32, "at": "shakespeare", "to": "winnie"}], ["bear", {"x": 200, "y": -280, "s": 1.7, "at": "winnie", "pop": 1}], ["text", {"s": "EVERY HOUR", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "hour", "to": "winnie"}], ["text", {"s": "NO BEARS!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "limits"}]]}]}, {"type": "toon", "narration": "And the cable? A Danish bulldozer cuts it. Then a Finnish farmer plows through it. World peace, wrecked by a tractor!", "shots": [{"bg": {"place": "farm"}, "snd": [["cc0:dry-thud", "cuts", 1], ["cc0:paper-rip", "plows", 1]], "items": [["tractor", {"x": 230, "y": 0, "s": 0.9, "roll": 0}], ["fm", {"x": -170, "s": 1.14, "pose": [[0, "stand"], ["finnish", "shrug"], ["wrecked", "cover"]], "face": [[0, "flat"], ["finnish", "shy"], ["wrecked", "worry"]]}], ["text", {"s": "CUT!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "cuts", "to": "finnish"}], ["text", {"s": "CUT AGAIN!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "finnish"}]]}]}, {"type": "toon", "narration": "And today? It's email. So if the world ever ends, the warning might be in the spam folder.", "shots": [{"bg": {"place": "office"}, "snd": [["cc0:notification-1", "email", 1]], "items": [["table", {"x": 150, "y": 0, "w": 520, "h": 240}], ["laptop", {"x": 150, "y": -240, "s": 0.8}], ["pr", {"x": -200, "s": 1.12, "pose": [[0, "stand"], ["spam", "omg"]], "face": [[0, "flat"], ["spam", "scream"]]}], ["text", {"s": "EMAIL?!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "email", "to": "spam"}], ["text", {"s": "CHECK SPAM!", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "spam"}]]}]}]}
+{
+ "format": "short",
+ "channel": "politics",
+ "mood": "tension",
+ "id": "rp-phone-s1",
+ "title": "The Red Phone in the White House? It NEVER Existed. #shorts",
+ "summary": "The famous hotline between Washington and Moscow was agreed on 20 June 1963, after the Cuban missile crisis. It was never a red telephone: it was a teletype, later a fax, and since 2008 it has been email.",
+ "tags": [
+  "red phone",
+  "white house",
+  "kremlin",
+  "cold war",
+  "hotline",
+  "1963",
+  "history",
+  "world politics"
+ ],
+ "sources": [
+  "Nearly 12 hours for one message, the first test, the bulldozer, the plough, fax in 1986, email since 2008 (Wikipedia): https://en.wikipedia.org/wiki/Moscow%E2%80%93Washington_hotline",
+  "There never was a red phone, what the tests say, no Winnie the Pooh (Smithsonian): https://www.smithsonianmag.com/history/there-never-was-such-a-thing-as-a-red-phone-in-the-white-house-1129598/"
+ ],
+ "cast": {
+  "pr": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#C2322B",
+   "hairc": 1,
+   "s": 1.12
+  },
+  "op": {
+   "base": "cop",
+   "c1": "#5A6E3E",
+   "leg": "#4A5A34",
+   "hat": "cap",
+   "hatc": "#4A5A34",
+   "skin": 0,
+   "s": 1.1
+  },
+  "ru": {
+   "base": "suit",
+   "c1": "#5A4A3E",
+   "tie": "#C2322B",
+   "hairc": 5,
+   "s": 1.1
+  },
+  "fm": {
+   "base": "man",
+   "c1": "#3F6FA8",
+   "leg": "#3F6FA8",
+   "skin": 0,
+   "hairc": 2,
+   "hat": "flat",
+   "hatc": "#6B4A2E",
+   "s": 1.06
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "THE RED PHONE",
+    "white"
+   ],
+   [
+    "IS A LIE",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#26305E",
+   "#070A18"
+  ],
+  "items": [
+   [
+    "redphone",
+    {
+     "x": 190,
+     "y": -330,
+     "s": 1.15
+    }
+   ],
+   [
+    "pr",
+    {
+     "x": -190,
+     "pose": "point",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "You know the red phone that's supposed to stop a nuclear war? It never existed!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "never",
+     "snd": [
+      [
+       "ring",
+       0,
+       0.8
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "never",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 700,
+        "h": 250
+       }
+      ],
+      [
+       "redphone",
+       {
+        "x": 120,
+        "y": -250,
+        "s": 1.0,
+        "ring": 1,
+        "to": "never"
+       }
+      ],
+      [
+       "pr",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "never",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "never",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RING!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FAKE!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "What's really there is much weirder. And a farmer once plowed right through it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "farm"
+     },
+     "snd": [
+      [
+       "cc0:paper-rip",
+       "right",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "tractor",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "end",
+          300
+         ]
+        ],
+        "y": 0,
+        "s": 1.0,
+        "roll": 6
+       }
+      ],
+      [
+       "bolt",
+       {
+        "x": 60,
+        "y": -300,
+        "s": 0.7,
+        "at": "right"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SNAP!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "right"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The Soviet leader writes to the American president. And it takes almost twelve hours until the message is decoded! In a nuclear crisis.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "twelve",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "pr",
+       {
+        "x": -150,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "twelve",
+          "think"
+         ],
+         [
+          "crisis",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "twelve",
+          "tired"
+         ],
+         [
+          "crisis",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 210,
+        "y": -480,
+        "s": 0.9
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "12 HOURS?!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "twelve",
+        "to": "crisis"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO SLOW!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "crisis"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "OCTOBER 1962"
+  },
+  {
+   "type": "toon",
+   "narration": "So they get a direct line. But no phone! You could mishear things. It's a clattering typewriter. And the first message to Moscow: the quick brown fox jumped over the lazy dog's back.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "typewriter",
+       1
+      ],
+      [
+       "cc0:question",
+       "fox",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "teletype",
+       {
+        "x": 170,
+        "y": 0,
+        "z": 1.0,
+        "s": "THE QUICK|BROWN FOX"
+       }
+      ],
+      [
+       "ru",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "fox",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fox",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PHONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "no",
+        "to": "quick"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT FOX?!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "fox"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They test it every single hour. The Americans send Shakespeare. The Russians send Chekhov. But Winnie the Pooh is off limits. Bear jokes might go down badly.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "hour",
+       0.8
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "limits",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "op",
+       {
+        "x": -190,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "bear",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "bear",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "book",
+       {
+        "x": 130,
+        "y": -400,
+        "s": 0.32,
+        "at": "shakespeare",
+        "to": "winnie"
+       }
+      ],
+      [
+       "bear",
+       {
+        "x": 200,
+        "y": -280,
+        "s": 1.7,
+        "at": "winnie",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERY HOUR",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "hour",
+        "to": "winnie"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO BEARS!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "bad",
+        "pop": 1,
+        "at": "limits"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the cable? A Danish bulldozer cuts it. Then a Finnish farmer plows through it. World peace, wrecked by a tractor!",
+   "shots": [
+    {
+     "bg": {
+      "place": "farm"
+     },
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "cuts",
+       1
+      ],
+      [
+       "cc0:paper-rip",
+       "plows",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "tractor",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.9,
+        "roll": 0
+       }
+      ],
+      [
+       "fm",
+       {
+        "x": -170,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "finnish",
+          "shrug"
+         ],
+         [
+          "wrecked",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "finnish",
+          "shy"
+         ],
+         [
+          "wrecked",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CUT!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "cuts",
+        "to": "finnish"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CUT AGAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "finnish"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And today? It's email. So if the world ever ends, the warning might be in the spam folder.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:notification-1",
+       "email",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 150,
+        "y": 0,
+        "w": 520,
+        "h": 240
+       }
+      ],
+      [
+       "laptop",
+       {
+        "x": 150,
+        "y": -240,
+        "s": 0.8
+       }
+      ],
+      [
+       "pr",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "spam",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "spam",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EMAIL?!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "email",
+        "to": "spam"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHECK SPAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "spam"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "rp-phone-s1.hotline.mp3",
+  "words": "rp-phone-s1.hotline.words.json",
+  "tempo": 1.0
+ }
+}
