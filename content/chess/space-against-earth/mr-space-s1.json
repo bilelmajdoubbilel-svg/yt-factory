@@ -1,1 +1,772 @@
-{"format": "short", "channel": "chess", "mood": "vintage", "id": "mr-space-s1", "title": "SPACE vs. EARTH. One Chess Game. Who Wins? #shorts", "summary": "On 9 June 1970 two cosmonauts on Soyuz 9 played chess by radio against the ground. After 35 moves and six hours it was a draw.", "tags": ["chess", "space", "cosmonauts", "soyuz 9", "first chess game in space", "chess stories", "true story"], "sources": ["35 moves, six hours, the radio, the day off, the draw (Chess.com): https://www.chess.com/blog/raync910/1970-chess-game-in-space-soyuz-9", "The grooves, no magnets, the joke about the pieces (World Chess Museum of FIDE): https://museum.fide.com/exhibits/the-first-ever-chess-set-to-have-traveled-to-outer-space"], "cast": {"c1": {"base": "man", "c1": "#C9D3E2", "leg": "#C9D3E2", "skin": 0, "hairc": 0, "s": 1.04}, "c2": {"base": "man", "c1": "#C9D3E2", "leg": "#C9D3E2", "skin": 0, "hairc": 3, "s": 1.04}, "g1": {"base": "suit", "c1": "#4A5A3A", "tie": "#26232F", "hairc": 5, "s": 1.06}, "en": {"base": "man", "c1": "#E8B93A", "skin": 0, "hairc": 3, "glasses": 1, "s": 1.06}}, "thumbnail": {"words": [["SPACE", "yellow"], ["VS. EARTH", "white"]], "colors": ["#1E2A6A", "#04061A"], "items": [["globe", {"x": -170, "y": -440, "s": 1.1}], ["chessman", {"x": 180, "y": -290, "s": 1.5, "kind": "n"}]]}, "scenes": [{"type": "toon", "narration": "Space plays chess against Earth. And you won't believe who wins!", "shots": [{"bg": {"place": "plain", "cols": ["#1E2A6A", "#04061A"]}, "hit": "against", "snd": [["cc0:pop-2", "against", 0.8], ["cc0:question", "who", 0.8]], "items": [["globe", {"x": -200, "y": -330, "s": 1.1}], ["c1", {"x": 200, "y": -160, "s": 1.0, "flip": 1, "r": [["start", -8], ["end", 10]], "pose": "think", "face": "focus"}], ["text", {"s": "VS.", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "against", "to": "won't"}], ["text", {"s": "WHO WINS?", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "who"}]]}]}, {"type": "toon", "narration": "The first problem: up there, every pawn floats away!", "shots": [{"bg": {"place": "plain", "cols": ["#1E2A6A", "#04061A"]}, "hit": "floats", "snd": [["cc0:whoosh-soft", "floats", 0.8]], "items": [["c2", {"x": -180, "y": -120, "s": 1.08, "pose": [[0, "hold"], ["floats", "omg"]], "face": [[0, "focus"], ["floats", "shock"]]}], ["chessman", {"x": [["start", 120], ["floats", 120], ["end", 330]], "y": [["start", -420], ["floats", -420], ["end", -940]], "s": 0.8, "kind": "p", "r": [["start", 0], ["end", 160]]}], ["chessman", {"x": [["start", 220], ["floats", 220], ["end", 120]], "y": [["start", -300], ["floats", -300], ["end", -760]], "s": 0.8, "kind": "k", "r": [["start", 0], ["end", -120]]}], ["text", {"s": "COME BACK!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "floats"}]]}]}, {"type": "toon", "narration": "Magnets? Not allowed! They could confuse the instruments. So an engineer builds a board with little rails. Otherwise, one cosmonaut jokes, the pieces fly into your mouth while you're asleep.", "shots": [{"bg": {"place": "office"}, "hit": "rails", "snd": [["cc0:error-buzz-soft", "allowed", 0.8], ["cc0:click-sharp", "rails", 0.8], ["cc0:pop-1", "mouth", 0.8]], "items": [["en", {"x": -230, "s": 1.1, "pose": [[0, "cross"], ["engineer", "hold"]], "face": [[0, "worry"], ["engineer", "focus"]]}], ["chessboard", {"x": 170, "y": -430, "w": 380, "pos": {"d1": "Q", "e1": "K", "d2": "P", "e4": "P", "d8": "q", "e8": "k", "e7": "p", "d5": "p"}, "at": "board", "pop": 1}], ["text", {"s": "NO MAGNETS!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "magnets", "to": "engineer"}], ["text", {"s": "RAILS!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "rails", "to": "mouth"}], ["text", {"s": "YUCK!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "mouth"}]]}], "when": "SOVIET UNION, 1970"}, {"type": "toon", "narration": "Then the game begins. On their day off! Every move goes down by radio. But only when they're flying over Moscow.", "shots": [{"bg": {"place": "plain", "cols": ["#1E2A6A", "#04061A"]}, "snd": [["cc0:notification-1", "radio", 0.8], ["cc0:beep-short", "moscow", 0.7]], "items": [["globe", {"x": 0, "y": -330, "s": 1.5}], ["rocket", {"x": [["start", -330], ["end", 330]], "y": -860, "s": 0.5, "r": 80}], ["mic", {"x": -280, "y": -40, "s": 0.8, "at": "radio", "pop": 1}], ["text", {"s": "DAY OFF!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "off", "to": "radio"}], ["text", {"s": "BY RADIO", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "radio"}]]}]}, {"type": "toon", "narration": "Six hours. Three trips around the whole planet, and thirty-five moves. And the winner is: nobody! It's a draw.", "shots": [{"bg": {"place": "plain", "cols": ["#1E2A6A", "#04061A"]}, "hit": "nobody", "snd": [["cc0:clock-tick", "six", 0.8], ["cc0:success-1", "draw", 0.8]], "items": [["c1", {"x": -210, "y": -120, "s": 1.04, "pose": [[0, "think"], ["nobody", "shrug"]], "face": [[0, "focus"], ["nobody", "happy"]]}], ["g1", {"x": 220, "s": 1.06, "flip": 1, "pose": [[0, "think"], ["nobody", "shrug"]], "face": [[0, "focus"], ["nobody", "happy"]]}], ["text", {"s": "6 HOURS", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "six", "to": "thirty-five"}], ["text", {"s": "35 MOVES", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "thirty-five", "to": "nobody"}], ["text", {"s": "DRAW!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "draw"}]]}]}, {"type": "toon", "narration": "So the score is still open. Space against Earth: one half to one half. And honestly, whoever has to pick up floating pieces deserves an extra point!", "shots": [{"bg": {"place": "plain", "cols": ["#1E2A6A", "#04061A"]}, "hit": "extra", "snd": [["cc0:pop-2", "extra", 0.8]], "items": [["globe", {"x": -210, "y": -330, "s": 1.0}], ["c2", {"x": 210, "y": -140, "s": 1.04, "flip": 1, "pose": [[0, "point"], ["extra", "cheer"]], "face": "happy"}], ["chessman", {"x": 0, "y": [["start", -700], ["end", -860]], "s": 0.7, "kind": "p", "r": [["start", 0], ["end", 90]]}], ["text", {"s": "0.5 : 0.5", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "half", "to": "extra"}], ["text", {"s": "+1 FOR SPACE", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "extra"}]]}]}]}
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-space-s1",
+ "title": "SPACE vs. EARTH. One Chess Game. Who Wins? #shorts",
+ "summary": "On 9 June 1970 two cosmonauts on Soyuz 9 played chess by radio against the ground. After 35 moves and six hours it was a draw.",
+ "tags": [
+  "chess",
+  "space",
+  "cosmonauts",
+  "soyuz 9",
+  "first chess game in space",
+  "chess stories",
+  "true story"
+ ],
+ "sources": [
+  "35 moves, six hours, the radio, the day off, the draw (Chess.com): https://www.chess.com/blog/raync910/1970-chess-game-in-space-soyuz-9",
+  "The grooves, no magnets, the joke about the pieces (World Chess Museum of FIDE): https://museum.fide.com/exhibits/the-first-ever-chess-set-to-have-traveled-to-outer-space"
+ ],
+ "cast": {
+  "c1": {
+   "base": "man",
+   "c1": "#C9D3E2",
+   "leg": "#C9D3E2",
+   "skin": 0,
+   "hairc": 0,
+   "s": 1.04
+  },
+  "c2": {
+   "base": "man",
+   "c1": "#C9D3E2",
+   "leg": "#C9D3E2",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.04
+  },
+  "g1": {
+   "base": "suit",
+   "c1": "#4A5A3A",
+   "tie": "#26232F",
+   "hairc": 5,
+   "s": 1.06
+  },
+  "en": {
+   "base": "man",
+   "c1": "#E8B93A",
+   "skin": 0,
+   "hairc": 3,
+   "glasses": 1,
+   "s": 1.06
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "SPACE",
+    "yellow"
+   ],
+   [
+    "VS. EARTH",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1E2A6A",
+   "#04061A"
+  ],
+  "items": [
+   [
+    "globe",
+    {
+     "x": -170,
+     "y": -440,
+     "s": 1.1
+    }
+   ],
+   [
+    "chessman",
+    {
+     "x": 180,
+     "y": -290,
+     "s": 1.5,
+     "kind": "n"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Space plays chess against Earth. And you won't believe who wins!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E2A6A",
+       "#04061A"
+      ]
+     },
+     "hit": "against",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "against",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "who",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "globe",
+       {
+        "x": -200,
+        "y": -330,
+        "s": 1.1
+       }
+      ],
+      [
+       "c1",
+       {
+        "x": 200,
+        "y": -160,
+        "s": 1.0,
+        "flip": 1,
+        "r": [
+         [
+          "start",
+          -8
+         ],
+         [
+          "end",
+          10
+         ]
+        ],
+        "pose": "think",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "VS.",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "against",
+        "to": "won't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO WINS?",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "who"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The first problem: up there, every pawn floats away!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E2A6A",
+       "#04061A"
+      ]
+     },
+     "hit": "floats",
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "floats",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "c2",
+       {
+        "x": -180,
+        "y": -120,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "floats",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "floats",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          "start",
+          120
+         ],
+         [
+          "floats",
+          120
+         ],
+         [
+          "end",
+          330
+         ]
+        ],
+        "y": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "floats",
+          -420
+         ],
+         [
+          "end",
+          -940
+         ]
+        ],
+        "s": 0.8,
+        "kind": "p",
+        "r": [
+         [
+          "start",
+          0
+         ],
+         [
+          "end",
+          160
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          "start",
+          220
+         ],
+         [
+          "floats",
+          220
+         ],
+         [
+          "end",
+          120
+         ]
+        ],
+        "y": [
+         [
+          "start",
+          -300
+         ],
+         [
+          "floats",
+          -300
+         ],
+         [
+          "end",
+          -760
+         ]
+        ],
+        "s": 0.8,
+        "kind": "k",
+        "r": [
+         [
+          "start",
+          0
+         ],
+         [
+          "end",
+          -120
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COME BACK!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "floats"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Magnets? Not allowed! They could confuse the instruments. So an engineer builds a board with little rails. Otherwise, one cosmonaut jokes, the pieces fly into your mouth while you're asleep.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "rails",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "allowed",
+       0.8
+      ],
+      [
+       "cc0:click-sharp",
+       "rails",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "mouth",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "en",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "engineer",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "engineer",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "chessboard",
+       {
+        "x": 170,
+        "y": -430,
+        "w": 380,
+        "pos": {
+         "d1": "Q",
+         "e1": "K",
+         "d2": "P",
+         "e4": "P",
+         "d8": "q",
+         "e8": "k",
+         "e7": "p",
+         "d5": "p"
+        },
+        "at": "board",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MAGNETS!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "magnets",
+        "to": "engineer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RAILS!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "rails",
+        "to": "mouth"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YUCK!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "mouth"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "SOVIET UNION, 1970"
+  },
+  {
+   "type": "toon",
+   "narration": "Then the game begins. On their day off! Every move goes down by radio. But only when they're flying over Moscow.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E2A6A",
+       "#04061A"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:notification-1",
+       "radio",
+       0.8
+      ],
+      [
+       "cc0:beep-short",
+       "moscow",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "globe",
+       {
+        "x": 0,
+        "y": -330,
+        "s": 1.5
+       }
+      ],
+      [
+       "rocket",
+       {
+        "x": [
+         [
+          "start",
+          -330
+         ],
+         [
+          "end",
+          330
+         ]
+        ],
+        "y": -860,
+        "s": 0.5,
+        "r": 80
+       }
+      ],
+      [
+       "mic",
+       {
+        "x": -280,
+        "y": -40,
+        "s": 0.8,
+        "at": "radio",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DAY OFF!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "off",
+        "to": "radio"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BY RADIO",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "radio"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Six hours. Three trips around the whole planet, and thirty-five moves. And the winner is: nobody! It's a draw.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E2A6A",
+       "#04061A"
+      ]
+     },
+     "hit": "nobody",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "six",
+       0.8
+      ],
+      [
+       "cc0:success-1",
+       "draw",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "c1",
+       {
+        "x": -210,
+        "y": -120,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "nobody",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": 220,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "nobody",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6 HOURS",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "six",
+        "to": "thirty-five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "35 MOVES",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty-five",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DRAW!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "draw"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the score is still open. Space against Earth: one half to one half. And honestly, whoever has to pick up floating pieces deserves an extra point!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E2A6A",
+       "#04061A"
+      ]
+     },
+     "hit": "extra",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "extra",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "globe",
+       {
+        "x": -210,
+        "y": -330,
+        "s": 1.0
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 210,
+        "y": -140,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "extra",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 0,
+        "y": [
+         [
+          "start",
+          -700
+         ],
+         [
+          "end",
+          -860
+         ]
+        ],
+        "s": 0.7,
+        "kind": "p",
+        "r": [
+         [
+          "start",
+          0
+         ],
+         [
+          "end",
+          90
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0.5 : 0.5",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "half",
+        "to": "extra"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+1 FOR SPACE",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "extra"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-space-s1.gambit.mp3",
+  "words": "mr-space-s1.gambit.words.json",
+  "tempo": 1.0
+ }
+}
