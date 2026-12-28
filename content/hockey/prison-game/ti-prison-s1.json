@@ -54,7 +54,45 @@
    "stache": 1
   }
  },
- "thumbnail": {"words": [["NHL VS", "white"], ["INMATES", "yellow"]], "colors": ["#AEBECB", "#3A4A5C"], "items": [["prisoner", {"x": 170, "pose": "cross", "face": "angry", "flip": true}], ["hk-red", {"x": -140, "num": "4", "pose": "stand", "face": "worry", "f": {"eye": 1.2}}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NHL VS",
+    "white"
+   ],
+   [
+    "INMATES",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#AEBECB",
+   "#3A4A5C"
+  ],
+  "items": [
+   [
+    "prisoner",
+    {
+     "x": 170,
+     "pose": "cross",
+     "face": "angry",
+     "flip": true
+    }
+   ],
+   [
+    "hk-red",
+    {
+     "x": -140,
+     "num": "4",
+     "pose": "stand",
+     "face": "worry",
+     "f": {
+      "eye": 1.2
+     }
+    }
+   ]
+  ]
+ },
  "scenes": [
   {
    "type": "toon",
@@ -153,7 +191,7 @@
   },
   {
    "type": "toon",
-   "narration": "The boss of the Detroit Red Wings visits a prison. The warden says, bring your team here! He says, sure. He thinks it will never happen.",
+   "narration": "And the trophy, was a toilet! The boss of the Detroit Red Wings visits a prison. The warden says, bring your team here! He says, sure. He thinks it will never happen.",
    "shots": [
     {
      "bg": {
@@ -850,10 +888,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "ti-prison-s1.narrator.mp3",
-  "words": "ti-prison-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

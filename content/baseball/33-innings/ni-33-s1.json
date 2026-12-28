@@ -38,7 +38,52 @@
    "hatc": "#3A4A66"
   }
  },
- "thumbnail": {"words": [["4:07 AM", "yellow"], ["NOT OVER", "white"]], "colors": ["#4A3FD0", "#0A0830"], "items": [["paw", {"x": -20, "pose": "stand", "face": "tired", "tweak": {"hr": 16}, "hold": ["bat", {"r": -70}, "F"]}], ["clock", {"x": 215, "y": -430, "size": 92, "min": 0.117, "hour": 4.1}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "4:07 AM",
+    "yellow"
+   ],
+   [
+    "NOT OVER",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#4A3FD0",
+   "#0A0830"
+  ],
+  "items": [
+   [
+    "paw",
+    {
+     "x": -20,
+     "pose": "stand",
+     "face": "tired",
+     "tweak": {
+      "hr": 16
+     },
+     "hold": [
+      "bat",
+      {
+       "r": -70
+      },
+      "F"
+     ]
+    }
+   ],
+   [
+    "clock",
+    {
+     "x": 215,
+     "y": -430,
+     "size": 92,
+     "min": 0.117,
+     "hour": 4.1
+    }
+   ]
+  ]
+ },
  "scenes": [
   {
    "type": "toon",
@@ -141,7 +186,7 @@
   },
   {
    "type": "toon",
-   "narration": "April {1981|nineteen eighty-one}. Pawtucket against Rochester. After nine innings, it's tied. So they keep playing.",
+   "narration": "And they still didn't finish! Pawtucket against Rochester. After nine innings, it's tied. So they keep playing.",
    "shots": [
     {
      "bg": "diamond night",
@@ -187,7 +232,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "APRIL 1981"
   },
   {
    "type": "toon",
@@ -252,7 +298,8 @@
           30
          ]
         ],
-        "hold": 1, "fmt": "INNING #",
+        "hold": 1,
+        "fmt": "INNING #",
         "y": -1130,
         "px": 180
        }
@@ -661,10 +708,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "ni-33-s1.narrator.mp3",
-  "words": "ni-33-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

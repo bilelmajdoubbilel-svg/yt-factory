@@ -5,68 +5,755 @@
  "id": "mr-ash-s1",
  "title": "No Flights! He Drove 40 HOURS to the World Final #shorts",
  "summary": "In April 2010 an Icelandic volcano stopped all flights. World champion Viswanathan Anand drove more than 40 hours from Germany to Sofia, watched The Lord of the Rings, and kept his title.",
- "tags": ["viswanathan anand", "veselin topalov", "world chess championship 2010", "volcano", "road trip", "chess stories", "true story"],
+ "tags": [
+  "viswanathan anand",
+  "veselin topalov",
+  "world chess championship 2010",
+  "volcano",
+  "road trip",
+  "chess stories",
+  "true story"
+ ],
  "sources": [
   "The cancelled flights, the van, the three films, the two police stories, 5:30 in the morning (ChessBase): https://en.chessbase.com/post/a-volcanic-trip-with-the-lord-of-the-rings",
   "2,000 km, one day more instead of three, the last game (ESPN): https://africa.espn.com/chess/story/_/id/42441814/world-championship-bizarre-history-hypnotists-toiletgate",
   "6.5 to 5.5 (FOX News): https://www.foxnews.com/world/viswanathan-anand-retains-world-title-by-winning-6-5-5-5-against-veselin-topalov"
  ],
- "thumbnail": {"words": [["NO FLIGHTS!", "white"], ["40 HOURS", "yellow"]], "colors": ["#B8361E", "#1E0604"], "items": [["bus", {"x": 170, "y": -265, "s": 0.75}], ["an", {"x": -240, "pose": "omg", "face": "shock"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NO FLIGHTS!",
+    "white"
+   ],
+   [
+    "40 HOURS",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#B8361E",
+   "#1E0604"
+  ],
+  "items": [
+   [
+    "bus",
+    {
+     "x": 170,
+     "y": -265,
+     "s": 0.75
+    }
+   ],
+   [
+    "an",
+    {
+     "x": -240,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "an": {"base": "suit", "c1": "#26305E", "tie": "#E0A92E", "skin": 2, "hairc": 0, "glasses": 1, "s": 1.08},
-  "aw": {"base": "woman", "c1": "#C2186B", "skin": 2, "hairc": 0, "long": 2, "s": 1.0},
-  "po": {"base": "man", "c1": "#2E6A4A", "leg": "#22305E", "hat": "police", "skin": 0, "hairc": 1, "s": 1.06},
-  "to": {"base": "suit", "c1": "#26232F", "tie": "#3FAE5A", "hairc": 0, "s": 1.05}
+  "an": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#E0A92E",
+   "skin": 2,
+   "hairc": 0,
+   "glasses": 1,
+   "s": 1.08
+  },
+  "aw": {
+   "base": "woman",
+   "c1": "#C2186B",
+   "skin": 2,
+   "hairc": 0,
+   "long": 2,
+   "s": 1.0
+  },
+  "po": {
+   "base": "man",
+   "c1": "#2E6A4A",
+   "leg": "#22305E",
+   "hat": "police",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.06
+  },
+  "to": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#3FAE5A",
+   "hairc": 0,
+   "s": 1.05
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The world champion has to play for his title. Then a volcano explodes, and every plane stays on the ground!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#B8361E", "#1E0604"]}, "hit": "explodes", "snd": [["cc0:dry-thud", "explodes", 1], ["cc0:error-1", "every", 0.8]], "items": [
-     ["peaks", {"x": 210, "y": -60, "s": 1.0}],
-     ["smoke", {"x": 215, "y": -700, "s": 1.3, "at": "volcano"}],
-     ["fire", {"x": 215, "y": -640, "s": 0.5, "at": "explodes"}],
-     ["an", {"x": -250, "s": 1.1, "pose": [[0, "hold"], ["explodes", "omg"]], "face": [[0, "happy"], ["explodes", "shock"]]}],
-     ["text", {"s": "BOOM!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "explodes", "to": "every"}],
-     ["text", {"s": "NO FLIGHTS!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "every"}]]}]},
-  {"type": "toon", "narration": "April {2010|twenty ten}. Viswanathan Anand is stuck in Germany. The match is in Bulgaria. Can we start three days later, please?", "shots": [
-    {"bg": {"place": "hall"}, "snd": [["cc0:error-1", "stuck", 0.7], ["cc0:question", "please", 0.7]], "items": [
-     ["an", {"x": -200, "s": 1.1, "pose": [[0, "stand"], ["please", "phone"]], "face": "worry"}],
-     ["suitcase", {"x": 60, "y": 0, "s": 0.85}],
-     ["aw", {"x": 300, "s": 1.0, "flip": 1, "pose": "shrug", "face": "worry"}],
-     ["text", {"s": "STUCK!", "x": 0, "y": -1110, "px": 275, "col": "bad", "pop": 1, "at": "stuck", "to": "please"}],
-     ["text", {"s": "PLEASE?", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "please"}]]}]},
-  {"type": "toon", "narration": "The answer: one day! So they take a van, and drive. All the way across Europe.", "shots": [
-    {"bg": {"place": "road", "time": "day", "snow": 0}, "hit": "one", "snd": [["cc0:stamp-thud", "one", 0.8], ["cc0:whoosh-medium-1s", "drive", 0.9]], "items": [
-     ["bus", {"x": [["start", -1000], ["drive", -1000], ["europe+.5", 200]], "y": 0, "s": 1.0, "roll": 9}],
-     ["text", {"s": "ONE DAY.", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "one", "to": "drive"}],
-     ["text", {"s": "LET'S GO!", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "drive"}]]}]},
-  {"type": "toon", "narration": "Forty hours! Austria, Hungary, Romania. On the TV in the van: The Lord of the Rings. All three movies!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#4A3A6E", "#0E0820"]}, "snd": [["cc0:whoosh-long-2s", "austria", 0.7], ["cc0:stinger-calm-pad", "lord", 0.7]], "items": [
-     ["tv", {"x": 0, "y": -470, "s": 1.0}],
-     ["ring", {"x": 0, "y": -600, "s": 1.3, "at": "lord"}],
-     ["an", {"x": -300, "y": 40, "s": 0.9, "pose": "sit", "face": [[0, "tired"], ["lord", "happy"]]}],
-     ["aw", {"x": 300, "y": 40, "s": 0.86, "flip": 1, "pose": "sit", "face": "tired"}],
-     ["text", {"s": "40 HOURS", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "forty", "to": "lord"}],
-     ["text", {"s": "3 MOVIES", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "three"}]]}]},
-  {"type": "toon", "narration": "At two in the morning, the police stop them. Too fast! Who's in there? The chess champion? OK, go on. But not too fast!", "shots": [
-    {"bg": {"place": "road", "time": "night", "snow": 0}, "hit": "stop", "snd": [["cc0:beep-short", "stop", 0.8], ["cc0:success-bell", "ok", 0.7]], "items": [
-     ["bus", {"x": 250, "y": 0, "s": 0.8}],
-     ["po", {"x": -230, "s": 1.1, "pose": [[0, "point"], ["ok", "wave"]], "face": [[0, "angry"], ["champion", "shock"], ["ok", "happy"]]}],
-     ["text", {"s": "STOP!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "stop", "to": "ok"}],
-     ["text", {"s": "GO, GO!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "ok"}]]}]},
-  {"type": "toon", "narration": "He makes it! And after twelve games, Anand wins the last one, and stays champion.", "shots": [
-    {"bg": {"place": "chesshall"}, "hit": "wins", "snd": [["cc0:success-1", "wins", 0.9], ["crowd", "champion", 0.6]], "items": [
-     ["an", {"x": -200, "s": 1.12, "pose": [[0, "think"], ["wins", "arms"]], "face": [[0, "tired"], ["wins", "yell"]]}],
-     ["to", {"x": 230, "s": 1.05, "flip": 1, "pose": [[0, "cross"], ["wins", "omg"]], "face": [[0, "smug"], ["wins", "shock"]]}],
-     ["confetti", {"at": "champion"}],
-     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "wins"}]]}]},
-  {"type": "toon", "narration": "So when your flight is late, don't complain. It could be much worse:", "shots": [
-    {"bg": {"place": "hall"}, "snd": [["cc0:notification-2", "late", 0.7]], "items": [
-     ["suitcase", {"x": 230, "y": 0, "s": 1.0}],
-     ["aw", {"x": -150, "s": 1.08, "pose": [[0, "cross"], ["worse", "shrug"]], "face": [[0, "tired"], ["worse", "flat"]]}],
-     ["text", {"s": "DELAYED", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "late"}]]},
-    {"at": "worse", "bg": {"place": "plain", "cols": ["#B8361E", "#1E0604"]}, "items": [
-     ["peaks", {"x": 210, "y": -60, "s": 1.0}],
-     ["smoke", {"x": 215, "y": -700, "s": 1.3}],
-     ["an", {"x": -250, "s": 1.1, "pose": "hold", "face": "happy"}]]}]}
+  {
+   "type": "toon",
+   "narration": "The world champion has to play for his title. Then a volcano explodes, and every plane stays on the ground!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#B8361E",
+       "#1E0604"
+      ]
+     },
+     "hit": "explodes",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "explodes",
+       1
+      ],
+      [
+       "cc0:error-1",
+       "every",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "peaks",
+       {
+        "x": 210,
+        "y": -60,
+        "s": 1.0
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 215,
+        "y": -700,
+        "s": 1.3,
+        "at": "volcano"
+       }
+      ],
+      [
+       "fire",
+       {
+        "x": 215,
+        "y": -640,
+        "s": 0.5,
+        "at": "explodes"
+       }
+      ],
+      [
+       "an",
+       {
+        "x": -250,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "explodes",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "explodes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOM!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "explodes",
+        "to": "every"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO FLIGHTS!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "every"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he takes a van! Viswanathan Anand is stuck in Germany. The match is in Bulgaria. Can we start three days later, please?",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:error-1",
+       "stuck",
+       0.7
+      ],
+      [
+       "cc0:question",
+       "please",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "an",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "please",
+          "phone"
+         ]
+        ],
+        "face": "worry"
+       }
+      ],
+      [
+       "suitcase",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 0.85
+       }
+      ],
+      [
+       "aw",
+       {
+        "x": 300,
+        "s": 1.0,
+        "flip": 1,
+        "pose": "shrug",
+        "face": "worry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STUCK!",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "bad",
+        "pop": 1,
+        "at": "stuck",
+        "to": "please"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLEASE?",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "please"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "APRIL 2010"
+  },
+  {
+   "type": "toon",
+   "narration": "The answer: one day! So they take a van, and drive. All the way across Europe.",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "day",
+      "snow": 0
+     },
+     "hit": "one",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "one",
+       0.8
+      ],
+      [
+       "cc0:whoosh-medium-1s",
+       "drive",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "bus",
+       {
+        "x": [
+         [
+          "start",
+          -1000
+         ],
+         [
+          "drive",
+          -1000
+         ],
+         [
+          "europe+.5",
+          200
+         ]
+        ],
+        "y": 0,
+        "s": 1.0,
+        "roll": 9
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONE DAY.",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "one",
+        "to": "drive"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LET'S GO!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "drive"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Forty hours! Austria, Hungary, Romania. On the TV in the van: The Lord of the Rings. All three movies!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#4A3A6E",
+       "#0E0820"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       "austria",
+       0.7
+      ],
+      [
+       "cc0:stinger-calm-pad",
+       "lord",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "tv",
+       {
+        "x": 0,
+        "y": -470,
+        "s": 1.0
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 0,
+        "y": -600,
+        "s": 1.3,
+        "at": "lord"
+       }
+      ],
+      [
+       "an",
+       {
+        "x": -300,
+        "y": 40,
+        "s": 0.9,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "lord",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "aw",
+       {
+        "x": 300,
+        "y": 40,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "sit",
+        "face": "tired"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "40 HOURS",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "forty",
+        "to": "lord"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 MOVIES",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At two in the morning, the police stop them. Too fast! Who's in there? The chess champion? OK, go on. But not too fast!",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "night",
+      "snow": 0
+     },
+     "hit": "stop",
+     "snd": [
+      [
+       "cc0:beep-short",
+       "stop",
+       0.8
+      ],
+      [
+       "cc0:success-bell",
+       "ok",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bus",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 0.8
+       }
+      ],
+      [
+       "po",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "ok",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "champion",
+          "shock"
+         ],
+         [
+          "ok",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOP!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "stop",
+        "to": "ok"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GO, GO!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "ok"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He makes it! And after twelve games, Anand wins the last one, and stays champion.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "wins",
+     "snd": [
+      [
+       "cc0:success-1",
+       "wins",
+       0.9
+      ],
+      [
+       "crowd",
+       "champion",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "an",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "wins",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "wins",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "to",
+       {
+        "x": 230,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "wins",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "wins",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "champion"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "wins"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So when your flight is late, don't complain. It could be much worse:",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:notification-2",
+       "late",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "suitcase",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "aw",
+       {
+        "x": -150,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "worse",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "worse",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DELAYED",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "late"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "worse",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#B8361E",
+       "#1E0604"
+      ]
+     },
+     "items": [
+      [
+       "peaks",
+       {
+        "x": 210,
+        "y": -60,
+        "s": 1.0
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 215,
+        "y": -700,
+        "s": 1.3
+       }
+      ],
+      [
+       "an",
+       {
+        "x": -250,
+        "s": 1.1,
+        "pose": "hold",
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
  ]
 }

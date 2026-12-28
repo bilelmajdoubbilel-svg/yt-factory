@@ -56,7 +56,56 @@
    "hairc": 0
   }
  },
- "thumbnail": {"words": [["USA 1", "yellow"], ["ENGLAND 0", "white"]], "colors": ["#2F6FD0", "#0A1A52"], "items": [["dish", {"x": -40, "pose": "point", "face": "happy", "tweak": {"hF": [215, -560]}}], ["plates", {"x": 180, "y": -590, "n": 7, "s": 0.85}], ["ball", {"kind": "soccer", "x": -215, "y": -420, "size": 66}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "USA 1",
+    "yellow"
+   ],
+   [
+    "ENGLAND 0",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#0A1A52"
+  ],
+  "items": [
+   [
+    "dish",
+    {
+     "x": -40,
+     "pose": "point",
+     "face": "happy",
+     "tweak": {
+      "hF": [
+       215,
+       -560
+      ]
+     }
+    }
+   ],
+   [
+    "plates",
+    {
+     "x": 180,
+     "y": -590,
+     "n": 7,
+     "s": 0.85
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "soccer",
+     "x": -215,
+     "y": -420,
+     "size": 66
+    }
+   ]
+  ]
+ },
  "scenes": [
   {
    "type": "toon",
@@ -158,7 +207,7 @@
   },
   {
    "type": "toon",
-   "narration": "{1950|Nineteen fifty}. England are the kings of soccer. The Americans? They have day jobs.",
+   "narration": "And England are the kings of soccer! The Americans? They have day jobs.",
    "shots": [
     {
      "bg": "pitch",
@@ -197,7 +246,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "1950"
   },
   {
    "type": "toon",
@@ -742,10 +792,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "st-gaetjens-s1.narrator.mp3",
-  "words": "st-gaetjens-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

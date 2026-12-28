@@ -249,7 +249,7 @@
   },
   {
    "type": "toon",
-   "narration": "{1976|Nineteen seventy-six}. The European final. Czechoslovakia against West Germany. Now, penalties. And Antonín Panenka has a secret.",
+   "narration": "Miss it, and West Germany can win the European final! Now, penalties. And Antonín Panenka has a secret.",
    "shots": [
     {
      "bg": {
@@ -334,7 +334,7 @@
         "col": "bad",
         "pop": 1,
         "at": "penalties",
-        "to": "and"
+        "to": "and#2"
        }
       ],
       [
@@ -351,7 +351,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "1976"
   },
   {
    "type": "toon",
@@ -1003,10 +1004,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "st-panenka-s1.narrator.mp3",
-  "words": "st-panenka-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

@@ -222,7 +222,7 @@
   },
   {
    "type": "toon",
-   "narration": "Jesper {Wallstedt|Vallsted}, of Minnesota. December third, in Los Angeles. He lets in three goals. With {95|ninety-five} seconds left, it's four to three.",
+   "narration": "And he wasn't even aiming! Jesper {Wallstedt|Vallsted}, of Minnesota. He lets in three goals. With {95|ninety-five} seconds left, it's four to three.",
    "shots": [
     {
      "snd": [
@@ -233,7 +233,7 @@
       ],
       [
        "ring",
-       "in#2",
+       "in",
        0.4
       ],
       [
@@ -322,10 +322,10 @@
         "kind": "puck",
         "size": 34,
         "trail": 1,
-        "at": "in#2",
+        "at": "in",
         "fly": [
-         "in#2",
-         "in#2+.3",
+         "in",
+         "in+.3",
          [
           560,
           -500
@@ -442,7 +442,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "DECEMBER 2026"
   },
   {
    "type": "toon",
@@ -1288,10 +1289,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "ti-wallstedt-s1.narrator.mp3",
-  "words": "ti-wallstedt-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

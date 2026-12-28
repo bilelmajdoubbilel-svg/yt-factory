@@ -118,6 +118,17 @@ def render_failed(q, sid, queue, state, qpath):
     FAILS.write_text(json.dumps(fails, indent=1) + "\n")
 
 
+def waits(cfg, q, now, hours=26):
+    """True while a script is not yet read in the channel's own voice and there is still time to wait for the recording."""
+    own, d = (cfg.get("own_voice") or {}).get("name"), json.loads((ROOT / q["script"]).read_text())
+    if not own or d.get("keep_recording") or (d.get("recording") or {}).get("audio") == f"{d['id']}.{own}.mp3":
+        return False
+    if slot_time(cfg, q["kind"], dt.date.fromisoformat(q["date"])) - now < dt.timedelta(hours=hours):
+        return False
+    print(f"{d['id']}: waits for its recording ({own})", file=sys.stderr)
+    return True
+
+
 def main():
     """Returns False when a script did not render (the others still went out)."""
     ap = argparse.ArgumentParser()
@@ -151,7 +162,7 @@ def main():
 
     if a.check:
         pend = [q for q in queue if script_id(q) not in done]
-        soon = [q for q in pend if dt.date.fromisoformat(q["date"]) <= horizon]
+        soon = [q for q in pend if dt.date.fromisoformat(q["date"]) <= horizon and not waits(cfg, q, dt.datetime.now(dt.timezone.utc))]
         week = [q for q in pend if dt.date.fromisoformat(q["date"]) <= today + dt.timedelta(days=7)]
         need_writer = not week and writer
         print("due=" + ("true" if soon or need_writer else "false"))
@@ -183,6 +194,8 @@ def main():
 
     due = [q for q in queue if dt.date.fromisoformat(q["date"]) <= horizon and (not a.only or q["kind"] == a.only)]
     due = [q for q in due if json.loads((ROOT / q["script"]).read_text())["id"] not in done]
+    if not a.dry_run and not a.privacy:
+        due = [q for q in due if not waits(cfg, q, dt.datetime.now(dt.timezone.utc))]
     if not due and a.dry_run and a.only:   # a rehearsal: render the next one of that kind, whatever its date
         due = [q for q in queue if q["kind"] == a.only and script_id(q) not in done][:1]
     if not due:

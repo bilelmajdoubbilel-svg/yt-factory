@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths: ["content/**/*.json", "channels/*.json", "assets/voices/**", "pipeline/record.py"]
   schedule:
-    - cron: "7 3 * * *"   # daily, for scripts the inbox brought in
+    - cron: "7 3,7,11,15,19,23 * * *"   # for scripts the inbox brought in, and for the rest of a long list (a run reads up to 20 scripts per channel)
   workflow_dispatch:
 
 concurrency:

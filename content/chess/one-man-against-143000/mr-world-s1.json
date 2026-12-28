@@ -5,71 +5,801 @@
  "id": "mr-world-s1",
  "title": "143,000 People vs. ONE Man. Who Wins? #shorts",
  "summary": "In 2025 Magnus Carlsen played one game against more than 143,000 people from all over the world. They voted on every move, and forced a draw.",
- "tags": ["magnus carlsen", "chess", "chess.com", "the world vs magnus carlsen", "chess stories", "world record", "true story"],
+ "tags": [
+  "magnus carlsen",
+  "chess",
+  "chess.com",
+  "the world vs magnus carlsen",
+  "chess stories",
+  "world record",
+  "true story"
+ ],
  "sources": [
   "143,000 people, the vote, 24 hours per move, the six and a half weeks, chess960, move 32, the quote (NPR): https://www.npr.org/2025/05/20/nx-s1-5405430/chess-magnus-carlsen-draw-the-world"
  ],
- "thumbnail": {"words": [["143,000", "yellow"], ["VS. 1", "white"]], "colors": ["#1F4E8A", "#050F22"], "items": [["globe", {"x": 220, "y": -560, "s": 1.0}], ["mc", {"x": -180, "pose": "cross", "face": "smug"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "143,000",
+    "yellow"
+   ],
+   [
+    "VS. 1",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1F4E8A",
+   "#050F22"
+  ],
+  "items": [
+   [
+    "globe",
+    {
+     "x": 220,
+     "y": -560,
+     "s": 1.0
+    }
+   ],
+   [
+    "mc",
+    {
+     "x": -180,
+     "pose": "cross",
+     "face": "smug"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "mc": {"base": "suit", "c1": "#26232F", "tie": "#5CC8FF", "hairc": 1, "s": 1.1},
-  "p1": {"base": "man", "c1": "#D8262E", "skin": 0, "hairc": 3},
-  "p2": {"base": "woman", "c1": "#2E9E6B", "skin": 2, "hairc": 0},
-  "p3": {"base": "man", "c1": "#E0A92E", "skin": 3, "hairc": 0},
-  "p4": {"base": "woman", "c1": "#7A2A8A", "skin": 1, "hairc": 2}
+  "mc": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#5CC8FF",
+   "hairc": 1,
+   "s": 1.1
+  },
+  "p1": {
+   "base": "man",
+   "c1": "#D8262E",
+   "skin": 0,
+   "hairc": 3
+  },
+  "p2": {
+   "base": "woman",
+   "c1": "#2E9E6B",
+   "skin": 2,
+   "hairc": 0
+  },
+  "p3": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "skin": 3,
+   "hairc": 0
+  },
+  "p4": {
+   "base": "woman",
+   "c1": "#7A2A8A",
+   "skin": 1,
+   "hairc": 2
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "One man plays chess against a hundred forty-three thousand people. At the same time! Who wins?", "shots": [
-    {"bg": {"place": "plain", "cols": ["#1F4E8A", "#050F22"]}, "hit": "hundred", "snd": [["cc0:stinger-hit-short", "hundred", 0.9], ["crowd", "people", 0.6]], "items": [
-     ["mc", {"x": -230, "s": 1.14, "pose": "cross", "face": "smug"}],
-     ["globe", {"x": 230, "y": -430, "s": 1.0, "at": "hundred", "pop": 1}],
-     ["text", {"s": "1", "x": 0, "y": -1110, "px": 340, "col": "cap", "pop": 1, "at": "one", "to": "hundred"}],
-     ["text", {"s": "143,000!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "hundred", "to": "who"}],
-     ["text", {"s": "WHO WINS?", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "who"}]]}]},
-  {"type": "toon", "narration": "April {2025|twenty twenty-five}. Magnus Carlsen, the best player in the world, sits on one side. And on the other side? Everybody. You, me, your neighbor!", "shots": [
-    {"bg": {"place": "chesshall"}, "snd": [["cc0:pop-1", "everybody", 0.8], ["cc0:pop-1", "you", 0.8], ["cc0:pop-1", "neighbor", 0.8]], "items": [
-     ["table", {"x": 0, "y": 0, "w": 420, "h": 260}],
-     ["chessboard", {"x": 0, "y": -400, "w": 200, "pos": {"a2": "P", "b2": "P", "c2": "P", "d2": "P", "e2": "P", "f2": "P", "g2": "P", "h2": "P", "a7": "p", "b7": "p", "c7": "p", "d7": "p", "e7": "p", "f7": "p", "g7": "p", "h7": "p", "a1": "R", "b1": "N", "c1": "B", "d1": "Q", "e1": "K", "f1": "B", "g1": "N", "h1": "R", "a8": "r", "b8": "n", "c8": "b", "d8": "q", "e8": "k", "f8": "b", "g8": "n", "h8": "r"}}],
-     ["mc", {"x": -320, "s": 1.05, "pose": "think", "face": "focus"}],
-     ["p1", {"x": 280, "s": 0.9, "flip": 1, "pose": "wave", "face": "happy", "at": "everybody", "pop": 1}],
-     ["p2", {"x": 380, "y": 30, "s": 0.88, "flip": 1, "pose": "wave", "face": "happy", "at": "you", "pop": 1}],
-     ["p3", {"x": 460, "y": 60, "s": 0.9, "flip": 1, "pose": "wave", "face": "yell", "at": "neighbor", "pop": 1}],
-     ["text", {"s": "MAGNUS", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "magnus", "to": "everybody"}],
-     ["text", {"s": "EVERYBODY!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "everybody"}]]}]},
-  {"type": "toon", "narration": "The rule: everybody votes. The move with the most votes gets played. Then Carlsen answers. And there's one whole day for every move!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#26305E", "#080C1E"]}, "snd": [["cc0:check-mark", "votes", 0.9], ["cc0:clock-tick", "day", 0.9]], "items": [
-     ["ballot", {"x": -220, "y": -60, "s": 1.0, "at": "votes", "pop": 1}],
-     ["clock", {"x": 230, "y": -430, "s": 1.0, "at": "day", "pop": 1}],
-     ["text", {"s": "VOTE!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "votes", "to": "day"}],
-     ["text", {"s": "24 HOURS", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "day"}]]}]},
-  {"type": "toon", "narration": "Easy for him, right? A hundred thousand people, all shouting at once. That must be chaos!", "shots": [
-    {"bg": {"place": "chesshall"}, "hit": "chaos", "snd": [["crowd", "people", 0.9], ["cc0:question", "chaos", 0.7]], "items": [
-     ["mc", {"x": -250, "s": 1.08, "pose": "hips", "face": "smug"}],
-     ["p1", {"x": 120, "y": 0, "s": 0.86, "flip": 1, "pose": "point", "face": "yell", "at": "people"}],
-     ["p2", {"x": 250, "y": 30, "s": 0.86, "flip": 1, "pose": "yell", "face": "yell", "at": "people"}],
-     ["p3", {"x": 370, "y": 0, "s": 0.86, "flip": 1, "pose": "arms", "face": "yell", "at": "people"}],
-     ["p4", {"x": 480, "y": 30, "s": 0.86, "flip": 1, "pose": "point", "face": "yell", "at": "people"}],
-     ["text", {"s": "CHAOS?!", "x": 0, "y": -1110, "px": 245, "col": "bad", "pop": 1, "at": "chaos"}]]}]},
-  {"type": "toon", "narration": "But no! The crowd plays smart. Very, very sound chess, Carlsen says. Day after day, for more than six weeks!", "shots": [
-    {"bg": {"place": "chesshall"}, "hit": "smart", "snd": [["cc0:success-bell", "smart", 0.8], ["cc0:page-turn", "day", 0.8]], "items": [
-     ["mc", {"x": -200, "s": 1.12, "pose": [[0, "stand"], ["very", "omg"]], "face": [[0, "focus"], ["very", "shock"]]}],
-     ["calendar", {"x": 250, "y": -420, "s": 0.85, "big": "6", "top": "WEEKS", "at": "day", "pop": 1}],
-     ["text", {"s": "GOOD MOVE!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "smart", "to": "six"}],
-     ["text", {"s": "6 WEEKS", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "six"}]]}]},
-  {"type": "toon", "narration": "Move thirty-two. The world gives check. And check again. And again! He can't get away. It's a draw!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#8A2A3A", "#1E060A"]}, "hit": ["check", "check#2", "draw"], "snd": [["cc0:impact-wood-light", "check", 0.9], ["cc0:impact-wood-light", "check#2", 0.9], ["cc0:impact-wood-light", "again#2", 0.9], ["cc0:success-1", "draw", 0.9]], "items": [
-     ["chessboard", {"x": 0, "y": -480, "w": 560, "pos": {"g8": "k", "e5": "Q", "a7": "p", "h7": "p", "b2": "P", "g2": "P", "h2": "P", "g1": "K"}, "move": [["check", "e5", "e8"], ["check#2", "e8", "g6"], ["again#2", "g6", "e8"]]}],
-     ["text", {"s": "CHECK!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "check", "to": "draw"}],
-     ["text", {"s": "DRAW!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "draw"}]]}]},
-  {"type": "toon", "narration": "So the best player in the world can't beat all of us together! But alone? No chance. So call your friends, when:", "shots": [
-    {"bg": {"place": "chesshall"}, "snd": [["crowd", "all", 0.9]], "items": [
-     ["p1", {"x": -360, "y": 0, "s": 0.9, "flip": 0, "pose": "arms", "face": "yell"}],
-     ["p2", {"x": -130, "y": 30, "s": 0.9, "flip": 0, "pose": "arms", "face": "yell"}],
-     ["p3", {"x": 130, "y": 0, "s": 0.9, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["p4", {"x": 360, "y": 30, "s": 0.9, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["confetti", {"x": 0, "y": 0}],
-     ["text", {"s": "ALL OF US!", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "all"}]]},
-    {"at": "friends", "bg": {"place": "plain", "cols": ["#1F4E8A", "#050F22"]}, "items": [
-     ["mc", {"x": -230, "s": 1.14, "pose": "cross", "face": "smug"}],
-     ["globe", {"x": 230, "y": -430, "s": 1.0}]]}]}
+  {
+   "type": "toon",
+   "narration": "One man plays chess against a hundred forty-three thousand people. At the same time! Who wins?",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1F4E8A",
+       "#050F22"
+      ]
+     },
+     "hit": "hundred",
+     "snd": [
+      [
+       "cc0:stinger-hit-short",
+       "hundred",
+       0.9
+      ],
+      [
+       "crowd",
+       "people",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "mc",
+       {
+        "x": -230,
+        "s": 1.14,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "globe",
+       {
+        "x": 230,
+        "y": -430,
+        "s": 1.0,
+        "at": "hundred",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "hundred"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "143,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "hundred",
+        "to": "who"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO WINS?",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "who"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It takes six weeks! Magnus Carlsen, the best player in the world, sits on one side. And on the other side? Everybody. You, me, your neighbor!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "everybody",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "you",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "neighbor",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 260
+       }
+      ],
+      [
+       "chessboard",
+       {
+        "x": 0,
+        "y": -400,
+        "w": 200,
+        "pos": {
+         "a2": "P",
+         "b2": "P",
+         "c2": "P",
+         "d2": "P",
+         "e2": "P",
+         "f2": "P",
+         "g2": "P",
+         "h2": "P",
+         "a7": "p",
+         "b7": "p",
+         "c7": "p",
+         "d7": "p",
+         "e7": "p",
+         "f7": "p",
+         "g7": "p",
+         "h7": "p",
+         "a1": "R",
+         "b1": "N",
+         "c1": "B",
+         "d1": "Q",
+         "e1": "K",
+         "f1": "B",
+         "g1": "N",
+         "h1": "R",
+         "a8": "r",
+         "b8": "n",
+         "c8": "b",
+         "d8": "q",
+         "e8": "k",
+         "f8": "b",
+         "g8": "n",
+         "h8": "r"
+        }
+       }
+      ],
+      [
+       "mc",
+       {
+        "x": -320,
+        "s": 1.05,
+        "pose": "think",
+        "face": "focus"
+       }
+      ],
+      [
+       "p1",
+       {
+        "x": 280,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy",
+        "at": "everybody",
+        "pop": 1
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 380,
+        "y": 30,
+        "s": 0.88,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy",
+        "at": "you",
+        "pop": 1
+       }
+      ],
+      [
+       "p3",
+       {
+        "x": 460,
+        "y": 60,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "wave",
+        "face": "yell",
+        "at": "neighbor",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MAGNUS",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "magnus",
+        "to": "everybody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERYBODY!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "everybody"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "APRIL 2025"
+  },
+  {
+   "type": "toon",
+   "narration": "The rule: everybody votes. The move with the most votes gets played. Then Carlsen answers. And there's one whole day for every move!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#080C1E"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:check-mark",
+       "votes",
+       0.9
+      ],
+      [
+       "cc0:clock-tick",
+       "day",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ballot",
+       {
+        "x": -220,
+        "y": -60,
+        "s": 1.0,
+        "at": "votes",
+        "pop": 1
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 230,
+        "y": -430,
+        "s": 1.0,
+        "at": "day",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "VOTE!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "votes",
+        "to": "day"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "24 HOURS",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "day"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Easy for him, right? A hundred thousand people, all shouting at once. That must be chaos!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "chaos",
+     "snd": [
+      [
+       "crowd",
+       "people",
+       0.9
+      ],
+      [
+       "cc0:question",
+       "chaos",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "mc",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "p1",
+       {
+        "x": 120,
+        "y": 0,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "point",
+        "face": "yell",
+        "at": "people"
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 250,
+        "y": 30,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "yell",
+        "face": "yell",
+        "at": "people"
+       }
+      ],
+      [
+       "p3",
+       {
+        "x": 370,
+        "y": 0,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell",
+        "at": "people"
+       }
+      ],
+      [
+       "p4",
+       {
+        "x": 480,
+        "y": 30,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "point",
+        "face": "yell",
+        "at": "people"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAOS?!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "bad",
+        "pop": 1,
+        "at": "chaos"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But no! The crowd plays smart. Very, very sound chess, Carlsen says. Day after day, for more than six weeks!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "smart",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "smart",
+       0.8
+      ],
+      [
+       "cc0:page-turn",
+       "day",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "mc",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "very",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "very",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "calendar",
+       {
+        "x": 250,
+        "y": -420,
+        "s": 0.85,
+        "big": "6",
+        "top": "WEEKS",
+        "at": "day",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOOD MOVE!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "smart",
+        "to": "six"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6 WEEKS",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Move thirty-two. The world gives check. And check again. And again! He can't get away. It's a draw!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8A2A3A",
+       "#1E060A"
+      ]
+     },
+     "hit": [
+      "check",
+      "check#2",
+      "draw"
+     ],
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "check",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "check#2",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "again#2",
+       0.9
+      ],
+      [
+       "cc0:success-1",
+       "draw",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "chessboard",
+       {
+        "x": 0,
+        "y": -480,
+        "w": 560,
+        "pos": {
+         "g8": "k",
+         "e5": "Q",
+         "a7": "p",
+         "h7": "p",
+         "b2": "P",
+         "g2": "P",
+         "h2": "P",
+         "g1": "K"
+        },
+        "move": [
+         [
+          "check",
+          "e5",
+          "e8"
+         ],
+         [
+          "check#2",
+          "e8",
+          "g6"
+         ],
+         [
+          "again#2",
+          "g6",
+          "e8"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHECK!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "check",
+        "to": "draw"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DRAW!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "draw"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the best player in the world can't beat all of us together! But alone? No chance. So call your friends, when:",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "crowd",
+       "all",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "p1",
+       {
+        "x": -360,
+        "y": 0,
+        "s": 0.9,
+        "flip": 0,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": -130,
+        "y": 30,
+        "s": 0.9,
+        "flip": 0,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "p3",
+       {
+        "x": 130,
+        "y": 0,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "p4",
+       {
+        "x": 360,
+        "y": 30,
+        "s": 0.9,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "x": 0,
+        "y": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALL OF US!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "all"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "friends",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1F4E8A",
+       "#050F22"
+      ]
+     },
+     "items": [
+      [
+       "mc",
+       {
+        "x": -230,
+        "s": 1.14,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "globe",
+       {
+        "x": 230,
+        "y": -430,
+        "s": 1.0
+       }
+      ]
+     ]
+    }
+   ]
+  }
  ]
 }

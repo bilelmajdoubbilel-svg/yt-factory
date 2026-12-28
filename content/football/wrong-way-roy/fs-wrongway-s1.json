@@ -38,7 +38,50 @@
    "tie": "#24407A"
   }
  },
- "thumbnail": {"words": [["NOT THAT", "white"], ["WAY!!", "red"]], "colors": ["#FF8A1F", "#7A2A04"], "items": [["benny", {"x": -215, "y": 30, "pose": "grab", "face": "scream"}], ["roy", {"x": 95, "y": 20, "pose": "run", "face": "happy", "hold": ["ball", {"kind": "football", "size": 46}, "F"]}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NOT THAT",
+    "white"
+   ],
+   [
+    "WAY!!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#FF8A1F",
+   "#7A2A04"
+  ],
+  "items": [
+   [
+    "benny",
+    {
+     "x": -215,
+     "y": 30,
+     "pose": "grab",
+     "face": "scream"
+    }
+   ],
+   [
+    "roy",
+    {
+     "x": 95,
+     "y": 20,
+     "pose": "run",
+     "face": "happy",
+     "hold": [
+      "ball",
+      {
+       "kind": "football",
+       "size": 46
+      },
+      "F"
+     ]
+    }
+   ]
+  ]
+ },
  "scenes": [
   {
    "type": "toon",
@@ -132,7 +175,7 @@
   },
   {
    "type": "toon",
-   "narration": "New Year's Day, {1929|nineteen twenty-nine}. California against Georgia Tech. Roy Riegels picks up a loose ball.",
+   "narration": "And his own teammate, had to chase him! It's California, against Georgia Tech. Roy Riegels picks up a loose ball.",
    "shots": [
     {
      "bg": "gridiron day",
@@ -212,7 +255,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "ROSE BOWL"
   },
   {
    "type": "toon",
@@ -741,10 +785,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "fs-wrongway-s1.narrator.mp3",
-  "words": "fs-wrongway-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

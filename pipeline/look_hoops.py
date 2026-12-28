@@ -5,7 +5,7 @@
 The pictures are drawn by assets/hoops/engine.js (one canvas, a pure function of time). This file prepares its data,
 the captions, the sound effects and the music. A scene with "shots" is drawn by assets/hoops/toon.js from the script
 alone (how to write one: SPORTS.md); other scene types are listed at the top of engine.js or live in a story file.
-channels/<id>.json "toon" gives a channel its own colours, fonts and host: {"theme", "display", "text", "host"}.
+channels/<id>.json "toon" gives a channel its own colours, fonts, host and drawing style: {"theme", "display", "text", "host", "style"}.
 """
 import json
 import re
@@ -184,6 +184,13 @@ def thumbnail(script_path, channel_path, out):
     print("thumbnail", out)
 
 
+def styled(style):
+    """The script tags of a drawing style: the 3D library, the places, the styles, and which one this channel uses."""
+    if not style:
+        return ""
+    return "".join(f'    <script src="assets/{f}"></script>\n' for f in ("three.min.js", "world.js", "styles.js")) + f'    <script>STYLES.use({json.dumps(style)});</script>\n'
+
+
 def main(script_path, build_dir, channel_path):
     script = json.loads(Path(script_path).read_text())
     look = json.loads(Path(channel_path).read_text()).get("toon", {})
@@ -196,6 +203,10 @@ def main(script_path, build_dir, channel_path):
     (assets / "fonts").mkdir(exist_ok=True)
     shutil.copy(ROOT / "node_modules" / "gsap" / "dist" / "gsap.min.js", assets / "gsap.min.js")
     shutil.copy(A / "engine.js", assets / "engine.js")
+    style = look.get("style")            # a drawing style of assets/hoops/styles.js, with the 3D places of world.js; none: the first flat look
+    if style:
+        for f in ("three.min.js", "world.js", "styles.js"):
+            shutil.copy(A / f, assets / f)
     shutil.copy(A / look.get("host", "host.png"), assets / "host.png")
     for f, name in (("hoops-display.woff2", "display"), ("hoops-text.woff2", "text")):
         shutil.copy(A / "fonts" / look.get(name, f), assets / "fonts" / f)
@@ -205,11 +216,11 @@ def main(script_path, build_dir, channel_path):
     make_sfx(assets / "sfx")
     total = round(tl["total"] + .15, 3)
     for spec, sc in zip(script["scenes"], tl["scenes"]):
-        sc["data"] = {"shots": [expand(x, wardrobe(script)) for x in spec["shots"]]} if "shots" in spec else spec.get("data", {})
+        sc["data"] = {"shots": [expand(x, wardrobe(script)) for x in spec["shots"]], **({"when": spec["when"]} if spec.get("when") else {})} if "shots" in spec else spec.get("data", {})
         sc["type"] = "toon" if "shots" in spec else sc.get("type", spec.get("type"))
     tl["scenes"][-1]["duration"] = round(total - tl["scenes"][-1]["start"], 3)
     groups = C.caption_groups(tl, *((7, 40) if wide else (3, 15)))
-    data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {}), "wide": wide}
+    data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {}), "wide": wide, "id": script["id"]}
     (build / "captions.srt").write_text(C.srt(C.caption_groups(tl, 8, 46)))
     M.MOODS.update(MOODS)
     music = M.build_music(script, assets, total, tl)
@@ -237,7 +248,7 @@ def main(script_path, build_dir, channel_path):
     <meta charset="UTF-8" />
     <meta name="viewport" content="width={W}, height={H}" />
     <script src="assets/gsap.min.js"></script>
-    <script src="assets/engine.js"></script>{chr(10) + '    <script src="assets/story.js"></script>' if story else ""}
+{styled(style)}    <script src="assets/engine.js"></script>{chr(10) + '    <script src="assets/story.js"></script>' if story else ""}
     <style>
       @font-face {{ font-family:'HoopsDisplay'; src:url('assets/fonts/hoops-display.woff2') format('woff2'); }}
       @font-face {{ font-family:'HoopsText'; src:url('assets/fonts/hoops-text.woff2') format('woff2'); }}
@@ -270,6 +281,8 @@ def main(script_path, build_dir, channel_path):
   </body>
 </html>
 ''')
+    sounds = [(0, tl["total"], "assets/voice.wav", 1), (0, total, "assets/music.wav", 1)] + [(st, du, f"assets/sfx/{name}.wav", vol) for st, du, name, vol in clips]
+    (build / "sounds.json").write_text(json.dumps({"total": total, "size": [W, H], "clips": sounds}))      # for film.py
     (build / "hyperframes.json").write_text(json.dumps({"paths": {"blocks": "compositions", "assets": "assets"}}, indent=1))
     (build / "meta.json").write_text(json.dumps({"id": script["id"], "name": script["title"]}, indent=1))
     print(f"hoops: {len(tl['scenes'])} scenes, {len(clips)} effects, {total:.1f}s, music={music}")

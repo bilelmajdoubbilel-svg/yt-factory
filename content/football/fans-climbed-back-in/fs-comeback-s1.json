@@ -260,13 +260,13 @@
   },
   {
    "type": "toon",
-   "narration": "January {1993|nineteen ninety-three}. The playoffs. Houston is destroying Buffalo. The star is hurt. So the backup plays. Frank Reich.",
+   "narration": "And the hero, was only the backup! Houston is destroying Buffalo. The star is hurt. So the backup plays. Frank Reich.",
    "shots": [
     {
      "snd": [
       [
        "cc0:question",
-       "backup",
+       "backup#2",
        0.5
       ]
      ],
@@ -296,11 +296,11 @@
        {
         "x": -180,
         "s": 1,
-        "at": "backup",
+        "at": "backup#2",
         "slide": "l",
         "pose": [
          [
-          "backup",
+          "backup#2",
           "stand"
          ],
          [
@@ -310,7 +310,7 @@
         ],
         "face": [
          [
-          "backup",
+          "backup#2",
           "worry"
          ],
          [
@@ -325,7 +325,7 @@
        {
         "x": -180,
         "s": 1,
-        "to": "backup",
+        "to": "backup#2",
         "pose": "sad",
         "face": "sad"
        }
@@ -349,12 +349,13 @@
         "px": 190,
         "col": "bad",
         "pop": 1,
-        "at": "backup"
+        "at": "backup#2"
        }
       ]
      ]
     }
-   ]
+   ],
+   "when": "PLAYOFFS"
   },
   {
    "type": "toon",
@@ -944,10 +945,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "fs-comeback-s1.narrator.mp3",
-  "words": "fs-comeback-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

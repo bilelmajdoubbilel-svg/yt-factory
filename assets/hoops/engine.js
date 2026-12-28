@@ -3,7 +3,11 @@
    hook, tall, under, rise, fall, quote, choice, or the story's own (assets/hoops/stories/). World units: ground y = 0, a 7'1" player is 760 tall, rim at 1073. */
 (function () {
 'use strict';
-const W = 1080, H = 1920, INK = '#120A24';
+// LK: the drawing style of the channel (assets/hoops/styles.js); empty = the first Airball Archives look
+const LK = window.HOOPS_LOOK || {}, LW = LK.line ?? 1, darker = (h, f) => { const n = parseInt(h.length === 4 ? [...h.slice(1)].map(x => x + x).join('') : h.slice(1, 7), 16); return `rgb(${[n >> 16, n >> 8 & 255, n & 255].map(v => Math.round(v * f))})`; };
+// the colour of the line around a filled shape: ink, one colour of the style, or ("auto") a darker tone of the shape itself
+const edge = fill => !LK.edge ? INK : LK.edge === 'auto' ? (typeof fill === 'string' && fill[0] === '#' ? darker(fill, .5) : typeof fill === 'string' && fill.startsWith('rgb(') ? `rgb(${fill.match(/\d+/g).slice(0, 3).map(v => Math.round(v * .5))})` : INK) : LK.edge;
+const W = 1080, H = 1920, INK = LK.ink || '#120A24';
 // the frame: how big the picture is, where the camera looks in it, how much smaller things are drawn, and the caption line
 const TALL = { w: W, h: H, cx: 540, cy: 760, z: 1, cap: { y: 1452, px: 104, max: 900 }, safe: [44, 1020, 214, 1390], big: 486 };
 const WIDE = { w: 1920, h: 1080, cx: 960, cy: 500, z: .79, cap: { y: 1036, px: 60, max: 1500 }, safe: [60, 1860, 40, 960], big: 860 };
@@ -34,7 +38,8 @@ function capsule(ax, ay, ra, bx, by, rb) {
   ctx.beginPath(); ctx.arc(ax, ay, ra, a + k, a - k + Math.PI * 2); ctx.arc(bx, by, rb, a - k, a + k); ctx.closePath();
 }
 function limb(pts, rs, fill, dark, ow = 8) {
-  for (let i = 0; i + 1 < pts.length; i++) { capsule(...pts[i], rs[i] + ow, ...pts[i + 1], rs[i + 1] + ow); ctx.fillStyle = INK; ctx.fill(); }
+  ow *= LW;
+  for (let i = 0; i + 1 < pts.length; i++) { capsule(...pts[i], rs[i] + ow, ...pts[i + 1], rs[i + 1] + ow); ctx.fillStyle = edge(dark); ctx.fill(); }
   for (let i = 0; i + 1 < pts.length; i++) { capsule(...pts[i], rs[i], ...pts[i + 1], rs[i + 1]); ctx.fillStyle = dark; ctx.fill(); }
   for (let i = 0; i + 1 < pts.length; i++) { capsule(pts[i][0] - rs[i] * .22, pts[i][1] - rs[i] * .18, rs[i] * .74, pts[i + 1][0] - rs[i + 1] * .22, pts[i + 1][1] - rs[i + 1] * .18, rs[i + 1] * .74); ctx.fillStyle = fill; ctx.fill(); }
 }
@@ -45,7 +50,7 @@ function ik(a, b, l1, l2, dir) {
   const k = Math.acos(clamp((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1)) * dir, g = Math.atan2(dy, dx) + k;
   return [a, [a[0] + Math.cos(g) * l1, a[1] + Math.sin(g) * l1], b];
 }
-function path(d, fill, stroke, w) { const p = new Path2D(d); if (stroke) { ctx.lineWidth = w; ctx.strokeStyle = stroke; ctx.lineJoin = ctx.lineCap = 'round'; ctx.stroke(p); } if (fill) { ctx.fillStyle = fill; ctx.fill(p); } return p; }
+function path(d, fill, stroke, w) { const p = new Path2D(d); if (stroke) { ctx.lineWidth = stroke === INK ? w * LW : w; ctx.strokeStyle = stroke === INK && fill ? edge(fill) : stroke; ctx.lineJoin = ctx.lineCap = 'round'; if (w && (stroke !== INK || LW)) ctx.stroke(p); } if (fill) { ctx.fillStyle = fill; ctx.fill(p); } return p; }
 function text(s, x, y, px, fill, o = {}) {
   ctx.font = `${px}px ${o.font || 'HoopsDisplay'}`; ctx.textAlign = o.align || 'center'; ctx.textBaseline = 'alphabetic'; ctx.lineJoin = 'round';
   if (o.sw !== 0) { ctx.lineWidth = o.sw || px * .2; ctx.strokeStyle = o.stroke || INK; ctx.strokeText(s, x, y); }
@@ -323,12 +328,12 @@ function panel(x0, x1, col, k) {                    // a flat colour field with 
 }
 function label(s, x, y, px, col, p = 1, a = 0) { if (p <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(p, p); text(s, 0, 0, px, col, { sw: px * .22 }); c.restore(); }
 function stamp(s, x, y, px, col, u, a = -.1) { const p = pr(u, 0, .16, 'out'); if (u <= 0) return; const c = ctx; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(x, y); c.rotate(a); c.scale(mix(2.3, 1, p), mix(2.3, 1, p)); c.globalAlpha = p; c.font = `${px}px HoopsDisplay`; const w = c.measureText(s).width / 2 + px * .35; rr(-w, -px * .74, w * 2, px * 1.42, 18); c.fillStyle = 'rgba(18,10,36,.82)'; c.fill(); c.lineWidth = 14; c.strokeStyle = col; c.stroke(); text(s, 0, px * .37, px, col, { sw: 0 }); c.restore(); }
-const KIT = { get ctx() { return ctx; }, get F() { return F; }, frame(f) { const was = F; F = f; return was; }, TALL, WIDE, get host() { return HOST; }, get cast() { return TL.cast || {}; }, F57, capsule, limb, ik, face, W, H, INK, C, G, E, clamp, mix, pr, kf, rnd, wob, path, text, rr, ball, board, led, cam, arena, shadow, hoop, rimFront, RIM, player, hands, flight, burst, under, over, panel, label, stamp };
+const KIT = { LK, LW, edge, get story() { return TL.id || ''; }, get ctx() { return ctx; }, swap(c) { const was = ctx; ctx = c; return was; }, get F() { return F; }, frame(f) { const was = F; F = f; return was; }, TALL, WIDE, get host() { return HOST; }, get cast() { return TL.cast || {}; }, F57, capsule, limb, ik, face, W, H, INK, C, G, E, clamp, mix, pr, kf, rnd, wob, path, text, rr, ball, board, led, cam, arena, shadow, hoop, rimFront, RIM, player, hands, flight, burst, under, over, panel, label, stamp };
 
 // ---------- captions
 function captions(t) {
   const g = TL.captions.find(c => t >= c.start - .03 && t < c.end); if (!g) return;
-  ctx.setTransform(1, 0, 0, 1, 0, 0); const px = F.cap.px, p = pr(t, g.start - .03, .12, 'back'); ctx.font = `${px}px HoopsDisplay`;
+  ctx.setTransform(1, 0, 0, 1, 0, 0); if (LK.caption) { ctx.save(); LK.caption(KIT, g, t); ctx.restore(); return; } const px = F.cap.px, p = pr(t, g.start - .03, .12, 'back'); ctx.font = `${px}px HoopsDisplay`;
   const sp = px * .25, ws = g.words.map(w => w.text.toUpperCase()), wd = ws.map(s => ctx.measureText(s).width), tot = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1), k = Math.min(1, F.cap.max / tot);
   ctx.translate(F.cx, F.cap.y); ctx.scale(k * mix(.86, 1, p), k * mix(.86, 1, p)); let x = -tot / 2;
   ws.forEach((s, i) => { const on = t >= g.words[i].start - .02 && (i === ws.length - 1 || t < g.words[i + 1].start - .02); text(s, x + wd[i] / 2, 0, px, on ? C.cap : '#FFFFFF', { sw: px * .25 }); x += wd[i] + sp; });
@@ -339,8 +344,9 @@ function draw(t) {
   const n = w => w.toLowerCase().replace(/[^a-z0-9%]/g, ''), cue = w => { const m = s.words.find(x => n(x.text) === n(w)); if (!m) throw new Error('cue not found: ' + w + ' in scene ' + s.id); return m.start; };
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.lineCap = 'round'; ctx.clearRect(0, 0, F.w, F.h);
   S[s.type](k, d, cue, s.data || {}, s);
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) ctx.drawImage(G.vig, 0, 0, F.w, F.h);
-  const cut = i > 0 ? k : 9; if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, F.w, F.h); }   // a flash on the cut
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) { ctx.globalAlpha = LK.name ? LK.vig ?? .5 : 1; ctx.drawImage(G.vig, 0, 0, F.w, F.h); ctx.globalAlpha = 1; }
+  const cut = i > 0 ? k : 9; if (LK.cut) { if (cut < .3 && s.type === 'toon') { ctx.save(); LK.cut(KIT, cut, i * 3 + 1); ctx.restore(); } } else if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, F.w, F.h); }   // a flash on the cut
+  if (LK.post) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.save(); LK.post(KIT, t); ctx.restore(); }
   captions(t);
 }
 window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; F = tl.wide ? WIDE : TALL; Object.assign(C, tl.theme || {}); build(); }, draw };

@@ -208,7 +208,7 @@
   },
   {
    "type": "toon",
-   "narration": "Italy, around {1960|nineteen sixty}. Ferruccio Lamborghini makes tractors, and gets rich. So he buys himself a Ferrari.",
+   "narration": "And nobody, was allowed to look! It starts with tractors. Ferruccio Lamborghini makes tractors, and gets rich. So he buys himself a Ferrari.",
    "shots": [
     {
      "bg": {
@@ -296,7 +296,7 @@
         "px": 200,
         "col": "cap",
         "pop": 1,
-        "at": "tractors",
+        "at": "tractors#2",
         "to": "buys"
        }
       ],
@@ -314,7 +314,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "ITALY, AROUND 1960"
   },
   {
    "type": "toon",
@@ -817,10 +818,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "bo-lambo-s1.narrator.mp3",
-  "words": "bo-lambo-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

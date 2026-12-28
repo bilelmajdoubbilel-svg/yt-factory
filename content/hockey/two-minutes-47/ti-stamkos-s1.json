@@ -200,7 +200,7 @@
   },
   {
    "type": "toon",
-   "narration": "{2020|Twenty twenty}. Steven Stamkos is the captain of Tampa Bay. And he's hurt. In March, he has surgery. Then he can only watch. For two hundred eleven days.",
+   "narration": "And then, he never comes back! Steven Stamkos is the captain of Tampa Bay. And he's hurt. In March, he has surgery. Then he can only watch. For two hundred eleven days.",
    "shots": [
     {
      "bg": {
@@ -272,13 +272,13 @@
         "col": "bad",
         "pop": 1,
         "at": "hurt",
-        "to": "then"
+        "to": "then#2"
        }
       ]
      ]
     },
     {
-     "at": "then",
+     "at": "then#2",
      "bg": {
       "place": "room",
       "wall": "#C98A5A",
@@ -353,7 +353,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "2020"
   },
   {
    "type": "toon",
@@ -826,10 +827,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "ti-stamkos-s1.narrator.mp3",
-  "words": "ti-stamkos-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

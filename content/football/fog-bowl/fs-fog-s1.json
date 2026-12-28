@@ -37,7 +37,46 @@
    "c1": "#4A4658"
   }
  },
- "thumbnail": {"words": [["WHERE'S", "white"], ["THE BALL?", "yellow"]], "place": "gridiron grey", "colors": ["#AEBECB", "#3A4A5C"], "items": [["bear", {"x": 0, "y": 30, "pose": "stand", "tweak": {"hN": [-200, -520], "hF": [215, -540], "ed": 1, "eF": -1}, "face": "scream"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "WHERE'S",
+    "white"
+   ],
+   [
+    "THE BALL?",
+    "yellow"
+   ]
+  ],
+  "place": "gridiron grey",
+  "colors": [
+   "#AEBECB",
+   "#3A4A5C"
+  ],
+  "items": [
+   [
+    "bear",
+    {
+     "x": 0,
+     "y": 30,
+     "pose": "stand",
+     "tweak": {
+      "hN": [
+       -200,
+       -520
+      ],
+      "hF": [
+       215,
+       -540
+      ],
+      "ed": 1,
+      "eF": -1
+     },
+     "face": "scream"
+    }
+   ]
+  ]
+ },
  "scenes": [
   {
    "type": "toon",
@@ -120,7 +159,7 @@
   },
   {
    "type": "toon",
-   "narration": "New Year's Eve, {1988|nineteen eighty-eight}. Chicago against Philadelphia. The sun is shining.",
+   "narration": "And when it started, the sun was shining! Chicago against Philadelphia.",
    "shots": [
     {
      "bg": "gridiron day",
@@ -156,7 +195,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "NEW YEAR'S EVE, 1988"
   },
   {
    "type": "toon",
@@ -611,10 +651,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "fs-fog-s1.narrator.mp3",
-  "words": "fs-fog-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }

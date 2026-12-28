@@ -111,7 +111,8 @@ def score(tokens, heard):
 
 def pending(only=None):
     """[(script path, voice name, tempo)] of the scripts that still need their channel's voice (one channel, or all)."""
-    out = []
+    out, log = [], ROOT / "state" / "published.json"
+    gone = {x["id"] for x in json.loads(log.read_text())} if log.exists() else set()   # already on YouTube: no new voice needed
     for cp in sorted((ROOT / "channels").glob("*.json")):
         cfg = json.loads(cp.read_text())
         own = cfg.get("own_voice")
@@ -119,7 +120,7 @@ def pending(only=None):
             continue
         for p in sorted((ROOT / "content" / cp.stem).glob("*/*.json")):
             d = json.loads(p.read_text())
-            if not isinstance(d, dict) or "scenes" not in d or d.get("keep_recording"):
+            if not isinstance(d, dict) or "scenes" not in d or d.get("keep_recording") or d.get("id") in gone:
                 continue
             if (d.get("recording") or {}).get("audio") != f"{d['id']}.{own['name']}.mp3":
                 out.append((p, own["name"], float(own.get("tempo", 1.0))))

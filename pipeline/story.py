@@ -82,7 +82,7 @@ def stills(build, times, first, end, width, size):
     from playwright.sync_api import sync_playwright
     errors, frames, height = [], [], width * size[1] // size[0]
     with sync_playwright() as p:
-        args = ["--allow-file-access-from-files"]
+        args = ["--allow-file-access-from-files", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
         try:
             browser = p.chromium.launch(args=args)
         except Exception:   # Claude's cloud machines keep their own Chromium here
@@ -92,9 +92,9 @@ def stills(build, times, first, end, width, size):
         page.goto("file://" + os.path.abspath(build) + "/index.html")
         page.evaluate("Promise.all([...document.fonts].map(f => f.load()))")
         # drawn but not photographed: a bad cue only fails while its item is on screen
-        errors += page.evaluate("""([first, end]) => { const bad = {}; for (let t = first; t < end; t += .1) {
+        errors += page.evaluate("""([first, end]) => { const bad = {}; HOOPS.quick = true; for (let t = first; t < end; t += .1) {
             try { HOOPS.draw(t); } catch (e) { const m = String(e.message); bad[m] = bad[m] || `${t.toFixed(1)}s ${m}`; } }
-            return Object.values(bad); }""", [first, end])
+            HOOPS.quick = false; return Object.values(bad); }""", [first, end])
         for t, label in times:
             error = page.evaluate("t => { try { HOOPS.draw(t); return ''; } catch (e) { return String(e.stack).slice(0, 200); } }", t)
             if error:

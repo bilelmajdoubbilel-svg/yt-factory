@@ -38,7 +38,50 @@
    "fat": 1
   }
  },
- "thumbnail": {"words": [["DON'T", "white"], ["FALL!", "red"]], "place": "rink", "items": [["clint", {"x": -70, "y": 0, "pose": "shrug", "face": "scream", "r": 12, "tweak": {"hN": [-190, -640], "hF": [210, -640]}}], ["ball", {"kind": "puck", "x": 215, "y": -380, "size": 72}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "DON'T",
+    "white"
+   ],
+   [
+    "FALL!",
+    "red"
+   ]
+  ],
+  "place": "rink",
+  "items": [
+   [
+    "clint",
+    {
+     "x": -70,
+     "y": 0,
+     "pose": "shrug",
+     "face": "scream",
+     "r": 12,
+     "tweak": {
+      "hN": [
+       -190,
+       -640
+      ],
+      "hF": [
+       210,
+       -640
+      ]
+     }
+    }
+   ],
+   [
+    "ball",
+    {
+     "kind": "puck",
+     "x": 215,
+     "y": -380,
+     "size": 72
+    }
+   ]
+  ]
+ },
  "scenes": [
   {
    "type": "toon",
@@ -125,7 +168,7 @@
   },
   {
    "type": "toon",
-   "narration": "{1917|Nineteen seventeen}. The NHL is brand new. And the rule is simple. A goalie has to stay on his feet. The whole game.",
+   "narration": "Until one man, kept falling! By accident. The NHL is brand new. And the rule is simple. A goalie has to stay on his feet. The whole game.",
    "shots": [
     {
      "bg": "plain",
@@ -744,10 +787,5 @@
     }
    ]
   }
- ],
- "recording": {
-  "audio": "ti-benedict-s1.narrator.mp3",
-  "words": "ti-benedict-s1.narrator.words.json",
-  "tempo": 1.0
- }
+ ]
 }
