@@ -1,0 +1,33 @@
+name: voice-test
+on:
+  push:
+    branches: [voice-four]
+    paths: [".github/workflows/voice-test.yml"]
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions: { contents: write }
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { voice: narrator, script: content/basketball/dunk-was-illegal/hb-dunk-s2.json }
+          - { voice: sideline, script: content/football/refrigerator-ring/fs-fridge-s2.json }
+          - { voice: terrace, script: content/soccer/juventus-were-pink/st-juve-s2.json }
+          - { voice: bleacher, script: content/baseball/same-fan-twice/ni-ashburn-s2.json }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache/restore@v4
+        with: { path: ~/.cache/huggingface, key: qwen3-tts-base-1.7b }
+      - run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy soundfile qwen-tts==0.1.1 faster-whisper
+      - run: python pipeline/record.py ${{ matrix.script }} --voice ${{ matrix.voice }}
+      - run: |
+          git config user.name "yt-factory bot"; git config user.email "actions@users.noreply.github.com"
+          git add content && git commit -q -m "Recorded in ${{ matrix.voice }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && exit 0; sleep $((RANDOM % 15 + 2)); done
+          exit 1
