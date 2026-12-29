@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Commits the recordings that are finished so far (record.yml: every 25 minutes and at the end).
+# Commits the recordings that are finished so far (record.yml: every 20 minutes, before a long video and at the end).
 #   bash pipeline/save_recordings.sh <channel>
 cd "$(dirname "$0")/.." || exit 1
 git config user.name "yt-factory bot"

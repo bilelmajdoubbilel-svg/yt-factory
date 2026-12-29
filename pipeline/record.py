@@ -294,7 +294,8 @@ def main():
             print(f"out of time: {len(jobs) - n} left for the next run")
             break
         done.append(st.record(p, v, t, a.seed))
-        if a.save and time.time() - saved > 1500:
+        long_next = n + 1 < len(jobs) and jobs[n + 1][0].stem[-3:-1] == "-l"   # a long video takes an hour: save what is ready before it
+        if a.save and (time.time() - saved > 1200 or long_next):
             subprocess.run(["bash", "-c", a.save], check=False)
             saved = time.time()
     if not all(done):   # no red run for this: the next run tries again, and the publisher has a second voice
