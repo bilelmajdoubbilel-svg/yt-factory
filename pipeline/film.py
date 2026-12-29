@@ -1,6 +1,6 @@
 """Film a build folder of the hoops look: draw every frame in Chromium, several at a time, and mix the sound.
 
-    python pipeline/film.py <build_dir> <out.mp4> [--fps 30] [--jobs 4]
+    python pipeline/film.py <build_dir> <out.mov|out.mp4> [--fps 30] [--jobs 4]
 
 The page draws one canvas as a pure function of time (HOOPS.draw), so the film can be cut into parts that are drawn side
 by side and joined without a new encode. Three times faster than photographing the page. The sounds come from
@@ -106,7 +106,8 @@ def main():
             pool.close()
             pool.join()
         (tmp / "list.txt").write_text("".join(f"file '{f}'\n" for f in files))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-i", str(tmp / "sound.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", "-shortest", a.out], check=True)
+        # a .mov keeps the sound uncompressed: compressed here and again after the loudness step, single hits came out 2 to 3 dB over the limit
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-i", str(tmp / "sound.wav"), "-c:v", "copy", *(["-c:a", "pcm_f32le"] if a.out.endswith(".mov") else ["-c:a", "aac", "-b:a", "256k"]), "-movflags", "+faststart", "-shortest", a.out], check=True)
     print(f"film: {frames} frames in {time.time() - t0:.0f} s")
 
 

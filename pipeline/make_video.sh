@@ -24,11 +24,12 @@ if [ ! -f sounds.json ]; then   # pictures drawn by our own engine are filmed by
 fi
 if [[ "${1:-}" == "--render" ]]; then
   mkdir -p "$HERE/out"
-  if [ -f sounds.json ]; then python3 "$HERE/pipeline/film.py" . "$HERE/out/$ID.raw.mp4"
+  RAW=raw.mov; [ -f sounds.json ] || RAW=raw.mp4
+  if [ -f sounds.json ]; then python3 "$HERE/pipeline/film.py" . "$HERE/out/$ID.raw.mov"
   else npx --prefix "$HERE" hyperframes render --quality looks --output "$HERE/out/$ID.raw.mp4" --quiet; fi
   # loudness to about -14 LUFS, true peak -1.5 dB (YouTube/Shorts friendly)
-  ffmpeg -y -loglevel error -i "$HERE/out/$ID.raw.mp4" -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.8:level=false -ar 48000 -c:a aac -b:a 192k "$HERE/out/$ID.mp4"
-  rm -f "$HERE/out/$ID.raw.mp4"
+  ffmpeg -y -loglevel error -i "$HERE/out/$ID.$RAW" -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.8:level=false -ar 48000 -c:a aac -b:a 320k -movflags +faststart "$HERE/out/$ID.mp4"
+  rm -f "$HERE/out/$ID.$RAW"
   cp captions.srt "$HERE/out/$ID.srt"
   echo "rendered $HERE/out/$ID.mp4"
 fi
