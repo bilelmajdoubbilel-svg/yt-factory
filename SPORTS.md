@@ -206,6 +206,8 @@ Switched on per channel in `channels/<id>.json` under `toon`; the same fields in
 - **A shot can place the camera itself**: `"eye": [x, y, z, lookX, lookY, lookZ, lens, roll]` (y up, the cast stands at z 0), or keyed `[[0, A], [2.4, B]]`.
   Use it on two or three shots of a story: from below for power, from above for "he is alone", low between the legs, over a shoulder. An item may have `"dz"`, its depth.
 - **Feelings**: a person takes `"fx"`: steam, red, purple, stars, sweat, shockline, gloom, joined with + or keyed. `"marks"`: stitches, plaster, nose.
+  With `mood` in `draw` (every channel but politics) a new angry, shocked or worried face shows steam, lines or sweat for a moment by itself, on one person at a time;
+  `"fx": 0` on a person switches it off. Pain and grief never get an effect.
 - New props: `gmask` (a goalie mask), `burst`. Example with all of it: `content/hockey/coward/ti-coward-s1.json`. How a story is told: `STORY.md`.
 
 ## Thumbnails
