@@ -306,7 +306,7 @@
   },
   {
    "type": "toon",
-   "narration": "A hundred thousand people are watching. Italy, against West Germany. Italy score early. Then they lock the door.",
+   "narration": "A hundred thousand people are watching. Italy, against West Germany. Italy score early. Then they lock the door. Then Franz Beckenbauer falls. His shoulder! But his team has already changed two players. No more changes!",
    "shots": [
     {
      "bg": {
@@ -398,14 +398,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "MEXICO, 1970"
-  },
-  {
-   "type": "toon",
-   "narration": "Then Franz Beckenbauer falls. His shoulder! But his team has already changed two players. No more changes!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -503,13 +496,15 @@
         "at": "no"
        }
       ]
-     ]
+     ],
+     "at": "then#2"
     }
-   ]
+   ],
+   "when": "MEXICO, 1970"
   },
   {
    "type": "toon",
-   "narration": "So they tie his arm to his body. And he stays! Last minute. A cross. Germany... goal! One to one!",
+   "narration": "So they tie his arm to his body. And he stays! Last minute. A cross. Germany... goal! One to one! Extra time. And now it's crazy! Germany. Italy. Italy again. Germany again! Three to three!",
    "shots": [
     {
      "bg": {
@@ -719,13 +714,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Extra time. And now it's crazy! Germany. Italy. Italy again. Germany again! Three to three!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -740,7 +729,7 @@
      "snd": [
       [
        "crowd",
-       "germany",
+       "germany#2",
        0.8
       ],
       [
@@ -750,7 +739,7 @@
       ],
       [
        "crowd",
-       "germany#2",
+       "germany#3",
        1
       ]
      ],
@@ -766,7 +755,7 @@
           "run"
          ],
          [
-          "germany",
+          "germany#2",
           "arms"
          ],
          [
@@ -774,7 +763,7 @@
           "omg"
          ],
          [
-          "germany#2",
+          "germany#3",
           "arms"
          ]
         ],
@@ -784,7 +773,7 @@
           "focus"
          ],
          [
-          "germany",
+          "germany#2",
           "yell"
          ],
          [
@@ -792,7 +781,7 @@
           "shock"
          ],
          [
-          "germany#2",
+          "germany#3",
           "scream"
          ]
         ]
@@ -810,7 +799,7 @@
           "run"
          ],
          [
-          "germany",
+          "germany#2",
           "omg"
          ],
          [
@@ -818,7 +807,7 @@
           "arms"
          ],
          [
-          "germany#2",
+          "germany#3",
           "omg"
          ]
         ],
@@ -828,7 +817,7 @@
           "focus"
          ],
          [
-          "germany",
+          "germany#2",
           "shock"
          ],
          [
@@ -836,7 +825,7 @@
           "yell"
          ],
          [
-          "germany#2",
+          "germany#3",
           "shock"
          ]
         ]
@@ -851,7 +840,7 @@
         "px": 280,
         "col": "cap",
         "pop": 1,
-        "at": "germany",
+        "at": "germany#2",
         "to": "italy"
        }
       ],
@@ -878,7 +867,7 @@
         "col": "cap",
         "pop": 1,
         "at": "italy#2",
-        "to": "germany#2"
+        "to": "germany#3"
        }
       ],
       [
@@ -890,16 +879,17 @@
         "px": 290,
         "col": "good",
         "pop": 1,
-        "at": "germany#2"
+        "at": "germany#3"
        }
       ]
-     ]
+     ],
+     "at": "extra"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "One minute later: Italy! Four to three. It's over. Beckenbauer has lost, with one arm.",
+   "narration": "One minute later: Italy! Four to three. It's over. Beckenbauer has lost, with one arm. Today, a sign at the stadium calls it the game of the century. And everybody remembers the man, because...",
    "shots": [
     {
      "bg": {
@@ -1026,13 +1016,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Today, a sign at the stadium calls it the game of the century. And everybody remembers the man, because...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -1132,7 +1116,8 @@
         "at": "century"
        }
       ]
-     ]
+     ],
+     "at": "today"
     }
    ]
   }
@@ -1141,5 +1126,6 @@
   "audio": "st-sling-s1.terrace.mp3",
   "words": "st-sling-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }
