@@ -34,3 +34,12 @@ What these twelve taught:
 - `sea` is open water: put a `palm` (it stands on its own sand) behind people who are at the beach.
 - Things that leave (a car that vanishes, a server that falls) need their cue on the word that says so, not one word earlier: the shot starts with the thing still there.
 - There is no evening light (`dusk`), a chess piece moves with `move`, mirrored cars need a number that reads the same both ways (8, 0).
+
+`fifth/` holds the six of 9 and 10 January (`bo-jet-s2`, `bo-hoover-s2`, `mr-turk-s2`, `mr-sisters-s2`, `bc-nopass-s2`, `bc-clown-s2`). `one.py <script> <out.png> <seconds...>`
+draws single large stills of a finished story. What these six taught:
+
+- A `sign` stands on its post only if `y` is minus the length of the post (`y:-420, post:420`); at `y:0` the board lies on the road behind the words.
+- `to` and `a` are timing and transparency for every thing, so words need other names: a `cheque` takes `payee`, a `belt` without words leaves `a` out.
+- When `s` is the words of a thing (`pcards`, `monitor` with `show:'words'`, `text`), its size is `z`.
+- Millions fit at `px` 165 (7 digits), 150 (8 digits), 118 (9 digits). Seven cars stand two by two behind each other, not side by side.
+- Napoleon, a champion or a boss needs no name on the picture: a hat, a trophy or a tie says it.

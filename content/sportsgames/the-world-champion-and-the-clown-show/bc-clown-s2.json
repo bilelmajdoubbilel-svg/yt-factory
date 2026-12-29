@@ -1,0 +1,3735 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-clown-s2",
+ "title": "The F1 Champion Led the Race. Then His Car VANISHED. #shorts",
+ "summary": "In January 2023 Max Verstappen led the virtual 24 Hours of Le Mans until his car was disconnected. He called it a clown show, quit, and his own team won with the other car.",
+ "tags": [
+  "max verstappen",
+  "f1",
+  "le mans virtual",
+  "sim racing",
+  "rage quit",
+  "gaming stories",
+  "racing stories",
+  "esports"
+ ],
+ "sources": [
+  "The lead, the disconnected cars, the security breach, the rule that needs four cars, 14th place, 'a clown show', 'game over' (Motor Sport Magazine): https://www.motorsportmagazine.com/articles/e-sports/esports/frustrated-verstappen-brands-virtual-le-mans-a-clown-show-was-it-justified",
+  "'Amazingly bad luck', 'they can't even control their own game', uninstalling the game to free up space, the win of the other car (PC Gamer): https://pcgamer.com/f1-champ-max-verstappen-ragequits-virtual-le-mans-race-calls-it-a-clown-show",
+  "Seven cars at 5.30 in the morning, the rule of four, 'if I go to Vegas and go to the casino' (Motor Sport Magazine, see above)"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "CLOWN SHOW!",
+    "yellow"
+   ],
+   [
+    "HE QUITS",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#D8262E",
+   "#3A0408"
+  ],
+  "items": [
+   [
+    "mv",
+    {
+     "x": -150,
+     "s": 0.94,
+     "pose": "omg",
+     "face": "yell"
+    }
+   ],
+   [
+    "monitor",
+    {
+     "x": 185,
+     "y": -250,
+     "s": 0.8,
+     "show": "lose"
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "mv": {
+   "base": "man",
+   "c1": "#1C2F6B",
+   "leg": "#1C2F6B",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1,
+   "hv": 3
+  },
+  "tm": {
+   "base": "man",
+   "c1": "#1C2F6B",
+   "leg": "#1C2F6B",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 2,
+   "hat": "headset"
+  },
+  "of": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#D8262E",
+   "hairc": 5,
+   "s": 1,
+   "hv": 4
+  },
+  "t2": {
+   "base": "man",
+   "c1": "#1C2F6B",
+   "leg": "#1C2F6B",
+   "skin": 1,
+   "hairc": 1,
+   "hv": 5,
+   "hat": "cap",
+   "hatc": "#1C2F6B"
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "The best race driver in the world is leading. And then his car is gone. Not broken. Not crashed. Just gone!",
+   "shots": [
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.15,
+        "col": "#1C2F6B"
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -560,
+        "y": 0,
+        "s": 0.8,
+        "col": "#3FA05A",
+        "dz": -160
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -760,
+        "y": 0,
+        "s": 0.7,
+        "col": "#E0A92E",
+        "dz": -260
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1ST",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "leading"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -480,
+        220,
+        1300,
+        -20,
+        160,
+        0,
+        1250,
+        -6
+       ]
+      ],
+      [
+       1.7,
+       [
+        120,
+        220,
+        1150,
+        20,
+        160,
+        0,
+        1250,
+        3
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0.02,
+       1
+      ]
+     ],
+     "hit": "leading"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.15,
+        "col": "#1C2F6B",
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "gone",
+          1
+         ],
+         [
+          "gone+0.12",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 0,
+        "y": -60,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "gone",
+          0
+         ],
+         [
+          "gone+0.10",
+          1
+         ],
+         [
+          "gone+0.90",
+          0
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        200,
+        240,
+        1100,
+        0,
+        160,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.3,
+       [
+        0,
+        240,
+        980,
+        0,
+        160,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:disappear",
+       "gone",
+       1
+      ]
+     ],
+     "hit": "gone"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1,
+        "col": "#1C2F6B"
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 120,
+        "y": -120,
+        "n": 9,
+        "h": 420
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -170,
+        "size": 165,
+        "at": "broken",
+        "dz": 80
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        210,
+        1148,
+        0,
+        150,
+        0,
+        1450,
+        6
+       ]
+      ],
+      [
+       0.8,
+       [
+        0,
+        181,
+        899,
+        0,
+        150,
+        0,
+        1450,
+        -2
+       ]
+      ]
+     ],
+     "at": "not",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "broken",
+       0.8
+      ]
+     ],
+     "hit": "broken"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": 0,
+        "y": -30,
+        "s": 1.1,
+        "col": "#1C2F6B",
+        "r": 172
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -100,
+        "size": 165,
+        "at": "crashed",
+        "dz": 80
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        210,
+        1148,
+        0,
+        150,
+        0,
+        1450,
+        -6
+       ]
+      ],
+      [
+       0.8,
+       [
+        0,
+        181,
+        899,
+        0,
+        150,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "at": "not#2",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "crashed",
+       0.8
+      ]
+     ],
+     "hit": "crashed"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "weeds",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.8
+       }
+      ],
+      [
+       "cobweb",
+       {
+        "x": 1080,
+        "y": 0,
+        "s": 1.45,
+        "ui": 1
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        200,
+        900,
+        0,
+        170,
+        0,
+        1250,
+        -2
+       ]
+      ],
+      [
+       1.2,
+       [
+        0,
+        220,
+        1200,
+        0,
+        200,
+        0,
+        1250,
+        1
+       ]
+      ]
+     ],
+     "at": "just",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "just",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "gone#2",
+       0.8
+      ]
+     ],
+     "hit": "gone#2"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's the twenty-four hours of Le Mans. But on the computer. Max Verstappen is the Formula One champion. And he's been training for months. For a video game!",
+   "shots": [
+    {
+     "bg": {
+      "place": "track",
+      "time": "night"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -900
+         ],
+         [
+          "hours",
+          0
+         ],
+         [
+          "mans",
+          900
+         ]
+        ],
+        "y": 0,
+        "s": 0.95,
+        "col": "#1C2F6B",
+        "dz": 40
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 0,
+        "y": -690,
+        "size": 190
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "24 HOURS",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "hours"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        420,
+        1600,
+        0,
+        420,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.9,
+       [
+        0,
+        420,
+        1300,
+        0,
+        440,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.3,
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       0.6,
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       0.9,
+       0.8
+      ]
+     ],
+     "hit": "hours"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "night"
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 200,
+        "y": 0,
+        "w": 440,
+        "h": 260
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 200,
+        "y": -280,
+        "s": 1.05,
+        "show": "race",
+        "dz": 20
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": "sit",
+        "face": "focus",
+        "y": -60
+       }
+      ],
+      [
+       "gchair",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1,
+        "dz": -40,
+        "col": "#1C2F6B"
+       }
+      ],
+      [
+       "wheel",
+       {
+        "x": -60,
+        "y": -470,
+        "s": 0.45,
+        "hub": "#1C2F6B",
+        "dz": 70
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        200,
+        430,
+        420,
+        200,
+        430,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        -65,
+        541,
+        1193,
+        60,
+        520,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "but",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.05,
+       0.8
+      ]
+     ],
+     "hit": "computer"
+    },
+    {
+     "bg": {
+      "place": "carpet"
+     },
+     "items": [
+      [
+       "mv",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "champion",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "champion",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": -320,
+        "y": 0,
+        "s": 1.6
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 320,
+        "y": 0,
+        "s": 1.3
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "champion"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        340,
+        240,
+        1500,
+        0,
+        620,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.6,
+       [
+        0,
+        240,
+        1050,
+        0,
+        700,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "max",
+     "snd": [
+      [
+       "crowd",
+       "champion",
+       0.8
+      ],
+      [
+       "cc0:stinger-fanfare-short",
+       "champion",
+       0.7
+      ]
+     ],
+     "hit": "champion"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "night"
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 230,
+        "y": 0,
+        "w": 440,
+        "h": 260
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 230,
+        "y": -280,
+        "s": 1.05,
+        "show": "race",
+        "dz": 20
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": -160,
+        "s": 1,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "months",
+          "tired"
+         ]
+        ],
+        "y": -60
+       }
+      ],
+      [
+       "gchair",
+       {
+        "x": -160,
+        "y": 0,
+        "s": 1,
+        "dz": -40,
+        "col": "#1C2F6B"
+       }
+      ],
+      [
+       "wheel",
+       {
+        "x": -30,
+        "y": -470,
+        "s": 0.45,
+        "hub": "#1C2F6B",
+        "dz": 70
+       }
+      ],
+      [
+       "cobweb",
+       {
+        "x": 1080,
+        "y": 0,
+        "s": 1.45,
+        "ui": 1,
+        "at": "months"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -300,
+        420,
+        1200,
+        20,
+        520,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.4,
+       [
+        20,
+        420,
+        980,
+        20,
+        540,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "training",
+       0.7
+      ],
+      [
+       "cc0:clock-tick",
+       "months",
+       0.7
+      ]
+     ],
+     "hit": "months"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "night"
+     },
+     "items": [
+      [
+       "mv",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "stand",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "game",
+          "smug"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        142,
+        614,
+        689,
+        20,
+        614,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       0.9,
+       [
+        0,
+        676,
+        400,
+        0,
+        676,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "for#2",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "game",
+       0.7
+      ]
+     ],
+     "hit": "game"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Half past five in the morning. Suddenly, seven cars disappear. All at once! But they get their laps back. Okay. Lucky!",
+   "shots": [
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "clock",
+       {
+        "x": 0,
+        "y": -640,
+        "size": 330,
+        "hour": 5.5,
+        "min": 0.5
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -291,
+        640,
+        1369,
+        0,
+        640,
+        0,
+        1450,
+        -6
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        640,
+        960,
+        0,
+        640,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "half",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "five",
+       0.8
+      ]
+     ],
+     "hit": "five"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": -250,
+        "y": 0,
+        "s": 0.72,
+        "col": "#3FA05A",
+        "dz": -460,
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "disappear+0.00",
+          1
+         ],
+         [
+          "disappear+0.12",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 0.72,
+        "col": "#E0A92E",
+        "dz": -400,
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "disappear+0.09",
+          1
+         ],
+         [
+          "disappear+0.21",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -230,
+        "y": 0,
+        "s": 0.72,
+        "col": "#D8262E",
+        "dz": -190,
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "disappear+0.18",
+          1
+         ],
+         [
+          "disappear+0.30",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": 270,
+        "y": 0,
+        "s": 0.72,
+        "col": "#7A4FA0",
+        "dz": -130,
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "disappear+0.27",
+          1
+         ],
+         [
+          "disappear+0.39",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -250,
+        "y": 0,
+        "s": 0.72,
+        "col": "#F4F6FB",
+        "dz": 90,
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "disappear+0.36",
+          1
+         ],
+         [
+          "disappear+0.48",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 0.72,
+        "col": "#3A8FE0",
+        "dz": 150,
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "disappear+0.45",
+          1
+         ],
+         [
+          "disappear+0.57",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -20,
+        "y": 0,
+        "s": 0.72,
+        "col": "#F07A24",
+        "dz": 380,
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "disappear+0.54",
+          1
+         ],
+         [
+          "disappear+0.66",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": -250,
+        "y": -30,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "disappear+0.00",
+          0
+         ],
+         [
+          "disappear+0.10",
+          1
+         ],
+         [
+          "disappear+0.90",
+          0
+         ]
+        ],
+        "dz": -450
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 260,
+        "y": -30,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "disappear+0.09",
+          0
+         ],
+         [
+          "disappear+0.19",
+          1
+         ],
+         [
+          "disappear+0.99",
+          0
+         ]
+        ],
+        "dz": -390
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": -230,
+        "y": -30,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "disappear+0.18",
+          0
+         ],
+         [
+          "disappear+0.28",
+          1
+         ],
+         [
+          "disappear+1.08",
+          0
+         ]
+        ],
+        "dz": -180
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 270,
+        "y": -30,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "disappear+0.27",
+          0
+         ],
+         [
+          "disappear+0.37",
+          1
+         ],
+         [
+          "disappear+1.17",
+          0
+         ]
+        ],
+        "dz": -120
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": -250,
+        "y": -30,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "disappear+0.36",
+          0
+         ],
+         [
+          "disappear+0.46",
+          1
+         ],
+         [
+          "disappear+1.26",
+          0
+         ]
+        ],
+        "dz": 100
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 250,
+        "y": -30,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "disappear+0.45",
+          0
+         ],
+         [
+          "disappear+0.55",
+          1
+         ],
+         [
+          "disappear+1.35",
+          0
+         ]
+        ],
+        "dz": 160
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": -20,
+        "y": -30,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "disappear+0.54",
+          0
+         ],
+         [
+          "disappear+0.64",
+          1
+         ],
+         [
+          "disappear+1.44",
+          0
+         ]
+        ],
+        "dz": 390
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 CARS",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "seven"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -240,
+        900,
+        1500,
+        0,
+        160,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       2.3,
+       [
+        0,
+        960,
+        1350,
+        0,
+        120,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "suddenly",
+     "snd": [
+      [
+       "cc0:disappear",
+       "disappear",
+       1
+      ],
+      [
+       "cc0:pop-1",
+       "disappear+.2",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "disappear+.4",
+       0.8
+      ]
+     ],
+     "hit": "disappear"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": -250,
+        "y": 0,
+        "s": 0.72,
+        "col": "#3FA05A",
+        "dz": -460,
+        "at": "get+0.00",
+        "pop": 1
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 0.72,
+        "col": "#E0A92E",
+        "dz": -400,
+        "at": "get+0.09",
+        "pop": 1
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -230,
+        "y": 0,
+        "s": 0.72,
+        "col": "#D8262E",
+        "dz": -190,
+        "at": "get+0.18",
+        "pop": 1
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": 270,
+        "y": 0,
+        "s": 0.72,
+        "col": "#7A4FA0",
+        "dz": -130,
+        "at": "get+0.27",
+        "pop": 1
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -250,
+        "y": 0,
+        "s": 0.72,
+        "col": "#F4F6FB",
+        "dz": 90,
+        "at": "get+0.36",
+        "pop": 1
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 0.72,
+        "col": "#3A8FE0",
+        "dz": 150,
+        "at": "get+0.45",
+        "pop": 1
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": -20,
+        "y": 0,
+        "s": 0.72,
+        "col": "#F07A24",
+        "dz": 380,
+        "at": "get+0.54",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LAPS BACK",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "back"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        240,
+        960,
+        1450,
+        0,
+        160,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        900,
+        1300,
+        0,
+        120,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "but",
+     "snd": [
+      [
+       "cc0:success-1",
+       "back",
+       0.8
+      ]
+     ],
+     "hit": "back"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "morning"
+     },
+     "items": [
+      [
+       "tm",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "lucky",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "lucky",
+          "happy"
+         ]
+        ],
+        "fx": "sweat"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -148,
+        607,
+        729,
+        -20,
+        607,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        671,
+        430,
+        0,
+        671,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "okay",
+     "snd": [
+      [
+       "cc0:bell-ding",
+       "lucky",
+       0.7
+      ]
+     ],
+     "hit": "lucky"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "An hour later, it hits Max. In the lead! And they tell him: sorry. You only get your laps back, if at least four cars disappear. You were only two.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "morning"
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 230,
+        "y": 0,
+        "w": 440,
+        "h": 260
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 230,
+        "y": -280,
+        "s": 1.05,
+        "show": [
+         [
+          0,
+          "race"
+         ],
+         [
+          "max",
+          "off"
+         ]
+        ],
+        "dz": 20
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": -160,
+        "s": 1,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "max",
+          "shock"
+         ]
+        ],
+        "y": -60
+       }
+      ],
+      [
+       "gchair",
+       {
+        "x": -160,
+        "y": 0,
+        "s": 1,
+        "dz": -40,
+        "col": "#1C2F6B"
+       }
+      ],
+      [
+       "wheel",
+       {
+        "x": -30,
+        "y": -470,
+        "s": 0.45,
+        "hub": "#1C2F6B",
+        "dz": 70
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        320,
+        420,
+        1200,
+        20,
+        520,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.4,
+       [
+        20,
+        420,
+        980,
+        20,
+        540,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "max",
+       0.9
+      ]
+     ],
+     "hit": "max"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.15,
+        "col": "#1C2F6B",
+        "a": [
+         [
+          0,
+          1
+         ],
+         [
+          "lead",
+          1
+         ],
+         [
+          "lead+0.12",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 0,
+        "y": -60,
+        "n": 10,
+        "h": 360,
+        "col": "#E6EEF8",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "lead",
+          0
+         ],
+         [
+          "lead+0.10",
+          1
+         ],
+         [
+          "lead+0.90",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1ST",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": 0.02
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -320,
+        240,
+        1150,
+        0,
+        160,
+        0,
+        1250,
+        -5
+       ]
+      ],
+      [
+       0.9,
+       [
+        0,
+        240,
+        960,
+        0,
+        160,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "in",
+     "snd": [
+      [
+       "cc0:disappear",
+       "lead",
+       1
+      ]
+     ],
+     "hit": "lead"
+    },
+    {
+     "bg": {
+      "place": "office"
+     },
+     "items": [
+      [
+       "of",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "sorry",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "sorry",
+          "smug"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        238,
+        587,
+        834,
+        30,
+        587,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        0,
+        662,
+        480,
+        0,
+        662,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "sorry",
+       0.7
+      ]
+     ],
+     "hit": "sorry"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -640,
+        "w": 760,
+        "h": 640,
+        "top": "THE RULE",
+        "head": "4 CARS|OR MORE",
+        "px": 130,
+        "rows": 1
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -362,
+        745,
+        1452,
+        0,
+        640,
+        0,
+        1450,
+        -6
+       ]
+      ],
+      [
+       1.8,
+       [
+        0,
+        640,
+        1000,
+        0,
+        640,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "at": "you",
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       0.05,
+       0.8
+      ],
+      [
+       "cc0:stamp-thud",
+       "four",
+       0.8
+      ]
+     ],
+     "hit": "four"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": -230,
+        "y": 0,
+        "s": 0.62,
+        "col": "#1C2F6B",
+        "dz": 20
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.62,
+        "col": "#3FA05A",
+        "dz": 20
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY 2",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        260,
+        420,
+        1300,
+        0,
+        170,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        420,
+        1050,
+        0,
+        170,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "you#2",
+     "snd": [
+      [
+       "cc0:error-1",
+       "two",
+       0.8
+      ]
+     ],
+     "hit": "two"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So from first place, he drops to fourteenth! They call it amazingly bad luck. And Max explodes. This is a clown show! They can't even control their own game!",
+   "shots": [
+    {
+     "bg": {
+      "place": "track",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          260
+         ],
+         [
+          "drops",
+          260
+         ],
+         [
+          "fourteenth",
+          -520
+         ]
+        ],
+        "y": 0,
+        "s": 1,
+        "col": "#1C2F6B",
+        "dz": 60
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -1200
+         ],
+         [
+          "drops",
+          -1200
+         ],
+         [
+          "fourteenth",
+          900
+         ]
+        ],
+        "y": 0,
+        "s": 0.7,
+        "col": "#3FA05A",
+        "dz": -140
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -1500
+         ],
+         [
+          "drops",
+          -1500
+         ],
+         [
+          "fourteenth",
+          570
+         ]
+        ],
+        "y": 0,
+        "s": 0.7,
+        "col": "#E0A92E",
+        "dz": -140
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -1800
+         ],
+         [
+          "drops",
+          -1800
+         ],
+         [
+          "fourteenth",
+          240
+         ]
+        ],
+        "y": 0,
+        "s": 0.7,
+        "col": "#D8262E",
+        "dz": -140
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -2100
+         ],
+         [
+          "drops",
+          -2100
+         ],
+         [
+          "fourteenth",
+          -90
+         ]
+        ],
+        "y": 0,
+        "s": 0.7,
+        "col": "#F4F6FB",
+        "dz": -140
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          1
+         ],
+         [
+          "drops",
+          1
+         ],
+         [
+          "fourteenth",
+          14
+         ]
+        ],
+        "fmt": "P#",
+        "ui": 1,
+        "x": 540,
+        "y": 300,
+        "px": 300,
+        "col": "bad"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        260,
+        1500,
+        0,
+        200,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       2.2,
+       [
+        60,
+        260,
+        1300,
+        0,
+        200,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       "drops",
+       1
+      ],
+      [
+       "cc0:error-1",
+       "fourteenth",
+       0.8
+      ]
+     ],
+     "hit": "fourteenth"
+    },
+    {
+     "bg": {
+      "place": "office"
+     },
+     "items": [
+      [
+       "of",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "bad",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "bad",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -200,
+        594,
+        802,
+        -30,
+        594,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        669,
+        440,
+        0,
+        669,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "they",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "luck",
+       0.7
+      ]
+     ],
+     "hit": "bad"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "morning"
+     },
+     "items": [
+      [
+       "mv",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "explodes",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "explodes",
+          "scream"
+         ]
+        ],
+        "fx": [
+         [
+          0,
+          "steam"
+         ]
+        ],
+        "shake": [
+         "explodes",
+         22,
+         4
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        109,
+        625,
+        634,
+        20,
+        625,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.1,
+       [
+        0,
+        683,
+        360,
+        0,
+        683,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "boom",
+       "explodes",
+       1
+      ]
+     ],
+     "hit": "explodes"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "tent",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 2.6,
+        "col": "#D8262E",
+        "dz": -120
+       }
+      ],
+      [
+       "of",
+       {
+        "x": 0,
+        "s": 0.95,
+        "pose": "arms",
+        "face": "happy",
+        "dz": 60
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 61,
+        "y": -630,
+        "w": 30,
+        "h": 30,
+        "col": "#E8242E",
+        "dz": 120
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLOWN SHOW!",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "clown"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "clown"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        340,
+        360,
+        1600,
+        0,
+        460,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.2,
+       [
+        0,
+        360,
+        1250,
+        0,
+        480,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "this",
+     "snd": [
+      [
+       "cc0:stinger-sax-short",
+       "clown",
+       0.9
+      ]
+     ],
+     "hit": "clown"
+    },
+    {
+     "bg": {
+      "place": "office"
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 200,
+        "y": 0,
+        "w": 440,
+        "h": 260
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 200,
+        "y": -280,
+        "s": 1.05,
+        "show": [
+         [
+          0,
+          "race"
+         ],
+         [
+          "can't",
+          "grid"
+         ]
+        ],
+        "dz": 20,
+        "shake": [
+         "can't",
+         16,
+         8
+        ]
+       }
+      ],
+      [
+       "of",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "control",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "control",
+          "scream"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -320,
+        420,
+        1250,
+        20,
+        520,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.7,
+       [
+        20,
+        420,
+        980,
+        20,
+        540,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "they#2",
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "can't",
+       0.9
+      ],
+      [
+       "cc0:glitch-soft-2",
+       "control",
+       0.9
+      ]
+     ],
+     "hit": "control"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "I'd have a better chance, he says, if I go to Vegas. To the casino!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "morning"
+     },
+     "items": [
+      [
+       "mv",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "chance",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -152,
+        604,
+        748,
+        -20,
+        604,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.3,
+       [
+        0,
+        671,
+        430,
+        0,
+        671,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:question",
+       "chance",
+       0.6
+      ]
+     ],
+     "hit": "chance"
+    },
+    {
+     "bg": {
+      "place": "desert",
+      "time": "dusk"
+     },
+     "items": [
+      [
+       "mv",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": "walk",
+        "face": "smug",
+        "dz": 40
+       }
+      ],
+      [
+       "suitcase",
+       {
+        "x": -20,
+        "y": 0,
+        "s": 0.8,
+        "dz": 60
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 200,
+        "y": -760,
+        "s": "VEGAS",
+        "px": 120,
+        "post": 760,
+        "at": "vegas",
+        "pop": 1,
+        "dz": -40
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        360,
+        300,
+        1500,
+        0,
+        520,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        300,
+        1200,
+        0,
+        560,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "if",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "go",
+       0.6
+      ],
+      [
+       "cc0:bell-ding",
+       "vegas",
+       0.8
+      ]
+     ],
+     "hit": "vegas"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "pcards",
+       {
+        "x": -120,
+        "y": -300,
+        "s": "A|K|Q",
+        "z": 1.35
+       }
+      ],
+      [
+       "coin",
+       {
+        "x": 300,
+        "y": -300,
+        "s": 1.2,
+        "a": "$"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        270,
+        465,
+        1271,
+        0,
+        420,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        420,
+        980,
+        0,
+        420,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "to#2",
+     "snd": [
+      [
+       "cc0:coins-clink-sequence",
+       "casino",
+       0.8
+      ]
+     ],
+     "hit": "casino"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he drives into the pits. That's it. Game over. And I'm uninstalling it! At least that frees up some space on my computer.",
+   "shots": [
+    {
+     "bg": {
+      "place": "track",
+      "time": "morning"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -900
+         ],
+         [
+          "pits",
+          60
+         ]
+        ],
+        "y": 0,
+        "s": 1,
+        "col": "#1C2F6B",
+        "dz": 60
+       }
+      ],
+      [
+       "store",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.2,
+        "label": "PITS",
+        "col": "#1C2F6B",
+        "dz": -160
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        260,
+        1500,
+        0,
+        240,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.4,
+       [
+        60,
+        260,
+        1250,
+        0,
+        240,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0.02,
+       0.9
+      ]
+     ],
+     "hit": "pits"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "morning"
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 230,
+        "y": 0,
+        "w": 440,
+        "h": 260
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 230,
+        "y": -280,
+        "s": 1.05,
+        "show": [
+         [
+          0,
+          "race"
+         ],
+         [
+          "over",
+          "lose"
+         ]
+        ],
+        "dz": 20
+       }
+      ],
+      [
+       "gchair",
+       {
+        "x": -20,
+        "y": 0,
+        "s": 1,
+        "dz": -60,
+        "col": "#1C2F6B"
+       }
+      ],
+      [
+       "mv",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "over",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "over",
+          "smug"
+         ]
+        ],
+        "dz": 50
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GAME OVER",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "over"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        320,
+        420,
+        1250,
+        20,
+        540,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.4,
+       [
+        20,
+        420,
+        1050,
+        20,
+        580,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "that's",
+     "snd": [
+      [
+       "cc0:error-1",
+       "over",
+       0.9
+      ]
+     ],
+     "hit": "over"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "monitor",
+       {
+        "x": 0,
+        "y": -60,
+        "z": 1.7,
+        "show": "words",
+        "s": "DELETE?",
+        "px": 84
+       }
+      ],
+      [
+       "pcmouse",
+       {
+        "x": [
+         [
+          0,
+          330
+         ],
+         [
+          "uninstalling",
+          120
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -40
+         ],
+         [
+          "uninstalling",
+          -190
+         ]
+        ],
+        "s": 1.4,
+        "dz": 80
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -208,
+        462,
+        1181,
+        0,
+        420,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        0,
+        420,
+        880,
+        0,
+        420,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:click-mouse",
+       "uninstalling",
+       1
+      ]
+     ],
+     "hit": "uninstalling"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "morning"
+     },
+     "items": [
+      [
+       "mv",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "space",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "space",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        200,
+        594,
+        802,
+        30,
+        594,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2.2,
+       [
+        0,
+        662,
+        470,
+        0,
+        662,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "at",
+     "snd": [
+      [
+       "cc0:stinger-sax-short",
+       "computer",
+       0.8
+      ]
+     ],
+     "hit": "space"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And who wins the race? His own team! The other car. They didn't have to be faster than Max. They just had to stay online.",
+   "shots": [
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "trophy",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 2.2
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "ui": 1,
+        "x": 540,
+        "y": 300,
+        "px": 360,
+        "col": "cap",
+        "pop": 1,
+        "at": "who"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -320,
+        320,
+        1350,
+        0,
+        340,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.2,
+       [
+        0,
+        320,
+        1080,
+        0,
+        360,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:question",
+       "race",
+       0.8
+      ]
+     ],
+     "hit": "race"
+    },
+    {
+     "bg": {
+      "place": "carpet"
+     },
+     "items": [
+      [
+       "tm",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "team",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "team",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "team",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "team",
+          "yell"
+         ]
+        ],
+        "dz": 30
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "team"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        340,
+        260,
+        1500,
+        0,
+        600,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        260,
+        1100,
+        0,
+        660,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "his",
+     "snd": [
+      [
+       "crowd",
+       "team",
+       0.9
+      ]
+     ],
+     "hit": "team"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -700
+         ],
+         [
+          "car",
+          40
+         ]
+        ],
+        "y": 0,
+        "s": 1.1,
+        "col": "#1C2F6B",
+        "dz": 40
+       }
+      ],
+      [
+       "lineflag",
+       {
+        "x": 330,
+        "y": 0,
+        "s": 1.7,
+        "dz": -60
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NR. 2",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "car"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        240,
+        1300,
+        0,
+        180,
+        0,
+        1250,
+        -5
+       ]
+      ],
+      [
+       1.1,
+       [
+        140,
+        240,
+        1150,
+        20,
+        180,
+        0,
+        1250,
+        3
+       ]
+      ]
+     ],
+     "at": "the#2",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.05,
+       1
+      ]
+     ],
+     "hit": "car"
+    },
+    {
+     "bg": {
+      "place": "track",
+      "time": "day"
+     },
+     "items": [
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -400
+         ],
+         [
+          "max",
+          300
+         ]
+        ],
+        "y": 0,
+        "s": 0.9,
+        "col": "#1C2F6B",
+        "dz": -40
+       }
+      ],
+      [
+       "racer",
+       {
+        "x": [
+         [
+          0,
+          -560
+         ],
+         [
+          "max",
+          -120
+         ]
+        ],
+        "y": 0,
+        "s": 0.9,
+        "col": "#26407E",
+        "dz": 90
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        300,
+        300,
+        1500,
+        0,
+        240,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.6,
+       [
+        0,
+        300,
+        1250,
+        0,
+        240,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "they",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       0.05,
+       0.7
+      ]
+     ],
+     "hit": "faster"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#22305E",
+      "floor": "#1C2238",
+      "window": -390,
+      "time": "morning"
+     },
+     "items": [
+      [
+       "server",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.1,
+        "label": "ONLINE"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": -200,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "online",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "online",
+          "smug"
+         ]
+        ],
+        "dz": 30
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -300,
+        420,
+        1250,
+        0,
+        480,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.8,
+       [
+        0,
+        460,
+        760,
+        40,
+        520,
+        0,
+        1250,
+        1
+       ]
+      ]
+     ],
+     "at": "they#2",
+     "snd": [
+      [
+       "cc0:beep-short",
+       "stay",
+       0.7
+      ],
+      [
+       "cc0:success-bell",
+       "online",
+       0.8
+      ]
+     ],
+     "hit": "online"
+    }
+   ]
+  }
+ ],
+ "shape": 8,
+ "directed": true,
+ "recording": {
+  "audio": "bc-clown-s2.couch2.mp3",
+  "words": "bc-clown-s2.couch2.words.json",
+  "tempo": 1.0
+ },
+ "draw": {
+  "nohook": 1
+ }
+}

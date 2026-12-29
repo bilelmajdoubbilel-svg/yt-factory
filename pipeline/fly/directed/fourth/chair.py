@@ -29,7 +29,7 @@ S.append([
  sh(None,HA,mv(c(-40,920,0,900,-16,2),c(0,950,0,560,-2,0),1.6),[P('sp',0,[[0,'stand'],['champion','arms']],[[0,'smug'],['champion','yell']]),TX('2 : 0','two',300,'good')],[['cc0:success-1','two',.6],['crowd','champion',.5]],hit='champion'),
  sh('and',HA,mv([300,420,1300,0,600,0,1250,4],[0,420,1050,0,640,0,1250,-2],1.1),[P('bf',0,[[0,'think'],['wins','up']],[[0,'focus'],['wins','yell']]),TX('WIN!','wins',260,'cap')],[['cc0:impact-wood-light','wins',1]],hit='wins'),
  sh('and#2',HA,mv(c(-30,930,0,820,-14,0),c(0,950,0,560,0,0),.7),[P('bf',0,'arms','yell'),TX('WIN!',.02,340,'cap'),['confetti',{}]],[['cc0:impact-wood-light','wins#2',1]],hit='wins#2'),
- sh('and#3',HA,mv(c(30,950,0,620,12,0),c(0,960,0,350,0,0),.9),[P('bf',0,'yell','scream'),TX('WIN!',.02,430,'cap',y=380),['confetti',{}]],[['boom','wins#3',.8],['crowd','wins#3',.7]],hit='wins#3'),
+ sh('and#3',HA,mv(c(30,950,0,620,12,0),c(0,960,0,350,0,0),.9),[P('bf',0,'yell','scream'),TX('WIN!',.02,330,'cap',y=380),['confetti',{}]],[['boom','wins#3',.8],['crowd','wins#3',.7]],hit='wins#3'),
 ])
 S.append([
  sh(None,RM,mv([-360,300,1250,0,640,0,1250,-4],[0,300,1020,0,660,0,1250,2],1.6),[P('he',-190,[[0,'cross'],['normal','shrug']],'angry'),P('ag',210,'think','focus',flip=1)],[['cc0:stinger-serious-low',.1,.6]],hit='normal'),

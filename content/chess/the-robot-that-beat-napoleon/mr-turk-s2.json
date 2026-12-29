@@ -1,0 +1,3978 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "tension",
+ "id": "mr-turk-s2",
+ "title": "This Robot Beat Napoleon in 1809. HOW?! #shorts",
+ "summary": "The Mechanical Turk beat Napoleon and Benjamin Franklin at chess. A real player sat inside, in the dark, with a candle. How the most famous robot of its time worked.",
+ "tags": [
+  "mechanical turk",
+  "napoleon",
+  "chess",
+  "robot",
+  "history",
+  "benjamin franklin",
+  "chess stories",
+  "true story"
+ ],
+ "sources": [
+  "The three illegal moves, nineteen moves, the hidden operator, the candle, exhibited for 84 years (Wikipedia): https://en.wikipedia.org/wiki/Mechanical_Turk",
+  "The decoy gears, the sliding seat, the win over Franklin in Paris, the fire of 1854 (HISTORY): https://www.history.com/news/how-a-phony-18th-century-chess-robot-fooled-the-world",
+  "The doors, the gears that did nothing, the sliding seat, the candle, 'check' out of the fire (HISTORY, see above)",
+  "The smoke through the turban, the hot day in Baltimore in 1827, the two boys on a roof, the newspaper nobody believed (Wikipedia, see above)"
+ ],
+ "cast": {
+  "na": {
+   "base": "man",
+   "c1": "#F4F6FB",
+   "leg": "#F4F6FB",
+   "hat": "bicorne",
+   "skin": 0,
+   "hairc": 1,
+   "s": 0.98
+  },
+  "fr": {
+   "base": "suit",
+   "c1": "#6B4326",
+   "tie": "#F4F6FB",
+   "hairc": 5,
+   "hat": "tuft",
+   "glasses": 1
+  },
+  "g1": {
+   "base": "suit",
+   "c1": "#2F6FD0",
+   "tie": "#E8B93A",
+   "hairc": 2,
+   "hv": 3
+  },
+  "g2": {
+   "base": "woman",
+   "c1": "#C2186B",
+   "skin": 0,
+   "hairc": 0,
+   "long": 2
+  },
+  "op": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#3A2A1E",
+   "skin": 0,
+   "hairc": 1,
+   "hv": 2
+  },
+  "b1": {
+   "base": "kid",
+   "c1": "#3A8FE0",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 4
+  },
+  "b2": {
+   "base": "kid",
+   "c1": "#D8262E",
+   "skin": 0,
+   "hairc": 3,
+   "hv": 1
+  },
+  "mi": {
+   "base": "suit",
+   "c1": "#3E5A4A",
+   "tie": "#E8B93A",
+   "hairc": 5,
+   "skin": 0,
+   "hv": 3,
+   "beard": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "ROBOT, 1809",
+    "white"
+   ],
+   [
+    "BEAT NAPOLEON",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8A6A1C",
+   "#241803"
+  ],
+  "items": [
+   [
+    "automaton",
+    {
+     "x": 175,
+     "y": 0,
+     "s": 0.92
+    }
+   ],
+   [
+    "na",
+    {
+     "x": -190,
+     "s": 0.94,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Napoleon is playing chess against a robot. And he's cheating. So the robot throws everything on the floor!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "na",
+       {
+        "x": 250,
+        "s": 1,
+        "pose": "think",
+        "face": "focus",
+        "flip": 1,
+        "dz": 40
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -380,
+        420,
+        1500,
+        20,
+        540,
+        0,
+        1250,
+        -5
+       ]
+      ],
+      [
+       1.4,
+       [
+        20,
+        440,
+        1150,
+        20,
+        560,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       0.03,
+       0.6
+      ]
+     ],
+     "hit": "robot"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "na",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "cover",
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "cheating",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 190,
+        "y": -560,
+        "s": 0.5,
+        "kind": "q",
+        "col": "#3A3E4E",
+        "dz": 60,
+        "r": -14
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        214,
+        604,
+        737,
+        30,
+        604,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        0,
+        671,
+        430,
+        0,
+        671,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:question",
+       "cheating",
+       0.7
+      ]
+     ],
+     "hit": "cheating"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -60,
+        "y": 0,
+        "s": 1.05,
+        "arm": "throws",
+        "shake": [
+         "throws",
+         16,
+         3
+        ]
+       }
+      ],
+      [
+       "na",
+       {
+        "x": 330,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "throws",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "throws",
+          "shock"
+         ]
+        ],
+        "flip": 1,
+        "dz": -60
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -180
+         ],
+         [
+          "throws+.2",
+          -180
+         ],
+         [
+          "throws+.75",
+          -480
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -384
+         ],
+         [
+          "throws+.2",
+          -384
+         ],
+         [
+          "throws+.45",
+          -644
+         ],
+         [
+          "throws+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "k",
+        "col": "#F4E8D0",
+        "dz": 60,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "throws+.2",
+          0
+         ],
+         [
+          "throws+.8",
+          -110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -138
+         ],
+         [
+          "throws+.2",
+          -138
+         ],
+         [
+          "throws+.75",
+          -340
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -384
+         ],
+         [
+          "throws+.2",
+          -384
+         ],
+         [
+          "throws+.45",
+          -714
+         ],
+         [
+          "throws+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "p",
+        "col": "#3A3E4E",
+        "dz": 68,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "throws+.2",
+          0
+         ],
+         [
+          "throws+.8",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -96
+         ],
+         [
+          "throws+.2",
+          -96
+         ],
+         [
+          "throws+.75",
+          -200
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -384
+         ],
+         [
+          "throws+.2",
+          -384
+         ],
+         [
+          "throws+.45",
+          -784
+         ],
+         [
+          "throws+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "q",
+        "col": "#3A3E4E",
+        "dz": 76,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "throws+.2",
+          0
+         ],
+         [
+          "throws+.8",
+          -110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -54
+         ],
+         [
+          "throws+.2",
+          -54
+         ],
+         [
+          "throws+.75",
+          -60
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -384
+         ],
+         [
+          "throws+.2",
+          -384
+         ],
+         [
+          "throws+.45",
+          -644
+         ],
+         [
+          "throws+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "n",
+        "col": "#F4E8D0",
+        "dz": 84,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "throws+.2",
+          0
+         ],
+         [
+          "throws+.8",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -12
+         ],
+         [
+          "throws+.2",
+          -12
+         ],
+         [
+          "throws+.75",
+          80
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -384
+         ],
+         [
+          "throws+.2",
+          -384
+         ],
+         [
+          "throws+.45",
+          -714
+         ],
+         [
+          "throws+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "b",
+        "col": "#3A3E4E",
+        "dz": 92,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "throws+.2",
+          0
+         ],
+         [
+          "throws+.8",
+          -110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          30
+         ],
+         [
+          "throws+.2",
+          30
+         ],
+         [
+          "throws+.75",
+          220
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -384
+         ],
+         [
+          "throws+.2",
+          -384
+         ],
+         [
+          "throws+.45",
+          -784
+         ],
+         [
+          "throws+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "r",
+        "col": "#F4E8D0",
+        "dz": 100,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "throws+.2",
+          0
+         ],
+         [
+          "throws+.8",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          72
+         ],
+         [
+          "throws+.2",
+          72
+         ],
+         [
+          "throws+.75",
+          360
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -384
+         ],
+         [
+          "throws+.2",
+          -384
+         ],
+         [
+          "throws+.45",
+          -644
+         ],
+         [
+          "throws+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "p",
+        "col": "#F4E8D0",
+        "dz": 108,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "throws+.2",
+          0
+         ],
+         [
+          "throws+.8",
+          -110
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        260,
+        420,
+        1500,
+        0,
+        440,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       2,
+       [
+        -20,
+        420,
+        1250,
+        0,
+        420,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "so",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "throws",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "everything",
+       0.9
+      ],
+      [
+       "cc0:coins-handful-2",
+       "floor",
+       0.4
+      ]
+     ],
+     "hit": "floor"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1809|Eighteen oh nine}. No electricity. No computers. Just a wooden man, at a box full of gears. You wind him up. And he plays chess!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A3B2E",
+      "floor": "#3A2420",
+      "window": -380,
+      "time": "night"
+     },
+     "items": [
+      [
+       "g1",
+       {
+        "x": 20,
+        "s": 1,
+        "pose": "eyes",
+        "face": "focus",
+        "dz": -60
+       }
+      ],
+      [
+       "candle",
+       {
+        "x": -260,
+        "y": 0,
+        "s": 1.6
+       }
+      ],
+      [
+       "candle",
+       {
+        "x": 270,
+        "y": 0,
+        "s": 1.2,
+        "seed": 3
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1809",
+        "ui": 1,
+        "x": 540,
+        "y": 420,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "1809"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -360,
+        520,
+        1500,
+        -60,
+        520,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.5,
+       [
+        20,
+        520,
+        1200,
+        0,
+        560,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:page-turn",
+       0.05,
+       0.7
+      ],
+      [
+       "cc0:stinger-intro-bells",
+       "1809",
+       0.4
+      ]
+     ],
+     "hit": "1809"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "bolt",
+       {
+        "x": 0,
+        "y": -40,
+        "s": 1.7
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -300,
+        "size": 260,
+        "at": "electricity",
+        "dz": 80
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        342,
+        1199,
+        0,
+        300,
+        0,
+        1450,
+        5
+       ]
+      ],
+      [
+       0.9,
+       [
+        0,
+        300,
+        980,
+        0,
+        300,
+        0,
+        1450,
+        -2
+       ]
+      ]
+     ],
+     "at": "no",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "electricity",
+       0.8
+      ]
+     ],
+     "hit": "electricity"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "monitor",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.35,
+        "show": "code"
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -300,
+        "size": 260,
+        "at": "computers",
+        "dz": 80
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        302,
+        1199,
+        0,
+        260,
+        0,
+        1450,
+        -5
+       ]
+      ],
+      [
+       0.9,
+       [
+        0,
+        260,
+        980,
+        0,
+        260,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "at": "no#2",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "computers",
+       0.8
+      ]
+     ],
+     "hit": "computers"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        720,
+        620,
+        0,
+        720,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.7,
+       [
+        0,
+        525,
+        1299,
+        0,
+        480,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "just",
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0.05,
+       0.5
+      ]
+     ],
+     "hit": "gears"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "gear",
+       {
+        "x": -140,
+        "y": -780,
+        "size": 230,
+        "spin": 2.2,
+        "col": "#E8B93A"
+       }
+      ],
+      [
+       "gear",
+       {
+        "x": 190,
+        "y": -560,
+        "size": 150,
+        "spin": -3.3,
+        "col": "#C9A06A"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        290,
+        700,
+        1164,
+        0,
+        700,
+        0,
+        1450,
+        -6
+       ]
+      ],
+      [
+       1.1,
+       [
+        0,
+        700,
+        900,
+        0,
+        700,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "at": "you",
+     "snd": [
+      [
+       "cc0:select-1",
+       "wind",
+       0.7
+      ],
+      [
+       "cc0:select-2",
+       "up",
+       0.7
+      ]
+     ],
+     "hit": "wind"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1,
+        "arm": "plays"
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          90
+         ],
+         [
+          "plays",
+          90
+         ],
+         [
+          "plays+.4",
+          -150
+         ]
+        ],
+        "y": -400,
+        "s": 0.42,
+        "kind": "n",
+        "col": "#F4E8D0",
+        "dz": 60
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        340,
+        420,
+        1250,
+        0,
+        540,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.3,
+       [
+        0,
+        420,
+        1050,
+        0,
+        560,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "plays",
+       0.9
+      ]
+     ],
+     "hit": "chess"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He already beat Benjamin Franklin. Now it's Napoleon's turn. The story goes: he makes a move that isn't allowed. The robot puts the piece back.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -200,
+        "y": 0,
+        "s": 0.95
+       }
+      ],
+      [
+       "fr",
+       {
+        "x": 240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "benjamin",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "benjamin",
+          "shock"
+         ]
+        ],
+        "flip": 1,
+        "dz": 40
+       }
+      ],
+      [
+       "stamp",
+       {
+        "x": 200,
+        "y": -360,
+        "s": "LOST",
+        "px": 150,
+        "at": "franklin",
+        "dz": 110,
+        "r": -8
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -340,
+        420,
+        1350,
+        20,
+        560,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.6,
+       [
+        20,
+        420,
+        1080,
+        20,
+        580,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "franklin",
+       0.9
+      ]
+     ],
+     "hit": "franklin"
+    },
+    {
+     "bg": {
+      "place": "carpet",
+      "time": "night"
+     },
+     "items": [
+      [
+       "na",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "turn",
+          "hips"
+         ]
+        ],
+        "face": "smug",
+        "y": 0
+       }
+      ],
+      [
+       "flag",
+       {
+        "x": -330,
+        "y": 0,
+        "s": 0.8,
+        "kind": "fr",
+        "dz": -160
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        300,
+        1700,
+        0,
+        520,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.3,
+       [
+        0,
+        300,
+        980,
+        0,
+        700,
+        0,
+        1250,
+        -1
+       ]
+      ]
+     ],
+     "at": "now",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       0.05,
+       0.6
+      ]
+     ],
+     "hit": "turn"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 700,
+        "h": 270
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -230,
+        "y": -290,
+        "s": 0.6,
+        "kind": "k",
+        "col": "#3A3E4E",
+        "dz": 20
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -60
+         ],
+         [
+          "move",
+          -60
+         ],
+         [
+          "move+.3",
+          110
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -290
+         ],
+         [
+          "move",
+          -290
+         ],
+         [
+          "move+.15",
+          -430
+         ],
+         [
+          "move+.3",
+          -290
+         ]
+        ],
+        "s": 0.6,
+        "kind": "q",
+        "col": "#F4E8D0",
+        "dz": 60
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 120,
+        "y": -400,
+        "size": 160,
+        "at": "isn't",
+        "dz": 110
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -320,
+        760,
+        1000,
+        0,
+        380,
+        0,
+        1250,
+        -5
+       ]
+      ],
+      [
+       2,
+       [
+        0,
+        720,
+        820,
+        0,
+        360,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "the",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "move",
+       0.8
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "isn't",
+       0.8
+      ]
+     ],
+     "hit": "allowed"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1,
+        "arm": "puts"
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          150
+         ],
+         [
+          "puts",
+          150
+         ],
+         [
+          "puts+.45",
+          -130
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "puts",
+          -402
+         ],
+         [
+          "puts+.2",
+          -560
+         ],
+         [
+          "puts+.45",
+          -402
+         ]
+        ],
+        "s": 0.44,
+        "kind": "q",
+        "col": "#F4E8D0",
+        "dz": 60
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        320,
+        440,
+        1200,
+        0,
+        560,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.3,
+       [
+        0,
+        440,
+        980,
+        0,
+        560,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "the#2",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "back",
+       0.9
+      ]
+     ],
+     "hit": "back"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He tries again. The robot takes the piece away! A third time. Swoosh! Everything on the floor. Napoleon laughs. Then he plays for real. And loses!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "na",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "cover",
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "again",
+          "smug"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -209,
+        607,
+        718,
+        -30,
+        607,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       0.8,
+       [
+        0,
+        671,
+        430,
+        0,
+        671,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:question",
+       "again",
+       0.6
+      ]
+     ],
+     "hit": "again"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1,
+        "arm": "takes"
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          120
+         ],
+         [
+          "takes+.2",
+          120
+         ],
+         [
+          "away",
+          -90
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "takes+.2",
+          -402
+         ],
+         [
+          "away",
+          -1500
+         ]
+        ],
+        "s": 0.46,
+        "kind": "q",
+        "col": "#F4E8D0",
+        "dz": 60,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "takes+.2",
+          0
+         ],
+         [
+          "away",
+          200
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -320,
+        440,
+        1200,
+        0,
+        620,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        440,
+        1000,
+        0,
+        660,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "the",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "away",
+       0.9
+      ]
+     ],
+     "hit": "away"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "na",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "cross",
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "time",
+          "shy"
+         ]
+        ],
+        "fx": "sweat"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        176,
+        614,
+        685,
+        30,
+        614,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        676,
+        400,
+        0,
+        676,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "a",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "third",
+       0.6
+      ]
+     ],
+     "hit": "third"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1,
+        "arm": 0,
+        "shake": [
+         0.1,
+         24,
+         3
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -120
+         ],
+         [
+          "swoosh+.2",
+          -120
+         ],
+         [
+          "swoosh+.75",
+          -420
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "swoosh+.2",
+          -402
+         ],
+         [
+          "swoosh+.45",
+          -662
+         ],
+         [
+          "swoosh+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "k",
+        "col": "#F4E8D0",
+        "dz": 60,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "swoosh+.2",
+          0
+         ],
+         [
+          "swoosh+.8",
+          -110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -78
+         ],
+         [
+          "swoosh+.2",
+          -78
+         ],
+         [
+          "swoosh+.75",
+          -280
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "swoosh+.2",
+          -402
+         ],
+         [
+          "swoosh+.45",
+          -732
+         ],
+         [
+          "swoosh+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "p",
+        "col": "#3A3E4E",
+        "dz": 68,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "swoosh+.2",
+          0
+         ],
+         [
+          "swoosh+.8",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          -36
+         ],
+         [
+          "swoosh+.2",
+          -36
+         ],
+         [
+          "swoosh+.75",
+          -140
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "swoosh+.2",
+          -402
+         ],
+         [
+          "swoosh+.45",
+          -802
+         ],
+         [
+          "swoosh+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "q",
+        "col": "#3A3E4E",
+        "dz": 76,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "swoosh+.2",
+          0
+         ],
+         [
+          "swoosh+.8",
+          -110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          6
+         ],
+         [
+          "swoosh+.2",
+          6
+         ],
+         [
+          "swoosh+.75",
+          0
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "swoosh+.2",
+          -402
+         ],
+         [
+          "swoosh+.45",
+          -662
+         ],
+         [
+          "swoosh+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "n",
+        "col": "#F4E8D0",
+        "dz": 84,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "swoosh+.2",
+          0
+         ],
+         [
+          "swoosh+.8",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          48
+         ],
+         [
+          "swoosh+.2",
+          48
+         ],
+         [
+          "swoosh+.75",
+          140
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "swoosh+.2",
+          -402
+         ],
+         [
+          "swoosh+.45",
+          -732
+         ],
+         [
+          "swoosh+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "b",
+        "col": "#3A3E4E",
+        "dz": 92,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "swoosh+.2",
+          0
+         ],
+         [
+          "swoosh+.8",
+          -110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          90
+         ],
+         [
+          "swoosh+.2",
+          90
+         ],
+         [
+          "swoosh+.75",
+          280
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "swoosh+.2",
+          -402
+         ],
+         [
+          "swoosh+.45",
+          -802
+         ],
+         [
+          "swoosh+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "r",
+        "col": "#F4E8D0",
+        "dz": 100,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "swoosh+.2",
+          0
+         ],
+         [
+          "swoosh+.8",
+          110
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": [
+         [
+          0,
+          132
+         ],
+         [
+          "swoosh+.2",
+          132
+         ],
+         [
+          "swoosh+.75",
+          420
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -402
+         ],
+         [
+          "swoosh+.2",
+          -402
+         ],
+         [
+          "swoosh+.45",
+          -662
+         ],
+         [
+          "swoosh+.8",
+          -20
+         ]
+        ],
+        "s": 0.4,
+        "kind": "p",
+        "col": "#F4E8D0",
+        "dz": 108,
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          "swoosh+.2",
+          0
+         ],
+         [
+          "swoosh+.8",
+          -110
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        420,
+        1300,
+        0,
+        520,
+        0,
+        1250,
+        -3
+       ]
+      ],
+      [
+       0.9,
+       [
+        0,
+        420,
+        1080,
+        0,
+        480,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "swoosh",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0.03,
+       1
+      ],
+      [
+       "cc0:impact-wood-light",
+       "swoosh+.5",
+       1
+      ]
+     ],
+     "hit": "swoosh"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "chessman",
+       {
+        "x": -470,
+        "y": -26,
+        "s": 0.62,
+        "kind": "k",
+        "col": "#F4E8D0",
+        "r": -82,
+        "dz": -90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -352,
+        "y": -26,
+        "s": 0.62,
+        "kind": "p",
+        "col": "#3A3E4E",
+        "r": 91,
+        "dz": 0
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -234,
+        "y": -26,
+        "s": 0.62,
+        "kind": "q",
+        "col": "#3A3E4E",
+        "r": -100,
+        "dz": 90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -116,
+        "y": -26,
+        "s": 0.62,
+        "kind": "n",
+        "col": "#F4E8D0",
+        "r": 82,
+        "dz": -90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 2,
+        "y": -26,
+        "s": 0.62,
+        "kind": "b",
+        "col": "#3A3E4E",
+        "r": -91,
+        "dz": 0
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 120,
+        "y": -26,
+        "s": 0.62,
+        "kind": "r",
+        "col": "#F4E8D0",
+        "r": 100,
+        "dz": 90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 238,
+        "y": -26,
+        "s": 0.62,
+        "kind": "p",
+        "col": "#F4E8D0",
+        "r": -82,
+        "dz": -90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 356,
+        "y": -26,
+        "s": 0.62,
+        "kind": "k",
+        "col": "#F4E8D0",
+        "r": 91,
+        "dz": 0
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 474,
+        "y": -26,
+        "s": 0.62,
+        "kind": "p",
+        "col": "#3A3E4E",
+        "r": -100,
+        "dz": 90
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -360,
+        180,
+        900,
+        0,
+        60,
+        0,
+        1250,
+        -6
+       ]
+      ],
+      [
+       1.2,
+       [
+        60,
+        220,
+        760,
+        0,
+        50,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "everything",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "floor",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "everything",
+       0.8
+      ]
+     ],
+     "hit": "floor"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "na",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "hold",
+        "face": "happy"
+       }
+      ],
+      [
+       "automaton",
+       {
+        "x": -380,
+        "y": 0,
+        "s": 0.8,
+        "dz": -160
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -470,
+        "y": -26,
+        "s": 0.45,
+        "kind": "k",
+        "col": "#F4E8D0",
+        "r": -82,
+        "dz": -90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -352,
+        "y": -26,
+        "s": 0.45,
+        "kind": "p",
+        "col": "#3A3E4E",
+        "r": 91,
+        "dz": 0
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -234,
+        "y": -26,
+        "s": 0.45,
+        "kind": "q",
+        "col": "#3A3E4E",
+        "r": -100,
+        "dz": 90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -116,
+        "y": -26,
+        "s": 0.45,
+        "kind": "n",
+        "col": "#F4E8D0",
+        "r": 82,
+        "dz": -90
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 2,
+        "y": -26,
+        "s": 0.45,
+        "kind": "b",
+        "col": "#3A3E4E",
+        "r": -91,
+        "dz": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        300,
+        300,
+        1200,
+        0,
+        660,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1,
+       [
+        0,
+        300,
+        980,
+        0,
+        680,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "napoleon",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "laughs",
+       0.5
+      ]
+     ],
+     "hit": "laughs"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -200,
+        "y": 0,
+        "s": 1,
+        "arm": "loses"
+       }
+      ],
+      [
+       "na",
+       {
+        "x": 250,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "loses",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "loses",
+          "scream"
+         ]
+        ],
+        "flip": 1,
+        "dz": 40
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOST!",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "loses"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -340,
+        420,
+        1350,
+        20,
+        540,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       2,
+       [
+        20,
+        420,
+        1050,
+        20,
+        560,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "then",
+     "snd": [
+      [
+       "boom",
+       "loses",
+       0.8
+      ]
+     ],
+     "hit": "loses"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "How does it think? Before every show, they open the doors. Look, just gears! But there's a guy in there. You open the left door? He slides to the right.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "?",
+        "ui": 1,
+        "x": 540,
+        "y": 330,
+        "px": 420,
+        "col": "cap",
+        "pop": 1,
+        "at": "think"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -248,
+        740,
+        873,
+        -30,
+        740,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        0,
+        760,
+        520,
+        0,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:question",
+       "think",
+       0.8
+      ]
+     ],
+     "hit": "think"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.05,
+        "dz": -60
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -300,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "open",
+          "point"
+         ]
+        ],
+        "face": "smug",
+        "dz": -20
+       }
+      ],
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": -20,
+        "n": 7,
+        "dz": 330,
+        "pose": "eyes",
+        "face": "shock",
+        "s": 0.55
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        360,
+        520,
+        1700,
+        0,
+        440,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.8,
+       [
+        0,
+        520,
+        1350,
+        0,
+        480,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "before",
+     "snd": [
+      [
+       "cc0:switch-1",
+       "open",
+       0.8
+      ]
+     ],
+     "hit": "doors"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "gear",
+       {
+        "x": -190,
+        "y": -760,
+        "size": 190,
+        "spin": 1.6,
+        "col": "#E8B93A"
+       }
+      ],
+      [
+       "gear",
+       {
+        "x": 130,
+        "y": -620,
+        "size": 150,
+        "spin": -2.1,
+        "col": "#C9A06A"
+       }
+      ],
+      [
+       "gear",
+       {
+        "x": -90,
+        "y": -460,
+        "size": 110,
+        "spin": 2.8,
+        "col": "#E8B93A"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -260,
+        640,
+        1223,
+        0,
+        640,
+        0,
+        1450,
+        6
+       ]
+      ],
+      [
+       1.1,
+       [
+        0,
+        640,
+        900,
+        0,
+        640,
+        0,
+        1450,
+        -2
+       ]
+      ]
+     ],
+     "at": "look",
+     "snd": [
+      [
+       "cc0:select-1",
+       "look",
+       0.6
+      ],
+      [
+       "cc0:select-2",
+       "gears",
+       0.7
+      ]
+     ],
+     "hit": "gears"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.15,
+        "open": 1
+       }
+      ],
+      [
+       "op",
+       {
+        "x": 0,
+        "y": -50,
+        "s": 0.36,
+        "pose": "crouch",
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "guy",
+          "shy"
+         ]
+        ],
+        "dz": 8
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        680,
+        1149,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.1,
+       [
+        0,
+        190,
+        520,
+        0,
+        190,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "but",
+     "snd": [
+      [
+       "boom",
+       "guy",
+       0.7
+      ]
+     ],
+     "hit": "guy"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.15,
+        "open": 1
+       }
+      ],
+      [
+       "gear",
+       {
+        "x": [
+         [
+          0,
+          150
+         ],
+         [
+          "slides",
+          150
+         ],
+         [
+          "right",
+          -130
+         ]
+        ],
+        "y": -180,
+        "size": 74,
+        "spin": 2,
+        "col": "#E8B93A",
+        "dz": 4
+       }
+      ],
+      [
+       "op",
+       {
+        "x": [
+         [
+          0,
+          -120
+         ],
+         [
+          "slides",
+          -120
+         ],
+         [
+          "right",
+          125
+         ]
+        ],
+        "y": -50,
+        "s": 0.34,
+        "pose": "crouch",
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "right",
+          "smug"
+         ]
+        ],
+        "dz": 8
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -126,
+        210,
+        753,
+        -20,
+        210,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        52,
+        200,
+        599,
+        10,
+        200,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "you",
+     "snd": [
+      [
+       "cc0:switch-1",
+       "open",
+       0.8
+      ],
+      [
+       "cc0:whoosh-short",
+       "slides",
+       0.8
+      ]
+     ],
+     "hit": "slides"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He sits in the dark, with a candle. The smoke comes out of the robot's hat. Until one hot day, he has to climb out. And two boys on a roof see it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "op",
+       {
+        "x": -110,
+        "s": 0.95,
+        "pose": "crouch",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "candle",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "candle",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.5,
+        "lit": "candle"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -260,
+        420,
+        1000,
+        0,
+        480,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.5,
+       [
+        0,
+        420,
+        760,
+        0,
+        480,
+        0,
+        1250,
+        1
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       "dark",
+       0.5
+      ]
+     ],
+     "hit": "candle"
+    },
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 0,
+        "y": -930,
+        "n": 14,
+        "h": 560,
+        "col": "#D5DAE4",
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "smoke",
+          1
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        125,
+        560,
+        891,
+        0,
+        560,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.6,
+       [
+        0,
+        860,
+        1250,
+        0,
+        860,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "the#2",
+     "snd": [
+      [
+       "cc0:disappear",
+       "smoke",
+       0.6
+      ]
+     ],
+     "hit": "smoke"
+    },
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": -90,
+        "y": 0,
+        "s": 1.05,
+        "open": 1
+       }
+      ],
+      [
+       "op",
+       {
+        "x": [
+         [
+          0,
+          -60
+         ],
+         [
+          "climb",
+          -60
+         ],
+         [
+          "out",
+          260
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -60
+         ],
+         [
+          "climb",
+          -60
+         ],
+         [
+          "climb+.3",
+          -240
+         ],
+         [
+          "out",
+          0
+         ]
+        ],
+        "s": [
+         [
+          0,
+          0.4
+         ],
+         [
+          "climb",
+          0.4
+         ],
+         [
+          "out",
+          0.95
+         ]
+        ],
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "out",
+          "omg"
+         ]
+        ],
+        "face": "tired",
+        "fx": "sweat",
+        "dz": 60
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        340,
+        420,
+        1450,
+        0,
+        600,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.9,
+       [
+        0,
+        420,
+        1150,
+        0,
+        640,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "until",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "climb",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "out",
+       0.8
+      ]
+     ],
+     "hit": "climb"
+    },
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "house",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.7,
+        "col": "#C9784E"
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": -190,
+        "y": -590,
+        "s": 0.62,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "see",
+          "point"
+         ]
+        ],
+        "face": "shock",
+        "dz": 30
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": 170,
+        "y": -600,
+        "s": 0.62,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "see",
+          "omg"
+         ]
+        ],
+        "face": "yell",
+        "flip": 1,
+        "dz": 30
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        760,
+        1700,
+        0,
+        720,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.6,
+       [
+        0,
+        900,
+        1250,
+        0,
+        860,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:bell-ding",
+       "see",
+       0.8
+      ]
+     ],
+     "hit": "see"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's in the newspaper. And nobody believes it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -640,
+        "w": 780,
+        "h": 620,
+        "top": "THE NEWS",
+        "head": "MAN IN ROBOT!",
+        "px": 96,
+        "rows": 4
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -412,
+        745,
+        1438,
+        0,
+        640,
+        0,
+        1450,
+        -8
+       ]
+      ],
+      [
+       1.1,
+       [
+        0,
+        640,
+        1030,
+        0,
+        640,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       0.05,
+       0.9
+      ]
+     ],
+     "hit": "newspaper"
+    },
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "g1",
+       {
+        "x": -240,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "believes",
+          "shrug"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "g2",
+       {
+        "x": 230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "believes",
+          "cover"
+         ]
+        ],
+        "face": "happy",
+        "flip": 1
+       }
+      ],
+      [
+       "stamp",
+       {
+        "x": 0,
+        "y": -400,
+        "s": "NONSENSE",
+        "px": 110,
+        "at": "believes",
+        "dz": 120,
+        "r": -6
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        340,
+        300,
+        1400,
+        0,
+        620,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        300,
+        1080,
+        0,
+        660,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "believes",
+       0.8
+      ]
+     ],
+     "hit": "nobody"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Years later, the robot burns, in a museum. And a man who was there swears: he heard its voice, out of the fire. One last time. Check! Check!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "items": [
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.05
+       }
+      ],
+      [
+       "fire",
+       {
+        "x": -40,
+        "y": 0,
+        "w": 760,
+        "h": 520,
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "burns",
+          0
+         ],
+         [
+          "burns+.5",
+          1
+         ]
+        ],
+        "dz": 60
+       }
+      ],
+      [
+       "fire",
+       {
+        "x": 60,
+        "y": 0,
+        "w": 900,
+        "h": 420,
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "burns",
+          0
+         ],
+         [
+          "burns+.7",
+          1
+         ]
+        ],
+        "dz": -80
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -380,
+        420,
+        1600,
+        0,
+        560,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.8,
+       [
+        0,
+        420,
+        1250,
+        0,
+        580,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:sweep-long",
+       "burns",
+       0.8
+      ]
+     ],
+     "hit": "burns"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A3B2E",
+      "floor": "#3A2420",
+      "window": -380,
+      "time": "night"
+     },
+     "items": [
+      [
+       "mi",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "hold",
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "swears",
+          "shock"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -200,
+        594,
+        802,
+        -30,
+        594,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        666,
+        460,
+        0,
+        666,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "swears",
+       0.7
+      ]
+     ],
+     "hit": "swears"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "fire",
+       {
+        "x": 0,
+        "y": -100,
+        "w": 1300,
+        "h": 900,
+        "dz": -160
+       }
+      ],
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "fire",
+       {
+        "x": 0,
+        "y": -60,
+        "w": 1000,
+        "h": 420,
+        "dz": 90
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        156,
+        700,
+        886,
+        0,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        0,
+        800,
+        520,
+        0,
+        800,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "he",
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0.05,
+       0.6
+      ]
+     ],
+     "hit": "voice"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "fire",
+       {
+        "x": 0,
+        "y": -100,
+        "w": 1300,
+        "h": 900,
+        "dz": -160
+       }
+      ],
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHECK!",
+        "ui": 1,
+        "x": 540,
+        "y": 360,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "check"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -86,
+        800,
+        614,
+        0,
+        800,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       0.5,
+       [
+        0,
+        820,
+        470,
+        0,
+        820,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "check",
+     "snd": [
+      [
+       "boom",
+       "check",
+       0.7
+      ]
+     ],
+     "hit": "check"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "fire",
+       {
+        "x": 0,
+        "y": -100,
+        "w": 1300,
+        "h": 900,
+        "dz": -160
+       }
+      ],
+      [
+       "automaton",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHECK!",
+        "ui": 1,
+        "x": 540,
+        "y": 380,
+        "px": 225,
+        "col": "bad",
+        "pop": 1,
+        "at": "check#2"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        58,
+        830,
+        416,
+        0,
+        830,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       0.6,
+       [
+        0,
+        840,
+        300,
+        0,
+        840,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "check#2",
+     "snd": [
+      [
+       "boom",
+       "check#2",
+       0.9
+      ]
+     ],
+     "hit": "check#2"
+    }
+   ]
+  }
+ ],
+ "shape": 8,
+ "directed": true,
+ "recording": {
+  "audio": "mr-turk-s2.gambit2.mp3",
+  "words": "mr-turk-s2.gambit2.words.json",
+  "tempo": 1.0
+ },
+ "draw": {
+  "nohook": 1
+ }
+}
