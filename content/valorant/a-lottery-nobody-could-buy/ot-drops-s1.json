@@ -217,7 +217,7 @@
   },
   {
    "type": "toon",
-   "narration": "Some even watch, with robots! The new game is called Valorant. But it's still closed. You only get in with a key.",
+   "narration": "Some even watch, with robots! The new game is called Valorant. But it's still closed. You only get in with a key. How do you get one? By watching others play on the internet. And maybe, just maybe, you win a key. It's a lottery!",
    "shots": [
     {
      "bg": {
@@ -293,14 +293,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "APRIL 2020"
-  },
-  {
-   "type": "toon",
-   "narration": "How do you get one? By watching others play on the internet. And maybe, just maybe, you win a key. It's a lottery!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "den"
@@ -387,13 +380,15 @@
         "at": "lottery"
        }
       ]
-     ]
+     ],
+     "at": "how"
     }
-   ]
+   ],
+   "when": "APRIL 2020"
   },
   {
    "type": "toon",
-   "narration": "So everybody watches. One point seven million people at the same time! It's a world record.",
+   "narration": "So everybody watches. One point seven million people at the same time! It's a world record. Some streamers just show old videos, day and night. Others build robots, to watch for them!",
    "shots": [
     {
      "bg": {
@@ -467,13 +462,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Some streamers just show old videos, day and night. Others build robots, to watch for them!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "den"
@@ -556,7 +545,8 @@
         "at": "robots"
        }
       ]
-     ]
+     ],
+     "at": "some"
     }
    ]
   },
@@ -779,5 +769,6 @@
   "audio": "ot-drops-s1.sidearm.mp3",
   "words": "ot-drops-s1.sidearm.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

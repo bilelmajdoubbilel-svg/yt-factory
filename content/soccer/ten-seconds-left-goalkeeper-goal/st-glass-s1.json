@@ -382,7 +382,7 @@
   },
   {
    "type": "toon",
-   "narration": "Corner for Carlisle. The last one. What now? Go! Jimmy runs, over the whole field.",
+   "narration": "Corner for Carlisle. The last one. What now? Go! Jimmy runs, over the whole field. The ball comes in. A header! The keeper saves it. It falls down, right in front of... Glass. Goal!",
    "shots": [
     {
      "bg": {
@@ -451,13 +451,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The ball comes in. A header! The keeper saves it. It falls down, right in front of... Glass. Goal!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -650,13 +644,14 @@
         "at": "goal"
        }
       ]
-     ]
+     ],
+     "at": "the#3"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "The fans run onto the field! The club is saved. His boots are in a museum today.",
+   "narration": "The fans run onto the field! The club is saved. His boots are in a museum today. And Jimmy? He stops at twenty-seven, and drives a taxi! So if your driver says: once, with...",
    "shots": [
     {
      "bg": {
@@ -720,13 +715,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And Jimmy? He stops at twenty-seven, and drives a taxi! So if your driver says: once, with...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -772,7 +761,8 @@
         "at": "taxi"
        }
       ]
-     ]
+     ],
+     "at": "and"
     }
    ]
   }
@@ -781,5 +771,6 @@
   "audio": "st-glass-s1.terrace.mp3",
   "words": "st-glass-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

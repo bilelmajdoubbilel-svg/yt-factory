@@ -286,7 +286,7 @@
   },
   {
    "type": "toon",
-   "narration": "{1989|Nineteen eighty-nine}. Hurricane Hugo hits the island. And the only Olympic pool there, is destroyed.",
+   "narration": "{1989|Nineteen eighty-nine}. Hurricane Hugo hits the island. And the only Olympic pool there, is destroyed. Fine. Swim in the ocean. There's only one problem. He is scared, of sharks.",
    "shots": [
     {
      "hit": "hits",
@@ -467,13 +467,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Fine. Swim in the ocean. There's only one problem. He is scared, of sharks.",
-   "shots": [
+    },
     {
      "hit": "sharks",
      "snd": [
@@ -574,13 +568,14 @@
         "at": "sharks"
        }
       ]
-     ]
+     ],
+     "at": "fine"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "So, no more swimming. At fourteen, he tries basketball. And he looks, awkward.",
+   "narration": "So, no more swimming. At fourteen, he tries basketball. And he looks, awkward. But he keeps growing. Six foot eleven. Seven years later: the number one pick. Then five NBA titles. One team. Nineteen years. Many people call him, the best power forward ever. Thank a storm. And a shark. Because...",
    "shots": [
     {
      "cam": [
@@ -702,13 +697,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But he keeps growing. Six foot eleven. Seven years later: the number one pick. Then five NBA titles. One team. Nineteen years.",
-   "shots": [
+    },
     {
      "bg": "arena",
      "items": [
@@ -771,7 +760,8 @@
         "at": "number"
        }
       ]
-     ]
+     ],
+     "at": "but"
     },
     {
      "at": "then",
@@ -882,13 +872,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Many people call him, the best power forward ever. Thank a storm. And a shark. Because...",
-   "shots": [
+    },
     {
      "bg": "sea",
      "items": [
@@ -955,7 +939,8 @@
         "at": "thank"
        }
       ]
-     ]
+     ],
+     "at": "many"
     }
    ]
   }
@@ -964,5 +949,6 @@
   "audio": "hb-duncan-s1.narrator.mp3",
   "words": "hb-duncan-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

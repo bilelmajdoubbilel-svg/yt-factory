@@ -311,7 +311,7 @@
   },
   {
    "type": "toon",
-   "narration": "Nobody asked Vlade. He loves Los Angeles. So he says: I'd rather quit basketball.",
+   "narration": "Nobody asked Vlade. He loves Los Angeles. So he says: I'd rather quit basketball. If Vlade quits, there is no trade. If there is no trade, there is no Kobe. The Lakers panic.",
    "shots": [
     {
      "bg": {
@@ -372,13 +372,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "If Vlade quits, there is no trade. If there is no trade, there is no Kobe. The Lakers panic.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -470,7 +464,8 @@
         "at": "kobe"
        }
       ]
-     ]
+     ],
+     "at": "if"
     }
    ]
   },
@@ -831,5 +826,6 @@
   "audio": "hb-kobe-s1.narrator.mp3",
   "words": "hb-kobe-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

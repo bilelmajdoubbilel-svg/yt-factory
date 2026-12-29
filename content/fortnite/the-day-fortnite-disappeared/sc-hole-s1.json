@@ -375,7 +375,7 @@
   },
   {
    "type": "toon",
-   "narration": "A hole opens. And it swallows everything. The houses. The trees. The whole island! And the players, too.",
+   "narration": "A hole opens. And it swallows everything. The houses. The trees. The whole island! And the players, too. Then: darkness. Nobody can play anymore. Not today. Not tomorrow. And the company says: nothing!",
    "shots": [
     {
      "bg": {
@@ -572,13 +572,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then: darkness. Nobody can play anymore. Not today. Not tomorrow. And the company says: nothing!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "den"
@@ -675,7 +669,8 @@
         "at": "nobody"
        }
       ]
-     ]
+     ],
+     "at": "then"
     },
     {
      "at": "company",
@@ -868,7 +863,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then, after about thirty-six hours: a brand-new island! It was the plan all along.",
+   "narration": "Then, after about thirty-six hours: a brand-new island! It was the plan all along. So how do you make the whole world look at your game? Easy. You switch it off. And then...",
    "shots": [
     {
      "bg": {
@@ -991,13 +986,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So how do you make the whole world look at your game? Easy. You switch it off. And then...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office"
@@ -1050,7 +1039,8 @@
         "at": "switch"
        }
       ]
-     ]
+     ],
+     "at": "so"
     },
     {
      "at": "and",
@@ -1116,5 +1106,6 @@
   "audio": "sc-hole-s1.dropin.mp3",
   "words": "sc-hole-s1.dropin.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

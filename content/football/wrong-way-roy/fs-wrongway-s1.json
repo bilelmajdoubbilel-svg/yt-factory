@@ -260,7 +260,7 @@
   },
   {
    "type": "toon",
-   "narration": "He spins around. He sees nobody in front of him. So he runs!",
+   "narration": "He spins around. He sees nobody in front of him. So he runs! The crowd is screaming. His own teammate has to chase him, all the way down the field.",
    "shots": [
     {
      "bg": "gridiron day",
@@ -365,13 +365,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The crowd is screaming. His own teammate has to chase him, all the way down the field.",
-   "shots": [
+    },
     {
      "bg": "gridiron day",
      "cam": [
@@ -470,7 +464,8 @@
         "to": "chase"
        }
       ]
-     ]
+     ],
+     "at": "the"
     }
    ]
   },
@@ -565,7 +560,7 @@
   },
   {
    "type": "toon",
-   "narration": "At halftime, he wants to quit. His coach says, \"Roy, get up. The game is only half over.\"",
+   "narration": "At halftime, he wants to quit. His coach says, \"Roy, get up. The game is only half over.\" So he goes back out, and blocks a kick himself. Next year? They make him captain. Even though...",
    "shots": [
     {
      "bg": {
@@ -638,13 +633,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So he goes back out, and blocks a kick himself. Next year? They make him captain. Even though...",
-   "shots": [
+    },
     {
      "bg": "gridiron day",
      "hit": "blocks",
@@ -731,7 +720,8 @@
         "trail": 1
        }
       ]
-     ]
+     ],
+     "at": "so"
     },
     {
      "at": "next",
@@ -790,5 +780,6 @@
   "audio": "fs-wrongway-s1.sideline.mp3",
   "words": "fs-wrongway-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

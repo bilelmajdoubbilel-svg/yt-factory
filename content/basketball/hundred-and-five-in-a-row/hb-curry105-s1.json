@@ -287,7 +287,7 @@
   },
   {
    "type": "toon",
-   "narration": "Always from behind the line. Five, in. Ten, in. Twenty. Fifty. Not one miss!",
+   "narration": "Always from behind the line. Five, in. Ten, in. Twenty. Fifty. Not one miss! Somebody sees it, and runs for a camera. Hurry! He starts to film. But two shots are already gone.",
    "shots": [
     {
      "bg": {
@@ -449,13 +449,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Somebody sees it, and runs for a camera. Hurry! He starts to film. But two shots are already gone.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -559,13 +553,14 @@
         "at": "gone"
        }
       ]
-     ]
+     ],
+     "at": "somebody"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Seventy-seven. That was his old record. And he keeps going! Ninety. One hundred!",
+   "narration": "Seventy-seven. That was his old record. And he keeps going! Ninety. One hundred! One hundred and five threes, in a row. And his coach? He missed it! He says: that belongs in the Guinness book.",
    "shots": [
     {
      "bg": {
@@ -712,13 +707,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "One hundred and five threes, in a row. And his coach? He missed it! He says: that belongs in the Guinness book.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -792,7 +781,8 @@
         "at": "guinness"
        }
       ]
-     ]
+     ],
+     "at": "one#2"
     }
    ]
   },
@@ -847,5 +837,6 @@
   "audio": "hb-curry105-s1.narrator.mp3",
   "words": "hb-curry105-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

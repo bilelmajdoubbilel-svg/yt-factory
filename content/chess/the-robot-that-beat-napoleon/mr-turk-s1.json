@@ -363,7 +363,7 @@
   },
   {
    "type": "toon",
-   "narration": "In Paris, it even beats Benjamin Franklin!",
+   "narration": "In Paris, it even beats Benjamin Franklin! Then comes Napoleon. As the story goes, he makes a forbidden move. The machine puts the piece back.",
    "shots": [
     {
      "bg": {
@@ -428,13 +428,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then comes Napoleon. As the story goes, he makes a forbidden move. The machine puts the piece back.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -538,13 +532,14 @@
         "at": "puts"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "He tries again. It takes the piece away! The third time? Sweep! He laughs, plays properly, and loses. In nineteen moves.",
+   "narration": "He tries again. It takes the piece away! The third time? Sweep! He laughs, plays properly, and loses. In nineteen moves. And how does it think? It doesn't! There's a chess master inside. In the dark. With a candle.",
    "shots": [
     {
      "bg": {
@@ -659,13 +654,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And how does it think? It doesn't! There's a chess master inside. In the dark. With a candle.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -752,7 +741,8 @@
         "at": "inside"
        }
       ]
-     ]
+     ],
+     "at": "and#2"
     }
    ]
   },
@@ -849,5 +839,6 @@
   "audio": "mr-turk-s1.gambit.mp3",
   "words": "mr-turk-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

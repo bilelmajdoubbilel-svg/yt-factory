@@ -328,7 +328,7 @@
   },
   {
    "type": "toon",
-   "narration": "The rule: everybody votes. The move with the most votes gets played. Then Carlsen answers. And there's one whole day for every move!",
+   "narration": "The rule: everybody votes. The move with the most votes gets played. Then Carlsen answers. And there's one whole day for every move! Easy for him, right? A hundred thousand people, all shouting at once. That must be chaos! But no! The crowd plays smart. Very, very sound chess, Carlsen says. Day after day, for more than six weeks!",
    "shots": [
     {
      "bg": {
@@ -397,13 +397,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Easy for him, right? A hundred thousand people, all shouting at once. That must be chaos!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -491,14 +485,9 @@
         "at": "chaos"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But no! The crowd plays smart. Very, very sound chess, Carlsen says. Day after day, for more than six weeks!",
-   "shots": [
+     ],
+     "at": "easy"
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -512,7 +501,7 @@
       ],
       [
        "cc0:page-turn",
-       "day",
+       "day#2",
        0.8
       ]
      ],
@@ -552,7 +541,7 @@
         "s": 0.85,
         "big": "6",
         "top": "WEEKS",
-        "at": "day",
+        "at": "day#2",
         "pop": 1
        }
       ],
@@ -581,13 +570,14 @@
         "at": "six"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Move thirty-two. The world gives check. And check again. And again! He can't get away. It's a draw!",
+   "narration": "Move thirty-two. The world gives check. And check again. And again! He can't get away. It's a draw! So the best player in the world can't beat all of us together! But alone? No chance. So call your friends, when:",
    "shots": [
     {
      "bg": {
@@ -686,13 +676,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So the best player in the world can't beat all of us together! But alone? No chance. So call your friends, when:",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -768,7 +752,8 @@
         "at": "all"
        }
       ]
-     ]
+     ],
+     "at": "so"
     },
     {
      "at": "friends",
@@ -806,5 +791,6 @@
   "audio": "mr-world-s1.gambit.mp3",
   "words": "mr-world-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

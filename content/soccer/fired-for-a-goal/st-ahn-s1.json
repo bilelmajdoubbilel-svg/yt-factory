@@ -228,7 +228,7 @@
   },
   {
    "type": "toon",
-   "narration": "Because he scores it for South Korea. Against Italy! And Ahn Jung-hwan has a small problem. He plays for a club... in Italy.",
+   "narration": "Because he scores it for South Korea. Against Italy! And Ahn Jung-hwan has a small problem. He plays for a club... in Italy. First, he gets a penalty. Gianluigi Buffon saves it! All Italy laughs.",
    "shots": [
     {
      "bg": {
@@ -290,14 +290,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "WORLD CUP 2002"
-  },
-  {
-   "type": "toon",
-   "narration": "First, he gets a penalty. Gianluigi Buffon saves it! All Italy laughs.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -417,9 +410,11 @@
         "at": "saves"
        }
       ]
-     ]
+     ],
+     "at": "first"
     }
-   ]
+   ],
+   "when": "WORLD CUP 2002"
   },
   {
    "type": "toon",
@@ -885,5 +880,6 @@
   "audio": "st-ahn-s1.terrace.mp3",
   "words": "st-ahn-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

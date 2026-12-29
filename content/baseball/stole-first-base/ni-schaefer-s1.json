@@ -204,7 +204,7 @@
   },
   {
    "type": "toon",
-   "narration": "And the umpire, said it's okay! Germany Schaefer. Last inning. His friend is on third base. If he gets home, they win.",
+   "narration": "And the umpire, said it's okay! Germany Schaefer. Last inning. His friend is on third base. If he gets home, they win. The plan? He steals second. The catcher throws. And his friend runs home. So he goes! And the catcher, does nothing.",
    "shots": [
     {
      "bg": "diamond",
@@ -304,13 +304,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The plan? He steals second. The catcher throws. And his friend runs home. So he goes! And the catcher, does nothing.",
-   "shots": [
+    },
     {
      "hit": "nothing",
      "bg": "diamond",
@@ -356,7 +350,7 @@
           -330
          ],
          [
-          "and#2",
+          "and#3",
           -60
          ]
         ],
@@ -371,7 +365,7 @@
           "run"
          ],
          [
-          "and#2",
+          "and#3",
           "arms"
          ],
          [
@@ -429,13 +423,14 @@
         "at": "nothing"
        }
       ]
-     ]
+     ],
+     "at": "the#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Now he's on second. Useless. So he thinks: I'll do it again. And he runs. Back. To first!",
+   "narration": "Now he's on second. Useless. So he thinks: I'll do it again. And he runs. Back. To first! The other manager storms onto the field. Allowed? The umpire says: he had, a perfect right.",
    "shots": [
     {
      "hit": "back",
@@ -574,13 +569,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The other manager storms onto the field. Allowed? The umpire says: he had, a perfect right.",
-   "shots": [
+    },
     {
      "hit": "right",
      "snd": [
@@ -691,7 +680,8 @@
         "at": "right"
        }
       ]
-     ]
+     ],
+     "at": "the"
     }
    ]
   },
@@ -910,5 +900,6 @@
   "audio": "ni-schaefer-s1.bleacher.mp3",
   "words": "ni-schaefer-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

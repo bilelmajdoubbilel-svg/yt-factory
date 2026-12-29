@@ -201,7 +201,7 @@
   },
   {
    "type": "toon",
-   "narration": "On one leg! Detroit against the Lakers. One more win, and Detroit are champions. And Isiah Thomas can't miss. Fourteen points!",
+   "narration": "On one leg! Detroit against the Lakers. One more win, and Detroit are champions. And Isiah Thomas can't miss. Fourteen points! Then he lands wrong. His ankle bends. And he lies on the floor.",
    "shots": [
     {
      "bg": {
@@ -305,14 +305,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1988"
-  },
-  {
-   "type": "toon",
-   "narration": "Then he lands wrong. His ankle bends. And he lies on the floor.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena"
@@ -384,13 +377,15 @@
         "at": "ankle"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
-   ]
+   ],
+   "when": "1988"
   },
   {
    "type": "toon",
-   "narration": "Without him, the Lakers run away. Eight points! But the crowd sees him. He's coming back. Limping!",
+   "narration": "Without him, the Lakers run away. Eight points! But the crowd sees him. He's coming back. Limping! He shoots on one leg. In! He falls. In! Twenty-five points, in twelve minutes. A Finals record!",
    "shots": [
     {
      "bg": {
@@ -483,13 +478,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He shoots on one leg. In! He falls. In! Twenty-five points, in twelve minutes. A Finals record!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -517,7 +506,7 @@
       ],
       [
        "crowd",
-       "points",
+       "points#2",
        0.8
       ]
      ],
@@ -633,7 +622,7 @@
           0
          ],
          [
-          "points",
+          "points#2",
           25
          ]
         ],
@@ -645,13 +634,14 @@
         "at": "twenty-five"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Last seconds. The referee calls a foul on Detroit. Many people say: that was no foul! And the Lakers win.",
+   "narration": "Last seconds. The referee calls a foul on Detroit. Many people say: that was no foul! And the Lakers win. They lose the title too. But one year later, Detroit are champions. Against the Lakers! This time, on two legs...",
    "shots": [
     {
      "bg": {
@@ -733,13 +723,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "They lose the title too. But one year later, Detroit are champions. Against the Lakers! This time, on two legs...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -791,7 +775,8 @@
         "at": "champions"
        }
       ]
-     ]
+     ],
+     "at": "they"
     }
    ]
   }
@@ -800,5 +785,6 @@
   "audio": "hb-isiah-s1.narrator.mp3",
   "words": "hb-isiah-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

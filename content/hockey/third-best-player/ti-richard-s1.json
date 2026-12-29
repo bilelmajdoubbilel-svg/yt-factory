@@ -195,7 +195,7 @@
   },
   {
    "type": "toon",
-   "narration": "They booed! Until they heard, the other two. {1944|Nineteen forty-four}. Montreal, Toronto. First period? He doesn't even get a shot.",
+   "narration": "They booed! Until they heard, the other two. {1944|Nineteen forty-four}. Montreal, Toronto. First period? He doesn't even get a shot. One player follows him everywhere. Then, second period. Goal! {17|Seventeen} seconds later. Goal! Then a third.",
    "shots": [
     {
      "snd": [
@@ -281,13 +281,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "One player follows him everywhere. Then, second period. Goal! {17|Seventeen} seconds later. Goal! Then a third.",
-   "shots": [
+    },
     {
      "hit": [
       "goal",
@@ -452,7 +446,8 @@
         "at": "goal"
        }
       ]
-     ]
+     ],
+     "at": "one"
     }
    ]
   },
@@ -564,7 +559,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then the man says: third star, Maurice Richard. The crowd boos. Third?!",
+   "narration": "Then the man says: third star, Maurice Richard. The crowd boos. Third?! Wait. Second star: Maurice Richard. First star? Maurice Richard! All three!",
    "shots": [
     {
      "hit": "boos",
@@ -691,13 +686,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Wait. Second star: Maurice Richard. First star? Maurice Richard! All three!",
-   "shots": [
+    },
     {
      "hit": [
       "second",
@@ -810,7 +799,8 @@
         "at": "all"
        }
       ]
-     ]
+     ],
+     "at": "wait"
     }
    ]
   },
@@ -891,5 +881,6 @@
   "audio": "ti-richard-s1.rinkside.mp3",
   "words": "ti-richard-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

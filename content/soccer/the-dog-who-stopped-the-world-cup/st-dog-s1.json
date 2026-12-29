@@ -230,7 +230,7 @@
   },
   {
    "type": "toon",
-   "narration": "England against Brazil, {1962|nineteen sixty-two}. Suddenly, a dog runs in. The goalkeeper can't catch it. Nobody can!",
+   "narration": "England against Brazil, {1962|nineteen sixty-two}. Suddenly, a dog runs in. The goalkeeper can't catch it. Nobody can! Then Garrincha tries. The best dribbler in the world! And the dog... dribbles past him.",
    "shots": [
     {
      "bg": {
@@ -324,14 +324,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "CHILE"
-  },
-  {
-   "type": "toon",
-   "narration": "Then Garrincha tries. The best dribbler in the world! And the dog... dribbles past him.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -362,7 +355,7 @@
           "hips"
          ],
          [
-          "dog",
+          "dog#2",
           "grab"
          ],
          [
@@ -376,7 +369,7 @@
           "smug"
          ],
          [
-          "dog",
+          "dog#2",
           "focus"
          ],
          [
@@ -395,7 +388,7 @@
           460
          ],
          [
-          "dog",
+          "dog#2",
           330
          ],
          [
@@ -424,13 +417,15 @@
         "at": "past"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
-   ]
+   ],
+   "when": "CHILE"
   },
   {
    "type": "toon",
-   "narration": "Now England's star, Jimmy Greaves. He goes down on his hands and knees. Come here! And it works!",
+   "narration": "Now England's star, Jimmy Greaves. He goes down on his hands and knees. Come here! And it works! He picks it up. The crowd goes crazy! Then he feels something warm. Oh no. The dog peed on him!",
    "shots": [
     {
      "bg": {
@@ -515,13 +510,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He picks it up. The crowd goes crazy! Then he feels something warm. Oh no. The dog peed on him!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -606,7 +595,8 @@
         "at": "no"
        }
       ]
-     ]
+     ],
+     "at": "he#2"
     }
    ]
   },
@@ -795,5 +785,6 @@
   "audio": "st-dog-s1.terrace.mp3",
   "words": "st-dog-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

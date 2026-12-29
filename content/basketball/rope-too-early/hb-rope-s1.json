@@ -307,7 +307,7 @@
   },
   {
    "type": "toon",
-   "narration": "Workers bring out the rope, for the party. And hundreds of Miami fans go home.",
+   "narration": "Workers bring out the rope, for the party. And hundreds of Miami fans go home. LeBron James sees the rope. Ray Allen sees the trophy. Chris Bosh says, it made him really angry.",
    "shots": [
     {
      "bg": {
@@ -469,13 +469,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "LeBron James sees the rope. Ray Allen sees the trophy. Chris Bosh says, it made him really angry.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena"
@@ -521,7 +515,7 @@
           "hips"
          ],
          [
-          "rope",
+          "rope#2",
           "point"
          ]
         ],
@@ -531,7 +525,7 @@
           "focus"
          ],
          [
-          "rope",
+          "rope#2",
           "angry"
          ]
         ]
@@ -578,7 +572,8 @@
         "at": "angry"
        }
       ]
-     ]
+     ],
+     "at": "lebron"
     }
    ]
   },
@@ -1127,5 +1122,6 @@
   "audio": "hb-rope-s1.narrator.mp3",
   "words": "hb-rope-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

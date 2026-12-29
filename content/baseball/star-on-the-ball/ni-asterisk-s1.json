@@ -233,7 +233,7 @@
   },
   {
    "type": "toon",
-   "narration": "And ten million people, helped him! Barry Bonds hits home run number seven hundred fifty-six. The biggest record in baseball! But many don't trust it.",
+   "narration": "And ten million people, helped him! Barry Bonds hits home run number seven hundred fifty-six. The biggest record in baseball! But many don't trust it. They suspect steroids. He says: not knowingly. Then the ball gets sold. The winner? A fashion designer.",
    "shots": [
     {
      "bg": {
@@ -341,13 +341,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "They suspect steroids. He says: not knowingly. Then the ball gets sold. The winner? A fashion designer.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -419,13 +413,14 @@
         "at": "winner"
        }
       ]
-     ]
+     ],
+     "at": "they"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And he asks the internet: what now? One: give it to a museum. Two: put an asterisk on it. Three: shoot it into space!",
+   "narration": "And he asks the internet: what now? One: give it to a museum. Two: put an asterisk on it. Three: shoot it into space! That little star means: careful, something's not right here. So people vote. And the winner is... the star! Bonds calls him an idiot. Too late. The star goes right into the leather. And the ball goes to the Hall of Fame.",
    "shots": [
     {
      "bg": {
@@ -595,13 +590,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "That little star means: careful, something's not right here. So people vote. And the winner is... the star!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -724,14 +713,9 @@
         "at": "winner"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Bonds calls him an idiot. Too late. The star goes right into the leather. And the ball goes to the Hall of Fame.",
-   "shots": [
+     ],
+     "at": "that"
+    },
     {
      "bg": {
       "place": "room",
@@ -739,11 +723,11 @@
       "floor": "#4A2E1A",
       "panels": 1
      },
-     "hit": "star",
+     "hit": "star#3",
      "snd": [
       [
        "cc0:stamp-thud",
-       "star",
+       "star#3",
        0.9
       ],
       [
@@ -811,7 +795,7 @@
           }
          ]
         ],
-        "at": "star",
+        "at": "star#3",
         "pop": 1
        }
       ],
@@ -830,7 +814,7 @@
           "omg"
          ],
          [
-          "star",
+          "star#3",
           "cover"
          ]
         ],
@@ -844,7 +828,7 @@
           "shock"
          ],
          [
-          "star",
+          "star#3",
           "hurt"
          ]
         ],
@@ -876,7 +860,7 @@
         "col": "bad",
         "pop": 1,
         "at": "idiot",
-        "to": "star"
+        "to": "star#3"
        }
       ],
       [
@@ -891,7 +875,8 @@
         "at": "hall"
        }
       ]
-     ]
+     ],
+     "at": "bonds"
     }
    ]
   },
@@ -1014,5 +999,6 @@
   "audio": "ni-asterisk-s1.bleacher.mp3",
   "words": "ni-asterisk-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

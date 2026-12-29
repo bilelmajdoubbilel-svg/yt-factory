@@ -513,7 +513,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then the ice starts to break. So workers fill the holes, with slush, and freeze it by hand.",
+   "narration": "Then the ice starts to break. So workers fill the holes, with slush, and freeze it by hand. After all that, it's one to one. Shootout. And the last shot belongs to... Sidney Crosby.",
    "shots": [
     {
      "bg": {
@@ -618,13 +618,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "After all that, it's one to one. Shootout. And the last shot belongs to... Sidney Crosby.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink",
@@ -640,7 +634,7 @@
         "h": 400,
         "label": "PITTSBURGH|BUFFALO",
         "v": "1 - 1",
-        "to": "and"
+        "to": "and#2"
        }
       ],
       [
@@ -651,7 +645,7 @@
         "flip": 1,
         "pose": "sad",
         "face": "worry",
-        "to": "and"
+        "to": "and#2"
        }
       ],
       [
@@ -663,7 +657,7 @@
           -210
          ],
          [
-          "and",
+          "and#2",
           -210
          ],
          [
@@ -677,7 +671,7 @@
           0.92
          ],
          [
-          "and",
+          "and#2",
           0.92
          ],
          [
@@ -724,7 +718,8 @@
         "at": "sidney"
        }
       ]
-     ]
+     ],
+     "at": "after"
     }
    ]
   },
@@ -956,5 +951,6 @@
   "audio": "ti-snow-s1.rinkside.mp3",
   "words": "ti-snow-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

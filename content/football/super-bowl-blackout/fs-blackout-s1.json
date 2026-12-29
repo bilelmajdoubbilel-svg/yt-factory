@@ -311,7 +311,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then, half the stadium goes black. The game stops. And everybody just waits. Ten minutes. Twenty. Thirty.",
+   "narration": "Then, half the stadium goes black. The game stops. And everybody just waits. Ten minutes. Twenty. Thirty. Click. The lights come back. And it's a different game. San Francisco scores. And scores. And scores!",
    "shots": [
     {
      "bg": "gridiron night",
@@ -425,13 +425,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Click. The lights come back. And it's a different game. San Francisco scores. And scores. And scores!",
-   "shots": [
+    },
     {
      "bg": "gridiron night",
      "hit": [
@@ -562,7 +556,8 @@
         ]
        }
       ]
-     ]
+     ],
+     "at": "click"
     }
    ]
   },
@@ -675,7 +670,7 @@
   },
   {
    "type": "toon",
-   "narration": "And what broke the power? One small device, from the power company. Its job? To protect the stadium. From power problems.",
+   "narration": "And what broke the power? One small device, from the power company. Its job? To protect the stadium. From power problems. So if your team is losing {28|twenty-eight} to {6|six}, find the switch. Because...",
    "shots": [
     {
      "bg": {
@@ -772,13 +767,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So if your team is losing {28|twenty-eight} to {6|six}, find the switch. Because...",
-   "shots": [
+    },
     {
      "bg": "gridiron night",
      "snd": [
@@ -851,7 +840,8 @@
         ]
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -860,5 +850,6 @@
   "audio": "fs-blackout-s1.sideline.mp3",
   "words": "fs-blackout-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

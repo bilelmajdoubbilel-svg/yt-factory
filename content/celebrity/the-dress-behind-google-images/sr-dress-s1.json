@@ -202,7 +202,7 @@
   },
   {
    "type": "toon",
-   "narration": "And it wasn't even new! It's the Grammys. Jennifer Lopez walks in, in a green jungle dress from Versace. And the cameras go wild!",
+   "narration": "And it wasn't even new! It's the Grammys. Jennifer Lopez walks in, in a green jungle dress from Versace. And the cameras go wild! The funny part? The dress isn't even new. Donatella Versace wore it first. And a Spice Girl, just a month before!",
    "shots": [
     {
      "bg": {
@@ -331,14 +331,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "FEBRUARY 2000"
-  },
-  {
-   "type": "toon",
-   "narration": "The funny part? The dress isn't even new. Donatella Versace wore it first. And a Spice Girl, just a month before!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -350,7 +343,7 @@
      "snd": [
       [
        "cc0:question",
-       "new",
+       "new#2",
        0.7
       ],
       [
@@ -404,7 +397,7 @@
         "px": 215,
         "col": "cap",
         "pop": 1,
-        "at": "new",
+        "at": "new#2",
         "to": "donatella"
        }
       ],
@@ -420,13 +413,15 @@
         "at": "spice"
        }
       ]
-     ]
+     ],
+     "at": "the#3"
     }
-   ]
+   ],
+   "when": "FEBRUARY 2000"
   },
   {
    "type": "toon",
-   "narration": "But one day later, Google sees one of the most popular searches in its history. Everybody wants to see that dress!",
+   "narration": "But one day later, Google sees one of the most popular searches in its history. Everybody wants to see that dress! The problem: Google can only show text. Links, links, links. But people want the picture!",
    "shots": [
     {
      "bg": {
@@ -515,13 +510,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The problem: Google can only show text. Links, links, links. But people want the picture!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office",
@@ -607,13 +596,14 @@
         "at": "picture"
        }
       ]
-     ]
+     ],
+     "at": "the#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "So they get to work. And in {2001|two thousand one}, it's here: Google Images! Because of a dress, says the man who ran Google.",
+   "narration": "So they get to work. And in {2001|two thousand one}, it's here: Google Images! Because of a dress, says the man who ran Google. Twenty years later, J.Lo walks the runway in it again. The crowd goes crazy. So next time you search for a picture, say thanks to:",
    "shots": [
     {
      "bg": {
@@ -712,13 +702,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Twenty years later, J.Lo walks the runway in it again. The crowd goes crazy. So next time you search for a picture, say thanks to:",
-   "shots": [
+    },
     {
      "bg": {
       "place": "carpet"
@@ -781,7 +765,8 @@
         "to": "next"
        }
       ]
-     ]
+     ],
+     "at": "twenty"
     },
     {
      "at": "next",
@@ -822,5 +807,6 @@
   "audio": "sr-dress-s1.redcarpet.mp3",
   "words": "sr-dress-s1.redcarpet.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

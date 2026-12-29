@@ -557,7 +557,7 @@
   },
   {
    "type": "toon",
-   "narration": "They shoot the puck at him. He stops it. He looks around. And he has no better idea.",
+   "narration": "They shoot the puck at him. He stops it. He looks around. And he has no better idea. So he shoots. It touches one of the Kings. It slides. And it slides. And it's in!",
    "shots": [
     {
      "snd": [
@@ -693,13 +693,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So he shoots. It touches one of the Kings. It slides. And it slides. And it's in!",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -804,10 +798,11 @@
         "at": "touches"
        }
       ]
-     ]
+     ],
+     "at": "so"
     },
     {
-     "at": "it#2",
+     "at": "it#3",
      "hit": "it's",
      "snd": [
       [
@@ -1294,5 +1289,6 @@
   "audio": "ti-wallstedt-s1.rinkside.mp3",
   "words": "ti-wallstedt-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

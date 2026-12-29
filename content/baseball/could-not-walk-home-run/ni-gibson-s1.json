@@ -238,7 +238,7 @@
   },
   {
    "type": "toon",
-   "narration": "It's the last chance! The Dodgers are losing, by one run. And their star, Kirk Gibson? Both of his legs are hurt.",
+   "narration": "It's the last chance! The Dodgers are losing, by one run. And their star, Kirk Gibson? Both of his legs are hurt. Then he gets up. He hits a few balls into the net. And he tells his coach: I can hit!",
    "shots": [
     {
      "bg": {
@@ -365,14 +365,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "WORLD SERIES, 1988"
-  },
-  {
-   "type": "toon",
-   "narration": "Then he gets up. He hits a few balls into the net. And he tells his coach: I can hit!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -436,7 +429,7 @@
         "trail": 1,
         "fly": [
          "hits",
-         "and",
+         "and#2",
          [
           20,
           -420
@@ -472,13 +465,15 @@
         "at": "i"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
-   ]
+   ],
+   "when": "WORLD SERIES, 1988"
   },
   {
    "type": "toon",
-   "narration": "Bottom of the ninth. Two outs. And out comes Gibson. Limping. The stadium goes crazy.",
+   "narration": "Bottom of the ninth. Two outs. And out comes Gibson. Limping. The stadium goes crazy. Two strikes. One more, and it's over. But Gibson remembers what a scout told him. Now comes the slider.",
    "shots": [
     {
      "bg": {
@@ -568,13 +563,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Two strikes. One more, and it's over. But Gibson remembers what a scout told him. Now comes the slider.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
@@ -583,7 +572,7 @@
      "snd": [
       [
        "cc0:clock-tick",
-       "two",
+       "two#2",
        0.5
       ],
       [
@@ -639,7 +628,7 @@
         "px": 280,
         "col": "cap",
         "pop": 1,
-        "to": "gibson"
+        "to": "gibson#2"
        }
       ],
       [
@@ -653,13 +642,14 @@
         "at": "slider"
        }
       ]
-     ]
+     ],
+     "at": "two#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And here it comes. He swings. It's gone! Home run! Dodgers win!",
+   "narration": "And here it comes. He swings. It's gone! Home run! Dodgers win! He limps around the bases. He never plays again that Series. But the Dodgers win it all. And everybody remembers that night...",
    "shots": [
     {
      "bg": {
@@ -806,23 +796,17 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He limps around the bases. He never plays again that Series. But the Dodgers win it all. And everybody remembers that night...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
       "time": "night"
      },
-     "hit": "win",
+     "hit": "win#2",
      "snd": [
       [
        "crowd",
-       "win",
+       "win#2",
        0.8
       ]
      ],
@@ -851,7 +835,7 @@
           "shrug"
          ],
          [
-          "win",
+          "win#2",
           "arms"
          ]
         ],
@@ -865,7 +849,7 @@
           "smug"
          ],
          [
-          "win",
+          "win#2",
           "yell"
          ]
         ],
@@ -913,7 +897,7 @@
         "col": "cap",
         "pop": 1,
         "at": "plays",
-        "to": "win"
+        "to": "win#2"
        }
       ],
       [
@@ -925,10 +909,11 @@
         "px": 170,
         "col": "good",
         "pop": 1,
-        "at": "win"
+        "at": "win#2"
        }
       ]
-     ]
+     ],
+     "at": "he#2"
     }
    ]
   }
@@ -937,5 +922,6 @@
   "audio": "ni-gibson-s1.bleacher.mp3",
   "words": "ni-gibson-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

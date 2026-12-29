@@ -319,7 +319,7 @@
   },
   {
    "type": "toon",
-   "narration": "One shooter. One goalie. That's how it's always been. But is it really written there?",
+   "narration": "One shooter. One goalie. That's how it's always been. But is it really written there? No! The rules never say that it has to be the goalie. So Neilson sends in a defenceman. Ron Stackhouse.",
    "shots": [
     {
      "bg": {
@@ -405,13 +405,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "No! The rules never say that it has to be the goalie. So Neilson sends in a defenceman. Ron Stackhouse.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink",
@@ -520,13 +514,14 @@
         "at": "defenceman"
        }
       ]
-     ]
+     ],
+     "at": "no"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "The shooter crosses the blue line. And Stackhouse? He comes flying out of the goal, right at him!",
+   "narration": "The shooter crosses the blue line. And Stackhouse? He comes flying out of the goal, right at him! Boom. Blocked. No goal! The whole trick works. And the other team can't believe it.",
    "shots": [
     {
      "bg": {
@@ -627,13 +622,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Boom. Blocked. No goal! The whole trick works. And the other team can't believe it.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink",
@@ -648,7 +637,7 @@
       ],
       [
        "crowd",
-       "goal",
+       "goal#2",
        0.8
       ]
      ],
@@ -692,7 +681,7 @@
           "push"
          ],
          [
-          "goal",
+          "goal#2",
           "arms"
          ]
         ],
@@ -711,7 +700,8 @@
         "at": "blocked"
        }
       ]
-     ]
+     ],
+     "at": "boom"
     }
    ]
   },
@@ -812,5 +802,6 @@
   "audio": "ti-loophole-s1.rinkside.mp3",
   "words": "ti-loophole-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -703,7 +703,7 @@
   },
   {
    "type": "toon",
-   "narration": "After seventy-nine days, the company gives up. The old Coke is back! And soon, it's number one again.",
+   "narration": "After seventy-nine days, the company gives up. The old Coke is back! And soon, it's number one again. So if something's good, leave it alone! Or get ready for...",
    "shots": [
     {
      "bg": {
@@ -816,13 +816,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So if something's good, leave it alone! Or get ready for...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -879,7 +873,8 @@
         "at": "leave"
        }
       ]
-     ]
+     ],
+     "at": "so"
     },
     {
      "at": "ready",
@@ -919,5 +914,6 @@
   "audio": "bo-coke-s1.boardroom.mp3",
   "words": "bo-coke-s1.boardroom.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

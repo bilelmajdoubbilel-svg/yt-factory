@@ -196,7 +196,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he still played! The biggest star in baseball loves fast cars. So a cop stops him. Your name? Babe Ruth. Sure. Your real name?",
+   "narration": "And he still played! The biggest star in baseball loves fast cars. So a cop stops him. Your name? Babe Ruth. Sure. Your real name? How fast was he? Twenty-eight miles an hour! Your grandma drives faster. But back then: one day in jail.",
    "shots": [
     {
      "bg": {
@@ -323,14 +323,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1921"
-  },
-  {
-   "type": "toon",
-   "narration": "How fast was he? Twenty-eight miles an hour! Your grandma drives faster. But back then: one day in jail.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -437,9 +430,11 @@
         "at": "one"
        }
       ]
-     ]
+     ],
+     "at": "how"
     }
-   ]
+   ],
+   "when": "1921"
   },
   {
    "type": "toon",
@@ -650,7 +645,7 @@
   },
   {
    "type": "toon",
-   "narration": "Sixth inning. The Yankees are losing, by one. And then, out walks... Babe Ruth!",
+   "narration": "Sixth inning. The Yankees are losing, by one. And then, out walks... Babe Ruth! He even steals second base! And the Yankees win, four to three. Not bad, for a man who, that same day...",
    "shots": [
     {
      "bg": {
@@ -746,13 +741,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He even steals second base! And the Yankees win, four to three. Not bad, for a man who, that same day...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond"
@@ -845,7 +834,8 @@
         "at": "win"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
    ]
   }
@@ -854,5 +844,6 @@
   "audio": "ni-ruthjail-s1.bleacher.mp3",
   "words": "ni-ruthjail-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

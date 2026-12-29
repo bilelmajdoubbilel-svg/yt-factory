@@ -566,7 +566,7 @@
   },
   {
    "type": "toon",
-   "narration": "What he does not see, is Don Beebe. Running. Down by {35|thirty-five} points. In a game he already lost.",
+   "narration": "What he does not see, is Don Beebe. Running. Down by {35|thirty-five} points. In a game he already lost. One yard from the line... slap! The ball flies away. No touchdown.",
    "shots": [
     {
      "bg": "gridiron night",
@@ -629,13 +629,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "One yard from the line... slap! The ball flies away. No touchdown.",
-   "shots": [
+    },
     {
      "bg": "gridiron night",
      "hit": "slap",
@@ -758,7 +752,8 @@
         "at": "no"
        }
       ]
-     ]
+     ],
+     "at": "one"
     }
    ]
   },
@@ -838,5 +833,6 @@
   "audio": "fs-lett-s1.sideline.mp3",
   "words": "fs-lett-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

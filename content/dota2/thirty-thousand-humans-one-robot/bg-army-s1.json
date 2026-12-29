@@ -544,7 +544,7 @@
   },
   {
    "type": "toon",
-   "narration": "Because these robots have one weakness: they don't learn anymore. They're frozen! But the humans write down every trick. Never fight fair. Hit where nobody's home. And then: ten wins in a row!",
+   "narration": "Because these robots have one weakness: they don't learn anymore. They're frozen! But the humans write down every trick. Never fight fair. Hit where nobody's home. And then: ten wins in a row! My math: humans won one game in a hundred seventy-three. Terrible! But the robots needed forty-five thousand years for that. Those guys needed four days.",
    "shots": [
     {
      "bg": {
@@ -685,13 +685,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "My math: humans won one game in a hundred seventy-three. Terrible! But the robots needed forty-five thousand years for that. Those guys needed four days.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -766,7 +760,7 @@
         "px": 255,
         "col": "bad",
         "pop": 1,
-        "at": "one",
+        "at": "one#2",
         "to": "forty-five"
        }
       ],
@@ -795,7 +789,8 @@
         "at": "four"
        }
       ]
-     ]
+     ],
+     "at": "my"
     }
    ]
   }
@@ -804,5 +799,6 @@
   "audio": "bg-army-s1.tavern.mp3",
   "words": "bg-army-s1.tavern.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -182,7 +182,7 @@
   },
   {
    "type": "toon",
-   "narration": "So they lock the door! Vladimir Kramnik against {Veselin Topalov|Vesselin Topaloff}. Kramnik leads three to one.",
+   "narration": "So they lock the door! Vladimir Kramnik against {Veselin Topalov|Vesselin Topaloff}. Kramnik leads three to one. There are cameras everywhere. Except in the bathroom. So what is he doing in there, asks the other side. All the time!",
    "shots": [
     {
      "bg": {
@@ -316,14 +316,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "RUSSIA, 2006"
-  },
-  {
-   "type": "toon",
-   "narration": "There are cameras everywhere. Except in the bathroom. So what is he doing in there, asks the other side. All the time!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office",
@@ -405,9 +398,11 @@
         "at": "what"
        }
       ]
-     ]
+     ],
+     "at": "there"
     }
-   ]
+   ],
+   "when": "RUSSIA, 2006"
   },
   {
    "type": "toon",
@@ -499,7 +494,7 @@
   },
   {
    "type": "toon",
-   "narration": "But the judges lock it! And Kramnik? He sits down and waits for the door to open. And his clock is running.",
+   "narration": "But the judges lock it! And Kramnik? He sits down and waits for the door to open. And his clock is running. He loses the game, without a single move! Now everybody's furious. In the end, the judges quit. And the bathroom opens again.",
    "shots": [
     {
      "bg": {
@@ -571,13 +566,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He loses the game, without a single move! Now everybody's furious. In the end, the judges quit. And the bathroom opens again.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -696,7 +685,8 @@
         "at": "opens"
        }
       ]
-     ]
+     ],
+     "at": "he#2"
     }
    ]
   },
@@ -813,5 +803,6 @@
   "audio": "mr-toilet-s1.gambit.mp3",
   "words": "mr-toilet-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

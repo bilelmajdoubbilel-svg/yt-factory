@@ -572,7 +572,7 @@
   },
   {
    "type": "toon",
-   "narration": "So they walk back out, in blue and white. And the second half? They win it. One nil.",
+   "narration": "So they walk back out, in blue and white. And the second half? They win it. One nil. But the game is lost. Three one. And then comes a fine. Ten thousand pounds.",
    "shots": [
     {
      "hit": "blue",
@@ -715,13 +715,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But the game is lost. Three one. And then comes a fine. Ten thousand pounds.",
-   "shots": [
+    },
     {
      "hit": "fine",
      "snd": [
@@ -795,10 +789,11 @@
         "px": 230,
         "col": "bad",
         "pop": 1,
-        "to": "and"
+        "to": "and#3"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
@@ -996,5 +991,6 @@
   "audio": "st-grey-s1.terrace.mp3",
   "words": "st-grey-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

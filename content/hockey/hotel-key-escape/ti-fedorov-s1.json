@@ -289,7 +289,7 @@
   },
   {
    "type": "toon",
-   "narration": "And a private jet, is waiting! Sergei Fedorov is one of the best young players on earth. But the Soviet Union won't let him go.",
+   "narration": "And a private jet, is waiting! Sergei Fedorov is one of the best young players on earth. But the Soviet Union won't let him go. Detroit picks him anyway. And sends a secret letter. Not by mail. A reporter brings it.",
    "shots": [
     {
      "bg": {
@@ -385,14 +385,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1989"
-  },
-  {
-   "type": "toon",
-   "narration": "Detroit picks him anyway. And sends a secret letter. Not by mail. A reporter brings it.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -503,9 +496,11 @@
         "at": "secret"
        }
       ]
-     ]
+     ],
+     "at": "detroit"
     }
-   ]
+   ],
+   "when": "1989"
   },
   {
    "type": "toon",
@@ -606,7 +601,7 @@
   },
   {
    "type": "toon",
-   "narration": "The key drops. Sergei walks out of the back door. And suddenly, his roommate is standing there!",
+   "narration": "The key drops. Sergei walks out of the back door. And suddenly, his roommate is standing there! Too late. Into the limousine. Into a private jet. Off to Detroit.",
    "shots": [
     {
      "bg": {
@@ -701,13 +696,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Too late. Into the limousine. Into a private jet. Off to Detroit.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -755,7 +744,8 @@
         "at": "limousine"
        }
       ]
-     ]
+     ],
+     "at": "too"
     },
     {
      "at": "into#2",
@@ -956,5 +946,6 @@
   "audio": "ti-fedorov-s1.rinkside.mp3",
   "words": "ti-fedorov-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

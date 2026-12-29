@@ -260,7 +260,7 @@
   },
   {
    "type": "toon",
-   "narration": "And now, he's a champion! Fifty boys want a contract. José Altuve is sixteen. And five foot five.",
+   "narration": "And now, he's a champion! Fifty boys want a contract. José Altuve is sixteen. And five foot five. He runs. He catches. He hits. And they tell him: sorry. Go home.",
    "shots": [
     {
      "bg": {
@@ -334,14 +334,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "VENEZUELA, 2006"
-  },
-  {
-   "type": "toon",
-   "narration": "He runs. He catches. He hits. And they tell him: sorry. Go home.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond"
@@ -428,7 +421,7 @@
         "trail": 1,
         "fly": [
          "hits",
-         "and",
+         "and#3",
          [
           20,
           -420
@@ -453,9 +446,11 @@
         "at": "go"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
-   ]
+   ],
+   "when": "VENEZUELA, 2006"
   },
   {
    "type": "toon",
@@ -914,5 +909,6 @@
   "audio": "ni-altuve-s1.bleacher.mp3",
   "words": "ni-altuve-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

@@ -318,7 +318,7 @@
   },
   {
    "type": "toon",
-   "narration": "The owner panics. He has to run. Tonight. At ten in the evening, fifteen trucks arrive.",
+   "narration": "The owner panics. He has to run. Tonight. At ten in the evening, fifteen trucks arrive. They pack everything. Helmets. Desks. Trophies. And then, they drive away in different directions, so nobody can stop them.",
    "shots": [
     {
      "snd": [
@@ -431,13 +431,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "They pack everything. Helmets. Desks. Trophies. And then, they drive away in different directions, so nobody can stop them.",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -552,7 +546,8 @@
         "to": "and"
        }
       ]
-     ]
+     ],
+     "at": "they"
     },
     {
      "at": "and",
@@ -628,7 +623,7 @@
   },
   {
    "type": "toon",
-   "narration": "At the border of Indiana, the police are waiting. Not to stop them. To protect them. Welcome to Indianapolis!",
+   "narration": "At the border of Indiana, the police are waiting. Not to stop them. To protect them. Welcome to Indianapolis! Even the marching band ran. They hid their uniforms. In a cemetery. Baltimore waited twelve years for another team. So hug your team tonight. Because...",
    "shots": [
     {
      "hit": "police",
@@ -723,13 +718,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Even the marching band ran. They hid their uniforms. In a cemetery.",
-   "shots": [
+    },
     {
      "hit": "cemetery",
      "snd": [
@@ -842,14 +831,9 @@
         "at": "cemetery"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Baltimore waited twelve years for another team. So hug your team tonight. Because...",
-   "shots": [
+     ],
+     "at": "even"
+    },
     {
      "bg": {
       "place": "street",
@@ -931,7 +915,8 @@
         "to": "hug"
        }
       ]
-     ]
+     ],
+     "at": "baltimore"
     }
    ]
   }
@@ -940,5 +925,6 @@
   "audio": "fs-colts-s1.sideline.mp3",
   "words": "fs-colts-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

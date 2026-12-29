@@ -637,7 +637,7 @@
   },
   {
    "type": "toon",
-   "narration": "And then S4 shows up. One click! His spell lands right on top of them. The teleport breaks off. By milliseconds!",
+   "narration": "And then S4 shows up. One click! His spell lands right on top of them. The teleport breaks off. By milliseconds! Nobody gets home. The crystal falls. One point four million dollars for Alliance. Second place? Six hundred thousand.",
    "shots": [
     {
      "bg": {
@@ -832,13 +832,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Nobody gets home. The crystal falls. One point four million dollars for Alliance. Second place? Six hundred thousand.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -865,7 +859,7 @@
         "s": 0.6,
         "hp": 0,
         "col": "#E05A4A",
-        "to": "one"
+        "to": "one#2"
        }
       ],
       [
@@ -893,7 +887,7 @@
         "s": 1.02,
         "pose": "cheer",
         "face": "scream",
-        "at": "one"
+        "at": "one#2"
        }
       ],
       [
@@ -921,7 +915,7 @@
         "px": 175,
         "col": "good",
         "pop": 1,
-        "at": "one",
+        "at": "one#2",
         "to": "second"
        }
       ],
@@ -937,7 +931,8 @@
         "at": "second"
        }
       ]
-     ]
+     ],
+     "at": "nobody"
     }
    ]
   },
@@ -1041,5 +1036,6 @@
   "audio": "bg-coil-s1.tavern.mp3",
   "words": "bg-coil-s1.tavern.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

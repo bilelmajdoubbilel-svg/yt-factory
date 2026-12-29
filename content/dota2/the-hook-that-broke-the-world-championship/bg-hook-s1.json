@@ -423,7 +423,7 @@
   },
   {
    "type": "toon",
-   "narration": "Dendi plays a big butcher with a chain. Whoever gets hit is pulled over to him.",
+   "narration": "Dendi plays a big butcher with a chain. Whoever gets hit is pulled over to him. Then a crazy idea. Dendi throws the hook. And a split second later, his teammate teleports him home!",
    "shots": [
     {
      "bg": {
@@ -543,13 +543,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then a crazy idea. Dendi throws the hook. And a split second later, his teammate teleports him home!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -651,7 +645,8 @@
         "at": "teleports"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   },
@@ -778,7 +773,7 @@
   },
   {
    "type": "toon",
-   "narration": "They do it again. And again! And they win. Another pro asks: is that balanced?",
+   "narration": "They do it again. And again! And they win. Another pro asks: is that balanced? Genius, or cheating? Later, the trick was removed from the game. So what do you say? Is it okay when...",
    "shots": [
     {
      "bg": {
@@ -893,13 +888,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Genius, or cheating? Later, the trick was removed from the game. So what do you say? Is it okay when...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -976,7 +965,8 @@
         "at": "removed"
        }
       ]
-     ]
+     ],
+     "at": "genius"
     },
     {
      "at": "what",
@@ -1016,5 +1006,6 @@
   "audio": "bg-hook-s1.tavern.mp3",
   "words": "bg-hook-s1.tavern.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

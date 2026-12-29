@@ -269,7 +269,7 @@
   },
   {
    "type": "toon",
-   "narration": "But wait. In the last minute, the Dutch coach changes something. His goalkeeper! Out goes Cillessen, in comes Tim Krul.",
+   "narration": "But wait. In the last minute, the Dutch coach changes something. His goalkeeper! Out goes Cillessen, in comes Tim Krul. Nobody told Cillessen! He's so angry, he kicks the water bottles. But Krul is two inches taller.",
    "shots": [
     {
      "bg": {
@@ -383,13 +383,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Nobody told Cillessen! He's so angry, he kicks the water bottles. But Krul is two inches taller.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -659,7 +653,7 @@
         "col": "bad",
         "pop": 1,
         "at": "told",
-        "to": "but"
+        "to": "but#2"
        }
       ],
       [
@@ -674,7 +668,8 @@
         "at": "two"
        }
       ]
-     ]
+     ],
+     "at": "nobody"
     }
    ]
   },
@@ -774,7 +769,7 @@
   },
   {
    "type": "toon",
-   "narration": "First save! Then one more! He dives the right way on every single penalty. And the Netherlands go through!",
+   "narration": "First save! Then one more! He dives the right way on every single penalty. And the Netherlands go through! Next game, penalties again. But this time, Krul stays on the bench. And they lose! Remember...",
    "shots": [
     {
      "bg": {
@@ -974,13 +969,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Next game, penalties again. But this time, Krul stays on the bench. And they lose! Remember...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -1062,7 +1051,8 @@
         "at": "lose"
        }
       ]
-     ]
+     ],
+     "at": "next"
     }
    ]
   }
@@ -1071,5 +1061,6 @@
   "audio": "st-krul-s1.terrace.mp3",
   "words": "st-krul-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

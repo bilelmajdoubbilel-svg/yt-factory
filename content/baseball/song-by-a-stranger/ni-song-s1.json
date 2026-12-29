@@ -439,7 +439,7 @@
   },
   {
    "type": "toon",
-   "narration": "Take me out to the ball game! A friend writes the music. He had never been to a game either!",
+   "narration": "Take me out to the ball game! A friend writes the music. He had never been to a game either! And it's about a girl! Katie. Her date wants to go to a show. She says no. Take me to the baseball!",
    "shots": [
     {
      "bg": {
@@ -511,13 +511,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And it's about a girl! Katie. Her date wants to go to a show. She says no. Take me to the baseball!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -572,7 +566,7 @@
           "cross"
          ],
          [
-          "take",
+          "take#2",
           "up"
          ]
         ],
@@ -586,7 +580,7 @@
           "angry"
          ],
          [
-          "take",
+          "take#2",
           "yell"
          ]
         ]
@@ -613,10 +607,11 @@
         "y": -1110,
         "px": 140,
         "pop": 1,
-        "at": "take"
+        "at": "take#2"
        }
       ]
-     ]
+     ],
+     "at": "and"
     }
    ]
   },
@@ -941,5 +936,6 @@
   "audio": "ni-song-s1.bleacher.mp3",
   "words": "ni-song-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

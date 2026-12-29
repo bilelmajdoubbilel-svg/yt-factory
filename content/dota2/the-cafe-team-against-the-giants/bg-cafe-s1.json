@@ -273,7 +273,7 @@
   },
   {
    "type": "toon",
-   "narration": "TNC, from the Philippines. And over there, OG: winners of two of the last three majors. A few days ago, these guys already crushed them. Lose now, and you fly home!",
+   "narration": "TNC, from the Philippines. And over there, OG: winners of two of the last three majors. A few days ago, these guys already crushed them. Lose now, and you fly home! Game one: TNC attacks like crazy. And wins! Lucky, right? Game two. Almost an hour in, OG is twenty thousand gold ahead. That's it, everybody thinks. Bye bye, café!",
    "when": "SEATTLE, 2016",
    "shots": [
     {
@@ -401,13 +401,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Game one: TNC attacks like crazy. And wins! Lucky, right?",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -488,14 +482,9 @@
         "at": "wins"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Game two. Almost an hour in, OG is twenty thousand gold ahead. That's it, everybody thinks. Bye bye, café!",
-   "shots": [
+     ],
+     "at": "game"
+    },
     {
      "bg": {
       "place": "esport"
@@ -566,13 +555,14 @@
         "at": "bye"
        }
       ]
-     ]
+     ],
+     "at": "game#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Then one TNC player throws a giant bubble. Inside, time stands still! OG can't move. And suddenly, the giants are out. Two to zero!",
+   "narration": "Then one TNC player throws a giant bubble. Inside, time stands still! OG can't move. And suddenly, the giants are out. Two to zero! Fans call it the miracle of T.I. six. The café team gets about half a million dollars. I did the math: at a dollar an hour, that's fifty-seven years online.",
    "shots": [
     {
      "bg": {
@@ -749,13 +739,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Fans call it the miracle of T.I. six. The café team gets about half a million dollars. I did the math: at a dollar an hour, that's fifty-seven years online.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -857,7 +841,8 @@
         "at": "years"
        }
       ]
-     ]
+     ],
+     "at": "fans"
     }
    ]
   }
@@ -866,5 +851,6 @@
   "audio": "bg-cafe-s1.tavern.mp3",
   "words": "bg-cafe-s1.tavern.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

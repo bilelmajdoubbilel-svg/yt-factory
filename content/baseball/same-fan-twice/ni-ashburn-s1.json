@@ -248,7 +248,7 @@
   },
   {
    "type": "toon",
-   "narration": "And then, they became friends! Alice Roth is at the game, with her grandsons. The batter: Richie Ashburn.",
+   "narration": "And then, they became friends! Alice Roth is at the game, with her grandsons. The batter: Richie Ashburn. He swings. A foul ball. It flies into the seats. Straight into Alice. Her nose, is broken. The game stops. They help her. Okay. Everything is fine. Next pitch. He swings. Foul again. It goes up. Over there. No. No. No! It hits Alice. Again! It breaks her leg.",
    "shots": [
     {
      "bg": {
@@ -341,14 +341,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "PHILADELPHIA"
-  },
-  {
-   "type": "toon",
-   "narration": "He swings. A foul ball. It flies into the seats. Straight into Alice. Her nose, is broken.",
-   "shots": [
+    },
     {
      "hit": "swings",
      "snd": [
@@ -430,7 +423,8 @@
         "at": "foul"
        }
       ]
-     ]
+     ],
+     "at": "he"
     },
     {
      "at": "straight",
@@ -517,13 +511,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The game stops. They help her. Okay. Everything is fine. Next pitch.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
@@ -596,7 +584,8 @@
         "at": "fine"
        }
       ]
-     ]
+     ],
+     "at": "the#4"
     },
     {
      "at": "next",
@@ -627,18 +616,12 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He swings. Foul again. It goes up. Over there. No. No. No! It hits Alice. Again! It breaks her leg.",
-   "shots": [
+    },
     {
      "snd": [
       [
        "crack",
-       "swings",
+       "swings#2",
        0.9
       ]
      ],
@@ -655,7 +638,7 @@
           "bat"
          ],
          [
-          "swings",
+          "swings#2",
           "swing"
          ],
          [
@@ -694,10 +677,10 @@
         "kind": "baseball",
         "size": 34,
         "spin": 8,
-        "at": "swings",
+        "at": "swings#2",
         "trail": 1,
         "fly": [
-         "swings",
+         "swings#2",
          "no#3",
          [
           -60,
@@ -723,15 +706,16 @@
         "to": "no#3"
        }
       ]
-     ]
+     ],
+     "at": "he#2"
     },
     {
-     "at": "it#2",
-     "hit": "alice",
+     "at": "it#3",
+     "hit": "alice#3",
      "snd": [
       [
        "cc0:impact-soft-1",
-       "alice",
+       "alice#3",
        0.9
       ]
      ],
@@ -761,7 +745,7 @@
           "stand"
          ],
          [
-          "alice",
+          "alice#3",
           "omg"
          ],
          [
@@ -789,7 +773,7 @@
         "spin": 8,
         "fly": [
          0,
-         "alice",
+         "alice#3",
          [
           700,
           -1500
@@ -800,7 +784,7 @@
          ],
          10
         ],
-        "to": "alice+.15"
+        "to": "alice#3+.15"
        }
       ],
       [
@@ -816,7 +800,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "PHILADELPHIA"
   },
   {
    "type": "toon",
@@ -1034,5 +1019,6 @@
   "audio": "ni-ashburn-s1.bleacher.mp3",
   "words": "ni-ashburn-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

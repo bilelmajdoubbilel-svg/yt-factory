@@ -237,7 +237,7 @@
   },
   {
    "type": "toon",
-   "narration": "October {2004|two thousand four}. Arsenal hasn't lost for forty-nine games. The Invincibles! Then they play at Manchester United. And lose.",
+   "narration": "October {2004|two thousand four}. Arsenal hasn't lost for forty-nine games. The Invincibles! Then they play at Manchester United. And lose. After the game, everybody is angry. In the tunnel, big men push big men. And then... something flies!",
    "shots": [
     {
      "bg": {
@@ -380,13 +380,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "After the game, everybody is angry. In the tunnel, big men push big men. And then... something flies!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -500,16 +494,17 @@
         "col": "bad",
         "pop": 1,
         "at": "push",
-        "to": "and"
+        "to": "and#2"
        }
       ]
-     ]
+     ],
+     "at": "after"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "It hits Sir Alex Ferguson! He even has to change his clothes before he goes on TV.",
+   "narration": "It hits Sir Alex Ferguson! He even has to change his clothes before he goes on TV. But who was it? I have no idea, says Ferguson. For thirteen years, it's a mystery.",
    "shots": [
     {
      "bg": {
@@ -594,13 +589,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But who was it? I have no idea, says Ferguson. For thirteen years, it's a mystery.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -673,7 +662,8 @@
         "at": "thirteen"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
@@ -900,5 +890,6 @@
   "audio": "st-pizza-s1.terrace.mp3",
   "words": "st-pizza-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

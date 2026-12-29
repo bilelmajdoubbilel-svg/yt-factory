@@ -340,7 +340,7 @@
   },
   {
    "type": "toon",
-   "narration": "Dave sees pictures of a new game: Team Fortress two. Sand, sun, huge arches! He wants in there. But you can't play it yet. So he builds the place himself. From the pictures!",
+   "narration": "Dave sees pictures of a new game: Team Fortress two. Sand, sun, huge arches! He wants in there. But you can't play it yet. So he builds the place himself. From the pictures! The arches, he lifts straight from the screenshots. And then he gets scared. What if the company's angry?",
    "when": "ENGLAND, 1999",
    "shots": [
     {
@@ -505,13 +505,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The arches, he lifts straight from the screenshots. And then he gets scared. What if the company's angry?",
-   "shots": [
+    },
     {
      "bg": {
       "place": "den",
@@ -595,13 +589,14 @@
         "at": "scared"
        }
       ]
-     ]
+     ],
+     "at": "the#3"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "But the makers of Counter-Strike want it. In November, Dust comes out. Dave skips breakfast just to download it!",
+   "narration": "But the makers of Counter-Strike want it. In November, Dust comes out. Dave skips breakfast just to download it! And then somebody buys Counter-Strike, with his map in it. Who? The company he copied from! And the game from the pictures? Comes out in 2007. As a colorful cartoon! No trace of the old look. So the copy was done first. Eight years before the original!",
    "shots": [
     {
      "bg": {
@@ -729,13 +724,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And then somebody buys Counter-Strike, with his map in it. Who? The company he copied from!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office"
@@ -844,14 +833,9 @@
         "at": "company"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And the game from the pictures? Comes out in 2007. As a colorful cartoon! No trace of the old look.",
-   "shots": [
+     ],
+     "at": "and"
+    },
     {
      "bg": {
       "place": "plain",
@@ -905,14 +889,9 @@
         "at": "cartoon"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So the copy was done first. Eight years before the original!",
-   "shots": [
+     ],
+     "at": "and#2"
+    },
     {
      "bg": {
       "place": "desert"
@@ -976,7 +955,8 @@
         "at": "first"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -985,5 +965,6 @@
   "audio": "er-dust-s1.lastround.mp3",
   "words": "er-dust-s1.lastround.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

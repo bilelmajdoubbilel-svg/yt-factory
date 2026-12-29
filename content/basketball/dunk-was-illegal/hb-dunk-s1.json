@@ -267,7 +267,7 @@
   },
   {
    "type": "toon",
-   "narration": "And it's the fault, of one student! One college giant destroys everybody. Lew Alcindor. Today, you know him as Kareem.",
+   "narration": "And it's the fault, of one student! One college giant destroys everybody. Lew Alcindor. Today, you know him as Kareem. Thirty games. Thirty wins. Then the bosses make a new rule. No more dunks.",
    "shots": [
     {
      "hit": [
@@ -370,13 +370,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Thirty games. Thirty wins. Then the bosses make a new rule. No more dunks.",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -415,7 +409,8 @@
        "confetti",
        {}
       ]
-     ]
+     ],
+     "at": "thirty"
     },
     {
      "at": "then",
@@ -486,7 +481,7 @@
   },
   {
    "type": "toon",
-   "narration": "They said: players get hurt. And the baskets break. Other people called it, the Alcindor rule.",
+   "narration": "They said: players get hurt. And the baskets break. Other people called it, the Alcindor rule. So he works, on another shot. One hand. Way up there. The skyhook.",
    "shots": [
     {
      "hit": "alcindor",
@@ -579,13 +574,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So he works, on another shot. One hand. Way up there. The skyhook.",
-   "shots": [
+    },
     {
      "cam": [
       300,
@@ -716,13 +705,14 @@
         "at": "skyhook"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Nobody can stop it. He wins college again. And again. Then, the NBA. More points than anyone, for almost forty years.",
+   "narration": "Nobody can stop it. He wins college again. And again. Then, the NBA. More points than anyone, for almost forty years. In {1976|nineteen seventy-six}, the dunk comes back. Too late. They took one shot from him. And he found one, nobody could block. All because...",
    "shots": [
     {
      "snd": [
@@ -853,13 +843,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "In {1976|nineteen seventy-six}, the dunk comes back. Too late. They took one shot from him. And he found one, nobody could block. All because...",
-   "shots": [
+    },
     {
      "cam": [
       200,
@@ -883,7 +867,7 @@
           "hips"
          ],
          [
-          "nobody",
+          "nobody#2",
           "up"
          ],
          [
@@ -914,7 +898,7 @@
           "cover"
          ],
          [
-          "nobody",
+          "nobody#2",
           "sad"
          ]
         ],
@@ -945,7 +929,8 @@
         "at": "too"
        }
       ]
-     ]
+     ],
+     "at": "in"
     }
    ]
   }
@@ -954,5 +939,6 @@
   "audio": "hb-dunk-s1.narrator.mp3",
   "words": "hb-dunk-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

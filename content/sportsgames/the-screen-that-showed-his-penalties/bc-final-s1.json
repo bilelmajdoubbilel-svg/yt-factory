@@ -203,7 +203,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he can't stop the game! It's the FIFA world championship on the console. Three hundred thousand dollars! Mark from Australia, against Manu.",
+   "narration": "And he can't stop the game! It's the FIFA world championship on the console. Three hundred thousand dollars! Mark from Australia, against Manu. Three to three after two games. So it's penalties. You pick a corner, and pray that the other one guesses wrong.",
    "shots": [
     {
      "bg": {
@@ -296,14 +296,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "JULY 2023"
-  },
-  {
-   "type": "toon",
-   "narration": "Three to three after two games. So it's penalties. You pick a corner, and pray that the other one guesses wrong.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch"
@@ -375,7 +368,7 @@
         "px": 300,
         "col": "cap",
         "pop": 1,
-        "at": "three",
+        "at": "three#2",
         "to": "corner"
        }
       ],
@@ -391,9 +384,11 @@
         "at": "corner"
        }
       ]
-     ]
+     ],
+     "at": "three#2"
     }
-   ]
+   ],
+   "when": "JULY 2023"
   },
   {
    "type": "toon",
@@ -460,7 +455,7 @@
   },
   {
    "type": "toon",
-   "narration": "He raises his hand. Stop! But in a shootout, nobody can pause the game. Sudden death. And he loses!",
+   "narration": "He raises his hand. Stop! But in a shootout, nobody can pause the game. Sudden death. And he loses! Did the other player look? No, he says. The organizers watch the video, and agree: no advantage. The result stands!",
    "shots": [
     {
      "bg": {
@@ -582,13 +577,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Did the other player look? No, he says. The organizers watch the video, and agree: no advantage. The result stands!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office"
@@ -687,7 +676,8 @@
         "at": "stands"
        }
       ]
-     ]
+     ],
+     "at": "did"
     }
    ]
   },
@@ -810,5 +800,6 @@
   "audio": "bc-final-s1.couch.mp3",
   "words": "bc-final-s1.couch.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

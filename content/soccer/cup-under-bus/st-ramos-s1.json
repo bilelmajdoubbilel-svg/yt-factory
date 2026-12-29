@@ -699,7 +699,7 @@
   },
   {
    "type": "toon",
-   "narration": "Ramos holds the cup over his head. It weighs {33|thirty-three} pounds. He turns... whoops.",
+   "narration": "Ramos holds the cup over his head. It weighs {33|thirty-three} pounds. He turns... whoops. It falls right in front of the wheels. Crunch. The bus stops. People pick up the pieces, and hand them back. What does Ramos say? He jokes, the cup saw all the fans, and it jumped. The cup in the museum today? It's a spare one. Because the real one...",
    "shots": [
     {
      "bg": {
@@ -846,13 +846,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "It falls right in front of the wheels. Crunch. The bus stops. People pick up the pieces, and hand them back.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -1060,14 +1054,9 @@
         "to": "people"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "What does Ramos say? He jokes, the cup saw all the fans, and it jumped.",
-   "shots": [
+     ],
+     "at": "it#2"
+    },
     {
      "bg": {
       "place": "street",
@@ -1147,14 +1136,9 @@
         "at": "jumped"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The cup in the museum today? It's a spare one. Because the real one...",
-   "shots": [
+     ],
+     "at": "what"
+    },
     {
      "bg": {
       "place": "room",
@@ -1221,7 +1205,8 @@
         "pop": 1
        }
       ]
-     ]
+     ],
+     "at": "the#7"
     }
    ]
   }
@@ -1230,5 +1215,6 @@
   "audio": "st-ramos-s1.terrace.mp3",
   "words": "st-ramos-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

@@ -307,7 +307,7 @@
   },
   {
    "type": "toon",
-   "narration": "Where does this man shoot? Germany studied thirteen thousand penalties for that!",
+   "narration": "Where does this man shoot? Germany studied thirteen thousand penalties for that! Roberto Ayala. Lehmann reads. He dives. Saved! Then comes Esteban Cambiasso. If he misses, Germany wins. Lehmann takes the note. He reads, and reads. But there's a problem. Cambiasso isn't on it!",
    "shots": [
     {
      "bg": {
@@ -372,13 +372,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Roberto Ayala. Lehmann reads. He dives. Saved!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -506,14 +500,9 @@
         "at": "saved"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then comes Esteban Cambiasso. If he misses, Germany wins. Lehmann takes the note. He reads, and reads. But there's a problem. Cambiasso isn't on it!",
-   "shots": [
+     ],
+     "at": "roberto"
+    },
     {
      "bg": {
       "place": "pitch",
@@ -523,7 +512,7 @@
      "snd": [
       [
        "cc0:clock-tick",
-       "reads",
+       "reads#2",
        0.6
       ],
       [
@@ -592,7 +581,7 @@
         "px": 280,
         "col": "cap",
         "pop": 1,
-        "at": "reads",
+        "at": "reads#2",
         "to": "problem"
        }
       ],
@@ -608,13 +597,14 @@
         "at": "isn't"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "But Cambiasso doesn't know that. He shoots. Saved! Germany wins!",
+   "narration": "But Cambiasso doesn't know that. He shoots. Saved! Germany wins! Later, a rich man pays one million euros for it. For charity. Today, it's in a museum. Seven names. In pencil...",
    "shots": [
     {
      "bg": {
@@ -763,13 +753,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Later, a rich man pays one million euros for it. For charity. Today, it's in a museum. Seven names. In pencil...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -861,7 +845,8 @@
         "at": "museum"
        }
       ]
-     ]
+     ],
+     "at": "later"
     }
    ]
   }
@@ -870,5 +855,6 @@
   "audio": "st-note-s1.terrace.mp3",
   "words": "st-note-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

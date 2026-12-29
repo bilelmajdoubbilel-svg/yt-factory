@@ -418,7 +418,7 @@
   },
   {
    "type": "toon",
-   "narration": "He hears a roar. And upstairs, Manchester scores! One to one. Then, two minutes later, they score again!",
+   "narration": "He hears a roar. And upstairs, Manchester scores! One to one. Then, two minutes later, they score again! Two goals, in stoppage time. One of the most famous endings ever. And he is stuck, in a tunnel. He looks at the field, and thinks: it can't be. He missed everything. He promises, never to leave early again. Because...",
    "shots": [
     {
      "bg": {
@@ -586,13 +586,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Two goals, in stoppage time. One of the most famous endings ever. And he is stuck, in a tunnel.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -660,14 +654,9 @@
         "to": "stuck"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He looks at the field, and thinks: it can't be. He missed everything. He promises, never to leave early again. Because...",
-   "shots": [
+     ],
+     "at": "two#2"
+    },
     {
      "bg": {
       "place": "pitch",
@@ -775,14 +764,15 @@
         "col": "cap",
         "pop": 1,
         "at": "can't",
-        "to": "he#2"
+        "to": "he#4"
        }
       ],
       [
        "confetti",
        {}
       ]
-     ]
+     ],
+     "at": "he#3"
     }
    ]
   }
@@ -791,5 +781,6 @@
   "audio": "st-lift-s1.terrace.mp3",
   "words": "st-lift-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

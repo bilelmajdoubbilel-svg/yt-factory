@@ -739,7 +739,7 @@
   },
   {
    "type": "toon",
-   "narration": "Minutes go by. The whole stadium waits. Then he comes back, and lifts his arms. It counts!",
+   "narration": "Minutes go by. The whole stadium waits. Then he comes back, and lifts his arms. It counts! Until today, people fight about that catch. And the only man who could explain it? Well...",
    "shots": [
     {
      "bg": {
@@ -826,13 +826,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Until today, people fight about that catch. And the only man who could explain it? Well...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -876,7 +870,8 @@
         ]
        }
       ]
-     ]
+     ],
+     "at": "until"
     }
    ]
   }
@@ -885,5 +880,6 @@
   "audio": "fs-immaculate-s1.sideline.mp3",
   "words": "fs-immaculate-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

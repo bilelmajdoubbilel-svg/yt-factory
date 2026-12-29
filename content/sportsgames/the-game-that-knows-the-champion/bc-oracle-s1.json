@@ -254,7 +254,7 @@
   },
   {
    "type": "toon",
-   "narration": "Before every World Cup, EA Sports lets its soccer game play the whole tournament by itself. And in {2010|twenty ten}, it says: Spain!",
+   "narration": "Before every World Cup, EA Sports lets its soccer game play the whole tournament by itself. And in {2010|twenty ten}, it says: Spain! {2014|Twenty fourteen}: Germany! Right. {2018|Twenty eighteen}: France! Right. {2022|Twenty twenty-two}: Argentina! Right again.",
    "shots": [
     {
      "bg": {
@@ -331,14 +331,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "SINCE 2010"
-  },
-  {
-   "type": "toon",
-   "narration": "{2014|Twenty fourteen}: Germany! Right. {2018|Twenty eighteen}: France! Right. {2022|Twenty twenty-two}: Argentina! Right again.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch"
@@ -426,13 +419,15 @@
         "at": "right#3"
        }
       ]
-     ]
+     ],
+     "at": "2014"
     }
-   ]
+   ],
+   "when": "SINCE 2010"
   },
   {
    "type": "toon",
-   "narration": "{2026|Twenty twenty-six}: Spain again. And the final? Spain against Argentina. Extra time. Ferran Torres scores. One to nothing. Five for five!",
+   "narration": "{2026|Twenty twenty-six}: Spain again. And the final? Spain against Argentina. Extra time. Ferran Torres scores. One to nothing. Five for five! If you guess between eight favorites, the chance is one in thirty-three thousand! The football game even hit the exact score of a Super Bowl. Twenty-eight to twenty-four! But hockey? Never right in fourteen years. If the game picks your hockey team: sorry.",
    "shots": [
     {
      "bg": {
@@ -568,13 +563,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "If you guess between eight favorites, the chance is one in thirty-three thousand!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -583,7 +572,7 @@
        "#070A18"
       ]
      },
-     "hit": "one",
+     "hit": "one#2",
      "snd": [
       [
        "cc0:calculator-keys",
@@ -592,7 +581,7 @@
       ],
       [
        "cc0:stinger-energetic-hit",
-       "one",
+       "one#2",
        0.8
       ]
      ],
@@ -608,7 +597,7 @@
           "think"
          ],
          [
-          "one",
+          "one#2",
           "omg"
          ]
         ],
@@ -618,7 +607,7 @@
           "focus"
          ],
          [
-          "one",
+          "one#2",
           "shock"
          ]
         ]
@@ -633,17 +622,12 @@
         "px": 205,
         "col": "cap",
         "pop": 1,
-        "at": "one"
+        "at": "one#2"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The football game even hit the exact score of a Super Bowl. Twenty-eight to twenty-four! But hockey? Never right in fourteen years. If the game picks your hockey team: sorry.",
-   "shots": [
+     ],
+     "at": "if"
+    },
     {
      "bg": {
       "place": "gridiron"
@@ -677,7 +661,8 @@
         "at": "twenty-eight"
        }
       ]
-     ]
+     ],
+     "at": "the#3"
     },
     {
      "at": "hockey",
@@ -754,5 +739,6 @@
   "audio": "bc-oracle-s1.couch.mp3",
   "words": "bc-oracle-s1.couch.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

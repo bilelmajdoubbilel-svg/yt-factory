@@ -311,7 +311,7 @@
   },
   {
    "type": "toon",
-   "narration": "The game's called NBA Jam. Two against two, with dunks that go through the roof. And Mark, the man who makes it, is a huge fan of the Detroit Pistons.",
+   "narration": "The game's called NBA Jam. Two against two, with dunks that go through the roof. And Mark, the man who makes it, is a huge fan of the Detroit Pistons. There's just one problem. Back then, the Chicago Bulls keep beating his Pistons in real life. That hurts. But he happens to have a keyboard.",
    "shots": [
     {
      "bg": {
@@ -494,14 +494,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "CHICAGO, 1993"
-  },
-  {
-   "type": "toon",
-   "narration": "There's just one problem. Back then, the Chicago Bulls keep beating his Pistons in real life. That hurts. But he happens to have a keyboard.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena"
@@ -545,10 +538,11 @@
         "at": "beating"
        }
       ]
-     ]
+     ],
+     "at": "there's"
     },
     {
-     "at": "that",
+     "at": "that#2",
      "bg": {
       "place": "office",
       "time": "night"
@@ -647,7 +641,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "CHICAGO, 1993"
   },
   {
    "type": "toon",
@@ -999,5 +994,6 @@
   "audio": "bc-jam-s1.couch.mp3",
   "words": "bc-jam-s1.couch.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

@@ -258,7 +258,7 @@
   },
   {
    "type": "toon",
-   "narration": "The rule: whoever wins six games is champion. Draws don't count. And Anatoly Karpov starts like a rocket. After nine games, it's four to nothing!",
+   "narration": "The rule: whoever wins six games is champion. Draws don't count. And Anatoly Karpov starts like a rocket. After nine games, it's four to nothing! And then: draw. Draw. Draw. Seventeen times in a row! Then Karpov wins again. Five to nothing. Just one more! But young Garry Kasparov just won't go down. Winter comes. And suddenly he wins. Once. Twice. Three times! Five to three.",
    "shots": [
     {
      "bg": {
@@ -359,14 +359,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "MOSCOW, 1984"
-  },
-  {
-   "type": "toon",
-   "narration": "And then: draw. Draw. Draw. Seventeen times in a row! Then Karpov wins again. Five to nothing. Just one more!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -405,7 +398,7 @@
           "think"
          ],
          [
-          "wins",
+          "wins#2",
           "up"
          ]
         ],
@@ -415,7 +408,7 @@
           "tired"
          ],
          [
-          "wins",
+          "wins#2",
           "yell"
          ]
         ]
@@ -482,14 +475,9 @@
         "at": "five"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But young Garry Kasparov just won't go down. Winter comes. And suddenly he wins. Once. Twice. Three times! Five to three.",
-   "shots": [
+     ],
+     "at": "and#2"
+    },
     {
      "bg": {
       "place": "plain",
@@ -594,13 +582,15 @@
         "at": "three"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
-   ]
+   ],
+   "when": "MOSCOW, 1984"
   },
   {
    "type": "toon",
-   "narration": "And then the president of world chess walks in, and stops the match. For the players' health, he says. Both players say: we want to go on! Too late.",
+   "narration": "And then the president of world chess walks in, and stops the match. For the players' health, he says. Both players say: we want to go on! Too late. So they start again from zero. And Kasparov takes the title. At twenty-two! He won it by not losing it for five months.",
    "shots": [
     {
      "bg": {
@@ -728,13 +718,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So they start again from zero. And Kasparov takes the title. At twenty-two! He won it by not losing it for five months.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -816,7 +800,8 @@
         "at": "twenty-two"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -825,5 +810,6 @@
   "audio": "mr-long-s1.gambit.mp3",
   "words": "mr-long-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

@@ -185,7 +185,7 @@
   },
   {
    "type": "toon",
-   "narration": "And his team was losing! Bayern Munich are down, one to zero, against Wolfsburg. So coach Pep Guardiola says: Robert, your turn.",
+   "narration": "And his team was losing! Bayern Munich are down, one to zero, against Wolfsburg. So coach Pep Guardiola says: Robert, your turn. Minute fifty-one. Goal! Okay, one all. Minute fifty-two. Goal! Fifty-five. He hits the post, the keeper saves, and then... goal! Three already.",
    "shots": [
     {
      "bg": {
@@ -275,14 +275,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "SEPTEMBER 2015"
-  },
-  {
-   "type": "toon",
-   "narration": "Minute fifty-one. Goal! Okay, one all. Minute fifty-two. Goal!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -476,14 +469,9 @@
         "at": "goal"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Fifty-five. He hits the post, the keeper saves, and then... goal! Three already.",
-   "shots": [
+     ],
+     "at": "minute"
+    },
     {
      "bg": {
       "place": "pitch",
@@ -511,7 +499,7 @@
       ],
       [
        "crowd",
-       "goal",
+       "goal#3",
        1
       ]
      ],
@@ -573,7 +561,7 @@
           "kick"
          ],
          [
-          "goal",
+          "goal#3",
           "arms"
          ]
         ],
@@ -583,7 +571,7 @@
           "focus"
          ],
          [
-          "goal",
+          "goal#3",
           "yell"
          ]
         ]
@@ -622,7 +610,7 @@
         "trail": 1,
         "fly": [
          "then",
-         "goal",
+         "goal#3",
          [
           -170,
           -60
@@ -653,7 +641,7 @@
        {
         "v": [
          [
-          "goal",
+          "goal#3",
           3
          ]
         ],
@@ -662,16 +650,18 @@
         "y": -1110,
         "px": 290,
         "col": "good",
-        "at": "goal"
+        "at": "goal#3"
        }
       ]
-     ]
+     ],
+     "at": "fifty-five"
     }
-   ]
+   ],
+   "when": "SEPTEMBER 2015"
   },
   {
    "type": "toon",
-   "narration": "Fifty-seven. Goal! And on the hour, he jumps. A volley, in the air. Number five! It's crazy!",
+   "narration": "Fifty-seven. Goal! And on the hour, he jumps. A volley, in the air. Number five! It's crazy! And look at Guardiola! He holds his head. He says he has never seen anything like it. Nobody had.",
    "shots": [
     {
      "bg": {
@@ -840,13 +830,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And look at Guardiola! He holds his head. He says he has never seen anything like it. Nobody had.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -891,7 +875,8 @@
         "at": "head"
        }
       ]
-     ]
+     ],
+     "at": "and#2"
     }
    ]
   },
@@ -971,5 +956,6 @@
   "audio": "st-fivegoals-s1.terrace.mp3",
   "words": "st-fivegoals-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

@@ -418,7 +418,7 @@
   },
   {
    "type": "toon",
-   "narration": "Today, the team has more than five hundred thousand owners. All of them, bosses.",
+   "narration": "Today, the team has more than five hundred thousand owners. All of them, bosses. But here's the catch. No profit. You can't really sell it. You get, a piece of paper.",
    "shots": [
     {
      "hit": "bosses",
@@ -486,13 +486,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But here's the catch. No profit. You can't really sell it. You get, a piece of paper.",
-   "shots": [
+    },
     {
      "hit": "paper",
      "snd": [
@@ -592,13 +586,14 @@
         "to": "you#2"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And people love it. Because no rich man can ever move this team. No other NFL team, is like that.",
+   "narration": "And people love it. Because no rich man can ever move this team. No other NFL team, is like that. So the next time you see a fan in Green Bay, say: hello, boss. Because...",
    "shots": [
     {
      "hit": "ever",
@@ -684,13 +679,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So the next time you see a fan in Green Bay, say: hello, boss. Because...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -756,7 +745,8 @@
         "tail": -1
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -765,5 +755,6 @@
   "audio": "fs-packers-s1.sideline.mp3",
   "words": "fs-packers-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -479,7 +479,7 @@
   },
   {
    "type": "toon",
-   "narration": "Barkley laughs. He tells his colleague, Kenny Smith: if he ever scores nineteen, I'll kiss your butt!",
+   "narration": "Barkley laughs. He tells his colleague, Kenny Smith: if he ever scores nineteen, I'll kiss your butt! Three days later. The Lakers. Yao shoots. In. He shoots. In. Nine shots, nine baskets. Twenty points!",
    "shots": [
     {
      "bg": {
@@ -563,13 +563,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Three days later. The Lakers. Yao shoots. In. He shoots. In. Nine shots, nine baskets. Twenty points!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -620,7 +614,7 @@
           "shoot"
          ],
          [
-          "he",
+          "he#3",
           "dip"
          ],
          [
@@ -672,7 +666,7 @@
         "trail": 1,
         "spin": 5,
         "at": "shoots",
-        "to": "he",
+        "to": "he#3",
         "fly": [
          "shoots",
          "in",
@@ -734,7 +728,8 @@
         "at": "nine"
        }
       ]
-     ]
+     ],
+     "at": "three"
     }
    ]
   },
@@ -849,7 +844,7 @@
   },
   {
    "type": "toon",
-   "narration": "A donkey. And Barkley says: I'm a man of my word. He bends down. And...",
+   "narration": "A donkey. And Barkley says: I'm a man of my word. He bends down. And... Yao Ming goes to the Hall of Fame. So never laugh at the new guy. Remember:",
    "shots": [
     {
      "bg": {
@@ -1117,13 +1112,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Yao Ming goes to the Hall of Fame. So never laugh at the new guy. Remember:",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -1188,7 +1177,8 @@
        "confetti",
        {}
       ]
-     ]
+     ],
+     "at": "yao"
     }
    ]
   }
@@ -1197,5 +1187,6 @@
   "audio": "hb-donkey-s1.narrator.mp3",
   "words": "hb-donkey-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

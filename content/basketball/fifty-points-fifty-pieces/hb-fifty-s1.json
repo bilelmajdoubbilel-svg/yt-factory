@@ -299,7 +299,7 @@
   },
   {
    "type": "toon",
-   "narration": "But they have Giannis. He scores, and scores, and scores. Ten seconds left. He has forty-nine points. Two free throws.",
+   "narration": "But they have Giannis. He scores, and scores, and scores. Ten seconds left. He has forty-nine points. Two free throws. The first one goes in. Fifty! The second one doesn't. And Milwaukee, is champion.",
    "shots": [
     {
      "bg": {
@@ -446,13 +446,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The first one goes in. Fifty! The second one doesn't. And Milwaukee, is champion.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -580,13 +574,14 @@
         "pop": 1
        }
       ]
-     ]
+     ],
+     "at": "the"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "The next morning, he puts one trophy in the car. And then the other trophy. And he drives to the window.",
+   "narration": "The next morning, he puts one trophy in the car. And then the other trophy. And he drives to the window. He says: I want fifty. Not fifty-one. Not forty-nine. Fifty! Fifty years. Fifty points. Fifty pieces of chicken. And it all happened, because...",
    "shots": [
     {
      "bg": {
@@ -667,13 +662,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He says: I want fifty. Not fifty-one. Not forty-nine. Fifty!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -839,14 +828,9 @@
         "at": "fifty#2"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Fifty years. Fifty points. Fifty pieces of chicken. And it all happened, because...",
-   "shots": [
+     ],
+     "at": "he#3"
+    },
     {
      "bg": {
       "place": "plain",
@@ -858,17 +842,17 @@
      "snd": [
       [
        "cc0:pop-1",
-       "fifty",
+       "fifty#3",
        0.5
       ],
       [
        "cc0:pop-2",
-       "fifty#2",
+       "fifty#4",
        0.5
       ],
       [
        "cc0:pop-1",
-       "fifty#3",
+       "fifty#5",
        0.5
       ]
      ],
@@ -882,7 +866,7 @@
         "px": 150,
         "col": "cap",
         "pop": 1,
-        "at": "fifty"
+        "at": "fifty#3"
        }
       ],
       [
@@ -894,7 +878,7 @@
         "px": 150,
         "col": "cap",
         "pop": 1,
-        "at": "fifty#2"
+        "at": "fifty#4"
        }
       ],
       [
@@ -906,7 +890,7 @@
         "px": 150,
         "col": "good",
         "pop": 1,
-        "at": "fifty#3"
+        "at": "fifty#5"
        }
       ],
       [
@@ -928,7 +912,8 @@
         "face": "smug"
        }
       ]
-     ]
+     ],
+     "at": "fifty#3"
     }
    ]
   }
@@ -937,5 +922,6 @@
   "audio": "hb-fifty-s1.narrator.mp3",
   "words": "hb-fifty-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

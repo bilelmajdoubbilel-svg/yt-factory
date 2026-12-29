@@ -195,7 +195,7 @@
   },
   {
    "type": "toon",
-   "narration": "It's real. The last pick gets a party, in California. And a trophy. It's called, the Lowsman.",
+   "narration": "It's real. The last pick gets a party, in California. And a trophy. It's called, the Lowsman. {2022|Twenty twenty-two}. That's Brock Purdy. In San Francisco, there are three quarterbacks ahead of him. He's number four.",
    "shots": [
     {
      "bg": {
@@ -301,13 +301,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "{2022|Twenty twenty-two}. That's Brock Purdy. In San Francisco, there are three quarterbacks ahead of him. He's number four.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -396,13 +390,14 @@
         "at": "four"
        }
       ]
-     ]
+     ],
+     "at": "2022"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Then one quarterback gets hurt. Then the next one. And suddenly, Mister Irrelevant has to play.",
+   "narration": "Then one quarterback gets hurt. Then the next one. And suddenly, Mister Irrelevant has to play. He wins. And wins. Seven in a row! The next season, he takes San Francisco to the Super Bowl. And at home? He shares an apartment with a teammate. He drives an old Toyota. He earns less than a million a year.",
    "shots": [
     {
      "bg": {
@@ -537,13 +532,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He wins. And wins. Seven in a row! The next season, he takes San Francisco to the Super Bowl.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -639,7 +628,7 @@
         "px": 220,
         "col": "good",
         "at": "wins",
-        "to": "the"
+        "to": "the#2"
        }
       ],
       [
@@ -660,14 +649,9 @@
         "at": "super"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And at home? He shares an apartment with a teammate. He drives an old Toyota. He earns less than a million a year.",
-   "shots": [
+     ],
+     "at": "he"
+    },
     {
      "bg": {
       "place": "room",
@@ -707,10 +691,11 @@
         "at": "teammate"
        }
       ]
-     ]
+     ],
+     "at": "and#3"
     },
     {
-     "at": "he#2",
+     "at": "he#4",
      "bg": {
       "place": "street",
       "time": "day"
@@ -853,5 +838,6 @@
   "audio": "fs-purdy-s1.sideline.mp3",
   "words": "fs-purdy-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

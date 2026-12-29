@@ -235,7 +235,7 @@
   },
   {
    "type": "toon",
-   "narration": "And the crazy part: it works! László Polgár believes: geniuses aren't born. You can make them. Now he just needs proof. And a wife.",
+   "narration": "And the crazy part: it works! László Polgár believes: geniuses aren't born. You can make them. Now he just needs proof. And a wife. She says yes! They have three girls. And the oldest, just four, finds a chess set in the cupboard. Six months later, she walks into a chess club. And beats one of the regulars!",
    "shots": [
     {
      "bg": {
@@ -308,14 +308,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "HUNGARY, 1965"
-  },
-  {
-   "type": "toon",
-   "narration": "She says yes! They have three girls. And the oldest, just four, finds a chess set in the cupboard.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -443,14 +436,9 @@
         "at": "three"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Six months later, she walks into a chess club. And beats one of the regulars!",
-   "shots": [
+     ],
+     "at": "she"
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -582,13 +570,15 @@
         "at": "beats"
        }
       ]
-     ]
+     ],
+     "at": "six"
     }
-   ]
+   ],
+   "when": "HUNGARY, 1965"
   },
   {
    "type": "toon",
-   "narration": "One night, he finds the middle girl in the bathroom, with a chessboard. Leave the pieces alone! Daddy, she says, they won't leave me alone!",
+   "narration": "One night, he finds the middle girl in the bathroom, with a chessboard. Leave the pieces alone! Daddy, she says, they won't leave me alone! The oldest becomes world champion. And the youngest, Judit? Grandmaster at fifteen, the youngest ever! In {2002|two thousand two}, she even beats Kasparov.",
    "shots": [
     {
      "bg": {
@@ -719,13 +709,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The oldest becomes world champion. And the youngest, Judit? Grandmaster at fifteen, the youngest ever! In {2002|two thousand two}, she even beats Kasparov.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -840,7 +824,8 @@
         "at": "kasparov"
        }
       ]
-     ]
+     ],
+     "at": "the#4"
     }
    ]
   },
@@ -940,5 +925,6 @@
   "audio": "mr-sisters-s1.gambit.mp3",
   "words": "mr-sisters-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

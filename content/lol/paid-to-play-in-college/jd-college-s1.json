@@ -198,7 +198,7 @@
   },
   {
    "type": "toon",
-   "narration": "It starts with a man in the sports office. He's forty-five. One evening, he looks for his old favorite game.",
+   "narration": "It starts with a man in the sports office. He's forty-five. One evening, he looks for his old favorite game. Instead, he finds League of Legends. Five against five. Coaches. Tactics. Screaming fans. Wait a minute. That's a sport!",
    "shots": [
     {
      "bg": {
@@ -263,13 +263,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Instead, he finds League of Legends. Five against five. Coaches. Tactics. Screaming fans. Wait a minute. That's a sport!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -383,7 +377,8 @@
         "at": "sport"
        }
       ]
-     ]
+     ],
+     "at": "instead"
     }
    ]
   },
@@ -483,7 +478,7 @@
   },
   {
    "type": "toon",
-   "narration": "First college in America! And then the mailbox explodes. Three thousand seven hundred people write in. For sixty seats.",
+   "narration": "First college in America! And then the mailbox explodes. Three thousand seven hundred people write in. For sixty seats. Five years later, over a hundred and thirty colleges have a team. So, mom. Can I go back to my homework now?",
    "shots": [
     {
      "bg": {
@@ -609,13 +604,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Five years later, over a hundred and thirty colleges have a team. So, mom. Can I go back to my homework now?",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room"
@@ -623,7 +612,7 @@
      "snd": [
       [
        "cc0:success-3",
-       "hundred",
+       "hundred#2",
        0.8
       ],
       [
@@ -723,7 +712,7 @@
         "px": 170,
         "col": "good",
         "pop": 1,
-        "at": "hundred",
+        "at": "hundred#2",
         "to": "homework"
        }
       ],
@@ -739,7 +728,8 @@
         "at": "homework"
        }
       ]
-     ]
+     ],
+     "at": "five"
     }
    ]
   }
@@ -748,5 +738,6 @@
   "audio": "jd-college-s1.shoutcast.mp3",
   "words": "jd-college-s1.shoutcast.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

@@ -282,7 +282,7 @@
   },
   {
    "type": "toon",
-   "narration": "His name is Will Still, and he's thirty. What got him into coaching? A video game! In Football Manager, you pick the team, you make the tactics, and you never touch the ball.",
+   "narration": "His name is Will Still, and he's thirty. What got him into coaching? A video game! In Football Manager, you pick the team, you make the tactics, and you never touch the ball. Now he's the assistant at Reims, in the top league. Then the head coach gets fired. And Will takes over! One problem: he doesn't have the highest license. So there's a fine.",
    "shots": [
     {
      "bg": {
@@ -368,14 +368,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "FRANCE, 2022"
-  },
-  {
-   "type": "toon",
-   "narration": "Now he's the assistant at Reims, in the top league. Then the head coach gets fired. And Will takes over! One problem: he doesn't have the highest license. So there's a fine.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch"
@@ -483,13 +476,15 @@
         "at": "license"
        }
       ]
-     ]
+     ],
+     "at": "now"
     }
-   ]
+   ],
+   "when": "FRANCE, 2022"
   },
   {
    "type": "toon",
-   "narration": "And then, he simply doesn't lose. One game. Five games. Ten. Nineteen games in a row!",
+   "narration": "And then, he simply doesn't lose. One game. Five games. Ten. Nineteen games in a row! Nineteen times twenty-five thousand: that's almost half a million euros. For not losing! In the video game, you just load your last save when you lose. In real life, he didn't need to.",
    "shots": [
     {
      "bg": {
@@ -612,13 +607,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Nineteen times twenty-five thousand: that's almost half a million euros. For not losing!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office"
@@ -684,14 +673,9 @@
         "at": "half"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "In the video game, you just load your last save when you lose. In real life, he didn't need to.",
-   "shots": [
+     ],
+     "at": "nineteen#2"
+    },
     {
      "bg": {
       "place": "den"
@@ -770,7 +754,8 @@
         "at": "need"
        }
       ]
-     ]
+     ],
+     "at": "in#2"
     }
    ]
   }
@@ -779,5 +764,6 @@
   "audio": "bc-still-s1.couch.mp3",
   "words": "bc-still-s1.couch.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

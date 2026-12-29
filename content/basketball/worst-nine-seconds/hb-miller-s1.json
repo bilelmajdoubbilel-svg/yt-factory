@@ -357,7 +357,7 @@
   },
   {
    "type": "toon",
-   "narration": "Reggie Miller gets the ball. He turns, he shoots. Three! Okay. Still three behind.",
+   "narration": "Reggie Miller gets the ball. He turns, he shoots. Three! Okay. Still three behind. Now New York only has to throw the ball in. But a player falls down. And the pass goes to... Miller!",
    "shots": [
     {
      "bg": {
@@ -455,13 +455,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Now New York only has to throw the ball in. But a player falls down. And the pass goes to... Miller!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -479,7 +473,7 @@
       ],
       [
        "cc0:question",
-       "miller",
+       "miller#2",
        0.6
       ]
      ],
@@ -505,7 +499,7 @@
           "focus"
          ],
          [
-          "miller",
+          "miller#2",
           "shock"
          ]
         ]
@@ -551,7 +545,7 @@
           "arms"
          ],
          [
-          "miller",
+          "miller#2",
           "grab"
          ]
         ],
@@ -561,7 +555,7 @@
           "focus"
          ],
          [
-          "miller",
+          "miller#2",
           "smug"
          ]
         ]
@@ -576,7 +570,7 @@
         "spin": 5,
         "fly": [
          "pass",
-         "miller",
+         "miller#2",
          [
           -280,
           -560
@@ -611,10 +605,11 @@
         "px": 210,
         "col": "good",
         "pop": 1,
-        "at": "miller"
+        "at": "miller#2"
        }
       ]
-     ]
+     ],
+     "at": "now"
     }
    ]
   },
@@ -1039,5 +1034,6 @@
   "audio": "hb-miller-s1.narrator.mp3",
   "words": "hb-miller-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

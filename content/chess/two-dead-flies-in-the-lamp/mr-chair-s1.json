@@ -661,7 +661,7 @@
   },
   {
    "type": "toon",
-   "narration": "So the police search the hall, at night. A chemist checks everything. And they do find something: two dead flies!",
+   "narration": "So the police search the hall, at night. A chemist checks everything. And they do find something: two dead flies! Fischer wins, and America celebrates! But when you're losing, it's always the chair's fault. So...",
    "shots": [
     {
      "bg": {
@@ -769,13 +769,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Fischer wins, and America celebrates! But when you're losing, it's always the chair's fault. So...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -825,7 +819,8 @@
         "at": "celebrates"
        }
       ]
-     ]
+     ],
+     "at": "fischer"
     },
     {
      "at": "losing",
@@ -859,5 +854,6 @@
   "audio": "mr-chair-s1.gambit.mp3",
   "words": "mr-chair-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

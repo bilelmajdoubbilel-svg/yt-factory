@@ -447,7 +447,7 @@
   },
   {
    "type": "toon",
-   "narration": "After the game, Anderson says: number 45 doesn't explode, like number 23 used to. Ouch.",
+   "narration": "After the game, Anderson says: number 45 doesn't explode, like number 23 used to. Ouch. Next game. Jordan walks out. And on his back? 23! And he scores thirty-eight points.",
    "shots": [
     {
      "bg": {
@@ -494,13 +494,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Next game. Jordan walks out. And on his back? 23! And he scores thirty-eight points.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -513,12 +507,12 @@
      "snd": [
       [
        "crowd",
-       "23",
+       "23#2",
        0.9
       ],
       [
        "cc0:stinger-hit-short",
-       "23",
+       "23#2",
        0.7
       ]
      ],
@@ -575,7 +569,7 @@
         "px": 320,
         "col": "bad",
         "pop": 1,
-        "at": "23",
+        "at": "23#2",
         "to": "thirty-eight"
        }
       ],
@@ -600,13 +594,14 @@
         "at": "thirty-eight"
        }
       ]
-     ]
+     ],
+     "at": "next"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "You can't just change your number! Chicago has to pay. Twenty-five thousand dollars.",
+   "narration": "You can't just change your number! Chicago has to pay. Twenty-five thousand dollars. Orlando still wins that round. But then, Jordan wins three titles in a row. With 23. So, be careful what you say...",
    "shots": [
     {
      "bg": {
@@ -674,13 +669,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Orlando still wins that round. But then, Jordan wins three titles in a row. With 23. So, be careful what you say...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -770,7 +759,8 @@
         "at": "careful"
        }
       ]
-     ]
+     ],
+     "at": "orlando"
     }
    ]
   }
@@ -779,5 +769,6 @@
   "audio": "hb-45-s1.narrator.mp3",
   "words": "hb-45-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -270,7 +270,7 @@
   },
   {
    "type": "toon",
-   "narration": "Two brothers, Tom and James, buy a tiny pizza place. Five hundred dollars!",
+   "narration": "Two brothers, Tom and James, buy a tiny pizza place. Five hundred dollars! Tom lives for pizza. James is a mailman. A safe job, and better pay. After eight months, James wants out. And Tom pays him with the delivery car. A used Beetle!",
    "shots": [
     {
      "bg": {
@@ -350,14 +350,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "MICHIGAN, 1960"
-  },
-  {
-   "type": "toon",
-   "narration": "Tom lives for pizza. James is a mailman. A safe job, and better pay.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -398,11 +391,11 @@
           -1000
          ],
          [
-          "pizza",
+          "pizza#2",
           -860
          ],
          [
-          "james",
+          "james#2",
           -1000
          ]
         ],
@@ -447,14 +440,9 @@
         "pop": 1
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "After eight months, James wants out. And Tom pays him with the delivery car. A used Beetle!",
-   "shots": [
+     ],
+     "at": "tom#2"
+    },
     {
      "bg": {
       "place": "street"
@@ -548,13 +536,15 @@
         "at": "beetle"
        }
       ]
-     ]
+     ],
+     "at": "after"
     }
-   ]
+   ],
+   "when": "MICHIGAN, 1960"
   },
   {
    "type": "toon",
-   "narration": "James drives home. Tom stays in the kitchen.",
+   "narration": "James drives home. Tom stays in the kitchen. Tom opens a second store. A tenth. A hundredth. Thousands of them, all over the world!",
    "shots": [
     {
      "bg": {
@@ -601,13 +591,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Tom opens a second store. A tenth. A hundredth. Thousands of them, all over the world!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -710,13 +694,14 @@
         "at": "thousands"
        }
       ]
-     ]
+     ],
+     "at": "tom#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Thirty-eight years after that deal, he sells almost all of it. For a billion dollars!",
+   "narration": "Thirty-eight years after that deal, he sells almost all of it. For a billion dollars! The most expensive Beetle of all time! But hey: that night, James was home for dinner.",
    "shots": [
     {
      "bg": {
@@ -795,13 +780,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The most expensive Beetle of all time! But hey: that night, James was home for dinner.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -889,7 +868,8 @@
         "at": "dinner"
        }
       ]
-     ]
+     ],
+     "at": "the"
     }
    ]
   }
@@ -898,5 +878,6 @@
   "audio": "bo-beetle-s1.boardroom.mp3",
   "words": "bo-beetle-s1.boardroom.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

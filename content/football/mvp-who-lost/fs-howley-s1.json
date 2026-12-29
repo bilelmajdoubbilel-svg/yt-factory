@@ -357,7 +357,7 @@
   },
   {
    "type": "toon",
-   "narration": "Fumble. Interception. Fumble. Interception. Eleven times, somebody loses the ball. Still the record.",
+   "narration": "Fumble. Interception. Fumble. Interception. Eleven times, somebody loses the ball. Still the record. Baltimore wins, with a kick, in the last seconds. One Dallas player, throws his helmet, across the field.",
    "shots": [
     {
      "hit": [
@@ -573,13 +573,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Baltimore wins, with a kick, in the last seconds. One Dallas player, throws his helmet, across the field.",
-   "shots": [
+    },
     {
      "hit": [
       "last",
@@ -726,13 +720,14 @@
         "at": "throws"
        }
       ]
-     ]
+     ],
+     "at": "baltimore"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Now they choose the best player. Chuck Howley. From Dallas. The team that lost!",
+   "narration": "Now they choose the best player. Chuck Howley. From Dallas. The team that lost! He says no. It means nothing, if we lost. The prize is a family car. He gives it to his wife.",
    "shots": [
     {
      "hit": "lost",
@@ -826,13 +821,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He says no. It means nothing, if we lost. The prize is a family car. He gives it to his wife.",
-   "shots": [
+    },
     {
      "hit": "wife",
      "snd": [
@@ -932,7 +921,8 @@
         "at": "wife"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
    ]
   },
@@ -999,5 +989,6 @@
   "audio": "fs-howley-s1.sideline.mp3",
   "words": "fs-howley-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -377,7 +377,7 @@
   },
   {
    "type": "toon",
-   "narration": "Eli Manning throws. Forty-three yards. The defender pulls him. Flags! He's falling, backwards. And he puts up one hand.",
+   "narration": "Eli Manning throws. Forty-three yards. The defender pulls him. Flags! He's falling, backwards. And he puts up one hand. Touchdown! With a thumb, and two fingers. A teammate says: the greatest catch I've ever seen. New York leads, fourteen to three. Easy win? No. Tony Romo comes back. Then New York is ahead again. Three minutes left.",
    "shots": [
     {
      "bg": {
@@ -557,13 +557,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Touchdown! With a thumb, and two fingers. A teammate says: the greatest catch I've ever seen.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -653,14 +647,9 @@
         "at": "greatest"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "New York leads, fourteen to three. Easy win? No. Tony Romo comes back. Then New York is ahead again. Three minutes left.",
-   "shots": [
+     ],
+     "at": "touchdown"
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -779,7 +768,8 @@
         ]
        }
       ]
-     ]
+     ],
+     "at": "new"
     }
    ]
   },
@@ -1037,5 +1027,6 @@
   "audio": "fs-obj-s1.sideline.mp3",
   "words": "fs-obj-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

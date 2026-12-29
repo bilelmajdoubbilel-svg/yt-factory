@@ -451,7 +451,7 @@
   },
   {
    "type": "toon",
-   "narration": "On the court, nobody can stop him. In {1987|nineteen eighty-seven}, San Antonio picks him. Number one!",
+   "narration": "On the court, nobody can stop him. In {1987|nineteen eighty-seven}, San Antonio picks him. Number one! But the Navy says: wait. First, you work for us. So the best young player in America goes to work, at a submarine base. For two years.",
    "shots": [
     {
      "bg": {
@@ -555,13 +555,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But the Navy says: wait. First, you work for us. So the best young player in America goes to work, at a submarine base. For two years.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "sea"
@@ -712,13 +706,14 @@
         "at": "two"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And San Antonio waits. We've waited fourteen years, says the boss. What's two more?",
+   "narration": "And San Antonio waits. We've waited fourteen years, says the boss. What's two more? It's worth it. Most valuable player. Seventy-one points in one game. And two titles! They call him, the Admiral. Not bad, for a man who doesn't fit into a ship...",
    "shots": [
     {
      "bg": {
@@ -783,13 +778,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "It's worth it. Most valuable player. Seventy-one points in one game. And two titles! They call him, the Admiral.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -872,7 +861,7 @@
         "px": 190,
         "col": "good",
         "at": "seventy-one",
-        "to": "two"
+        "to": "two#2"
        }
       ],
       [
@@ -884,7 +873,7 @@
         "px": 205,
         "col": "good",
         "pop": 1,
-        "at": "two"
+        "at": "two#2"
        }
       ],
       [
@@ -893,14 +882,9 @@
         "at": "titles"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Not bad, for a man who doesn't fit into a ship...",
-   "shots": [
+     ],
+     "at": "it's"
+    },
     {
      "bg": {
       "place": "sea"
@@ -1007,7 +991,8 @@
         "at": "bad"
        }
       ]
-     ]
+     ],
+     "at": "not"
     }
    ]
   }
@@ -1016,5 +1001,6 @@
   "audio": "hb-admiral-s1.narrator.mp3",
   "words": "hb-admiral-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

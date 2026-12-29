@@ -227,7 +227,7 @@
   },
   {
    "type": "toon",
-   "narration": "And only Michael Jordan, can help him! Don Calhoun sells office supplies. At the arena, a worker likes his shoes. You! Come with me.",
+   "narration": "And only Michael Jordan, can help him! Don Calhoun sells office supplies. At the arena, a worker likes his shoes. You! Come with me. Seventy-five feet. One shot. That season, nineteen people tried before him. Nineteen misses. Don throws. And... yes! The arena explodes. Michael Jordan tells him: great shot, kid!",
    "shots": [
     {
      "bg": {
@@ -345,14 +345,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "CHICAGO, 1993"
-  },
-  {
-   "type": "toon",
-   "narration": "Seventy-five feet. One shot. That season, nineteen people tried before him. Nineteen misses.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena"
@@ -488,14 +481,9 @@
         ]
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Don throws. And... yes! The arena explodes. Michael Jordan tells him: great shot, kid!",
-   "shots": [
+     ],
+     "at": "seventy-five"
+    },
     {
      "bg": {
       "place": "arena",
@@ -594,10 +582,11 @@
         "at": "yes"
        }
       ]
-     ]
+     ],
+     "at": "don#2"
     },
     {
-     "at": "michael",
+     "at": "michael#2",
      "bg": {
       "place": "arena",
       "flash": 1
@@ -645,7 +634,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "CHICAGO, 1993"
   },
   {
    "type": "toon",
@@ -776,7 +766,7 @@
   },
   {
    "type": "toon",
-   "narration": "So the Bulls and Coca-Cola say: then we'll pay. Fifty thousand dollars a year. For twenty years.",
+   "narration": "So the Bulls and Coca-Cola say: then we'll pay. Fifty thousand dollars a year. For twenty years. Later, Jordan tells him: we made them give it to you. All because...",
    "shots": [
     {
      "bg": {
@@ -929,13 +919,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Later, Jordan tells him: we made them give it to you. All because...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena"
@@ -999,7 +983,8 @@
         "y": -60
        }
       ]
-     ]
+     ],
+     "at": "later"
     }
    ]
   }
@@ -1008,5 +993,6 @@
   "audio": "hb-million-s1.narrator.mp3",
   "words": "hb-million-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

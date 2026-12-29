@@ -315,7 +315,7 @@
   },
   {
    "type": "toon",
-   "narration": "So he picks Taro Tsujimoto. Of the Tokyo Katanas. The NHL says: okay. And writes it down.",
+   "narration": "So he picks Taro Tsujimoto. Of the Tokyo Katanas. The NHL says: okay. And writes it down. But there is no Taro. They borrowed the name, from a grocery store.",
    "shots": [
     {
      "bg": "plain",
@@ -446,13 +446,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But there is no Taro. They borrowed the name, from a grocery store.",
-   "shots": [
+    },
     {
      "hit": "no",
      "bg": {
@@ -540,7 +534,8 @@
         "at": "borrowed"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
@@ -690,7 +685,7 @@
   },
   {
    "type": "toon",
-   "narration": "He had to admit it. The NHL did not laugh. Today, their book says: pick {183|one eighty-three}. Invalid claim.",
+   "narration": "He had to admit it. The NHL did not laugh. Today, their book says: pick {183|one eighty-three}. Invalid claim. But the fans loved him. They chanted: we want Taro! He even got a hockey card. Not bad for a man, who...",
    "shots": [
     {
      "hit": "invalid",
@@ -758,13 +753,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But the fans loved him. They chanted: we want Taro! He even got a hockey card. Not bad for a man, who...",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -798,7 +787,7 @@
         "px": 130,
         "pop": 1,
         "at": "we",
-        "to": "he"
+        "to": "he#2"
        }
       ],
       [
@@ -842,7 +831,8 @@
         "at": "card"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   }
@@ -851,5 +841,6 @@
   "audio": "ti-taro-s1.rinkside.mp3",
   "words": "ti-taro-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

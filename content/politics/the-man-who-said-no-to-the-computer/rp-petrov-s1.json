@@ -200,7 +200,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he can't be sure! It's the Cold War. Midnight, in a bunker outside Moscow. Stanislav Petrov is on duty.",
+   "narration": "And he can't be sure! It's the Cold War. Midnight, in a bunker outside Moscow. Stanislav Petrov is on duty. The screen turns red. One missile. Then four more! If he reports it, the answer could be nuclear war. But he thinks: who starts a war with only five missiles? And the radar on the ground sees nothing.",
    "shots": [
     {
      "bg": {
@@ -296,14 +296,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "MOSCOW, 1983"
-  },
-  {
-   "type": "toon",
-   "narration": "The screen turns red. One missile. Then four more! If he reports it, the answer could be nuclear war.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -473,14 +466,9 @@
         "col": "cap"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But he thinks: who starts a war with only five missiles? And the radar on the ground sees nothing.",
-   "shots": [
+     ],
+     "at": "the#2"
+    },
     {
      "bg": {
       "place": "plain",
@@ -520,7 +508,8 @@
         "at": "five"
        }
       ]
-     ]
+     ],
+     "at": "but"
     },
     {
      "at": "radar",
@@ -573,11 +562,12 @@
       ]
      ]
     }
-   ]
+   ],
+   "when": "MOSCOW, 1983"
   },
   {
    "type": "toon",
-   "narration": "He has a funny feeling in his gut. So he decides: false alarm. And then he has to wait.",
+   "narration": "He has a funny feeling in his gut. So he decides: false alarm. And then he has to wait. Nothing comes. It was sunlight! It hit the clouds. And the satellite thought it was missiles.",
    "shots": [
     {
      "bg": {
@@ -670,13 +660,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Nothing comes. It was sunlight! It hit the clouds. And the satellite thought it was missiles.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -810,7 +794,8 @@
         "at": "sunlight"
        }
       ]
-     ]
+     ],
+     "at": "nothing"
     }
    ]
   },
@@ -931,5 +916,6 @@
   "audio": "rp-petrov-s1.hotline.mp3",
   "words": "rp-petrov-s1.hotline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

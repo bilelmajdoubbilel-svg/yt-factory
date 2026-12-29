@@ -41,7 +41,48 @@
    "skin": 5
   }
  },
- "thumbnail": {"words": [["HEADS?", "white"], ["TAILS?", "yellow"]], "colors": ["#7A3FE0", "#1E0A52"], "items": [["magic", {"x": -110, "pose": "up", "face": "happy", "tweak": {"hF": [190, -600], "eF": 1, "hr": -6}}], ["coin", {"x": 170, "y": -690, "size": 112}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "HEADS?",
+    "white"
+   ],
+   [
+    "TAILS?",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#7A3FE0",
+   "#1E0A52"
+  ],
+  "items": [
+   [
+    "magic",
+    {
+     "x": -110,
+     "pose": "up",
+     "face": "happy",
+     "tweak": {
+      "hF": [
+       190,
+       -600
+      ],
+      "eF": 1,
+      "hr": -6
+     }
+    }
+   ],
+   [
+    "coin",
+    {
+     "x": 170,
+     "y": -690,
+     "size": 112
+    }
+   ]
+  ]
+ },
  "scenes": [
   {
    "type": "toon",
@@ -120,7 +161,7 @@
   },
   {
    "type": "toon",
-   "narration": "It's {1979|nineteen seventy-nine}. Two teams could pick first. The Lakers, and the Bulls. So the NBA flips a coin.",
+   "narration": "It's {1979|nineteen seventy-nine}. Two teams could pick first. The Lakers, and the Bulls. So the NBA flips a coin. Chicago gets to call it. So they ask their own fans to vote. And the fans say, heads!",
    "shots": [
     {
      "bg": "room window",
@@ -180,13 +221,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Chicago gets to call it. So they ask their own fans to vote. And the fans say, heads!",
-   "shots": [
+    },
     {
      "bg": "plain",
      "hit": "heads",
@@ -234,7 +269,8 @@
         "pop": 1
        }
       ]
-     ]
+     ],
+     "at": "chicago"
     }
    ]
   },
@@ -448,7 +484,7 @@
   },
   {
    "type": "toon",
-   "narration": "And poor Chicago? They wait five years. Then they pick a kid named, Michael Jordan.",
+   "narration": "And poor Chicago? They wait five years. Then they pick a kid named, Michael Jordan. So they were fine. But they never forgot why...",
    "shots": [
     {
      "bg": "room window",
@@ -542,13 +578,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So they were fine. But they never forgot why...",
-   "shots": [
+    },
     {
      "bg": "arena",
      "cam": [
@@ -599,7 +629,8 @@
         ]
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -608,5 +639,6 @@
   "audio": "hb-coin-s1.narrator.mp3",
   "words": "hb-coin-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

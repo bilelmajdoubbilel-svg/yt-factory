@@ -241,7 +241,7 @@
   },
   {
    "type": "toon",
-   "narration": "{1984|Nineteen eighty-four}. Edmonton wins. Wayne Gretzky's first Cup. And the owner sends the list of names.",
+   "narration": "{1984|Nineteen eighty-four}. Edmonton wins. Wayne Gretzky's first Cup. And the owner sends the list of names. And next to the stars, there's a name nobody knows. Basil. Who is Basil? A goalie? A coach? No. Basil is the owner's dad.",
    "shots": [
     {
      "snd": [
@@ -328,13 +328,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And next to the stars, there's a name nobody knows. Basil. Who is Basil? A goalie? A coach?",
-   "shots": [
+    },
     {
      "hit": "basil",
      "snd": [
@@ -417,20 +411,15 @@
         "at": "who"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "No. Basil is the owner's dad.",
-   "shots": [
+     ],
+     "at": "and#2"
+    },
     {
      "hit": "dad",
      "snd": [
       [
        "cc0:pop-2",
-       "basil",
+       "basil#3",
        0.6
       ]
      ],
@@ -441,11 +430,11 @@
        {
         "x": -160,
         "s": 1,
-        "at": "basil",
+        "at": "basil#3",
         "pop": 1,
         "pose": [
          [
-          "basil",
+          "basil#3",
           "stand"
          ],
          [
@@ -455,7 +444,7 @@
         ],
         "face": [
          [
-          "basil",
+          "basil#3",
           "flat"
          ],
          [
@@ -504,13 +493,14 @@
         "at": "dad"
        }
       ]
-     ]
+     ],
+     "at": "no"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "He had nothing to do with the team. But you can't erase a trophy. So they hammer over his name. X. X. X. X.",
+   "narration": "He had nothing to do with the team. But you can't erase a trophy. So they hammer over his name. X. X. X. X. The owner blamed a mix-up. And his dad was quite annoyed. So if you ever meet the Cup? Find Gretzky. Then, look closely...",
    "shots": [
     {
      "hit": [
@@ -660,13 +650,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The owner blamed a mix-up. And his dad was quite annoyed. So if you ever meet the Cup? Find Gretzky. Then, look closely...",
-   "shots": [
+    },
     {
      "bg": "rink",
      "items": [
@@ -744,10 +728,11 @@
         "col": "cap",
         "pop": 1,
         "at": "dad",
-        "to": "so"
+        "to": "so#2"
        }
       ]
-     ]
+     ],
+     "at": "the#2"
     }
    ]
   }
@@ -756,5 +741,6 @@
   "audio": "ti-basil-s1.rinkside.mp3",
   "words": "ti-basil-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

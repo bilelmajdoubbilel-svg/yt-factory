@@ -261,7 +261,7 @@
   },
   {
    "type": "toon",
-   "narration": "Apple is in deep trouble. Somebody asks Dell: how would you save it? I'd shut it down, he says, and give the money back to the shareholders. Ouch! And Apple's new boss hears it: Steve Jobs.",
+   "narration": "Apple is in deep trouble. Somebody asks Dell: how would you save it? I'd shut it down, he says, and give the money back to the shareholders. Ouch! And Apple's new boss hears it: Steve Jobs. Jobs waits. One year. Five years. Nine years! Then he looks at the stock market. Dell is worth seventy-two billion dollars. And Apple? A tiny bit more!",
    "shots": [
     {
      "bg": {
@@ -411,20 +411,13 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1997"
-  },
-  {
-   "type": "toon",
-   "narration": "Jobs waits. One year. Five years. Nine years! Then he looks at the stock market. Dell is worth seventy-two billion dollars. And Apple? A tiny bit more!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office",
       "time": "night"
      },
-     "hit": "apple",
+     "hit": "apple#2",
      "snd": [
       [
        "cc0:tick-soft",
@@ -443,7 +436,7 @@
       ],
       [
        "cc0:success-2",
-       "apple",
+       "apple#2",
        0.9
       ]
      ],
@@ -463,7 +456,7 @@
           "think"
          ],
          [
-          "apple",
+          "apple#2",
           "up"
          ]
         ],
@@ -477,7 +470,7 @@
           "focus"
          ],
          [
-          "apple",
+          "apple#2",
           "happy"
          ]
         ]
@@ -527,7 +520,7 @@
         "s": 1.0,
         "a": "DELL",
         "px": 68,
-        "at": "dell",
+        "at": "dell#2",
         "pop": 1
        }
       ],
@@ -540,7 +533,7 @@
         "a": "APPLE",
         "px": 56,
         "scol": "#2F9A5B",
-        "at": "apple",
+        "at": "apple#2",
         "pop": 1
        }
       ],
@@ -554,7 +547,7 @@
         "col": "cap",
         "pop": 1,
         "at": "seventy-two",
-        "to": "apple"
+        "to": "apple#2"
        }
       ],
       [
@@ -566,12 +559,14 @@
         "px": 150,
         "col": "good",
         "pop": 1,
-        "at": "apple"
+        "at": "apple#2"
        }
       ]
-     ]
+     ],
+     "at": "jobs#2"
     }
-   ]
+   ],
+   "when": "1997"
   },
   {
    "type": "toon",
@@ -716,5 +711,6 @@
   "audio": "bo-dell-s1.boardroom.mp3",
   "words": "bo-dell-s1.boardroom.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

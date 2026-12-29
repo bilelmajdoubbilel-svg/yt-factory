@@ -535,7 +535,7 @@
   },
   {
    "type": "toon",
-   "narration": "In {1903|nineteen oh three}, an English player writes home. Please, send new shirts! The players hope for red.",
+   "narration": "In {1903|nineteen oh three}, an English player writes home. Please, send new shirts! The players hope for red. The box arrives. Black and white stripes! The shirts of an English club: Notts County. The players complain.",
    "shots": [
     {
      "snd": [
@@ -634,13 +634,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The box arrives. Black and white stripes! The shirts of an English club: Notts County. The players complain.",
-   "shots": [
+    },
     {
      "hit": "black",
      "snd": [
@@ -774,7 +768,7 @@
         "col": "bad",
         "pop": 1,
         "at": "stripes",
-        "to": "the#2"
+        "to": "the#3"
        }
       ],
       [
@@ -786,7 +780,7 @@
         "col": "good",
         "pop": 1,
         "at": "notts",
-        "to": "the#3"
+        "to": "the#4"
        }
       ],
       [
@@ -800,7 +794,8 @@
         "at": "complain"
        }
       ]
-     ]
+     ],
+     "at": "the#2"
     }
    ]
   },
@@ -1017,5 +1012,6 @@
   "audio": "st-juve-s1.terrace.mp3",
   "words": "st-juve-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

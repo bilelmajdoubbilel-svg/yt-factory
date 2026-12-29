@@ -417,7 +417,7 @@
   },
   {
    "type": "toon",
-   "narration": "But the college baseball team asks him: come pitch. Just once. One game. Three batters.",
+   "narration": "But the college baseball team asks him: come pitch. Just once. One game. Three batters. First: walk. Second: he hits the man, with the ball. Third: walk. They take him out. Forever.",
    "shots": [
     {
      "snd": [
@@ -488,13 +488,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "First: walk. Second: he hits the man, with the ball. Third: walk. They take him out. Forever.",
-   "shots": [
+    },
     {
      "hit": [
       "walk",
@@ -701,7 +695,8 @@
         "at": "forever"
        }
       ]
-     ]
+     ],
+     "at": "first"
     }
    ]
   },
@@ -880,5 +875,6 @@
   "audio": "fs-mahomes-s1.sideline.mp3",
   "words": "fs-mahomes-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

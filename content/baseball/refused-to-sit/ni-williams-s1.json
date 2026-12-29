@@ -187,7 +187,7 @@
   },
   {
    "type": "toon",
-   "narration": "And then, he played two games! Ted Williams' average rounds up, to four hundred. The magic number in baseball. And it's the last day of the season.",
+   "narration": "And then, he played two games! Ted Williams' average rounds up, to four hundred. The magic number in baseball. And it's the last day of the season. His manager says: you don't have to play. Sit, and you keep it. Play, and miss? It's gone. Williams says: I'm playing.",
    "shots": [
     {
      "hit": "four",
@@ -267,13 +267,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "His manager says: you don't have to play. Sit, and you keep it. Play, and miss? It's gone. Williams says: I'm playing.",
-   "shots": [
+    },
     {
      "hit": "i'm",
      "bg": {
@@ -363,7 +357,7 @@
         "col": "bad",
         "pop": 1,
         "at": "miss",
-        "to": "williams"
+        "to": "williams#2"
        }
       ],
       [
@@ -377,13 +371,14 @@
         "at": "i'm"
        }
       ]
-     ]
+     ],
+     "at": "his"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "The night before, he can't relax. He walks through the city. For more than three hours.",
+   "narration": "The night before, he can't relax. He walks through the city. For more than three hours. Game day. Hit. Home run. Hit. Hit. And there's a second game. Hit. And then a ball so hard, it breaks a loudspeaker.",
    "shots": [
     {
      "snd": [
@@ -444,13 +439,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Game day. Hit. Home run. Hit. Hit. And there's a second game. Hit. And then a ball so hard, it breaks a loudspeaker.",
-   "shots": [
+    },
     {
      "hit": [
       "hit",
@@ -651,13 +640,14 @@
         "at": "breaks"
        }
       ]
-     ]
+     ],
+     "at": "game"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Eight tries. Six hits. So it's not four hundred. It's four-oh-six!",
+   "narration": "Eight tries. Six hits. So it's not four hundred. It's four-oh-six! That was more than eighty years ago. Nobody has hit four hundred since. And remember...",
    "shots": [
     {
      "hit": "it's#2",
@@ -738,13 +728,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "That was more than eighty years ago. Nobody has hit four hundred since. And remember...",
-   "shots": [
+    },
     {
      "bg": "diamond",
      "items": [
@@ -794,7 +778,8 @@
         "at": "nobody"
        }
       ]
-     ]
+     ],
+     "at": "that"
     }
    ]
   }
@@ -803,5 +788,6 @@
   "audio": "ni-williams-s1.bleacher.mp3",
   "words": "ni-williams-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

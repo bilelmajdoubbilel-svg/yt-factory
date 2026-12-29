@@ -343,7 +343,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then he walks into the locker room. There's a ball, in his shoe. That means: you're pitching today.",
+   "narration": "Then he walks into the locker room. There's a ball, in his shoe. That means: you're pitching today. First batter: out. Second: out. Ten. Twenty. Nobody gets to first base.",
    "shots": [
     {
      "hit": "ball",
@@ -436,13 +436,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "First batter: out. Second: out. Ten. Twenty. Nobody gets to first base.",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -610,7 +604,8 @@
         "at": "nobody"
        }
       ]
-     ]
+     ],
+     "at": "first"
     }
    ]
   },
@@ -991,5 +986,6 @@
   "audio": "ni-larsen-s1.bleacher.mp3",
   "words": "ni-larsen-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

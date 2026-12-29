@@ -215,7 +215,7 @@
   },
   {
    "type": "toon",
-   "narration": "They sold Babe Ruth! He just hit {29|twenty-nine} home runs. A new record. And he's only twenty-four.",
+   "narration": "They sold Babe Ruth! He just hit {29|twenty-nine} home runs. A new record. And he's only twenty-four. But the owner needs money. And New York has a lot of it. A hundred thousand dollars. Deal!",
    "shots": [
     {
      "bg": "diamond",
@@ -313,14 +313,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "BOSTON"
-  },
-  {
-   "type": "toon",
-   "narration": "But the owner needs money. And New York has a lot of it. A hundred thousand dollars. Deal!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -419,13 +412,15 @@
         "at": "hundred"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
-   ]
+   ],
+   "when": "BOSTON"
   },
   {
    "type": "toon",
-   "narration": "Boston also gets a loan. Three hundred thousand. And what if they don't pay? New York can take their stadium.",
+   "narration": "Boston also gets a loan. Three hundred thousand. And what if they don't pay? New York can take their stadium. In New York, Ruth becomes a giant star. The Yankees start winning. And winning. And winning.",
    "shots": [
     {
      "bg": {
@@ -523,13 +518,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "In New York, Ruth becomes a giant star. The Yankees start winning. And winning. And winning.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
@@ -630,7 +619,8 @@
         "at": "winning"
        }
       ]
-     ]
+     ],
+     "at": "in"
     }
    ]
   },
@@ -866,5 +856,6 @@
   "audio": "ni-ruthsale-s1.bleacher.mp3",
   "words": "ni-ruthsale-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

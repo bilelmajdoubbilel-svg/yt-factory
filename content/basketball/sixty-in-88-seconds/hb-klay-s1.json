@@ -218,7 +218,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he didn't even play, the last quarter! Klay Thompson barely dribbles. He doesn't dance. He catches. And he shoots.",
+   "narration": "And he didn't even play, the last quarter! Klay Thompson barely dribbles. He doesn't dance. He catches. And he shoots. First quarter: seventeen. Second quarter: twenty-three. That's forty points. And it's only halftime.",
    "shots": [
     {
      "bg": "arena",
@@ -370,14 +370,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "DECEMBER"
-  },
-  {
-   "type": "toon",
-   "narration": "First quarter: seventeen. Second quarter: twenty-three. That's forty points. And it's only halftime.",
-   "shots": [
+    },
     {
      "cam": [
       300,
@@ -544,9 +537,11 @@
         "at": "seventeen"
        }
       ]
-     ]
+     ],
+     "at": "first"
     }
-   ]
+   ],
+   "when": "DECEMBER"
   },
   {
    "type": "toon",
@@ -706,7 +701,7 @@
   },
   {
    "type": "toon",
-   "narration": "Sixty points! In twenty-nine minutes. Then the coach takes him out. One whole quarter is left. And Klay just sits there.",
+   "narration": "Sixty points! In twenty-nine minutes. Then the coach takes him out. One whole quarter is left. And Klay just sits there. Eighty-eight seconds. That's not even enough, to make popcorn.",
    "shots": [
     {
      "hit": 0.1,
@@ -821,13 +816,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Eighty-eight seconds. That's not even enough, to make popcorn.",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -918,7 +907,8 @@
         "size": 10
        }
       ]
-     ]
+     ],
+     "at": "eighty-eight"
     }
    ]
   },
@@ -1004,5 +994,6 @@
   "audio": "hb-klay-s1.narrator.mp3",
   "words": "hb-klay-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

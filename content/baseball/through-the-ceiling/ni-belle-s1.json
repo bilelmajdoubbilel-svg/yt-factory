@@ -475,7 +475,7 @@
   },
   {
    "type": "toon",
-   "narration": "That's cheating! So pitcher Jason Grimsley takes another bat, climbs into the ceiling, and crawls.",
+   "narration": "That's cheating! So pitcher Jason Grimsley takes another bat, climbs into the ceiling, and crawls. He finds the room. Drops down. Swaps the bats. And crawls back. The perfect crime! Almost.",
    "shots": [
     {
      "bg": {
@@ -593,13 +593,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He finds the room. Drops down. Swaps the bats. And crawls back. The perfect crime! Almost.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -671,7 +665,7 @@
           200
          ],
          [
-          "crawls",
+          "crawls#2",
           200
          ],
          [
@@ -693,7 +687,7 @@
           0
          ],
          [
-          "crawls",
+          "crawls#2",
           0
          ],
          [
@@ -716,7 +710,7 @@
           "grab"
          ],
          [
-          "crawls",
+          "crawls#2",
           "up"
          ],
          [
@@ -748,7 +742,8 @@
         "at": "perfect"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
    ]
   },
@@ -982,5 +977,6 @@
   "audio": "ni-belle-s1.bleacher.mp3",
   "words": "ni-belle-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

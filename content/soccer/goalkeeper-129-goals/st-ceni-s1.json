@@ -408,7 +408,7 @@
   },
   {
    "type": "toon",
-   "narration": "{1997|Nineteen ninety-seven}. A free kick. He leaves his goal, empty. He walks across the whole pitch. And he scores!",
+   "narration": "{1997|Nineteen ninety-seven}. A free kick. He leaves his goal, empty. He walks across the whole pitch. And he scores! {2006|Two thousand and six}. His team is losing, two nil. He saves a penalty. He scores a free kick. Then, a penalty. Two two!",
    "shots": [
     {
      "bg": "pitch",
@@ -617,13 +617,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "{2006|Two thousand and six}. His team is losing, two nil. He saves a penalty. He scores a free kick. Then, a penalty. Two two!",
-   "shots": [
+    },
     {
      "hit": [
       "saves",
@@ -633,7 +627,7 @@
      "snd": [
       [
        "kick",
-       "scores",
+       "scores#2",
        0.7
       ],
       [
@@ -709,7 +703,7 @@
           "dive"
          ],
          [
-          "scores",
+          "scores#2",
           "kick"
          ],
          [
@@ -735,7 +729,7 @@
           "focus"
          ],
          [
-          "scores",
+          "scores#2",
           "yell"
          ],
          [
@@ -757,7 +751,7 @@
         "px": 220,
         "col": "cap",
         "pop": 1,
-        "to": "his"
+        "to": "his#2"
        }
       ],
       [
@@ -781,7 +775,7 @@
         "col": "good",
         "pop": 1,
         "at": "saves",
-        "to": "he#2"
+        "to": "he#5"
        }
       ],
       [
@@ -792,7 +786,7 @@
         "px": 230,
         "col": "good",
         "pop": 1,
-        "at": "scores",
+        "at": "scores#2",
         "to": "then"
        }
       ],
@@ -807,13 +801,14 @@
         "at": "penalty#2"
        }
       ]
-     ]
+     ],
+     "at": "2006"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "{2011|Twenty eleven}. The big derby, against Corinthians. Free kick. Top corner! His goal, number one hundred.",
+   "narration": "{2011|Twenty eleven}. The big derby, against Corinthians. Free kick. Top corner! His goal, number one hundred. More than a thousand games, for one club. And no goalkeeper on earth, has scored more. So if your goalkeeper starts walking forward? Don't shout at him. Remember...",
    "shots": [
     {
      "hit": "top",
@@ -991,13 +986,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "More than a thousand games, for one club. And no goalkeeper on earth, has scored more.",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -1081,14 +1070,9 @@
         "at": "no"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So if your goalkeeper starts walking forward? Don't shout at him. Remember...",
-   "shots": [
+     ],
+     "at": "more"
+    },
     {
      "bg": "pitch",
      "items": [
@@ -1162,7 +1146,8 @@
         "at": "don't"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -1171,5 +1156,6 @@
   "audio": "st-ceni-s1.terrace.mp3",
   "words": "st-ceni-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

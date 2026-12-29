@@ -198,7 +198,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he can never go home again! Bobby Fischer, the chess legend, hasn't played for twenty years. Nobody knows where he was!",
+   "narration": "And he can never go home again! Bobby Fischer, the chess legend, hasn't played for twenty years. Nobody knows where he was! Now somebody offers five million dollars for a rematch against his old rival: Boris Spassky.",
    "shots": [
     {
      "bg": {
@@ -264,14 +264,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1992"
-  },
-  {
-   "type": "toon",
-   "narration": "Now somebody offers five million dollars for a rematch against his old rival: Boris Spassky.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -349,9 +342,11 @@
         "at": "boris"
        }
       ]
-     ]
+     ],
+     "at": "now"
     }
-   ]
+   ],
+   "when": "1992"
   },
   {
    "type": "toon",
@@ -427,7 +422,7 @@
   },
   {
    "type": "toon",
-   "narration": "Fischer's answer: this is my reply! And he spits.",
+   "narration": "Fischer's answer: this is my reply! And he spits. He plays. And he wins, ten to five! More than three million dollars for him. But at home, there's an arrest warrant waiting.",
    "shots": [
     {
      "bg": {
@@ -499,13 +494,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He plays. And he wins, ten to five! More than three million dollars for him. But at home, there's an arrest warrant waiting.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -589,7 +578,8 @@
         "at": "arrest"
        }
       ]
-     ]
+     ],
+     "at": "he#2"
     }
    ]
   },
@@ -677,5 +667,6 @@
   "audio": "mr-spit-s1.gambit.mp3",
   "words": "mr-spit-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

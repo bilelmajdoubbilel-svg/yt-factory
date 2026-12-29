@@ -240,7 +240,7 @@
   },
   {
    "type": "toon",
-   "narration": "He had only eight points! LeBron James scores ten or more. In every game. {1297|One thousand two hundred ninety-seven} games. In a row.",
+   "narration": "He had only eight points! LeBron James scores ten or more. In every game. {1297|One thousand two hundred ninety-seven} games. In a row. Second place? Michael Jordan. {866|Eight hundred sixty-six}. Not even close. December, {2025|twenty twenty-five}. Toronto. A bad night. He has eight points. The game is tied. Seconds left.",
    "shots": [
     {
      "bg": "arena",
@@ -320,14 +320,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "DECEMBER 2025"
-  },
-  {
-   "type": "toon",
-   "narration": "Second place? Michael Jordan. {866|Eight hundred sixty-six}. Not even close.",
-   "shots": [
+    },
     {
      "bg": "arena",
      "hit": "michael",
@@ -388,14 +381,9 @@
         "face": "worry"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "December, {2025|twenty twenty-five}. Toronto. A bad night. He has eight points. The game is tied. Seconds left.",
-   "shots": [
+     ],
+     "at": "second"
+    },
     {
      "bg": "arena",
      "snd": [
@@ -428,7 +416,7 @@
           "stand"
          ],
          [
-          "eight",
+          "eight#2",
           "sad"
          ],
          [
@@ -466,17 +454,19 @@
         "s": "LEBRON: 8",
         "px": 62,
         "post": 0,
-        "at": "eight",
+        "at": "eight#2",
         "pop": 1
        }
       ]
-     ]
+     ],
+     "at": "december"
     }
-   ]
+   ],
+   "when": "DECEMBER 2025"
   },
   {
    "type": "toon",
-   "narration": "If he shoots and scores, the streak lives. But his teammate, Rui Hachimura, is all alone in the corner.",
+   "narration": "If he shoots and scores, the streak lives. But his teammate, Rui Hachimura, is all alone in the corner. LeBron passes. Rui shoots. Buzzer. It's in! Los Angeles wins. The streak is dead.",
    "shots": [
     {
      "bg": "arena",
@@ -568,13 +558,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "LeBron passes. Rui shoots. Buzzer. It's in! Los Angeles wins. The streak is dead.",
-   "shots": [
+    },
     {
      "bg": "arena",
      "cam": [
@@ -582,7 +566,7 @@
       -700,
       0.82
      ],
-     "hit": "in",
+     "hit": "in#2",
      "snd": [
       [
        "cc0:error-buzz-soft",
@@ -591,7 +575,7 @@
       ],
       [
        "crowd",
-       "in",
+       "in#2",
        0.8
       ]
      ],
@@ -613,11 +597,11 @@
           "grab"
          ],
          [
-          "shoots",
+          "shoots#2",
           "shoot"
          ],
          [
-          "in",
+          "in#2",
           "cheer"
          ]
         ],
@@ -627,7 +611,7 @@
           "focus"
          ],
          [
-          "in",
+          "in#2",
           "yell"
          ]
         ]
@@ -645,11 +629,11 @@
           "push"
          ],
          [
-          "shoots",
+          "shoots#2",
           "think"
          ],
          [
-          "in",
+          "in#2",
           "arms"
          ]
         ],
@@ -659,11 +643,11 @@
           "focus"
          ],
          [
-          "shoots",
+          "shoots#2",
           "worry"
          ],
          [
-          "in",
+          "in#2",
           "yell"
          ]
         ]
@@ -674,13 +658,13 @@
        {
         "kind": "hoops",
         "size": 58,
-        "at": "shoots",
+        "at": "shoots#2",
         "trail": 1,
         "spin": 5,
         "fly": [
          [
-          "shoots",
-          "in",
+          "shoots#2",
+          "in#2",
           [
            30,
            -860
@@ -692,8 +676,8 @@
           240
          ],
          [
-          "in",
-          "in+.5",
+          "in#2",
+          "in#2+.5",
           [
            620,
            -1085
@@ -717,8 +701,8 @@
         "col": "good",
         "pop": 1,
         "x": 280,
-        "at": "in",
-        "to": "the"
+        "at": "in#2",
+        "to": "the#3"
        }
       ],
       [
@@ -730,16 +714,17 @@
         "col": "bad",
         "pop": 1,
         "x": 280,
-        "at": "streak"
+        "at": "streak#2"
        }
       ],
       [
        "confetti",
        {
-        "at": "in"
+        "at": "in#2"
        }
       ]
-     ]
+     ],
+     "at": "lebron"
     }
    ]
   },
@@ -821,5 +806,6 @@
   "audio": "hb-lebron-s1.narrator.mp3",
   "words": "hb-lebron-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

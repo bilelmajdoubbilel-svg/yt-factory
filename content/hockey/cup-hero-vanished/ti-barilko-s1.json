@@ -190,7 +190,7 @@
   },
   {
    "type": "toon",
-   "narration": "For eleven years! It's the final. Overtime. Bill Barilko dives forward, and shoots. Goal! Toronto wins the Cup.",
+   "narration": "For eleven years! It's the final. Overtime. Bill Barilko dives forward, and shoots. Goal! Toronto wins the Cup. Four months later, he goes fishing. In a small plane. It never comes back.",
    "shots": [
     {
      "hit": "goal",
@@ -351,14 +351,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "TORONTO"
-  },
-  {
-   "type": "toon",
-   "narration": "Four months later, he goes fishing. In a small plane. It never comes back.",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -439,9 +432,11 @@
         "at": "never"
        }
       ]
-     ]
+     ],
+     "at": "four"
     }
-   ]
+   ],
+   "when": "TORONTO"
   },
   {
    "type": "toon",
@@ -953,5 +948,6 @@
   "audio": "ti-barilko-s1.rinkside.mp3",
   "words": "ti-barilko-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

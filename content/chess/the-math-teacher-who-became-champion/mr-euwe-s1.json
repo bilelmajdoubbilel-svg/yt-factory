@@ -248,7 +248,7 @@
   },
   {
    "type": "toon",
-   "narration": "Max Euwe teaches math. Chess is what he does after work. And now he's supposed to play Alexander Alekhine, the best player in the world. Thirty games, in thirteen different towns!",
+   "narration": "Max Euwe teaches math. Chess is what he does after work. And now he's supposed to play Alexander Alekhine, the best player in the world. Thirty games, in thirteen different towns! At first, everything goes like everybody expects. Alekhine wins, and wins. Soon he's three games ahead! But the teacher just keeps calculating. Win by win, he catches up. Until suddenly, he's in front!",
    "shots": [
     {
      "bg": {
@@ -322,14 +322,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "NETHERLANDS, 1935"
-  },
-  {
-   "type": "toon",
-   "narration": "At first, everything goes like everybody expects. Alekhine wins, and wins. Soon he's three games ahead!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -415,14 +408,9 @@
         "at": "three"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But the teacher just keeps calculating. Win by win, he catches up. Until suddenly, he's in front!",
-   "shots": [
+     ],
+     "at": "at"
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -512,13 +500,15 @@
         "at": "front"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
-   ]
+   ],
+   "when": "NETHERLANDS, 1935"
   },
   {
    "type": "toon",
-   "narration": "After eighty days, it's fifteen and a half to fourteen and a half. The math teacher is the world champion! And a whole country starts playing chess.",
+   "narration": "After eighty days, it's fifteen and a half to fourteen and a half. The math teacher is the world champion! And a whole country starts playing chess. Alekhine drank too much, some people say. No, say later world champions: the teacher earned it. Two years later, Alekhine takes the title back. Sober, by the way.",
    "shots": [
     {
      "bg": {
@@ -600,13 +590,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Alekhine drank too much, some people say. No, say later world champions: the teacher earned it. Two years later, Alekhine takes the title back. Sober, by the way.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "chesshall"
@@ -712,7 +696,8 @@
         "at": "sober"
        }
       ]
-     ]
+     ],
+     "at": "alekhine"
     }
    ]
   }
@@ -721,5 +706,6 @@
   "audio": "mr-euwe-s1.gambit.mp3",
   "words": "mr-euwe-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

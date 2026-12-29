@@ -323,7 +323,7 @@
   },
   {
    "type": "toon",
-   "narration": "He swings. It flies, and flies. And in the stands, one man puts up his glove. He's got it!",
+   "narration": "He swings. It flies, and flies. And in the stands, one man puts up his glove. He's got it! The Yankees want the ball. No. Then a buyer offers three million dollars. But he thinks: an auction will bring me more.",
    "shots": [
     {
      "bg": {
@@ -529,13 +529,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The Yankees want the ball. No. Then a buyer offers three million dollars. But he thinks: an auction will bring me more.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -659,13 +653,14 @@
         "at": "auction"
        }
       ]
-     ]
+     ],
+     "at": "the#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "So the auction starts. One million. One point two. And... sold! For one and a half million.",
+   "narration": "So the auction starts. One million. One point two. And... sold! For one and a half million. Exactly half. But he says he has no regrets. He remembers how kind the fans around him were, that night. So if somebody offers you three million, for a ball...",
    "shots": [
     {
      "bg": {
@@ -782,13 +777,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Exactly half. But he says he has no regrets. He remembers how kind the fans around him were, that night.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena"
@@ -886,7 +875,7 @@
         "px": 200,
         "col": "bad",
         "pop": 1,
-        "at": "half",
+        "at": "half#2",
         "to": "but"
        }
       ],
@@ -902,14 +891,9 @@
         "at": "regrets"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So if somebody offers you three million, for a ball...",
-   "shots": [
+     ],
+     "at": "exactly"
+    },
     {
      "bg": {
       "place": "plain",
@@ -960,7 +944,8 @@
         "at": "three"
        }
       ]
-     ]
+     ],
+     "at": "so#2"
     }
    ]
   }
@@ -969,5 +954,6 @@
   "audio": "ni-judge62-s1.bleacher.mp3",
   "words": "ni-judge62-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

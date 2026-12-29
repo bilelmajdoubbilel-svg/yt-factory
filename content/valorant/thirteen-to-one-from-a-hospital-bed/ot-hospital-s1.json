@@ -281,7 +281,7 @@
   },
   {
    "type": "toon",
-   "narration": "Nishil plays Valorant for his university. His very first big match is coming up. And instead, he ends up in the emergency room. His pancreas is inflamed.",
+   "narration": "Nishil plays Valorant for his university. His very first big match is coming up. And instead, he ends up in the emergency room. His pancreas is inflamed. His team asks if they can move the match. They can't. So Nishil plays. From his bed! The picture stutters, the internet's terrible.",
    "when": "VIRGINIA, 2022",
    "shots": [
     {
@@ -375,13 +375,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "His team asks if they can move the match. They can't. So Nishil plays. From his bed! The picture stutters, the internet's terrible.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "den"
@@ -424,7 +418,7 @@
           "shock"
          ]
         ],
-        "to": "nishil"
+        "to": "nishil#2"
        }
       ],
       [
@@ -453,7 +447,7 @@
           "sad"
          ]
         ],
-        "to": "nishil"
+        "to": "nishil#2"
        }
       ],
       [
@@ -462,7 +456,7 @@
         "x": 20,
         "y": 0,
         "s": 0.95,
-        "at": "nishil"
+        "at": "nishil#2"
        }
       ],
       [
@@ -471,7 +465,7 @@
         "x": 20,
         "y": -150,
         "s": 0.92,
-        "at": "nishil",
+        "at": "nishil#2",
         "pose": "sit",
         "face": [
          [
@@ -515,7 +509,7 @@
         "col": "bad",
         "pop": 1,
         "at": "can't",
-        "to": "nishil"
+        "to": "nishil#2"
        }
       ],
       [
@@ -527,7 +521,7 @@
         "px": 215,
         "col": "cap",
         "pop": 1,
-        "at": "plays",
+        "at": "plays#2",
         "to": "stutters"
        }
       ],
@@ -543,13 +537,14 @@
         "at": "stutters"
        }
       ]
-     ]
+     ],
+     "at": "his#4"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "First game: thirteen to one! Then a short break. Not for tactics. Somebody has to change his IV.",
+   "narration": "First game: thirteen to one! Then a short break. Not for tactics. Somebody has to change his IV. Second game: thirteen to three. Two to nothing. Over! And the best part? He's healthy again, too.",
    "shots": [
     {
      "bg": {
@@ -655,13 +650,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Second game: thirteen to three. Two to nothing. Over! And the best part? He's healthy again, too.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -766,7 +755,8 @@
         "at": "healthy"
        }
       ]
-     ]
+     ],
+     "at": "second"
     }
    ]
   },
@@ -853,5 +843,6 @@
   "audio": "ot-hospital-s1.sidearm.mp3",
   "words": "ot-hospital-s1.sidearm.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

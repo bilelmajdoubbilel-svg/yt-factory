@@ -477,7 +477,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then the fire alarm goes off! Half an hour break. And he can't forget a single pawn.",
+   "narration": "Then the fire alarm goes off! Half an hour break. And he can't forget a single pawn. Evening. Midnight. Two in the morning. He's still playing! At three thirty-nine, the last game is over. Thirty-five wins, seven draws, only six losses. World record! And me? I can't find my phone in my own living room. With my eyes open!",
    "shots": [
     {
      "bg": {
@@ -546,13 +546,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Evening. Midnight. Two in the morning. He's still playing!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -635,14 +629,9 @@
         "at": "still"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "At three thirty-nine, the last game is over. Thirty-five wins, seven draws, only six losses. World record!",
-   "shots": [
+     ],
+     "at": "evening"
+    },
     {
      "bg": {
       "place": "hall"
@@ -763,14 +752,9 @@
         "at": "record"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And me? I can't find my phone in my own living room. With my eyes open!",
-   "shots": [
+     ],
+     "at": "at"
+    },
     {
      "bg": {
       "place": "den"
@@ -841,7 +825,8 @@
         "at": "phone"
        }
       ]
-     ]
+     ],
+     "at": "and#2"
     }
    ]
   }
@@ -850,5 +835,6 @@
   "audio": "mr-bike-s1.gambit.mp3",
   "words": "mr-bike-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

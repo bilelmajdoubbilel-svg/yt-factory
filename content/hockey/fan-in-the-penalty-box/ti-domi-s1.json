@@ -260,7 +260,7 @@
   },
   {
    "type": "toon",
-   "narration": "And there is, no way out! Tie Domi plays for Toronto. His job? Fighting. Three hundred thirty-three fights. More than anybody, ever.",
+   "narration": "And there is, no way out! Tie Domi plays for Toronto. His job? Fighting. Three hundred thirty-three fights. More than anybody, ever. Now he's in the penalty box, and the fans behind him scream. So he takes his water bottle. Splash!",
    "shots": [
     {
      "bg": {
@@ -339,14 +339,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "PHILADELPHIA, 2001"
-  },
-  {
-   "type": "toon",
-   "narration": "Now he's in the penalty box, and the fans behind him scream. So he takes his water bottle. Splash!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink"
@@ -521,13 +514,15 @@
         "at": "splash"
        }
       ]
-     ]
+     ],
+     "at": "now"
     }
-   ]
+   ],
+   "when": "PHILADELPHIA, 2001"
   },
   {
    "type": "toon",
-   "narration": "One fan leans over, to grab that bottle. And then? The glass gives way.",
+   "narration": "One fan leans over, to grab that bottle. And then? The glass gives way. Boom. There he is. Right next to Tie Domi. It gets wild. Fists fly. A linesman jumps in, too.",
    "shots": [
     {
      "bg": {
@@ -657,13 +652,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Boom. There he is. Right next to Tie Domi. It gets wild. Fists fly. A linesman jumps in, too.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink"
@@ -822,13 +811,14 @@
         "at": "fists"
        }
       ]
-     ]
+     ],
+     "at": "boom"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Domi gets a fine. And the fan? Years later, they shake hands. And Domi invites him to two playoff games!",
+   "narration": "Domi gets a fine. And the fan? Years later, they shake hands. And Domi invites him to two playoff games! So, free tickets? Please, don't lean on the glass. But one day...",
    "shots": [
     {
      "bg": {
@@ -956,13 +946,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So, free tickets? Please, don't lean on the glass. But one day...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink"
@@ -1045,7 +1029,8 @@
         "pop": 1
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -1054,5 +1039,6 @@
   "audio": "ti-domi-s1.rinkside.mp3",
   "words": "ti-domi-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

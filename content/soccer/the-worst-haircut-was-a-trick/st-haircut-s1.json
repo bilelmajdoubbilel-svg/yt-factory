@@ -250,7 +250,7 @@
   },
   {
    "type": "toon",
-   "narration": "The leg, the leg, the leg! He can't think about the game anymore. So he takes a razor.",
+   "narration": "The leg, the leg, the leg! He can't think about the game anymore. So he takes a razor. He shaves off everything. Except one little triangle, in front. It looks like a slice of pizza!",
    "shots": [
     {
      "bg": {
@@ -320,13 +320,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He shaves off everything. Except one little triangle, in front. It looks like a slice of pizza!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -386,7 +380,8 @@
         "at": "triangle"
        }
       ]
-     ]
+     ],
+     "at": "he#3"
     }
    ]
   },
@@ -690,5 +685,6 @@
   "audio": "st-haircut-s1.terrace.mp3",
   "words": "st-haircut-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

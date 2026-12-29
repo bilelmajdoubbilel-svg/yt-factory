@@ -335,7 +335,7 @@
   },
   {
    "type": "toon",
-   "narration": "Pitch. Swing. Miss! Pitch. Swing. Miss! Pitch. He doesn't even swing. Strike three! He throws his bat, and walks away.",
+   "narration": "Pitch. Swing. Miss! Pitch. Swing. Miss! Pitch. He doesn't even swing. Strike three! He throws his bat, and walks away. Next, Lou Gehrig. Another legend. Swing, swing, swing. Out! Two legends. In a row.",
    "shots": [
     {
      "bg": "diamond",
@@ -572,13 +572,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Next, Lou Gehrig. Another legend. Swing, swing, swing. Out! Two legends. In a row.",
-   "shots": [
+    },
     {
      "bg": "diamond",
      "hit": [
@@ -587,17 +581,17 @@
      "snd": [
       [
        "cc0:whoosh-short",
-       "swing",
+       "swing#4",
        0.5
       ],
       [
        "cc0:whoosh-short",
-       "swing#2",
+       "swing#5",
        0.5
       ],
       [
        "cc0:whoosh-short",
-       "swing#3",
+       "swing#6",
        0.5
       ],
       [
@@ -618,25 +612,25 @@
           "bat"
          ],
          [
-          "swing",
-          "swing",
-          0.06
-         ],
-         [
-          "swing#2-.12",
-          "bat"
-         ],
-         [
-          "swing#2",
+          "swing#4",
           "swing",
           0.06
          ],
          [
-          "swing#3-.12",
+          "swing#5-.12",
           "bat"
          ],
          [
-          "swing#3",
+          "swing#5",
+          "swing",
+          0.06
+         ],
+         [
+          "swing#6-.12",
+          "bat"
+         ],
+         [
+          "swing#6",
           "swing",
           0.06
          ]
@@ -668,7 +662,7 @@
           "windup"
          ],
          [
-          "swing-.2",
+          "swing#4-.2",
           "throw",
           0.1
          ],
@@ -706,13 +700,14 @@
         "at": "two"
        }
       ]
-     ]
+     ],
+     "at": "next"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Was it real? Or just a show? People still argue. But she always said: they were trying.",
+   "narration": "Was it real? Or just a show? People still argue. But she always said: they were trying. The newspapers say, her contract was cancelled. But nobody can cancel this: she faced two of the greatest hitters ever. And...",
    "shots": [
     {
      "bg": {
@@ -802,13 +797,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The newspapers say, her contract was cancelled. But nobody can cancel this: she faced two of the greatest hitters ever. And...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -864,10 +853,11 @@
         "px": 90
        }
       ]
-     ]
+     ],
+     "at": "the"
     },
     {
-     "at": "but",
+     "at": "but#2",
      "bg": "diamond",
      "snd": [
       [
@@ -925,5 +915,6 @@
   "audio": "ni-mitchell-s1.bleacher.mp3",
   "words": "ni-mitchell-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -199,7 +199,7 @@
   },
   {
    "type": "toon",
-   "narration": "Even the referee, ran away! It's the World Juniors. Canada against the Soviet Union. If Canada wins big, they get gold.",
+   "narration": "Even the referee, ran away! It's the World Juniors. Canada against the Soviet Union. If Canada wins big, they get gold. Then, two players crash. They fight. Then two more. Then all of them.",
    "shots": [
     {
      "bg": "rink",
@@ -264,14 +264,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "JANUARY 1987"
-  },
-  {
-   "type": "toon",
-   "narration": "Then, two players crash. They fight. Then two more. Then all of them.",
-   "shots": [
+    },
     {
      "bg": "rink",
      "hit": [
@@ -450,13 +443,15 @@
         "to": "then#2"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
-   ]
+   ],
+   "when": "JANUARY 1987"
   },
   {
    "type": "toon",
-   "narration": "Both benches, empty. A dozen fights, at the same time. And the referee? He leaves.",
+   "narration": "Both benches, empty. A dozen fights, at the same time. And the referee? He leaves. So somebody has an idea. Turn off the lights. Darkness. And the crowd starts to sing: We want hockey!",
    "shots": [
     {
      "bg": "rink",
@@ -608,13 +603,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So somebody has an idea. Turn off the lights. Darkness. And the crowd starts to sing: We want hockey!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -699,7 +688,8 @@
         ]
        }
       ]
-     ]
+     ],
+     "at": "so"
     },
     {
      "at": "darkness",
@@ -926,5 +916,6 @@
   "audio": "ti-lights-s1.rinkside.mp3",
   "words": "ti-lights-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

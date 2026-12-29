@@ -272,7 +272,7 @@
   },
   {
    "type": "toon",
-   "narration": "And they tried it, against Tom Brady! The Colts are losing by six. Fourth down.",
+   "narration": "And they tried it, against Tom Brady! The Colts are losing by six. Fourth down. The plan: almost the whole team runs to the side. The other team gets confused. Penalty. First down! And if nobody makes a mistake? Easy. Don't snap the ball. Just wait.",
    "shots": [
     {
      "bg": {
@@ -350,14 +350,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "OCTOBER"
-  },
-  {
-   "type": "toon",
-   "narration": "The plan: almost the whole team runs to the side. The other team gets confused. Penalty. First down!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -466,14 +459,9 @@
         "face": "smug"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And if nobody makes a mistake? Easy. Don't snap the ball. Just wait.",
-   "shots": [
+     ],
+     "at": "the#2"
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -537,13 +525,15 @@
         "at": "don't"
        }
       ]
-     ]
+     ],
+     "at": "and#2"
     }
-   ]
+   ],
+   "when": "OCTOBER"
   },
   {
    "type": "toon",
-   "narration": "But the man who practiced it, can't play. So Griff Whalen takes his place. And nobody tells him: don't snap it.",
+   "narration": "But the man who practiced it, can't play. So Griff Whalen takes his place. And nobody tells him: don't snap it. So there they are. Two men, against half a team. And Griff... snaps it! And it's over. The T.V. man asks: what was the plan?",
    "shots": [
     {
      "bg": {
@@ -659,13 +649,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So there they are. Two men, against half a team. And Griff... snaps it! And it's over. The T.V. man asks: what was the plan?",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -896,10 +880,11 @@
         "at": "snaps"
        }
       ]
-     ]
+     ],
+     "at": "so#2"
     },
     {
-     "at": "the#2",
+     "at": "the#3",
      "bg": {
       "place": "room",
       "wall": "#24406E",
@@ -1019,5 +1004,6 @@
   "audio": "fs-fakepunt-s1.sideline.mp3",
   "words": "fs-fakepunt-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

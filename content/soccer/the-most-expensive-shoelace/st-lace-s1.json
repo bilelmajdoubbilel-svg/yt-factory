@@ -336,7 +336,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then comes the World Cup. Brazil against Peru. The referee wants to start. Everybody is ready.",
+   "narration": "Then comes the World Cup. Brazil against Peru. The referee wants to start. Everybody is ready. Stop! says Pelé. One moment, please. He goes down, and ties his shoe. Slowly. Very slowly.",
    "shots": [
     {
      "bg": {
@@ -411,13 +411,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Stop! says Pelé. One moment, please. He goes down, and ties his shoe. Slowly. Very slowly.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -512,7 +506,8 @@
         "at": "slowly"
        }
       ]
-     ]
+     ],
+     "at": "stop"
     }
    ]
   },
@@ -697,5 +692,6 @@
   "audio": "st-lace-s1.terrace.mp3",
   "words": "st-lace-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

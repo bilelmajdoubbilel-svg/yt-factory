@@ -261,7 +261,7 @@
   },
   {
    "type": "toon",
-   "narration": "In Dota two, half the map is dark. Is somebody hiding in there? You don't know. That's the thrill!",
+   "narration": "In Dota two, half the map is dark. Is somebody hiding in there? You don't know. That's the thrill! But cheaters have a program. It secretly reads what the game knows, and never shows you.",
    "shots": [
     {
      "bg": {
@@ -352,14 +352,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "FEBRUARY 2023"
-  },
-  {
-   "type": "toon",
-   "narration": "But cheaters have a program. It secretly reads what the game knows, and never shows you.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "den"
@@ -447,9 +440,11 @@
         "at": "secretly"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
-   ]
+   ],
+   "when": "FEBRUARY 2023"
   },
   {
    "type": "toon",
@@ -626,7 +621,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then they just wait. And count! One hand in the drawer. Ten. A thousand. Forty thousand!",
+   "narration": "Then they just wait. And count! One hand in the drawer. Ten. A thousand. Forty thousand! Banned. Forever!",
    "shots": [
     {
      "bg": {
@@ -748,13 +743,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Banned. Forever!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -803,7 +792,8 @@
         "at": "banned"
        }
       ]
-     ]
+     ],
+     "at": "banned"
     }
    ]
   },
@@ -901,5 +891,6 @@
   "audio": "bg-trap-s1.tavern.mp3",
   "words": "bg-trap-s1.tavern.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

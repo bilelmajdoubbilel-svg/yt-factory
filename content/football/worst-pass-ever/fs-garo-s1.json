@@ -199,7 +199,7 @@
   },
   {
    "type": "toon",
-   "narration": "And it almost ruined, the perfect season! Miami has won, every single game. Two minutes left. They lead, fourteen to nothing.",
+   "narration": "And it almost ruined, the perfect season! Miami has won, every single game. Two minutes left. They lead, fourteen to nothing. Their kicker is Garo Yepremian. One easy kick, and it's over. He kicks. Blocked!",
    "shots": [
     {
      "bg": "gridiron night",
@@ -295,14 +295,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "SUPER BOWL, 1973"
-  },
-  {
-   "type": "toon",
-   "narration": "Their kicker is Garo Yepremian. One easy kick, and it's over. He kicks. Blocked!",
-   "shots": [
+    },
     {
      "hit": "blocked",
      "snd": [
@@ -432,9 +425,11 @@
         "at": "blocked"
        }
       ]
-     ]
+     ],
+     "at": "their"
     }
-   ]
+   ],
+   "when": "SUPER BOWL, 1973"
   },
   {
    "type": "toon",
@@ -720,7 +715,7 @@
   },
   {
    "type": "toon",
-   "narration": "Fourteen to seven. A whole perfect season, about to die. Because of a kicker. But Miami holds on. Barely.",
+   "narration": "Fourteen to seven. A whole perfect season, about to die. Because of a kicker. But Miami holds on. Barely. Still the only perfect season, in the NFL. And Garo joked: finally, the goat is in the winners' room. After...",
    "shots": [
     {
      "hit": "barely",
@@ -847,13 +842,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Still the only perfect season, in the NFL. And Garo joked: finally, the goat is in the winners' room. After...",
-   "shots": [
+    },
     {
      "snd": [
       [
@@ -917,7 +906,8 @@
         "to": "garo"
        }
       ]
-     ]
+     ],
+     "at": "still"
     }
    ]
   }
@@ -926,5 +916,6 @@
   "audio": "fs-garo-s1.sideline.mp3",
   "words": "fs-garo-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

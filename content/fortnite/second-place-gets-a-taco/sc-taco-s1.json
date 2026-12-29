@@ -208,7 +208,7 @@
   },
   {
    "type": "toon",
-   "narration": "And the internet, chose it! YouTuber MrBeast builds his own challenge into Fortnite. Everybody can play. One single winner gets a million!",
+   "narration": "And the internet, chose it! YouTuber MrBeast builds his own challenge into Fortnite. Everybody can play. One single winner gets a million! Three hours, as many tries as you want. Players run, jump and dodge everything that wants to kill them. Stay alive, and you get points.",
    "shots": [
     {
      "bg": {
@@ -290,14 +290,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "DECEMBER 2022"
-  },
-  {
-   "type": "toon",
-   "narration": "Three hours, as many tries as you want. Players run, jump and dodge everything that wants to kill them. Stay alive, and you get points.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "sea",
@@ -393,9 +386,11 @@
         "at": "run"
        }
       ]
-     ]
+     ],
+     "at": "three"
     }
-   ]
+   ],
+   "when": "DECEMBER 2022"
   },
   {
    "type": "toon",
@@ -516,7 +511,7 @@
   },
   {
    "type": "toon",
-   "narration": "So what should second place get? MrBeast asks the internet: at least ten thousand dollars, or a taco?",
+   "narration": "So what should second place get? MrBeast asks the internet: at least ten thousand dollars, or a taco? And what does the internet pick? Come on, it's the internet. Taco!",
    "shots": [
     {
      "bg": {
@@ -612,13 +607,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And what does the internet pick? Come on, it's the internet. Taco!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -627,7 +616,7 @@
        "#3A1604"
       ]
      },
-     "hit": "taco",
+     "hit": "taco#2",
      "snd": [
       [
        "cc0:question",
@@ -636,7 +625,7 @@
       ],
       [
        "cc0:stinger-steel-drums-short",
-       "taco",
+       "taco#2",
        0.9
       ]
      ],
@@ -652,7 +641,7 @@
           "phone"
          ],
          [
-          "taco",
+          "taco#2",
           "arms"
          ]
         ],
@@ -662,7 +651,7 @@
           "smug"
          ],
          [
-          "taco",
+          "taco#2",
           "scream"
          ]
         ]
@@ -680,7 +669,7 @@
           "phone"
          ],
          [
-          "taco",
+          "taco#2",
           "cheer"
          ]
         ],
@@ -690,7 +679,7 @@
           "smug"
          ],
          [
-          "taco",
+          "taco#2",
           "scream"
          ]
         ]
@@ -702,7 +691,7 @@
         "x": 0,
         "y": -560,
         "s": 1.0,
-        "at": "taco",
+        "at": "taco#2",
         "pop": 1
        }
       ],
@@ -715,10 +704,11 @@
         "px": 320,
         "col": "good",
         "pop": 1,
-        "at": "taco"
+        "at": "taco#2"
        }
       ]
-     ]
+     ],
+     "at": "and"
     }
    ]
   },
@@ -822,5 +812,6 @@
   "audio": "sc-taco-s1.dropin.mp3",
   "words": "sc-taco-s1.dropin.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

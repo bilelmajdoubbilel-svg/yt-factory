@@ -218,7 +218,7 @@
   },
   {
    "type": "toon",
-   "narration": "And his arm hurts with every single click. That's bad, if you click for a living!",
+   "narration": "And his arm hurts with every single click. That's bad, if you click for a living! They call him Fear. His team makes it to the biggest tournament in the world. The doctor puts a brace on his arm. Rest it! It doesn't help.",
    "shots": [
     {
      "bg": {
@@ -339,14 +339,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "USA, 2014"
-  },
-  {
-   "type": "toon",
-   "narration": "They call him Fear. His team makes it to the biggest tournament in the world. The doctor puts a brace on his arm. Rest it! It doesn't help.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office"
@@ -451,13 +444,15 @@
         "at": "doesn't"
        }
       ]
-     ]
+     ],
+     "at": "they"
     }
-   ]
+   ],
+   "when": "USA, 2014"
   },
   {
    "type": "toon",
-   "narration": "So he gives up his seat. Somebody else plays, and he stands behind him, as the coach. His team comes in third. Without him.",
+   "narration": "So he gives up his seat. Somebody else plays, and he stands behind him, as the coach. His team comes in third. Without him. Then he learns everything again. How to sit. How to hold his arm. A bad chair? Then I won't even play, he says later.",
    "shots": [
     {
      "bg": {
@@ -586,13 +581,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then he learns everything again. How to sit. How to hold his arm. A bad chair? Then I won't even play, he says later.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -675,13 +664,14 @@
         "at": "bad"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "A year later, he's back. Next to him sits a sixteen-year-old. Grandpa and grandson! And together they win the world championship. Six point six million dollars!",
+   "narration": "A year later, he's back. Next to him sits a sixteen-year-old. Grandpa and grandson! And together they win the world championship. Six point six million dollars! And Guinness writes it down: the oldest champion ever. Twenty-seven years, and a hundred seventy days. My back hurts just reading that.",
    "shots": [
     {
      "bg": {
@@ -798,14 +788,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "SEATTLE, 2015"
-  },
-  {
-   "type": "toon",
-   "narration": "And Guinness writes it down: the oldest champion ever. Twenty-seven years, and a hundred seventy days. My back hurts just reading that.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "hall"
@@ -840,7 +823,7 @@
           "cross"
          ],
          [
-          "back",
+          "back#2",
           "grab"
          ]
         ],
@@ -850,7 +833,7 @@
           "smug"
          ],
          [
-          "back",
+          "back#2",
           "hurt"
          ]
         ]
@@ -866,7 +849,7 @@
         "col": "good",
         "pop": 1,
         "at": "oldest",
-        "to": "back"
+        "to": "back#2"
        }
       ],
       [
@@ -881,14 +864,17 @@
         "at": "hurts"
        }
       ]
-     ]
+     ],
+     "at": "and#3"
     }
-   ]
+   ],
+   "when": "SEATTLE, 2015"
   }
  ],
  "recording": {
   "audio": "bg-old-s1.tavern.mp3",
   "words": "bg-old-s1.tavern.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

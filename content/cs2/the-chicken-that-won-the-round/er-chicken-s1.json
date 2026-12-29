@@ -285,7 +285,7 @@
   },
   {
    "type": "toon",
-   "narration": "It's cadiaN from Denmark. He's live on stream. And right there, around the corner, a head pops out!",
+   "narration": "It's cadiaN from Denmark. He's live on stream. And right there, around the corner, a head pops out! He lets go of the bomb and runs after it! It's a chicken. A completely normal chicken. Back to the bomb!",
    "shots": [
     {
      "bg": {
@@ -369,14 +369,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "JANUARY 2022"
-  },
-  {
-   "type": "toon",
-   "narration": "He lets go of the bomb and runs after it! It's a chicken. A completely normal chicken. Back to the bomb!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "desert"
@@ -389,7 +382,7 @@
       ],
       [
        "cc0:error-buzz-soft",
-       "it's",
+       "it's#2",
        0.8
       ]
      ],
@@ -401,7 +394,7 @@
         "y": 0,
         "s": 1.05,
         "run": 1,
-        "to": "it's"
+        "to": "it's#2"
        }
       ],
       [
@@ -410,7 +403,7 @@
         "x": 250,
         "y": 0,
         "s": 1.25,
-        "at": "it's",
+        "at": "it's#2",
         "peck": 1
        }
       ],
@@ -425,7 +418,7 @@
           "run"
          ],
          [
-          "it's",
+          "it's#2",
           "shrug"
          ],
          [
@@ -439,7 +432,7 @@
           "angry"
          ],
          [
-          "it's",
+          "it's#2",
           "flat"
          ],
          [
@@ -459,7 +452,7 @@
         "col": "cap",
         "pop": 1,
         "at": "runs",
-        "to": "it's"
+        "to": "it's#2"
        }
       ],
       [
@@ -471,7 +464,7 @@
         "px": 330,
         "col": "cap",
         "pop": 1,
-        "at": "it's",
+        "at": "it's#2",
         "to": "back"
        }
       ],
@@ -487,13 +480,15 @@
         "at": "back"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
-   ]
+   ],
+   "when": "JANUARY 2022"
   },
   {
    "type": "toon",
-   "narration": "Too late. Now the real enemy comes around the corner. Boom. Round lost! Because of a chicken.",
+   "narration": "Too late. Now the real enemy comes around the corner. Boom. Round lost! Because of a chicken. And he's not the only one! At a tournament in 2015, the Brazilian star FalleN pushes a chicken in front of an enemy's scope. As a living wall!",
    "shots": [
     {
      "bg": {
@@ -622,13 +617,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And he's not the only one! At a tournament in 2015, the Brazilian star FalleN pushes a chicken in front of an enemy's scope. As a living wall!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "desert"
@@ -637,7 +626,7 @@
      "snd": [
       [
        "cc0:pop-1",
-       "chicken",
+       "chicken#2",
        0.9
       ],
       [
@@ -676,7 +665,7 @@
         "x": 60,
         "y": 0,
         "s": 1.25,
-        "at": "chicken",
+        "at": "chicken#2",
         "pop": 1
        }
       ],
@@ -733,13 +722,14 @@
         "at": "living"
        }
       ]
-     ]
+     ],
+     "at": "and"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "The pros complained so much, the makers turned the chickens down. Quieter clucking! Seriously.",
+   "narration": "The pros complained so much, the makers turned the chickens down. Quieter clucking! Seriously. In the game, you get one point for a chicken. This one got a whole round!",
    "shots": [
     {
      "bg": {
@@ -820,13 +810,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "In the game, you get one point for a chicken. This one got a whole round!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -909,7 +893,8 @@
         "at": "whole"
        }
       ]
-     ]
+     ],
+     "at": "in"
     }
    ]
   }
@@ -918,5 +903,6 @@
   "audio": "er-chicken-s1.lastround.mp3",
   "words": "er-chicken-s1.lastround.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

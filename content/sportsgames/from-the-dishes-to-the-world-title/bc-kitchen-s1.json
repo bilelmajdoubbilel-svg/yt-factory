@@ -407,7 +407,7 @@
   },
   {
    "type": "toon",
-   "narration": "Four drivers can still win the title. Halfway through, somebody hits him. That's it, right? He drops back. But he doesn't stop!",
+   "narration": "Four drivers can still win the title. Halfway through, somebody hits him. That's it, right? He drops back. But he doesn't stop! Last lap. Only one car in front of him. The long straight. Brendon brakes later than any sane person would. And he's past!",
    "shots": [
     {
      "bg": {
@@ -544,13 +544,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Last lap. Only one car in front of him. The long straight. Brendon brakes later than any sane person would. And he's past!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "track"
@@ -646,13 +640,14 @@
         "at": "past"
        }
       ]
-     ]
+     ],
+     "at": "last"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "His rival cuts the corner to stay ahead. Brendon even wags his finger at him while he's driving! Six points in it. First world champion ever.",
+   "narration": "His rival cuts the corner to stay ahead. Brendon even wags his finger at him while he's driving! Six points in it. First world champion ever. I always wondered what the guy at the sink is thinking about. Now I know. Braking points.",
    "shots": [
     {
      "bg": {
@@ -774,13 +769,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "I always wondered what the guy at the sink is thinking about. Now I know. Braking points.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -852,7 +841,8 @@
         "at": "know"
        }
       ]
-     ]
+     ],
+     "at": "i"
     }
    ]
   }
@@ -861,5 +851,6 @@
   "audio": "bc-kitchen-s1.couch.mp3",
   "words": "bc-kitchen-s1.couch.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

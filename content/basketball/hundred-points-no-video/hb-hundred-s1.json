@@ -199,7 +199,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he didn't sleep, the night before! It's {1962|nineteen sixty-two}. Philadelphia plays New York, in Hershey, the town of chocolate. Only four thousand people come.",
+   "narration": "And he didn't sleep, the night before! It's {1962|nineteen sixty-two}. Philadelphia plays New York, in Hershey, the town of chocolate. Only four thousand people come. And Wilt Chamberlain is tired. He was at a party, all night. He didn't sleep at all!",
    "shots": [
     {
      "bg": {
@@ -275,19 +275,13 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And Wilt Chamberlain is tired. He was at a party, all night. He didn't sleep at all!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
       "time": "night"
      },
-     "hit": "sleep",
+     "hit": "sleep#2",
      "snd": [
       [
        "cc0:stinger-sax-short",
@@ -311,7 +305,7 @@
           "cheer"
          ],
          [
-          "sleep",
+          "sleep#2",
           "sad"
          ]
         ],
@@ -325,7 +319,7 @@
           "happy"
          ],
          [
-          "sleep",
+          "sleep#2",
           "tired"
          ]
         ]
@@ -341,7 +335,7 @@
         "col": "good",
         "pop": 1,
         "at": "party",
-        "to": "didn't"
+        "to": "didn't#2"
        }
       ],
       [
@@ -353,10 +347,11 @@
         "px": 230,
         "col": "bad",
         "pop": 1,
-        "at": "sleep"
+        "at": "sleep#2"
        }
       ]
-     ]
+     ],
+     "at": "and#2"
     }
    ]
   },
@@ -492,7 +487,7 @@
   },
   {
    "type": "toon",
-   "narration": "Ninety-eight. Forty-six seconds left. A pass, and... one hundred! The fans run onto the court.",
+   "narration": "Ninety-eight. Forty-six seconds left. A pass, and... one hundred! The fans run onto the court. But no television was there. So a man takes a paper, and writes: one hundred. Click! That's the proof.",
    "shots": [
     {
      "bg": {
@@ -649,13 +644,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But no television was there. So a man takes a paper, and writes: one hundred. Click! That's the proof.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -763,7 +752,8 @@
         "at": "click"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
@@ -884,5 +874,6 @@
   "audio": "hb-hundred-s1.narrator.mp3",
   "words": "hb-hundred-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

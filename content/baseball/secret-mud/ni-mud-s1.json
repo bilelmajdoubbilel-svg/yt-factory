@@ -230,7 +230,7 @@
   },
   {
    "type": "toon",
-   "narration": "Teams try everything. Tobacco juice. Shoe polish. Dirt from the field. It ruins the ball.",
+   "narration": "Teams try everything. Tobacco juice. Shoe polish. Dirt from the field. It ruins the ball. Then in {1938|nineteen thirty-eight}, a coach named Lena Blackburne finds perfect mud. In a river, in New Jersey. Where exactly? Nobody will tell you. The spot is still a secret today.",
    "shots": [
     {
      "bg": "plain",
@@ -316,13 +316,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then in {1938|nineteen thirty-eight}, a coach named Lena Blackburne finds perfect mud. In a river, in New Jersey.",
-   "shots": [
+    },
     {
      "bg": "river",
      "cam": [
@@ -404,14 +398,9 @@
         "pop": 1
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Where exactly? Nobody will tell you. The spot is still a secret today.",
-   "shots": [
+     ],
+     "at": "then"
+    },
     {
      "bg": "plain",
      "hit": "nobody",
@@ -457,7 +446,8 @@
         "face": "smug"
        }
       ]
-     ]
+     ],
+     "at": "where"
     }
    ]
   },
@@ -602,5 +592,6 @@
   "audio": "ni-mud-s1.bleacher.mp3",
   "words": "ni-mud-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

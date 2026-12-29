@@ -202,7 +202,7 @@
   },
   {
    "type": "toon",
-   "narration": "And nobody stops him! Mathias Rust is eighteen, from West Germany. He has about fifty hours in the air. And one crazy idea.",
+   "narration": "And nobody stops him! Mathias Rust is eighteen, from West Germany. He has about fifty hours in the air. And one crazy idea. He takes off in Finland. I'm off to Stockholm, he says. Then he turns the radio off, and flies to the Soviet Union!",
    "shots": [
     {
      "bg": {
@@ -287,14 +287,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1987"
-  },
-  {
-   "type": "toon",
-   "narration": "He takes off in Finland. I'm off to Stockholm, he says. Then he turns the radio off, and flies to the Soviet Union!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -386,9 +379,11 @@
         "to": "soviet"
        }
       ]
-     ]
+     ],
+     "at": "he#2"
     }
-   ]
+   ],
+   "when": "1987"
   },
   {
    "type": "toon",
@@ -619,7 +614,7 @@
   },
   {
    "type": "toon",
-   "narration": "Around seven, he lands on a bridge, and rolls up to Red Square. People want autographs! Some think it's a movie.",
+   "narration": "Around seven, he lands on a bridge, and rolls up to Red Square. People want autographs! Some think it's a movie. He gets four years, but is home after fourteen months. The defense minister is fired. And hundreds of officers, too! Because:",
    "shots": [
     {
      "bg": {
@@ -732,13 +727,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He gets four years, but is home after fourteen months. The defense minister is fired. And hundreds of officers, too! Because:",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office",
@@ -838,7 +827,8 @@
         "at": "fired"
        }
       ]
-     ]
+     ],
+     "at": "he#2"
     },
     {
      "at": "because",
@@ -875,5 +865,6 @@
   "audio": "rp-rust-s1.hotline.mp3",
   "words": "rp-rust-s1.hotline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

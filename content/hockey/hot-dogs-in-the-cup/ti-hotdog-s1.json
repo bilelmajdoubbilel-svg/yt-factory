@@ -459,7 +459,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then a newspaper writes: this man ate a hot dog, every single day, at the same stand.",
+   "narration": "Then a newspaper writes: this man ate a hot dog, every single day, at the same stand. One problem. A fan blog checks the story. And it falls apart. But people laugh anyway.",
    "shots": [
     {
      "bg": {
@@ -525,13 +525,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "One problem. A fan blog checks the story. And it falls apart. But people laugh anyway.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -618,13 +612,14 @@
         "at": "falls"
        }
       ]
-     ]
+     ],
+     "at": "one"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And Phil? He goes to Pittsburgh. And wins the Stanley Cup. One year later? He wins it again.",
+   "narration": "And Phil? He goes to Pittsburgh. And wins the Stanley Cup. One year later? He wins it again. Every champion gets the Cup for one day. Phil takes it to a golf course. And puts in hot dogs. Full to the top. One photo goes around the world. No speech. No insult. The best answer ever...",
    "shots": [
     {
      "bg": {
@@ -721,13 +716,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Every champion gets the Cup for one day. Phil takes it to a golf course. And puts in hot dogs. Full to the top.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -906,7 +895,7 @@
         "col": "cap",
         "pop": 1,
         "at": "golf",
-        "to": "and"
+        "to": "and#3"
        }
       ],
       [
@@ -921,14 +910,9 @@
         "at": "full"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "One photo goes around the world. No speech. No insult. The best answer ever...",
-   "shots": [
+     ],
+     "at": "every"
+    },
     {
      "bg": {
       "place": "plain",
@@ -1128,7 +1112,8 @@
         "at": "no"
        }
       ]
-     ]
+     ],
+     "at": "one#3"
     }
    ]
   }
@@ -1137,5 +1122,6 @@
   "audio": "ti-hotdog-s1.rinkside.mp3",
   "words": "ti-hotdog-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

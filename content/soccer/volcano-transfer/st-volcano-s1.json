@@ -1780,7 +1780,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then, Bayern Munich. Eight seasons. Eight titles! And twice, he's the FIFA player of the year.",
+   "narration": "Then, Bayern Munich. Eight seasons. Eight titles! And twice, he's the FIFA player of the year. And Blackburn? Two years after the volcano, they drop out of the Premier League. Lewandowski says, it changed my life. Because one day...",
    "shots": [
     {
      "bg": {
@@ -1868,13 +1868,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And Blackburn? Two years after the volcano, they drop out of the Premier League.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -1929,14 +1923,9 @@
         "at": "drop"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Lewandowski says, it changed my life. Because one day...",
-   "shots": [
+     ],
+     "at": "and#2"
+    },
     {
      "bg": {
       "place": "room",
@@ -1973,7 +1962,8 @@
         "at": "one"
        }
       ]
-     ]
+     ],
+     "at": "lewandowski"
     }
    ]
   }
@@ -1982,5 +1972,6 @@
   "audio": "st-volcano-s1.terrace.mp3",
   "words": "st-volcano-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

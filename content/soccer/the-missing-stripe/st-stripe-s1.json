@@ -215,7 +215,7 @@
   },
   {
    "type": "toon",
-   "narration": "It's Johan Cruyff! The best player in the world. In {1974|nineteen seventy-four}, the Dutch shirts come from Adidas. Three stripes!",
+   "narration": "It's Johan Cruyff! The best player in the world. In {1974|nineteen seventy-four}, the Dutch shirts come from Adidas. Three stripes! But Cruyff has a contract with Puma. Their biggest enemy! He says: I won't wear that.",
    "shots": [
     {
      "bg": {
@@ -334,14 +334,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "WORLD CUP"
-  },
-  {
-   "type": "toon",
-   "narration": "But Cruyff has a contract with Puma. Their biggest enemy! He says: I won't wear that.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -414,9 +407,11 @@
         "at": "won't"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
-   ]
+   ],
+   "when": "WORLD CUP"
   },
   {
    "type": "toon",
@@ -811,5 +806,6 @@
   "audio": "st-stripe-s1.terrace.mp3",
   "words": "st-stripe-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

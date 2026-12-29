@@ -394,7 +394,7 @@
   },
   {
    "type": "toon",
-   "narration": "Most players, are already thinking of holidays. There aren't even shirts for them. So they wear, the ones of the under twenty-ones.",
+   "narration": "Most players, are already thinking of holidays. There aren't even shirts for them. So they wear, the ones of the under twenty-ones. They draw. They lose. But they beat France! Then the champions: the Netherlands. Penalties. Schmeichel... saves it! The final. Against Germany. The world champions. They score once. They score twice! Denmark, champions of Europe.",
    "shots": [
     {
      "bg": {
@@ -531,13 +531,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "They draw. They lose. But they beat France! Then the champions: the Netherlands. Penalties. Schmeichel... saves it!",
-   "shots": [
+    },
     {
      "bg": "pitch",
      "items": [
@@ -612,7 +606,7 @@
         "px": 210,
         "col": "cap",
         "pop": 1,
-        "to": "they#2"
+        "to": "they#3"
        }
       ],
       [
@@ -638,7 +632,8 @@
         "at": "beat"
        }
       ]
-     ]
+     ],
+     "at": "they#2"
     },
     {
      "at": "then",
@@ -772,13 +767,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The final. Against Germany. The world champions. They score once. They score twice! Denmark, champions of Europe.",
-   "shots": [
+    },
     {
      "hit": [
       "once",
@@ -935,16 +924,17 @@
         "px": 165,
         "col": "good",
         "pop": 1,
-        "at": "champions#2"
+        "at": "champions#3"
        }
       ]
-     ]
+     ],
+     "at": "the#5"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "People say, they came from the beach. The goalkeeper says: that's a myth. But this is true.",
+   "narration": "People say, they came from the beach. The goalkeeper says: that's a myth. But this is true. Nobody had invited them. So if you're not picked today? Stay ready. Because...",
    "shots": [
     {
      "hit": "myth",
@@ -1034,13 +1024,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Nobody had invited them. So if you're not picked today? Stay ready. Because...",
-   "shots": [
+    },
     {
      "bg": "pitch",
      "items": [
@@ -1110,7 +1094,8 @@
         "at": "stay"
        }
       ]
-     ]
+     ],
+     "at": "nobody"
     }
    ]
   }
@@ -1119,5 +1104,6 @@
   "audio": "st-denmark-s1.terrace.mp3",
   "words": "st-denmark-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

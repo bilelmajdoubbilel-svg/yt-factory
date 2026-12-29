@@ -423,7 +423,7 @@
   },
   {
    "type": "toon",
-   "narration": "He's a kid, in Nova Scotia. In the basement, there's a net. And right behind it? His mother's dryer.",
+   "narration": "He's a kid, in Nova Scotia. In the basement, there's a net. And right behind it? His mother's dryer. He shoots. He misses. Bang! He shoots. He misses. Bang! Every day. Dents. Black marks. Everywhere. But the dryer keeps working. So his mom just lets him shoot.",
    "shots": [
     {
      "bg": {
@@ -631,13 +631,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He shoots. He misses. Bang! He shoots. He misses. Bang! Every day.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -975,14 +969,9 @@
         "r": 6
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Dents. Black marks. Everywhere. But the dryer keeps working. So his mom just lets him shoot.",
-   "shots": [
+     ],
+     "at": "he"
+    },
     {
      "bg": {
       "place": "room",
@@ -1200,7 +1189,8 @@
         "at": "keeps"
        }
       ]
-     ]
+     ],
+     "at": "dents"
     }
    ]
   },
@@ -1447,7 +1437,7 @@
   },
   {
    "type": "toon",
-   "narration": "Miss. Miss. The third shot, makes a hole in the door. The fifth one... goes in!",
+   "narration": "Miss. Miss. The third shot, makes a hole in the door. The fifth one... goes in! Three Stanley Cups later, tourists get off cruise ships, to come and look at him. No. At...",
    "shots": [
     {
      "bg": {
@@ -1792,13 +1782,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Three Stanley Cups later, tourists get off cruise ships, to come and look at him. No. At...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -2035,7 +2019,8 @@
         "pop": 1
        }
       ]
-     ]
+     ],
+     "at": "three"
     }
    ]
   }
@@ -2044,5 +2029,6 @@
   "audio": "ti-dryer-s1.rinkside.mp3",
   "words": "ti-dryer-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

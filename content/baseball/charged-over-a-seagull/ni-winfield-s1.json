@@ -176,7 +176,7 @@
   },
   {
    "type": "toon",
-   "narration": "The police, were serious! Dave Winfield is warming up. And on the grass, there's a seagull.",
+   "narration": "The police, were serious! Dave Winfield is warming up. And on the grass, there's a seagull. He throws the ball. Oh no. The seagull, is gone. And a whole stadium, saw it.",
    "shots": [
     {
      "bg": "diamond",
@@ -256,14 +256,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "TORONTO"
-  },
-  {
-   "type": "toon",
-   "narration": "He throws the ball. Oh no. The seagull, is gone. And a whole stadium, saw it.",
-   "shots": [
+    },
     {
      "hit": "no",
      "snd": [
@@ -372,9 +365,11 @@
         "at": "no"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
-   ]
+   ],
+   "when": "TORONTO"
   },
   {
    "type": "toon",
@@ -797,5 +792,6 @@
   "audio": "ni-winfield-s1.bleacher.mp3",
   "words": "ni-winfield-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

@@ -216,7 +216,7 @@
   },
   {
    "type": "toon",
-   "narration": "Because of one little camera! A Valorant team from Brazil, Vivo {Keyd|Keed}, beats {Acend|Ascend} from Europe.",
+   "narration": "Because of one little camera! A Valorant team from Brazil, Vivo {Keyd|Keed}, beats {Acend|Ascend} from Europe. But one player has hidden a little camera. In this game, that's allowed. Only, it sits in a very strange spot.",
    "shots": [
     {
      "bg": {
@@ -320,14 +320,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "BERLIN, 2021"
-  },
-  {
-   "type": "toon",
-   "narration": "But one player has hidden a little camera. In this game, that's allowed. Only, it sits in a very strange spot.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -339,7 +332,7 @@
      "snd": [
       [
        "cc0:switch-1",
-       "camera",
+       "camera#2",
        0.9
       ],
       [
@@ -383,7 +376,7 @@
         "y": -560,
         "s": 0.62,
         "col": "#FF5FA8",
-        "at": "camera",
+        "at": "camera#2",
         "pop": 1
        }
       ],
@@ -412,13 +405,15 @@
         "at": "strange"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
-   ]
+   ],
+   "when": "BERLIN, 2021"
   },
   {
    "type": "toon",
-   "narration": "From there, it looks right through a wall! A mistake in the game. The enemy can't see it. Six rounds long!",
+   "narration": "From there, it looks right through a wall! A mistake in the game. The enemy can't see it. Six rounds long! Nobody notices. Then the judges look at it again. And they say: the winners have lost!",
    "shots": [
     {
      "bg": {
@@ -502,13 +497,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Nobody notices. Then the judges look at it again. And they say: the winners have lost!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office",
@@ -577,13 +566,14 @@
         "at": "lost"
        }
       ]
-     ]
+     ],
+     "at": "nobody"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Only, they miscounted! So the last map gets played again. With one little catch: it starts at seven to zero.",
+   "narration": "Only, they miscounted! So the last map gets played again. With one little catch: it starts at seven to zero. {Acend|Ascend} wins it. And one week later, they're the first world champions ever! So never celebrate too early, when...",
    "shots": [
     {
      "bg": {
@@ -684,13 +674,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "{Acend|Ascend} wins it. And one week later, they're the first world champions ever! So never celebrate too early, when...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -754,7 +738,8 @@
         "at": "champions"
        }
       ]
-     ]
+     ],
+     "at": "acend"
     },
     {
      "at": "never",
@@ -790,5 +775,6 @@
   "audio": "ot-camera-s1.sidearm.mp3",
   "words": "ot-camera-s1.sidearm.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

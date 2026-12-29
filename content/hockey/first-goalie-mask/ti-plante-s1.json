@@ -345,7 +345,7 @@
   },
   {
    "type": "toon",
-   "narration": "Seven stitches. The coach says: go back in. Plante says: okay. But only, with my mask.",
+   "narration": "Seven stitches. The coach says: go back in. Plante says: okay. But only, with my mask. The coach hates it. But his only backup goalie? Is a guy, from the TV crew.",
    "shots": [
     {
      "hit": "mask",
@@ -476,13 +476,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "The coach hates it. But his only backup goalie? Is a guy, from the TV crew.",
-   "shots": [
+    },
     {
      "hit": "guy",
      "snd": [
@@ -515,7 +509,7 @@
           "cross"
          ],
          [
-          "only",
+          "only#2",
           "think"
          ],
          [
@@ -529,7 +523,7 @@
           "angry"
          ],
          [
-          "only",
+          "only#2",
           "worry"
          ],
          [
@@ -560,7 +554,7 @@
         "col": "bad",
         "pop": 1,
         "at": "hates",
-        "to": "but"
+        "to": "but#2"
        }
       ],
       [
@@ -586,7 +580,8 @@
         "at": "guy"
        }
       ]
-     ]
+     ],
+     "at": "the#2"
     }
    ]
   },
@@ -692,7 +687,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then the coach says: try one without it. They lose. The mask comes back. For good.",
+   "narration": "Then the coach says: try one without it. They lose. The mask comes back. For good. Today, every goalie in the world wears one. So next time you see a mask? Remember, that...",
    "shots": [
     {
      "hit": [
@@ -816,13 +811,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Today, every goalie in the world wears one. So next time you see a mask? Remember, that...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink",
@@ -878,7 +867,8 @@
         "at": "every"
        }
       ]
-     ]
+     ],
+     "at": "today"
     }
    ]
   }
@@ -887,5 +877,6 @@
   "audio": "ti-plante-s1.rinkside.mp3",
   "words": "ti-plante-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

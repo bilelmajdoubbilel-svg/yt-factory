@@ -382,7 +382,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then there's a call against his team. And Duncan laughs. The referee hears it. Whistle! Second foul. Out!",
+   "narration": "Then there's a call against his team. And Duncan laughs. The referee hears it. Whistle! Second foul. Out! Duncan says, the referee asked him: do you want to fight? Do you want to fight?",
    "shots": [
     {
      "bg": {
@@ -546,13 +546,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Duncan says, the referee asked him: do you want to fight? Do you want to fight?",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena"
@@ -611,13 +605,14 @@
         "at": "do"
        }
       ]
-     ]
+     ],
+     "at": "duncan#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "The league decides. Duncan pays {$25,000|twenty-five thousand dollars}, for what he said. And the referee? He's suspended. Even for the Finals.",
+   "narration": "The league decides. Duncan pays {$25,000|twenty-five thousand dollars}, for what he said. And the referee? He's suspended. Even for the Finals. And guess who wins those Finals. Tim Duncan. So maybe, he laughed last. Because...",
    "shots": [
     {
      "bg": {
@@ -696,13 +691,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And guess who wins those Finals. Tim Duncan. So maybe, he laughed last. Because...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -775,7 +764,8 @@
         "face": "yell"
        }
       ]
-     ]
+     ],
+     "at": "and#2"
     }
    ]
   }
@@ -784,5 +774,6 @@
   "audio": "hb-laugh-s1.narrator.mp3",
   "words": "hb-laugh-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -874,7 +874,7 @@
   },
   {
    "type": "toon",
-   "narration": "But the officials come closer. The kit man gets scared, and closes the lid! No air. I was dying, said Mourinho.",
+   "narration": "But the officials come closer. The kit man gets scared, and closes the lid! No air. I was dying, said Mourinho. Then, finally, somebody opens it. Air! And Chelsea go through. So check your laundry...",
    "shots": [
     {
      "bg": {
@@ -1083,20 +1083,14 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then, finally, somebody opens it. Air! And Chelsea go through. So check your laundry...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
       "wall": "#3A4A66",
       "floor": "#26303F"
      },
-     "hit": "air",
+     "hit": "air#2",
      "snd": [
       [
        "cc0:pop-2",
@@ -1105,7 +1099,7 @@
       ],
       [
        "cc0:success-1",
-       "air",
+       "air#2",
        0.6
       ]
      ],
@@ -1122,7 +1116,7 @@
           "kneel"
          ],
          [
-          "air",
+          "air#2",
           "arms"
          ]
         ],
@@ -1132,7 +1126,7 @@
           "hurt"
          ],
          [
-          "air",
+          "air#2",
           "yell"
          ]
         ]
@@ -1248,10 +1242,11 @@
         "px": 270,
         "col": "good",
         "pop": 1,
-        "at": "air"
+        "at": "air#2"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   }
@@ -1260,5 +1255,6 @@
   "audio": "st-basket-s1.terrace.mp3",
   "words": "st-basket-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

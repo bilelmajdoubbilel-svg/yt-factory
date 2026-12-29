@@ -240,7 +240,7 @@
   },
   {
    "type": "toon",
-   "narration": "The World Cup final, {2006|two thousand six}. France against Italy. The last game of Zinédine Zidane's life as a player. One to one. Extra time.",
+   "narration": "The World Cup final, {2006|two thousand six}. France against Italy. The last game of Zinédine Zidane's life as a player. One to one. Extra time. Marco Materazzi pulls his shirt. They talk. Zidane walks away. Then he stops. He turns around. And... bam! Right in the chest.",
    "shots": [
     {
      "bg": {
@@ -322,13 +322,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Marco Materazzi pulls his shirt. They talk. Zidane walks away. Then he stops. He turns around. And... bam! Right in the chest.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
@@ -467,7 +461,8 @@
         "at": "bam"
        }
       ]
-     ]
+     ],
+     "at": "marco"
     }
    ]
   },
@@ -689,7 +684,7 @@
   },
   {
    "type": "toon",
-   "narration": "Zidane walks off. Past the golden cup. And Italy becomes world champion.",
+   "narration": "Zidane walks off. Past the golden cup. And Italy becomes world champion. Twenty years later, he's back. As the coach of France! And who comes to his first home game? Italy! Now everybody talks about...",
    "shots": [
     {
      "bg": {
@@ -742,23 +737,17 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Twenty years later, he's back. As the coach of France! And who comes to his first home game? Italy! Now everybody talks about...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "pitch",
       "time": "night"
      },
-     "hit": "italy",
+     "hit": "italy#2",
      "snd": [
       [
        "cc0:stinger-pizzicato-short",
-       "italy",
+       "italy#2",
        0.7
       ]
      ],
@@ -774,7 +763,7 @@
           "cross"
          ],
          [
-          "italy",
+          "italy#2",
           "shrug"
          ]
         ],
@@ -784,7 +773,7 @@
           "focus"
          ],
          [
-          "italy",
+          "italy#2",
           "smug"
          ]
         ]
@@ -796,7 +785,7 @@
         "x": 240,
         "s": 1.03,
         "flip": 1,
-        "at": "italy",
+        "at": "italy#2",
         "slide": "r",
         "pose": "hips",
         "face": "worry"
@@ -812,7 +801,7 @@
         "col": "cap",
         "pop": 1,
         "at": "twenty",
-        "to": "italy"
+        "to": "italy#2"
        }
       ],
       [
@@ -824,10 +813,11 @@
         "px": 240,
         "col": "bad",
         "pop": 1,
-        "at": "italy"
+        "at": "italy#2"
        }
       ]
-     ]
+     ],
+     "at": "twenty"
     }
    ]
   }
@@ -836,5 +826,6 @@
   "audio": "st-zidane-s1.terrace.mp3",
   "words": "st-zidane-s1.terrace.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

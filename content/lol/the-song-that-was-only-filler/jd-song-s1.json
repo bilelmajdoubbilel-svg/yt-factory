@@ -415,7 +415,7 @@
   },
   {
    "type": "toon",
-   "narration": "Somebody needs music. Now! So they put on one track. It ends. The screen's still black. So: again.",
+   "narration": "Somebody needs music. Now! So they put on one track. It ends. The screen's still black. So: again. And again. And again. For almost two hours! The same song, in a loop.",
    "shots": [
     {
      "bg": {
@@ -506,13 +506,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And again. And again. For almost two hours! The same song, in a loop.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -521,12 +515,12 @@
      "snd": [
       [
        "cc0:tick-soft",
-       "again",
+       "again#2",
        0.9
       ],
       [
        "cc0:tick-soft",
-       "again#2",
+       "again#3",
        0.9
       ],
       [
@@ -596,7 +590,8 @@
         "at": "almost"
        }
       ]
-     ]
+     ],
+     "at": "and"
     }
    ]
   },
@@ -894,5 +889,6 @@
   "audio": "jd-song-s1.shoutcast.mp3",
   "words": "jd-song-s1.shoutcast.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 7
 }

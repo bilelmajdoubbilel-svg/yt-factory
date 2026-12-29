@@ -240,7 +240,7 @@
   },
   {
    "type": "toon",
-   "narration": "North Wilkesboro. The big races moved away in 1996. But racing legend Dale Earnhardt Junior can't let it go. His idea: if the track is dying, let's at least save it in a computer!",
+   "narration": "North Wilkesboro. The big races moved away in 1996. But racing legend Dale Earnhardt Junior can't let it go. His idea: if the track is dying, let's at least save it in a computer! He calls his friends. In terrible weather, they pull weeds out of the asphalt, so that scanners can copy every bump and every crack.",
    "shots": [
     {
      "bg": {
@@ -334,14 +334,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "NORTH CAROLINA, 2019"
-  },
-  {
-   "type": "toon",
-   "narration": "He calls his friends. In terrible weather, they pull weeds out of the asphalt, so that scanners can copy every bump and every crack.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "track",
@@ -450,9 +443,11 @@
         "at": "scanners"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
-   ]
+   ],
+   "when": "NORTH CAROLINA, 2019"
   },
   {
    "type": "toon",
@@ -579,7 +574,7 @@
   },
   {
    "type": "toon",
-   "narration": "Three years after the weeds, the gates open. Twenty thousand people. Sold out!",
+   "narration": "Three years after the weeds, the gates open. Twenty thousand people. Sold out! And in 2023, NASCAR is back, with the All-Star Race. So next time somebody asks you to pull weeds: think big!",
    "shots": [
     {
      "bg": {
@@ -653,13 +648,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And in 2023, NASCAR is back, with the All-Star Race. So next time somebody asks you to pull weeds: think big!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "track"
@@ -684,7 +673,7 @@
           "cheer"
          ],
          [
-          "weeds",
+          "weeds#2",
           "point"
          ]
         ],
@@ -698,7 +687,7 @@
         "y": 0,
         "s": 1.1,
         "n": 3,
-        "at": "weeds"
+        "at": "weeds#2"
        }
       ],
       [
@@ -708,7 +697,7 @@
         "y": 0,
         "s": 1.0,
         "at": "all-star",
-        "to": "weeds",
+        "to": "weeds#2",
         "pop": 1
        }
       ],
@@ -737,7 +726,8 @@
         "at": "think"
        }
       ]
-     ]
+     ],
+     "at": "and"
     }
    ]
   }
@@ -746,5 +736,6 @@
   "audio": "bc-wilkes-s1.couch.mp3",
   "words": "bc-wilkes-s1.couch.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

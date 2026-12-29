@@ -346,7 +346,7 @@
   },
   {
    "type": "toon",
-   "narration": "The rule is simple. Every team has a big crystal in its base. Whoever breaks the other one first, wins.",
+   "narration": "The rule is simple. Every team has a big crystal in its base. Whoever breaks the other one first, wins. Now both bases are nearly gone. The enemies march in, to finish Fnatic. And xPeke? He teleports... right next to their crystal!",
    "shots": [
     {
      "bg": {
@@ -424,13 +424,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Now both bases are nearly gone. The enemies march in, to finish Fnatic. And xPeke? He teleports... right next to their crystal!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -506,7 +500,8 @@
         "at": "finish"
        }
       ]
-     ]
+     ],
+     "at": "now"
     },
     {
      "at": "teleports",
@@ -573,7 +568,7 @@
   },
   {
    "type": "toon",
-   "narration": "Two enemies run back. They throw everything at him! He hits, and jumps. Hits, and jumps. Left, right, left!",
+   "narration": "Two enemies run back. They throw everything at him! He hits, and jumps. Hits, and jumps. Left, right, left! And then... boom! The crystal is gone. Fnatic wins! With a player who was almost dead. Since that day, gamers call that trick an xPeke! So what do you do, when...",
    "shots": [
     {
      "bg": {
@@ -753,13 +748,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And then... boom! The crystal is gone. Fnatic wins! With a player who was almost dead.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -859,14 +848,9 @@
         "at": "wins"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Since that day, gamers call that trick an xPeke! So what do you do, when...",
-   "shots": [
+     ],
+     "at": "and#3"
+    },
     {
      "bg": {
       "place": "plain",
@@ -923,7 +907,8 @@
         "at": "xpeke"
        }
       ]
-     ]
+     ],
+     "at": "since"
     },
     {
      "at": "so",
@@ -973,5 +958,6 @@
   "audio": "jd-backdoor-s1.shoutcast.mp3",
   "words": "jd-backdoor-s1.shoutcast.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

@@ -314,7 +314,7 @@
   },
   {
    "type": "toon",
-   "narration": "When he finally gets to Chicago? He sits on the bench. Twenty-five games in two years. Then they trade him, for another goalie.",
+   "narration": "When he finally gets to Chicago? He sits on the bench. Twenty-five games in two years. Then they trade him, for another goalie. Big mistake! In Buffalo, he does this. He flops. He rolls. He flies. Nothing goes in! Twice, he's the most valuable player in the whole league. No other goalie ever did that.",
    "shots": [
     {
      "bg": {
@@ -386,13 +386,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Big mistake! In Buffalo, he does this. He flops. He rolls. He flies. Nothing goes in!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink",
@@ -565,14 +559,9 @@
         "at": "nothing"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Twice, he's the most valuable player in the whole league. No other goalie ever did that.",
-   "shots": [
+     ],
+     "at": "big"
+    },
     {
      "bg": {
       "place": "rink"
@@ -631,13 +620,14 @@
         "at": "valuable"
        }
       ]
-     ]
+     ],
+     "at": "twice"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And the Olympics, {1998|nineteen ninety-eight}? Five Canadians get a free shot. No. No. No. No. No. A few days later, he has the gold medal.",
+   "narration": "And the Olympics, {1998|nineteen ninety-eight}? Five Canadians get a free shot. No. No. No. No. No. A few days later, he has the gold medal. So, check your mail. Maybe...",
    "shots": [
     {
      "bg": {
@@ -792,13 +782,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So, check your mail. Maybe...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -836,7 +820,8 @@
         "at": "mail"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -845,5 +830,6 @@
   "audio": "ti-hasek-s1.rinkside.mp3",
   "words": "ti-hasek-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

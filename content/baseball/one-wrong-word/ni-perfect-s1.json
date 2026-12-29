@@ -327,7 +327,7 @@
   },
   {
    "type": "toon",
-   "narration": "One more, and it's a perfect game. The rarest thing in baseball. Until that day? Only twenty.",
+   "narration": "One more, and it's a perfect game. The rarest thing in baseball. Until that day? Only twenty. A little ground ball. Galarraga runs to first, catches the throw... out! By a whole step! But the umpire says: safe.",
    "shots": [
     {
      "bg": {
@@ -391,13 +391,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "A little ground ball. Galarraga runs to first, catches the throw... out! By a whole step! But the umpire says: safe.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
@@ -583,7 +577,8 @@
         "at": "safe"
        }
       ]
-     ]
+     ],
+     "at": "a#2"
     }
    ]
   },
@@ -957,5 +952,6 @@
   "audio": "ni-perfect-s1.bleacher.mp3",
   "words": "ni-perfect-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

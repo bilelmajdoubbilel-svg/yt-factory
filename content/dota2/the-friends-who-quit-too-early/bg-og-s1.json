@@ -251,7 +251,7 @@
   },
   {
    "type": "toon",
-   "narration": "And one list, puts them dead last! The game: Dota two. The player: Notail, from the team OG. Then two of his guys leave. For a rival!",
+   "narration": "And one list, puts them dead last! The game: Dota two. The player: Notail, from the team OG. Then two of his guys leave. For a rival! The biggest tournament of the year is close. And he doesn't even have a full team!",
    "shots": [
     {
      "bg": {
@@ -369,14 +369,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "MAY 2018"
-  },
-  {
-   "type": "toon",
-   "narration": "The biggest tournament of the year is close. And he doesn't even have a full team!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -459,9 +452,11 @@
         "at": "full"
        }
       ]
-     ]
+     ],
+     "at": "the#4"
     }
-   ]
+   ],
+   "when": "MAY 2018"
   },
   {
    "type": "toon",
@@ -551,7 +546,7 @@
   },
   {
    "type": "toon",
-   "narration": "One ranking puts them last! But they win. And win. Until they meet the old friends.",
+   "narration": "One ranking puts them last! But they win. And win. Until they meet the old friends. Two to one. The old friends are out! And the final? One to two down. They turn it around. World champions!",
    "shots": [
     {
      "bg": {
@@ -640,13 +635,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Two to one. The old friends are out! And the final? One to two down. They turn it around. World champions!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "esport"
@@ -700,7 +689,8 @@
         "at": "two"
        }
       ]
-     ]
+     ],
+     "at": "two"
     },
     {
      "at": "final",
@@ -774,7 +764,7 @@
        {
         "v": [
          [
-          "one",
+          "one#2",
           1
          ],
          [
@@ -786,7 +776,7 @@
         "x": 0,
         "y": -1110,
         "px": 290,
-        "at": "one",
+        "at": "one#2",
         "hold": 1,
         "col": "good"
        }
@@ -928,5 +918,6 @@
   "audio": "bg-og-s1.tavern.mp3",
   "words": "bg-og-s1.tavern.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

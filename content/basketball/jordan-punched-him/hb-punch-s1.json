@@ -220,7 +220,7 @@
   },
   {
    "type": "toon",
-   "narration": "Because he hit back! Jordan is back from baseball, and he's angry. In training, he shouts at everybody.",
+   "narration": "Because he hit back! Jordan is back from baseball, and he's angry. In training, he shouts at everybody. Steve Kerr is small and quiet. But today, he shouts back. They push. They fight. And then, a black eye!",
    "shots": [
     {
      "bg": {
@@ -278,14 +278,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1995"
-  },
-  {
-   "type": "toon",
-   "narration": "Steve Kerr is small and quiet. But today, he shouts back. They push. They fight. And then, a black eye!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -344,7 +337,7 @@
           "stand"
          ],
          [
-          "shouts",
+          "shouts#2",
           "yell"
          ],
          [
@@ -362,7 +355,7 @@
           "shy"
          ],
          [
-          "shouts",
+          "shouts#2",
           "yell"
          ],
          [
@@ -381,7 +374,7 @@
         "px": 290,
         "col": "cap",
         "pop": 1,
-        "at": "shouts",
+        "at": "shouts#2",
         "to": "push"
        }
       ],
@@ -397,9 +390,11 @@
         "at": "black"
        }
       ]
-     ]
+     ],
+     "at": "steve"
     }
-   ]
+   ],
+   "when": "1995"
   },
   {
    "type": "toon",
@@ -497,7 +492,7 @@
   },
   {
    "type": "toon",
-   "narration": "Two years later. The NBA Finals. The last seconds. The whole world knows, Jordan will shoot. But no! He passes. To who?",
+   "narration": "Two years later. The NBA Finals. The last seconds. The whole world knows, Jordan will shoot. But no! He passes. To who? Steve Kerr! He shoots. And Chicago is champion!",
    "shots": [
     {
      "bg": {
@@ -606,13 +601,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Steve Kerr! He shoots. And Chicago is champion!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "arena",
@@ -715,7 +704,8 @@
         "at": "and"
        }
       ]
-     ]
+     ],
+     "at": "steve"
     }
    ]
   },
@@ -780,5 +770,6 @@
   "audio": "hb-punch-s1.narrator.mp3",
   "words": "hb-punch-s1.narrator.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }
