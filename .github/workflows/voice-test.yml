@@ -1,0 +1,19 @@
+name: voice-test
+on:
+  push:
+    branches: [voice-hear]
+jobs:
+  hear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        i: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg && pip install -q numpy soundfile faster-whisper
+      - run: python pipeline/hear.py ${{ matrix.i }} 5
