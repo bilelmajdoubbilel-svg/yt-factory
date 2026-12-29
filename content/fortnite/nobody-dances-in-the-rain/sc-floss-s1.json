@@ -5,58 +5,735 @@
  "id": "sc-floss-s1",
  "title": "NINJA Tells Times Square to DANCE. Nobody Moves! #shorts",
  "summary": "New Year's Eve 2018. Ninja stands on a stage in Times Square, in the rain, and wants a million people to do the Fortnite floss. Hardly anybody moves. The next morning he gives the world some advice.",
- "tags": ["ninja", "times square", "new year's eve", "floss dance", "fortnite", "fail", "2018", "fortnite stories"],
+ "tags": [
+  "ninja",
+  "times square",
+  "new year's eve",
+  "floss dance",
+  "fortnite",
+  "fail",
+  "2018",
+  "fortnite stories"
+ ],
  "sources": [
   "The stage, the quote, the tweet, the memes (Know Your Meme): https://knowyourmeme.com/memes/events/ninjas-times-square-floss-fail",
   "The rain and the crowd (ComicBook): https://comicbook.com/gaming/news/fortnites-ninja-new-years-floss-dance-fail"
  ],
- "thumbnail": {"words": [["DANCE!", "white"], ["NOBODY MOVES", "yellow"]], "colors": ["#22306A", "#04081C"], "items": [["ni", {"x": -140, "s": 0.94, "pose": "cheer", "face": "scream"}], ["c1", {"x": 205, "y": -260, "s": 0.5, "pose": "cross", "face": "flat"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "DANCE!",
+    "white"
+   ],
+   [
+    "NOBODY MOVES",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#22306A",
+   "#04081C"
+  ],
+  "items": [
+   [
+    "ni",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "cheer",
+     "face": "scream"
+    }
+   ],
+   [
+    "c1",
+    {
+     "x": 205,
+     "y": -260,
+     "s": 0.5,
+     "pose": "cross",
+     "face": "flat"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ni": {"base": "man", "c1": "#3A8FD0", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.12},
-  "c1": {"base": "man", "c1": "#4A5268", "skin": 0, "hairc": 0, "hv": 0, "hat": "toque", "capc": "#C2322B", "s": 1.0},
-  "c2": {"base": "woman", "c1": "#6A4A8A", "skin": 2, "hairc": 1, "hv": 0, "long": 2, "hat": "toque", "capc": "#3FA05A", "s": 0.98},
-  "c3": {"base": "man", "c1": "#7A5A3A", "skin": 4, "hairc": 1, "hv": 0, "hat": "toque", "capc": "#3A5BC2", "s": 1.0}
+  "ni": {
+   "base": "man",
+   "c1": "#3A8FD0",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "s": 1.12
+  },
+  "c1": {
+   "base": "man",
+   "c1": "#4A5268",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "hat": "toque",
+   "capc": "#C2322B",
+   "s": 1.0
+  },
+  "c2": {
+   "base": "woman",
+   "c1": "#6A4A8A",
+   "skin": 2,
+   "hairc": 1,
+   "hv": 0,
+   "long": 2,
+   "hat": "toque",
+   "capc": "#3FA05A",
+   "s": 0.98
+  },
+  "c3": {
+   "base": "man",
+   "c1": "#7A5A3A",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 0,
+   "hat": "toque",
+   "capc": "#3A5BC2",
+   "s": 1.0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A million people. One stage. One famous gamer, yelling: everybody dance! And... nothing.", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "hit": "nothing", "one": 1, "snd": [["crowd", "million", 0.6], ["cc0:downlifter-2s", "nothing", 0.8]], "items": [
-     ["ni", {"x": 0, "y": -330, "s": 0.95, "pose": [[0, "up"], ["dance", "dip"], ["dance+.5", "cheer"], ["nothing", "omg"]], "face": [[0, "scream"], ["nothing", "shock"]]}],
-     ["rain", {}],
-     ["c1", {"x": -280, "y": 60, "s": 1.0, "pose": "cross", "face": "flat"}],
-     ["c2", {"x": 20, "y": 80, "s": 0.98, "pose": "stand", "face": "tired"}],
-     ["c3", {"x": 300, "y": 60, "s": 1.0, "flip": 1, "pose": "cross", "face": "flat"}],
-     ["text", {"s": "EVERYBODY DANCE!", "x": 0, "y": -1110, "px": 145, "col": "good", "pop": 1, "at": "everybody", "to": "nothing"}],
-     ["text", {"s": "NOTHING.", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "nothing"}]]}]},
-  {"type": "toon", "narration": "It's New Year's Eve in Times Square. Ninja, the biggest Fortnite star in the world, is live for twelve hours. And he has a dream: a million people doing the floss. At the same time!", "when": "NEW YORK, DECEMBER 31, 2018", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "one": 1, "snd": [["crowd", "live", 0.6], ["cc0:riser-short-2s", "dream", 0.7]], "items": [
-     ["ni", {"x": 0, "s": 1.2, "pose": [[0, "wave"], ["dream", "up"], ["floss", "dip"], ["floss+.4", "cheer"], ["floss+.8", "dip"]], "face": [[0, "happy"], ["dream", "scream"]]}],
-     ["firework", {"x": -280, "y": -900, "s": 0.6, "at": "dream"}],
-     ["firework", {"x": 290, "y": -860, "s": 0.6, "at": "floss"}],
-     ["text", {"s": "12 HOURS LIVE!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "twelve", "to": "million"}],
-     ["text", {"s": "1,000,000!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "million", "to": "floss"}],
-     ["text", {"s": "FLOSS!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "floss"}]]}]},
-  {"type": "toon", "narration": "There's just one problem. It's raining. Everybody's been standing there for hours. They're wet, they're cold, and they can't really move. And now some guy wants them to swing their hips?", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "one": 1, "snd": [["cc0:error-1", "raining", 0.5], ["cc0:question", "swing", 0.7]], "items": [
-     ["rain", {}],
-     ["c1", {"x": -270, "s": 1.06, "pose": [[0, "shiver"], ["swing", "cross"]], "face": [[0, "tired"], ["swing", "angry"]]}],
-     ["c2", {"x": 10, "s": 1.02, "pose": [[0, "shiver"], ["swing", "shrug"]], "face": [[0, "sad"], ["swing", "shock"]]}],
-     ["c3", {"x": 290, "s": 1.06, "flip": 1, "pose": [[0, "shiver"], ["swing", "cross"]], "face": [[0, "tired"], ["swing", "flat"]]}],
-     ["text", {"s": "RAIN.", "x": 0, "y": -1110, "px": 350, "col": "cap", "pop": 1, "at": "raining", "to": "cold"}],
-     ["text", {"s": "COLD.", "x": 0, "y": -1110, "px": 350, "col": "cap", "pop": 1, "at": "cold", "to": "swing"}],
-     ["text", {"s": "DANCE? NO.", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "swing"}]]}]},
-  {"type": "toon", "narration": "Ninja yells: I'm not seeing enough movement! Oh my God! A few people wiggle a little. The rest just look at him. And the whole internet is watching.", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "hit": "movement", "one": 1, "snd": [["whistle", "yells", 0.4], ["cc0:error-3", "internet", 0.7]], "items": [
-     ["rain", {}],
-     ["ni", {"x": -150, "s": 1.16, "pose": [[0, "yell"], ["wiggle", "think"], ["internet", "omg"]], "face": [[0, "yell"], ["wiggle", "worry"], ["internet", "shock"]]}],
-     ["c2", {"x": 270, "s": 1.04, "flip": 1, "pose": [[0, "stand"], ["wiggle", "dip"], ["rest", "cross"]], "face": [[0, "flat"], ["wiggle", "tired"], ["rest", "flat"]]}],
-     ["text", {"s": "MOVE!!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "movement", "to": "wiggle"}],
-     ["text", {"s": "WIGGLE...", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "wiggle", "to": "internet"}],
-     ["text", {"s": "OH NO.", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "internet"}]]}]},
-  {"type": "toon", "narration": "The next morning, he writes some advice for all of us: don't try to get one million New Yorkers to dance in the rain on New Year's. Trust me. And honestly? I do.", "shots": [
-    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:send-whoosh-up", "writes", 0.7], ["cc0:stinger-pizzicato-short", "trust", 0.8]], "items": [
-     ["smart", {"x": 200, "y": -400, "z": 1.3, "s": "TRUST ME", "px": 58}],
-     ["ni", {"x": -200, "s": 1.14, "pose": [[0, "phone"], ["trust", "shrug"]], "face": [[0, "tired"], ["trust", "shy"]]}],
-     ["text", {"s": "GOOD ADVICE!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "advice", "to": "trust"}],
-     ["text", {"s": "TRUST ME.", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "trust"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A million people. One stage. One famous gamer, yelling: everybody dance! And... nothing.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "nothing",
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "million",
+       0.6
+      ],
+      [
+       "cc0:downlifter-2s",
+       "nothing",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ni",
+       {
+        "x": 0,
+        "y": -330,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "dance",
+          "dip"
+         ],
+         [
+          "dance+.5",
+          "cheer"
+         ],
+         [
+          "nothing",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "nothing",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "rain",
+       {}
+      ],
+      [
+       "c1",
+       {
+        "x": -280,
+        "y": 60,
+        "s": 1.0,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 20,
+        "y": 80,
+        "s": 0.98,
+        "pose": "stand",
+        "face": "tired"
+       }
+      ],
+      [
+       "c3",
+       {
+        "x": 300,
+        "y": 60,
+        "s": 1.0,
+        "flip": 1,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERYBODY DANCE!",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "good",
+        "pop": 1,
+        "at": "everybody",
+        "to": "nothing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING.",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's New Year's Eve in Times Square. Ninja, the biggest Fortnite star in the world, is live for twelve hours. And he has a dream: a million people doing the floss. At the same time!",
+   "when": "NEW YORK, DECEMBER 31, 2018",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "live",
+       0.6
+      ],
+      [
+       "cc0:riser-short-2s",
+       "dream",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ni",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "dream",
+          "up"
+         ],
+         [
+          "floss",
+          "dip"
+         ],
+         [
+          "floss+.4",
+          "cheer"
+         ],
+         [
+          "floss+.8",
+          "dip"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "dream",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "firework",
+       {
+        "x": -280,
+        "y": -900,
+        "s": 0.6,
+        "at": "dream"
+       }
+      ],
+      [
+       "firework",
+       {
+        "x": 290,
+        "y": -860,
+        "s": 0.6,
+        "at": "floss"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "12 HOURS LIVE!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "twelve",
+        "to": "million"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1,000,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "million",
+        "to": "floss"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FLOSS!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "floss"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "There's just one problem. It's raining. Everybody's been standing there for hours. They're wet, they're cold, and they can't really move. And now some guy wants them to swing their hips?",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-1",
+       "raining",
+       0.5
+      ],
+      [
+       "cc0:question",
+       "swing",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "rain",
+       {}
+      ],
+      [
+       "c1",
+       {
+        "x": -270,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "shiver"
+         ],
+         [
+          "swing",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "swing",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 10,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "shiver"
+         ],
+         [
+          "swing",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "swing",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "c3",
+       {
+        "x": 290,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shiver"
+         ],
+         [
+          "swing",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "swing",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RAIN.",
+        "x": 0,
+        "y": -1110,
+        "px": 350,
+        "col": "cap",
+        "pop": 1,
+        "at": "raining",
+        "to": "cold"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COLD.",
+        "x": 0,
+        "y": -1110,
+        "px": 350,
+        "col": "cap",
+        "pop": 1,
+        "at": "cold",
+        "to": "swing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DANCE? NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "swing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Ninja yells: I'm not seeing enough movement! Oh my God! A few people wiggle a little. The rest just look at him. And the whole internet is watching.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "movement",
+     "one": 1,
+     "snd": [
+      [
+       "whistle",
+       "yells",
+       0.4
+      ],
+      [
+       "cc0:error-3",
+       "internet",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "rain",
+       {}
+      ],
+      [
+       "ni",
+       {
+        "x": -150,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "wiggle",
+          "think"
+         ],
+         [
+          "internet",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "wiggle",
+          "worry"
+         ],
+         [
+          "internet",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 270,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "wiggle",
+          "dip"
+         ],
+         [
+          "rest",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "wiggle",
+          "tired"
+         ],
+         [
+          "rest",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MOVE!!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "movement",
+        "to": "wiggle"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WIGGLE...",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "wiggle",
+        "to": "internet"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "internet"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The next morning, he writes some advice for all of us: don't try to get one million New Yorkers to dance in the rain on New Year's. Trust me. And honestly? I do.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#3A2618"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:send-whoosh-up",
+       "writes",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "trust",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "smart",
+       {
+        "x": 200,
+        "y": -400,
+        "z": 1.3,
+        "s": "TRUST ME",
+        "px": 58
+       }
+      ],
+      [
+       "ni",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "trust",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "trust",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOOD ADVICE!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "advice",
+        "to": "trust"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRUST ME.",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "trust"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "sc-floss-s1.dropin.mp3",
+  "words": "sc-floss-s1.dropin.words.json",
+  "tempo": 1.0
+ },
+ "shape": 5
 }
