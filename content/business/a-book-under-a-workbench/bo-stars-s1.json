@@ -1,0 +1,80 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-stars-s1",
+ "title": "Why a TIRE Company Gives RESTAURANTS Stars! #shorts",
+ "summary": "Michelin sells tires. In a France with fewer than 3,000 cars the brothers gave away a free travel guide so people would drive more, until one of them found it propping up a workbench.",
+ "tags": ["michelin", "michelin star", "restaurants", "tires", "business stories", "marketing", "true story"],
+ "sources": [
+  "Fewer than 3,000 cars, the free guide with maps and how to change a tire, the workbench, seven francs, the stars of 1926 and 1931, anonymous inspectors (Michelin Guide): https://guide.michelin.com/th/en/history-of-the-michelin-guide-th",
+  "Two brothers, Clermont-Ferrand 1889, 'man only truly respects what he pays for' (Michelin Guide): https://guide.michelin.com/dk/en/about-us"
+ ],
+ "thumbnail": {"words": [["TIRES", "white"], ["GIVE STARS?!", "yellow"]], "colors": ["#C2322B", "#3A0806"], "items": [["ch", {"x": -140, "s": 0.92, "pose": "omg", "face": "shock"}], ["group", {"x": 205, "y": -520, "s": 1.1, "items": [["patch", {"x": 0, "y": -150, "w": 161.2, "h": 161.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 150, "h": 150, "col": "#2E3038"}], ["patch", {"x": 0, "y": -150, "w": 125.2, "h": 125.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 122, "h": 122, "col": "#4A4D58"}], ["patch", {"x": 0, "y": -150, "w": 88.8, "h": 88.8, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 84, "h": 84, "col": "#D8DCE6"}], ["patch", {"x": 0, "y": -150, "w": 34.8, "h": 34.8, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 30, "h": 30, "col": "#8E95A8"}]]}]]},
+ "cast": {
+  "an": {"base": "suit", "c1": "#3E4A7A", "tie": "#F2B632", "skin": 0, "hairc": 0, "hv": 0, "beard": 1, "s": 1.08},
+  "ed": {"base": "suit", "c1": "#7A3A2E", "tie": "#5AC8F0", "skin": 0, "hairc": 3, "hv": 0, "tash": 1, "s": 1.04},
+  "ch": {"base": "man", "c1": "#F4F6FB", "leg": "#26232F", "hat": "toque", "skin": 1, "hairc": 1, "hv": 0},
+  "wk": {"base": "man2", "c1": "#4A5E9A", "skin": 0, "hairc": 5, "hv": 0, "hat": "cap"},
+  "in": {"base": "suit", "c1": "#26232F", "tie": "#26232F", "skin": 0, "hairc": 3, "hv": 0, "hat": "fedora", "glasses": 2}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The most famous stars for restaurants... come from a company, that sells tires!", "shots": [
+    {"bg": {"place": "room", "wall": "#7A2F3E", "floor": "#3A1A1E"}, "hit": "tires", "one": 1, "snd": [["cc0:bell-ding", "stars", 0.7], ["cc0:stinger-hit-short", "tires", 0.8]], "items": [
+     ["ch", {"x": -200, "s": 1.14, "pose": [[0, "cheer"], ["tires", "omg"]], "face": [[0, "happy"], ["tires", "shock"]]}],
+     ["star", {"x": 200, "y": -720, "s": 1.0, "at": "stars", "to": "tires"}],
+     ["group", {"x": 220, "y": -430, "s": 1.35, "items": [["patch", {"x": 0, "y": -150, "w": 161.2, "h": 161.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 150, "h": 150, "col": "#2E3038"}], ["patch", {"x": 0, "y": -150, "w": 125.2, "h": 125.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 122, "h": 122, "col": "#4A4D58"}], ["patch", {"x": 0, "y": -150, "w": 88.8, "h": 88.8, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 84, "h": 84, "col": "#D8DCE6"}], ["patch", {"x": 0, "y": -150, "w": 34.8, "h": 34.8, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 30, "h": 30, "col": "#8E95A8"}]], "at": "tires", "pop": 1}],
+     ["text", {"s": "STARS!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "stars", "to": "tires"}],
+     ["text", {"s": "TIRES?!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "tires"}]]}]},
+  {"type": "toon", "narration": "Two brothers sell tires. One problem: in all of France, there are fewer than three thousand cars. Who will buy tires?!", "when": "FRANCE, AROUND 1900", "shots": [
+    {"bg": {"place": "road", "time": "day", "snow": 0}, "one": 1, "snd": [["whistle", "fewer", 0.4], ["cc0:error-2", "who", 0.7]], "items": [
+     ["car", {"x": [["start", 900], ["fewer", 260], ["end", 120]], "y": -40, "s": 0.9}],
+     ["an", {"x": -300, "s": 1.08, "pose": [[0, "arms"], ["who", "shrug"]], "face": [[0, "happy"], ["who", "worry"]]}],
+     ["ed", {"x": -60, "s": 1.04, "pose": [[0, "hold"], ["who", "omg"]], "face": [[0, "happy"], ["who", "shock"]]}],
+     ["group", {"x": -180, "y": -60, "s": 0.6, "items": [["patch", {"x": 0, "y": -150, "w": 161.2, "h": 161.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 150, "h": 150, "col": "#2E3038"}], ["patch", {"x": 0, "y": -150, "w": 125.2, "h": 125.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 122, "h": 122, "col": "#4A4D58"}], ["patch", {"x": 0, "y": -150, "w": 88.8, "h": 88.8, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 84, "h": 84, "col": "#D8DCE6"}], ["patch", {"x": 0, "y": -150, "w": 34.8, "h": 34.8, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 30, "h": 30, "col": "#8E95A8"}]]}],
+     ["text", {"s": "3,000 CARS", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "fewer", "to": "who"}],
+     ["text", {"s": "OH NO!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "who"}]]}]},
+  {"type": "toon", "narration": "So they think: people must drive more! And give away a little red book. For free. With maps, how to change a tire, and where to eat.", "shots": [
+    {"bg": {"place": "office"}, "hit": "book", "one": 1, "snd": [["cc0:pop-1", "book", 0.8], ["cc0:page-turn", "maps", 0.7]], "items": [
+     ["an", {"x": -240, "s": 1.12, "pose": [[0, "think"], ["give", "hold"]], "face": [[0, "focus"], ["give", "happy"]]}],
+     ["group", {"x": 120, "y": -330, "s": 1.3, "items": [["stage", {"x": 0, "y": 0, "w": 250, "h": 330, "col": "#C2322B"}], ["stage", {"x": -108, "y": 0, "w": 34, "h": 330, "col": "#8E1F1A"}], ["stage", {"x": 18, "y": -215, "w": 150, "h": 60, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -120, "w": 150, "h": 14, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -90, "w": 110, "h": 14, "col": "#F4E6C8"}]], "at": "book", "pop": 1}],
+     ["text", {"s": "DRIVE MORE!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "more", "to": "book"}],
+     ["text", {"s": "FREE!", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "free", "to": "maps"}],
+     ["text", {"s": "MAPS!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "maps", "to": "change"}],
+     ["text", {"s": "TIRES!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "change", "to": "eat"}],
+     ["text", {"s": "FOOD!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "eat"}]]}]},
+  {"type": "toon", "narration": "Then André visits a garage. And what does he see? His lovely books... are holding up a workbench!", "shots": [
+    {"bg": {"place": "factory"}, "hit": "books", "one": 1, "snd": [["cc0:stinger-hit-short", "books", 0.8]], "items": [
+     ["table", {"x": 130, "y": -150, "w": 480, "h": 250}],
+     ["group", {"x": -60, "y": 0, "s": 0.44, "items": [["stage", {"x": 0, "y": 0, "w": 250, "h": 330, "col": "#C2322B"}], ["stage", {"x": -108, "y": 0, "w": 34, "h": 330, "col": "#8E1F1A"}], ["stage", {"x": 18, "y": -215, "w": 150, "h": 60, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -120, "w": 150, "h": 14, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -90, "w": 110, "h": 14, "col": "#F4E6C8"}]], "r": 0}],
+     ["group", {"x": 190, "y": 0, "s": 0.44, "items": [["stage", {"x": 0, "y": 0, "w": 250, "h": 330, "col": "#C2322B"}], ["stage", {"x": -108, "y": 0, "w": 34, "h": 330, "col": "#8E1F1A"}], ["stage", {"x": 18, "y": -215, "w": 150, "h": 60, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -120, "w": 150, "h": 14, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -90, "w": 110, "h": 14, "col": "#F4E6C8"}]]}],
+     ["wk", {"x": 330, "s": 1.0, "flip": 1, "pose": "shrug", "face": "happy"}],
+     ["an", {"x": -300, "s": 1.12, "pose": [[0, "walk"], ["books", "omg"]], "face": [[0, "happy"], ["books", "scream"]]}],
+     ["text", {"s": "", "x": 0, "y": -1110, "px": 10, "col": "cap", "pop": 1, "at": "holding"}],
+     ["text", {"s": "MY BOOKS!!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "books"}]]}]},
+  {"type": "toon", "narration": "Free means: worth nothing. So from nineteen twenty, the book costs seven francs. And suddenly, people take it seriously!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#C2322B", "#3A0806"]}, "one": 1, "snd": [["cc0:cash-register-cha-ching", "seven", 0.8]], "items": [
+     ["group", {"x": 0, "y": -300, "s": 1.5, "items": [["stage", {"x": 0, "y": 0, "w": 250, "h": 330, "col": "#C2322B"}], ["stage", {"x": -108, "y": 0, "w": 34, "h": 330, "col": "#8E1F1A"}], ["stage", {"x": 18, "y": -215, "w": 150, "h": 60, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -120, "w": 150, "h": 14, "col": "#F4E6C8"}], ["stage", {"x": 18, "y": -90, "w": 110, "h": 14, "col": "#F4E6C8"}]]}],
+     ["ed", {"x": -330, "s": 1.0, "pose": [[0, "cross"], ["seriously", "cheer"]], "face": [[0, "focus"], ["seriously", "happy"]]}],
+     ["sign", {"x": 90, "y": -80, "post": 0, "s": "7 FRANCS", "px": 100, "col": "#F2B632", "tc": "#26232F", "r": -5, "at": "seven", "pop": 1}],
+     ["text", {"s": "WORTH NOTHING", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "worth", "to": "nineteen"}],
+     ["text", {"s": "NOT FREE!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "costs"}]]}]},
+  {"type": "toon", "narration": "Then come the stars. One, two, three! And inspectors, who eat in secret. Nobody knows who they are.", "shots": [
+    {"bg": {"place": "room", "wall": "#3A2F4E", "floor": "#1E1830"}, "one": 1, "snd": [["cc0:bell-ding", "one", 0.6], ["cc0:bell-ding", "two", 0.6], ["cc0:bell-ding", "three", 0.7]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 420, "h": 260}],
+     ["stage", {"x": 0, "y": -262, "w": 220, "h": 18, "col": "#F4F6FB"}],
+     ["in", {"x": -250, "s": 1.1, "pose": [[0, "stand"], ["inspectors", "think"]], "face": "smug", "at": "inspectors"}],
+     ["ch", {"x": 280, "s": 1.05, "flip": 1, "pose": [[0, "up"], ["nobody", "shrug"]], "face": [[0, "happy"], ["nobody", "worry"]]}],
+     ["star", {"x": -190, "y": -760, "s": 0.6, "at": "one", "pop": 1, "to": "inspectors"}],
+     ["star", {"x": 0, "y": -800, "s": 0.6, "at": "two", "pop": 1, "to": "inspectors"}],
+     ["star", {"x": 190, "y": -760, "s": 0.6, "at": "three", "pop": 1, "to": "inspectors"}],
+     ["text", {"s": "STARS!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "stars", "to": "inspectors"}],
+     ["text", {"s": "TOP SECRET", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "secret"}]]}]},
+  {"type": "toon", "narration": "And all that, just so you'd drive further. And wear out your tires!", "shots": [
+    {"bg": {"place": "road", "time": "dusk", "snow": 0}, "hit": "wear", "one": 1, "snd": [["cc0:success-bell", "wear", 0.8]], "items": [
+     ["car", {"x": [["start", -600], ["end", 300]], "y": -60, "s": 1.0}],
+     ["an", {"x": -60, "s": 1.12, "pose": [[0, "arms"], ["wear", "cheer"]], "face": "smug"}],
+     ["text", {"s": "DRIVE!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "drive", "to": "wear"}],
+     ["text", {"s": "SMART!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "wear"}]]}]}
+ ]
+}

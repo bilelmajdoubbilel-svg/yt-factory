@@ -1,0 +1,75 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-fish-s1",
+ "title": "PINEAPPLE Burger vs FISH: The McDonald's BET! #shorts",
+ "summary": "In 1962 McDonald's boss Ray Kroc bet on a burger with pineapple, and a restaurant owner in Cincinnati bet on fish. On one Friday they sold 6 and 350.",
+ "tags": ["mcdonalds", "filet-o-fish", "ray kroc", "hula burger", "business stories", "fast food", "true story"],
+ "sources": [
+  "75 dollars on Fridays, 87 percent Catholic, 'I don't want my stores stunk up with the smell of fish', 6 to 350, 300 million a year (Smithsonian): https://www.smithsonianmag.com/arts-culture/the-fishy-history-of-the-mcdonalds-filet-o-fish-sandwich-2912/",
+  "The Hula Burger, pineapple and cheese, the final score (McDonald's): https://corporate.mcdonalds.com/corpmcd/our-stories/article/filet_o_fish_journey.html"
+ ],
+ "thumbnail": {"words": [["PINEAPPLE", "yellow"], ["OR FISH?", "white"]], "colors": ["#E0902A", "#3A1A04"], "items": [["ra", {"x": -140, "s": 0.92, "pose": "point", "face": "smug"}], ["group", {"x": 200, "y": -560, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 370, "h": 26, "col": "#F2B632"}], ["stage", {"x": 0, "y": -72, "w": 330, "h": 50, "col": "#FFE066"}], ["patch", {"x": 0, "y": -98, "w": 40, "h": 12, "col": "#C99A2E"}], ["patch", {"x": 0, "y": -150, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -118, "w": 336, "h": 40, "col": "#E0A860"}]]}]]},
+ "cast": {
+  "ra": {"base": "suit", "c1": "#2F4FA8", "tie": "#D8453A", "skin": 0, "hairc": 5, "hv": 0, "s": 1.08},
+  "lo": {"base": "man", "c1": "#F4F6FB", "leg": "#26232F", "hat": "toque", "skin": 0, "hairc": 0, "hv": 0, "s": 1.04},
+  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1, "hv": 1},
+  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0, "hv": 0},
+  "fc": {"base": "man", "c1": "#8E5AD8", "skin": 4, "hairc": 0, "hv": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The boss of McDonald's invents a burger. No meat. With pineapple! And he bets on it.", "shots": [
+    {"bg": {"place": "room", "wall": "#E0B04A", "floor": "#7A3A1E"}, "hit": "pineapple", "one": 1, "snd": [["cc0:pop-1", "pineapple", 0.8], ["cc0:coin-drop", "bets", 0.8]], "items": [
+     ["ra", {"x": -190, "s": 1.14, "pose": [[0, "hold"], ["bets", "point"]], "face": "smug"}],
+     ["group", {"x": 200, "y": -330, "s": 0.95, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 370, "h": 26, "col": "#F2B632"}], ["stage", {"x": 0, "y": -72, "w": 330, "h": 50, "col": "#FFE066"}], ["patch", {"x": 0, "y": -98, "w": 40, "h": 12, "col": "#C99A2E"}], ["patch", {"x": 0, "y": -150, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -118, "w": 336, "h": 40, "col": "#E0A860"}]], "at": "pineapple", "pop": 1}],
+     ["table", {"x": 200, "y": 0, "w": 380, "h": 320}],
+     ["text", {"s": "NO MEAT", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "meat", "to": "pineapple"}],
+     ["text", {"s": "PINEAPPLE?!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "pineapple", "to": "bets"}],
+     ["text", {"s": "I BET!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "bets"}]]}]},
+  {"type": "toon", "narration": "Lou Groen runs a McDonald's in a very Catholic neighborhood. And on Fridays, many people there don't eat meat. So on Fridays, he makes seventy-five dollars. All day!", "when": "CINCINNATI, 1962", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "one": 1, "snd": [["cc0:page-turn", "fridays", 0.7], ["cc0:coin-drop", "seventy-five", 0.8]], "items": [
+     ["store", {"x": 180, "y": -60, "s": 1.0, "col": "#D8453A"}],
+     ["lo", {"x": -250, "s": 1.1, "pose": [[0, "stand"], ["fridays", "shrug"], ["seventy-five", "down"]], "face": [[0, "happy"], ["fridays", "worry"], ["seventy-five", "sad"]]}],
+     ["calendar", {"x": 180, "y": -300, "s": 0.6, "top": "FRI", "a": "", "at": "fridays", "pop": 1}],
+     ["text", {"s": "NO MEAT DAY", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "fridays", "to": "seventy-five"}],
+     ["text", {"s": "$75?!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "seventy-five"}]]}]},
+  {"type": "toon", "narration": "So he invents a sandwich, with fish. And shows it to the big boss, Ray Kroc. Kroc says: I don't want my stores stunk up, with the smell of fish!", "shots": [
+    {"bg": {"place": "office"}, "hit": "stunk", "one": 1, "snd": [["cc0:pop-1", "fish", 0.8], ["cc0:error-3", "stunk", 0.8]], "items": [
+     ["lo", {"x": -230, "s": 1.08, "pose": [[0, "hold"], ["stunk", "down"]], "face": [[0, "happy"], ["stunk", "sad"]]}],
+     ["group", {"x": -20, "y": -470, "s": 0.5, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 390, "h": 56, "col": "#C98A3A"}], ["stage", {"x": 0, "y": -100, "w": 370, "h": 24, "col": "#F2B632"}], ["patch", {"x": 0, "y": -165, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -165, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -124, "w": 336, "h": 42, "col": "#E0A860"}]], "at": "fish", "pop": 1}],
+     ["ra", {"x": 250, "s": 1.12, "flip": 1, "pose": [[0, "cross"], ["stunk", "cover"]], "face": [[0, "flat"], ["stunk", "angry"]]}],
+     ["text", {"s": "FISH!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "fish", "to": "kroc#2"}],
+     ["text", {"s": "IT STINKS!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "stunk"}]]}]},
+  {"type": "toon", "narration": "Besides, he's got a better idea. The Hula Burger! A bun, cheese, and a slice of grilled pineapple.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#F2B632", "#7A3A06"]}, "hit": "hula", "one": 1, "snd": [["cc0:stinger-steel-drums-short", "hula", 0.8]], "items": [
+     ["group", {"x": 0, "y": -250, "s": 1.45, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 370, "h": 26, "col": "#F2B632"}], ["stage", {"x": 0, "y": -72, "w": 330, "h": 50, "col": "#FFE066"}], ["patch", {"x": 0, "y": -98, "w": 40, "h": 12, "col": "#C99A2E"}], ["patch", {"x": 0, "y": -150, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -118, "w": 336, "h": 40, "col": "#E0A860"}]], "at": "hula", "pop": 1}],
+     ["ra", {"x": -330, "s": 1.02, "pose": [[0, "up"], ["hula", "point"]], "face": "smug"}],
+     ["text", {"s": "HULA BURGER", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "hula"}]]}]},
+  {"type": "toon", "narration": "Okay, then: a bet! One Friday. Both on the menu. Whoever sells more, stays.", "shots": [
+    {"bg": {"place": "room", "wall": "#E0B04A", "floor": "#7A3A1E"}, "hit": "bet", "one": 1, "snd": [["cc0:stamp-thud", "bet", 0.8], ["cc0:countdown-beeps-3-2-1", "whoever", 0.6]], "items": [
+     ["lo", {"x": -300, "s": 1.06, "pose": [[0, "cross"], ["both", "hold"]], "face": "focus"}],
+     ["ra", {"x": 300, "s": 1.1, "flip": 1, "pose": [[0, "cross"], ["both", "hold"]], "face": "smug"}],
+     ["table", {"x": 0, "y": 0, "w": 420, "h": 260}],
+     ["group", {"x": -105, "y": -262, "s": 0.52, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 390, "h": 56, "col": "#C98A3A"}], ["stage", {"x": 0, "y": -100, "w": 370, "h": 24, "col": "#F2B632"}], ["patch", {"x": 0, "y": -165, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -165, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -124, "w": 336, "h": 42, "col": "#E0A860"}]], "at": "both", "pop": 1}],
+     ["group", {"x": 105, "y": -262, "s": 0.52, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 370, "h": 26, "col": "#F2B632"}], ["stage", {"x": 0, "y": -72, "w": 330, "h": 50, "col": "#FFE066"}], ["patch", {"x": 0, "y": -98, "w": 40, "h": 12, "col": "#C99A2E"}], ["patch", {"x": 0, "y": -150, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -118, "w": 336, "h": 40, "col": "#E0A860"}]], "at": "both+.2", "pop": 1}],
+     ["text", {"s": "BET!", "x": 0, "y": -1110, "px": 340, "col": "cap", "pop": 1, "at": "bet", "to": "whoever"}],
+     ["text", {"s": "WHO WINS?", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "whoever"}]]}]},
+  {"type": "toon", "narration": "Fish: three hundred and fifty. Pineapple: ... six!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#081C44"]}, "hit": "six", "one": 1, "snd": [["cc0:stinger-win-brass", "three", 0.8], ["cc0:disappear", "six", 0.8]], "items": [
+     ["lo", {"x": -240, "s": 1.12, "pose": [[0, "stand"], ["three", "cheer"]], "face": [[0, "focus"], ["three", "scream"]]}],
+     ["ra", {"x": 250, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["six", "cover"]], "face": [[0, "smug"], ["six", "shy"]]}],
+     ["group", {"x": 20, "y": -40, "s": 0.5, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 370, "h": 26, "col": "#F2B632"}], ["stage", {"x": 0, "y": -72, "w": 330, "h": 50, "col": "#FFE066"}], ["patch", {"x": 0, "y": -98, "w": 40, "h": 12, "col": "#C99A2E"}], ["patch", {"x": 0, "y": -150, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -150, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -118, "w": 336, "h": 40, "col": "#E0A860"}]], "at": "pineapple", "pop": 1}],
+     ["text", {"s": "FISH: 350!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "three", "to": "pineapple"}],
+     ["text", {"s": "PINEAPPLE: 6", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "six"}]]}]},
+  {"type": "toon", "narration": "Later, people eat around three hundred million of them a year. Because the boss knew burgers. But Lou knew his neighbors!", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "one": 1, "snd": [["cc0:coins-clink-sequence", "three", 0.7], ["cc0:success-bell", "lou", 0.7]], "items": [
+     ["lo", {"x": 0, "s": 1.1, "pose": [[0, "arms"], ["neighbors", "wave"]], "face": "happy"}],
+     ["fa", {"x": -340, "s": 0.95, "pose": "hold", "face": "happy"}],
+     ["fb", {"x": 340, "s": 0.95, "flip": 1, "pose": "hold", "face": "happy"}],
+     ["group", {"x": -230, "y": -420, "s": 0.34, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 390, "h": 56, "col": "#C98A3A"}], ["stage", {"x": 0, "y": -100, "w": 370, "h": 24, "col": "#F2B632"}], ["patch", {"x": 0, "y": -165, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -165, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -124, "w": 336, "h": 42, "col": "#E0A860"}]]}],
+     ["group", {"x": 230, "y": -420, "s": 0.34, "items": [["stage", {"x": 0, "y": 0, "w": 340, "h": 60, "col": "#E0A860"}], ["stage", {"x": 0, "y": -52, "w": 390, "h": 56, "col": "#C98A3A"}], ["stage", {"x": 0, "y": -100, "w": 370, "h": 24, "col": "#F2B632"}], ["patch", {"x": 0, "y": -165, "w": 179.2, "h": 69.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -165, "w": 168, "h": 58, "col": "#E0A860"}], ["stage", {"x": 0, "y": -124, "w": 336, "h": 42, "col": "#E0A860"}]]}],
+     ["text", {"s": "300 MILLION!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "three", "to": "lou"}],
+     ["text", {"s": "HI, LOU!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "lou"}]]}]}
+ ]
+}

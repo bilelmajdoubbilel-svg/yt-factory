@@ -1,0 +1,72 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-dexter-s1",
+ "title": "They TRICKED Him Into Selling COAL to a COAL City! #shorts",
+ "summary": "Timothy Dexter was told to ship coal to Newcastle and bed warmers to the Caribbean, and got richer each time, or so the story goes. Then he staged his own funeral.",
+ "tags": ["timothy dexter", "lucky", "history", "merchant", "business stories", "newburyport", "true story"],
+ "sources": [
+  "Coal to Newcastle during a miners' strike, the bed warmers, the funeral, and the biographer who found no record in the custom house books (Amusing Planet): https://www.amusingplanet.com/2025/05/timothy-dexters-curious-business.html",
+  "The merchant of Newburyport, his book without punctuation and the page of punctuation marks (New England Historical Society): https://newenglandhistoricalsociety.com/timothy-dexter-ridiculous-millionaire-sold-coals-newcastle/"
+ ],
+ "thumbnail": {"words": [["COAL TO A", "white"], ["COAL CITY?!", "yellow"]], "colors": ["#6A3AA8", "#1A0A34"], "items": [["ti", {"x": -140, "s": 0.9, "pose": "arms", "face": "smug"}], ["coal", {"x": 205, "y": -330, "s": 1.25}]]},
+ "cast": {
+  "ti": {"base": "suit", "c1": "#6A3AA8", "tie": "#F4F6FB", "skin": 0, "hairc": 5, "hv": 0, "hat": "bicorne", "s": 1.08},
+  "r1": {"base": "suit", "c1": "#2F4A3A", "tie": "#F4F6FB", "skin": 0, "hairc": 3, "hv": 0, "tash": 1},
+  "r2": {"base": "suit", "c1": "#4A3A2E", "tie": "#F4F6FB", "skin": 0, "hairc": 0, "hv": 0, "fat": 1},
+  "mi": {"base": "man2", "c1": "#5A5650", "skin": 0, "hairc": 0, "hv": 0, "hat": "cap"}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He sends a ship full of coal, to a city full of coal. It's a trick! And he gets rich!", "shots": [
+    {"bg": {"place": "sea", "time": "day"}, "hit": "rich", "one": 1, "snd": [["cc0:stinger-hit-short", "trick", 0.7], ["cc0:cash-register-cha-ching", "rich", 0.8]], "items": [
+     ["ship", {"x": [["start", -420], ["end", 180]], "y": -190, "s": 0.95}],
+     ["ti", {"x": -240, "y": 40, "s": 1.1, "pose": [[0, "point"], ["trick", "omg"], ["rich", "cheer"]], "face": [[0, "happy"], ["trick", "shock"], ["rich", "scream"]]}],
+     ["text", {"s": "COAL TO COAL?", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "full#2", "to": "trick"}],
+     ["text", {"s": "A TRICK!", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "trick", "to": "rich"}],
+     ["text", {"s": "RICH!", "x": 0, "y": -1110, "px": 340, "col": "good", "pop": 1, "at": "rich"}]]}]},
+  {"type": "toon", "narration": "Timothy Dexter is a merchant. The fine gentlemen laugh at him. And give him bad advice: sell coal in Newcastle! That's where the coal comes from!", "when": "NEW ENGLAND, 1790s", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "one": 1, "snd": [["crowd", "laugh", 0.4], ["cc0:pop-1", "coal", 0.7]], "items": [
+     ["ti", {"x": -260, "s": 1.12, "pose": [[0, "arms"], ["advice", "think"]], "face": [[0, "happy"], ["advice", "focus"]]}],
+     ["r1", {"x": 100, "s": 1.04, "flip": 1, "pose": [[0, "stand"], ["laugh", "cheer"], ["sell", "point"]], "face": "smug"}],
+     ["r2", {"x": 350, "s": 1.04, "flip": 1, "pose": [[0, "stand"], ["laugh", "cheer"]], "face": "smug"}],
+     ["coal", {"x": -60, "y": 0, "s": 0.8, "at": "coal", "pop": 1}],
+     ["text", {"s": "HA HA HA!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "laugh", "to": "sell"}],
+     ["text", {"s": "SELL COAL!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "sell"}]]}]},
+  {"type": "toon", "narration": "He does it! And when the ship arrives, the miners are on strike. No coal, anywhere! They pay him whatever he wants.", "shots": [
+    {"bg": {"place": "sea", "time": "dusk"}, "hit": "strike", "one": 1, "snd": [["cc0:stamp-thud", "strike", 0.8], ["cc0:coins-handful-2", "pay", 0.8]], "items": [
+     ["ship", {"x": 230, "y": -190, "s": 0.9}],
+     ["mi", {"x": -330, "y": 40, "s": 1.0, "pose": [[0, "cross"]], "face": "angry"}],
+     ["mi", {"x": -140, "y": 40, "s": 1.0, "pose": [[0, "cross"]], "face": "angry"}],
+     ["sign", {"x": -235, "y": -30, "post": 0, "s": "STRIKE", "px": 105, "col": "#F4E6C8", "tc": "#C2322B", "at": "strike", "pop": 1}],
+     ["ti", {"x": 230, "y": 40, "s": 1.06, "flip": 1, "pose": [[0, "stand"], ["pay", "cheer"]], "face": [[0, "happy"], ["pay", "scream"]]}],
+     ["text", {"s": "NO COAL!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "no", "to": "pay"}],
+     ["text", {"s": "JACKPOT!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "pay"}]]}]},
+  {"type": "toon", "narration": "Next, they tell him: send bed warmers to the Caribbean. To the hot sun! And the people there? Use them as big spoons, for molasses. Sold out!", "shots": [
+    {"bg": {"place": "sea", "time": "day"}, "one": 1, "snd": [["cc0:pop-1", "warmers", 0.7], ["cc0:cash-register-cha-ching", "sold", 0.8]], "items": [
+     ["stage", {"x": 0, "y": 320, "w": 2900, "h": 390, "col": "#EBD7A0"}],
+     ["group", {"x": 350, "y": -20, "s": 0.9, "items": [["patch", {"x": 0, "y": 0, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -1, "y": -17, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -2, "y": -34, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -3, "y": -51, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -4, "y": -68, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -5, "y": -85, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -6, "y": -102, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -8, "y": -118, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -9, "y": -135, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -10, "y": -152, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -11, "y": -169, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -12, "y": -186, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -13, "y": -203, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -14, "y": -220, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -12, "y": -236, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -10, "y": -252, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -8, "y": -268, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -7, "y": -285, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -5, "y": -301, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -3, "y": -317, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": -1, "y": -333, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 1, "y": -349, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 3, "y": -365, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 4, "y": -382, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 6, "y": -398, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 8, "y": -414, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 10, "y": -430, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 14, "y": -447, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 18, "y": -464, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 22, "y": -481, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 26, "y": -498, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 30, "y": -515, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 34, "y": -532, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 38, "y": -549, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 42, "y": -566, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 46, "y": -583, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 50, "y": -600, "w": 32, "h": 32, "col": "#26232F"}], ["patch", {"x": 0, "y": 0, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -1, "y": -17, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -2, "y": -34, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -3, "y": -51, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -4, "y": -68, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -5, "y": -85, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -6, "y": -102, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -8, "y": -118, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -9, "y": -135, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -10, "y": -152, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -11, "y": -169, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -12, "y": -186, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -13, "y": -203, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -14, "y": -220, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -12, "y": -236, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -10, "y": -252, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -8, "y": -268, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -7, "y": -285, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -5, "y": -301, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -3, "y": -317, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -1, "y": -333, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 1, "y": -349, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 3, "y": -365, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 4, "y": -382, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 6, "y": -398, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 8, "y": -414, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 10, "y": -430, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 14, "y": -447, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 18, "y": -464, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 22, "y": -481, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 26, "y": -498, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 30, "y": -515, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 34, "y": -532, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 38, "y": -549, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 42, "y": -566, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 46, "y": -583, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": 50, "y": -600, "w": 24, "h": 24, "col": "#A8743A"}], ["patch", {"x": -74.0, "y": -575.2, "w": 110.6, "h": 43.6, "col": "#26232F"}], ["patch", {"x": -74.0, "y": -575.2, "w": 105, "h": 38, "col": "#3FA05A"}], ["patch", {"x": -49.2, "y": -649.6, "w": 110.6, "h": 43.6, "col": "#26232F"}], ["patch", {"x": -49.2, "y": -649.6, "w": 105, "h": 38, "col": "#3FA05A"}], ["patch", {"x": 43.8, "y": -686.8, "w": 110.6, "h": 43.6, "col": "#26232F"}], ["patch", {"x": 43.8, "y": -686.8, "w": 105, "h": 38, "col": "#3FA05A"}], ["patch", {"x": 136.8, "y": -655.8, "w": 110.6, "h": 43.6, "col": "#26232F"}], ["patch", {"x": 136.8, "y": -655.8, "w": 105, "h": 38, "col": "#3FA05A"}], ["patch", {"x": 161.6, "y": -581.4, "w": 110.6, "h": 43.6, "col": "#26232F"}], ["patch", {"x": 161.6, "y": -581.4, "w": 105, "h": 38, "col": "#3FA05A"}]]}],
+     ["text", {"s": "", "x": 0, "y": -1110, "px": 10, "col": "cap", "pop": 1, "at": "sun"}],
+     ["group", {"x": 40, "y": -330, "s": 1.0, "items": [["stage", {"x": 70, "y": 20, "w": 300, "h": 26, "col": "#8A5A2A"}], ["patch", {"x": -140, "y": 10, "w": 131.2, "h": 81.2, "col": "#26232F"}], ["patch", {"x": -140, "y": 10, "w": 120, "h": 70, "col": "#D8A05A"}]], "at": "warmers", "pop": 1, "r": -12}],
+     ["ti", {"x": -260, "s": 1.1, "pose": [[0, "hold"], ["sold", "cheer"]], "face": [[0, "happy"], ["sold", "scream"]]}],
+     ["text", {"s": "BED WARMERS?", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "warmers", "to": "spoons"}],
+     ["text", {"s": "BIG SPOONS!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "spoons", "to": "sold"}],
+     ["text", {"s": "SOLD OUT!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "sold"}]]}]},
+  {"type": "toon", "narration": "He even plays his own funeral. Just to see who comes! And he writes a book, without one single comma. People complain. So he adds a page, full of commas: sprinkle them in yourself!", "shots": [
+    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:stinger-pizzicato-short", "funeral", 0.7], ["cc0:page-turn", "book", 0.7], ["cc0:pop-2", "sprinkle", 0.8]], "items": [
+     ["ti", {"x": -200, "s": 1.14, "pose": [[0, "stand"], ["see", "think"], ["book", "hold"], ["sprinkle", "cheer"]], "face": [[0, "smug"], ["sprinkle", "happy"]]}],
+     ["paper", {"x": 230, "y": -300, "z": 0.95, "head": "A BOOK", "at": "book", "to": "page"}],
+     ["stage", {"x": 230, "y": -250, "w": 400, "h": 520, "col": "#F2B632", "at": "page"}],
+     ["text", {"s": ", ; , ,", "x": 230, "y": -600, "px": 210, "col": "#FFFFFF", "pop": 1, "at": "page"}],
+     ["text", {"s": "! , , ;", "x": 230, "y": -440, "px": 210, "col": "#FFFFFF", "pop": 1, "at": "page"}],
+     ["text", {"s": ", , ? ,", "x": 230, "y": -290, "px": 210, "col": "#FFFFFF", "pop": 1, "at": "page"}],
+     ["text", {"s": "OWN FUNERAL?!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "funeral", "to": "book"}],
+     ["text", {"s": "NO COMMAS!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "comma", "to": "sprinkle"}],
+     ["text", {"s": "SPRINKLE!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "sprinkle"}]]}]},
+  {"type": "toon", "narration": "But a biographer checked the old harbor books later. And found nothing! So maybe the best thing he ever sold, was his own story.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#6A3AA8", "#1A0A34"]}, "hit": "nothing", "snd": [["cc0:stinger-hit-short", "nothing", 0.8], ["cc0:success-bell", "story", 0.7]], "items": [
+     ["ti", {"x": 0, "s": 1.2, "pose": [[0, "arms"], ["nothing", "shrug"], ["story", "up"]], "face": [[0, "happy"], ["nothing", "shy"], ["story", "smug"]]}],
+     ["text", {"s": "NOTHING?!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "nothing", "to": "maybe"}],
+     ["text", {"s": "GOOD STORY!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "story"}]]}]}
+ ]
+}

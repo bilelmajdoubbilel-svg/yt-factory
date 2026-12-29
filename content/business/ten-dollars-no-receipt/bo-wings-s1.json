@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-wings-s1",
+ "title": "RED BULL Paid $13 MILLION. But NOT for the WINGS! #shorts",
+ "summary": "In 2014 the whole internet laughed that Red Bull had to pay because nobody grew wings. The real lawsuit was about something else: a cup of coffee.",
+ "tags": ["red bull", "lawsuit", "energy drink", "advertising", "business stories", "settlement", "true story"],
+ "sources": [
+  "13 million dollars, 10 dollars or 15 in products, since 1 January 2002, what the lawsuit really said about a cup of coffee, and Red Bull's answer (NBC News): https://www.nbcnews.com/business/consumer/red-bull-drinkers-can-claim-10-over-gives-you-wings-n221901",
+  "The claims website crashed (ABA Journal): https://abajournal.com/news/article/reports_of_free_money_from_red_bull_settlement_lead_to_website_crash",
+  "The settlement, step by step (Truth in Advertising): https://www.truthinadvertising.org/red-bull/"
+ ],
+ "thumbnail": {"words": [["NO WINGS?", "white"], ["$13 MILLION!", "yellow"]], "colors": ["#2F6FD0", "#081C44"], "items": [["gu", {"x": -140, "s": 0.92, "pose": "shrug", "face": "shock"}], ["group", {"x": 205, "y": -330, "s": 1.15, "items": [["stage", {"x": 0, "y": 0, "w": 170, "h": 350, "col": "#2F6FD0"}], ["stage", {"x": 0, "y": -120, "w": 170, "h": 120, "col": "#DDE6F0"}], ["stage", {"x": 0, "y": -350, "w": 150, "h": 24, "col": "#C8CDD8"}], ["stage", {"x": 0, "y": 24, "w": 150, "h": 24, "col": "#C8CDD8"}]]}]]},
+ "cast": {
+  "gu": {"base": "man", "c1": "#D8453A", "skin": 0, "hairc": 3, "hv": 1, "s": 1.08},
+  "la": {"base": "suit", "c1": "#26232F", "tie": "#C2322B", "skin": 4, "hairc": 0, "hv": 0, "glasses": 1},
+  "ju": {"base": "suit", "c1": "#26232F", "tie": "#F4F6FB", "skin": 0, "hairc": 5, "hv": 0},
+  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1, "hv": 1},
+  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0, "hv": 0},
+  "fc": {"base": "man", "c1": "#8E5AD8", "skin": 4, "hairc": 0, "hv": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Red Bull gives you wings. But nobody got wings! So Red Bull has to pay thirteen million dollars. Right?", "shots": [
+    {"bg": {"place": "street", "time": "day"}, "hit": "nobody", "one": 1, "snd": [["cc0:pop-1", "wings", 0.7], ["cc0:cash-register-cha-ching", "thirteen", 0.8]], "items": [
+     ["group", {"x": 230, "y": -120, "s": 1.1, "items": [["stage", {"x": 0, "y": 0, "w": 170, "h": 350, "col": "#2F6FD0"}], ["stage", {"x": 0, "y": -120, "w": 170, "h": 120, "col": "#DDE6F0"}], ["stage", {"x": 0, "y": -350, "w": 150, "h": 24, "col": "#C8CDD8"}], ["stage", {"x": 0, "y": 24, "w": 150, "h": 24, "col": "#C8CDD8"}]]}],
+     ["gu", {"x": -190, "s": 1.14, "pose": [[0, "up"], ["nobody", "shrug"], ["pay", "cheer"]], "face": [[0, "happy"], ["nobody", "sad"], ["pay", "scream"]]}],
+     ["text", {"s": "WINGS?", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "wings", "to": "nobody"}],
+     ["text", {"s": "NO WINGS!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "nobody", "to": "thirteen"}],
+     ["text", {"s": "$13 MILLION", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "thirteen"}]]}]},
+  {"type": "toon", "narration": "That's what the whole internet says. And it's wrong. Read the lawsuit: nobody there is angry about wings!", "when": "USA, 2014", "shots": [
+    {"bg": {"place": "office"}, "hit": "wrong", "one": 1, "snd": [["cc0:error-3", "wrong", 0.8], ["cc0:page-turn", "read", 0.7]], "items": [
+     ["la", {"x": -200, "s": 1.12, "pose": [[0, "stand"], ["read", "read"], ["angry", "point"]], "face": [[0, "flat"], ["angry", "smug"]]}],
+     ["smart", {"x": 220, "y": -330, "z": 1.15, "s": "LOL!", "px": 100, "to": "read"}],
+     ["paper", {"x": 230, "y": -420, "z": 0.85, "head": "LAWSUIT", "at": "read", "pop": 1}],
+     ["text", {"s": "WRONG!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "wrong", "to": "read"}],
+     ["text", {"s": "NOT WINGS!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "wings"}]]}]},
+  {"type": "toon", "narration": "It's about coffee! The lawsuit says: the drink costs more, but has no more energy than one cup of coffee. Red Bull says: our advertising was always true.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#081C44"]}, "one": 1, "snd": [["cc0:pop-1", "coffee", 0.8], ["cc0:stamp-thud", "true", 0.7]], "items": [
+     ["group", {"x": -190, "y": -160, "s": 1.25, "items": [["stage", {"x": 0, "y": 0, "w": 170, "h": 350, "col": "#2F6FD0"}], ["stage", {"x": 0, "y": -120, "w": 170, "h": 120, "col": "#DDE6F0"}], ["stage", {"x": 0, "y": -350, "w": 150, "h": 24, "col": "#C8CDD8"}], ["stage", {"x": 0, "y": 24, "w": 150, "h": 24, "col": "#C8CDD8"}]]}],
+     ["group", {"x": 200, "y": -160, "s": 1.15, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 230, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -225, "w": 200, "h": 24, "col": "#7A4A22"}], ["patch", {"x": 95, "y": -180, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 112, "y": -175, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 130, "y": -170, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 148, "y": -165, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 165, "y": -160, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 165, "y": -142, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 165, "y": -124, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 165, "y": -106, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 165, "y": -88, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 165, "y": -70, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 148, "y": -65, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 130, "y": -60, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 112, "y": -55, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 95, "y": -50, "w": 22, "h": 22, "col": "#26232F"}], ["patch", {"x": 95, "y": -180, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 112, "y": -175, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 130, "y": -170, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 148, "y": -165, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 165, "y": -160, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 165, "y": -142, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 165, "y": -124, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 165, "y": -106, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 165, "y": -88, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 165, "y": -70, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 148, "y": -65, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 130, "y": -60, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 112, "y": -55, "w": 14, "h": 14, "col": "#F4F6FB"}], ["patch", {"x": 95, "y": -50, "w": 14, "h": 14, "col": "#F4F6FB"}]]}],
+     ["text", {"s": "=", "x": 10, "y": -330, "px": 260, "col": "cap", "pop": 1, "at": "coffee#2"}],
+     ["text", {"s": "COFFEE!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "coffee", "to": "red"}],
+     ["text", {"s": "ALL TRUE!", "x": 0, "y": -1110, "px": 245, "col": "good", "pop": 1, "at": "true"}]]}]},
+  {"type": "toon", "narration": "But a long trial costs a fortune. So they pay. Ten dollars, for everyone who bought a can in the last twelve years. Without a receipt!", "shots": [
+    {"bg": {"place": "court"}, "hit": "ten", "one": 1, "snd": [["cc0:cash-register-cha-ching", "ten", 0.8]], "items": [
+     ["ju", {"x": 250, "s": 1.08, "flip": 1, "pose": [[0, "cross"], ["ten", "point"]], "face": "flat"}],
+     ["gu", {"x": -240, "s": 1.1, "pose": [[0, "stand"], ["ten", "hold"], ["without", "cheer"]], "face": [[0, "focus"], ["ten", "happy"], ["without", "scream"]]}],
+     ["bill", {"x": -60, "y": -500, "s": 0.75, "at": "ten", "pop": 1}],
+     ["text", {"s": "10 DOLLARS!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "ten", "to": "without"}],
+     ["text", {"s": "NO RECEIPT?!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "without"}]]}]},
+  {"type": "toon", "narration": "Guess what happens? Everybody wants ten dollars. And the website crashes!", "shots": [
+    {"bg": {"place": "room", "wall": "#3E6EA0", "floor": "#2A3A5E"}, "hit": "crashes", "one": 1, "snd": [["crowd", "everybody", 0.4], ["crack", "crashes", 0.7]], "items": [
+     ["fa", {"x": -340, "s": 1.0, "pose": [[0, "up"], ["crashes", "omg"]], "face": [[0, "happy"], ["crashes", "shock"]]}],
+     ["fb", {"x": 340, "s": 1.0, "flip": 1, "pose": [[0, "up"], ["crashes", "omg"]], "face": [[0, "happy"], ["crashes", "shock"]]}],
+     ["fc", {"x": 0, "y": -150, "s": 1.0, "pose": [[0, "up"], ["crashes", "omg"]], "face": [[0, "happy"], ["crashes", "shock"]]}],
+     ["laptop", {"x": 0, "y": 0, "z": 1.35, "s": "ERROR", "px": 62}],
+     ["text", {"s": "ME! ME! ME!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "everybody", "to": "crashes"}],
+     ["text", {"s": "CRASH!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "crashes"}]]}]},
+  {"type": "toon", "narration": "So if a headline sounds too silly to be true: read the second line, too.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F6FD0", "#081C44"]}, "one": 1, "snd": [["cc0:success-bell", "second", 0.8]], "items": [
+     ["paper", {"x": 110, "y": -330, "z": 1.15, "head": "NO WINGS!"}],
+     ["la", {"x": -370, "s": 1.0, "pose": [[0, "think"], ["read", "point"]], "face": [[0, "flat"], ["read", "happy"]]}],
+     ["text", {"s": "TOO SILLY?", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "silly", "to": "read"}],
+     ["text", {"s": "LINE TWO!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "second"}]]}]}
+ ]
+}
