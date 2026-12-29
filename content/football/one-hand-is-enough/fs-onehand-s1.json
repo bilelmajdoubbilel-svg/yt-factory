@@ -222,7 +222,7 @@
   },
   {
    "type": "toon",
-   "narration": "Shaquem Griffin and his twin brother Shaquill. Shaquem's left hand is sick. When he's four, doctors have to take it off.",
+   "narration": "Shaquem Griffin and his twin brother Shaquill. Shaquem's left hand is sick. When he's four, doctors have to take it off. But he plays football, always next to his brother. Then Shaquill goes to the NFL. And Shaquem? With one hand?",
    "shots": [
     {
      "bg": {
@@ -301,23 +301,17 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "But he plays football, always next to his brother. Then Shaquill goes to the NFL. And Shaquem? With one hand?",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
       "time": "day"
      },
-     "hit": "shaquem",
+     "hit": "shaquem#2",
      "snd": [
       [
        "cc0:question",
-       "shaquem",
+       "shaquem#2",
        0.6
       ]
      ],
@@ -374,7 +368,7 @@
           "arms"
          ],
          [
-          "shaquem",
+          "shaquem#2",
           "think"
          ]
         ],
@@ -384,7 +378,7 @@
           "happy"
          ],
          [
-          "shaquem",
+          "shaquem#2",
           "worry"
          ]
         ]
@@ -400,7 +394,7 @@
         "col": "cap",
         "pop": 1,
         "at": "goes",
-        "to": "shaquem"
+        "to": "shaquem#2"
        }
       ],
       [
@@ -412,16 +406,17 @@
         "px": 210,
         "col": "cap",
         "pop": 1,
-        "at": "shaquem"
+        "at": "shaquem#2"
        }
       ]
-     ]
+     ],
+     "at": "but"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "{2018|Twenty eighteen}, the big test. He puts on an artificial hand, and lifts. Five. Ten. Fifteen. Twenty!",
+   "narration": "{2018|Twenty eighteen}, the big test. He puts on an artificial hand, and lifts. Five. Ten. Fifteen. Twenty! Then he runs forty yards, in {4.38|four point three eight} seconds. The fastest in his position in more than ten years!",
    "shots": [
     {
      "bg": {
@@ -560,13 +555,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then he runs forty yards, in {4.38|four point three eight} seconds. The fastest in his position in more than ten years!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -634,7 +623,8 @@
         "at": "seconds"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   },
@@ -824,8 +814,9 @@
   }
  ],
  "recording": {
-  "audio": "fs-onehand-s1.narrator.mp3",
-  "words": "fs-onehand-s1.narrator.words.json",
+  "audio": "fs-onehand-s1.sideline.mp3",
+  "words": "fs-onehand-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -508,7 +508,7 @@
   },
   {
    "type": "toon",
-   "narration": "Fifteen yards back, says the referee. Thirty thousand dollars, says the league. For one phone call!",
+   "narration": "Fifteen yards back, says the referee. Thirty thousand dollars, says the league. For one phone call! And the best part? Nobody answered! But he scores four touchdowns that night. So if your dad calls you tonight... please, pick up! Maybe...",
    "shots": [
     {
      "bg": {
@@ -592,13 +592,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And the best part? Nobody answered! But he scores four touchdowns that night.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -687,14 +681,9 @@
         "at": "four"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So if your dad calls you tonight... please, pick up! Maybe...",
-   "shots": [
+     ],
+     "at": "and"
+    },
     {
      "bg": {
       "place": "room",
@@ -763,7 +752,8 @@
         "at": "calls"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -772,5 +762,6 @@
   "audio": "fs-phone-s1.sideline.mp3",
   "words": "fs-phone-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

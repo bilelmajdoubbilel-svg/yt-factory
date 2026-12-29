@@ -208,7 +208,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he's not even the star! Nick Foles is only the backup. On the other side: Tom Brady.",
+   "narration": "And he's not even the star! Nick Foles is only the backup. On the other side: Tom Brady. Brady tries a trick. He's free, the ball comes... and the great Tom Brady drops it.",
    "shots": [
     {
      "bg": {
@@ -270,14 +270,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "FEBRUARY 2018"
-  },
-  {
-   "type": "toon",
-   "narration": "Brady tries a trick. He's free, the ball comes... and the great Tom Brady drops it.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -333,7 +326,7 @@
         "at": "ball",
         "fly": [
          "ball",
-         "tom",
+         "tom#2",
          [
           -700,
           -700
@@ -381,9 +374,11 @@
         "at": "drops"
        }
       ]
-     ]
+     ],
+     "at": "brady#2"
     }
-   ]
+   ],
+   "when": "FEBRUARY 2018"
   },
   {
    "type": "toon",
@@ -656,7 +651,7 @@
   },
   {
    "type": "toon",
-   "narration": "The first player ever to throw and catch a touchdown in a Super Bowl. And they win!",
+   "narration": "The first player ever to throw and catch a touchdown in a Super Bowl. And they win! Today, there's a statue of it. Of the moment when he asked his coach...",
    "shots": [
     {
      "bg": {
@@ -722,13 +717,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Today, there's a statue of it. Of the moment when he asked his coach...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -790,7 +779,8 @@
         "at": "statue"
        }
       ]
-     ]
+     ],
+     "at": "today"
     }
    ]
   }
@@ -799,5 +789,6 @@
   "audio": "fs-philly-s1.sideline.mp3",
   "words": "fs-philly-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

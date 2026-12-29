@@ -230,7 +230,7 @@
   },
   {
    "type": "toon",
-   "narration": "And in college, he was a punter too! Philadelphia is in New York. It's {17 to 17|seventeen to seventeen}. And the wind is crazy.",
+   "narration": "And in college, he was a punter too! Philadelphia is in New York. It's {17 to 17|seventeen to seventeen}. And the wind is crazy. Randall Cunningham gets knocked down, right at his own goal! Thirty-three yards to go. Impossible.",
    "shots": [
     {
      "bg": {
@@ -308,14 +308,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "DECEMBER 1989"
-  },
-  {
-   "type": "toon",
-   "narration": "Randall Cunningham gets knocked down, right at his own goal! Thirty-three yards to go. Impossible.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -410,9 +403,11 @@
         "at": "thirty-three"
        }
       ]
-     ]
+     ],
+     "at": "randall"
     }
-   ]
+   ],
+   "when": "DECEMBER 1989"
   },
   {
    "type": "toon",
@@ -680,7 +675,7 @@
   },
   {
    "type": "toon",
-   "narration": "Two plays later, New York loses the ball there. Philadelphia scores, and wins!",
+   "narration": "Two plays later, New York loses the ball there. Philadelphia scores, and wins! And the kicker? Maybe he should be nervous. Because the next time it's windy...",
    "shots": [
     {
      "bg": {
@@ -765,13 +760,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And the kicker? Maybe he should be nervous. Because the next time it's windy...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "gridiron",
@@ -809,7 +798,8 @@
         "at": "nervous"
        }
       ]
-     ]
+     ],
+     "at": "and#2"
     }
    ]
   }
@@ -818,5 +808,6 @@
   "audio": "fs-punt-s1.sideline.mp3",
   "words": "fs-punt-s1.sideline.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }
