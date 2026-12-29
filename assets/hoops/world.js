@@ -348,8 +348,18 @@ function kit() {
   if (KIT) return KIT; const v = x => ({ value: x }), V3 = () => v(new T.Vector3()), blend1 = { transparent: true, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: 205, blendSrcAlpha: T.OneFactor, blendDstAlpha: 205, side: T.DoubleSide };
   const u = { uVP: U.uVP, uCam: U.uCam, uFwd: U.uFwd, uFog: U.uFog, uFogN: U.uFogN, uFogF: U.uFogF, uFogA: U.uFogA, uT: v(null), uB: v(null), uLitC: V3(), uDimC: V3(), uRimC: V3(), uDir: v([0, 0]), uTx: v([0, 0]), uPuff: v(1), uRim: v(0), uGray: v(0), uShade: V3(), uA: v(.34) };
   const geo = () => { const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(new Float32Array(12), 3)); g.setAttribute('uv', new T.BufferAttribute(new Float32Array(8), 2)); g.setIndex([0, 1, 2, 0, 2, 3]); return g; };
-  const body = new T.Mesh(geo(), new T.ShaderMaterial({ vertexShader: CV.replace('attribute float side; ', ''), fragmentShader: CF, uniforms: u, depthWrite: false, ...blend1 })), floor = new T.Mesh(geo(), new T.ShaderMaterial({ vertexShader: CV.replace('attribute float side; ', ''), fragmentShader: SF, uniforms: u, depthWrite: false, depthTest: false, ...blend1 }));
+  const cells = () => { const n = 18 * 32, g = new T.BufferGeometry(), I = []; for (let i = 0; i < n; i++) I.push(i * 4, i * 4 + 1, i * 4 + 2, i * 4, i * 4 + 2, i * 4 + 3); g.setAttribute('position', new T.BufferAttribute(new Float32Array(n * 12), 3)); g.setAttribute('uv', new T.BufferAttribute(new Float32Array(n * 8), 2)); g.setIndex(I); return g; };
+  const body = new T.Mesh(cells(), new T.ShaderMaterial({ vertexShader: CV.replace('attribute float side; ', ''), fragmentShader: CF, uniforms: u, depthWrite: false, ...blend1 })), floor = new T.Mesh(geo(), new T.ShaderMaterial({ vertexShader: CV.replace('attribute float side; ', ''), fragmentShader: SF, uniforms: u, depthWrite: false, depthTest: false, ...blend1 }));
   body.frustumCulled = floor.frustumCulled = false; const a = new T.Scene(), b = new T.Scene(); a.add(body); b.add(floor); const hide = mats.depth.clone(); hide.uniforms = mats.depth.uniforms; hide.colorWrite = false; return KIT = { u, body, floor, a, b, hide, tex: [] };
+}
+// a sheet is mostly empty: only its tiles with something in them are drawn (the small soft copy knows which), half the work for the same picture
+function tiles(e, g) {
+  const { s } = e, C = s.soft, w = C.width, h = C.height, z = s.canvas.width / w, step = Math.max(8, Math.ceil(w / 18), Math.ceil(h / 32)), A = C.getContext('2d').getImageData(0, 0, w, h).data, P = g.attributes.position.array, V = g.attributes.uv.array, W = Math.min(s.w, s.canvas.width), H = Math.min(s.h, s.canvas.height), cw = s.canvas.width, ch = s.canvas.height; let n = 0;
+  for (let y = 0; y * z < H; y += step) for (let x = 0; x * z < W; x += step) {
+    let full = 0; for (let b = Math.max(0, y - 1), be = Math.min(h, y + step + 1); b < be && !full; b++) for (let i = (b * w + Math.max(0, x - 1)) * 4 + 3, ie = (b * w + Math.min(w, x + step + 1)) * 4; i < ie; i += 4) if (A[i]) { full = 1; break; } if (!full) continue;
+    const a0 = x * z, b0 = y * z, a1 = Math.min(W, a0 + step * z), b1 = Math.min(H, b0 + step * z); [[a0, b0], [a1, b0], [a1, b1], [a0, b1]].forEach(([a, b], i) => { for (let j = 0; j < 3; j++) P[(n * 4 + i) * 3 + j] = s.o[j] + s.r[j] * a / s.px + s.d[j] * b / s.px; V[(n * 4 + i) * 2] = a / cw; V[(n * 4 + i) * 2 + 1] = 1 - b / ch; }); n++;
+  }
+  g.attributes.position.needsUpdate = g.attributes.uv.needsUpdate = true; g.setDrawRange(0, n * 6); return n;
 }
 window.WORLD = {
   free,
@@ -363,7 +373,7 @@ window.WORLD = {
     const k = Math.max(.34, S[1]) , kx = Math.max(-1.1, Math.min(1.1, S[0] / k)), kz = Math.max(-1.1, Math.min(1.1, S[2] / k));
     if (info.sky !== 'none') for (const e of all) { if (!e.s.shadow) continue; Q.u.uB.value = e.b; Q.u.uA.value = e.s.shadow; put(Q.floor, e.P.map(([a, b, d]) => [a - kx * b, 4, d - kz * b * .62]), e.uv); R.render(Q.b, eye); }
     if (sc) { sc.cast.overrideMaterial = Q.hide; R.render(sc.cast, eye); sc.cast.overrideMaterial = null; }
-    for (const e of all) { Q.u.uT.value = e.t; Q.u.uB.value = e.b; Q.u.uTx.value = [1 / e.s.canvas.width, 1 / e.s.canvas.height]; Q.u.uGray.value = e.s.gray || 0; Q.body.material.depthTest = e.s.top !== 1; put(Q.body, e.P, e.uv); R.render(Q.a, eye); }
+    for (const e of all) { Q.u.uT.value = e.t; Q.u.uB.value = e.b; Q.u.uTx.value = [1 / e.s.canvas.width, 1 / e.s.canvas.height]; Q.u.uGray.value = e.s.gray || 0; Q.body.material.depthTest = e.s.top !== 1; if (tiles(e, Q.body.geometry)) R.render(Q.a, eye); }
     return c;
   },
   sets: Object.keys(SETS), motifs: Object.keys(MOTIF), look(o) { Object.assign(LOOK, o); made.clear(); atlas = null; },
@@ -371,7 +381,7 @@ window.WORLD = {
   draw(set, o, cam, k, F, res = LOOK.res) {
     if (!SETS[set]) return null; if (!R) start(); const wide = F.w > F.h, key = set + JSON.stringify(o) + wide; let sc = made.get(key);
     if (!sc) { sc = build(set, o, wide, LOOK); made.set(key, sc); keepOrder.push(key); if (keepOrder.length > 10) { const old = made.get(keepOrder[0]); made.delete(keepOrder.shift()); if (old) old.solid.traverse(m => { if (m.geometry) m.geometry.dispose(); }); } }
-    const w = Math.round(F.w * res), h = Math.round(F.h * res), I = sc.info, L = cam.eye ? free(cam, F) : lens(cam, F, cam.f || FOCAL), set3 = (u, c, g = 1) => U[u].value.set(...hex(c).map(v => v * g)), c = R.domElement; if (c.width !== w || c.height !== h) R.setSize(w, h, false);
+    const w = Math.round(F.w * res), h = Math.round(F.h * res), I = sc.info, L = cam.eye ? free(cam, F) : lens(cam, F, cam.f || FOCAL), set3 = (u, c, g = 1) => U[u].value.set(...hex(c).map(v => v * g)), c = R.domElement; if (cam.eye ? c.width < w || c.height < h : c.width !== w || c.height !== h) R.setSize(w, h, false);      // the real camera draws into the lower left corner of the big canvas of the cast
     U.uVP.value.copy(L.vp); U.uCam.value.set(...L.eye); U.uFwd.value.set(...(L.fwd || [0, 0, -1])); U.uSide.value.set(...(L.x ? [L.x[0], 0, L.x[2]] : [1, 0, 0])); U.scene = sc; const sl = Math.hypot(...I.sun); U.uSun.value.set(...I.sun.map(v => v / sl)); set3('uLit', I.lit, LOOK.gain); set3('uDim', LOOK.dimMix ? blend(I.dim, LOOK.dim, LOOK.dimMix) : I.dim, LOOK.gain); set3('uInkC', LOOK.ink); set3('uFog', I.fog); set3('uSplitA', LOOK.splitA); set3('uSplitB', LOOK.splitB); U.uTone.value.set(...blend(I.lit, I.dim, .3));
     U.uF.value = cam.f || FOCAL; U.uInk.value = LOOK.inkW; U.uCrease.value = LOOK.inkW ? LOOK.crease : 0; U.uFogN.value = I.fogN || 2600; U.uFogF.value = I.fogF || 12000; U.uFogA.value = I.fogA; U.uSoft.value = LOOK.soft; U.uGrain.value = LOOK.grain; U.uSat.value = LOOK.sat; U.uSplit.value = LOOK.split; U.uDots.value = LOOK.dots; U.uHatch.value = LOOK.hatch; U.uPx.value = res; U.uK.value = k; U.uJump.value = o.empty ? 0 : 1;
     U.uGobo.value = I.gobo ? 1 : 0; if (I.gobo) U.uWin.value.set(...I.gobo); U.uHasS.value = I.shadow ? 1 : 0; if (sc.hull) sc.hull.visible = LOOK.inkW > 0;

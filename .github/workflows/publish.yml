@@ -67,7 +67,7 @@ jobs:
     permissions:
       contents: write
     strategy:
-      max-parallel: 1
+      max-parallel: 3
       fail-fast: false   # one channel's failure must not cancel the others
       matrix:
         channel: ${{ github.event_name == 'workflow_dispatch' && inputs.channel != 'all' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON('["politics","soccer","baseball","chess","business","dota2","cs2","lol","fortnite","sportsgames","valorant","celebrity","football","basketball","hockey"]') }}
@@ -213,7 +213,4 @@ jobs:
         run: |   # tomorrow's run reads this log, so try hard to save it
           git config user.name "yt-factory bot"
           git config user.email "actions@users.noreply.github.com"
-          git add state content
-          git diff --cached --quiet || git commit -m "Publish log: ${{ matrix.channel }}"
-          git pull --rebase --autostash || true
-          git push
+          python pipeline/save_state.py "Publish log: ${{ matrix.channel }}"
