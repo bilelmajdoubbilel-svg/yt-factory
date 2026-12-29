@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-fantasy-s1",
+ "title": "World Champion in CHESS. And in FANTASY FOOTBALL?! #shorts",
+ "summary": "In December 2019 Magnus Carlsen, the world chess champion, was number one in the official Premier League fantasy game, ahead of more than seven million players.",
+ "tags": ["magnus carlsen", "fantasy premier league", "fpl", "chess", "soccer", "chess stories", "true story"],
+ "sources": [
+  "Number one of more than seven million, one point ahead, Salah as captain with 32 points, 'I've just been lucky', the optimist joke (The Irish Times): https://www.irishtimes.com/sport/soccer/english-soccer/chess-champion-moves-to-top-of-world-fantasy-football-rankings-1.4117181",
+  "'Part stats and part gut feeling' (ChessBase): https://en.chessbase.com/post/magnus-carlsen-makes-it-to-the-top-ten-of-the-football-fantasy-league"
+ ],
+ "thumbnail": {"words": [["CHESS KING", "white"], ["OF SOCCER?!", "yellow"]], "colors": ["#2A5A3A", "#06180C"], "items": [["mc", {"x": -140, "s": 0.94, "pose": "arms", "face": "smug"}], ["ball", {"x": 215, "y": -560, "size": 150, "kind": "soccer"}]]},
+ "cast": {
+  "mc": {"base": "suit", "c1": "#26304E", "tie": "#C9D3E2", "hairc": 2, "hv": 0, "s": 1.08},
+  "pl": {"base": "man", "c1": "#C2322B", "leg": "#C2322B", "skin": 2, "hairc": 1, "hv": 2, "beard": 1, "s": 1.06},
+  "f1": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1, "hv": 1},
+  "f2": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0, "hv": 0},
+  "f3": {"base": "man", "c1": "#8E5AD8", "skin": 4, "hairc": 0, "hv": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Seven million people play the same soccer game. And who's in first place? The world champion... in chess!", "shots": [
+    {"bg": {"place": "pitch"}, "hit": "chess", "one": 1, "snd": [["crowd", "seven", 0.4], ["cc0:stinger-hit-short", "chess", 0.8]], "items": [
+     ["f1", {"x": -330, "s": 0.9, "pose": "think", "face": "focus"}],
+     ["f2", {"x": -150, "y": 40, "s": 0.9, "pose": "think", "face": "worry"}],
+     ["f3", {"x": 340, "s": 0.9, "flip": 1, "pose": "think", "face": "focus"}],
+     ["mc", {"x": 100, "s": 1.12, "pose": [["champion", "arms"]], "face": "smug", "at": "champion", "pop": 1}],
+     ["chessman", {"kind": "k", "x": 250, "y": 60, "s": 0.6, "at": "chess", "pop": 1}],
+     ["text", {"s": "7 MILLION", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "seven", "to": "champion"}],
+     ["text", {"s": "CHESS?!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "chess"}]]}]},
+  {"type": "toon", "narration": "In the Premier League's fantasy game, you're the coach. You pick real players. If they score, you get points. Around seven million people do this every week.", "when": "DECEMBER 2019", "shots": [
+    {"bg": {"place": "room", "wall": "#2A4A3A", "floor": "#14261C"}, "one": 1, "snd": [["cc0:pop-1", "pick", 0.6], ["cc0:success-1", "score", 0.7]], "items": [
+     ["laptop", {"x": 0, "y": -160, "z": 1.45, "s": "MY TEAM", "px": 54}],
+     ["f1", {"x": -330, "s": 0.98, "pose": [[0, "point"], ["score", "cheer"]], "face": [[0, "focus"], ["score", "scream"]]}],
+     ["f2", {"x": 330, "s": 0.98, "flip": 1, "pose": [[0, "think"], ["score", "cheer"]], "face": [[0, "focus"], ["score", "scream"]]}],
+     ["text", {"s": "YOU'RE COACH!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "coach", "to": "score"}],
+     ["text", {"s": "GOAL = POINTS", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "score"}]]}]},
+  {"type": "toon", "narration": "Magnus Carlsen loves soccer. So he plays too. How? Part statistics, he says. And part gut feeling. He makes Mo Salah his captain. And Salah scores twice!", "shots": [
+    {"bg": {"place": "pitch"}, "hit": "twice", "one": 1, "snd": [["kick", "twice", 0.8], ["crowd", "twice", 0.5]], "items": [
+     ["mc", {"x": -240, "s": 1.1, "pose": [[0, "think"], ["twice", "cheer"]], "face": [[0, "focus"], ["twice", "scream"]]}],
+     ["pl", {"x": 230, "s": 1.08, "pose": [["captain", "hips"], ["twice", "kick"]], "face": [["captain", "happy"], ["twice", "scream"]], "at": "captain"}],
+     ["ball", {"x": [["start", 330], ["twice", 330], ["twice+.5", 620]], "y": [["start", -20], ["twice", -20], ["twice+.5", -420]], "size": 95, "kind": "soccer", "at": "captain"}],
+     ["text", {"s": "STATS + GUT", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "statistics", "to": "captain"}],
+     ["text", {"s": "CAPTAIN MO!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "captain", "to": "twice"}],
+     ["text", {"s": "2 GOALS!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "twice"}]]}]},
+  {"type": "toon", "narration": "And suddenly he's number one. In the world! Ahead of all the reporters, all the experts, all the superfans. By one single point.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#A87A2A", "#2A1804"]}, "hit": "number", "one": 1, "snd": [["cc0:stinger-win-brass", "number", 0.8]], "items": [
+     ["stage", {"x": 0, "y": 40, "w": 360, "h": 340, "col": "#C9A24A"}],
+     ["stage", {"x": 0, "y": -290, "w": 400, "h": 30, "col": "#F2D38A"}],
+     ["mc", {"x": 0, "y": -300, "s": 0.84, "pose": "cheer", "face": "scream"}],
+     ["f1", {"x": -340, "s": 0.92, "pose": "omg", "face": "shock", "at": "reporters"}],
+     ["f3", {"x": 340, "s": 0.92, "flip": 1, "pose": "omg", "face": "shock", "at": "experts"}],
+     ["text", {"s": "NUMBER 1!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "number", "to": "single"}],
+     ["text", {"s": "BY 1 POINT!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "single"}]]}]},
+  {"type": "toon", "narration": "Now every chess player on earth would say: of course. I'm a genius. And what does he say? I've just been lucky!", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "lucky", "snd": [["cc0:question", "genius", 0.6], ["cc0:success-chime", "lucky", 0.7]], "items": [
+     ["mc", {"x": 0, "s": 1.2, "pose": [[0, "arms"], ["lucky", "shrug"]], "face": [[0, "smug"], ["lucky", "shy"]]}],
+     ["text", {"s": "GENIUS?", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "genius", "to": "lucky"}],
+     ["text", {"s": "JUST LUCKY!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "lucky"}]]}]},
+  {"type": "toon", "narration": "In chess there's no luck. Everything's on the board. Maybe that's exactly why he liked it: for once, he couldn't calculate everything!", "shots": [
+    {"bg": {"place": "pitch"}, "one": 1, "snd": [["cc0:success-bell", "liked", 0.7]], "items": [
+     ["mc", {"x": -150, "s": 1.14, "pose": [[0, "stand"], ["liked", "cheer"]], "face": [[0, "flat"], ["liked", "happy"]]}],
+     ["ball", {"x": 170, "y": -10, "size": 110, "kind": "soccer"}],
+     ["chessman", {"kind": "k", "x": 300, "y": 20, "s": 0.7}],
+     ["text", {"s": "NO LUCK HERE", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "luck", "to": "liked"}],
+     ["text", {"s": "SURPRISE ME!", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "calculate"}]]}]}
+ ]
+}
