@@ -14,6 +14,9 @@ A channel with a video taken down goes into `state/paused.json` and gets nothing
   that is circumvention and can close every channel. One Google project for our one tool; no second project for more quota.
 
 ## Before a script is queued
+
+How to tell it: STORY.md (order, topic, pace, what to do with the numbers).
+
 | Rule (answer/…) | What it means here |
 |---|---|
 | Misleading titles and pictures (2801973, 9229980) | The title's promise and the picture's scene are in the video, and true |
