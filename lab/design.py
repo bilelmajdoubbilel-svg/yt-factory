@@ -24,7 +24,7 @@ class Ears(record.Studio):
 
 
 ears = Ears()
-for seed in (7, 21, 42, 77):
+for seed in (3, 11, 28, 64, 91, 120):
     out = Path("lab_out") / f"{key}-{seed}"
     out.mkdir(parents=True, exist_ok=True)
     torch.manual_seed(seed)
