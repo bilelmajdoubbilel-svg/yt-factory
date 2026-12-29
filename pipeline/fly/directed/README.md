@@ -20,3 +20,17 @@ What the second five taught:
 - A plain pale blue still at the start of a scene in an office or an arena is normal: the film puts a flight over the city there.
 - The hero must be recognisable at once: a girl with a cap got long hair, a man called to a phone holds one.
 - Look at the last shot at its very end: a seated face slips behind the words when the camera comes close.
+
+`third/` holds the six of 5 and 6 January 2027 (`bo-crab-s2`, `bo-ticket-s2`, `mr-deepblue-s2`, `mr-toilet-s2`, `bc-final-s2`, `bc-gran-s2`),
+`fourth/` the six of 7 and 8 January (`bo-coke-s2`, `bo-google-s2`, `mr-chair-s2`, `mr-jeans-s2`, `bc-job-s2`, `bc-quit-s2`). In `fourth/`,
+`common.py` has the short forms every story uses, and `thumbs.py` the thumbnails (run it after the last save, saving writes the old picture back).
+
+What these twelve taught:
+
+- `fake_rec.py <id>` puts a silent stand-in at 200 words a minute next to the script, so the pictures can be placed and looked at while the real voice
+  is still being recorded. `pull.py` replaces it; delete the `*.fake.*` files before committing.
+- In a close shot use a pose that keeps the head in place (`cross`, `stand`, `hips`, `cover`, `arms`): `push`, `run` and `grab` lean out of the picture.
+- Big letters: 11 characters fit at `px` 140 to 160, 6 characters at 250. A stamp on a sheet of paper fits up to about `px` 96 for two words.
+- `sea` is open water: put a `palm` (it stands on its own sand) behind people who are at the beach.
+- Things that leave (a car that vanishes, a server that falls) need their cue on the word that says so, not one word earlier: the shot starts with the thing still there.
+- There is no evening light (`dusk`), a chess piece moves with `move`, mirrored cars need a number that reads the same both ways (8, 0).
