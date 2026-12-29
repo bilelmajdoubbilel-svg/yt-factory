@@ -353,7 +353,7 @@
   },
   {
    "type": "toon",
-   "narration": "San Diego, {2016|twenty sixteen}. Colon comes up to bat. The pitcher thinks: easy.",
+   "narration": "San Diego, {2016|twenty sixteen}. Colon comes up to bat. The pitcher thinks: easy. He throws. Colon swings. And it flies. And flies. And... it's gone! Home run! The commentators lose their minds.",
    "shots": [
     {
      "bg": {
@@ -418,13 +418,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He throws. Colon swings. And it flies. And flies. And... it's gone! Home run! The commentators lose their minds.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
@@ -537,10 +531,11 @@
         "at": "gone"
        }
       ]
-     ]
+     ],
+     "at": "he"
     },
     {
-     "at": "the",
+     "at": "the#2",
      "bg": {
       "place": "room",
       "wall": "#5A5F70",
@@ -596,7 +591,7 @@
   },
   {
    "type": "toon",
-   "narration": "And Colon? He enjoys it. Slowly. Very slowly. Thirty seconds around the bases!",
+   "narration": "And Colon? He enjoys it. Slowly. Very slowly. Thirty seconds around the bases! Then he comes to his team's bench. And it's empty! They're all hiding. A minute later, they jump on him.",
    "shots": [
     {
      "bg": {
@@ -660,13 +655,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then he comes to his team's bench. And it's empty! They're all hiding. A minute later, they jump on him.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
@@ -779,7 +768,8 @@
         "at": "jump"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   },
@@ -867,5 +857,6 @@
   "audio": "ni-colon-s1.bleacher.mp3",
   "words": "ni-colon-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

@@ -222,7 +222,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he can't even stop it! Mariano Rivera plays catch. But the ball does something strange. At the last second, it moves!",
+   "narration": "And he can't even stop it! Mariano Rivera plays catch. But the ball does something strange. At the last second, it moves! Stop playing around! says his friend. I'm not! He throws again. It moves again. The friend gets scared, and walks away.",
    "shots": [
     {
      "bg": {
@@ -336,19 +336,12 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "1997"
-  },
-  {
-   "type": "toon",
-   "narration": "Stop playing around! says his friend. I'm not! He throws again. It moves again. The friend gets scared, and walks away.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond"
      },
-     "hit": "stop",
+     "hit": "stop#2",
      "snd": [
       [
        "cc0:whoosh-medium-1s",
@@ -465,7 +458,7 @@
         "trail": 1,
         "fly": [
          "throws",
-         "moves",
+         "moves#2",
          [
           -200,
           -480
@@ -487,7 +480,7 @@
         "px": 215,
         "col": "bad",
         "pop": 1,
-        "at": "stop",
+        "at": "stop#2",
         "to": "throws"
        }
       ],
@@ -503,9 +496,11 @@
         "at": "walks"
        }
       ]
-     ]
+     ],
+     "at": "stop#2"
     }
-   ]
+   ],
+   "when": "1997"
   },
   {
    "type": "toon",
@@ -997,5 +992,6 @@
   "audio": "ni-rivera-s1.bleacher.mp3",
   "words": "ni-rivera-s1.bleacher.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }

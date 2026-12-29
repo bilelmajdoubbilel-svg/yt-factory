@@ -222,7 +222,7 @@
   },
   {
    "type": "toon",
-   "narration": "And they paid for it, for years! Ken Griffey plays for the Yankees. And his son, Ken Junior, sits next to him. Every kid's dream!",
+   "narration": "And they paid for it, for years! Ken Griffey plays for the Yankees. And his son, Ken Junior, sits next to him. Every kid's dream! Then a guard comes. The boss doesn't want kids in here. What? He's my son! No. Out!",
    "shots": [
     {
      "bg": {
@@ -289,14 +289,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "NEW YORK, EARLY 80s"
-  },
-  {
-   "type": "toon",
-   "narration": "Then a guard comes. The boss doesn't want kids in here. What? He's my son! No. Out!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond"
@@ -413,13 +406,15 @@
         "at": "out"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
-   ]
+   ],
+   "when": "NEW YORK, EARLY 80s"
   },
   {
    "type": "toon",
-   "narration": "But first, his dad says: look out there. On the field, another player's son is practicing. Nobody kicks him out.",
+   "narration": "But first, his dad says: look out there. On the field, another player's son is practicing. Nobody kicks him out. So the boy decides: I will never play for this team. And I'll beat them. Every time.",
    "shots": [
     {
      "bg": {
@@ -516,13 +511,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So the boy decides: I will never play for this team. And I'll beat them. Every time.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond",
@@ -576,13 +565,14 @@
         "at": "never"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And he becomes a superstar! Thirty-six home runs against the Yankees. And in the {1995|ninety-five} playoffs, five more. New York goes home!",
+   "narration": "And he becomes a superstar! Thirty-six home runs against the Yankees. And in the {1995|ninety-five} playoffs, five more. New York goes home! Years later, a fan begs him: come play for us! No. And if we're the only team? Then I'd retire. All because...",
    "shots": [
     {
      "bg": {
@@ -757,13 +747,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Years later, a fan begs him: come play for us! No. And if we're the only team? Then I'd retire. All because...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond"
@@ -866,9 +850,16 @@
         "at": "retire"
        }
       ]
-     ]
+     ],
+     "at": "years"
     }
    ]
   }
- ]
+ ],
+ "recording": {
+  "audio": "ni-junior-s1.bleacher.mp3",
+  "words": "ni-junior-s1.bleacher.words.json",
+  "tempo": 1.0
+ },
+ "shape": 4
 }

@@ -228,7 +228,7 @@
   },
   {
    "type": "toon",
-   "narration": "And he's in debt! Derek Jeter needs two more hits. For three thousand! No Yankee ever did that.",
+   "narration": "And he's in debt! Derek Jeter needs two more hits. For three thousand! No Yankee ever did that. First time up: a hit. One more! He swings... and it's a home run! Three thousand!",
    "shots": [
     {
      "bg": {
@@ -295,14 +295,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "NEW YORK, 2011"
-  },
-  {
-   "type": "toon",
-   "narration": "First time up: a hit. One more! He swings... and it's a home run! Three thousand!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "diamond"
@@ -380,7 +373,7 @@
           "swing"
          ],
          [
-          "three",
+          "three#2",
           "arms"
          ]
         ],
@@ -390,7 +383,7 @@
           "focus"
          ],
          [
-          "three",
+          "three#2",
           "yell"
          ]
         ]
@@ -428,7 +421,7 @@
         "trail": 1,
         "fly": [
          "swings",
-         "three",
+         "three#2",
          [
           -40,
           -440
@@ -466,13 +459,15 @@
         "at": "home"
        }
       ]
-     ]
+     ],
+     "at": "first"
     }
-   ]
+   ],
+   "when": "NEW YORK, 2011"
   },
   {
    "type": "toon",
-   "narration": "It flies into the seats. Everybody jumps. And a guy who sells cell phones grabs it.",
+   "narration": "It flies into the seats. Everybody jumps. And a guy who sells cell phones grabs it. He has a hundred thousand dollars of student debt. So sell it! his friends say. But he just hands it to Jeter.",
    "shots": [
     {
      "bg": {
@@ -624,13 +619,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He has a hundred thousand dollars of student debt. So sell it! his friends say. But he just hands it to Jeter.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -767,7 +756,8 @@
         "at": "hands"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
    ]
   },
@@ -999,5 +989,11 @@
     }
    ]
   }
- ]
+ ],
+ "recording": {
+  "audio": "ni-jeter-s1.bleacher.mp3",
+  "words": "ni-jeter-s1.bleacher.words.json",
+  "tempo": 1.0
+ },
+ "shape": 5
 }
