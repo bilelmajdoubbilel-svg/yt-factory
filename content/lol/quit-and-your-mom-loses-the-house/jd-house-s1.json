@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-house-s1",
+ "title": "He Wants to QUIT. His Boss Threatens to Take MOM'S House! #shorts",
+ "summary": "In 2015 the young pro Kori hasn't been paid for months and leaves his team. On the phone a manager threatens him: his mother signed the contract, so she will lose her house. What the manager doesn't know: the call is being recorded.",
+ "tags": ["kori", "meetyourmakers", "league of legends", "contract", "lcs", "scandal", "2015", "lol stories"],
+ "sources": [
+  "The unpaid months, the phone call, the recording, the apology, the return (PC Gamer): https://pcgamer.com/league-of-legends-pro-team-threatened-to-take-players-mothers-house",
+  "The fine of 5,000 euros (PC Gamer): https://pcgamer.com/riot-levies-5000-fine-against-meet-your-maker-for-threatening-player"
+ ],
+ "thumbnail": {"words": [["YOU QUIT?", "white"], ["MOM'S HOUSE!", "yellow"]], "colors": ["#3A2A5A", "#0E0818"], "items": [["ma", {"x": -140, "s": 0.94, "pose": "yell", "face": "angry"}], ["house", {"x": 215, "y": -300, "s": 0.4}]]},
+ "cast": {
+  "ko": {"base": "man", "c1": "#3FA05A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.08},
+  "ma": {"base": "man", "c1": "#2A2E3A", "skin": 0, "hairc": 1, "hv": 0, "tash": 1, "s": 1.14},
+  "mo": {"base": "woman", "c1": "#E05A3A", "skin": 0, "hairc": 5, "hv": 0, "long": 2, "s": 1.04},
+  "ri": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 0, "hv": 0, "glasses": 1, "s": 1.08}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A pro gamer calls his boss and says: I quit. And the boss answers: then your mother loses her house!", "shots": [
+    {"bg": {"place": "den"}, "hit": "house", "one": 1, "snd": [["ring", "calls", 0.6], ["cc0:stinger-serious-low", "house", 0.9]], "items": [
+     ["smart", {"x": 230, "y": -400, "z": 1.2, "s": "BOSS", "px": 92}],
+     ["ko", {"x": -190, "s": 1.14, "pose": [[0, "phone"], ["house", "omg"]], "face": [[0, "focus"], ["house", "shock"]]}],
+     ["text", {"s": "I QUIT!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "quit", "to": "mother"}],
+     ["text", {"s": "YOUR MOM'S HOUSE!", "x": 0, "y": -1110, "px": 135, "col": "bad", "pop": 1, "at": "mother"}]]}]},
+  {"type": "toon", "narration": "His name is Kori. He plays in Europe's top league. But his old team owed him months of pay. And the new team has the same people behind it. So he leaves.", "when": "EUROPE, EARLY 2015", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:coin-drop", "pay", 0.7], ["cc0:error-1", "pay+.4", 0.6], ["cc0:whoosh-short", "leaves", 0.7]], "items": [
+     ["ko", {"x": -60, "s": 1.16, "pose": [[0, "grab"], ["owed", "shrug"], ["leaves", "walk"]], "face": [[0, "happy"], ["owed", "worry"], ["leaves", "angry"]]}],
+     ["text", {"s": "NO PAY?!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "owed", "to": "leaves"}],
+     ["text", {"s": "BYE!", "x": 0, "y": -1110, "px": 360, "col": "cap", "pop": 1, "at": "leaves"}]]}]},
+  {"type": "toon", "narration": "Then comes the phone call. The manager says: your mom signed your contract. So if you don't come back, I'll make sure she loses her home.", "shots": [
+    {"bg": {"place": "dark"}, "one": 1, "snd": [["ring", "phone", 0.5], ["cc0:stamp-thud", "signed", 0.8], ["cc0:error-2", "loses", 0.7]], "items": [
+     ["ma", {"x": -170, "s": 1.18, "pose": [[0, "phone"], ["signed", "point"], ["loses", "yell"]], "face": [[0, "smug"], ["loses", "angry"]]}],
+     ["house", {"x": 230, "y": 0, "s": 0.8, "at": "loses", "pop": 1}],
+     ["paper", {"x": 220, "y": -430, "z": 0.5, "head": "MOM", "at": "signed", "to": "loses"}],
+     ["text", {"s": "SHE SIGNED!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "signed", "to": "loses"}],
+     ["text", {"s": "HER HOME!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "loses"}]]}]},
+  {"type": "toon", "narration": "There's just one thing the manager doesn't know. Kori is recording. Every single word!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#5A3A7A", "#140820"]}, "hit": "recording", "one": 1, "snd": [["cc0:beep-short", "recording", 0.9]], "items": [
+     ["smart", {"x": 200, "y": -400, "z": 1.35, "s": "REC", "px": 150}],
+     ["ko", {"x": -210, "s": 1.14, "pose": [[0, "stand"], ["recording", "point"]], "face": [[0, "flat"], ["recording", "smug"]]}],
+     ["text", {"s": "RECORDING!", "x": 0, "y": -1110, "px": 210, "col": "good", "pop": 1, "at": "recording"}]]}]},
+  {"type": "toon", "narration": "A reporter puts it online, and the whole scene explodes. The manager writes: I admit I made a big mistake. He says sorry to Kori, and to his mom. And the team gets a fine. Five thousand euros!", "shots": [
+    {"bg": {"place": "carpet"}, "one": 1, "snd": [["cc0:send-whoosh-up", "online", 0.8], ["crowd", "explodes", 0.5], ["cc0:cash-register-cha-ching", "fine", 0.7]], "items": [
+     ["ma", {"x": -180, "s": 1.14, "pose": [[0, "omg"], ["mistake", "shrug"], ["sorry", "sad"]], "face": [[0, "shock"], ["mistake", "shy"], ["sorry", "shy"]]}],
+     ["mo", {"x": 130, "s": 1.04, "flip": 1, "at": "mom", "pop": 1, "pose": "hips", "face": "angry"}],
+     ["ri", {"x": 330, "s": 1.08, "flip": 1, "at": "team", "pop": 1, "pose": "point", "face": "focus"}],
+     ["text", {"s": "ONLINE!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "online", "to": "mistake"}],
+     ["text", {"s": "MY MISTAKE...", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "mistake", "to": "fine"}],
+     ["text", {"s": "-5,000 EUROS", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "fine"}]]}]},
+  {"type": "toon", "narration": "And Kori? He goes back! By the rules, he can't play for anybody else. So before you sign, read it. Before Mom signs, read it twice.", "shots": [
+    {"bg": {"place": "street"}, "one": 1, "snd": [["cc0:question", "back", 0.6], ["cc0:success-chime", "twice", 0.7]], "items": [
+     ["house", {"x": 200, "y": 0, "s": 1.1}],
+     ["mo", {"x": 90, "s": 1.02, "at": "mom", "pop": 1, "pose": "arms", "face": "smug"}],
+     ["ko", {"x": -230, "s": 1.1, "pose": [[0, "shrug"], ["read", "read"]], "face": [[0, "tired"], ["read", "focus"]]}],
+     ["text", {"s": "HE GOES BACK?!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "back", "to": "read"}],
+     ["text", {"s": "READ IT TWICE!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "read"}]]}]}
+ ]
+}

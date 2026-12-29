@@ -1,0 +1,54 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-fast-s1",
+ "title": "The Fastest FINAL Ever. One Game Lasts Only 18 MINUTES! #shorts",
+ "summary": "May 2019 in Taipei: G2 from Europe against Team Liquid from America. Everybody is ready for a long night. Then it's over in three games, faster than any final like it before.",
+ "tags": ["g2 esports", "team liquid", "msi 2019", "caps", "perkz", "league of legends", "fastest final", "lol stories"],
+ "sources": [
+  "25, 28 and 18 minutes (Hotspawn): https://www.hotspawn.com/league-of-legends/news/g2-esports-win-msi-2019-with-fastest-msi-finals-ever",
+  "The artists, the silent arena and the dad (ESPN): https://www.espn.com/esports/story/_/id/26782407/g2-esports-put-masterful-performance-msi-final"
+ ],
+ "thumbnail": {"words": [["THE FINAL...", "white"], ["ALREADY OVER?!", "yellow"]], "colors": ["#4A3A8A", "#0C0820"], "items": [["fan", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["clock", {"x": 215, "y": -430, "size": 105, "min": 18, "hour": 0}]]},
+ "cast": {
+  "g1": {"base": "man", "c1": "#2A2E3A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 0, "hv": 0, "s": 1.1},
+  "g2": {"base": "man", "c1": "#2A2E3A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.08},
+  "li": {"base": "man", "c1": "#2A5AC8", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 3, "hv": 0, "s": 1.08},
+  "fan": {"base": "woman", "c1": "#E0A92E", "skin": 0, "hairc": 0, "hv": 0, "long": 2, "s": 1.08},
+  "da": {"base": "man", "c1": "#2A2E3A", "skin": 0, "hairc": 5, "hv": 0, "beard": 1, "s": 1.12}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The big final is starting. You go get some snacks. You come back... and it's already over!", "shots": [
+    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "hit": "already", "one": 1, "snd": [["cc0:whoosh-soft", "go", 0.7], ["cc0:whoosh-soft", "back", 0.7], ["cc0:stinger-hit-short", "already", 0.8]], "items": [
+     ["fan", {"x": [["start", -120], ["go", -120], ["go+.8", -620], ["back", -620], ["back+.7", -120]], "s": 1.14, "pose": [[0, "cheer"], ["go", "walk"], ["back", "walk"], ["already", "omg"]], "face": [[0, "happy"], ["already", "shock"]]}],
+     ["group", {"x": 220, "y": 0, "s": 0.98, "to": "already", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "FINAL"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["group", {"x": 220, "y": 0, "s": 0.98, "at": "already", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "THE END"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["text", {"s": "SNACKS!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "snacks", "to": "already"}],
+     ["text", {"s": "IT'S OVER?!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "already"}]]}]},
+  {"type": "toon", "narration": "G2 from Europe, against Liquid from America. Liquid just knocked out the World Champions! So everybody expects a long, hard fight. It takes three wins. That can go on for hours.", "when": "TAIPEI, MAY 2019", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:pop-1", "europe", 0.7], ["cc0:pop-2", "america", 0.7], ["cc0:riser-short-2s", "fight", 0.6]], "items": [
+     ["g1", {"x": -190, "s": 1.12, "pose": [[0, "arms"], ["hours", "shrug"]], "face": [[0, "smug"]]}],
+     ["li", {"x": 190, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["knocked", "cheer"], ["fight", "point"]], "face": [[0, "happy"], ["knocked", "scream"], ["fight", "focus"]]}],
+     ["text", {"s": "EUROPE", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "europe", "to": "america"}],
+     ["text", {"s": "VS. AMERICA", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "america", "to": "knocked"}],
+     ["text", {"s": "BEAT THE CHAMPS!", "x": 0, "y": -1110, "px": 145, "col": "good", "pop": 1, "at": "knocked", "to": "hours"}],
+     ["text", {"s": "FOR HOURS!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "hours"}]]}]},
+  {"type": "toon", "narration": "Game one: twenty-five minutes. G2 win. Game two: twenty-eight minutes. G2 win. Game three: eighteen minutes! And that's it. About seventy minutes of play. No final like this had ever gone faster!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "eighteen", "one": 1, "snd": [["cc0:success-1", "win", 0.7], ["cc0:success-2", "win#2", 0.7], ["cc0:stinger-win-brass", "eighteen", 0.8]], "items": [
+     ["li", {"x": 240, "s": 1.1, "flip": 1, "pose": [[0, "grab"], ["win", "sad"], ["two", "grab"], ["win#2", "omg"], ["eighteen", "cover"]], "face": [[0, "focus"], ["win", "sad"], ["two", "worry"], ["win#2", "shock"], ["eighteen", "sad"]]}],
+     ["g2", {"x": -235, "s": 1.12, "pose": [[0, "grab"], ["win", "cheer"], ["two", "grab"], ["win#2", "cheer"], ["three", "grab"], ["eighteen", "up"]], "face": [[0, "focus"], ["win", "scream"], ["two", "focus"], ["win#2", "scream"], ["three", "focus"], ["eighteen", "scream"]]}],
+     ["text", {"s": "25 MINUTES!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "twenty-five", "to": "two"}],
+     ["text", {"s": "28 MINUTES!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "twenty-eight", "to": "three"}],
+     ["text", {"s": "18 MINUTES!!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "eighteen", "to": "seventy"}],
+     ["text", {"s": "3 TO 0!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "seventy"}]]}]},
+  {"type": "toon", "narration": "The arena is so stunned, it goes quiet. Only one man keeps yelling: the dad of G2's star Caps! In Asia, fans call this team: the artists. Because they pick heroes nobody expects. And your snacks? Still warm.", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["crowd", "one", 0.6], ["cc0:stinger-pizzicato-short", "snacks", 0.8]], "items": [
+     ["da", {"x": -170, "s": 1.16, "pose": [[0, "stand"], ["one", "cheer"], ["artists", "arms"]], "face": [[0, "happy"], ["one", "scream"], ["artists", "smug"]]}],
+     ["fan", {"x": 220, "s": 1.06, "flip": 1, "pose": [[0, "omg"], ["one", "stand"], ["snacks", "shrug"]], "face": [[0, "shock"], ["one", "shy"], ["snacks", "happy"]]}],
+     ["text", {"s": "...", "x": 0, "y": -1110, "px": 400, "col": "cap", "pop": 1, "at": "quiet", "to": "one"}],
+     ["text", {"s": "YEEEAH!!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "one", "to": "artists"}],
+     ["text", {"s": "THE ARTISTS!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "artists", "to": "snacks"}],
+     ["text", {"s": "STILL WARM!", "x": 0, "y": -1110, "px": 210, "col": "good", "pop": 1, "at": "snacks"}]]}]}
+ ]
+}

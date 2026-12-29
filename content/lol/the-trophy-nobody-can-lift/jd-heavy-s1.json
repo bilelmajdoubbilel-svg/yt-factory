@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-heavy-s1",
+ "title": "The Champions Can't LIFT Their Own TROPHY! #shorts",
+ "summary": "The first Summoner's Cup took over 300 hours to make and weighed 32 kilos, about twice as much as the Stanley Cup. It was so heavy that the makers were asked to make it lighter. And even then, one world champion had to give up.",
+ "tags": ["summoners cup", "league of legends", "trophy", "worlds 2019", "funplus phoenix", "stanley cup", "esports", "lol stories"],
+ "sources": [
+  "70 centimeters, 32 kilos, 300 hours, half the weight, replaced in 2022 (Thomas Lyte, who made it): https://thomaslyte.com/original-lol-summoners-cup-designers-makers/",
+  "The champion who had to let go, twice the Stanley Cup (TheGamer): https://www.thegamer.com/league-of-legends-grand-championship-trophy-heavy/"
+ ],
+ "thumbnail": {"words": [["CHAMPION!", "white"], ["TOO HEAVY!!", "yellow"]], "colors": ["#8A5A1E", "#241204"], "items": [["c1", {"x": -140, "s": 0.94, "pose": "omg", "face": "scream"}], ["cup", {"x": 215, "y": -330, "s": 0.42}]]},
+ "cast": {
+  "sm": {"base": "man", "c1": "#7A5A3A", "skin": 0, "hairc": 5, "hv": 0, "tash": 1, "s": 1.12},
+  "ri": {"base": "man", "c1": "#2A3350", "skin": 0, "hairc": 0, "hv": 0, "glasses": 1, "s": 1.08},
+  "c1": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 1, "hv": 0, "s": 1.06},
+  "c2": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 1, "hv": 0, "glasses": 1, "s": 1.08},
+  "c3": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 0, "hv": 0, "s": 1.08}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "You win the World Championship. Millions are watching. You grab the trophy... and you can't lift it!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "can't", "one": 1, "snd": [["crowd", "championship", 0.7], ["cc0:dry-thud", "can't", 0.9]], "items": [
+     ["confetti", {}],
+     ["cup", {"x": 150, "y": 0, "s": 0.95}],
+     ["c1", {"x": [["start", -260], ["grab", -60]], "s": 1.12, "pose": [[0, "cheer"], ["grab", "grab"], ["can't", "omg"]], "face": [[0, "scream"], ["grab", "focus"], ["can't", "shock"]]}],
+     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "win", "to": "grab"}],
+     ["text", {"s": "NNNGH!!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "can't"}]]}]},
+  {"type": "toon", "narration": "League of Legends wants a really special trophy. So eight silversmiths work on it for over three hundred hours. Brass, silver, gold. It even lights up!", "when": "2012", "shots": [
+    {"bg": {"place": "factory"}, "one": 1, "snd": [["clank", "silversmiths", 0.6], ["clank", "brass", 0.6], ["cc0:success-chime", "lights", 0.7]], "items": [
+     ["cup", {"x": 180, "y": -230, "s": 0.8}],
+     ["table", {"x": 180, "y": 0, "w": 420, "h": 230}],
+     ["sm", {"x": -200, "s": 1.12, "pose": [[0, "point"], ["lights", "up"]], "face": [[0, "focus"], ["lights", "happy"]]}],
+     ["rays", {"x": 180, "y": -560, "s": 0.5, "col": "#F2C52E", "at": "lights"}],
+     ["text", {"s": "300 HOURS!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "three", "to": "lights"}],
+     ["text", {"s": "IT GLOWS!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "lights"}]]}]},
+  {"type": "toon", "narration": "Then somebody puts it on the scale. Thirty-two kilos! Seventy pounds! That's two Stanley Cups. And the winners are gamers. No offense!", "shots": [
+    {"bg": {"place": "factory"}, "one": 1, "snd": [["cc0:stamp-thud", "scale", 0.8], ["cc0:error-1", "seventy", 0.6]], "items": [
+     ["cup", {"x": 150, "y": -60, "s": 0.95}],
+     ["stage", {"x": 150, "y": 0, "w": 420, "h": 60, "col": "#8A94A8"}],
+     ["ri", {"x": -230, "s": 1.12, "pose": [[0, "hips"], ["seventy", "omg"], ["offense", "shrug"]], "face": [[0, "happy"], ["seventy", "shock"], ["offense", "shy"]]}],
+     ["text", {"s": "70 POUNDS?!", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "thirty-two", "to": "gamers"}],
+     ["text", {"s": "UH... GAMERS?", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "gamers"}]]}]},
+  {"type": "toon", "narration": "So they ask very politely: could you please make it lighter? And they do. It loses half its weight. Problem solved! Right?", "shots": [
+    {"bg": {"place": "factory"}, "one": 1, "snd": [["cc0:question", "lighter", 0.7], ["cc0:whoosh-reverse-1s", "half", 0.8]], "items": [
+     ["cup", {"x": 170, "y": 0, "s": 0.95}],
+     ["ri", {"x": -290, "s": 1.06, "pose": [[0, "shrug"], ["solved", "cheer"]], "face": [[0, "shy"], ["solved", "happy"]]}],
+     ["sm", {"x": -60, "s": 1.06, "pose": [[0, "cross"], ["half", "point"]], "face": [[0, "angry"], ["half", "tired"]]}],
+     ["text", {"s": "LIGHTER, PLEASE?", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "lighter", "to": "half"}],
+     ["text", {"s": "HALF!", "x": 0, "y": -1110, "px": 350, "col": "good", "pop": 1, "at": "half"}]]}]},
+  {"type": "toon", "narration": "Twenty nineteen. The Chinese team FunPlus Phoenix wins. One of the champions grabs the cup... and he gives up! He steps away. In the end, his teammates have to help each other.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "gives", "one": 1, "snd": [["cc0:error-buzz-soft", "grabs", 0.5], ["cc0:error-3", "gives", 0.7]], "items": [
+     ["confetti", {}],
+     ["cup", {"x": -20, "y": 0, "s": 0.9}],
+     ["c1", {"x": [["start", -240], ["steps", -240], ["steps+.7", -330]], "s": 1.08, "pose": [[0, "grab"], ["gives", "sad"]], "face": [[0, "focus"], ["gives", "shy"]]}],
+     ["c2", {"x": 200, "s": 1.08, "flip": 1, "at": "teammates", "pop": 1, "pose": "grab", "face": "focus"}],
+     ["c3", {"x": 330, "s": 1.08, "flip": 1, "at": "teammates", "pop": 1, "pose": "grab", "face": "yell"}],
+     ["text", {"s": "NNNGH!!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "grabs", "to": "gives"}],
+     ["text", {"s": "NOPE!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "gives", "to": "teammates"}],
+     ["text", {"s": "HELP!!", "x": 0, "y": -1110, "px": 320, "col": "cap", "pop": 1, "at": "teammates"}]]}]},
+  {"type": "toon", "narration": "Since 2022, there's a new cup, from a famous jeweler. But the lesson stays: train your fingers all you want. Just don't forget your arms!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8A5A1E", "#241204"]}, "one": 1, "snd": [["cc0:success-bell", "new", 0.7], ["cc0:stinger-pizzicato-short", "arms", 0.8]], "items": [
+     ["cup", {"x": 190, "y": 0, "s": 0.8}],
+     ["c1", {"x": -180, "s": 1.14, "pose": [[0, "point"], ["arms", "up"]], "face": [[0, "happy"], ["arms", "smug"]]}],
+     ["text", {"s": "NEW CUP!", "x": 0, "y": -1110, "px": 275, "col": "good", "pop": 1, "at": "new", "to": "arms"}],
+     ["text", {"s": "ARM DAY!", "x": 0, "y": -1110, "px": 275, "col": "good", "pop": 1, "at": "arms"}]]}]}
+ ]
+}

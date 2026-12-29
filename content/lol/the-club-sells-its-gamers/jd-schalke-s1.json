@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-schalke-s1",
+ "title": "A Soccer Club Goes DOWN. So It SELLS Its Gamers for MILLIONS! #shorts",
+ "summary": "Schalke 04, one of Germany's biggest soccer clubs, also has a League of Legends team. In 2020 the gamers pull off a miracle. A year later the soccer team is relegated, the debts are huge, and the gamers' spot is sold for 26.5 million euros.",
+ "tags": ["schalke 04", "miracle run", "lec", "soccer", "team bds", "league of legends", "esports", "lol stories"],
+ "sources": [
+  "From 1-10 to 8-10, the 4 percent chance (ONE Esports): https://www.oneesports.gg/league-of-legends/from-1-10-to-8-10-the-story-of-schalke-04s-miracle-run/",
+  "Relegation and debts (Mein-MMO): https://mein-mmo.de/en/germany-loses-its-best-professional-team-in-lol-because-schalke-failed-in-football,694283",
+  "The sale for 26.5 million euros (Schalke 04): https://schalke04.de/en/inside-en/royal-blues-earn-e26-5-million-sale-lec-slot/"
+ ],
+ "thumbnail": {"words": [["CLUB BROKE!", "white"], ["GAMERS SOLD!", "yellow"]], "colors": ["#1E4E9A", "#050E26"], "items": [["g1", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["sign", {"x": 215, "y": -330, "s": "SOLD", "px": 78, "w": 210, "h": 170, "post": 0}]]},
+ "cast": {
+  "g1": {"base": "man", "c1": "#2A5AC8", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 0, "hv": 0, "s": 1.08},
+  "g2": {"base": "man", "c1": "#2A5AC8", "leg": "#2A3350", "hat": "headset", "skin": 2, "hairc": 1, "hv": 0, "s": 1.06},
+  "bo": {"base": "suit", "hairc": 5, "s": 1.14},
+  "pl": {"base": "man", "c1": "#2A5AC8", "skin": 0, "hairc": 2, "hv": 0, "s": 1.1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "A soccer club is drowning in debt. So what do you sell? The stadium? Your best striker? They sell their gamers. For more than twenty-six million euros!", "shots": [
+    {"bg": {"place": "pitch"}, "hit": "gamers", "one": 1, "snd": [["cc0:downlifter-2s", "drowning", 0.6], ["cc0:cash-register-cha-ching", "gamers", 0.8]], "items": [
+     ["bo", {"x": -190, "s": 1.16, "pose": [[0, "think"], ["gamers", "point"]], "face": [[0, "worry"], ["gamers", "happy"]]}],
+     ["g1", {"x": 190, "s": 1.08, "flip": 1, "at": "gamers", "pop": 1, "pose": "omg", "face": "shock"}],
+     ["text", {"s": "BROKE!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "debt", "to": "gamers"}],
+     ["text", {"s": "SOLD!", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "gamers"}]]}]},
+  {"type": "toon", "narration": "The club is Schalke. Huge in Germany! It also has a League of Legends team. And that team is awful. One win. Ten losses!", "when": "GERMANY, SUMMER 2020", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:error-1", "awful", 0.6], ["cc0:error-2", "ten", 0.7]], "items": [
+     ["g1", {"x": -235, "s": 1.1, "pose": [[0, "arms"], ["awful", "sad"]], "face": [[0, "focus"], ["awful", "sad"]]}],
+     ["g2", {"x": 225, "s": 1.08, "flip": 1, "pose": [[0, "grab"], ["awful", "cover"]], "face": [[0, "focus"], ["awful", "sad"]]}],
+     ["text", {"s": "1 WIN...", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "one", "to": "ten"}],
+     ["text", {"s": "10 LOSSES!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "ten"}]]}]},
+  {"type": "toon", "narration": "Their chance of still making the playoffs? About four percent!", "shots": [
+    {"bg": {"place": "dark"}, "one": 1, "snd": [["cc0:tick-soft", "chance", 0.8], ["cc0:stinger-serious-low", "four", 0.7]], "items": [
+     ["g2", {"x": -60, "s": 1.2, "pose": [[0, "think"], ["four", "shrug"]], "face": [[0, "worry"], ["four", "shock"]]}],
+     ["text", {"s": "4%", "x": 0, "y": -1110, "px": 400, "col": "bad", "pop": 1, "at": "four"}]]}]},
+  {"type": "toon", "narration": "And then, they win. And win. And win! They beat giants like G2 and Fnatic. Seven in a row. Playoffs! People call it the miracle run.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "win#3", "one": 1, "snd": [["cc0:success-1", "win", 0.7], ["cc0:success-2", "win#2", 0.7], ["cc0:success-3", "win#3", 0.7], ["crowd", "playoffs", 0.8]], "items": [
+     ["confetti", {"at": "playoffs"}],
+     ["g1", {"x": -235, "s": 1.12, "pose": [[0, "grab"], ["win#2", "up"], ["win#3", "cheer"]], "face": [[0, "focus"], ["win#2", "happy"], ["win#3", "scream"]]}],
+     ["g2", {"x": 235, "s": 1.08, "flip": 1, "pose": [[0, "cross"], ["win#3", "cheer"]], "face": [[0, "focus"], ["win#3", "scream"]]}],
+     ["text", {"s": "WIN!", "x": 0, "y": -1110, "px": 360, "col": "good", "pop": 1, "at": "win", "to": "win#2"}],
+     ["text", {"s": "WIN!!", "x": 0, "y": -1110, "px": 340, "col": "good", "pop": 1, "at": "win#2", "to": "win#3"}],
+     ["text", {"s": "WIN!!!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "win#3", "to": "seven"}],
+     ["text", {"s": "7 IN A ROW!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "seven", "to": "miracle"}],
+     ["text", {"s": "MIRACLE!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "miracle"}]]}]},
+  {"type": "toon", "narration": "But on the grass, there's no miracle. The soccer team goes down to the second division. And the club is buried in debt.", "when": "ONE YEAR LATER", "shots": [
+    {"bg": {"place": "pitch"}, "one": 1, "snd": [["whistle", "miracle", 0.5], ["cc0:downlifter-2s", "goes", 0.8]], "items": [
+     ["rain", {}],
+     ["ball", {"x": 60, "y": -60, "size": 120, "kind": "soccer"}],
+     ["pl", {"x": -160, "s": 1.12, "pose": [[0, "kick"], ["goes", "sad"]], "face": [[0, "focus"], ["goes", "sad"]]}],
+     ["bo", {"x": 230, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["debt", "omg"]], "face": [[0, "worry"], ["debt", "shock"]]}],
+     ["text", {"s": "DOWN!", "x": 0, "y": -1110, "px": 340, "col": "bad", "pop": 1, "at": "goes", "to": "buried"}],
+     ["text", {"s": "DEBT!", "x": 0, "y": -1110, "px": 340, "col": "bad", "pop": 1, "at": "buried"}]]}]},
+  {"type": "toon", "narration": "But the gamers' spot in the league is worth a fortune. The manager says: there was no other choice. Sold, for twenty-six and a half million euros! So next time somebody says: stop gaming, go play soccer... Guess who paid the bills?", "shots": [
+    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:stamp-thud", "sold", 0.8], ["cc0:coins-handful-2", "sold+.4", 0.7], ["cc0:stinger-pizzicato-short", "guess", 0.8]], "items": [
+     ["bo", {"x": -200, "s": 1.14, "pose": [[0, "wave"], ["sold", "sad"], ["guess", "shrug"]], "face": [[0, "sad"], ["guess", "shy"]]}],
+     ["g1", {"x": 170, "s": 1.1, "flip": 1, "pose": [[0, "shrug"], ["sold", "omg"], ["guess", "arms"]], "face": [[0, "worry"], ["sold", "shock"], ["guess", "smug"]]}],
+     ["moneybag", {"x": 330, "y": 0, "s": 0.7, "at": "sold", "pop": 1}],
+     ["text", {"s": "NO CHOICE...", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "choice", "to": "sold"}],
+     ["text", {"s": "26,500,000!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "sold", "to": "guess"}],
+     ["text", {"s": "THE GAMERS!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "guess"}]]}]}
+ ]
+}

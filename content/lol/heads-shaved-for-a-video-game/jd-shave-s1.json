@@ -1,0 +1,60 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-shave-s1",
+ "title": "China Wins at a VIDEO GAME. Fans Shave Their HEADS! #shorts",
+ "summary": "November 2021, one in the morning in China: the team EDG wins the League of Legends World Championship. More than 80 million people watch. And then the students in the dormitories lose their minds.",
+ "tags": ["edg", "worlds 2021", "china", "dwg kia", "league of legends", "fans", "esports", "lol stories"],
+ "sources": [
+  "Over 80 million viewers, shaved heads, the toilet, the dormitories (Sixth Tone): https://www.sixthtone.com/news/1008906/esports-fans-shave-heads%2C-drink-from-toilets-to-celebrate-china-win",
+  "The party and the locked-in students (The China Project): https://thechinaproject.com/2021/11/09/chinese-fans-leave-behind-governments-video-game-bashing-to-celebrate-esports-teams-world-title/"
+ ],
+ "thumbnail": {"words": [["THEY WON!", "white"], ["HAIR? GONE!", "yellow"]], "colors": ["#B0302A", "#260605"], "items": [["ba", {"x": -140, "s": 0.94, "pose": "cheer", "face": "scream"}], ["cup", {"x": 215, "y": -330, "s": 0.42}]]},
+ "cast": {
+  "s1": {"base": "man", "c1": "#E05A3A", "skin": 1, "hairc": 1, "hv": 0, "s": 1.12},
+  "s2": {"base": "man", "c1": "#3FA05A", "skin": 1, "hairc": 1, "hv": 0, "s": 1.08},
+  "ba": {"base": "man", "c1": "#E05A3A", "skin": 1, "hairc": 1, "hv": 0, "s": 1.12, "hat": "bald"},
+  "ed": {"base": "man", "c1": "#2A2E3A", "leg": "#2A3350", "hat": "headset", "skin": 1, "hairc": 1, "hv": 0, "s": 1.12},
+  "ko": {"base": "man", "c1": "#4CA0E0", "leg": "#2A3350", "hat": "headset", "skin": 1, "hairc": 1, "hv": 0, "s": 1.08}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "It's one in the morning in China. A video game final ends. And then, some fans shave their heads!", "shots": [
+    {"bg": {"place": "den"}, "hit": "shave", "one": 1, "snd": [["cc0:tick-soft", "one", 0.8], ["crowd", "ends", 0.7], ["cc0:pop-2", "shave", 0.9]], "items": [
+     ["s1", {"x": -60, "s": 1.18, "to": "shave", "pose": [[0, "grab"], ["ends", "cheer"]], "face": [[0, "focus"], ["ends", "scream"]]}],
+     ["ba", {"x": -60, "s": 1.18, "at": "shave", "pop": 1, "pose": "cheer", "face": "scream"}],
+     ["clock", {"x": 270, "y": -600, "size": 125, "min": 0, "hour": 1, "to": "shave"}],
+     ["text", {"s": "1 AM!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "one", "to": "shave"}],
+     ["text", {"s": "HAIR? GONE!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "shave"}]]}]},
+  {"type": "toon", "narration": "The World Championship final of League of Legends, in Iceland. The Chinese team EDG had never even made it past the quarterfinals before. Now they're facing the champions from Korea!", "when": "NOVEMBER 2021", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:success-bell", "never", 0.6], ["cc0:stinger-serious-low", "facing", 0.7]], "items": [
+     ["ed", {"x": -190, "s": 1.14, "pose": [[0, "wave"], ["facing", "point"]], "face": [[0, "shy"], ["facing", "focus"]]}],
+     ["ko", {"x": 190, "s": 1.12, "flip": 1, "at": "facing", "pop": 1, "pose": "cross", "face": "smug"}],
+     ["text", {"s": "NEVER THIS FAR!", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "never", "to": "facing"}],
+     ["text", {"s": "THE CHAMPIONS!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "champions"}]]}]},
+  {"type": "toon", "narration": "Back home, more than eighty million people are watching. And EDG are down, two games to one. One more loss, and it's over. But they tie it. And then, they win it!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "win", "one": 1, "snd": [["cc0:error-1", "down", 0.7], ["cc0:success-1", "tie", 0.7], ["crowd", "win", 0.9]], "items": [
+     ["confetti", {"at": "win"}],
+     ["ed", {"x": -235, "s": 1.12, "pose": [[0, "grab"], ["tie", "up"], ["win", "cheer"]], "face": [[0, "worry"], ["tie", "happy"], ["win", "scream"]]}],
+     ["ko", {"x": 235, "s": 1.1, "flip": 1, "pose": [[0, "grab"], ["win", "sad"]], "face": [[0, "smug"], ["tie", "worry"], ["win", "sad"]]}],
+     ["text", {"s": "80,000,000!", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "eighty", "to": "down"}],
+     ["text", {"s": "1 TO 2...", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "down", "to": "tie"}],
+     ["text", {"s": "2 TO 2!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "tie", "to": "win"}],
+     ["text", {"s": "3 TO 2!!!", "x": 0, "y": -1110, "px": 270, "col": "good", "pop": 1, "at": "win"}]]}]},
+  {"type": "toon", "narration": "The country goes crazy. Thousands of fans storm the streets, in the middle of the night. And the students who are locked in their dorms? They scream so loud, everybody can hear it.", "shots": [
+    {"bg": {"place": "street", "time": "night"}, "one": 1, "snd": [["crowd", "crazy", 0.8], ["crowd", "scream", 0.9]], "items": [
+     ["s1", {"x": -290, "s": 1.04, "pose": [[0, "cheer"], ["scream", "yell"]], "face": "scream"}],
+     ["ba", {"x": 0, "s": 1.1, "pose": "up", "face": "scream"}],
+     ["s2", {"x": 290, "s": 1.04, "flip": 1, "pose": [[0, "cheer"], ["scream", "yell"]], "face": "scream"}],
+     ["firework", {"x": -200, "y": -900, "size": 130, "at": "streets"}],
+     ["firework", {"x": 230, "y": -820, "size": 130, "at": "streets+.6"}],
+     ["text", {"s": "LOCKED IN?", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "locked", "to": "scream"}],
+     ["text", {"s": "AAAAAH!!!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "scream"}]]}]},
+  {"type": "toon", "narration": "And some even celebrate by drinking... from the toilet. Yes, really! So if your team ever wins the World Championship: maybe just order a pizza.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#B0302A", "#260605"]}, "hit": "toilet", "one": 1, "snd": [["cc0:error-buzz-soft", "toilet", 0.7], ["cc0:stinger-pizzicato-short", "pizza", 0.8]], "items": [
+     ["ba", {"x": -190, "s": 1.14, "pose": [[0, "arms"], ["toilet", "shrug"]], "face": [[0, "smug"], ["toilet", "shy"]]}],
+     ["s2", {"x": 190, "s": 1.12, "flip": 1, "pose": [[0, "stand"], ["toilet", "omg"], ["pizza", "point"]], "face": [[0, "happy"], ["toilet", "shock"], ["pizza", "happy"]]}],
+     ["text", {"s": "FROM THE WHAT?!", "x": 0, "y": -1110, "px": 155, "col": "bad", "pop": 1, "at": "toilet", "to": "pizza"}],
+     ["text", {"s": "ORDER PIZZA!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "pizza"}]]}]}
+ ]
+}
