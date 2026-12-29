@@ -2,6 +2,7 @@ import sys,time,os,base64,subprocess,json
 from multiprocessing import get_context
 W=["--allow-file-access-from-files"]; G=["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"]
 SETS={'now':W+G,'noaccel':W+G+["--disable-accelerated-2d-canvas"],'nogpu':W+["--disable-gpu"],'nogpu_noaccel':W+["--disable-gpu","--disable-accelerated-2d-canvas"],
+      'nogpu_sw':W+["--disable-gpu","--use-angle=swiftshader","--enable-unsafe-swiftshader"],'sw_inproc':W+["--disable-gpu","--use-angle=swiftshader","--enable-unsafe-swiftshader","--in-process-gpu"],
       'inproc':W+["--disable-gpu","--disable-accelerated-2d-canvas","--in-process-gpu"]}
 def launch(p,a):
     try: return p.chromium.launch(args=a)
@@ -19,6 +20,7 @@ def one(j):
             if enc: ff.stdin.write(base64.b64decode(u[23:]))
         ff.stdin.close(); ff.wait(); s=time.time()-s; b.close(); return s,D/n,J/n
 if __name__=='__main__':
+    if len(sys.argv)<2: sys.exit()
     print(os.cpu_count(),'cpus',subprocess.run("lscpu | grep -E 'Model name|MHz|Flags' | cut -c1-900",shell=True,capture_output=True,text=True).stdout[:200])
     for name,jobs,n in [x.split(':') for x in sys.argv[1:]]:
         jobs,n=int(jobs),int(n)
