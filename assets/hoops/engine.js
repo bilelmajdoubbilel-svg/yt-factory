@@ -146,12 +146,14 @@ function rimFront(hit = -9, t = 0) { const s = Math.max(0, t - hit), sh = hit > 
 function face(o, t) {                       // local units: head about 150 tall, centre 0,0, 3/4 view facing right
   const sk = o.skin || C.skin, sd = o.skin2 || C.skin2, lk = o.look || [0, 0], bl = o.blush || 0;
   const blink = (t * .37 + .3 + (o.seed || 0) * .31) % 1 < .045 ? 1 : 0, lid = Math.max(o.lid ?? .12, blink);
-  if (o.hair === 'afro') path('M-66,18 C-104,-6 -104,-60 -76,-88 C-66,-126 -18,-142 14,-134 C54,-138 88,-108 90,-72 C104,-48 92,-20 72,-10Z', o.hairc || '#1B1018', INK, 15);
+  const bare = o.hat === 'bald' || o.hat === 'tuft';
+  if (o.hair === 'afro' && !bare) path('M-66,18 C-104,-6 -104,-60 -76,-88 C-66,-126 -18,-142 14,-134 C54,-138 88,-108 90,-72 C104,-48 92,-20 72,-10Z', o.hairc || '#1B1018', INK, 15);
   path('M-54,-14 C-60,-66 -30,-86 8,-86 C48,-86 66,-58 64,-22 C70,-6 66,10 62,22 C60,58 38,80 8,80 C-26,80 -48,52 -52,18Z', sk, INK, 15);
   ctx.save(); ctx.clip(new Path2D('M-54,-14 C-60,-66 -30,-86 8,-86 C48,-86 66,-58 64,-22 C70,-6 66,10 62,22 C60,58 38,80 8,80 C-26,80 -48,52 -52,18Z'));
   path('M-70,-90 L-22,-90 C-40,-20 -34,50 4,90 L-70,90Z', sd); if (bl) for (const x of [-14, 50]) { const g = ctx.createRadialGradient(x, 26, 0, x, 26, 30); g.addColorStop(0, `rgba(255,70,60,${.75 * bl})`); g.addColorStop(1, 'rgba(255,70,60,0)'); ctx.fillStyle = g; ctx.fillRect(x - 30, -4, 60, 60); }
   ctx.restore();
-  if (o.hair === 'afro') path('M-60,8 C-72,-52 -44,-96 8,-96 C54,-96 74,-66 67,-36 C44,-58 -2,-62 -30,-50 C-40,-34 -38,-14 -42,6Z', o.hairc || '#1B1018');
+  if (bare) path('M-24,-66 C-8,-78 18,-78 34,-70', null, 'rgba(255,255,255,.42)', 8);
+  else if (o.hair === 'afro') path('M-60,8 C-72,-52 -44,-96 8,-96 C54,-96 74,-66 67,-36 C44,-58 -2,-62 -30,-50 C-40,-34 -38,-14 -42,6Z', o.hairc || '#1B1018');
   else path(o.hair === 'kid' ? 'M-62,-6 C-78,-84 -34,-112 14,-106 C62,-104 78,-70 66,-34 C40,-54 10,-58 -20,-50 C-30,-36 -34,-20 -36,-2Z' : 'M-58,2 C-70,-66 -46,-104 8,-104 C56,-104 74,-70 66,-38 C44,-60 -4,-62 -30,-50 C-36,-34 -36,-16 -38,2Z', o.hairc || '#1B1018', INK, 9);
   path('M-52,6 C-72,-4 -74,34 -50,34Z', sk, INK, 9);
   const ez = o.eye || 1, eyes = [[4, -10, 17 * ez, 20 * ez], [44 + (ez - 1) * 16, -10, 14 * ez, 19 * ez]];
