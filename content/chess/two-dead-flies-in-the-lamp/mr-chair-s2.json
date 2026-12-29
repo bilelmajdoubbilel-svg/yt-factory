@@ -1,0 +1,767 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-chair-s2",
+ "title": "They X-Rayed His CHAIR. They Found Two Flies. #shorts",
+ "summary": "At the world championship of 1972 the chairs of Boris Spassky and Bobby Fischer were X-rayed and the lamps opened. All that was found: two flies.",
+ "tags": [
+  "bobby fischer",
+  "boris spassky",
+  "chess 1972",
+  "cold war",
+  "world chess championship",
+  "chess stories",
+  "history",
+  "true story"
+ ],
+ "sources": [
+  "The chairs taken apart and X-rayed, the chemist, two dead flies in a lighting fixture (Delanceyplace): https://delanceyplace.com/view-archives.php?p=2284",
+  "Geller's accusation, the police sweep after game 17, Fischer's demands (Chess.com): https://www.chess.com/article/view/fischer-spassky-1972-highlights",
+  "Game two forfeited, 0-2 (ChessBase): https://en.chessbase.com/newsroom/post/fischer-vs-spassky-50-years-ago",
+  "The winner's share, 156,250 dollars (Mark Weeks): https://www.mark-weeks.com/chess/72fs$$.htm",
+  "The juice tested by the KGB, the X-ray with a small loop that was gone in the second one, the engineer and the two flies (ChessBase): https://en.chessbase.com/newsroom/post/50-years-ago-secret-weapons"
+ ],
+ "cast": {
+  "bf": {
+   "base": "suit",
+   "c1": "#7A4FA0",
+   "tie": "#F4F6FB",
+   "hairc": 1,
+   "s": 1.1
+  },
+  "sp": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#D8262E",
+   "hairc": 0,
+   "s": 1.05
+  },
+  "he": {
+   "base": "suit",
+   "c1": "#6B5A3A",
+   "tie": "#D8262E",
+   "hairc": 5,
+   "glasses": 1
+  },
+  "po": {
+   "base": "man",
+   "c1": "#22305E",
+   "leg": "#22305E",
+   "hat": "cap",
+   "hatc": "#22305E",
+   "skin": 0,
+   "hairc": 2
+  },
+  "ch": {
+   "base": "man",
+   "c1": "#F4F6FB",
+   "leg": "#3A3E4E",
+   "skin": 0,
+   "hairc": 5,
+   "glasses": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "X-RAY THE CHAIR",
+    "white"
+   ],
+   [
+    "2 DEAD FLIES",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1F5F8B",
+   "#06182A"
+  ],
+  "items": [
+   [
+    "gchair",
+    {
+     "x": 180,
+     "y": 0,
+     "s": 1.0
+    }
+   ],
+   [
+    "sp",
+    {
+     "x": -170,
+     "pose": "point",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "They're X-raying a chair. Because the champion of the world is losing at chess. And his team thinks, somebody put something in it.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1972|Nineteen seventy-two}. Boris Spassky, from the Soviet Union. Against Bobby Fischer, from America. The Cold War, on a chessboard!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fischer hates everything. The money. The cameras. The lights. Even the chairs! He loses game one. And for game two, he doesn't even show up.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Two to nothing for the champion! And then, Fischer wins. And wins. And wins.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That can't be normal, says Spassky's team. Is it the orange juice? They send it all the way to Moscow. The KGB tests it. Nothing.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So, the chair. It goes under the X-ray. And there is something in there! A little loop. They X-ray it again. And now, it's gone.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then an engineer climbs up to the lamps. He opens one. And there they are. Two flies. Both dead.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So Fischer becomes champion of the world. It wasn't the juice. It wasn't the lamp. And it wasn't the chair. It was the guy, sitting in it.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "items": [
+      [
+       "gchair",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "ch",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "x-ray",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "x-ray",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 170,
+        "y": -330,
+        "size": 420,
+        "col": "90,255,170",
+        "at": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHAIR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "chair",
+        "to": "x-ray"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X-RAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "x-ray"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "shape": 8,
+ "directed": true
+}
