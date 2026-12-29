@@ -5,65 +5,914 @@
  "id": "bg-ramsay-s1",
  "title": "He Watches GORDON RAMSAY Instead of Training. And WINS! #shorts",
  "summary": "ana from Australia wins the World Championship with OG in 2018 and 2019, and each time he simply disappears afterwards. A streamer complains that he watches Gordon Ramsay videos instead of practicing.",
- "tags": ["dota 2", "ana", "og", "the international", "gordon ramsay", "io", "world champion", "dota stories"],
+ "tags": [
+  "dota 2",
+  "ana",
+  "og",
+  "the international",
+  "gordon ramsay",
+  "io",
+  "world champion",
+  "dota stories"
+ ],
  "sources": [
   "Gordon Ramsay, the rotting food, five wins with Io (Esports.net): https://www.esports.net/news/anathan-the-two-time-champion",
   "Melbourne, every break and every comeback, 2018 and 2019 (Wikipedia): https://en.wikipedia.org/wiki/Ana_(gamer)"
  ],
- "thumbnail": {"words": [["NO TRAINING!", "white"], ["CHAMPION?!", "yellow"]], "colors": ["#1E4A7A", "#060E1E"], "items": [["ah", {"x": -140, "s": 0.94, "pose": "arms", "face": "smug"}], ["co", {"x": 205, "y": -260, "s": 0.5, "pose": "yell", "face": "angry"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "NO TRAINING!",
+    "white"
+   ],
+   [
+    "CHAMPION?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1E4A7A",
+   "#060E1E"
+  ],
+  "items": [
+   [
+    "ah",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "arms",
+     "face": "smug"
+    }
+   ],
+   [
+    "co",
+    {
+     "x": 205,
+     "y": -260,
+     "s": 0.5,
+     "pose": "yell",
+     "face": "angry"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "an": {"base": "man", "c1": "#2A4A8A", "leg": "#2A3350", "hat": "headset", "skin": 1, "hairc": 1, "hv": 0, "s": 1.14},
-  "ah": {"base": "man", "c1": "#5A7A3A", "skin": 1, "hairc": 1, "hv": 0, "s": 1.12},
-  "st": {"base": "man", "c1": "#8E5AD8", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 0, "hv": 0, "beard": 1, "s": 1.1},
-  "tm": {"base": "man", "c1": "#2A4A8A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.06},
-  "co": {"base": "man", "c1": "#F4F6FB", "skin": 0, "hairc": 2, "hv": 0, "hat": "toque", "s": 1.1}
+  "an": {
+   "base": "man",
+   "c1": "#2A4A8A",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 1,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.14
+  },
+  "ah": {
+   "base": "man",
+   "c1": "#5A7A3A",
+   "skin": 1,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.12
+  },
+  "st": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "beard": 1,
+   "s": 1.1
+  },
+  "tm": {
+   "base": "man",
+   "c1": "#2A4A8A",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "s": 1.06
+  },
+  "co": {
+   "base": "man",
+   "c1": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "hat": "toque",
+   "s": 1.1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He's just become World Champion. Millions of dollars! And what does he do? He goes home. And doesn't come back!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "goes", "one": 1, "snd": [["crowd", "champion", 0.8], ["cc0:whoosh-medium-1s", "goes", 0.7]], "items": [
-     ["confetti", {"to": "goes"}],
-     ["cup", {"x": 230, "y": 0, "s": 0.72}],
-     ["an", {"x": [["start", -150], ["goes", -150], ["goes+1.6", -760]], "s": 1.16, "flip": [[0, 0], ["goes", 1]], "pose": [[0, "cheer"], ["does", "shrug"], ["goes", "walk"]], "face": [[0, "scream"], ["does", "flat"], ["goes", "happy"]]}],
-     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "champion", "to": "goes"}],
-     ["text", {"s": "BYE!", "x": 0, "y": -1110, "px": 370, "col": "bad", "pop": 1, "at": "goes"}]]}]},
-  {"type": "toon", "narration": "His name is Ana. He's eighteen, and he's from Australia. He wins the World Championship with his team OG. Three months later, he says: I need a break.", "when": "AUGUST 2018", "shots": [
-    {"bg": {"place": "street"}, "one": 1, "snd": [["cc0:pop-1", "ana", 0.7], ["cc0:success-2", "wins", 0.7], ["cc0:question", "break", 0.7]], "items": [
-     ["ah", {"x": -120, "s": 1.18, "pose": [[0, "wave"], ["wins", "cheer"], ["break", "sit"]], "face": [[0, "happy"], ["wins", "scream"], ["break", "sleep"]]}],
-     ["tm", {"x": 250, "s": 1.08, "flip": 1, "at": "team", "pop": 1, "pose": [["team", "up"], ["break", "omg"]], "face": [["team", "happy"], ["break", "shock"]]}],
-     ["text", {"s": "AGE 18!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "eighteen", "to": "wins"}],
-     ["text", {"s": "BREAK TIME!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "break"}]]}]},
-  {"type": "toon", "narration": "Next summer, he's back. And he picks a small ball of light! Normally, it only helps the others. Ana makes it his main fighter.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#5A3A7A", "#140820"]}, "one": 1, "snd": [["cc0:success-1", "back", 0.7], ["cc0:success-chime", "ball", 0.8]], "items": [
-     ["group", {"x": 210, "y": [["start", -520], ["end", -600]], "s": 1.1, "at": "ball", "pop": 1, "items": [["patch", {"x": 0, "y": 0, "w": 128, "h": 128, "col": "#3E7FB8"}], ["patch", {"x": 0, "y": 0, "w": 92, "h": 92, "col": "#1B2A4A"}], ["patch", {"x": 0, "y": 0, "w": 80, "h": 80, "col": "#8FE3FF"}], ["patch", {"x": -18, "y": -20, "w": 34, "h": 30, "col": "#F4FBFF"}]]}],
-     ["an", {"x": -180, "s": 1.16, "pose": [[0, "walk"], ["ball", "point"], ["main", "arms"]], "face": [[0, "smug"], ["ball", "happy"], ["main", "smug"]]}],
-     ["text", {"s": "HE'S BACK!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "back", "to": "ball"}],
-     ["text", {"s": "A BALL?!", "x": 0, "y": -1110, "px": 275, "col": "cap", "pop": 1, "at": "ball", "to": "main"}],
-     ["text", {"s": "MAIN FIGHTER!", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "main"}]]}]},
-  {"type": "toon", "narration": "He wins five games in a row with it. And the World Championship. Again! No team had ever done that. So now he stays, right? Nope. Gone!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "gone", "one": 1, "snd": [["cc0:success-3", "five", 0.7], ["crowd", "championship", 0.8], ["cc0:whoosh-medium-1s", "gone", 0.8]], "items": [
-     ["confetti", {"to": "stays"}],
-     ["cup", {"x": -330, "y": 0, "s": 0.5}],
-     ["cup", {"x": 330, "y": 0, "s": 0.5}],
-     ["an", {"x": 0, "s": 1.16, "to": "gone", "pose": [[0, "up"], ["championship", "cheer"], ["stays", "shrug"]], "face": [[0, "smug"], ["championship", "scream"], ["stays", "shy"]]}],
-     ["text", {"s": "5 WINS!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "five", "to": "championship"}],
-     ["text", {"s": "AGAIN!!!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "championship", "to": "gone"}],
-     ["text", {"s": "GONE!", "x": 0, "y": -1110, "px": 350, "col": "bad", "pop": 1, "at": "gone"}]]}]},
-  {"type": "toon", "narration": "A famous streamer gets really mad. The guy doesn't even practice! He just watches Gordon Ramsay videos. And videos of food that's going bad!", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:error-buzz-soft", "mad", 0.7], ["cc0:bell-ding", "gordon", 0.9], ["cc0:question", "bad", 0.6]], "items": [
-     ["group", {"x": -230, "y": 0, "s": 1.0, "to": "watches", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "chat"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["st", {"x": 190, "s": 1.14, "flip": 1, "to": "watches", "pose": [[0, "yell"]], "face": [[0, "angry"]]}],
-     ["sofa", {"x": -150, "y": 0, "s": 1.0, "at": "watches"}],
-     ["ah", {"x": -150, "y": -60, "s": 1.0, "at": "watches", "pose": "sit", "face": "happy"}],
-     ["co", {"x": 230, "s": 1.08, "flip": 1, "at": "gordon", "pop": 1, "pose": "yell", "face": "angry"}],
-     ["text", {"s": "NO PRACTICE!", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "practice", "to": "watches"}],
-     ["text", {"s": "GORDON RAMSAY?!", "x": 0, "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "gordon", "to": "bad"}],
-     ["text", {"s": "YUCK!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "bad"}]]}]},
-  {"type": "toon", "narration": "At twenty-one, he retires. Some people train their whole life for one title. He won two. Between two cooking shows.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#A87A2A", "#2A1804"]}, "one": 1, "snd": [["cc0:pop-1", "won", 0.7], ["cc0:stinger-pizzicato-short", "cooking", 0.8]], "items": [
-     ["cup", {"x": -300, "y": 0, "s": 0.55, "at": "won", "pop": 1}],
-     ["cup", {"x": 300, "y": 0, "s": 0.55, "at": "two", "pop": 1}],
-     ["ah", {"x": 0, "s": 1.18, "pose": [[0, "walk"], ["retires", "wave"], ["won", "arms"]], "face": [[0, "happy"], ["won", "smug"]]}],
-     ["text", {"s": "RETIRED AT 21", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "retires", "to": "won"}],
-     ["text", {"s": "2 TITLES!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "won"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He's just become World Champion. Millions of dollars! And what does he do? He goes home. And doesn't come back!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "goes",
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "champion",
+       0.8
+      ],
+      [
+       "cc0:whoosh-medium-1s",
+       "goes",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "confetti",
+       {
+        "to": "goes"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.72
+       }
+      ],
+      [
+       "an",
+       {
+        "x": [
+         [
+          "start",
+          -150
+         ],
+         [
+          "goes",
+          -150
+         ],
+         [
+          "goes+1.6",
+          -760
+         ]
+        ],
+        "s": 1.16,
+        "flip": [
+         [
+          0,
+          0
+         ],
+         [
+          "goes",
+          1
+         ]
+        ],
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "does",
+          "shrug"
+         ],
+         [
+          "goes",
+          "walk"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "does",
+          "flat"
+         ],
+         [
+          "goes",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "champion",
+        "to": "goes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE!",
+        "x": 0,
+        "y": -1110,
+        "px": 370,
+        "col": "bad",
+        "pop": 1,
+        "at": "goes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His name is Ana. He's eighteen, and he's from Australia. He wins the World Championship with his team OG. Three months later, he says: I need a break. Next summer, he's back. And he picks a small ball of light! Normally, it only helps the others. Ana makes it his main fighter.",
+   "when": "AUGUST 2018",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "ana",
+       0.7
+      ],
+      [
+       "cc0:success-2",
+       "wins",
+       0.7
+      ],
+      [
+       "cc0:question",
+       "break",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ah",
+       {
+        "x": -120,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "wins",
+          "cheer"
+         ],
+         [
+          "break",
+          "sit"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "wins",
+          "scream"
+         ],
+         [
+          "break",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "tm",
+       {
+        "x": 250,
+        "s": 1.08,
+        "flip": 1,
+        "at": "team",
+        "pop": 1,
+        "pose": [
+         [
+          "team",
+          "up"
+         ],
+         [
+          "break",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          "team",
+          "happy"
+         ],
+         [
+          "break",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 18!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "eighteen",
+        "to": "wins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BREAK TIME!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "break"
+       }
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5A3A7A",
+       "#140820"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-1",
+       "back",
+       0.7
+      ],
+      [
+       "cc0:success-chime",
+       "ball",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 210,
+        "y": [
+         [
+          "start",
+          -520
+         ],
+         [
+          "end",
+          -600
+         ]
+        ],
+        "s": 1.1,
+        "at": "ball",
+        "pop": 1,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 128,
+           "h": 128,
+           "col": "#3E7FB8"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 92,
+           "h": 92,
+           "col": "#1B2A4A"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 80,
+           "h": 80,
+           "col": "#8FE3FF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -18,
+           "y": -20,
+           "w": 34,
+           "h": 30,
+           "col": "#F4FBFF"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "an",
+       {
+        "x": -180,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "ball",
+          "point"
+         ],
+         [
+          "main",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "ball",
+          "happy"
+         ],
+         [
+          "main",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE'S BACK!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "back",
+        "to": "ball"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A BALL?!",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "cap",
+        "pop": 1,
+        "at": "ball",
+        "to": "main"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MAIN FIGHTER!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "main"
+       }
+      ]
+     ],
+     "at": "next"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He wins five games in a row with it. And the World Championship. Again! No team had ever done that. So now he stays, right? Nope. Gone!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "gone",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-3",
+       "five",
+       0.7
+      ],
+      [
+       "crowd",
+       "championship",
+       0.8
+      ],
+      [
+       "cc0:whoosh-medium-1s",
+       "gone",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "confetti",
+       {
+        "to": "stays"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": -330,
+        "y": 0,
+        "s": 0.5
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 330,
+        "y": 0,
+        "s": 0.5
+       }
+      ],
+      [
+       "an",
+       {
+        "x": 0,
+        "s": 1.16,
+        "to": "gone",
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "championship",
+          "cheer"
+         ],
+         [
+          "stays",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "championship",
+          "scream"
+         ],
+         [
+          "stays",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 WINS!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "five",
+        "to": "championship"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!!!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "championship",
+        "to": "gone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 350,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A famous streamer gets really mad. The guy doesn't even practice! He just watches Gordon Ramsay videos. And videos of food that's going bad! At twenty-one, he retires. Some people train their whole life for one title. He won two. Between two cooking shows.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "mad",
+       0.7
+      ],
+      [
+       "cc0:bell-ding",
+       "gordon",
+       0.9
+      ],
+      [
+       "cc0:question",
+       "bad",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": -230,
+        "y": 0,
+        "s": 1.0,
+        "to": "watches",
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "chat"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "st",
+       {
+        "x": 190,
+        "s": 1.14,
+        "flip": 1,
+        "to": "watches",
+        "pose": [
+         [
+          0,
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "sofa",
+       {
+        "x": -150,
+        "y": 0,
+        "s": 1.0,
+        "at": "watches"
+       }
+      ],
+      [
+       "ah",
+       {
+        "x": -150,
+        "y": -60,
+        "s": 1.0,
+        "at": "watches",
+        "pose": "sit",
+        "face": "happy"
+       }
+      ],
+      [
+       "co",
+       {
+        "x": 230,
+        "s": 1.08,
+        "flip": 1,
+        "at": "gordon",
+        "pop": 1,
+        "pose": "yell",
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PRACTICE!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "practice",
+        "to": "watches"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GORDON RAMSAY?!",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "gordon",
+        "to": "bad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YUCK!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "bad"
+       }
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#A87A2A",
+       "#2A1804"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "won",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "cooking",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "cup",
+       {
+        "x": -300,
+        "y": 0,
+        "s": 0.55,
+        "at": "won",
+        "pop": 1
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 300,
+        "y": 0,
+        "s": 0.55,
+        "at": "two",
+        "pop": 1
+       }
+      ],
+      [
+       "ah",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "retires",
+          "wave"
+         ],
+         [
+          "won",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "won",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RETIRED AT 21",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "retires",
+        "to": "won"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 TITLES!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "won"
+       }
+      ]
+     ],
+     "at": "at"
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-ramsay-s1.tavern.mp3",
+  "words": "bg-ramsay-s1.tavern.words.json",
+  "tempo": 1.0
+ },
+ "shape": 4
 }

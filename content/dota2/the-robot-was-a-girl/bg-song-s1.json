@@ -5,54 +5,740 @@
  "id": "bg-song-s1",
  "title": "His Number One HIT Is About a Robot. It's a Real GIRL! #shorts",
  "summary": "Basshunter thinks Anna in his chat room is a bot. She turns out to be a friend's girlfriend. The song about it goes to number one in Sweden, and his next hit is about playing DotA with friends.",
- "tags": ["dota", "basshunter", "boten anna", "now you're gone", "warcraft 3", "sweden", "music", "dota stories"],
+ "tags": [
+  "dota",
+  "basshunter",
+  "boten anna",
+  "now you're gone",
+  "warcraft 3",
+  "sweden",
+  "music",
+  "dota stories"
+ ],
  "sources": [
   "The bot Anna, the real girl, number one in Sweden and Denmark, Now You're Gone (Wikipedia): https://en.wikipedia.org/wiki/Boten_Anna",
   "The song about DotA, its chart positions, the sign in the video (Wikipedia): https://en.wikipedia.org/wiki/Vi_sitter_i_Ventrilo_och_spelar_DotA"
  ],
- "thumbnail": {"words": [["ANNA IS A...", "white"], ["REAL GIRL?!", "yellow"]], "colors": ["#8A2A6A", "#1E0618"], "items": [["bh", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["an", {"x": 205, "y": -260, "s": 0.5, "pose": "wave", "face": "happy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "ANNA IS A...",
+    "white"
+   ],
+   [
+    "REAL GIRL?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8A2A6A",
+   "#1E0618"
+  ],
+  "items": [
+   [
+    "bh",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "an",
+    {
+     "x": 205,
+     "y": -260,
+     "s": 0.5,
+     "pose": "wave",
+     "face": "happy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bh": {"base": "man", "c1": "#2A2E3A", "skin": 0, "hairc": 1, "hv": 0, "s": 1.16},
-  "an": {"base": "woman", "c1": "#FF6FAE", "skin": 0, "hairc": 2, "hv": 0, "long": 2, "s": 1.08},
-  "fr": {"base": "man", "c1": "#3FA05A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 3, "hv": 0, "s": 1.08},
-  "f2": {"base": "man", "c1": "#E08A2E", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.04},
-  "bu": {"base": "suit", "hairc": 5, "s": 1.12}
+  "bh": {
+   "base": "man",
+   "c1": "#2A2E3A",
+   "skin": 0,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.16
+  },
+  "an": {
+   "base": "woman",
+   "c1": "#FF6FAE",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "long": 2,
+   "s": 1.08
+  },
+  "fr": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 3,
+   "hv": 0,
+   "s": 1.08
+  },
+  "f2": {
+   "base": "man",
+   "c1": "#E08A2E",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "s": 1.04
+  },
+  "bu": {
+   "base": "suit",
+   "hairc": 5,
+   "s": 1.12
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He writes a song about a robot named Anna. It goes to number one! There's just one problem: Anna isn't a robot. She's a real girl!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#5A3A7A", "#140820"]}, "hit": "isn't", "one": 1, "snd": [["cc0:success-3", "number", 0.7], ["cc0:question", "isn't", 0.8]], "items": [
-     ["robot", {"x": 220, "y": 0, "s": 1.0, "to": "isn't"}],
-     ["an", {"x": 220, "s": 1.12, "flip": 1, "at": "isn't", "pop": 1, "pose": "wave", "face": "happy"}],
-     ["bh", {"x": -190, "s": 1.16, "pose": [[0, "point"], ["number", "cheer"], ["isn't", "omg"]], "face": [[0, "happy"], ["number", "scream"], ["isn't", "shock"]]}],
-     ["text", {"s": "NUMBER ONE!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "number", "to": "isn't"}],
-     ["text", {"s": "OOPS!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "isn't"}]]}]},
-  {"type": "toon", "narration": "His name is Basshunter. He has a chat room for his fans, and a robot keeps order there. Then somebody named Anna shows up, with the robot's powers. So he thinks: that's the robot! Until one night, everybody laughs: she's a friend's girlfriend!", "when": "SWEDEN, 2006", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:keyboard-typing-1s", "chat", 0.7], ["cc0:beep-short", "anna", 0.8], ["cc0:question", "laughs", 0.7]], "items": [
-     ["group", {"x": 210, "y": 0, "s": 1.02, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "chat"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["bh", {"x": -190, "s": 1.16, "pose": [[0, "wave"], ["anna", "point"], ["thinks", "arms"], ["laughs", "cover"]], "face": [[0, "happy"], ["thinks", "smug"], ["laughs", "shy"]]}],
-     ["text", {"s": "THE CHAT ROOM", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "chat", "to": "anna"}],
-     ["text", {"s": "ANNA = ROBOT!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "anna", "to": "laughs"}],
-     ["text", {"s": "HA! HA! HA!", "x": 0, "y": -1110, "px": 220, "col": "bad", "pop": 1, "at": "laughs"}]]}]},
-  {"type": "toon", "narration": "He makes a song out of it, and half of Scandinavia goes crazy. Number one in Sweden. Fourteen weeks at number one in Denmark!", "shots": [
-    {"bg": {"place": "esport"}, "one": 1, "snd": [["crowd", "crazy", 0.7], ["cc0:success-3", "fourteen", 0.7]], "items": [
-     ["confetti", {}],
-     ["record", {"x": 230, "y": -300, "s": 0.9}],
-     ["bh", {"x": -160, "s": 1.16, "pose": [[0, "arms"], ["sweden", "up"], ["denmark", "cheer"]], "face": [[0, "smug"], ["sweden", "scream"]]}],
-     ["text", {"s": "NO. 1!", "x": 0, "y": -1110, "px": 340, "col": "good", "pop": 1, "at": "number", "to": "fourteen"}],
-     ["text", {"s": "14 WEEKS!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "fourteen"}]]}]},
-  {"type": "toon", "narration": "Now he needs another one. What does he know even better? Sitting at the computer with friends, and playing Dota! So he sings about exactly that. In Swedish. It's a hit in five countries!", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:question", "better", 0.6], ["cc0:success-2", "hit", 0.8]], "items": [
-     ["group", {"x": 0, "y": 0, "s": 1.0, "to": "sings", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "map"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["bh", {"x": -290, "s": 1.1, "pose": [[0, "think"], ["sitting", "sit"], ["sings", "yell"]], "face": [[0, "focus"], ["sitting", "happy"], ["sings", "scream"]]}],
-     ["fr", {"x": 290, "s": 1.06, "flip": 1, "at": "friends", "pop": 1, "pose": [["friends", "yell"], ["sings", "cheer"]], "face": "scream"}],
-     ["record", {"x": 20, "y": -330, "s": 0.8, "at": "sings", "pop": 1}],
-     ["text", {"s": "PLAYING DOTA!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "playing", "to": "hit"}],
-     ["text", {"s": "5 COUNTRIES!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "hit"}]]}]},
-  {"type": "toon", "narration": "Two years later, he's number one in Britain. For five weeks! So if somebody tells you: you'll never get anywhere with that game. Sing it for them.", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "one": 1, "snd": [["cc0:success-1", "britain", 0.7], ["cc0:stinger-pizzicato-short", "sing", 0.8]], "items": [
-     ["bh", {"x": -160, "s": 1.18, "pose": [[0, "walk"], ["five", "cheer"], ["sing", "yell"]], "face": [[0, "smug"], ["five", "scream"], ["sing", "scream"]]}],
-     ["bu", {"x": 230, "s": 1.1, "flip": 1, "at": "somebody", "pop": 1, "pose": [["somebody", "point"], ["sing", "cover"]], "face": [["somebody", "angry"], ["sing", "shock"]]}],
-     ["text", {"s": "BRITAIN: NO. 1!", "x": 0, "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "britain", "to": "somebody"}],
-     ["text", {"s": "LA LA LAAA!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "sing"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He writes a song about a robot named Anna. It goes to number one! There's just one problem: Anna isn't a robot. She's a real girl!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5A3A7A",
+       "#140820"
+      ]
+     },
+     "hit": "isn't",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-3",
+       "number",
+       0.7
+      ],
+      [
+       "cc0:question",
+       "isn't",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "robot",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 1.0,
+        "to": "isn't"
+       }
+      ],
+      [
+       "an",
+       {
+        "x": 220,
+        "s": 1.12,
+        "flip": 1,
+        "at": "isn't",
+        "pop": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "bh",
+       {
+        "x": -190,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "number",
+          "cheer"
+         ],
+         [
+          "isn't",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "number",
+          "scream"
+         ],
+         [
+          "isn't",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NUMBER ONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "number",
+        "to": "isn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "isn't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His name is Basshunter. He has a chat room for his fans, and a robot keeps order there. Then somebody named Anna shows up, with the robot's powers. So he thinks: that's the robot! Until one night, everybody laughs: she's a friend's girlfriend!",
+   "when": "SWEDEN, 2006",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "chat",
+       0.7
+      ],
+      [
+       "cc0:beep-short",
+       "anna",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "laughs",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.02,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "chat"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "bh",
+       {
+        "x": -190,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "anna",
+          "point"
+         ],
+         [
+          "thinks",
+          "arms"
+         ],
+         [
+          "laughs",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "thinks",
+          "smug"
+         ],
+         [
+          "laughs",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE CHAT ROOM",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "chat",
+        "to": "anna"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ANNA = ROBOT!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "anna",
+        "to": "laughs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA! HA! HA!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "bad",
+        "pop": 1,
+        "at": "laughs"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He makes a song out of it, and half of Scandinavia goes crazy. Number one in Sweden. Fourteen weeks at number one in Denmark! Now he needs another one. What does he know even better? Sitting at the computer with friends, and playing Dota! So he sings about exactly that. In Swedish. It's a hit in five countries!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "crazy",
+       0.7
+      ],
+      [
+       "cc0:success-3",
+       "fourteen",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "record",
+       {
+        "x": 230,
+        "y": -300,
+        "s": 0.9
+       }
+      ],
+      [
+       "bh",
+       {
+        "x": -160,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "sweden",
+          "up"
+         ],
+         [
+          "denmark",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "sweden",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO. 1!",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "good",
+        "pop": 1,
+        "at": "number",
+        "to": "fourteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 WEEKS!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "fourteen"
+       }
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:question",
+       "better",
+       0.6
+      ],
+      [
+       "cc0:success-2",
+       "hit",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.0,
+        "to": "sings",
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "bh",
+       {
+        "x": -290,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "sitting",
+          "sit"
+         ],
+         [
+          "sings",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "sitting",
+          "happy"
+         ],
+         [
+          "sings",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "fr",
+       {
+        "x": 290,
+        "s": 1.06,
+        "flip": 1,
+        "at": "friends",
+        "pop": 1,
+        "pose": [
+         [
+          "friends",
+          "yell"
+         ],
+         [
+          "sings",
+          "cheer"
+         ]
+        ],
+        "face": "scream"
+       }
+      ],
+      [
+       "record",
+       {
+        "x": 20,
+        "y": -330,
+        "s": 0.8,
+        "at": "sings",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLAYING DOTA!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "playing",
+        "to": "hit"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 COUNTRIES!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "hit"
+       }
+      ]
+     ],
+     "at": "now"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Two years later, he's number one in Britain. For five weeks! So if somebody tells you: you'll never get anywhere with that game. Sing it for them.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-1",
+       "britain",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "sing",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bh",
+       {
+        "x": -160,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "five",
+          "cheer"
+         ],
+         [
+          "sing",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "five",
+          "scream"
+         ],
+         [
+          "sing",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "bu",
+       {
+        "x": 230,
+        "s": 1.1,
+        "flip": 1,
+        "at": "somebody",
+        "pop": 1,
+        "pose": [
+         [
+          "somebody",
+          "point"
+         ],
+         [
+          "sing",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          "somebody",
+          "angry"
+         ],
+         [
+          "sing",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BRITAIN: NO. 1!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "good",
+        "pop": 1,
+        "at": "britain",
+        "to": "somebody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LA LA LAAA!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "sing"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-song-s1.tavern.mp3",
+  "words": "bg-song-s1.tavern.words.json",
+  "tempo": 1.0
+ },
+ "shape": 4
 }
