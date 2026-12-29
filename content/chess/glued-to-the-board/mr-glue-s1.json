@@ -2127,7 +2127,7 @@
   },
   {
    "type": "toon",
-   "narration": "Then he gets married. And the story goes: even on the honeymoon, he sits there at night, solving chess problems. Until his wife has had enough.",
+   "narration": "Then he gets married. And the story goes: even on the honeymoon, he sits there at night, solving chess problems. Until his wife has had enough. He falls asleep. She takes the glue. Pawn: glued. Knight: glued. King: glued! A few months later, they're divorced.",
    "shots": [
     {
      "bg": {
@@ -2250,13 +2250,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "He falls asleep. She takes the glue. Pawn: glued. Knight: glued. King: glued! A few months later, they're divorced.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -2366,7 +2360,8 @@
         "at": "divorced"
        }
       ]
-     ]
+     ],
+     "at": "he#3"
     }
    ]
   },
@@ -2494,5 +2489,6 @@
   "audio": "mr-glue-s1.gambit.mp3",
   "words": "mr-glue-s1.gambit.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 5
 }

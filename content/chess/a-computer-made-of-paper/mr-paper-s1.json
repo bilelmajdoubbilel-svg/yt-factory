@@ -1,1 +1,790 @@
-{"format": "short", "channel": "chess", "mood": "vintage", "id": "mr-paper-s1", "title": "The First Chess COMPUTER Had NO Computer! #shorts", "summary": "In 1948 Alan Turing wrote a chess program although there was no machine that could run it. So he played the computer himself, with pencil and paper, and each move took up to half an hour.", "tags": ["alan turing", "computer history", "chess", "programming", "chess stories", "kasparov", "true story"], "sources": ["Written in 1948 with David Champernowne, 1952 against Alick Glennie, 29 moves, up to half an hour a move, Kasparov in 2012 (ChessBase): https://en.chessbase.com/newsroom/post/reconstructing-turing-s-paper-machine"], "cast": {"tu": {"base": "suit", "c1": "#5A6A7A", "tie": "#7A2F3E", "hairc": 0, "hv": 0, "s": 1.1}, "gl": {"base": "suit", "c1": "#7A5A3A", "tie": "#3A5A6A", "hairc": 3, "hv": 0, "s": 1.06}, "ka": {"base": "suit", "c1": "#26304E", "tie": "#C9D3E2", "hairc": 5, "hv": 0, "s": 1.08}}, "thumbnail": {"words": [["COMPUTER?", "white"], ["JUST PAPER!", "yellow"]], "colors": ["#2A4A7A", "#060E20"], "items": [["tu", {"x": -140, "s": 0.92, "pose": "read", "face": "focus"}], ["paper", {"x": 205, "y": -540, "z": 0.52, "head": "IF..."}]]}, "scenes": [{"type": "toon", "narration": "He writes a chess program. Only one thing's missing: a computer! So he plays the computer himself.", "shots": [{"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "hit": "missing", "one": 1, "snd": [["cc0:pencil-write", "writes", 0.7], ["cc0:error-2", "missing", 0.7], ["cc0:success-1", "himself", 0.7]], "items": [["paper", {"x": 200, "y": -430, "z": 0.95, "head": "PROGRAM", "at": "program", "pop": 1}], ["tu", {"x": -220, "s": 1.14, "pose": [[0, "read"], ["missing", "shrug"], ["himself", "arms"]], "face": [[0, "focus"], ["missing", "worry"], ["himself", "smug"]]}], ["text", {"s": "NO COMPUTER?!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "missing", "to": "himself"}], ["text", {"s": "I'M IT!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "himself"}]]}]}, {"type": "toon", "narration": "Alan Turing. The genius who helped break the German codes in the war. Now he wants to know: can a machine think? And play chess? But no machine is big enough yet.", "shots": [{"bg": {"place": "room", "wall": "#7A5A3A", "floor": "#2E1E10"}, "one": 1, "snd": [["cc0:question", "machine", 0.6], ["cc0:downlifter-2s", "big", 0.7]], "items": [["tu", {"x": -190, "s": 1.14, "pose": [[0, "stand"], ["think", "think"], ["big", "shrug"]], "face": [[0, "flat"], ["think", "focus"], ["big", "sad"]]}], ["robot", {"x": 230, "y": 0, "s": 1.1, "at": "machine", "pop": 1, "to": "big"}], ["text", {"s": "TURING!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "turing", "to": "machine"}], ["text", {"s": "CAN IT THINK?", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "think", "to": "big"}], ["text", {"s": "TOO SMALL!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "big"}]]}], "when": "ENGLAND, 1948"}, {"type": "toon", "narration": "So he writes down rules. A pawn is one point. A queen is ten. Count the points, take the best move. Exactly like a computer. Just with a pencil!", "shots": [{"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "one": 1, "snd": [["cc0:pop-1", "pawn", 0.7], ["cc0:pop-2", "queen", 0.7], ["cc0:pencil-write", "count", 0.8]], "items": [["chessman", {"kind": "p", "x": -300, "y": 0, "s": 1.7, "at": "pawn", "pop": 1}], ["chessman", {"kind": "q", "x": -70, "y": 0, "s": 1.8, "at": "queen", "pop": 1}], ["paper", {"x": 250, "y": -330, "z": 0.75, "head": "COUNT!", "at": "count", "pop": 1}], ["text", {"s": "PAWN = 1", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "pawn", "to": "queen"}], ["text", {"s": "QUEEN = 10", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "queen", "to": "count"}], ["text", {"s": "COUNT!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "count", "to": "exactly"}], ["text", {"s": "WITH A PENCIL", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "exactly"}]]}]}, {"type": "toon", "narration": "In nineteen fifty-two, a colleague dares to play. He moves. And Turing calculates. And calculates! Up to half an hour, for a single move.", "shots": [{"bg": {"place": "office", "wall": "#5A6A6A"}, "hit": "half", "one": 1, "snd": [["cc0:pencil-write", "calculates", 0.8], ["cc0:downlifter-2s", "half", 0.6]], "items": [["table", {"x": 0, "y": 0, "w": 420, "h": 235}], ["chessman", {"kind": "k", "x": -70, "y": -250, "s": 0.5}], ["chessman", {"kind": "k", "x": 70, "y": -250, "s": 0.5, "col": "b"}], ["tu", {"x": -300, "s": 1.08, "pose": "read", "face": [[0, "focus"], ["half", "tired"]]}], ["gl", {"x": 300, "s": 1.06, "flip": 1, "pose": [[0, "grab"], ["calculates", "cross"], ["half", "down"]], "face": [[0, "happy"], ["calculates", "flat"], ["half", "sleep"]]}], ["clock", {"x": 0, "y": -760, "s": 0.8}], ["text", {"s": "30 MINUTES!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "half"}]]}]}, {"type": "toon", "narration": "After twenty-nine moves, the paper computer loses. But that's not the point: it was the first game of a chess program ever!", "shots": [{"bg": {"place": "room", "wall": "#7A5A3A", "floor": "#2E1E10"}, "hit": "first", "one": 1, "snd": [["cc0:error-3", "loses", 0.7], ["cc0:stinger-win-brass", "first", 0.7]], "items": [["table", {"x": 0, "y": 0, "w": 400, "h": 235}], ["chessman", {"kind": "k", "x": 60, "y": -250, "s": 0.6, "col": "b"}], ["gl", {"x": 290, "s": 1.08, "flip": 1, "pose": [[0, "cheer"], ["point", "omg"]], "face": [[0, "happy"], ["point", "shock"]]}], ["tu", {"x": -270, "s": 1.12, "pose": [[0, "down"], ["first", "cheer"]], "face": [[0, "sad"], ["first", "happy"]]}], ["text", {"s": "HE LOSES!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "loses", "to": "first"}], ["text", {"s": "THE FIRST!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "first"}]]}]}, {"type": "toon", "narration": "Sixty years later, Garry Kasparov plays against Turing's program. He wins easily. But today, the chess program in your phone beats every human. And it all began on paper!", "shots": [{"bg": {"place": "chesshall"}, "one": 1, "snd": [["cc0:pop-2", "phone", 0.7], ["cc0:success-bell", "paper", 0.7]], "items": [["ka", {"x": -200, "s": 1.12, "pose": [[0, "arms"], ["phone", "omg"]], "face": [[0, "smug"], ["phone", "shock"]]}], ["smart", {"x": 200, "y": -330, "z": 1.25, "s": "CHECK!", "px": 66, "at": "phone", "pop": 1}], ["text", {"s": "KASPAROV!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "kasparov", "to": "phone"}], ["text", {"s": "BEATS ALL!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "beats", "to": "paper"}], ["text", {"s": "ON PAPER!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "paper"}]]}]}]}
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-paper-s1",
+ "title": "The First Chess COMPUTER Had NO Computer! #shorts",
+ "summary": "In 1948 Alan Turing wrote a chess program although there was no machine that could run it. So he played the computer himself, with pencil and paper, and each move took up to half an hour.",
+ "tags": [
+  "alan turing",
+  "computer history",
+  "chess",
+  "programming",
+  "chess stories",
+  "kasparov",
+  "true story"
+ ],
+ "sources": [
+  "Written in 1948 with David Champernowne, 1952 against Alick Glennie, 29 moves, up to half an hour a move, Kasparov in 2012 (ChessBase): https://en.chessbase.com/newsroom/post/reconstructing-turing-s-paper-machine"
+ ],
+ "cast": {
+  "tu": {
+   "base": "suit",
+   "c1": "#5A6A7A",
+   "tie": "#7A2F3E",
+   "hairc": 0,
+   "hv": 0,
+   "s": 1.1
+  },
+  "gl": {
+   "base": "suit",
+   "c1": "#7A5A3A",
+   "tie": "#3A5A6A",
+   "hairc": 3,
+   "hv": 0,
+   "s": 1.06
+  },
+  "ka": {
+   "base": "suit",
+   "c1": "#26304E",
+   "tie": "#C9D3E2",
+   "hairc": 5,
+   "hv": 0,
+   "s": 1.08
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "COMPUTER?",
+    "white"
+   ],
+   [
+    "JUST PAPER!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2A4A7A",
+   "#060E20"
+  ],
+  "items": [
+   [
+    "tu",
+    {
+     "x": -140,
+     "s": 0.92,
+     "pose": "read",
+     "face": "focus"
+    }
+   ],
+   [
+    "paper",
+    {
+     "x": 205,
+     "y": -540,
+     "z": 0.52,
+     "head": "IF..."
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He writes a chess program. Only one thing's missing: a computer! So he plays the computer himself.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A4A7A",
+       "#060E20"
+      ]
+     },
+     "hit": "missing",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "writes",
+       0.7
+      ],
+      [
+       "cc0:error-2",
+       "missing",
+       0.7
+      ],
+      [
+       "cc0:success-1",
+       "himself",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -430,
+        "z": 0.95,
+        "head": "PROGRAM",
+        "at": "program",
+        "pop": 1
+       }
+      ],
+      [
+       "tu",
+       {
+        "x": -220,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "missing",
+          "shrug"
+         ],
+         [
+          "himself",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "missing",
+          "worry"
+         ],
+         [
+          "himself",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO COMPUTER?!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "missing",
+        "to": "himself"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I'M IT!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "himself"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Alan Turing. The genius who helped break the German codes in the war. Now he wants to know: can a machine think? And play chess? But no machine is big enough yet.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A5A3A",
+      "floor": "#2E1E10"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:question",
+       "machine",
+       0.6
+      ],
+      [
+       "cc0:downlifter-2s",
+       "big",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "tu",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "think",
+          "think"
+         ],
+         [
+          "big",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "think",
+          "focus"
+         ],
+         [
+          "big",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "robot",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.1,
+        "at": "machine",
+        "pop": 1,
+        "to": "big"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TURING!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "turing",
+        "to": "machine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAN IT THINK?",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "think",
+        "to": "big"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO SMALL!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "big"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "ENGLAND, 1948"
+  },
+  {
+   "type": "toon",
+   "narration": "So he writes down rules. A pawn is one point. A queen is ten. Count the points, take the best move. Exactly like a computer. Just with a pencil!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A4A7A",
+       "#060E20"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "pawn",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "queen",
+       0.7
+      ],
+      [
+       "cc0:pencil-write",
+       "count",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "chessman",
+       {
+        "kind": "p",
+        "x": -300,
+        "y": 0,
+        "s": 1.7,
+        "at": "pawn",
+        "pop": 1
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "q",
+        "x": -70,
+        "y": 0,
+        "s": 1.8,
+        "at": "queen",
+        "pop": 1
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 250,
+        "y": -330,
+        "z": 0.75,
+        "head": "COUNT!",
+        "at": "count",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PAWN = 1",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "pawn",
+        "to": "queen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "QUEEN = 10",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "queen",
+        "to": "count"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COUNT!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "count",
+        "to": "exactly"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WITH A PENCIL",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "exactly"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In nineteen fifty-two, a colleague dares to play. He moves. And Turing calculates. And calculates! Up to half an hour, for a single move.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "wall": "#5A6A6A"
+     },
+     "hit": "half",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "calculates",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "half",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 235
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "k",
+        "x": -70,
+        "y": -250,
+        "s": 0.5
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "k",
+        "x": 70,
+        "y": -250,
+        "s": 0.5,
+        "col": "b"
+       }
+      ],
+      [
+       "tu",
+       {
+        "x": -300,
+        "s": 1.08,
+        "pose": "read",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "half",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "gl",
+       {
+        "x": 300,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "calculates",
+          "cross"
+         ],
+         [
+          "half",
+          "down"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "calculates",
+          "flat"
+         ],
+         [
+          "half",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 0,
+        "y": -760,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "30 MINUTES!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "half"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "After twenty-nine moves, the paper computer loses. But that's not the point: it was the first game of a chess program ever!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A5A3A",
+      "floor": "#2E1E10"
+     },
+     "hit": "first",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-3",
+       "loses",
+       0.7
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "first",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 400,
+        "h": 235
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "k",
+        "x": 60,
+        "y": -250,
+        "s": 0.6,
+        "col": "b"
+       }
+      ],
+      [
+       "gl",
+       {
+        "x": 290,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "point",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "point",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "tu",
+       {
+        "x": -270,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "down"
+         ],
+         [
+          "first",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "first",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE LOSES!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "loses",
+        "to": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "first"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Sixty years later, Garry Kasparov plays against Turing's program. He wins easily. But today, the chess program in your phone beats every human. And it all began on paper!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-2",
+       "phone",
+       0.7
+      ],
+      [
+       "cc0:success-bell",
+       "paper",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ka",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "phone",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "phone",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "smart",
+       {
+        "x": 200,
+        "y": -330,
+        "z": 1.25,
+        "s": "CHECK!",
+        "px": 66,
+        "at": "phone",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KASPAROV!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "kasparov",
+        "to": "phone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BEATS ALL!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "bad",
+        "pop": 1,
+        "at": "beats",
+        "to": "paper"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ON PAPER!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "paper"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-paper-s1.gambit.mp3",
+  "words": "mr-paper-s1.gambit.words.json",
+  "tempo": 1.0
+ },
+ "shape": 6
+}

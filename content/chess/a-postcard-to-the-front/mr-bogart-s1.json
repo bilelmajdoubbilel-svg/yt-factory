@@ -5,71 +5,898 @@
  "id": "mr-bogart-s1",
  "title": "A Movie Star Mails CHESS Moves. The FBI Shows Up?! #shorts",
  "summary": "In 1943 Humphrey Bogart played chess by mail with soldiers, after a private challenged him on the set of Casablanca. The story goes that the FBI took the chess notation for a secret code.",
- "tags": ["humphrey bogart", "casablanca", "chess", "correspondence chess", "fbi", "hollywood", "chess stories", "true story"],
+ "tags": [
+  "humphrey bogart",
+  "casablanca",
+  "chess",
+  "correspondence chess",
+  "fbi",
+  "hollywood",
+  "chess stories",
+  "true story"
+ ],
  "sources": [
   "The private on the Casablanca set and chess by mail with several soldiers (New York Post and American Chess Bulletin, 1943, in Chess Notes): https://www.chesshistory.com/winter/extra/hollywood.html",
   "The FBI story, hustling for quarters and dimes, the draw with Reshevsky (Chess.com): https://www.chess.com/article/view/humphrey-bogart-and-chess"
  ],
- "thumbnail": {"words": [["CHESS MAIL?", "white"], ["CALL THE FBI!", "yellow"]], "colors": ["#5A4A2A", "#140E04"], "items": [["bo", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["paper", {"x": 205, "y": -540, "z": 0.52, "head": "Nf3 d5"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "CHESS MAIL?",
+    "white"
+   ],
+   [
+    "CALL THE FBI!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#5A4A2A",
+   "#140E04"
+  ],
+  "items": [
+   [
+    "bo",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "paper",
+    {
+     "x": 205,
+     "y": -540,
+     "z": 0.52,
+     "head": "Nf3 d5"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bo": {"base": "suit", "c1": "#F4F1E6", "tie": "#26232F", "hairc": 1, "hv": 0, "s": 1.1},
-  "so": {"base": "man", "c1": "#5E6B3A", "skin": 1, "hairc": 3, "hv": 0, "hat": "flat", "s": 1.06},
-  "f1": {"base": "suit", "c1": "#3A3F4A", "tie": "#26232F", "hairc": 0, "hv": 0, "hat": "fedora", "glasses": 1, "s": 1.1},
-  "f2": {"base": "suit", "c1": "#3A3F4A", "tie": "#26232F", "hairc": 0, "hv": 0, "hat": "fedora", "tash": 1, "fat": 1}
+  "bo": {
+   "base": "suit",
+   "c1": "#F4F1E6",
+   "tie": "#26232F",
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.1
+  },
+  "so": {
+   "base": "man",
+   "c1": "#5E6B3A",
+   "skin": 1,
+   "hairc": 3,
+   "hv": 0,
+   "hat": "flat",
+   "s": 1.06
+  },
+  "f1": {
+   "base": "suit",
+   "c1": "#3A3F4A",
+   "tie": "#26232F",
+   "hairc": 0,
+   "hv": 0,
+   "hat": "fedora",
+   "glasses": 1,
+   "s": 1.1
+  },
+  "f2": {
+   "base": "suit",
+   "c1": "#3A3F4A",
+   "tie": "#26232F",
+   "hairc": 0,
+   "hv": 0,
+   "hat": "fedora",
+   "tash": 1,
+   "fat": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A movie star writes chess moves on a postcard. And then, so the story goes, the FBI shows up!", "shots": [
-    {"bg": {"place": "room", "wall": "#6A5A4A", "floor": "#2A2018"}, "hit": "fbi", "one": 1, "snd": [["cc0:pencil-write", "writes", 0.7], ["cc0:stinger-hit-short", "fbi", 0.8]], "items": [
-     ["table", {"x": 170, "y": 0, "w": 280, "h": 235}],
-     ["paper", {"x": 170, "y": -330, "z": 0.6, "head": "Nf3 d5", "to": "fbi"}],
-     ["bo", {"x": -170, "s": 1.14, "pose": [[0, "read"], ["fbi", "omg"]], "face": [[0, "focus"], ["fbi", "shock"]]}],
-     ["f1", {"x": 300, "s": 1.06, "flip": 1, "pose": "point", "face": "angry", "at": "fbi", "pop": 1}],
-     ["text", {"s": "NF3, D5...", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "moves", "to": "fbi"}],
-     ["text", {"s": "FBI!!", "x": 0, "y": -1110, "px": 360, "col": "bad", "pop": 1, "at": "fbi"}]]}]},
-  {"type": "toon", "narration": "Humphrey Bogart is making Casablanca. And between the scenes, he plays chess. Every day! Then a soldier visits the set, and says: hey, I'll take you on!", "when": "HOLLYWOOD, 1942", "shots": [
-    {"bg": {"place": "room", "wall": "#6A5A4A", "floor": "#2A2018"}, "one": 1, "snd": [["cc0:pop-1", "soldier", 0.7]], "items": [
-     ["table", {"x": 20, "y": 0, "w": 340, "h": 235}],
-     ["chessman", {"kind": "k", "x": -50, "y": -250, "s": 0.5}],
-     ["chessman", {"kind": "k", "x": 90, "y": -250, "s": 0.5, "col": "b"}],
-     ["clapper", {"x": 250, "y": -560, "s": 1.0, "to": "soldier"}],
-     ["bo", {"x": -250, "s": 1.12, "pose": [[0, "think"], ["hey", "arms"]], "face": [[0, "focus"], ["hey", "smug"]]}],
-     ["so", {"x": 300, "s": 1.08, "flip": 1, "pose": "point", "face": "smug", "at": "soldier", "pop": 1}],
-     ["text", {"s": "BOGART!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "bogart", "to": "chess"}],
-     ["text", {"s": "EVERY DAY!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "every", "to": "soldier"}],
-     ["text", {"s": "LET'S PLAY!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "hey"}]]}]},
-  {"type": "toon", "narration": "Later, they keep playing by mail! One move per letter. And soon, his friends want to play, too. A whole bunch of them at once!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "one": 1, "snd": [["cc0:pencil-write", "letter", 0.7], ["cc0:pop-2", "friends", 0.7]], "items": [
-     ["paper", {"x": [["start", -120], ["mail", -120], ["mail+.8", 240]], "y": -640, "z": 0.45, "head": "MOVE 7", "at": "mail", "to": "friends"}],
-     ["bo", {"x": -300, "s": 1.06, "pose": [[0, "hold"], ["bunch", "omg"]], "face": [[0, "happy"], ["bunch", "tired"]]}],
-     ["so", {"x": 300, "s": 1.0, "flip": 1, "pose": [[0, "read"], ["bunch", "cheer"]], "face": "happy"}],
-     ["so", {"x": 110, "y": -40, "s": 0.86, "flip": 1, "pose": "cheer", "face": "happy", "at": "friends", "pop": 1}],
-     ["so", {"x": 430, "y": -40, "s": 0.86, "flip": 1, "pose": "cheer", "face": "happy", "at": "friends+.2", "pop": 1}],
-     ["text", {"s": "BY MAIL!", "x": 0, "y": -1110, "px": 285, "col": "cap", "pop": 1, "at": "mail", "to": "friends"}],
-     ["text", {"s": "ME TOO!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "friends"}]]}]},
-  {"type": "toon", "narration": "But it's wartime. Letters to soldiers get opened. And what do they say? Knight f3, bishop b5. That looks like a secret code!", "when": "1943", "shots": [
-    {"bg": {"place": "room", "wall": "#3A424A", "floor": "#1A2026"}, "hit": "code", "one": 1, "snd": [["cc0:question", "knight", 0.7], ["cc0:alert-soft", "code", 0.8]], "items": [
-     ["table", {"x": 0, "y": 0, "w": 360, "h": 235}],
-     ["f1", {"x": -330, "s": 1.08, "pose": [[0, "read"], ["code", "omg"]], "face": [[0, "focus"], ["code", "shock"]]}],
-     ["f2", {"x": 350, "s": 1.04, "flip": 1, "pose": [[0, "think"], ["code", "point"]], "face": [[0, "flat"], ["code", "yell"]]}],
-     ["paper", {"x": 0, "y": -560, "z": 0.62, "head": "Nf3 Bb5"}],
-     ["text", {"s": "OPENED!", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "opened", "to": "knight"}],
-     ["text", {"s": "NF3? BB5?", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "knight", "to": "code"}],
-     ["text", {"s": "A CODE!!", "x": 0, "y": -1110, "px": 275, "col": "bad", "pop": 1, "at": "code"}]]}]},
-  {"type": "toon", "narration": "So two agents pay him a visit, they say. And tell him: no more chess by mail! Is it true? I've never seen the file. But I'd love to see their faces when he explained the rules.", "shots": [
-    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:error-3", "no", 0.7], ["cc0:stinger-pizzicato-short", "explained", 0.7]], "items": [
-     ["f1", {"x": 170, "s": 1.06, "flip": 1, "pose": [["visit", "cross"], ["explained", "think"]], "face": [["visit", "angry"], ["explained", "shy"]]}],
-     ["f2", {"x": 380, "s": 1.02, "flip": 1, "pose": [["visit", "point"], ["explained", "think"]], "face": [["visit", "yell"], ["explained", "shy"]]}],
-     ["bo", {"x": -230, "s": 1.12, "pose": [[0, "shrug"], ["explained", "point"]], "face": [[0, "shock"], ["explained", "smug"]]}],
-     ["text", {"s": "NO MORE CHESS!", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "no", "to": "true"}],
-     ["text", {"s": "TRUE?", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "true", "to": "explained"}],
-     ["text", {"s": "IT'S A KNIGHT!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "explained"}]]}]},
-  {"type": "toon", "narration": "And he was really good. Before he was famous, they say, he played strangers in the park. For quarters!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A5A3A", "#06180C"]}, "one": 1, "snd": [["cc0:success-1", "quarters", 0.7]], "items": [
-     ["bo", {"x": -170, "s": 1.14, "pose": [[0, "arms"], ["quarters", "cheer"]], "face": [[0, "smug"], ["quarters", "happy"]]}],
-     ["coin", {"x": 210, "y": -420, "s": 1.1, "at": "quarters", "pop": 1}],
-     ["table", {"x": 210, "y": 0, "w": 300, "h": 235}],
-     ["chessman", {"kind": "k", "x": 210, "y": -250, "s": 0.5, "to": "quarters"}],
-     ["text", {"s": "REALLY GOOD", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "good", "to": "quarters"}],
-     ["text", {"s": "25 CENTS!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "quarters"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A movie star writes chess moves on a postcard. And then, so the story goes, the FBI shows up!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6A5A4A",
+      "floor": "#2A2018"
+     },
+     "hit": "fbi",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "writes",
+       0.7
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "fbi",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 170,
+        "y": 0,
+        "w": 280,
+        "h": 235
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 170,
+        "y": -330,
+        "z": 0.6,
+        "head": "Nf3 d5",
+        "to": "fbi"
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -170,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "fbi",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fbi",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": 300,
+        "s": 1.06,
+        "flip": 1,
+        "pose": "point",
+        "face": "angry",
+        "at": "fbi",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NF3, D5...",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "moves",
+        "to": "fbi"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FBI!!",
+        "x": 0,
+        "y": -1110,
+        "px": 360,
+        "col": "bad",
+        "pop": 1,
+        "at": "fbi"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Humphrey Bogart is making Casablanca. And between the scenes, he plays chess. Every day! Then a soldier visits the set, and says: hey, I'll take you on!",
+   "when": "HOLLYWOOD, 1942",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6A5A4A",
+      "floor": "#2A2018"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "soldier",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 20,
+        "y": 0,
+        "w": 340,
+        "h": 235
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "k",
+        "x": -50,
+        "y": -250,
+        "s": 0.5
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "k",
+        "x": 90,
+        "y": -250,
+        "s": 0.5,
+        "col": "b"
+       }
+      ],
+      [
+       "clapper",
+       {
+        "x": 250,
+        "y": -560,
+        "s": 1.0,
+        "to": "soldier"
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -250,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "hey",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "hey",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "so",
+       {
+        "x": 300,
+        "s": 1.08,
+        "flip": 1,
+        "pose": "point",
+        "face": "smug",
+        "at": "soldier",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOGART!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "bogart",
+        "to": "chess"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERY DAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "every",
+        "to": "soldier"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LET'S PLAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "hey"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later, they keep playing by mail! One move per letter. And soon, his friends want to play, too. A whole bunch of them at once!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A4A7A",
+       "#060E20"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "letter",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "friends",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "paper",
+       {
+        "x": [
+         [
+          "start",
+          -120
+         ],
+         [
+          "mail",
+          -120
+         ],
+         [
+          "mail+.8",
+          240
+         ]
+        ],
+        "y": -640,
+        "z": 0.45,
+        "head": "MOVE 7",
+        "at": "mail",
+        "to": "friends"
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -300,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "bunch",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "bunch",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "so",
+       {
+        "x": 300,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "bunch",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "so",
+       {
+        "x": 110,
+        "y": -40,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "friends",
+        "pop": 1
+       }
+      ],
+      [
+       "so",
+       {
+        "x": 430,
+        "y": -40,
+        "s": 0.86,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "friends+.2",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BY MAIL!",
+        "x": 0,
+        "y": -1110,
+        "px": 285,
+        "col": "cap",
+        "pop": 1,
+        "at": "mail",
+        "to": "friends"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ME TOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "friends"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But it's wartime. Letters to soldiers get opened. And what do they say? Knight f3, bishop b5. That looks like a secret code!",
+   "when": "1943",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#3A424A",
+      "floor": "#1A2026"
+     },
+     "hit": "code",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:question",
+       "knight",
+       0.7
+      ],
+      [
+       "cc0:alert-soft",
+       "code",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 235
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -330,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "code",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "code",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 350,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "code",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "code",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -560,
+        "z": 0.62,
+        "head": "Nf3 Bb5"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OPENED!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "opened",
+        "to": "knight"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NF3? BB5?",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "knight",
+        "to": "code"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CODE!!",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "bad",
+        "pop": 1,
+        "at": "code"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So two agents pay him a visit, they say. And tell him: no more chess by mail! Is it true? I've never seen the file. But I'd love to see their faces when he explained the rules.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#3A2618"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-3",
+       "no",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "explained",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "f1",
+       {
+        "x": 170,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          "visit",
+          "cross"
+         ],
+         [
+          "explained",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          "visit",
+          "angry"
+         ],
+         [
+          "explained",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 380,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          "visit",
+          "point"
+         ],
+         [
+          "explained",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          "visit",
+          "yell"
+         ],
+         [
+          "explained",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "explained",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "explained",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MORE CHESS!",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "true"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRUE?",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "true",
+        "to": "explained"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT'S A KNIGHT!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "explained"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he was really good. Before he was famous, they say, he played strangers in the park. For quarters!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A5A3A",
+       "#06180C"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-1",
+       "quarters",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": -170,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "quarters",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "quarters",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "x": 210,
+        "y": -420,
+        "s": 1.1,
+        "at": "quarters",
+        "pop": 1
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 210,
+        "y": 0,
+        "w": 300,
+        "h": 235
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "k",
+        "x": 210,
+        "y": -250,
+        "s": 0.5,
+        "to": "quarters"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REALLY GOOD",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "good",
+        "to": "quarters"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "25 CENTS!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "quarters"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-bogart-s1.gambit.mp3",
+  "words": "mr-bogart-s1.gambit.words.json",
+  "tempo": 1.0
+ },
+ "shape": 6
 }
