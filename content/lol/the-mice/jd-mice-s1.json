@@ -5,62 +5,794 @@
  "id": "jd-mice-s1",
  "title": "A Streamer Builds a Team for FUN. Then Nobody Can BEAT It! #shorts",
  "summary": "In November 2024 the streamer Caedrel puts together a team of streamers and old stars: Los Ratones, the mice. They win their first 14 games in a row, take every trophy they can, and make it to Europe's top league. Then it ends.",
- "tags": ["los ratones", "caedrel", "rekkles", "baus", "nemesis", "league of legends", "emea masters", "lol stories"],
+ "tags": [
+  "los ratones",
+  "caedrel",
+  "rekkles",
+  "baus",
+  "nemesis",
+  "league of legends",
+  "emea masters",
+  "lol stories"
+ ],
  "sources": [
   "Founded in November 2024, 14 wins in a row, 53 of 67, three splits, two EMEA Masters, 592,000 viewers, the end (Esports Charts): https://escharts.com/news/los-ratones-shutdown",
   "The first big trophy (esports.gg): https://esports.gg/news/league-of-legends/caedrel-los-ratones-win-emea-masters-in-debut-season"
  ],
- "thumbnail": {"words": [["JUST FOR FUN?", "white"], ["14 WINS!", "yellow"]], "colors": ["#3A4A6A", "#080E1C"], "items": [["ca", {"x": -140, "s": 0.94, "pose": "arms", "face": "smug"}], ["cup", {"x": 215, "y": -330, "s": 0.42}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "JUST FOR FUN?",
+    "white"
+   ],
+   [
+    "14 WINS!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#3A4A6A",
+   "#080E1C"
+  ],
+  "items": [
+   [
+    "ca",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "arms",
+     "face": "smug"
+    }
+   ],
+   [
+    "cup",
+    {
+     "x": 215,
+     "y": -330,
+     "s": 0.42
+    }
+   ]
+  ]
+ },
  "cast": {
-  "ca": {"base": "man", "c1": "#8A94A8", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 1, "hv": 0, "s": 1.1},
-  "b1": {"base": "man", "c1": "#E0A92E", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "beard": 1, "s": 1.06},
-  "re": {"base": "man", "c1": "#4CA0E0", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.06},
-  "ne": {"base": "man", "c1": "#C2322B", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 0, "hv": 0, "s": 1.06}
+  "ca": {
+   "base": "man",
+   "c1": "#8A94A8",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.1
+  },
+  "b1": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "beard": 1,
+   "s": 1.06
+  },
+  "re": {
+   "base": "man",
+   "c1": "#4CA0E0",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "s": 1.06
+  },
+  "ne": {
+   "base": "man",
+   "c1": "#C2322B",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "s": 1.06
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "A streamer builds a League of Legends team for fun. He calls it: the mice. And then nobody can beat the mice!", "shots": [
-    {"bg": {"place": "den"}, "hit": "beat", "one": 1, "snd": [["cc0:pop-2", "mice", 0.8], ["cc0:stinger-hit-short", "beat", 0.7]], "items": [
-     ["ca", {"x": -190, "s": 1.14, "pose": [[0, "wave"], ["mice", "point"], ["beat", "cheer"]], "face": [[0, "happy"], ["beat", "scream"]]}],
-     ["sign", {"x": 200, "y": -560, "s": "THE MICE", "px": 92, "w": 430, "h": 170, "post": 0, "at": "mice", "pop": 1}],
-     ["text", {"s": "JUST FOR FUN!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "fun", "to": "beat"}],
-     ["text", {"s": "UNBEATABLE?!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "beat"}]]}]},
-  {"type": "toon", "narration": "The boss is Caedrel, a famous streamer. He gets Baus, another streamer. Rekkles, a legend from Sweden. And Nemesis, an ex-pro.", "when": "NOVEMBER 2024", "shots": [
-    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:pop-1", "baus", 0.8], ["cc0:pop-2", "rekkles", 0.8], ["cc0:pop-1", "nemesis", 0.8]], "items": [
-     ["b1", {"x": -280, "s": 1.06, "at": "baus", "pop": 1, "pose": "arms", "face": "smug"}],
-     ["re", {"x": 0, "s": 1.06, "at": "rekkles", "pop": 1, "pose": "wave", "face": "happy"}],
-     ["ne", {"x": 280, "s": 1.06, "flip": 1, "at": "nemesis", "pop": 1, "pose": "shrug", "face": "flat"}],
-     ["text", {"s": "A STREAMER!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "baus", "to": "rekkles"}],
-     ["text", {"s": "A LEGEND!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "rekkles", "to": "nemesis"}],
-     ["text", {"s": "AN EX-PRO!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "nemesis"}]]}]},
-  {"type": "toon", "narration": "They start in a small league. One win. Two wins. Five. Ten. Fourteen in a row! Then somebody finally beats them.", "shots": [
-    {"bg": {"place": "esport"}, "hit": "fourteen", "one": 1, "snd": [["cc0:tick-soft", "one", 0.8], ["cc0:tick-soft", "two", 0.8], ["cc0:tick-soft", "five", 0.8], ["cc0:tick-soft", "ten", 0.8], ["crowd", "fourteen", 0.8]], "items": [
-     ["b1", {"x": -280, "s": 1.04, "pose": [[0, "grab"], ["fourteen", "cheer"]], "face": [[0, "focus"], ["fourteen", "scream"]]}],
-     ["re", {"x": 0, "s": 1.06, "pose": [[0, "grab"], ["fourteen", "up"]], "face": [[0, "focus"], ["fourteen", "scream"]]}],
-     ["ne", {"x": 280, "s": 1.04, "flip": 1, "pose": [[0, "grab"], ["fourteen", "cheer"]], "face": [[0, "focus"], ["fourteen", "scream"]]}],
-     ["text", {"s": "1...", "x": 0, "y": -1110, "px": 400, "col": "cap", "pop": 1, "at": "one", "to": "two"}],
-     ["text", {"s": "2...", "x": 0, "y": -1110, "px": 400, "col": "cap", "pop": 1, "at": "two", "to": "five"}],
-     ["text", {"s": "5...", "x": 0, "y": -1110, "px": 400, "col": "cap", "pop": 1, "at": "five", "to": "ten"}],
-     ["text", {"s": "10...", "x": 0, "y": -1110, "px": 400, "col": "cap", "pop": 1, "at": "ten", "to": "fourteen"}],
-     ["text", {"s": "14!!!", "x": 0, "y": -1110, "px": 400, "col": "good", "pop": 1, "at": "fourteen"}]]}]},
-  {"type": "toon", "narration": "That year, they win their league three times out of three. Plus a big European trophy. Then another one! Almost six hundred thousand people watch at once.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#5A3A7A", "#140820"]}, "one": 1, "snd": [["cc0:success-1", "three", 0.8], ["cc0:success-2", "trophy", 0.8], ["cc0:success-3", "another", 0.8]], "items": [
-     ["confetti", {}],
-     ["ca", {"x": -30, "s": 1.1, "pose": "cheer", "face": "scream"}],
-     ["cup", {"x": -300, "y": 20, "s": 0.5}],
-     ["cup", {"x": 170, "y": 20, "s": 0.5, "at": "trophy", "pop": 1}],
-     ["cup", {"x": 320, "y": 20, "s": 0.5, "at": "another", "pop": 1}],
-     ["text", {"s": "3 OUT OF 3!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "three", "to": "almost"}],
-     ["text", {"s": "592,000 WATCH!", "x": 0, "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "almost"}]]}]},
-  {"type": "toon", "narration": "In 2026, they get a shot at the very top league. And they miss the playoffs. It's over!", "shots": [
-    {"bg": {"place": "esport"}, "hit": "miss", "one": 1, "snd": [["cc0:riser-short-2s", "shot", 0.6], ["cc0:downlifter-2s", "miss", 0.8]], "items": [
-     ["ca", {"x": -160, "s": 1.12, "pose": [[0, "cheer"], ["miss", "omg"], ["over", "sad"]], "face": [[0, "scream"], ["miss", "shock"], ["over", "sad"]]}],
-     ["re", {"x": 200, "s": 1.08, "flip": 1, "pose": [[0, "grab"], ["miss", "sad"]], "face": [[0, "focus"], ["miss", "sad"]]}],
-     ["text", {"s": "THE TOP LEAGUE!", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "top", "to": "miss"}],
-     ["text", {"s": "MISSED IT.", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "miss"}]]}]},
-  {"type": "toon", "narration": "The team is gone. It's only on us to blame, they say. But fifty-three wins in sixty-seven games? Not bad for a couple of mice!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#3A4A6A", "#080E1C"]}, "one": 1, "snd": [["cc0:switch-1", "gone", 0.7], ["cc0:stinger-pizzicato-short", "mice", 0.8]], "items": [
-     ["ca", {"x": -60, "s": 1.18, "pose": [[0, "wave"], ["blame", "shrug"], ["mice", "arms"]], "face": [[0, "sad"], ["blame", "shy"], ["mice", "smug"]]}],
-     ["text", {"s": "GOODBYE!", "x": 0, "y": -1110, "px": 255, "col": "cap", "pop": 1, "at": "gone", "to": "fifty-three"}],
-     ["text", {"s": "53 OF 67!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "fifty-three"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "A streamer builds a League of Legends team for fun. He calls it: the mice. And then nobody can beat the mice!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "beat",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-2",
+       "mice",
+       0.8
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "beat",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ca",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "mice",
+          "point"
+         ],
+         [
+          "beat",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "beat",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 200,
+        "y": -560,
+        "s": "THE MICE",
+        "px": 92,
+        "w": 430,
+        "h": 170,
+        "post": 0,
+        "at": "mice",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JUST FOR FUN!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "fun",
+        "to": "beat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UNBEATABLE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "beat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The boss is Caedrel, a famous streamer. He gets Baus, another streamer. Rekkles, a legend from Sweden. And Nemesis, an ex-pro.",
+   "when": "NOVEMBER 2024",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "baus",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "rekkles",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "nemesis",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "b1",
+       {
+        "x": -280,
+        "s": 1.06,
+        "at": "baus",
+        "pop": 1,
+        "pose": "arms",
+        "face": "smug"
+       }
+      ],
+      [
+       "re",
+       {
+        "x": 0,
+        "s": 1.06,
+        "at": "rekkles",
+        "pop": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "ne",
+       {
+        "x": 280,
+        "s": 1.06,
+        "flip": 1,
+        "at": "nemesis",
+        "pop": 1,
+        "pose": "shrug",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A STREAMER!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "baus",
+        "to": "rekkles"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A LEGEND!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "rekkles",
+        "to": "nemesis"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AN EX-PRO!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "nemesis"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They start in a small league. One win. Two wins. Five. Ten. Fourteen in a row! Then somebody finally beats them.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "fourteen",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "one",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "two",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "five",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "ten",
+       0.8
+      ],
+      [
+       "crowd",
+       "fourteen",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "b1",
+       {
+        "x": -280,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "fourteen",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fourteen",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "re",
+       {
+        "x": 0,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "fourteen",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fourteen",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "ne",
+       {
+        "x": 280,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "fourteen",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fourteen",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1...",
+        "x": 0,
+        "y": -1110,
+        "px": 400,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2...",
+        "x": 0,
+        "y": -1110,
+        "px": 400,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5...",
+        "x": 0,
+        "y": -1110,
+        "px": 400,
+        "col": "cap",
+        "pop": 1,
+        "at": "five",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10...",
+        "x": 0,
+        "y": -1110,
+        "px": 400,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "fourteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14!!!",
+        "x": 0,
+        "y": -1110,
+        "px": 400,
+        "col": "good",
+        "pop": 1,
+        "at": "fourteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That year, they win their league three times out of three. Plus a big European trophy. Then another one! Almost six hundred thousand people watch at once. In 2026, they get a shot at the very top league. And they miss the playoffs. It's over!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5A3A7A",
+       "#140820"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-1",
+       "three",
+       0.8
+      ],
+      [
+       "cc0:success-2",
+       "trophy",
+       0.8
+      ],
+      [
+       "cc0:success-3",
+       "another",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "ca",
+       {
+        "x": -30,
+        "s": 1.1,
+        "pose": "cheer",
+        "face": "scream"
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": -300,
+        "y": 20,
+        "s": 0.5
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 170,
+        "y": 20,
+        "s": 0.5,
+        "at": "trophy",
+        "pop": 1
+       }
+      ],
+      [
+       "cup",
+       {
+        "x": 320,
+        "y": 20,
+        "s": 0.5,
+        "at": "another",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 OUT OF 3!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "three",
+        "to": "almost"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "592,000 WATCH!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "almost"
+       }
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "miss",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       "shot",
+       0.6
+      ],
+      [
+       "cc0:downlifter-2s",
+       "miss",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ca",
+       {
+        "x": -160,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "miss",
+          "omg"
+         ],
+         [
+          "over",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "miss",
+          "shock"
+         ],
+         [
+          "over",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "re",
+       {
+        "x": 200,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "miss",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "miss",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE TOP LEAGUE!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "top",
+        "to": "miss"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MISSED IT.",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "miss"
+       }
+      ]
+     ],
+     "at": "in"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The team is gone. It's only on us to blame, they say. But fifty-three wins in sixty-seven games? Not bad for a couple of mice!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3A4A6A",
+       "#080E1C"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:switch-1",
+       "gone",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "mice",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ca",
+       {
+        "x": -60,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "blame",
+          "shrug"
+         ],
+         [
+          "mice",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "blame",
+          "shy"
+         ],
+         [
+          "mice",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOODBYE!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "cap",
+        "pop": 1,
+        "at": "gone",
+        "to": "fifty-three"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "53 OF 67!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "fifty-three"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "jd-mice-s1.shoutcast.mp3",
+  "words": "jd-mice-s1.shoutcast.words.json",
+  "tempo": 1.0
+ },
+ "shape": 5
 }

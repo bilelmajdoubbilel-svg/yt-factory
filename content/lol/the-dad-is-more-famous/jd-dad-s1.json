@@ -5,55 +5,721 @@
  "id": "jd-dad-s1",
  "title": "He's a Superstar. But Fans Want a Photo With His DAD! #shorts",
  "summary": "Michael Winther flies around the world to watch his son Caps play League of Legends. He waves the flag, leads the chants, and challenges the opponent in the World final to a dance battle.",
- "tags": ["caps", "g2 esports", "caps dad", "msi 2019", "worlds 2019", "doinb", "league of legends", "lol stories"],
+ "tags": [
+  "caps",
+  "g2 esports",
+  "caps dad",
+  "msi 2019",
+  "worlds 2019",
+  "doinb",
+  "league of legends",
+  "lol stories"
+ ],
  "sources": [
   "The flag, the chants, more popular than the son, the hate he filters (ESPN): https://africa.espn.com/esports/story/_/id/26775351/caps-dad-leading-cheers-son-g2-esports-msi",
   "The dance battle (Dexerto): https://www.dexerto.com/league-of-legends/g2-caps-dad-challenges-fpx-doinb-to-dance-off-at-worlds-2019-final-1229572"
  ],
- "thumbnail": {"words": [["THE STAR?", "white"], ["NO, HIS DAD!", "yellow"]], "colors": ["#2A2E5A", "#080A1C"], "items": [["da", {"x": -140, "s": 0.94, "pose": "cheer", "face": "scream"}], ["cp", {"x": 205, "y": -260, "s": 0.5, "pose": "shrug", "face": "shy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "THE STAR?",
+    "white"
+   ],
+   [
+    "NO, HIS DAD!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2A2E5A",
+   "#080A1C"
+  ],
+  "items": [
+   [
+    "da",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "cheer",
+     "face": "scream"
+    }
+   ],
+   [
+    "cp",
+    {
+     "x": 205,
+     "y": -260,
+     "s": 0.5,
+     "pose": "shrug",
+     "face": "shy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "da": {"base": "man", "c1": "#2A2E3A", "skin": 0, "hairc": 5, "hv": 0, "beard": 1, "s": 1.14},
-  "cp": {"base": "man", "c1": "#2A2E3A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.08},
-  "f1": {"base": "woman", "c1": "#E05A3A", "skin": 0, "hairc": 0, "hv": 0, "long": 2},
-  "f2": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1, "hv": 0},
-  "do": {"base": "man", "c1": "#C2322B", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 1, "hv": 0, "glasses": 1, "s": 1.08}
+  "da": {
+   "base": "man",
+   "c1": "#2A2E3A",
+   "skin": 0,
+   "hairc": 5,
+   "hv": 0,
+   "beard": 1,
+   "s": 1.14
+  },
+  "cp": {
+   "base": "man",
+   "c1": "#2A2E3A",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "s": 1.08
+  },
+  "f1": {
+   "base": "woman",
+   "c1": "#E05A3A",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "long": 2
+  },
+  "f2": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1,
+   "hv": 0
+  },
+  "do": {
+   "base": "man",
+   "c1": "#C2322B",
+   "leg": "#2A3350",
+   "hat": "headset",
+   "skin": 0,
+   "hairc": 1,
+   "hv": 0,
+   "glasses": 1,
+   "s": 1.08
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "He's one of the best players in Europe. The fans are lining up for a photo. With his dad!", "shots": [
-    {"bg": {"place": "carpet"}, "hit": "dad", "one": 1, "snd": [["crowd", "fans", 0.6], ["cc0:pop-2", "dad", 0.8]], "items": [
-     ["cp", {"x": -290, "s": 1.06, "pose": [[0, "wave"], ["dad", "shrug"]], "face": [[0, "happy"], ["dad", "shock"]]}],
-     ["da", {"x": 60, "s": 1.14, "at": "dad", "pop": 1, "pose": "cheer", "face": "scream"}],
-     ["f1", {"x": [["start", 620], ["dad", 290]], "s": 1.0, "flip": 1, "pose": [[0, "walk"], ["dad", "cheer"]], "face": "scream"}],
-     ["text", {"s": "PHOTO, PLEASE!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "photo", "to": "dad"}],
-     ["text", {"s": "WITH DAD!", "x": 0, "y": -1110, "px": 255, "col": "good", "pop": 1, "at": "dad"}]]}]},
-  {"type": "toon", "narration": "The son is Caps. The dad is Michael Winther, from Denmark. And he goes to all of his son's games. Even in Taiwan! He waves the giant flag. He starts the chants. And the whole arena follows him.", "when": "TAIPEI, MAY 2019", "shots": [
-    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:whoosh-medium-1s", "flag", 0.7], ["crowd", "chants", 0.8]], "items": [
-     ["f2", {"x": -290, "s": 1.02, "pose": [[0, "stand"], ["follows", "cheer"]], "face": [[0, "happy"], ["follows", "scream"]]}],
-     ["da", {"x": -10, "s": 1.14, "pose": [[0, "stand"], ["waves", "wave"]], "face": [[0, "happy"], ["flag", "scream"]]}],
-     ["stage", {"x": 196, "y": -470, "w": 16, "h": 900, "col": "#C98A3E", "at": "waves", "pop": 1}],
-     ["stage", {"x": 330, "y": -830, "w": 250, "h": 180, "col": "#E23B3B", "at": "waves", "pop": 1}],
-     ["stage", {"x": 330, "y": -830, "w": 250, "h": 50, "col": "#FFF8EC", "at": "waves", "pop": 1}],
-     ["text", {"s": "EVERY GAME!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "all", "to": "chants"}],
-     ["text", {"s": "LET'S GO!!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "chants"}]]}]},
-  {"type": "toon", "narration": "But he has a second job. He reads the nasty comments about his son online. So his son doesn't have to! He calls it: filtering the hate.", "shots": [
-    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:error-1", "nasty", 0.6], ["cc0:success-bell", "filtering", 0.8]], "items": [
-     ["smart", {"x": 210, "y": -400, "z": 1.35, "s": "HATE", "px": 130, "to": "filtering"}],
-     ["smart", {"x": 210, "y": -400, "z": 1.35, "s": "LOVE", "px": 130, "at": "filtering"}],
-     ["da", {"x": -200, "s": 1.14, "pose": [[0, "phone"], ["filtering", "point"]], "face": [[0, "angry"], ["filtering", "smug"]]}],
-     ["text", {"s": "2ND JOB!", "x": 0, "y": -1110, "px": 275, "col": "cap", "pop": 1, "at": "second", "to": "filtering"}],
-     ["text", {"s": "DAD FILTER: ON", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "filtering"}]]}]},
-  {"type": "toon", "narration": "Then his son's in the World final, against the star of a Chinese team: Doinb. So Dad posts a video. And challenges him. Not to a game. To a dance battle!", "when": "NOVEMBER 2019", "shots": [
-    {"bg": {"place": "esport"}, "hit": "dance", "one": 1, "snd": [["cc0:send-whoosh-up", "posts", 0.7], ["cc0:stinger-hit-short", "dance", 0.8]], "items": [
-     ["da", {"x": -190, "s": 1.14, "pose": [[0, "point"], ["dance", "cheer"], ["dance+.5", "dip"], ["dance+1", "cheer"]], "face": [[0, "smug"], ["dance", "scream"]]}],
-     ["do", {"x": 210, "s": 1.08, "flip": 1, "pose": [[0, "arms"], ["dance", "omg"]], "face": [[0, "smug"], ["dance", "shock"]]}],
-     ["text", {"s": "YOU! ME!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "challenges", "to": "dance"}],
-     ["text", {"s": "DANCE BATTLE!", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "dance"}]]}]},
-  {"type": "toon", "narration": "His son loses the final. But Dad being there means a lot to him. And what did Dad say, back when his son was a gaming kid? Play as much as you want. After your homework!", "shots": [
-    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:error-2", "loses", 0.5], ["cc0:success-chime", "means", 0.7], ["cc0:stinger-pizzicato-short", "homework", 0.8]], "items": [
-     ["cp", {"x": -200, "s": 1.08, "pose": [[0, "sad"], ["means", "wave"], ["homework", "omg"]], "face": [[0, "sad"], ["means", "happy"], ["homework", "shock"]]}],
-     ["da", {"x": 190, "s": 1.16, "flip": 1, "pose": [[0, "stand"], ["means", "arms"], ["homework", "point"]], "face": [[0, "happy"], ["homework", "smug"]]}],
-     ["text", {"s": "LOST...", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "loses", "to": "means"}],
-     ["text", {"s": "THANKS, DAD!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "means", "to": "homework"}],
-     ["text", {"s": "HOMEWORK FIRST!", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "homework"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "He's one of the best players in Europe. The fans are lining up for a photo. With his dad!",
+   "shots": [
+    {
+     "bg": {
+      "place": "carpet"
+     },
+     "hit": "dad",
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "fans",
+       0.6
+      ],
+      [
+       "cc0:pop-2",
+       "dad",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "cp",
+       {
+        "x": -290,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "dad",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "dad",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "da",
+       {
+        "x": 60,
+        "s": 1.14,
+        "at": "dad",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "scream"
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": [
+         [
+          "start",
+          620
+         ],
+         [
+          "dad",
+          290
+         ]
+        ],
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "dad",
+          "cheer"
+         ]
+        ],
+        "face": "scream"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PHOTO, PLEASE!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "photo",
+        "to": "dad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WITH DAD!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "good",
+        "pop": 1,
+        "at": "dad"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The son is Caps. The dad is Michael Winther, from Denmark. And he goes to all of his son's games. Even in Taiwan! He waves the giant flag. He starts the chants. And the whole arena follows him. But he has a second job. He reads the nasty comments about his son online. So his son doesn't have to! He calls it: filtering the hate.",
+   "when": "TAIPEI, MAY 2019",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "flag",
+       0.7
+      ],
+      [
+       "crowd",
+       "chants",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "f2",
+       {
+        "x": -290,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "follows",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "follows",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "da",
+       {
+        "x": -10,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "waves",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "flag",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 196,
+        "y": -470,
+        "w": 16,
+        "h": 900,
+        "col": "#C98A3E",
+        "at": "waves",
+        "pop": 1
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 330,
+        "y": -830,
+        "w": 250,
+        "h": 180,
+        "col": "#E23B3B",
+        "at": "waves",
+        "pop": 1
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 330,
+        "y": -830,
+        "w": 250,
+        "h": 50,
+        "col": "#FFF8EC",
+        "at": "waves",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EVERY GAME!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "all",
+        "to": "chants"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LET'S GO!!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "chants"
+       }
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#3A2618"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-1",
+       "nasty",
+       0.6
+      ],
+      [
+       "cc0:success-bell",
+       "filtering",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "smart",
+       {
+        "x": 210,
+        "y": -400,
+        "z": 1.35,
+        "s": "HATE",
+        "px": 130,
+        "to": "filtering"
+       }
+      ],
+      [
+       "smart",
+       {
+        "x": 210,
+        "y": -400,
+        "z": 1.35,
+        "s": "LOVE",
+        "px": 130,
+        "at": "filtering"
+       }
+      ],
+      [
+       "da",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "filtering",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "filtering",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2ND JOB!",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "cap",
+        "pop": 1,
+        "at": "second",
+        "to": "filtering"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DAD FILTER: ON",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "filtering"
+       }
+      ]
+     ],
+     "at": "but"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then his son's in the World final, against the star of a Chinese team: Doinb. So Dad posts a video. And challenges him. Not to a game. To a dance battle!",
+   "when": "NOVEMBER 2019",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "dance",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:send-whoosh-up",
+       "posts",
+       0.7
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "dance",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "da",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "dance",
+          "cheer"
+         ],
+         [
+          "dance+.5",
+          "dip"
+         ],
+         [
+          "dance+1",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "dance",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "do",
+       {
+        "x": 210,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "dance",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "dance",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YOU! ME!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "challenges",
+        "to": "dance"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DANCE BATTLE!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "dance"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His son loses the final. But Dad being there means a lot to him. And what did Dad say, back when his son was a gaming kid? Play as much as you want. After your homework!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#3A2618"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-2",
+       "loses",
+       0.5
+      ],
+      [
+       "cc0:success-chime",
+       "means",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "homework",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "cp",
+       {
+        "x": -200,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "means",
+          "wave"
+         ],
+         [
+          "homework",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "means",
+          "happy"
+         ],
+         [
+          "homework",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "da",
+       {
+        "x": 190,
+        "s": 1.16,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "means",
+          "arms"
+         ],
+         [
+          "homework",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "homework",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOST...",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "loses",
+        "to": "means"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THANKS, DAD!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "means",
+        "to": "homework"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOMEWORK FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "homework"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "jd-dad-s1.shoutcast.mp3",
+  "words": "jd-dad-s1.shoutcast.words.json",
+  "tempo": 1.0
+ },
+ "shape": 4
 }
