@@ -1,0 +1,950 @@
+{
+ "format": "short",
+ "channel": "cs2",
+ "mood": "drive",
+ "id": "er-judge-s1",
+ "title": "A Judge BANNED the Game. His Country Won It All. TWICE! #shorts",
+ "summary": "In January 2008 a federal ruling took Counter-Strike off the shelves in Brazil. In 2016 a Brazilian team won both Majors of the year.",
+ "tags": [
+  "counter-strike",
+  "brazil",
+  "fallen",
+  "coldzera",
+  "major",
+  "banned game",
+  "csgo stories"
+ ],
+ "sources": [
+  "The judge, the fan-made favela map, the seizure in January 2008 (Vice Brasil): https://www.vice.com/pt/article/os-jogos-proibidoes/",
+  "'Teaches techniques of war', the fine of 5,000 reais a day (Conjur): https://www.conjur.com.br/2008-jan-28/leia_decisao_proibiu_venda_jogos_violentos/",
+  "Not part of the original game, says the distributor (The Register): https://www.theregister.com/2008/01/22/brazil_bans_everquest_counterstrike/",
+  "Allowed again in June 2009 (Canaltech): https://canaltech.com.br/games/jogos-banidos-proibidos-no-brasil/",
+  "Both Majors of 2016 (Wikipedia, FalleN): https://en.wikipedia.org/wiki/FalleN",
+  "From 15-9 down against Liquid to the title in Columbus (PC Gamer): https://www.pcgamer.com/the-legendary-csgo-plays-that-got-immortalised-in-the-form-of-map-graffiti"
+ ],
+ "cast": {
+  "ju": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.12
+  },
+  "co": {
+   "base": "cop"
+  },
+  "g1": {
+   "base": "man",
+   "c1": "#F2C21A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hairc": 0,
+   "s": 1.12
+  },
+  "g2": {
+   "base": "man",
+   "c1": "#F2C21A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 1
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "fc": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "skin": 4,
+   "hairc": 0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "BANNED!",
+    "red"
+   ],
+   [
+    "CHAMPIONS!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1E7A3A",
+   "#04200C"
+  ],
+  "items": [
+   [
+    "ju",
+    {
+     "x": -200,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "trophy",
+    {
+     "x": 205,
+     "y": -250,
+     "s": 1.25
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A judge bans this game. In the whole country! And then exactly this country becomes world champion in it.",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "hit": "champion",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "bans",
+       1
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "champion",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ju",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "champion",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "champion",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "gamebox",
+       {
+        "x": 220,
+        "y": -480,
+        "s": 1.0,
+        "a": "C-S",
+        "pic": "aim",
+        "col": "#6E5A2E",
+        "to": "champion"
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 220,
+        "y": -480,
+        "s": 1.1,
+        "at": "bans",
+        "to": "champion"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 220,
+        "y": -220,
+        "s": 1.0,
+        "at": "champion",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANNED!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "bans",
+        "to": "champion"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "champion"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The game's called Counter-Strike. It teaches techniques of war, says the ruling. It has to disappear from every store!",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "ruling",
+       1
+      ],
+      [
+       "cc0:impact-wood-light",
+       "disappear",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "gavel",
+       {
+        "x": 210,
+        "y": -420,
+        "s": 1.0
+       }
+      ],
+      [
+       "ju",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "disappear",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAR SCHOOL?!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "war",
+        "to": "disappear"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUT!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "bad",
+        "pop": 1,
+        "at": "disappear"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The police clear the shelves. Five thousand reais fine, for every day it's still on sale!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "clear",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "fine",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "flag",
+       {
+        "kind": "br",
+        "x": -430,
+        "y": -560,
+        "s": 0.6
+       }
+      ],
+      [
+       "co",
+       {
+        "x": -190,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "fine",
+          "point"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "gamebox",
+       {
+        "x": 130,
+        "y": -300,
+        "s": 0.6,
+        "a": "C-S",
+        "pic": "aim",
+        "col": "#6E5A2E",
+        "to": "fine"
+       }
+      ],
+      [
+       "gamebox",
+       {
+        "x": 330,
+        "y": -300,
+        "s": 0.6,
+        "a": "C-S",
+        "pic": "aim",
+        "col": "#6E5A2E",
+        "to": "shelves"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 210,
+        "y": -420,
+        "s": "FINE!",
+        "px": 130,
+        "w": 440,
+        "at": "fine",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE BYE",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "clear",
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5,000 A DAY",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "BRAZIL, JANUARY 2008"
+  },
+  {
+   "type": "toon",
+   "narration": "The funny thing: the judge is angry about a map set in Rio. And that one isn't even from the makers. A fan built it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "even",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "fan",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 200,
+        "y": 0,
+        "s": 0.92,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "RIO"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "fa",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "fan",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fan",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE RIO MAP",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "rio",
+        "to": "fan"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ME. SORRY.",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "fan"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A year and a half later, another court says: enough. It's allowed again! And in the internet cafes, a whole generation is training.",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "allowed",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "gamebox",
+       {
+        "x": 0,
+        "y": -330,
+        "s": 1.0,
+        "a": "C-S",
+        "pic": "aim",
+        "col": "#6E5A2E"
+       }
+      ],
+      [
+       "stamp",
+       {
+        "x": 540,
+        "y": 1080,
+        "s": "ALLOWED",
+        "px": 140,
+        "col": "#2E9E4F",
+        "r": -8,
+        "at": "allowed"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JUNE 2009",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "to": "allowed"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT'S BACK!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "allowed"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "internet",
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "internet",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": -230,
+        "y": 0,
+        "s": 0.72,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 0.72,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -250,
+        "s": 0.86,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "g2",
+       {
+        "x": 220,
+        "s": 0.84,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLICK CLICK",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "generation"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Eight years after the ban, five Brazilians fly to America. FalleN and his friends. In the semifinal, they're one round from going home. They come back. And they win the Major!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "win",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "semifinal",
+       0.8
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "win",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "flag",
+       {
+        "kind": "br",
+        "x": -430,
+        "y": -560,
+        "s": 0.62
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -60,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "home",
+          "sad"
+         ],
+         [
+          "back",
+          "point"
+         ],
+         [
+          "win",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "home",
+          "worry"
+         ],
+         [
+          "back",
+          "angry"
+         ],
+         [
+          "win",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "g2",
+       {
+        "x": 260,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "home",
+          "omg"
+         ],
+         [
+          "back",
+          "hold"
+         ],
+         [
+          "win",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "home",
+          "shock"
+         ],
+         [
+          "back",
+          "focus"
+         ],
+         [
+          "win",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "win"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "9 : 15",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "semifinal",
+        "to": "back"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "win"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "2016"
+  },
+  {
+   "type": "toon",
+   "narration": "Three months later, the next Major. They win that, too! Maybe every country should ban it once.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "too",
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       "too",
+       0.9
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "ban",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "trophy",
+       {
+        "x": -210,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.2,
+        "at": "too",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "too"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 X !!!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "too"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "er-judge-s1.lastround.mp3",
+  "words": "er-judge-s1.lastround.words.json",
+  "tempo": 1.0
+ }
+}

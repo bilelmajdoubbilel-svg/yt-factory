@@ -1,0 +1,718 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-monopoly-s1",
+ "title": "The Guard Stole the WINNING Tickets. For Years! #shorts",
+ "summary": "Jerome Jacobson was in charge of security for the McDonald's Monopoly game. He stole up to 60 winning pieces, worth more than 24 million dollars in cash and prizes.",
+ "tags": [
+  "mcdonalds monopoly",
+  "mcmillions",
+  "jerome jacobson",
+  "fbi",
+  "scam",
+  "business stories",
+  "true crime",
+  "true story"
+ ],
+ "sources": [
+  "The seals, the airport bathroom, the auditor, 24 million dollars, the 45,000 to 50,000 dollars, the tip, the arrests, 37 months, the piece for the hospital (CNBC): https://www.cnbc.com/2020/02/07/how-mcmillions-scam-rigged-the-mcdonalds-monopoly-game.html"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "HE STOLE",
+    "white"
+   ],
+   [
+    "THE WINNERS!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#E0A92E",
+   "#3A2204"
+  ],
+  "items": [
+   [
+    "jj",
+    {
+     "x": -170,
+     "pose": "hold",
+     "face": "smug"
+    }
+   ],
+   [
+    "moneybag",
+    {
+     "x": 210,
+     "y": -265,
+     "s": 1.05
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "jj": {
+   "base": "suit",
+   "c1": "#3A3E4E",
+   "tie": "#D8262E",
+   "hairc": 5,
+   "s": 1.1
+  },
+  "au": {
+   "base": "woman",
+   "c1": "#7A2A8A",
+   "skin": 0,
+   "hairc": 1,
+   "glasses": 1
+  },
+  "fb": {
+   "base": "suit",
+   "c1": "#22305E",
+   "tie": "#F4F6FB",
+   "hairc": 2,
+   "s": 1.06
+  },
+  "cu": {
+   "base": "man",
+   "c1": "#2E9E6B",
+   "leg": "#26305E",
+   "skin": 2,
+   "hairc": 0
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He guards the winning tickets of the biggest game in America. And he steals them. In an airport toilet!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#E0A92E",
+       "#3A2204"
+      ]
+     },
+     "hit": [
+      "steals",
+      "airport"
+     ],
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "steals",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "airport",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "jj",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "steals",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "steals",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "toilet",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.1,
+        "at": "airport",
+        "drop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SECURITY",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "guards",
+        "to": "steals"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THIEF!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "steals"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he's the head of security! Remember the Monopoly game at McDonald's? Peel off a sticker, and maybe you win a million dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:paper-rip",
+       "peel",
+       0.8
+      ],
+      [
+       "cc0:success-chime",
+       "million",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "cu",
+       {
+        "x": -180,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "million",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "million",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 230,
+        "y": -600,
+        "s": 1.3,
+        "at": "million",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000,000?",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "million"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Jerome Jacobson is the head of security. He travels with the winning pieces, in sealed envelopes. And an auditor watches him, all the time.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:modal-close",
+       "sealed",
+       0.7
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "watches",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "jj",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": "hold",
+        "face": "flat"
+       }
+      ],
+      [
+       "suitcase",
+       {
+        "x": -400,
+        "y": 0,
+        "s": 0.7
+       }
+      ],
+      [
+       "au",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "watches",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "watches",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I SEE YOU.",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "watches"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But there's one place where she can't go: the men's room! There he opens the envelope, and swaps the winners.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8AB0C0",
+      "floor": "#4A6A78"
+     },
+     "snd": [
+      [
+       "cc0:paper-rip",
+       "opens",
+       0.9
+      ],
+      [
+       "cc0:slide-1",
+       "winners",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "toilet",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "jj",
+       {
+        "x": -160,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "opens",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "opens",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 290,
+        "y": -790,
+        "s": 0.5,
+        "at": "winners",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MEN ONLY",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "men's",
+        "to": "winners"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SWAP!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "winners"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He sells them to friends, for about fifty thousand dollars each! And one, for a million, he sends to a children's hospital.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E6A4A",
+       "#04180E"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "fifty",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "hospital",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "jj",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "hospital",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "hospital",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.1,
+        "at": "fifty",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$50,000 EACH",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "fifty",
+        "to": "hospital"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONE FOR KIDS",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "hospital"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then somebody gives the FBI a tip. They listen to the phones. And in {2001|two thousand one}, it's over!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "over",
+     "snd": [
+      [
+       "cc0:notification-1",
+       "tip",
+       0.8
+      ],
+      [
+       "cc0:stamp-thud",
+       "over",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "fb",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "over",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "over",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "jj",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "up",
+        "face": "shock",
+        "at": "over"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FBI!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "fbi",
+        "to": "over"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BUSTED!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "bad",
+        "pop": 1,
+        "at": "over"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Twenty-four million dollars in prizes, gone. He gets three years in prison. So if you never won, now you know why:",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3A3E4E",
+       "#101218"
+      ]
+     },
+     "hit": "prison",
+     "snd": [
+      [
+       "cc0:modal-close",
+       "prison",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "jj",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "bars",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1,
+        "at": "prison"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$24 MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "twenty-four",
+        "to": "prison"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "prison"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "won",
+     "bg": {
+      "place": "street"
+     },
+     "items": [
+      [
+       "cu",
+       {
+        "x": 0,
+        "s": 1.14,
+        "pose": "read",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO WIN.",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "won"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-monopoly-s1.boardroom.mp3",
+  "words": "bo-monopoly-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

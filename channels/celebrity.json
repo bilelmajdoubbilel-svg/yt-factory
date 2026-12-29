@@ -1,0 +1,88 @@
+{
+  "id": "celebrity",
+  "name": "Star Receipts",
+  "handle": "@StarReceipts",
+  "youtube_channel_id": "UCgIkLQo912w6oWE3x7yZiiA",
+  "youtube_token_secret": "TOKEN_CELEBRITY",
+  "youtube_client": "SPORT",
+  "niche": "American celebrity news and true stories as animated Shorts. Only what the person said, a court or official body published, or two solid outlets report.",
+  "notice": "Not affiliated with anyone shown. Drawings, not real pictures.",
+  "voice": "am_michael",
+  "theme": {
+    "bg": "#3A0424",
+    "panel": "#8E0D4C",
+    "paper": "#FFF5E8",
+    "accent": "#FFD25A",
+    "ink": "#120A14"
+  },
+  "music_dir": "music/shared",
+  "music_volume": 0.13,
+  "category_id": "24",
+  "default_tags": [
+    "celebrity news",
+    "hollywood",
+    "rappers",
+    "actors",
+    "pop culture"
+  ],
+  "audio_language": "en-US",
+  "schedule": {
+    "long_days": [],
+    "long_per_week": 0,
+    "shorts_per_day": 1
+  },
+  "publish_local": {
+    "tz": "America/New_York",
+    "long": "15:00",
+    "short": "19:00",
+    "why": "First guess of 26 Dec 2026: a free hour between the other channels. Compare after 4 weeks and move it on its own numbers."
+  },
+  "host": "pipeline/more_art.py celebrity",
+  "ready": true,
+  "start": "2027-02-15",
+  "gemini_fallback": false,
+  "ready_note": "On since 28 Dec 2026: the owner saw the first video and chose all ten channels from 4 January 2027, one Short a day. To pause a channel, set ready to false.",
+  "own_voice": {
+    "name": "redcarpet",
+    "tempo": 1.0
+  },
+  "look": "hoops",
+  "toon": {
+    "style": "sticker",
+    "theme": {
+      "bg": "#C2186B",
+      "bg2": "#3A0424",
+      "hi": "#FFD25A",
+      "cream": "#FFF5E8",
+      "led": "#FFD25A",
+      "cap": "#FFD25A",
+      "panel": "#8E0D4C",
+      "screen": "#2A0719",
+      "crowd": [
+        "#5E0A3A",
+        "#7A1550",
+        "#430729",
+        "#9C2466",
+        "#FFD25A",
+        "#35061F"
+      ]
+    },
+    "display": "celebrity-display.woff2",
+    "host": "host-celebrity.png",
+    "music": {
+      "band": "red-carpet",
+      "tracks": [
+        "music-happy-clap-17s.mp3",
+        "music-calm-loop.mp3"
+      ],
+      "speed": 1.1
+    },
+    "cuts": [
+      "slide-2",
+      "appear",
+      "whoosh-short"
+    ]
+  },
+  "made": "The receipts are the links above. Script and drawings were made for this channel; the host is an AI voice.",
+  "about": "No whispers. No \"a source close to\". Star Receipts only tells you what a star said, what a court or company made public, or what solid newsrooms report, and we show the receipt.\n\nNews about famous people in under a minute, plus the best true stories from their past.\n\nMade by one independent creator with AI tools: each script is written from the articles linked below the video and animated as glossy stickers with my own software. The host is an AI voice, the people are drawings, never real pictures. For teens and adults. Not affiliated with anyone shown."
+}

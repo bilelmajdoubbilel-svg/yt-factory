@@ -1,0 +1,788 @@
+{
+ "format": "short",
+ "channel": "celebrity",
+ "mood": "bright",
+ "id": "sr-clooney-s1",
+ "title": "George Clooney Gave 14 Friends $1 MILLION Each. In Cash. #shorts",
+ "summary": "In 2013, after Gravity, George Clooney packed a million dollars in cash into each of 14 bags and gave them to the friends who had helped him for 35 years.",
+ "tags": [
+  "george clooney",
+  "gravity",
+  "celebrity stories",
+  "hollywood",
+  "friends",
+  "rande gerber",
+  "true story"
+ ],
+ "sources": [
+  "14 friends, 14 suitcases, the dinner, a share of Gravity instead of a fee (CNBC): https://www.cnbc.com/2020/12/17/george-clooney-once-gave-14-friends-1-million-dollars-each-in-cash.html",
+  "The pallets of cash, the couches, the map, the man in Las Vegas (NME): https://www.nme.com/news/film/george-clooney-once-gifted-14-of-his-best-friends-1million-each-in-cash-2818945"
+ ],
+ "cast": {
+  "gc": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#26232F",
+   "hairc": 5,
+   "skin": 0,
+   "s": 1.14
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  },
+  "f3": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "skin": 4,
+   "hairc": 0
+  },
+  "ri": {
+   "base": "suit",
+   "c1": "#7A1550",
+   "tie": "#FFD25A",
+   "hairc": 3,
+   "s": 1.1
+  },
+  "gu": {
+   "base": "man",
+   "c1": "#26305E",
+   "skin": 3,
+   "hairc": 0,
+   "hat": "cap",
+   "hatc": "#26305E",
+   "s": 1.06
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "14 FRIENDS",
+    "white"
+   ],
+   [
+    "$1M EACH",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#D8902E",
+   "#2E1A06"
+  ],
+  "items": [
+   [
+    "gc",
+    {
+     "x": -180,
+     "pose": "wave",
+     "face": "happy"
+    }
+   ],
+   [
+    "suitcase",
+    {
+     "x": 205,
+     "y": -265,
+     "s": 1.0
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He invites fourteen friends over. And hands every one of them a million dollars in cash!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4A5A",
+      "floor": "#1E0C16"
+     },
+     "hit": "million",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "gc",
+       {
+        "x": -230,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "hands",
+          "hold"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "suitcase",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.7,
+        "at": "hands",
+        "pop": 1
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 200,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "million",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "million",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": 390,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "million",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "million",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 FRIENDS",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "to": "million"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "million"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But first, he has to find out: where do you even get fourteen million in cash?",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "where",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gc",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "cash",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "cash",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$14,000,000?",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "fourteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "George Clooney makes a movie that's set in space. He figures it'll flop. So instead of a fee, he takes a share of the profits. And Gravity becomes a gigantic hit!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1A2448",
+       "#05070F"
+      ]
+     },
+     "hit": "gigantic",
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       "gigantic",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "gc",
+       {
+        "x": -170,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "gigantic",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "gigantic",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "planet",
+       {
+        "x": 230,
+        "y": -620,
+        "s": 0.9
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A FLOP?",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "flop",
+        "to": "gigantic"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A HIT!!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "gigantic"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "HOLLYWOOD, 2013"
+  },
+  {
+   "type": "toon",
+   "narration": "And then he thinks of the friends who've helped him for thirty-five years. Who let him sleep on their couch when he was broke.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "sleep",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "sofa",
+       {
+        "x": 80,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "gc",
+       {
+        "x": 80,
+        "y": -190,
+        "s": 0.8,
+        "pose": "lie",
+        "face": "sleep",
+        "at": "sleep"
+       }
+      ],
+      [
+       "gc",
+       {
+        "x": -170,
+        "s": 1.12,
+        "pose": "think",
+        "face": "focus",
+        "to": "sleep"
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -260,
+        "s": 1.04,
+        "pose": "shrug",
+        "face": "happy",
+        "at": "sleep"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "35 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty-five",
+        "to": "sleep"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKE.",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "broke"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In Los Angeles, there's a place with whole pallets of cash. He packs fourteen bags. Then he shows his friends a map, with all the places he got to see because of them.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:coins-handful-1",
+       "pallets",
+       0.8
+      ],
+      [
+       "cc0:whoosh-soft",
+       "shows",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "gu",
+       {
+        "x": -290,
+        "s": 0.96,
+        "pose": "cross",
+        "face": "flat",
+        "to": "shows"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 30,
+        "y": -50,
+        "s": 0.8,
+        "to": "shows"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 245,
+        "y": -50,
+        "s": 0.8,
+        "to": "shows"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 40,
+        "y": -150,
+        "s": 0.8,
+        "to": "shows"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 235,
+        "y": -150,
+        "s": 0.8,
+        "to": "shows"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 25,
+        "y": -250,
+        "s": 0.8,
+        "to": "shows"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 250,
+        "y": -250,
+        "s": 0.8,
+        "to": "shows"
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 140,
+        "y": -350,
+        "s": 0.8,
+        "to": "shows"
+       }
+      ],
+      [
+       "map",
+       {
+        "x": 130,
+        "y": -430,
+        "s": 0.62,
+        "at": "shows"
+       }
+      ],
+      [
+       "gc",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": "point",
+        "face": "happy",
+        "at": "shows"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PALLETS?!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "pallets",
+        "to": "shows"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BECAUSE OF YOU",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "because"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later, a very rich man in Las Vegas asks him: why would you do something like that? And Clooney says: why wouldn't you?",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "why",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ri",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "wouldn't",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "wouldn't",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "gc",
+       {
+        "x": 200,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "wouldn't",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "wouldn't",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHY?!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "cap",
+        "pop": 1,
+        "at": "why",
+        "to": "clooney"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHY NOT?",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "good",
+        "pop": 1,
+        "at": "wouldn't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So check your phone right now. Who's ever slept on your couch? Be extra nice to them. You never know.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:notification-1",
+       "phone",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "f1",
+       {
+        "x": -170,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "nice",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "nice",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "sofa",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO WAS IT?",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "couch",
+        "to": "nice"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HEY BUDDY!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "nice"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "sr-clooney-s1.redcarpet.mp3",
+  "words": "sr-clooney-s1.redcarpet.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,810 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-costco-s1",
+ "title": "The $1.50 Hot Dog Nobody Is Allowed to TOUCH #shorts",
+ "summary": "Costco's hot dog and soda has cost 1.50 dollars since the 1980s. When the company's president wanted to raise the price, co-founder Jim Sinegal gave him a famous answer.",
+ "tags": [
+  "costco",
+  "costco hot dog",
+  "jim sinegal",
+  "business stories",
+  "inflation",
+  "funny business",
+  "true story"
+ ],
+ "sources": [
+  "1.50 dollars since the 1980s, the quote, the answer (NPR): https://www.npr.org/2024/06/03/nx-s1-4990206/costco-hot-dog-price",
+  "The cart, 4.40 in 2024 dollars, the own factories, Coke and Pepsi, 135 million a year, 'that I'm dead' (Wikipedia): https://en.wikipedia.org/wiki/Costco_hot_dog"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "$1.50",
+    "white"
+   ],
+   [
+    "DON'T TOUCH IT!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#C2322B",
+   "#2A0806"
+  ],
+  "items": [
+   [
+    "hotdog",
+    {
+     "x": 160,
+     "y": -330,
+     "s": 1.05
+    }
+   ],
+   [
+    "si",
+    {
+     "x": -190,
+     "pose": "point",
+     "face": "angry"
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "si": {
+   "base": "suit",
+   "c1": "#7A1F2A",
+   "tie": "#F4F6FB",
+   "hairc": 5,
+   "glasses": 1,
+   "s": 1.08
+  },
+  "je": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#E8B93A",
+   "hairc": 5,
+   "s": 1.05
+  },
+  "cu": {
+   "base": "man",
+   "c1": "#2E9E6B",
+   "leg": "#26305E",
+   "skin": 2,
+   "hairc": 0
+  },
+  "cw": {
+   "base": "woman",
+   "c1": "#E07A1E",
+   "skin": 0,
+   "hairc": 2
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "I will kill you, says the founder to his own boss! Because of a hot dog.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2322B",
+       "#2A0806"
+      ]
+     },
+     "hit": [
+      "kill",
+      "hot"
+     ],
+     "snd": [
+      [
+       "cc0:impact-soft-2",
+       "kill",
+       0.9
+      ],
+      [
+       "cc0:pop-2",
+       "hot",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "si",
+       {
+        "x": -240,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "hot",
+          "hips"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "je",
+       {
+        "x": 250,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "kill",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "kill",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": 0,
+        "y": -930,
+        "s": 0.95,
+        "at": "hot",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I WILL KILL YOU",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "kill",
+        "to": "hot"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he wasn't joking much! At Costco, a hot dog with a soda costs one dollar fifty. Since the eighties! Back then, it came from a little cart.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "hit": "one",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "dog",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "soda",
+       0.7
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "one",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 130,
+        "y": -30,
+        "s": 1.0,
+        "label": "HOT DOGS"
+       }
+      ],
+      [
+       "cu",
+       {
+        "x": -390,
+        "s": 0.98,
+        "pose": "hold",
+        "face": "happy"
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": 120,
+        "y": -60,
+        "s": 0.85,
+        "at": "dog",
+        "pop": 1
+       }
+      ],
+      [
+       "soda",
+       {
+        "x": 400,
+        "y": 0,
+        "s": 0.8,
+        "at": "soda",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1.50",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "If the price had grown like everything else, it would cost more than four dollars today.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#080C1E"
+      ]
+     },
+     "hit": "four",
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "grown",
+       0.7
+      ],
+      [
+       "cc0:error-1",
+       "four",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "chart",
+       {
+        "x": 60,
+        "y": -560,
+        "s": 1.0,
+        "pts": [
+         0.12,
+         0.2,
+         0.3,
+         0.46,
+         0.6,
+         0.78,
+         0.95
+        ],
+        "from": "grown",
+        "till": "else"
+       }
+      ],
+      [
+       "cw",
+       {
+        "x": -320,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "four",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "four",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$4.40",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "four"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So one day, Craig Jelinek, the head of Costco, walks up to Jim Sinegal, the founder: we're losing our rear ends on this thing!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "losing",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "je",
+       {
+        "x": [
+         [
+          "start",
+          -700
+         ],
+         [
+          "walks",
+          -250
+         ]
+        ],
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "losing",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "losing",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "si",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WE LOSE MONEY!",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "losing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The answer: if you raise it, I will kill you. Figure it out!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2322B",
+       "#2A0806"
+      ]
+     },
+     "hit": [
+      "kill",
+      "figure"
+     ],
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "kill",
+       1
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "figure",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "si",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "kill",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "kill",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "bad",
+        "pop": 1,
+        "at": "kill",
+        "to": "figure"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FIGURE IT OUT!",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "figure"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So they figure it out. Costco builds its own hot dog factories! And sells more than a hundred million a year. More than all the baseball stadiums!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#E0A92E",
+       "#3A2204"
+      ]
+     },
+     "hit": "hundred",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "builds",
+       0.8
+      ],
+      [
+       "cc0:success-1",
+       "hundred",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "hotdog",
+       {
+        "x": -300,
+        "y": [
+         [
+          "builds",
+          -1580
+         ],
+         [
+          "builds+.7",
+          -80
+         ]
+        ],
+        "s": 0.62,
+        "at": "builds"
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": 0,
+        "y": [
+         [
+          "builds",
+          -1580
+         ],
+         [
+          "builds+.7",
+          -80
+         ]
+        ],
+        "s": 0.62,
+        "at": "builds"
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": 300,
+        "y": [
+         [
+          "builds",
+          -1580
+         ],
+         [
+          "builds+.7",
+          -80
+         ]
+        ],
+        "s": 0.62,
+        "at": "builds"
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": -150,
+        "y": [
+         [
+          "builds",
+          -1690
+         ],
+         [
+          "builds+.7",
+          -190
+         ]
+        ],
+        "s": 0.62,
+        "at": "builds"
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": 150,
+        "y": [
+         [
+          "builds",
+          -1690
+         ],
+         [
+          "builds+.7",
+          -190
+         ]
+        ],
+        "s": 0.62,
+        "at": "builds"
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": 0,
+        "y": [
+         [
+          "builds",
+          -1800
+         ],
+         [
+          "builds+.7",
+          -300
+         ]
+        ],
+        "s": 0.62,
+        "at": "builds"
+       }
+      ],
+      [
+       "je",
+       {
+        "x": -310,
+        "y": -210,
+        "s": 0.72,
+        "pose": "arms",
+        "face": "yell",
+        "at": "million"
+       }
+      ],
+      [
+       "ball",
+       {
+        "x": 330,
+        "y": -520,
+        "s": 1.3,
+        "kind": "baseball",
+        "at": "baseball",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUR OWN!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "own",
+        "to": "hundred"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "100,000,000+",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "hundred"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later somebody asks: what if the price ever goes up? The founder: that means I'm dead. So please, don't touch it, or:",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "dead",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "dead",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "si",
+       {
+        "x": -180,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "dead",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "dead",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "hotdog",
+       {
+        "x": 230,
+        "y": -330,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THEN I'M DEAD.",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "bad",
+        "pop": 1,
+        "at": "dead"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "touch",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2322B",
+       "#2A0806"
+      ]
+     },
+     "items": [
+      [
+       "si",
+       {
+        "x": -240,
+        "s": 1.1,
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "je",
+       {
+        "x": 250,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-costco-s1.boardroom.mp3",
+  "words": "bo-costco-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

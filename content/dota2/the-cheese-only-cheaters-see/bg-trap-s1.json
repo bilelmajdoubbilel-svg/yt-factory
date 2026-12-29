@@ -1,0 +1,905 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-trap-s1",
+ "title": "40,000 Cheaters Walk Into ONE Trap. SNAP! #shorts",
+ "summary": "In February 2023 Valve hid data in Dota 2 that no normal player ever touches. Only cheat programs read it. More than 40,000 accounts were banned.",
+ "tags": [
+  "dota 2",
+  "valve",
+  "cheaters",
+  "honeypot",
+  "banned",
+  "anti cheat",
+  "dota stories"
+ ],
+ "sources": [
+  "More than 40,000 bans, the hidden data, the rule for pros (PC Gamer): https://www.pcgamer.com/valve-lured-40000-dota-cheaters-into-a-trap-before-banning-them-in-one-day"
+ ],
+ "cast": {
+  "ct": {
+   "base": "man",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0,
+   "s": 1.12
+  },
+  "dv": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "skin": 2,
+   "hairc": 1,
+   "glasses": 1,
+   "s": 1.1
+  },
+  "nw": {
+   "base": "man",
+   "c1": "#6CC4FF",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 2,
+   "s": 1.06
+  },
+  "rt": {
+   "base": "man",
+   "c1": "#5A5F70",
+   "skin": 0,
+   "hairc": 0
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "40,000",
+    "yellow"
+   ],
+   [
+    "CHEATERS",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#C98A1E",
+   "#2A1604"
+  ],
+  "items": [
+   [
+    "mtrap",
+    {
+     "x": 170,
+     "y": -300,
+     "s": 1.2,
+     "snap": 99
+    }
+   ],
+   [
+    "ct",
+    {
+     "x": -210,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Forty thousand cheaters get banned in one single day. And nobody had to look for them. They caught themselves!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C98A1E",
+       "#2A1604"
+      ]
+     },
+     "hit": "caught",
+     "snd": [
+      [
+       "cc0:stinger-energetic-hit",
+       "forty",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "caught",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "mtrap",
+       {
+        "x": 150,
+        "y": 0,
+        "s": 1.35,
+        "snap": "caught"
+       }
+      ],
+      [
+       "ct",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "caught",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "caught",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "40,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SNAP!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "caught"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "With a bait that nobody else in the world could see!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E6A4A",
+       "#04180E"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "nobody",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "nw",
+       {
+        "x": -220,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "nobody",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "mtrap",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 1.15
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT BAIT?",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In Dota two, half the map is dark. Is somebody hiding in there? You don't know. That's the thrill!",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "dark",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 80,
+        "w": 640,
+        "h": 190,
+        "col": "#F2D38A"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 50,
+        "w": 590,
+        "h": 150,
+        "col": "#5DB04A"
+       }
+      ],
+      [
+       "nw",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "hiding",
+          "shiver"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "hiding",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "tree",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 230,
+        "y": -300,
+        "s": 1.0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "???",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "hiding"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "FEBRUARY 2023"
+  },
+  {
+   "type": "toon",
+   "narration": "But cheaters have a program. It secretly reads what the game knows, and never shows you.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "program",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 200,
+        "y": 0,
+        "s": 0.92,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "HE'S HERE"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "ct",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "never",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PSST...",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "secretly"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Valve, the maker, finds out. And they don't shout. They build in a drawer. Deep inside the game! Normal players never touch it. The game itself never opens it. Only one kind of program would ever stick its nose in there.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "build",
+       0.8
+      ],
+      [
+       "cc0:drop-item",
+       "drawer",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "dv",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "build",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "build",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "safe",
+       {
+        "x": 200,
+        "y": 0,
+        "s": 1.1,
+        "at": "drawer",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHHH.",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "shout",
+        "to": "drawer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A SECRET",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "drawer"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "normal",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#070A18"
+      ]
+     },
+     "hit": "nose",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "nose",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "safe",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 1.2,
+        "open": "nose"
+       }
+      ],
+      [
+       "ct",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "only",
+          -420
+         ],
+         [
+          "nose",
+          -160
+         ]
+        ],
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "nose",
+          "grab"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HANDS OFF!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "normal",
+        "to": "only"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS.",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "nose"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then they just wait. And count! One hand in the drawer. Ten. A thousand. Forty thousand!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "forty",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "wait",
+       0.9
+      ],
+      [
+       "cc0:tick-soft",
+       "ten",
+       1
+      ],
+      [
+       "cc0:tick-soft",
+       "thousand",
+       1
+      ],
+      [
+       "cc0:stinger-energetic-hit",
+       "forty",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "dv",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 220,
+        "y": -480,
+        "size": 190,
+        "min": [
+         [
+          0,
+          0
+         ],
+         [
+          "count",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT...",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1",
+        "x": 0,
+        "y": -1110,
+        "px": 360,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10",
+        "x": 0,
+        "y": -1110,
+        "px": 360,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "thousand"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1,000",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "thousand",
+        "to": "forty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "40,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Banned. Forever!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A1F2A",
+       "#1A0608"
+      ]
+     },
+     "hit": "banned",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "banned",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "ct",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": "omg",
+        "face": "scream"
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -420,
+        "s": 1.5,
+        "at": "forever",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANNED!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "banned"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nobody was chased. Nobody was hacked back. The mice ran to the cheese by themselves. I've got to admit: that's the most elegant trap I know.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C98A1E",
+       "#2A1604"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "ran",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "elegant",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "mtrap",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "rat",
+       {
+        "x": [
+         [
+          "start",
+          -520
+         ],
+         [
+          "cheese",
+          -130
+         ]
+        ],
+        "y": 0,
+        "s": 1.5
+       }
+      ],
+      [
+       "dv",
+       {
+        "x": -270,
+        "s": 1.04,
+        "pose": "cross",
+        "face": "smug",
+        "at": "admit"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COME IN!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "mice",
+        "to": "admit"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHEF'S KISS",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "elegant"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-trap-s1.tavern.mp3",
+  "words": "bg-trap-s1.tavern.words.json",
+  "tempo": 1.0
+ }
+}

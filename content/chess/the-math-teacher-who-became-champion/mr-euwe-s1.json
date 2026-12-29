@@ -1,0 +1,725 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-euwe-s1",
+ "title": "A MATH TEACHER Beat the World Champion?! #shorts",
+ "summary": "In 1935 Dutch math teacher Max Euwe beat world champion Alexander Alekhine, who had picked him as an opponent and expected an easy win. It took 30 games in 13 towns.",
+ "tags": [
+  "max euwe",
+  "alexander alekhine",
+  "world chess championship 1935",
+  "underdog",
+  "math teacher",
+  "chess stories",
+  "true story"
+ ],
+ "sources": [
+  "30 games in 13 cities, three games behind, 15.5 to 14.5, 'win easily', the alcohol question, 1937 (Wikipedia): https://en.wikipedia.org/wiki/Max_Euwe",
+  "The champion chose him, the math teacher, the rematch, FIDE president (Chess.com): https://www.chess.com/article/view/euwe-defeats-alekhine"
+ ],
+ "cast": {
+  "eu": {
+   "base": "suit",
+   "c1": "#5A7A5A",
+   "tie": "#26305E",
+   "hairc": 0,
+   "glasses": 1,
+   "s": 1.1
+  },
+  "al": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#C2322B",
+   "hairc": 3,
+   "s": 1.12
+  },
+  "st": {
+   "base": "woman",
+   "c1": "#5A9BD8",
+   "skin": 0,
+   "hairc": 3,
+   "s": 0.92
+  },
+  "s2": {
+   "base": "woman",
+   "c1": "#5A9BD8",
+   "skin": 0,
+   "hairc": 1,
+   "s": 0.92
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "MATH TEACHER",
+    "white"
+   ],
+   [
+    "BEATS CHAMP",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2E5A3E",
+   "#06140A"
+  ],
+  "items": [
+   [
+    "eu",
+    {
+     "x": -190,
+     "pose": "point",
+     "face": "happy"
+    }
+   ],
+   [
+    "al",
+    {
+     "x": 200,
+     "flip": 1,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A math teacher takes the title from the chess world champion!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "takes",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "math",
+       0.8
+      ],
+      [
+       "cc0:success-3",
+       "takes",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "eu",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "takes",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "takes",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "al",
+       {
+        "x": 220,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "takes",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "takes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 + 2 = ...",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "math",
+        "to": "takes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHECKMATE!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "takes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the best part: the champion had picked him himself. He said he'd win easily!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2E5A3E",
+       "#06140A"
+      ]
+     },
+     "hit": "easily",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "easily",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "al",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "easily",
+          "cross"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO EASY!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "easily"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Max Euwe teaches math. Chess is what he does after work. And now he's supposed to play Alexander Alekhine, the best player in the world. Thirty games, in thirteen different towns!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#4A6A5A",
+      "floor": "#14241C"
+     },
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "math",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "thirty",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "paper",
+       {
+        "x": 170,
+        "y": -660,
+        "z": 0.9,
+        "head": "a + b = c"
+       }
+      ],
+      [
+       "eu",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "chess",
+          "shrug"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DAY JOB: MATH",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "math",
+        "to": "alekhine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "30 GAMES!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "NETHERLANDS, 1935"
+  },
+  {
+   "type": "toon",
+   "narration": "At first, everything goes like everybody expects. Alekhine wins, and wins. Soon he's three games ahead!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "three",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "wins",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "wins#2",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "al",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "three",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "three",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "eu",
+       {
+        "x": 220,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "three",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "three",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+3!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the teacher just keeps calculating. Win by win, he catches up. Until suddenly, he's in front!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "front",
+     "snd": [
+      [
+       "cc0:calculator-keys",
+       "calculating",
+       0.8
+      ],
+      [
+       "cc0:success-2",
+       "front",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "chart",
+       {
+        "x": 180,
+        "y": -440,
+        "s": 0.64,
+        "pts": [
+         0.08,
+         0.16,
+         0.3,
+         0.44,
+         0.6,
+         0.8,
+         0.98
+        ],
+        "from": "calculating",
+        "till": "front"
+       }
+      ],
+      [
+       "eu",
+       {
+        "x": -210,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "front",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "front",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CATCHING UP...",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "catches",
+        "to": "front"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AHEAD!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "pop": 1,
+        "at": "front"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "After eighty days, it's fifteen and a half to fourteen and a half. The math teacher is the world champion! And a whole country starts playing chess.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "champion",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "champion",
+       0.8
+      ],
+      [
+       "crowd",
+       "country",
+       0.5
+      ]
+     ],
+     "items": [
+      [
+       "eu",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "st",
+       {
+        "x": -330,
+        "s": 0.92,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "country"
+       }
+      ],
+      [
+       "s2",
+       {
+        "x": 330,
+        "s": 0.92,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "country"
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "champion"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "15.5 : 14.5",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "fifteen",
+        "to": "country"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHESS FEVER!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "country"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Alekhine drank too much, some people say. No, say later world champions: the teacher earned it. Two years later, Alekhine takes the title back. Sober, by the way.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:success-bell",
+       "earned",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "sober",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "al",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "takes",
+          "arms"
+         ],
+         [
+          "sober",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "takes",
+          "yell"
+         ],
+         [
+          "sober",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "eu",
+       {
+        "x": 230,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "takes",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "takes",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE EARNED IT",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "earned",
+        "to": "sober"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WITH WATER.",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "sober"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-euwe-s1.gambit.mp3",
+  "words": "mr-euwe-s1.gambit.words.json",
+  "tempo": 1.0
+ }
+}

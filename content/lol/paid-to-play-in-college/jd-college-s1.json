@@ -1,0 +1,752 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-college-s1",
+ "title": "This College PAID Students to Play Video Games. 3,700 Wrote In! #shorts",
+ "summary": "In 2014 Robert Morris University in Illinois was the first in the country to give athletic scholarships for League of Legends. Thousands wrote in. Today well over a hundred colleges do it.",
+ "tags": [
+  "league of legends",
+  "college esports",
+  "scholarship",
+  "robert morris university",
+  "varsity esports",
+  "kurt melcher",
+  "lol stories"
+ ],
+ "sources": [
+  "Kurt Melcher's idea, the inquiries and the numbers (Yahoo News): https://www.yahoo.com/news/why-one-school-giving-league-100816134.html",
+  "Up to half of tuition and half of room and board (ESPN Chicago): https://www.espn.com/chicago/college-sports/story/_/id/11113637/robert-morris-university-offers-esports-scholarships-league-legends-video-game",
+  "First officially recognised varsity program, more than 130 programs by 2019 (Wikipedia): https://en.wikipedia.org/wiki/College_esports_in_the_United_States"
+ ],
+ "cast": {
+  "me": {
+   "base": "suit",
+   "c1": "#A61C24",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.12
+  },
+  "st": {
+   "base": "man",
+   "c1": "#A61C24",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "14",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 1
+  },
+  "s2": {
+   "base": "man",
+   "c1": "#A61C24",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 4,
+   "hairc": 0
+  },
+  "mo": {
+   "base": "woman",
+   "c1": "#5A8F5A",
+   "skin": 0,
+   "hairc": 5,
+   "s": 1.08
+  },
+  "fo": {
+   "base": "fb-red",
+   "num": "55",
+   "skin": 4,
+   "s": 1.12
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "$19,000",
+    "green"
+   ],
+   [
+    "TO PLAY?!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#A61C24",
+   "#26060A"
+  ],
+  "items": [
+   [
+    "st",
+    {
+     "x": -190,
+     "pose": "arms",
+     "face": "scream"
+    }
+   ],
+   [
+    "bill",
+    {
+     "x": 220,
+     "y": -330,
+     "s": 1.5
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Mom, I'm not wasting my time. This college pays me nineteen thousand dollars. For playing video games!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room"
+     },
+     "hit": "nineteen",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "nineteen",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "st",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "video",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "video",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "mo",
+       {
+        "x": 220,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "nineteen",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "nineteen",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MOM! LOOK!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "to": "nineteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$19,000",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "nineteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It starts with a man in the sports office. He's forty-five. One evening, he looks for his old favorite game.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "looks",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "me",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "evening",
+          "read"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "evening",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "monitor",
+       {
+        "x": 230,
+        "y": 0,
+        "z": 1.0,
+        "show": "words",
+        "s": "1998"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE: 45",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "forty-five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Instead, he finds League of Legends. Five against five. Coaches. Tactics. Screaming fans. Wait a minute. That's a sport!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "sport",
+     "snd": [
+      [
+       "crowd",
+       "fans",
+       0.8
+      ],
+      [
+       "cc0:success-bell",
+       "sport",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 0.95,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "me",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "wait",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "wait",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 vs. 5",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "to": "wait"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A SPORT!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "sport"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So Robert Morris University says yes. Up to half the tuition, half the room, half the food. Same deal as the football player next door.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "yes",
+       0.9
+      ],
+      [
+       "cc0:coin-drop",
+       "half",
+       0.7
+      ],
+      [
+       "cc0:coin-drop",
+       "half#2",
+       0.7
+      ],
+      [
+       "cc0:coin-drop",
+       "half#3",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "fo",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": "cross",
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "same",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "st",
+       {
+        "x": 200,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "50% OFF",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "half",
+        "to": "same"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAME DEAL",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "same"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "CHICAGO, 2014"
+  },
+  {
+   "type": "toon",
+   "narration": "First college in America! And then the mailbox explodes. Three thousand seven hundred people write in. For sixty seats.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "explodes",
+     "snd": [
+      [
+       "cc0:notification-1",
+       "mailbox",
+       0.8
+      ],
+      [
+       "boom",
+       "explodes",
+       0.7
+      ],
+      [
+       "cc0:paper-shuffle",
+       "three",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "me",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "explodes",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "explodes",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -20,
+        "s": 0.62,
+        "rot": -8,
+        "top": "HELLO!",
+        "at": "mailbox",
+        "pop": 1
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 310,
+        "y": -150,
+        "s": 0.55,
+        "rot": 10,
+        "top": "ME!",
+        "at": "explodes",
+        "pop": 1
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 100,
+        "y": -230,
+        "s": 0.55,
+        "rot": -5,
+        "top": "PLEASE",
+        "at": "three",
+        "pop": 1
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 240,
+        "y": -330,
+        "s": 0.5,
+        "rot": 7,
+        "top": "AND ME!",
+        "at": "seven",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3,700 LETTERS",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "three",
+        "to": "sixty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "60 SEATS",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "sixty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Five years later, over a hundred and thirty colleges have a team. So, mom. Can I go back to my homework now?",
+   "shots": [
+    {
+     "bg": {
+      "place": "room"
+     },
+     "snd": [
+      [
+       "cc0:success-3",
+       "hundred",
+       0.8
+      ],
+      [
+       "cc0:success-chime",
+       "homework",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": -210,
+        "y": 0,
+        "s": 0.85,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "st",
+       {
+        "x": -60,
+        "s": 1.02,
+        "pose": "hold",
+        "face": "smug"
+       }
+      ],
+      [
+       "mo",
+       {
+        "x": 280,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "homework",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "homework",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "130 COLLEGES",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "hundred",
+        "to": "homework"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOMEWORK.",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "homework"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "jd-college-s1.shoutcast.mp3",
+  "words": "jd-college-s1.shoutcast.words.json",
+  "tempo": 1.0
+ }
+}

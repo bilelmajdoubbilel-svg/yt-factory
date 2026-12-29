@@ -1,0 +1,809 @@
+{
+ "format": "short",
+ "channel": "politics",
+ "mood": "tension",
+ "id": "rp-whisky-s1",
+ "title": "They Fought for 49 Years. With WHISKY. #shorts",
+ "summary": "Canada and Denmark both wanted a tiny rock in the Arctic. So for decades they left each other flags and bottles.",
+ "tags": [
+  "whisky war",
+  "hans island",
+  "canada",
+  "denmark",
+  "greenland",
+  "geopolitics",
+  "weird wars",
+  "true story"
+ ],
+ "sources": [
+  "1.3 square kilometres, 1973, the Canadian soldiers and the whisky, the Danish minister and the schnapps in 1984, the note, June 2022 (Wikipedia): https://en.wikipedia.org/wiki/Whisky_War",
+  "The bottles, the flags, the split, 'Diplomacy and the rule of law actually works' (National Geographic): https://www.nationalgeographic.com/history/article/how-hans-island-sparked-whisky-war-between-canada-denmark",
+  "The new land border (Yahoo News): https://uk.news.yahoo.com/solve-international-row-canada-denmark-131057691.html"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "49 YEARS",
+    "white"
+   ],
+   [
+    "OF WHISKY",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2A6A9A",
+   "#041424"
+  ],
+  "items": [
+   [
+    "ca",
+    {
+     "x": -250,
+     "s": 0.98,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "da",
+    {
+     "x": 250,
+     "s": 0.98,
+     "flip": 1,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "bottle",
+    {
+     "x": 0,
+     "y": -255,
+     "z": 1.35,
+     "s": "WHISKY",
+     "col": "#C98A2A"
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "ca": {
+   "base": "man",
+   "c1": "#3F6B4A",
+   "leg": "#2F4A38",
+   "skin": 0,
+   "hairc": 1,
+   "hat": "toque",
+   "hatc": "#C2262E",
+   "s": 1.08
+  },
+  "da": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#D8262E",
+   "hairc": 2,
+   "glasses": 1,
+   "s": 1.08
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Two countries fight over this rock for almost fifty years. Their weapon? Whisky!",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "hit": [
+      "fifty",
+      "whisky"
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "countries",
+       0.7
+      ],
+      [
+       "cc0:coin-clink",
+       "whisky",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "rock",
+       {
+        "x": 0,
+        "y": -90,
+        "s": 1.0
+       }
+      ],
+      [
+       "ca",
+       {
+        "x": -250,
+        "y": -250,
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "whisky",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "whisky",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "da",
+       {
+        "x": 250,
+        "y": -240,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "whisky",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "whisky",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 0,
+        "y": -280,
+        "z": 1.2,
+        "col": "#C98A2A",
+        "s": "WHISKY",
+        "at": "whisky",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "49 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "fifty",
+        "to": "whisky"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHISKY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "whisky"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And flags! This is Hans Island. No trees, no houses, nobody lives here. It sits right between Canada and Greenland, which belongs to Denmark.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       0,
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "canada",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "denmark",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "rock",
+       {
+        "x": 0,
+        "y": -90,
+        "s": 1.05
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "ca",
+        "x": -440,
+        "y": -700,
+        "s": 0.5,
+        "pole": 0,
+        "at": "canada"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "dk",
+        "x": 150,
+        "y": -700,
+        "s": 0.5,
+        "pole": 0,
+        "at": "denmark"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOBODY",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody",
+        "to": "canada"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1984|Nineteen eighty-four}. Canadian soldiers land. They plant their flag, and leave a bottle of whisky. Take that!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5A9ACF",
+       "#103A5A"
+      ]
+     },
+     "hit": "flag",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "flag",
+       0.9
+      ],
+      [
+       "cc0:coin-clink",
+       "bottle",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ca",
+       {
+        "x": -250,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "plant",
+          "arms"
+         ],
+         [
+          "take",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "plant",
+          "yell"
+         ],
+         [
+          "take",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "ca",
+        "x": 40,
+        "y": -420,
+        "s": 0.6,
+        "at": "flag"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 330,
+        "y": 0,
+        "z": 1.2,
+        "col": "#C98A2A",
+        "s": "WHISKY",
+        "at": "bottle",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TAKE THAT!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "take"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later that year, a Danish minister flies in. New flag! New bottle! And a letter: welcome to the Danish island.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5A9ACF",
+       "#103A5A"
+      ]
+     },
+     "hit": "flag",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "flag",
+       0.9
+      ],
+      [
+       "cc0:coin-clink",
+       "bottle",
+       0.9
+      ],
+      [
+       "cc0:paper-handle-1",
+       "letter",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "heli",
+       {
+        "x": [
+         [
+          "start",
+          -700
+         ],
+         [
+          "danish",
+          60
+         ],
+         [
+          "bottle",
+          800
+         ]
+        ],
+        "y": -860,
+        "s": 0.7
+       }
+      ],
+      [
+       "da",
+       {
+        "x": -260,
+        "s": 1.08,
+        "at": "minister",
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "flag",
+          "arms"
+         ],
+         [
+          "letter",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "flag",
+          "yell"
+         ],
+         [
+          "letter",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "dk",
+        "x": 40,
+        "y": -420,
+        "s": 0.6,
+        "at": "flag"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 330,
+        "y": 0,
+        "z": 1.2,
+        "col": "#3F7A5A",
+        "s": "SNAPS",
+        "at": "bottle",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WELCOME!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "welcome"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And so it goes, for decades. New flag. New bottle. New flag. New bottle! Maybe the politest war of all time.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "flag",
+       0.8
+      ],
+      [
+       "cc0:coin-clink",
+       "bottle",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "flag#2",
+       0.8
+      ],
+      [
+       "cc0:coin-clink",
+       "bottle#2",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "rock",
+       {
+        "x": 0,
+        "y": -90,
+        "s": 1.05
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "ca",
+        "x": -330,
+        "y": -290,
+        "s": 0.55,
+        "at": "flag",
+        "to": "flag#2"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "dk",
+        "x": -330,
+        "y": -290,
+        "s": 0.55,
+        "at": "flag#2"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 170,
+        "y": -280,
+        "z": 1.1,
+        "col": "#C98A2A",
+        "s": "WHISKY",
+        "at": "bottle",
+        "to": "bottle#2",
+        "pop": 1
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 170,
+        "y": -280,
+        "z": 1.1,
+        "col": "#3F7A5A",
+        "s": "SNAPS",
+        "at": "bottle#2",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO POLITE",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "politest"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then, {2022|twenty twenty-two}: peace! They simply cut the rock in half. Now Canada has a second neighbor by land: Denmark!",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "hit": [
+      "peace",
+      "cut"
+     ],
+     "snd": [
+      [
+       "cc0:success-chime",
+       "peace",
+       0.8
+      ],
+      [
+       "cc0:paper-rip",
+       "cut",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "rock",
+       {
+        "x": 0,
+        "y": -90,
+        "s": 1.05
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": -215,
+        "w": 9,
+        "h": 130,
+        "col": "#D8262E",
+        "at": "cut"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "ca",
+        "x": -420,
+        "y": -280,
+        "s": 0.5,
+        "at": "half"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "dk",
+        "x": 130,
+        "y": -260,
+        "s": 0.5,
+        "at": "half"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PEACE!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "peace",
+        "to": "cut"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "50 / 50",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "cap",
+        "pop": 1,
+        "at": "cut"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Diplomacy actually works, says the Danish minister. So if your neighbor drives you crazy, bring a bottle. And think of this rock:",
+   "shots": [
+    {
+     "bg": {
+      "place": "carpet"
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "works",
+       0.8
+      ],
+      [
+       "cc0:coin-clink",
+       "bottle",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ca",
+       {
+        "x": -210,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "da",
+       {
+        "x": 210,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 0,
+        "y": 0,
+        "z": 1.1,
+        "col": "#C98A2A",
+        "s": "CHEERS",
+        "at": "bottle",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT WORKS!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "works"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "this",
+     "bg": {
+      "place": "sea"
+     },
+     "items": [
+      [
+       "rock",
+       {
+        "x": 0,
+        "y": -90,
+        "s": 1.15
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "rp-whisky-s1.hotline.mp3",
+  "words": "rp-whisky-s1.hotline.words.json",
+  "tempo": 1.0
+ }
+}

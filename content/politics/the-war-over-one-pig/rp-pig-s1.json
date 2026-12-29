@@ -1,0 +1,908 @@
+{
+ "format": "short",
+ "channel": "politics",
+ "mood": "tension",
+ "id": "rp-pig-s1",
+ "title": "America vs Britain: The War Over ONE Pig #shorts",
+ "summary": "In 1859 a farmer shot a pig on a small island. Weeks later there were soldiers, cannons and five British warships.",
+ "tags": [
+  "pig war",
+  "history",
+  "san juan island",
+  "us history",
+  "british empire",
+  "geopolitics",
+  "weird wars",
+  "true story"
+ ],
+ "sources": [
+  "The pig in the garden on 15 June 1859, the soldiers, the warships, the admiral's words, the joint occupation, the Kaiser's ruling (National Park Service): https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm",
+  "The hundred dollars, the lightning, five ships and nearly 2,000 men (Smithsonian): https://www.smithsonianmag.com/history/boar-war-75236932/",
+  "The church services together, the twelve years (The Canadian Encyclopedia): https://www.thecanadianencyclopedia.ca/en/article/pig-war"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "WAR OVER",
+    "white"
+   ],
+   [
+    "1 PIG!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F7A4A",
+   "#06200F"
+  ],
+  "items": [
+   [
+    "us",
+    {
+     "x": -265,
+     "s": 0.95,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "uk",
+    {
+     "x": 265,
+     "s": 0.95,
+     "flip": 1,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "pig",
+    {
+     "x": 0,
+     "y": -290,
+     "s": 0.95
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "fa": {
+   "base": "man",
+   "c1": "#C2622A",
+   "leg": "#3A4A6A",
+   "skin": 0,
+   "hairc": 1,
+   "hat": "flat",
+   "beard": 1,
+   "s": 1.08
+  },
+  "ow": {
+   "base": "suit",
+   "c1": "#7A1550",
+   "tie": "#F4F6FB",
+   "hairc": 5,
+   "tash": 1,
+   "s": 1.04
+  },
+  "us": {
+   "base": "man",
+   "c1": "#26407A",
+   "leg": "#5A7AB0",
+   "skin": 0,
+   "hairc": 0,
+   "hat": "kepi",
+   "hatc": "#1B2A55",
+   "buttons": 1,
+   "s": 1.04
+  },
+  "uk": {
+   "base": "man",
+   "c1": "#C2262E",
+   "leg": "#26232F",
+   "skin": 0,
+   "hairc": 2,
+   "hat": "kepi",
+   "hatc": "#17131F",
+   "buttons": 1,
+   "s": 1.04
+  },
+  "ad": {
+   "base": "man",
+   "c1": "#1E2A50",
+   "leg": "#F4F6FB",
+   "skin": 0,
+   "hairc": 5,
+   "hat": "bicorne",
+   "buttons": 1,
+   "s": 1.1
+  },
+  "kw": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#FFD23A",
+   "hat": "crown",
+   "hairc": 5,
+   "tash": 1,
+   "s": 1.06
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "America and Britain almost go to war. The only victim? A pig!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": [
+      "war",
+      "pig"
+     ],
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "war",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "pig",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "us",
+       {
+        "x": -290,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "victim",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "victim",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "uk",
+       {
+        "x": 290,
+        "s": 0.98,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "victim",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "victim",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "pig",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.0,
+        "at": "pig",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "war",
+        "to": "pig"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A PIG!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "pig"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And they send warships! It's a small island between the United States and Canada. And both sides say: it's ours!",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "hit": "ours",
+     "snd": [
+      [
+       "cc0:whoosh-reverse-1s",
+       0,
+       0.7
+      ],
+      [
+       "cc0:impact-soft-1",
+       "ours",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "rock",
+       {
+        "x": 0,
+        "y": -90,
+        "s": 1.0,
+        "col": "#5FA05A",
+        "snow": 0
+       }
+      ],
+      [
+       "us",
+       {
+        "x": -250,
+        "y": -270,
+        "s": 0.74,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "ours",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "ours",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "uk",
+       {
+        "x": 250,
+        "y": -250,
+        "s": 0.74,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "ours",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "ours",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "us",
+        "x": -120,
+        "y": -300,
+        "s": 0.4
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "gb",
+        "x": 20,
+        "y": -290,
+        "s": 0.4
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OURS!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "ours"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "1859"
+  },
+  {
+   "type": "toon",
+   "narration": "One morning, an American farmer finds a pig in his garden. It's eating his potatoes. So he shoots it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5FA05A",
+       "#1C4A20"
+      ]
+     },
+     "hit": "shoots",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "pig",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "shoots",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "fa",
+       {
+        "x": -240,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "walk"
+         ],
+         [
+          "pig",
+          "omg"
+         ],
+         [
+          "shoots",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "pig",
+          "shock"
+         ],
+         [
+          "shoots",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "pig",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.0,
+        "at": "pig",
+        "pop": 1,
+        "to": "shoots"
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 210,
+        "y": -120,
+        "s": 1.2,
+        "at": "shoots"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANG!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "shoots"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the pig is British! Its boss wants a hundred dollars. The farmer says: you'll sooner get hit by lightning!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5A6E9A",
+       "#141C34"
+      ]
+     },
+     "hit": [
+      "hundred",
+      "lightning"
+     ],
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "hundred",
+       0.7
+      ],
+      [
+       "cc0:impact-soft-3",
+       "lightning",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ow",
+       {
+        "x": 230,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "hundred",
+          "point"
+         ],
+         [
+          "lightning",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "hundred",
+          "angry"
+         ],
+         [
+          "lightning",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "fa",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "farmer",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "farmer",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "bolt",
+       {
+        "x": 230,
+        "y": -900,
+        "s": 1.0,
+        "at": "lightning"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$100!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "hundred",
+        "to": "lightning"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The British want to arrest him. So America sends soldiers. And Britain sends five warships, and two thousand men!",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "hit": "five",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "soldiers",
+       0.7
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "five",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ship",
+       {
+        "x": [
+         [
+          "start",
+          800
+         ],
+         [
+          "britain",
+          800
+         ],
+         [
+          "end",
+          180
+         ]
+        ],
+        "y": -420,
+        "s": 0.8,
+        "stripe": "#F4F6FB"
+       }
+      ],
+      [
+       "rock",
+       {
+        "x": -330,
+        "y": -20,
+        "s": 0.8,
+        "col": "#5FA05A",
+        "snow": 0
+       }
+      ],
+      [
+       "us",
+       {
+        "x": -400,
+        "y": -160,
+        "s": 0.74,
+        "pose": "point",
+        "face": "yell",
+        "at": "soldiers"
+       }
+      ],
+      [
+       "us",
+       {
+        "x": -220,
+        "y": -170,
+        "s": 0.74,
+        "pose": "point",
+        "face": "angry",
+        "at": "soldiers"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 WARSHIPS",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the British admiral says no. I won't pull two great nations into a war, over a squabble about a pig!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26407A",
+       "#0A1430"
+      ]
+     },
+     "hit": [
+      "no",
+      "pig"
+     ],
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "no",
+       0.9
+      ],
+      [
+       "cc0:pop-2",
+       "pig",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ad",
+       {
+        "x": -120,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "no",
+          "cross"
+         ],
+         [
+          "pig",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "no",
+          "angry"
+         ],
+         [
+          "pig",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "pig",
+       {
+        "x": 290,
+        "y": 0,
+        "s": 0.8,
+        "at": "pig",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "no",
+        "to": "squabble"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OVER A PIG?!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "squabble"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So both armies stay, for twelve years, and even go to church together. Then the German emperor decides: it's American. One shot. One pig. And the closest call ever:",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#5FA05A",
+       "#1C4A20"
+      ]
+     },
+     "hit": "american",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "church",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "american",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "us",
+       {
+        "x": -200,
+        "s": 1.0,
+        "pose": "wave",
+        "face": "happy",
+        "to": "german"
+       }
+      ],
+      [
+       "uk",
+       {
+        "x": 200,
+        "s": 1.0,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy",
+        "to": "german"
+       }
+      ],
+      [
+       "kw",
+       {
+        "x": -170,
+        "s": 1.08,
+        "pose": "point",
+        "face": "focus",
+        "at": "german"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "us",
+        "x": 60,
+        "y": -420,
+        "s": 0.62,
+        "at": "american"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "12 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "twelve",
+        "to": "german"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "one#2",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "items": [
+      [
+       "pig",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.4
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 PIG",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "rp-pig-s1.hotline.mp3",
+  "words": "rp-pig-s1.hotline.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,884 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-smite-s1",
+ "title": "One Wrong Button. A Month's SALARY Gone! #shorts",
+ "summary": "In July 2021 the pro player pzx picked the wrong spell before a match in China's top league. The rules did not allow a restart. His team fined him one month's salary.",
+ "tags": [
+  "league of legends",
+  "smite",
+  "pzx",
+  "victory five",
+  "lpl",
+  "esports fails",
+  "lol stories"
+ ],
+ "sources": [
+  "Teleport instead of smite, no restart, one month's salary, 0 wins and 13 losses (WIN.gg): https://win.gg/news/a-pro-league-player-was-fined-his-salary-for-forgetting-smite/"
+ ],
+ "cast": {
+  "px": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "6",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.1
+  },
+  "t1": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 1
+  },
+  "t2": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "8",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "ref": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#F4F6FB",
+   "hairc": 0,
+   "skin": 1,
+   "s": 1.06
+  },
+  "bo": {
+   "base": "suit",
+   "c1": "#5A2A2A",
+   "tie": "#E0A92E",
+   "hairc": 0,
+   "skin": 1,
+   "s": 1.08
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WRONG BUTTON",
+    "white"
+   ],
+   [
+    "PAY UP!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#D8762E",
+   "#331404"
+  ],
+  "items": [
+   [
+    "px",
+    {
+     "x": -180,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "moneybag",
+    {
+     "x": 200,
+     "y": -265,
+     "s": 1.1
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "One wrong button before the match. And a month's salary is gone!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": [
+      "wrong",
+      "gone"
+     ],
+     "snd": [
+      [
+       "cc0:click-sharp",
+       "wrong",
+       1
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "gone",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 0.95,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "px",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "gone",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "gone",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": -20,
+        "y": -980,
+        "s": 0.6,
+        "at": "salary",
+        "to": "gone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLICK.",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "wrong",
+        "to": "month's"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "China's top league, July {2021|twenty twenty-one}. Pzx plays in the jungle. For that, you need exactly one spell. It's called smite. Without it, you're lost.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F7A4A",
+       "#06200F"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:impact-soft-2",
+       "smite",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "tree",
+       {
+        "x": -330,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "tree",
+       {
+        "x": 340,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "px",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "smite",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "smite",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "bolt",
+       {
+        "x": 270,
+        "y": -330,
+        "s": 1.0,
+        "at": "smite",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SMITE!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "pop": 1,
+        "at": "smite",
+        "to": "without"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO SMITE?",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "without"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Just before, he'd been practicing in a different role. With a different spell. And he forgot to switch it back.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "practicing",
+       0.7
+      ],
+      [
+       "cc0:question",
+       "forgot",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 0.95,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "px",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "forgot",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "forgot",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PRACTICE",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "practicing",
+        "to": "forgot"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UH-OH...",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "forgot"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The match loads. He looks down. Teleport?! Where's my smite?! He begs: please, start again!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "teleport",
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "teleport",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "px",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "looks",
+          "read"
+         ],
+         [
+          "teleport",
+          "omg"
+         ],
+         [
+          "begs",
+          "kneel"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "teleport",
+          "scream"
+         ],
+         [
+          "begs",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 240,
+        "s": 1.06,
+        "flip": 1,
+        "pose": "cross",
+        "face": "flat",
+        "at": "begs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TELEPORT?!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "teleport",
+        "to": "begs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLEASE!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "please"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the rules say no. So he has to play the entire game without it. It's like a goalkeeper without hands.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "no",
+       0.9
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "hands",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ref",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "no",
+          "cross"
+         ]
+        ],
+        "face": "flat",
+        "to": "goalkeeper"
+       }
+      ],
+      [
+       "px",
+       {
+        "x": 210,
+        "s": 1.06,
+        "flip": 1,
+        "pose": "sad",
+        "face": "sad",
+        "to": "goalkeeper"
+       }
+      ],
+      [
+       "goal",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.0,
+        "at": "goalkeeper"
+       }
+      ],
+      [
+       "px",
+       {
+        "x": 0,
+        "s": 1.0,
+        "pose": "shrug",
+        "face": "worry",
+        "at": "goalkeeper"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO.",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "goalkeeper"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO HANDS!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "hands"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Of course they lose the game. And then the match. By the end of the season, it's zero wins and thirteen losses.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "lose",
+       0.7
+      ],
+      [
+       "cc0:impact-soft-3",
+       "thirteen",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "t1",
+       {
+        "x": -300,
+        "s": 1.0,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "px",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": "sad",
+        "face": "hurt"
+       }
+      ],
+      [
+       "t2",
+       {
+        "x": 300,
+        "s": 1.0,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOST.",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "lose",
+        "to": "zero"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 13",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "zero"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And his own club sends the bill: one month's salary! So check twice before you click. Because it only takes:",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       "bill",
+       0.8
+      ],
+      [
+       "cc0:coins-clink-sequence",
+       "salary",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": "point",
+        "face": "angry"
+       }
+      ],
+      [
+       "px",
+       {
+        "x": 220,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "salary",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "salary",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": 20,
+        "y": -760,
+        "s": 0.8,
+        "at": "bill"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 MONTH!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "month's"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "because",
+     "bg": {
+      "place": "den"
+     },
+     "items": [
+      [
+       "group",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 0.95,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "px",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "jd-smite-s1.shoutcast.mp3",
+  "words": "jd-smite-s1.shoutcast.words.json",
+  "tempo": 1.0
+ }
+}

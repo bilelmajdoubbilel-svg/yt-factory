@@ -1,0 +1,731 @@
+{
+ "format": "short",
+ "channel": "politics",
+ "mood": "tension",
+ "id": "rp-wall-s1",
+ "title": "He Read ONE Note Wrong. And the Berlin Wall Fell. #shorts",
+ "summary": "On 9 November 1989 Günter Schabowski read out a new travel rule that was only meant for the next morning. 'Effective immediately,' he said. That night, border officer Harald Jäger opened the first gate.",
+ "tags": [
+  "berlin wall",
+  "1989",
+  "schabowski",
+  "cold war",
+  "germany",
+  "history",
+  "world politics",
+  "true story"
+ ],
+ "sources": [
+  "The press conference, the first people out, 'I am going to end all controls', 20,000 people (Berlin.de): https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+  "The note was embargoed until the next morning (Wikipedia): https://en.wikipedia.org/wiki/G%C3%BCnter_Schabowski",
+  "Why the wall fell that night (History): https://www.history.com/articles/reasons-berlin-wall-fall"
+ ],
+ "cast": {
+  "sc": {
+   "base": "suit",
+   "c1": "#6E7F8C",
+   "tie": "#C2322B",
+   "hairc": 5,
+   "s": 1.12
+  },
+  "ha": {
+   "base": "cop",
+   "c1": "#5A6E3E",
+   "leg": "#4A5A34",
+   "hat": "cap",
+   "hatc": "#4A5A34",
+   "skin": 0,
+   "s": 1.1
+  },
+  "r1": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "r2": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  },
+  "r3": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "skin": 4,
+   "hairc": 0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "ONE NOTE",
+    "white"
+   ],
+   [
+    "NO WALL!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#D8262E",
+   "#2A0508"
+  ],
+  "items": [
+   [
+    "sc",
+    {
+     "x": -180,
+     "pose": "think",
+     "face": "worry"
+    }
+   ],
+   [
+    "paper",
+    {
+     "x": 205,
+     "y": -420,
+     "z": 0.6
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A man reads a note wrong. And a few hours later, the Berlin Wall is open!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "open",
+     "snd": [
+      [
+       "cc0:question",
+       "wrong",
+       0.8
+      ],
+      [
+       "crowd",
+       "open",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "podium",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": 0,
+        "y": -60,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "wall",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "wall",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 215,
+        "y": -500,
+        "z": 0.36
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS?",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "wrong",
+        "to": "wall"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT'S OPEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "open"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The secret was only meant to come out the next morning. Nobody had told him!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D8262E",
+       "#2A0508"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "morning",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 1.05,
+        "head": "NOT BEFORE|TOMORROW"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PSST!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "For twenty-eight years, a wall has cut this city in half. Günter Schabowski is about to face the press when his boss hands him a slip: soon, people may travel.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "slip",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "wall2",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 520,
+        "col": "#8C93A2"
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": 0,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "slip",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "slip",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -430,
+        "z": 0.32,
+        "at": "slip",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "28 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty-eight",
+        "to": "slip"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT'S THIS?",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "slip"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "EAST BERLIN, 1989"
+  },
+  {
+   "type": "toon",
+   "narration": "Starting when, a reporter asks. He looks through his papers. As far as I know: immediately. And that evening, TV says: the border is open!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "immediately",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "papers",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "immediately",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "r1",
+       {
+        "x": -300,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "immediately",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "immediately",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": 100,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "immediately",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "immediately",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UHM...",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "cap",
+        "pop": 1,
+        "at": "papers",
+        "to": "immediately"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOW!",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "bad",
+        "pop": 1,
+        "at": "immediately"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At the gate, thousands come running. Open up! Officer Harald Jäger calls his bosses around thirty times. Nobody gives him an order.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "crowd",
+       "thousands",
+       0.7
+      ],
+      [
+       "ring",
+       "calls",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "wall2",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 520,
+        "col": "#8C93A2"
+       }
+      ],
+      [
+       "r2",
+       {
+        "x": -330,
+        "s": 0.98,
+        "pose": "yell",
+        "face": "angry"
+       }
+      ],
+      [
+       "r3",
+       {
+        "x": -160,
+        "s": 0.94,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "ha",
+       {
+        "x": 190,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "calls",
+          "phone"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "calls",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OPEN UP!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "open",
+        "to": "calls"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "30 CALLS",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Half past eleven. He's had enough. I'm ending all controls and letting the people out! In one hour, twenty thousand walk across. Without a shot.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "ending",
+     "snd": [
+      [
+       "cc0:switch-1",
+       "ending",
+       1
+      ],
+      [
+       "crowd",
+       "twenty",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": -260,
+        "s": 0.9,
+        "at": "twenty"
+       }
+      ],
+      [
+       "ha",
+       {
+        "x": -60,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "ending",
+          "arms"
+         ],
+         [
+          "shot",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "ending",
+          "yell"
+         ],
+         [
+          "shot",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "twenty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "11:30 PM",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "to": "ending"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GO!!!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "ending",
+        "to": "twenty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "20,000 PEOPLE",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "twenty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One note, badly read. And one officer who decided for himself. That's all it took. I read my notes twice now.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:stinger-win-vibraphone",
+       "took",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ha",
+       {
+        "x": 170,
+        "s": 1.08,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": -170,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "twice",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "twice",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS. BUT GOOD.",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "good",
+        "pop": 1,
+        "at": "took"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "rp-wall-s1.hotline.mp3",
+  "words": "rp-wall-s1.hotline.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,681 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-spit-s1",
+ "title": "He SPAT on the Government's Letter. Live on TV! #shorts",
+ "summary": "In 1992 Bobby Fischer came back after 20 years. The US government warned him not to play in Yugoslavia. He spat on the letter, won the match and never came home again.",
+ "tags": [
+  "bobby fischer",
+  "boris spassky",
+  "1992 rematch",
+  "chess history",
+  "chess stories",
+  "sanctions",
+  "true story"
+ ],
+ "sources": [
+  "The letter, the spit, 'this is my reply', 10 years of prison, 250,000 dollars (The Seattle Times): https://archive.seattletimes.com/archive/19920901/1510483/fischer-spits-at-us-letter-warning-of-un-sanctions",
+  "5 million dollars, 10-5, the arrest warrant, never returned (Wikipedia): https://en.wikipedia.org/wiki/Fischer%E2%80%93Spassky_(1992_match)"
+ ],
+ "cast": {
+  "bf": {
+   "base": "suit",
+   "c1": "#4A5A6E",
+   "tie": "#26232F",
+   "hairc": 2,
+   "beard": 1,
+   "s": 1.12
+  },
+  "sp": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#D8262E",
+   "hairc": 5,
+   "s": 1.05
+  },
+  "r1": {
+   "base": "man",
+   "c1": "#5A9BD8",
+   "skin": 0,
+   "hairc": 1
+  },
+  "r2": {
+   "base": "woman",
+   "c1": "#C2186B",
+   "skin": 0,
+   "hairc": 2
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "HE SPAT",
+    "white"
+   ],
+   [
+    "ON THE LETTER!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#7A1F2A",
+   "#1A0508"
+  ],
+  "items": [
+   [
+    "bf",
+    {
+     "x": -190,
+     "pose": "yell",
+     "face": "angry"
+    }
+   ],
+   [
+    "paper",
+    {
+     "x": 230,
+     "y": -700,
+     "s": 0.7
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He holds up a letter from the American government. And he spits on it! In front of all the cameras.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": "spits",
+     "snd": [
+      [
+       "cc0:paper-handle-1",
+       "holds",
+       0.8
+      ],
+      [
+       "cc0:drop-item",
+       "spits",
+       1
+      ],
+      [
+       "cc0:click-sharp",
+       "cameras",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bf",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "spits",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "spits",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 240,
+        "y": -740,
+        "s": 0.72
+       }
+      ],
+      [
+       "r1",
+       {
+        "x": 420,
+        "y": 60,
+        "s": 0.8,
+        "flip": 1,
+        "pose": "omg",
+        "face": "shock",
+        "at": "cameras"
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": -430,
+        "y": -560,
+        "size": 260,
+        "col": "255,255,255",
+        "at": "cameras"
+       }
+      ],
+      [
+       "glow",
+       {
+        "x": 430,
+        "y": -560,
+        "size": 260,
+        "col": "255,255,255",
+        "at": "cameras"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SPLAT!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "spits"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he can never go home again! Bobby Fischer, the chess legend, hasn't played for twenty years. Nobody knows where he was!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#080C1E"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "nobody",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bf",
+       {
+        "x": 0,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ]
+        ],
+        "face": "flat"
+       }
+      ],
+      [
+       "fog",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "20 YEARS GONE",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHERE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "1992"
+  },
+  {
+   "type": "toon",
+   "narration": "Now somebody offers five million dollars for a rematch against his old rival: Boris Spassky.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "five",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "bf",
+       {
+        "x": -240,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "rematch",
+          "point"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "sp",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy",
+        "at": "boris"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.9,
+        "at": "five",
+        "pop": 1,
+        "to": "boris"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$5 MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "five",
+        "to": "boris"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REMATCH!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "boris"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But the match is in Yugoslavia. There's a war, and the country is under sanctions. If you play there, the letter says, you can go to prison for ten years!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#4A4E5E",
+       "#12141A"
+      ]
+     },
+     "hit": "prison",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "war",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "prison",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -560,
+        "s": 1.15
+       }
+      ],
+      [
+       "gavel",
+       {
+        "x": 0,
+        "y": -160,
+        "s": 0.8,
+        "hit": "prison"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DON'T PLAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "letter",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 YEARS?!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "ten"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fischer's answer: this is my reply! And he spits.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": "spits",
+     "snd": [
+      [
+       "cc0:drop-item",
+       "spits",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "bf",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "spits",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "spits",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MY REPLY!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "reply",
+        "to": "spits"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SPLAT!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "spits"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He plays. And he wins, ten to five! More than three million dollars for him. But at home, there's an arrest warrant waiting.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": [
+      "ten",
+      "arrest"
+     ],
+     "snd": [
+      [
+       "cc0:success-1",
+       "wins",
+       0.8
+      ],
+      [
+       "cc0:stamp-thud",
+       "arrest",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "bf",
+       {
+        "x": -180,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "arrest",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "arrest",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 1.1,
+        "at": "three",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 : 5",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "ten",
+        "to": "arrest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WANTED",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "arrest"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He never goes back to America. Not once, in his whole life. That's how expensive it can be, when:",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "snd": [
+      [
+       "cc0:stinger-calm-pad",
+       "never",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "bf",
+       {
+        "x": -150,
+        "s": 1.1,
+        "pose": "stand",
+        "face": "sad"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "us",
+        "x": 250,
+        "y": -560,
+        "s": 0.6
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER HOME",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "expensive",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "items": [
+      [
+       "bf",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": "hold",
+        "face": "angry"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 240,
+        "y": -740,
+        "s": 0.72
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-spit-s1.gambit.mp3",
+  "words": "mr-spit-s1.gambit.words.json",
+  "tempo": 1.0
+ }
+}

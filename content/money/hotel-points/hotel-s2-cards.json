@@ -1,0 +1,159 @@
+{
+ "id": "hotel-s2-cards",
+ "format": "short",
+ "channel": "money",
+ "style": "cinematic",
+ "voice": "af_heart",
+ "speed": 1.1,
+ "long_video": "hotel-points",
+ "mood": "playful",
+ "title": "Marriott Expects Its Credit Card Fees to Jump 35% #shorts",
+ "summary": "Marriott told investors it expects around a 35% increase in co-branded credit card fees in 2026. Its Bonvoy club has nearly 271 million members, and Marriott owns or leases just 51 of its 9,805 hotels.",
+ "tags": [
+  "marriott",
+  "marriott bonvoy",
+  "credit card points",
+  "how hotels make money"
+ ],
+ "sources": [
+  "Marriott International, Fourth Quarter and Full Year 2025 results (Feb 2026): system of 9,805 properties and 1,779,936 rooms at 31 Dec 2025, of which Owned/Leased 51 properties and 14,406 rooms, Managed 1,966 / 565,764, Franchised, Licensed and Other 7,644 / 1,183,513; full-year gross fee revenues $5,438M (2024: $5,170M), franchise fees $3,325M; franchise fees include \"co-branded credit card fees\"; 2026 outlook: \"around a 35 percent increase in the co-branded credit card fees\"; \"nearly 271 million\" Marriott Bonvoy members at year-end after adding about 43 million in 2025; member stays \"75 percent of room nights in the U.S. & Canada\": https://marriott.gcs-web.com/news-releases/news-release-details/marriott-international-reports-fourth-quarter-and-full-year-2025"
+ ],
+ "scenes": [
+  {
+   "type": "pricetag",
+   "world": "street:HOTEL",
+   "narration": "Marriott expects the money it gets from credit cards to jump about {35%|thirty-five percent} this year.",
+   "data": {
+    "price": "+35%",
+    "kicker": "Marriott, 2026 outlook",
+    "label": "from credit *cards*",
+    "cue": "marriott",
+    "label_cue": "cards"
+   },
+   "host": {
+    "prop": "card",
+    "pose": "hold",
+    "x": -300,
+    "flip": false,
+    "acts": [
+     {
+      "t": 0.1,
+      "expr": "surprised",
+      "look": 14
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "studio",
+   "narration": "Why would a bank pay a hotel company? Because Marriott's points club has nearly {271 million|two hundred seventy-one million} members.",
+   "data": {
+    "lines": [
+     {
+      "text": "Why pay *a hotel*?",
+      "cue": "why"
+     },
+     {
+      "text": "*271M* members",
+      "cue": "271"
+     }
+    ]
+   }
+  },
+  {
+   "type": "counter",
+   "world": "stage",
+   "narration": "And in the US and Canada, members booked {75%|seventy-five percent} of its room nights.",
+   "data": {
+    "value": 75,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "label": "US & Canada room nights by members",
+    "cue": "75%",
+    "source": "Marriott FY2025 results"
+   }
+  },
+  {
+   "type": "statement",
+   "world": "aisle",
+   "narration": "So banks pay to put Marriott's name, and its points, on their cards.",
+   "data": {
+    "lines": [
+     {
+      "text": "Banks pay",
+      "cue": "banks"
+     },
+     {
+      "text": "for the *name*",
+      "cue": "name"
+     }
+    ]
+   },
+   "host": {
+    "prop": "card",
+    "pose": "hold",
+    "acts": [
+     {
+      "cue": "name",
+      "expr": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "street:HOTEL",
+   "narration": "And Marriott collects it as a fee, while owning or leasing just {51|fifty-one} of its {9,805|nine thousand eight hundred five} hotels.",
+   "data": {
+    "lines": [
+     {
+      "text": "*51* owned",
+      "cue": "51"
+     },
+     {
+      "text": "of 9,805",
+      "cue": "9,805"
+     }
+    ]
+   },
+   "host": {
+    "acts": [
+     {
+      "cue": "51",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "world": "street:HOTEL",
+   "narration": "The card is the new room key. And Marriott?",
+   "data": {
+    "lines": [
+     {
+      "text": "The card",
+      "cue": "card"
+     },
+     {
+      "text": "is the *room key*",
+      "cue": "room"
+     }
+    ],
+    "foot": ""
+   },
+   "host": {
+    "prop": "card",
+    "pose": "hold",
+    "acts": [
+     {
+      "cue": "key",
+      "expr": "proud"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,937 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-white-s1",
+ "title": "12 BLOCKS. Just to Fix His Video Game Rating. #shorts",
+ "summary": "On 25 January 2015 Hassan Whiteside of the Miami Heat had 14 points, 13 rebounds and 12 blocks in 25 minutes. After the game he said he wanted a better NBA 2K rating. It went from 59 to 77.",
+ "tags": [
+  "hassan whiteside",
+  "nba 2k",
+  "miami heat",
+  "triple double",
+  "nba 2k15",
+  "ratings",
+  "gaming stories"
+ ],
+ "sources": [
+  "14 points, 13 rebounds, 12 blocks in 25 minutes, the quote, from 59 to 77 (CBS Miami): https://www.cbsnews.com/miami/news/goal-accomplished-hassan-whiteside-raised-his-nba-2k-rating",
+  "49 in his first game, 81 in August (Sports Illustrated): https://www.si.com/nba/2015/08/22/nba-2k16-player-ratings-miami-heat-hassan-whiteside"
+ ],
+ "cast": {
+  "hw": {
+   "base": "bk-blue",
+   "c1": "#8A1C2C",
+   "leg": "#8A1C2C",
+   "num": "21",
+   "skin": 4,
+   "hairc": 0,
+   "s": 1.18
+  },
+  "b1": {
+   "base": "bk-blue",
+   "c1": "#D8303A",
+   "leg": "#D8303A",
+   "num": "5",
+   "skin": 3,
+   "hairc": 0,
+   "s": 1.1
+  },
+  "b2": {
+   "base": "bk-blue",
+   "c1": "#D8303A",
+   "leg": "#D8303A",
+   "num": "8",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.1
+  },
+  "re": {
+   "base": "woman",
+   "c1": "#2F6FD0",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.04
+  },
+  "nk": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 0,
+   "hairc": 1,
+   "glasses": 1,
+   "hat": "headset",
+   "s": 1.1
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "12 BLOCKS",
+    "yellow"
+   ],
+   [
+    "FOR A GAME?",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#D8762E",
+   "#331404"
+  ],
+  "items": [
+   [
+    "hw",
+    {
+     "x": -170,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ],
+   [
+    "gamepad",
+    {
+     "x": 210,
+     "y": -420,
+     "s": 1.0
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He blocks twelve shots in one night. Because he's mad about his number in a video game!",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "hit": "mad",
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.9
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "number",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "hw",
+       {
+        "x": -60,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "mad",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "mad",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": 290,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "mad",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "mad",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "12 BLOCKS!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "to": "mad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "59?!",
+        "x": 0,
+        "y": -1110,
+        "px": 335,
+        "col": "bad",
+        "pop": 1,
+        "at": "number"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fifty-nine out of a hundred! That's worse than some guys who never even get to play.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "fifty-nine",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 0.98,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "59"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "hw",
+       {
+        "x": -190,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "worse",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "worse",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "59 / 100",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "bad",
+        "pop": 1,
+        "at": "fifty-nine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Hassan Whiteside is seven feet tall. The first time he was in the game, he got a forty-nine! Now he's finally on the Miami Heat's bench. As a backup.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "backup",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "hw",
+       {
+        "x": 60,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "bench",
+          "sit"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "finally",
+          "happy"
+         ],
+         [
+          "backup",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "fa",
+       {
+        "x": -300,
+        "s": 0.86,
+        "pose": "shrug",
+        "face": "flat",
+        "to": "finally"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 FEET!",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "cap",
+        "pop": 1,
+        "at": "seven",
+        "to": "forty-nine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "49 ?!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty-nine",
+        "to": "finally"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BACKUP",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "backup"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "MIAMI, 2015"
+  },
+  {
+   "type": "toon",
+   "narration": "Then come the Chicago Bulls. He gets in. Block! Block! Another one! They're running out of ideas.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "block",
+       1
+      ],
+      [
+       "cc0:dry-thud",
+       "block#2",
+       1
+      ],
+      [
+       "cc0:dry-thud",
+       "another",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "hw",
+       {
+        "x": -80,
+        "y": [
+         [
+          "start",
+          0
+         ],
+         [
+          "block",
+          0
+         ],
+         [
+          "block+.2",
+          -160
+         ],
+         [
+          "block#2",
+          0
+         ],
+         [
+          "block#2+.2",
+          -180
+         ],
+         [
+          "another",
+          0
+         ],
+         [
+          "another+.2",
+          -200
+         ],
+         [
+          "running",
+          0
+         ]
+        ],
+        "s": 1.18,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "b1",
+       {
+        "x": 260,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "another",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "another",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "x": [
+         [
+          "block",
+          120
+         ],
+         [
+          "another+.5",
+          520
+         ]
+        ],
+        "y": [
+         [
+          "block",
+          -820
+         ],
+         [
+          "another+.5",
+          -300
+         ]
+        ],
+        "s": 0.7,
+        "at": "block"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLOCK!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "block",
+        "to": "another"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "cap",
+        "pop": 1,
+        "at": "another",
+        "to": "running"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HELP!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "ideas"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Fourteen points, thirteen rebounds, twelve blocks. In just twenty-five minutes! Afterwards, the reporters ask how he does it. And he says: I'm trying to get my 2K rating up.",
+   "shots": [
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "hw",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 - 13 - 12",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "afterwards",
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "reporters",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "re",
+       {
+        "x": -250,
+        "s": 1.0,
+        "pose": "hold",
+        "face": "happy"
+       }
+      ],
+      [
+       "mic",
+       {
+        "x": -90,
+        "y": -520,
+        "s": 0.8
+       }
+      ],
+      [
+       "hw",
+       {
+        "x": 170,
+        "s": 1.16,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "trying",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "trying",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MY RATING!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "rating"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the people who make the game are watching. They go in and change it. From fifty-nine to seventy-seven! By summer, he's at eighty-one.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "seventy-seven",
+     "snd": [
+      [
+       "cc0:keyboard-typing-1s",
+       "change",
+       0.8
+      ],
+      [
+       "cc0:success-4",
+       "seventy-seven",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 0.98,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "77"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "nk",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "change",
+          "hold"
+         ],
+         [
+          "seventy-seven",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "change",
+          "focus"
+         ],
+         [
+          "seventy-seven",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "59",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "cap",
+        "pop": 1,
+        "at": "fifty-nine",
+        "to": "seventy-seven"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "77!",
+        "x": 0,
+        "y": -1110,
+        "px": 345,
+        "col": "good",
+        "pop": 1,
+        "at": "seventy-seven",
+        "to": "summer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "81!!",
+        "x": 0,
+        "y": -1110,
+        "px": 335,
+        "col": "good",
+        "pop": 1,
+        "at": "eighty-one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Other people want a raise. He wanted three clicks from a guy with a keyboard. And somehow, I get it completely.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:click-sharp",
+       "clicks",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "hw",
+       {
+        "x": -130,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "somehow",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "somehow",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "nk",
+       {
+        "x": 230,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "somehow",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A RAISE? NAH.",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "raise",
+        "to": "somehow"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RESPECT.",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "somehow"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-white-s1.couch.mp3",
+  "words": "bc-white-s1.couch.words.json",
+  "tempo": 1.0
+ }
+}

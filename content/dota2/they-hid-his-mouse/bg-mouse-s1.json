@@ -1,0 +1,867 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-mouse-s1",
+ "title": "His Parents HID His Mouse. He Became World Champion. TWICE! #shorts",
+ "summary": "Topias 'Topson' Taavitsainen from Finland has eleven siblings. His parents hid his mouse and keyboard. In 2018 and 2019 he won The International with OG.",
+ "tags": [
+  "dota 2",
+  "topson",
+  "og",
+  "the international",
+  "finland",
+  "world champion",
+  "dota stories"
+ ],
+ "sources": [
+  "Eleven siblings, the hidden mouse and keyboard, the unplugged internet, he quit school for OG (EarlyGame): https://earlygame.com/the-life-and-times-of-topson-dota-2-part-1",
+  "Started at eight, electrician, cooking school, no major LAN event before, champion 2018 and 2019, his surprised mother (Wikipedia): https://en.wikipedia.org/wiki/Topson"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "NO MOUSE!",
+    "white"
+   ],
+   [
+    "2X CHAMPION",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F56B8",
+   "#081028"
+  ],
+  "items": [
+   [
+    "mo",
+    {
+     "x": -190,
+     "pose": "cross",
+     "face": "angry"
+    }
+   ],
+   [
+    "pcmouse",
+    {
+     "x": 200,
+     "y": -420,
+     "s": 2.6
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "tk": {
+   "base": "kid",
+   "c1": "#6CC4FF",
+   "skin": 0,
+   "hairc": 2,
+   "s": 0.66,
+   "hs": 1.45
+  },
+  "tp": {
+   "base": "man",
+   "c1": "#26305E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.14
+  },
+  "mo": {
+   "base": "woman",
+   "c1": "#D8262E",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.1
+  },
+  "da": {
+   "base": "man",
+   "c1": "#5A4A3A",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.14
+  },
+  "o2": {
+   "base": "man",
+   "c1": "#26305E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1
+  },
+  "k2": {
+   "base": "kid",
+   "c1": "#F2C21A",
+   "skin": 0,
+   "hairc": 1,
+   "s": 0.6,
+   "hs": 1.45
+  },
+  "k3": {
+   "base": "kid",
+   "c1": "#3FA05A",
+   "skin": 0,
+   "hairc": 2,
+   "s": 0.54,
+   "hs": 1.45
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "His parents hide his mouse. And his keyboard! And their son? Becomes world champion. Twice!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "twice",
+     "snd": [
+      [
+       "cc0:drop-item",
+       "hide",
+       0.8
+      ],
+      [
+       "crowd",
+       "twice",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "mo",
+       {
+        "x": -220,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "son",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "son",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "pcmouse",
+       {
+        "x": -90,
+        "y": -470,
+        "s": 1.4,
+        "to": "son"
+       }
+      ],
+      [
+       "tk",
+       {
+        "x": 210,
+        "s": 0.7,
+        "flip": 1,
+        "pose": "arms",
+        "face": "scream",
+        "to": "son"
+       }
+      ],
+      [
+       "tp",
+       {
+        "x": 200,
+        "s": 1.12,
+        "flip": 1,
+        "pose": "arms",
+        "face": "scream",
+        "at": "son",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "twice"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GIVE IT BACK!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "mouse",
+        "to": "son"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 X CHAMPION",
+        "x": 0,
+        "y": -1110,
+        "px": 130,
+        "col": "good",
+        "pop": 1,
+        "at": "twice"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And his first really big tournament ever? Is the world championship!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "world",
+     "snd": [
+      [
+       "cc0:question",
+       "first",
+       0.7
+      ],
+      [
+       "crowd",
+       "world",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "tp",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "world",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "world",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIS 1ST!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "first",
+        "to": "world"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OH.",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "world"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Topias has eleven brothers and sisters. Two brothers show him a game. He's eight. And he never stops!",
+   "when": "FINLAND",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "eleven",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "tk",
+       {
+        "x": -20,
+        "s": 0.74,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": -270,
+        "s": 0.62,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "k3",
+       {
+        "x": 240,
+        "s": 0.56,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 430,
+        "s": 0.5,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "k3",
+       {
+        "x": -460,
+        "s": 0.5,
+        "pose": "wave",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "11 SIBLINGS!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "eleven",
+        "to": "eight"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 8",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "eight"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Mom and Dad try everything. Mouse: gone. Keyboard: gone. Sometimes, they even pull the plug on the internet!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "pull",
+     "snd": [
+      [
+       "cc0:drop-item",
+       "gone",
+       0.8
+      ],
+      [
+       "cc0:drop-item",
+       "gone#2",
+       0.8
+      ],
+      [
+       "cc0:switch-1",
+       "plug",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "da",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "pull",
+          "grab"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "tk",
+       {
+        "x": 230,
+        "flip": 1,
+        "s": 0.74,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "pull",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "pull",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "pcmouse",
+       {
+        "x": 0,
+        "y": -760,
+        "s": 1.5,
+        "to": "gone"
+       }
+      ],
+      [
+       "keyboard",
+       {
+        "x": 40,
+        "y": -560,
+        "s": 1.0,
+        "to": "gone#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE.",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone",
+        "to": "pull"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO INTERNET!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "pull"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he learns to be an electrician. Then a cook. And then, in {2018|twenty eighteen}, a team in trouble calls. OG needs somebody, fast! He quits school and says yes.",
+   "shots": [
+    {
+     "bg": {
+      "place": "factory"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "electrician",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "cook",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "tp",
+       {
+        "x": -120,
+        "s": 1.12,
+        "pose": "hold",
+        "face": "tired",
+        "c1": "#F2B632"
+       }
+      ],
+      [
+       "bolt",
+       {
+        "x": 200,
+        "y": -520,
+        "s": 1.0,
+        "at": "electrician",
+        "pop": 1
+       }
+      ],
+      [
+       "pizza",
+       {
+        "x": 220,
+        "y": -330,
+        "s": 1.0,
+        "at": "cook",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ELECTRICIAN",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "electrician",
+        "to": "cook"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COOK",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "cook"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then#2",
+     "bg": {
+      "place": "den"
+     },
+     "hit": "yes",
+     "snd": [
+      [
+       "cc0:notification-1",
+       "calls",
+       0.9
+      ],
+      [
+       "cc0:success-1",
+       "yes",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "tp",
+       {
+        "x": -120,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "yes",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "yes",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OG CALLING...",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "og",
+        "to": "yes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YES!!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "yes"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "That same summer: his first giant arena. And he plays as if he's home in his room. World champion! And a year later? Again! Nobody ever did that before.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "champion",
+     "snd": [
+      [
+       "crowd",
+       "champion",
+       1
+      ],
+      [
+       "cc0:success-3",
+       "again",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "tp",
+       {
+        "x": -150,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "champion",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "champion",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 1.0,
+        "at": "champion",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "champion"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "champion",
+        "to": "again"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "again"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His mother was pretty surprised. So, dear parents: keep hiding that mouse. Apparently, it helps!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "helps",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "mo",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "parents",
+          "point"
+         ],
+         [
+          "helps",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "parents",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 0.8
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 330,
+        "y": 0,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MOM: ?!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "mother",
+        "to": "parents"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT HELPS!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "helps"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-mouse-s1.tavern.mp3",
+  "words": "bg-mouse-s1.tavern.words.json",
+  "tempo": 1.0
+ }
+}

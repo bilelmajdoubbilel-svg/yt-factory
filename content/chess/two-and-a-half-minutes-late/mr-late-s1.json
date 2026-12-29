@@ -1,0 +1,894 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-late-s1",
+ "title": "The Game Lasts 3 Minutes. He's 2:30 LATE. And WINS! #shorts",
+ "summary": "At the World Blitz Championship in December 2022 Magnus Carlsen came straight from skiing and a traffic jam, with about 30 seconds left on his clock, and still won the game. A day later he won the title.",
+ "tags": [
+  "magnus carlsen",
+  "world blitz championship",
+  "chess",
+  "late",
+  "chess stories",
+  "speed chess",
+  "true story"
+ ],
+ "sources": [
+  "Skiing, the traffic, the sports clothes, the opponent who wanted to wait (chess24): https://chess24.com/en/read/news/world-blitz-day-1-magnus-cuts-it-close-hikaru-hunts-1st-title",
+  "About 30 seconds left, nine seconds at the end, the pieces he adjusted (LADbible): https://www.ladbible.com/sport/magnus-carlson-chess-game-late-859263-20230204",
+  "World champion on 30 December 2022, all three titles (Chess.com): https://www.chess.com/news/view/carlsen-assaubayeva-win-2022-fide-world-blitz-chess-championship-day-2"
+ ],
+ "cast": {
+  "mc": {
+   "base": "man",
+   "c1": "#E8622A",
+   "leg": "#26232F",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.08
+  },
+  "ko": {
+   "base": "suit",
+   "c1": "#2F5F8A",
+   "tie": "#26232F",
+   "hairc": 3,
+   "s": 1.06
+  },
+  "ar": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#F2C23A",
+   "hairc": 5,
+   "glasses": 1,
+   "s": 1.06
+  },
+  "cu": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "skin": 4,
+   "hairc": 0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "2:30 LATE",
+    "red"
+   ],
+   [
+    "AND HE WINS!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2F7FB8",
+   "#061C2E"
+  ],
+  "items": [
+   [
+    "mc",
+    {
+     "x": -180,
+     "pose": "run",
+     "face": "worry"
+    }
+   ],
+   [
+    "clock",
+    {
+     "x": 190,
+     "y": -470,
+     "size": 170,
+     "min": 0.5
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "The game lasts three minutes. And the world champion shows up after two and a half!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "half",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "three",
+       0.8
+      ],
+      [
+       "cc0:whoosh-medium-1s",
+       "shows",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "clock",
+       {
+        "x": 210,
+        "y": -780,
+        "size": 150,
+        "min": [
+         [
+          "start",
+          0
+         ],
+         [
+          "half",
+          2.5
+         ]
+        ]
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 140,
+        "y": 0,
+        "w": 420,
+        "h": 230
+       }
+      ],
+      [
+       "ko",
+       {
+        "x": 290,
+        "s": 1.04,
+        "flip": 1,
+        "pose": "shrug",
+        "face": "worry"
+       }
+      ],
+      [
+       "mc",
+       {
+        "x": [
+         [
+          "start",
+          -900
+         ],
+         [
+          "shows",
+          -900
+         ],
+         [
+          "half",
+          -200
+         ]
+        ],
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "half",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "half",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 MINUTES",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "three",
+        "to": "shows"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2:30 LATE!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His opponent even wants to wait for him. But the referee says no. Start the clock!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "no",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "no",
+       0.9
+      ],
+      [
+       "cc0:clock-tick",
+       "start",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ko",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "no",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ar",
+       {
+        "x": 220,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "start",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "start",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT?",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "wait",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO!",
+        "x": 0,
+        "y": -1110,
+        "px": 360,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "start"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TICK, TOCK",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "start"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's the World Blitz Championship. And where's Magnus Carlsen? He went skiing this morning. Now he's stuck in traffic!",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "day",
+      "snow": 1
+     },
+     "hit": "stuck",
+     "snd": [
+      [
+       "cc0:question",
+       "skiing",
+       0.7
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "stuck",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "car",
+       {
+        "x": -60,
+        "y": 0,
+        "s": 0.95,
+        "col": "#2F6FD0"
+       }
+      ],
+      [
+       "car",
+       {
+        "x": 560,
+        "y": 0,
+        "s": 0.95,
+        "col": "#C2322B"
+       }
+      ],
+      [
+       "mc",
+       {
+        "x": -330,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "stuck",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "stuck",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SKIING?!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "skiing",
+        "to": "stuck"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRAFFIC JAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "stuck"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "KAZAKHSTAN, 2022"
+  },
+  {
+   "type": "toon",
+   "narration": "Two minutes left. One minute. Forty seconds! The door flies open. Magnus runs in, in his sports clothes. That's against the rules, too!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "door",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "two",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "one",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "forty",
+       0.9
+      ],
+      [
+       "cc0:dry-thud",
+       "door",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "door",
+       {
+        "x": -250,
+        "y": 0,
+        "s": 1.05,
+        "open": "door"
+       }
+      ],
+      [
+       "mc",
+       {
+        "x": [
+         [
+          "start",
+          -900
+         ],
+         [
+          "runs",
+          -900
+         ],
+         [
+          "sports",
+          40
+         ]
+        ],
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "against",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "against",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ko",
+       {
+        "x": 300,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "door",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "door",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2:00",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1:00",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "forty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0:40",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty",
+        "to": "magnus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO SUIT!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "against"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Thirty seconds, for a whole game! And what does he do first? He calmly straightens his pieces.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "straightens",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "thirty",
+       0.9
+      ],
+      [
+       "cc0:tick-soft",
+       "straightens",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "pieces",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 60,
+        "y": 0,
+        "w": 560,
+        "h": 230
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": -40,
+        "y": -252,
+        "s": 0.5,
+        "kind": "k",
+        "r": [
+         [
+          "start",
+          8
+         ],
+         [
+          "straightens",
+          8
+         ],
+         [
+          "pieces",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 70,
+        "y": -252,
+        "s": 0.5,
+        "kind": "q",
+        "r": [
+         [
+          "start",
+          -9
+         ],
+         [
+          "straightens",
+          -9
+         ],
+         [
+          "pieces",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "x": 180,
+        "y": -252,
+        "s": 0.5,
+        "kind": "n"
+       }
+      ],
+      [
+       "mc",
+       {
+        "x": -270,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "straightens",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "straightens",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0:30",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "thirty",
+        "to": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SERIOUSLY?!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "straightens"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then his hands start flying. And he wins! With nine seconds left. The next day, he's world champion. So if you're ever late: just say you had to go skiing.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "wins",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "flying",
+       0.8
+      ],
+      [
+       "cc0:success-2",
+       "wins",
+       0.9
+      ],
+      [
+       "cc0:success-1",
+       "champion",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "mc",
+       {
+        "x": -150,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "wins",
+          "cheer"
+         ],
+         [
+          "ever",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "wins",
+          "happy"
+         ],
+         [
+          "ever",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ko",
+       {
+        "x": 250,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "wins",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "wins",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 0.9,
+        "at": "champion",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE WINS!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "wins",
+        "to": "nine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0:09 LEFT",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "nine",
+        "to": "next"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPION!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "champion"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-late-s1.gambit.mp3",
+  "words": "mr-late-s1.gambit.words.json",
+  "tempo": 1.0
+ }
+}

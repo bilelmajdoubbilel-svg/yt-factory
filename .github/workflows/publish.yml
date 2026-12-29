@@ -1,0 +1,219 @@
+name: publish
+
+on:
+  schedule:
+    - cron: "17 12 * * *"   # daily 12:17 UTC: pull the Drive inbox, then render + upload what each channel has due
+                            # in the next 2 days, scheduled for its slot (channels/<id>.json "publish_local", Eastern time)
+    - cron: "43 15 * * *"   # GitHub sometimes starts a timed run hours late or not at all: these two do whatever is still
+    - cron: "9 20 * * *"    # missing, and stop within a minute when nothing is
+  workflow_dispatch:
+    inputs:
+      only:
+        description: only this kind (empty = everything due)
+        default: ""
+      channel:
+        description: channel id (file name in channels/), for example basketball, or all (in the order of their slots)
+        default: basketball
+      privacy:
+        description: "empty = upload now, scheduled for the queue's slot (private until then). Or private / unlisted / public"
+        default: ""
+      dry_run:
+        description: render but do not upload
+        type: boolean
+        default: false
+      test:
+        description: "TEST: render the next Short and upload it private with a [TEST] title (checks the secrets)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  inbox:
+    # Applies new scripts/updates that Claude put in the Google Drive inbox (config/inbox.json), checked first.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests google-auth
+      - name: Pull the Drive inbox
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+        run: |
+          git config user.name "yt-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          set +e
+          python pipeline/inbox.py; rc=$?
+          git pull --rebase --autostash -q || true
+          git push || true
+          exit $rc
+
+  publish:
+    needs: inbox
+    if: ${{ !cancelled() }}   # publish what is already queued even if a bundle was rejected
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    strategy:
+      max-parallel: 1
+      fail-fast: false   # one channel's failure must not cancel the others
+      matrix:
+        channel: ${{ github.event_name == 'workflow_dispatch' && inputs.channel != 'all' && fromJSON(format('["{0}"]', inputs.channel)) || fromJSON('["politics","soccer","baseball","chess","business","dota2","cs2","lol","fortnite","sportsgames","valorant","celebrity","football","basketball","hockey"]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # includes what the inbox job just committed
+
+      - name: Anything due? (skips the heavy install on quiet days)
+        id: check
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 pipeline/publish.py --channel "${{ matrix.channel }}" --check | tee -a "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: |   # normally 15 seconds; when the Ubuntu mirror hangs, take a ready-made ffmpeg from GitHub instead
+          timeout 75 sudo apt-get update -qq && timeout 75 sudo apt-get install -y -qq ffmpeg && exit 0
+          mkdir -p "$HOME/ffmpeg"
+          curl -sSfL --retry 3 --max-time 180 https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz \
+            | tar xJ -C "$HOME/ffmpeg" --strip-components=1
+          echo "$HOME/ffmpeg/bin" >> "$GITHUB_PATH"
+          "$HOME/ffmpeg/bin/ffmpeg" -hide_banner -version | head -1
+
+      - name: Instruments for our own music   # without them the video takes a CC0 track of music/shared
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: timeout 240 sudo apt-get install -y -qq --no-install-recommends fluidsynth fluid-soundfont-gm
+
+      - name: Recorded instruments   # our own copy in the release sound-banks-v1; without them the band plays the simple sounds
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: pip install -q numpy soundfile && timeout 600 python pipeline/banks.py "${{ matrix.channel }}"
+
+      - name: Voice model cache
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0
+
+      - name: Download voice model
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          mkdir -p models
+          [ -f models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sSL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Install
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          npm ci
+          pip install -r requirements.txt
+          timeout 150 python -m playwright install --with-deps chromium || python -m playwright install chromium
+          npx hyperframes browser ensure
+
+      - name: Publish
+        if: steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_1: ${{ secrets.YT_REFRESH_TOKEN_1 }}
+          YT_REFRESH_TOKEN_2: ${{ secrets.YT_REFRESH_TOKEN_2 }}
+          YT_REFRESH_TOKEN_3: ${{ secrets.YT_REFRESH_TOKEN_3 }}
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
+          SPORT_TOKEN_2: ${{ secrets.SPORT_TOKEN_2 }}
+          SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
+          SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
+          SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN6 }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN7 }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN8 }}
+          TOKEN_CHESS: ${{ secrets.TOKEN9 }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN10 }}
+          TOKEN_LOL: ${{ secrets.TOKEN11 }}
+          TOKEN_CS2: ${{ secrets.TOKEN12 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN13 }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN14 }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN15 }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+        run: |
+          EXTRA=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            [ -n "${{ inputs.only }}" ] && EXTRA="--only ${{ inputs.only }}"
+            [ -n "${{ inputs.privacy }}" ] && EXTRA="$EXTRA --privacy ${{ inputs.privacy }}"
+            [ "${{ inputs.dry_run }}" = "true" ] && EXTRA="$EXTRA --dry-run"
+            if [ "${{ inputs.test }}" = "true" ]; then
+              EXTRA="--test"
+              if [ "${{ inputs.dry_run }}" = "true" ]; then EXTRA="--test --dry-run"; fi   # render only, no upload
+            fi
+          fi
+          python pipeline/publish.py --channel "${{ matrix.channel }}" $EXTRA
+
+      - name: Thumbnails
+        if: always() && !inputs.dry_run && !inputs.test && (steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch')
+        timeout-minutes: 12
+        continue-on-error: true
+        env:
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
+          SPORT_TOKEN_2: ${{ secrets.SPORT_TOKEN_2 }}
+          SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
+          SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
+          SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN6 }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN7 }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN8 }}
+          TOKEN_CHESS: ${{ secrets.TOKEN9 }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN10 }}
+          TOKEN_LOL: ${{ secrets.TOKEN11 }}
+          TOKEN_CS2: ${{ secrets.TOKEN12 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN13 }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN14 }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN15 }}
+        run: python pipeline/set_thumbs.py --channel "${{ matrix.channel }}"
+
+      - name: Keep the rendered files for 7 days
+        if: always() && (steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.channel }}-${{ github.run_id }}
+          path: out/
+          retention-days: 7
+
+      - name: Save what was published
+        if: always() && (steps.check.outputs.due == 'true' || github.event_name == 'workflow_dispatch')
+        run: |   # tomorrow's run reads this log, so try hard to save it
+          git config user.name "yt-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state content
+          git diff --cached --quiet || git commit -m "Publish log: ${{ matrix.channel }}"
+          git pull --rebase --autostash || true
+          git push

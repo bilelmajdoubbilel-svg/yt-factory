@@ -1,0 +1,836 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-dog-s1",
+ "title": "$38,000 for a Dog. Because It's the WRONG Color. #shorts",
+ "summary": "In November 2013 a pink courier with ethereal flames in Dota 2 was sold for 38,000 dollars. Pink was never one of the planned colors, and only a handful exist.",
+ "tags": [
+  "dota 2",
+  "pink war dog",
+  "ethereal flames",
+  "most expensive item",
+  "courier",
+  "guinness",
+  "dota stories"
+ ],
+ "sources": [
+  "The most expensive item in Dota 2, 38,000 dollars (Guinness World Records): https://guinnessworldrecords.com/world-records/109358-most-expensive-item-in-dota-2",
+  "Pink was not one of the ten colors, perhaps five exist, what a courier does (PCGamesN): https://pcgamesn.com/dota/dota-2-courier-fetches-38000-partly-because-its-pink",
+  "The glitch, no new ones since (Hawk Live): https://hawk.live/posts/most-expensive-dota-2-item-was-created-due-to-an-in-game-error"
+ ],
+ "cast": {
+  "bu": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#F26FB4",
+   "hairc": 1,
+   "s": 1.1
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "fb": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  },
+  "pl": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.08
+  },
+  "gu": {
+   "base": "suit",
+   "c1": "#3A4A6A",
+   "skin": 0,
+   "hairc": 4,
+   "glasses": 1,
+   "s": 1.08
+  },
+  "wo": {
+   "base": "worker",
+   "s": 1.06
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "$38,000",
+    "yellow"
+   ],
+   [
+    "FOR A DOG?!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2F8F9E",
+   "#062A30"
+  ],
+  "items": [
+   [
+    "dog",
+    {
+     "x": 120,
+     "y": -265,
+     "s": 1.15,
+     "col": "#F26FB4"
+    }
+   ],
+   [
+    "bu",
+    {
+     "x": -220,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Somebody pays thirty-eight thousand dollars for a dog. And the dog isn't even real!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "thirty-eight",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "thirty-eight",
+       0.9
+      ],
+      [
+       "cc0:glitch-soft-1",
+       "real",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "dog",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.15,
+        "col": "#F26FB4",
+        "a": [
+         [
+          "start",
+          1
+         ],
+         [
+          "isn't",
+          1
+         ],
+         [
+          "real",
+          0.45
+         ]
+        ]
+       }
+      ],
+      [
+       "bu",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "isn't",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "isn't",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "bill",
+       {
+        "x": -60,
+        "y": -620,
+        "s": 0.6,
+        "to": "isn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$38,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty-eight",
+        "to": "isn't"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT REAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "isn't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It gets better: it only costs that much because of a mistake. The dog's the wrong color!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#F26FB4",
+       "#4A1034"
+      ]
+     },
+     "hit": "wrong",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "mistake",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "rays",
+       {
+        "x": 0,
+        "y": -400,
+        "s": 1
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.4,
+        "col": "#F26FB4"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MISTAKE!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "mistake",
+        "to": "wrong"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WRONG COLOR",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "wrong"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "NOVEMBER 2013"
+  },
+  {
+   "type": "toon",
+   "narration": "In Dota two, every team has a little animal that delivers things. A potion, a pair of boots. That's the whole job. It's a delivery guy with a tail!",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "time": "dusk"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       "animal",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "potion",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 80,
+        "w": 640,
+        "h": 190,
+        "col": "#F2D38A"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 50,
+        "w": 590,
+        "h": 150,
+        "col": "#5DB04A"
+       }
+      ],
+      [
+       "pl",
+       {
+        "x": 280,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "potion",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": [
+         [
+          "start",
+          -560
+         ],
+         [
+          "potion",
+          -60
+         ],
+         [
+          "end",
+          60
+         ]
+        ],
+        "y": 0,
+        "s": 0.9,
+        "col": "#7A5A3A",
+        "run": 1
+       }
+      ],
+      [
+       "parcel",
+       {
+        "x": [
+         [
+          "start",
+          -560
+         ],
+         [
+          "potion",
+          -60
+         ],
+         [
+          "end",
+          60
+         ]
+        ],
+        "y": -240,
+        "s": 0.5
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "POTIONS!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "potion",
+        "to": "job"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FAST DELIVERY",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "job"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And you can dress it up. With flames, and in ten different colors. Pink isn't on the list! But a glitch makes a few dogs pink anyway.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "glitch",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "ten",
+       0.7
+      ],
+      [
+       "cc0:glitch-soft-2",
+       "glitch",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.85,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "10 COLORS"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": -150,
+        "y": 0,
+        "s": 1.0,
+        "col": "#3FA05A",
+        "to": "glitch"
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": -150,
+        "y": 0,
+        "s": 1.0,
+        "col": "#F26FB4",
+        "at": "glitch",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 COLORS",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "pink"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PINK!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "pink",
+        "to": "glitch"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OOPS.",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "glitch"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the makers fix it. No more pink dogs, ever again! How many are left? Fans counted. Maybe five. In the whole world!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "five",
+     "snd": [
+      [
+       "cc0:success-1",
+       "fix",
+       0.7
+      ],
+      [
+       "cc0:success-bell",
+       "five",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "wo",
+       {
+        "x": -240,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "scrub"
+         ],
+         [
+          "ever",
+          "cross"
+         ],
+         [
+          "five",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "five",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": 150,
+        "y": 0,
+        "s": 1.05,
+        "col": "#F26FB4"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FIXED!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "pop": 1,
+        "at": "fix",
+        "to": "many"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY 5",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So one of them gets sold, for the price of a real car. Guinness writes it down: the most expensive item in the whole game!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "most",
+     "snd": [
+      [
+       "cc0:coins-clink-sequence",
+       "sold",
+       0.8
+      ],
+      [
+       "cc0:stamp-thud",
+       "most",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "car",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.62,
+        "at": "car",
+        "to": "guinness"
+       }
+      ],
+      [
+       "gu",
+       {
+        "x": -220,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "writes",
+          "read"
+         ]
+        ],
+        "face": "focus",
+        "at": "guinness",
+        "pop": 1
+       }
+      ],
+      [
+       "bu",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": "arms",
+        "face": "scream",
+        "to": "guinness"
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": 90,
+        "y": 0,
+        "s": 0.9,
+        "col": "#F26FB4"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "= 1 CAR",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "car",
+        "to": "guinness"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORLD RECORD!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "most"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And what can the thirty-eight thousand dollar dog do, that the free one can't? Nothing. It brings you the same potion.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "time": "dusk"
+     },
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "nothing",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 80,
+        "w": 640,
+        "h": 190,
+        "col": "#F2D38A"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 50,
+        "w": 590,
+        "h": 150,
+        "col": "#5DB04A"
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1.3,
+        "col": "#F26FB4"
+       }
+      ],
+      [
+       "dog",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.3,
+        "col": "#7A5A3A",
+        "flip": 1
+       }
+      ],
+      [
+       "parcel",
+       {
+        "x": 15,
+        "y": 0,
+        "s": 0.55,
+        "at": "same",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING.",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing",
+        "to": "same"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAME POTION!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "same"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-dog-s1.tavern.mp3",
+  "words": "bg-dog-s1.tavern.words.json",
+  "tempo": 1.0
+ }
+}

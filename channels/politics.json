@@ -1,0 +1,87 @@
+{
+  "id": "politics",
+  "name": "Red Phone",
+  "handle": "@RedPhoneNews",
+  "youtube_channel_id": "UCu6Ovl7SbEIPesVwzZaB1-w",
+  "youtube_token_secret": "TOKEN_POLITICS",
+  "youtube_client": "SPORT",
+  "niche": "World politics in under a minute: who said what, what was decided, what happens next. No side taken, every line sourced.",
+  "notice": "Independent. Not affiliated with any government, party or news agency. Drawings, not real pictures.",
+  "voice": "am_michael",
+  "theme": {
+    "bg": "#060F26",
+    "panel": "#17305F",
+    "paper": "#F6F1E4",
+    "accent": "#FF5147",
+    "ink": "#120A14"
+  },
+  "music_dir": "music/shared",
+  "music_volume": 0.13,
+  "category_id": "25",
+  "default_tags": [
+    "world news",
+    "politics",
+    "geopolitics",
+    "news explained"
+  ],
+  "audio_language": "en-US",
+  "schedule": {
+    "long_days": [],
+    "long_per_week": 0,
+    "shorts_per_day": 1
+  },
+  "publish_local": {
+    "tz": "America/New_York",
+    "long": "15:00",
+    "short": "07:00",
+    "why": "First guess of 26 Dec 2026: a free hour between the other channels. Compare after 4 weeks and move it on its own numbers."
+  },
+  "host": "pipeline/more_art.py politics",
+  "ready": true,
+  "start": "2027-03-01",
+  "gemini_fallback": false,
+  "ready_note": "On since 28 Dec 2026: the owner saw the first video and chose all ten channels from 4 January 2027, one Short a day. To pause a channel, set ready to false.",
+  "own_voice": {
+    "name": "hotline",
+    "tempo": 1.0
+  },
+  "look": "hoops",
+  "toon": {
+    "style": "newspaper",
+    "theme": {
+      "bg": "#1F3B73",
+      "bg2": "#060F26",
+      "hi": "#FF5147",
+      "cream": "#F6F1E4",
+      "led": "#FF5147",
+      "cap": "#FF5147",
+      "panel": "#17305F",
+      "screen": "#040A1A",
+      "crowd": [
+        "#16305F",
+        "#1F3F7A",
+        "#0F2349",
+        "#2B5296",
+        "#C9CED9",
+        "#0B1B3A"
+      ]
+    },
+    "display": "politics-display.woff2",
+    "host": "host-politics.png",
+    "music": {
+      "band": "newsroom",
+      "tracks": [
+        "music-tension-soft.mp3",
+        "music-inspiring-orchestral.mp3"
+      ],
+      "speed": 1.0
+    },
+    "cuts": [
+      "page-turn",
+      "paper-handle-2",
+      "whoosh-soft"
+    ]
+  },
+  "made": "Date and sources are above. Written without taking a side, drawn for this channel with our own software, read by an AI voice.",
+  "about": "The phone rings, something happened. Red Phone tells you who said what, when, and what comes next. In under a minute, without taking a side.\n\nSummits, wars and talks, elections, deals. And now and then a true story from history that explains today.\n\nHow we work: every video names its date and its sources, and claims that are disputed are called disputed. It's an independent one-person project, made with AI tools, drawn like an old newspaper with my own software and read by an AI voice. It's news and history, not advice. Not affiliated with any government, party or news agency."
+}

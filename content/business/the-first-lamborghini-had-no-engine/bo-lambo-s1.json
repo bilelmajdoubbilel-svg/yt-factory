@@ -1,0 +1,827 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-lambo-s1",
+ "title": "The First LAMBORGHINI Had Bricks, Not an Engine #shorts",
+ "summary": "Ferruccio Lamborghini built tractors and was annoyed by his Ferrari. So he built his own sports car. At its first show in 1963, the engine did not fit, so it was filled with bricks.",
+ "tags": [
+  "lamborghini",
+  "ferrari",
+  "ferruccio lamborghini",
+  "enzo ferrari",
+  "cars",
+  "business stories",
+  "true story"
+ ],
+ "sources": [
+  "The clutch, 10 and 1,000 lire, 'you are a farmer', as told by test driver Valentino Balboni (SlashGear): https://www.slashgear.com/857713/how-an-insult-from-ferraris-founder-led-to-the-birth-of-lamborghini-cars",
+  "Turin 1963, the bricks, the closed hood, the 350 GT (Wikipedia): https://en.wikipedia.org/wiki/Lamborghini_350_GTV"
+ ],
+ "cast": {
+  "fl": {
+   "base": "man",
+   "c1": "#4A6A2E",
+   "leg": "#6B4A2E",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.1
+  },
+  "ef": {
+   "base": "suit",
+   "c1": "#8A1C2C",
+   "tie": "#26232F",
+   "hairc": 5,
+   "glasses": 1,
+   "s": 1.08
+  },
+  "v1": {
+   "base": "woman",
+   "c1": "#E0707A",
+   "skin": 0,
+   "hairc": 2
+  },
+  "v2": {
+   "base": "suit",
+   "c1": "#5A6A8A",
+   "tie": "#F4F6FB",
+   "hairc": 3
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "NO ENGINE.",
+    "white"
+   ],
+   [
+    "BRICKS!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#C98A1E",
+   "#2A1A04"
+  ],
+  "items": [
+   [
+    "scar",
+    {
+     "x": 90,
+     "y": -270,
+     "s": 1.0,
+     "col": "#5AA0D8"
+    }
+   ],
+   [
+    "fl",
+    {
+     "x": -250,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "The first Lamborghini ever has no engine. Under the hood, there are bricks!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C98A1E",
+       "#2A1A04"
+      ]
+     },
+     "hit": "bricks",
+     "snd": [
+      [
+       "cc0:question",
+       "engine",
+       0.7
+      ],
+      [
+       "cc0:dry-thud",
+       "bricks",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "scar",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.25,
+        "col": "#5AA0D8"
+       }
+      ],
+      [
+       "fl",
+       {
+        "x": -330,
+        "y": 20,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "bricks",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "bricks",
+          "shy"
+         ]
+        ]
+       }
+      ],
+      [
+       "brick",
+       {
+        "x": 250,
+        "y": -215,
+        "s": 0.8,
+        "at": "bricks",
+        "drop": 1
+       }
+      ],
+      [
+       "brick",
+       {
+        "x": 330,
+        "y": -215,
+        "s": 0.8,
+        "at": "bricks",
+        "drop": 1
+       }
+      ],
+      [
+       "brick",
+       {
+        "x": 290,
+        "y": -268,
+        "s": 0.8,
+        "at": "bricks",
+        "drop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO ENGINE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "engine",
+        "to": "bricks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BRICKS!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "bricks"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And nobody, was allowed to look! It starts with tractors. Ferruccio Lamborghini makes tractors, and gets rich. So he buys himself a Ferrari.",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "day",
+      "snow": 0
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "rich",
+       0.7
+      ],
+      [
+       "cc0:whoosh-medium-1s",
+       "buys",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "tractor",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 0.95,
+        "to": "buys",
+        "spray": 0
+       }
+      ],
+      [
+       "fl",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "rich",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "rich",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "scar",
+       {
+        "x": [
+         [
+          "buys",
+          900
+         ],
+         [
+          "ferrari",
+          190
+         ]
+        ],
+        "y": 0,
+        "s": 1.0,
+        "col": "#C2322B",
+        "flip": 1,
+        "at": "buys",
+        "roll": 8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRACTORS",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "tractors#2",
+        "to": "buys"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FERRARI!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "ferrari"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "ITALY, AROUND 1960"
+  },
+  {
+   "type": "toon",
+   "narration": "But the clutch breaks. Again, and again! So his own mechanic takes it apart. It's the same part that is in his tractors! At Ferrari, it just costs a hundred times more.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6E7A8A",
+      "floor": "#3A424E"
+     },
+     "hit": [
+      "breaks",
+      "same",
+      "hundred"
+     ],
+     "snd": [
+      [
+       "cc0:error-1",
+       "breaks",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "same",
+       0.8
+      ],
+      [
+       "cc0:coin-drop",
+       "hundred",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "scar",
+       {
+        "x": 180,
+        "y": 0,
+        "s": 0.9,
+        "col": "#C2322B"
+       }
+      ],
+      [
+       "fl",
+       {
+        "x": -270,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "same",
+          "omg"
+         ],
+         [
+          "hundred",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "same",
+          "shock"
+         ],
+         [
+          "hundred",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "gear",
+       {
+        "x": 40,
+        "y": -760,
+        "s": 0.8,
+        "at": "part",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "breaks",
+        "to": "same"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAME PART!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "same",
+        "to": "hundred"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "100X PRICE!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "hundred"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He complains to Enzo Ferrari himself. And the answer, as the story goes: you're a farmer. You drive tractors!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "farmer",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "farmer",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "fl",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "farmer",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "farmer",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ef",
+       {
+        "x": 240,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "farmer",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "farmer",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FARMER!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "farmer"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So Lamborghini says: I'll show you how to make a sports car!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2322B",
+       "#2A0806"
+      ]
+     },
+     "hit": "show",
+     "snd": [
+      [
+       "cc0:stinger-energetic-hit",
+       "show",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "fl",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "show",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "show",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I'LL SHOW YOU!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "show"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1963|Nineteen sixty-three}, the big auto show in Turin. The car is there! But the engine doesn't fit in. So he puts in bricks, and nobody is allowed to open the hood!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": [
+      "bricks",
+      "nobody"
+     ],
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "bricks",
+       0.9
+      ],
+      [
+       "cc0:modal-close",
+       "hood",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "scar",
+       {
+        "x": 100,
+        "y": 0,
+        "s": 1.1,
+        "col": "#5AA0D8"
+       }
+      ],
+      [
+       "fl",
+       {
+        "x": -330,
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "bricks",
+          "push"
+         ],
+         [
+          "nobody",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "bricks",
+          "worry"
+         ],
+         [
+          "nobody",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "brick",
+       {
+        "x": 270,
+        "y": -190,
+        "s": 0.7,
+        "at": "bricks",
+        "drop": 1,
+        "to": "nobody"
+       }
+      ],
+      [
+       "brick",
+       {
+        "x": 340,
+        "y": -190,
+        "s": 0.7,
+        "at": "bricks",
+        "drop": 1,
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DOESN'T FIT",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "fit",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DON'T OPEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It works! People love it, and the real one follows. One insult, one great company. Never laugh at a farmer, because:",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "day",
+      "snow": 0
+     },
+     "hit": "works",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "real",
+       0.8
+      ],
+      [
+       "cc0:success-1",
+       "works",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "scar",
+       {
+        "x": [
+         [
+          "start",
+          -900
+         ],
+         [
+          "real",
+          120
+         ]
+        ],
+        "y": 0,
+        "s": 1.1,
+        "col": "#E8B93A",
+        "roll": 10
+       }
+      ],
+      [
+       "fl",
+       {
+        "x": -300,
+        "y": 20,
+        "s": 1.0,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT WORKS!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "works"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "laugh",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C98A1E",
+       "#2A1A04"
+      ]
+     },
+     "items": [
+      [
+       "scar",
+       {
+        "x": 60,
+        "y": 0,
+        "s": 1.25,
+        "col": "#5AA0D8"
+       }
+      ],
+      [
+       "fl",
+       {
+        "x": -330,
+        "y": 20,
+        "s": 0.98,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-lambo-s1.boardroom.mp3",
+  "words": "bo-lambo-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

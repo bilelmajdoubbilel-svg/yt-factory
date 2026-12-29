@@ -1,0 +1,767 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-eighty-s1",
+ "title": "The World Final. 80 PEOPLE Watching. #shorts",
+ "summary": "At the first League of Legends World Championship in Sweden in 2011, only about eighty people watched the final in front of the stage. In 2018 more than 200 million people watched online.",
+ "tags": [
+  "league of legends",
+  "worlds 2011",
+  "season 1",
+  "fnatic",
+  "xpeke",
+  "dreamhack",
+  "esports history",
+  "lol stories"
+ ],
+ "sources": [
+  "About eighty people, 100,000 dollars, DreamHack in Sweden, xPeke's passport (GGRecon): https://ggrecon.com/articles/season-1-worlds-where-it-all-began",
+  "More than 200 million online in 2018 (NBC News): https://www.nbcnews.com/news/amp/ncna940636",
+  "Fnatic, the first champion (Wikipedia): https://en.wikipedia.org/wiki/League_of_Legends:_Season_1_World_Championship"
+ ],
+ "cast": {
+  "x": {
+   "base": "man",
+   "c1": "#E07A2E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hairc": 0,
+   "s": 1.1
+  },
+  "x2": {
+   "base": "man",
+   "c1": "#E07A2E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 0,
+   "hairc": 1
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#8E5AD8",
+   "skin": 0,
+   "hairc": 2
+  },
+  "f3": {
+   "base": "man",
+   "c1": "#C2322B",
+   "skin": 3,
+   "hairc": 1
+  },
+  "co": {
+   "base": "cop",
+   "s": 1.06,
+   "hat": "cap",
+   "hatc": "#26305E"
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "WORLD FINAL",
+    "yellow"
+   ],
+   [
+    "80 PEOPLE?!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#D8762E",
+   "#331404"
+  ],
+  "items": [
+   [
+    "x",
+    {
+     "x": -180,
+     "pose": "shrug",
+     "face": "shock"
+    }
+   ],
+   [
+    "award",
+    {
+     "x": 200,
+     "y": -265,
+     "s": 1.1
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "It's the final of the world championship. And eighty people are watching. Eighty!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "eighty",
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       0,
+       0.6
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "eighty",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "x",
+       {
+        "x": 0,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "eighty",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "eighty",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FINAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "to": "eighty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "80?!",
+        "x": 0,
+        "y": -1110,
+        "px": 350,
+        "col": "bad",
+        "pop": 1,
+        "at": "eighty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Sweden, {2011|twenty eleven}. League of Legends is still a small game. And its very first world championship takes place in the corner of a computer party.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#3A4A6A",
+      "floor": "#101626"
+     },
+     "snd": [
+      [
+       "cc0:keyboard-typing-3s",
+       0,
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": -210,
+        "y": 0,
+        "s": 0.8,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.8,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "map"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -370,
+        "s": 0.96,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "f3",
+       {
+        "x": 70,
+        "s": 0.96,
+        "pose": "hold",
+        "face": "focus"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "se",
+        "x": 0,
+        "y": -880,
+        "s": 0.6,
+        "pole": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2011",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "2011"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Eight teams. A hundred thousand dollars. And one star is missing! xPeke is stuck at home: trouble with his passport.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "passport",
+     "snd": [
+      [
+       "cc0:coin-drop",
+       "hundred",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "passport",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "co",
+       {
+        "x": -230,
+        "s": 1.06,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "x",
+       {
+        "x": 190,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "missing",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "missing",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$100,000",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "hundred",
+        "to": "missing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PASSPORT!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "passport"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Without him, his team, Fnatic, just barely gets through the first round. Then the door opens. He's here! In time for the playoffs.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "here",
+     "snd": [
+      [
+       "cc0:modal-open",
+       "door",
+       0.8
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "here",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "x2",
+       {
+        "x": -250,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "here",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "here",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "x",
+       {
+        "x": [
+         [
+          "start",
+          620
+         ],
+         [
+          "door",
+          620
+         ],
+         [
+          "here",
+          120
+         ],
+         [
+          "end",
+          120
+         ]
+        ],
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "here",
+          "arms"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I'M HERE!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "here"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And they win the whole thing! The first world champions in history. The applause? It comes from about eighty people. A school class is louder.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A3A6A",
+      "floor": "#1A0E22"
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "win",
+       0.8
+      ],
+      [
+       "cc0:tap",
+       "applause",
+       0.8
+      ],
+      [
+       "cc0:tap",
+       "applause+.5",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "x",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "award",
+       {
+        "x": 30,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": 220,
+        "s": 0.9,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 380,
+        "s": 0.88,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "champions",
+        "to": "applause"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLAP. CLAP.",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "applause"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Seven years later, more than two hundred million people watch the championship online. Two hundred million!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "two",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       0,
+       0.5
+      ],
+      [
+       "crowd",
+       "two",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "x",
+       {
+        "x": 0,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "million",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "million",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "million"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "200,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So if hardly anybody's watching what you do today: don't worry. It started exactly the same way back then:",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:success-chime",
+       "worry",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "f3",
+       {
+        "x": 0,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "worry",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "worry",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KEEP GOING!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "worry"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "exactly",
+     "bg": {
+      "place": "esport"
+     },
+     "items": [
+      [
+       "x",
+       {
+        "x": 0,
+        "s": 1.14,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "jd-eighty-s1.shoutcast.mp3",
+  "words": "jd-eighty-s1.shoutcast.words.json",
+  "tempo": 1.0
+ }
+}

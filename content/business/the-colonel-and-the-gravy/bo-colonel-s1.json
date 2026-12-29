@@ -1,0 +1,773 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-colonel-s1",
+ "title": "A KFC SUED the Colonel. For INSULTING the Gravy! #shorts",
+ "summary": "Harland Sanders sold Kentucky Fried Chicken in 1964 but stayed its face. When he called the gravy wallpaper paste, a KFC restaurant in Kentucky sued him, and lost.",
+ "tags": [
+  "kfc",
+  "colonel sanders",
+  "fried chicken",
+  "business stories",
+  "funny business",
+  "food history",
+  "true story"
+ ],
+ "sources": [
+  "The sale for 2 million dollars, the new recipes, the dinner house, the quotes (Tasting Table): https://www.tastingtable.com/1446327/colonel-sanders-competed-against-kfc-lawsuit/",
+  "The interview, the KFC owner who sued, why the court said no, more than 5,000 restaurants (Chowhound): https://www.chowhound.com/2132880/kfc-colonel-sanders-food-criticism-lawsuit"
+ ],
+ "cast": {
+  "co": {
+   "base": "suit",
+   "c1": "#F1EBDD",
+   "leg": "#F1EBDD",
+   "tie": "#26232F",
+   "hairc": 5,
+   "glasses": 1,
+   "beard": 1,
+   "tash": 1,
+   "s": 1.1
+  },
+  "ow": {
+   "base": "man",
+   "c1": "#C2322B",
+   "skin": 0,
+   "hairc": 3,
+   "hat": "cap",
+   "s": 1.04
+  },
+  "wi": {
+   "base": "woman",
+   "c1": "#7A4AA0",
+   "skin": 0,
+   "hairc": 5,
+   "s": 1.0
+  },
+  "rp": {
+   "base": "woman",
+   "c1": "#3A6A8A",
+   "skin": 1,
+   "hairc": 0,
+   "s": 1.02
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "SUED BY",
+    "white"
+   ],
+   [
+    "HIS OWN KFC",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#B8322B",
+   "#2E0806"
+  ],
+  "items": [
+   [
+    "co",
+    {
+     "x": -190,
+     "pose": "cross",
+     "face": "angry"
+    }
+   ],
+   [
+    "gravy",
+    {
+     "x": 150,
+     "y": -300,
+     "s": 0.78
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A KFC takes its own colonel to court. Because he insulted the gravy!",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "hit": "gravy",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "court",
+       0.9
+      ],
+      [
+       "cc0:question",
+       "gravy",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "co",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "insulted",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "insulted",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ow",
+       {
+        "x": 250,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE GRAVY?!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "gravy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he isn't a cartoon. He's a real man. And his face is on every single bucket!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#B8322B",
+       "#2E0806"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pop-2",
+       "real",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "bucket",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "co",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "face",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "face",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "chbucket",
+       {
+        "x": -280,
+        "y": 0,
+        "s": 0.85,
+        "at": "bucket",
+        "pop": 1
+       }
+      ],
+      [
+       "chbucket",
+       {
+        "x": 290,
+        "y": 0,
+        "s": 0.85,
+        "at": "bucket",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "real",
+        "to": "face"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ON EVERY ONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "every"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Harland Sanders sells his chicken company for two million dollars. But he stays its face. He travels, he visits the restaurants, and he tastes everything!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "two",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "tastes",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 140,
+        "y": -20,
+        "s": 0.95,
+        "label": "CHICKEN",
+        "col": "#B8322B"
+       }
+      ],
+      [
+       "co",
+       {
+        "x": [
+         [
+          "start",
+          -240
+         ],
+         [
+          "travels",
+          -240
+         ],
+         [
+          "tastes",
+          -60
+         ]
+        ],
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "stays",
+          "point"
+         ],
+         [
+          "travels",
+          "walk"
+         ],
+         [
+          "tastes",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "tastes",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": -20,
+        "y": 0,
+        "s": 0.8,
+        "at": "two",
+        "to": "stays",
+        "pop": 1
+       }
+      ],
+      [
+       "drumstick",
+       {
+        "x": 60,
+        "y": -520,
+        "s": 0.8,
+        "at": "tastes",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$2,000,000",
+        "x": 0,
+        "y": -1000,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "two",
+        "to": "stays"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AND TASTES...",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "tastes"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "KENTUCKY, 1964"
+  },
+  {
+   "type": "toon",
+   "narration": "Then the new owners change the recipes. So he tells a newspaper: the mashed potatoes are sludge. And the gravy? Wallpaper paste!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FA8A0",
+      "floor": "#2E4A46"
+     },
+     "hit": "wallpaper",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "newspaper",
+       0.6
+      ],
+      [
+       "cc0:error-1",
+       "sludge",
+       0.8
+      ],
+      [
+       "cc0:stamp-thud",
+       "wallpaper",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 240
+       }
+      ],
+      [
+       "gravy",
+       {
+        "x": 0,
+        "y": -262,
+        "s": 0.95
+       }
+      ],
+      [
+       "co",
+       {
+        "x": -280,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "sludge",
+          "point"
+         ],
+         [
+          "wallpaper",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "wallpaper",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "rp",
+       {
+        "x": 290,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "wallpaper",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "wallpaper",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SLUDGE!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "sludge",
+        "to": "wallpaper"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WALLPAPER PASTE!",
+        "x": 0,
+        "y": -1110,
+        "px": 135,
+        "col": "bad",
+        "pop": 1,
+        "at": "wallpaper"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One restaurant owner has had enough, and sues him. But the colonel wins! Because he complained about all five thousand KFCs. So nobody in particular was insulted.",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "hit": "wins",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "wins",
+       1
+      ],
+      [
+       "cc0:success-1",
+       "wins+.2",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ow",
+       {
+        "x": 280,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "wins",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "wins",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "co",
+       {
+        "x": -270,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "wins",
+          "cheer"
+         ],
+         [
+          "nobody",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "wins",
+          "happy"
+         ],
+         [
+          "nobody",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "gavel",
+       {
+        "x": 0,
+        "y": -160,
+        "s": 0.9,
+        "hit": "wins",
+        "at": "wins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE WINS!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "good",
+        "pop": 1,
+        "at": "wins",
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5,000 KFCs",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "My favorite part? He opens a new place, with his wife's name on the door. It still serves chicken today. And I bet nobody touches the gravy!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "hit": "touches",
+     "snd": [
+      [
+       "cc0:bell-ding",
+       "still",
+       0.8
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "touches",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 0,
+        "y": -20,
+        "s": 1.0,
+        "label": "CLAUDIA'S",
+        "col": "#7A4AA0"
+       }
+      ],
+      [
+       "co",
+       {
+        "x": -330,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "bet",
+          "arms"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "wi",
+       {
+        "x": 330,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "bet",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "bet",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STILL OPEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "still",
+        "to": "bet"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HANDS OFF!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "touches"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-colonel-s1.boardroom.mp3",
+  "words": "bo-colonel-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

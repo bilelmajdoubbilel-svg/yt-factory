@@ -1,0 +1,538 @@
+{
+ "channel": "money",
+ "style": "cinematic",
+ "voice": "af_heart",
+ "id": "ticket-fees",
+ "format": "long",
+ "speed": 1.0,
+ "title": "A Jury Found Ticketmaster Overcharged Fans $1.72",
+ "summary": "In April 2026 a federal jury found that Live Nation and Ticketmaster acted as a monopoly and overcharged concert fans $1.72 a ticket. But ticket fees average far more than that. Here's who gets each slice of the fee, and why a venue can like high fees too.",
+ "intro_chapter": "The $1.72 verdict",
+ "tags": [
+  "ticketmaster",
+  "ticket fees",
+  "live nation",
+  "concert tickets",
+  "why are ticket fees so high",
+  "business model"
+ ],
+ "thumbnail": {
+  "tag": "27%",
+  "top": "IN FEES",
+  "expr": "worried",
+  "prop": "phone"
+ },
+ "open_mood": "curious",
+ "body_mood": "warm",
+ "end_mood": "payoff",
+ "hooks": [
+  {
+   "formula": "Someone Else's Result",
+   "hook": "In April 2026, a jury found Ticketmaster overcharged concert fans. By $1.72 a ticket.",
+   "score": 86,
+   "picked": true
+  },
+  {
+   "formula": "The Question",
+   "hook": "Who actually gets the fee on your concert ticket? Not only Ticketmaster.",
+   "score": 82
+  },
+  {
+   "formula": "Statistic",
+   "hook": "Fees added an average of 27% to tickets in a government review.",
+   "score": 79
+  }
+ ],
+ "sources": [
+  "U.S. GAO, Event Ticket Sales: Market Characteristics and Consumer Protection Issues (GAO-18-347, 2018): in a nongeneralizable sample of events, \"primary and secondary market ticketing companies charged total fees averaging 27 percent and 31 percent, respectively, of the ticket's price\"; some websites disclosed fees \"only after users entered payment information\": https://www.gao.gov/products/gao-18-347",
+  "Congressional Research Service, Tickets for Live Entertainment Events (R48179, updated 22 Apr 2026): fees for 31 events across five primary ticketers ranged from 13% to 58%, average 27% (2018 study); \"some of the revenue obtained from these fees is shared with other entities, such as venues\"; \"venues typically receive the entire 'facility' fee\"; in 2025 Ticketmaster averaged about $8.91 in revenue for each fee-bearing ticket (from Live Nation's 2025 10-K); FTC Trade Regulation Rule on Unfair or Deceptive Fees issued 17 Dec 2024 requires the total price for live-event tickets; DOJ settlement announced by Live Nation 9 Mar 2026 without admission of wrongdoing: https://www.everycrsreport.com/files/2026-04-22_R48179_431e1c13f57808c089533dcde71e4bd6eebfd3b7.html",
+  "NPR via KPBS, 15 Apr 2026: jury finds Live Nation acted as a monopoly and overcharged ticket buyers; DOJ contended Ticketmaster controlled around 80% of concert ticketing in the primary marketplace; Live Nation agreed to cap service fees at certain amphitheatres; Live Nation says it will appeal unfavorable rulings: https://www.kpbs.org/news/2026/04/15/jury-finds-that-live-nation-acted-as-a-monopoly-and-overcharged-ticket-buyers",
+  "Paul, Weiss memo, 20 Apr 2026: the jury found Live Nation and Ticketmaster \"unlawfully monopolized primary ticketing services and amphitheaters\" and that fans were \"overcharged by $1.72 per ticket\" in primary concert ticketing: https://www.paulweiss.com/insights/client-memos/live-nationticketmaster-antitrust-verdict-key-takeaways-from-the-states-jury-trial-win",
+  "Bloomberg Law, May 2026: state attorneys general asked the court to require Live Nation to divest Ticketmaster: https://news.bloomberglaw.com/in-house-counsel/states-seek-live-nation-ticketmaster-breakup-after-antitrust-win"
+ ],
+ "scenes": [
+  {
+   "type": "shot",
+   "world": "street:TICKETS",
+   "narration": "In {April 2026,|April twenty twenty-six,} a jury found that Ticketmaster overcharged concert fans. By {$1.72|a dollar seventy-two} a ticket.",
+   "data": {
+    "elements": [
+     {
+      "kind": "hangtag",
+      "text": "$1.72",
+      "x": 430,
+      "y": 250,
+      "scale": 1.4,
+      "layer": "mid",
+      "cue": "$1.72",
+      "cue2": "overcharged"
+     }
+    ]
+   },
+   "host": {
+    "x": -820,
+    "pose": "hold",
+    "prop": "phone",
+    "enter": {
+     "dx": 700,
+     "t": 0,
+     "dur": 1.4
+    },
+    "acts": [
+     {
+      "t": 0.2,
+      "expr": "happy",
+      "look": 16
+     },
+     {
+      "cue": "overcharged",
+      "expr": "surprised",
+      "look": 20
+     }
+    ]
+   },
+   "cam": [
+    {
+     "t": 0,
+     "x": -200,
+     "y": 10,
+     "z": 1.0
+    },
+    {
+     "t": "end",
+     "x": 80,
+     "y": -10,
+     "z": 1.12,
+     "ease": "sine.inOut"
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "world": "studio",
+   "narration": "A dollar seventy-two sounds small. But the fees on a ticket are usually much bigger than that. So where does the rest of your fee go?",
+   "data": {
+    "lines": [
+     {
+      "text": "Just *$1.72*?",
+      "cue": "dollar"
+     },
+     {
+      "text": "where does the rest go",
+      "cue": "where"
+     }
+    ]
+   },
+   "host": {
+    "acts": [
+     {
+      "t": 0.2,
+      "expr": "thinking"
+     },
+     {
+      "cue": "bigger",
+      "expr": "worried"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "studio",
+   "narration": "By the end, you'll know who gets each slice of that fee. And why the building can like it too.",
+   "data": {
+    "lines": [
+     {
+      "text": "Who gets",
+      "cue": "who"
+     },
+     {
+      "text": "each *slice*",
+      "cue": "slice"
+     }
+    ]
+   }
+  },
+  {
+   "type": "chapter",
+   "world": "stage",
+   "narration": "Part one. The twenty-seven percent add-on.",
+   "data": {
+    "num": "01",
+    "title": "The *27%* add-on"
+   }
+  },
+  {
+   "type": "pricetag",
+   "world": "street:TICKETS",
+   "narration": "When US government auditors looked at a sample of events, fees added an average of {27%|twenty-seven percent} to the ticket price. On resale sites, {31%.|thirty-one percent.}",
+   "data": {
+    "price": "27%",
+    "kicker": "GAO SAMPLE, 2018",
+    "label": "added in *fees*",
+    "cue": "27%",
+    "label_cue": "fees"
+   },
+   "host": {
+    "pose": "hold",
+    "prop": "phone",
+    "acts": [
+     {
+      "t": 0.2,
+      "expr": "thinking"
+     },
+     {
+      "cue": "27%",
+      "expr": "worried"
+     }
+    ]
+   }
+  },
+  {
+   "type": "compare",
+   "world": "stage",
+   "narration": "And that's the average. On the first sale, fees ranged from {13%|thirteen percent} of the ticket to {58%.|fifty-eight percent.}",
+   "data": {
+    "title": "Fees on first-sale tickets",
+    "source": "GAO-18-347, via CRS",
+    "items": [
+     {
+      "label": "Lowest event",
+      "value": 13,
+      "display": "13%",
+      "cue": "13%"
+     },
+     {
+      "label": "Average",
+      "value": 27,
+      "display": "27%",
+      "cue": "ranged"
+     },
+     {
+      "label": "Highest event",
+      "value": 58,
+      "display": "58%",
+      "highlight": true,
+      "cue": "58%"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "aisle",
+   "narration": "And some sites only showed those fees after you typed in your card details.",
+   "data": {
+    "lines": [
+     {
+      "text": "Fees shown",
+      "cue": "fees"
+     },
+     {
+      "text": "*after* your card",
+      "cue": "after"
+     }
+    ]
+   },
+   "host": {
+    "acts": [
+     {
+      "cue": "after",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cta",
+   "world": "street:TICKETS",
+   "narration": "If you like seeing the receipts behind everyday prices, subscribe. New ones every other day.",
+   "data": {
+    "cue": "subscribe"
+   }
+  },
+  {
+   "type": "chapter",
+   "world": "stage",
+   "narration": "Part two. Who gets the fee.",
+   "data": {
+    "num": "02",
+    "title": "Who gets the *fee*"
+   }
+  },
+  {
+   "type": "counter",
+   "world": "stage",
+   "narration": "Start with the ticket company. In {2025,|twenty twenty-five,} Ticketmaster made about {$8.91|eight dollars and ninety-one cents} in revenue on every ticket that carried a fee.",
+   "data": {
+    "value": 8.91,
+    "decimals": 2,
+    "prefix": "$",
+    "suffix": "",
+    "label": "per fee-bearing ticket, 2025",
+    "cue": "$8.91",
+    "source": "CRS, from Live Nation 2025 10-K"
+   }
+  },
+  {
+   "type": "statement",
+   "world": "street:TICKETS",
+   "narration": "But it doesn't keep every cent. Congress's researchers note that part of the fee money is shared with venues. And the facility fee on your receipt usually goes entirely to the venue.",
+   "data": {
+    "lines": [
+     {
+      "text": "Part goes to *the venue*",
+      "cue": "shared"
+     },
+     {
+      "text": "facility fee: *all* of it",
+      "cue": "facility"
+     }
+    ]
+   },
+   "host": {
+    "acts": [
+     {
+      "t": 0.2,
+      "expr": "thinking"
+     },
+     {
+      "cue": "entirely",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "studio",
+   "narration": "So the building that hosts the show has a reason to like high fees too. The fee isn't one company's price. It's a deal between the seller and the stage.",
+   "data": {
+    "lines": [
+     {
+      "text": "The venue *wins* too",
+      "cue": "reason"
+     },
+     {
+      "text": "seller + stage",
+      "cue": "deal"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "world": "stage",
+   "narration": "And when one seller signs most of the big stages, there's little room for a cheaper rival. The Justice Department contended that Ticketmaster controlled around eighty percent of concert ticketing in the primary market.",
+   "data": {
+    "quote": "Ticketmaster controlled *around 80%* of concert ticketing in the primary marketplace.",
+    "who": "U.S. Justice Department's claim",
+    "note": "as reported by NPR, Apr 2026",
+    "cue": "contended"
+   }
+  },
+  {
+   "type": "chapter",
+   "world": "stage",
+   "narration": "Part three. The verdict.",
+   "data": {
+    "num": "03",
+    "title": "The *verdict*"
+   }
+  },
+  {
+   "type": "statement",
+   "world": "street:TICKETS",
+   "narration": "In {2024,|twenty twenty-four,} the Justice Department and dozens of states sued Live Nation, Ticketmaster's owner. In {March 2026,|March twenty twenty-six,} the Justice Department settled, with no admission of wrongdoing.",
+   "data": {
+    "lines": [
+     {
+      "text": "Sued in *2024*",
+      "cue": "2024,"
+     },
+     {
+      "text": "DOJ settled, *2026*",
+      "cue": "settled"
+     }
+    ]
+   },
+   "host": {
+    "acts": [
+     {
+      "cue": "settled",
+      "expr": "thinking"
+     }
+    ]
+   }
+  },
+  {
+   "type": "pricetag",
+   "world": "street:TICKETS",
+   "narration": "The states kept going. And in April, a jury found the company had illegally monopolized ticketing and big amphitheaters, and put the overcharge at {$1.72|a dollar seventy-two} a ticket.",
+   "data": {
+    "price": "$1.72",
+    "kicker": "JURY, APRIL 2026",
+    "label": "overcharge per *ticket*",
+    "cue": "$1.72",
+    "label_cue": "jury"
+   },
+   "host": {
+    "pose": "hold",
+    "prop": "phone",
+    "acts": [
+     {
+      "t": 0.2,
+      "expr": "thinking"
+     },
+     {
+      "cue": "$1.72",
+      "expr": "surprised"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "studio",
+   "narration": "In May, the states asked the court to make Live Nation sell Ticketmaster. Live Nation says it will appeal any ruling against it.",
+   "data": {
+    "lines": [
+     {
+      "text": "Sell *Ticketmaster*?",
+      "cue": "sell"
+     },
+     {
+      "text": "appeal promised",
+      "cue": "appeal"
+     }
+    ]
+   },
+   "host": {
+    "acts": [
+     {
+      "cue": "sell",
+      "expr": "surprised"
+     },
+     {
+      "cue": "appeal",
+      "expr": "worried"
+     }
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "world": "studio",
+   "narration": "So follow your fee. You pay it. The ticket company takes its cut. The venue takes its share. And the part a jury called an overcharge? {$1.72.|A dollar seventy-two.}",
+   "data": {
+    "steps": [
+     {
+      "label": "You pay the fee",
+      "cue": "you"
+     },
+     {
+      "label": "Ticketer's cut",
+      "cue": "ticket"
+     },
+     {
+      "label": "Venue's share",
+      "cue": "venue"
+     },
+     {
+      "label": "$1.72 overcharge",
+      "cue": "jury"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "street:TICKETS",
+   "narration": "One thing did change. Under a federal rule issued in late {2024,|twenty twenty-four,} ticket sites must show the total price, fees included, when they show a price.",
+   "data": {
+    "lines": [
+     {
+      "text": "Total price",
+      "cue": "total"
+     },
+     {
+      "text": "fees *included*",
+      "cue": "fees"
+     }
+    ]
+   },
+   "host": {
+    "pose": "hold",
+    "prop": "phone",
+    "acts": [
+     {
+      "cue": "total",
+      "expr": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "type": "statement",
+   "world": "street:TICKETS",
+   "narration": "So next time the price jumps at checkout, remember: you're not just paying the ticket company. You're paying the building too. Trust me. I'm a price tag.",
+   "data": {
+    "lines": [
+     {
+      "text": "Paying",
+      "cue": "paying"
+     },
+     {
+      "text": "the *building* too",
+      "cue": "building"
+     }
+    ]
+   },
+   "host": {
+    "pose": "hold",
+    "prop": "phone",
+    "acts": [
+     {
+      "cue": "trust",
+      "expr": "happy"
+     }
+    ]
+   }
+  },
+  {
+   "type": "end",
+   "world": "street:TICKETS",
+   "narration": "A dollar seventy-two is what a jury called an overcharge. The rest is the business. Next time: another everyday price, taken apart.",
+   "data": {
+    "lines": [
+     {
+      "text": "*$1.72* overcharge.",
+      "cue": "dollar"
+     },
+     {
+      "text": "The rest: business.",
+      "cue": "rest"
+     }
+    ],
+    "foot": "Sources in the description",
+    "foot_cue": "next"
+   },
+   "host": {
+    "prop": "phone",
+    "pose": "hold",
+    "acts": [
+     {
+      "t": 0.2,
+      "expr": "happy",
+      "look": 14
+     },
+     {
+      "cue": "next",
+      "expr": "proud",
+      "pose": "wave"
+     }
+    ]
+   }
+  }
+ ]
+}

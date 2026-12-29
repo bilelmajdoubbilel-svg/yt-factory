@@ -1,0 +1,902 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-beetle-s1",
+ "title": "He Swapped HALF of DOMINO'S for a Used CAR! #shorts",
+ "summary": "In 1961 James Monaghan left the pizza place he shared with his brother Tom and took the used Volkswagen Beetle. In 1999 Tom sold most of Domino's for about a billion dollars.",
+ "tags": [
+  "dominos pizza",
+  "volkswagen beetle",
+  "tom monaghan",
+  "business stories",
+  "funny business",
+  "worst deal",
+  "true story"
+ ],
+ "sources": [
+  "500 dollars, eight months, the used Beetle, 93 percent for 1 billion dollars (Mental Floss): https://www.mentalfloss.com/food/pizza/50-stake-dominos-pizza-was-once-traded-used-vw-beetle",
+  "The 1959 delivery car, the mailman job, about 500 million dollars for his half (Jalopnik): https://jalopnik.com/this-old-beetle-is-worth-about-a-half-billion-dollars-b-1828207690"
+ ],
+ "cast": {
+  "tm": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "skin": 0,
+   "hairc": 3,
+   "hat": "cap",
+   "s": 1.05
+  },
+  "jm": {
+   "base": "man",
+   "c1": "#D8A03A",
+   "skin": 0,
+   "hairc": 0,
+   "s": 1.05
+  },
+  "ts": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#C2322B",
+   "hairc": 5,
+   "s": 1.08
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "1/2 DOMINO'S",
+    "white"
+   ],
+   [
+    "= 1 USED CAR",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1F6FA8",
+   "#06223A"
+  ],
+  "items": [
+   [
+    "pizza",
+    {
+     "x": -60,
+     "y": -600,
+     "s": 0.62,
+     "eaten": 4
+    }
+   ],
+   [
+    "roundcar",
+    {
+     "x": 20,
+     "y": -275,
+     "s": 0.88
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He gives away half of Domino's Pizza. For a used car!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "hit": "used",
+     "snd": [
+      [
+       "cc0:slide-1",
+       "half",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "used",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "pizza",
+       {
+        "x": -250,
+        "y": -420,
+        "s": 0.8,
+        "eaten": [
+         [
+          "start",
+          0
+         ],
+         [
+          "half",
+          4
+         ]
+        ]
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": -20,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "used",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "used",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "roundcar",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 0.8,
+        "at": "used",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HALF",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "cap",
+        "pop": 1,
+        "at": "half",
+        "to": "used"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "= 1 CAR?!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "used"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And that half will be worth about five hundred million dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1F6FA8",
+       "#06223A"
+      ]
+     },
+     "hit": "five",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "five",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "jm",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "five",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "five",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": -300,
+        "y": 0,
+        "s": 0.8,
+        "at": "five",
+        "pop": 1
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 300,
+        "y": 0,
+        "s": 0.8,
+        "at": "hundred",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$500,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Two brothers, Tom and James, buy a tiny pizza place. Five hundred dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "tom",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "james",
+       0.7
+      ],
+      [
+       "cc0:coin-drop",
+       "five",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 0,
+        "y": -20,
+        "s": 1.0,
+        "label": "PIZZA",
+        "col": "#C2322B"
+       }
+      ],
+      [
+       "tm",
+       {
+        "x": -250,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "arms"
+         ]
+        ],
+        "face": "happy",
+        "at": "tom",
+        "pop": 1
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": 250,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ]
+        ],
+        "face": "happy",
+        "at": "james",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$500",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "MICHIGAN, 1960"
+  },
+  {
+   "type": "toon",
+   "narration": "Tom lives for pizza. James is a mailman. A safe job, and better pay.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C2322B",
+       "#320806"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "mailman",
+       0.7
+      ],
+      [
+       "cc0:coin-drop",
+       "better",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "tm",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": "toss",
+        "face": "happy"
+       }
+      ],
+      [
+       "pizza",
+       {
+        "x": -270,
+        "y": [
+         [
+          0,
+          -1000
+         ],
+         [
+          "pizza",
+          -860
+         ],
+         [
+          "james",
+          -1000
+         ]
+        ],
+        "s": 0.4
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": 230,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "mailman",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "mailman",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "parcel",
+       {
+        "x": 210,
+        "y": -440,
+        "s": 0.8,
+        "at": "mailman",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "After eight months, James wants out. And Tom pays him with the delivery car. A used Beetle!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "hit": "beetle",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       "pays",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "beetle",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "roundcar",
+       {
+        "x": [
+         [
+          "start",
+          900
+         ],
+         [
+          "pays",
+          900
+         ],
+         [
+          "delivery",
+          120
+         ]
+        ],
+        "y": 0,
+        "s": 1.0,
+        "flip": 1,
+        "go": 1
+       }
+      ],
+      [
+       "tm",
+       {
+        "x": -290,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "pays",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "pays",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I'M OUT.",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "wants",
+        "to": "pays"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DEAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "beetle"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "James drives home. Tom stays in the kitchen.",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "day",
+      "snow": 0
+     },
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0.2,
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "roundcar",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "end",
+          420
+         ]
+        ],
+        "y": 0,
+        "s": 0.95,
+        "go": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE, PIZZA!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "home"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Tom opens a second store. A tenth. A hundredth. Thousands of them, all over the world!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1F6FA8",
+       "#06223A"
+      ]
+     },
+     "hit": "thousands",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "second",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "tenth",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "hundredth",
+       0.7
+      ],
+      [
+       "cc0:success-1",
+       "thousands",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "globe",
+       {
+        "x": 0,
+        "y": -420,
+        "s": 1.25
+       }
+      ],
+      [
+       "pizza",
+       {
+        "x": -250,
+        "y": -760,
+        "s": 0.3,
+        "at": "second",
+        "pop": 1
+       }
+      ],
+      [
+       "pizza",
+       {
+        "x": 240,
+        "y": -740,
+        "s": 0.3,
+        "at": "tenth",
+        "pop": 1
+       }
+      ],
+      [
+       "pizza",
+       {
+        "x": -300,
+        "y": -330,
+        "s": 0.3,
+        "at": "hundredth",
+        "pop": 1
+       }
+      ],
+      [
+       "pizza",
+       {
+        "x": 300,
+        "y": -300,
+        "s": 0.3,
+        "at": "thousands",
+        "pop": 1
+       }
+      ],
+      [
+       "pizza",
+       {
+        "x": 0,
+        "y": -420,
+        "s": 0.36,
+        "at": "world",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THOUSANDS!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "thousands"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Thirty-eight years after that deal, he sells almost all of it. For a billion dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "billion",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "billion",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ts",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "billion",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "billion",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "cheque",
+       {
+        "x": 0,
+        "y": -330,
+        "z": 0.95,
+        "a": "$1,000,000,000",
+        "at": "billion",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "38 YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty-eight",
+        "to": "sells"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1 BILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "billion"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The most expensive Beetle of all time! But hey: that night, James was home for dinner.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "dinner",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "expensive",
+       0.7
+      ],
+      [
+       "cc0:success-chime",
+       "dinner",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "house",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "roundcar",
+       {
+        "x": -190,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": 60,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "dinner",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "dinner",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OUCH.",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "expensive",
+        "to": "hey"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DINNER!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "dinner"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-beetle-s1.boardroom.mp3",
+  "words": "bo-beetle-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,910 @@
+{
+ "format": "short",
+ "channel": "cs2",
+ "mood": "drive",
+ "id": "er-nip-s1",
+ "title": "They Won 87 Maps in a Row. Then Came Number 88... #shorts",
+ "summary": "From 2012 to April 2013 the Swedes of Ninjas in Pyjamas won 87 maps in a row at live events in CS:GO. In Kyiv Virtus.pro ended the streak.",
+ "tags": [
+  "counter-strike",
+  "ninjas in pyjamas",
+  "nip",
+  "get_right",
+  "f0rest",
+  "record",
+  "csgo stories"
+ ],
+ "sources": [
+  "87-0, ten live events without losing a map, the line-up, April 2013 (Pley.gg): https://pley.gg/news/how-nip-went-unbeatable-87-0-map-streak",
+  "The first tournaments, two 16-14 escapes, the end in Kyiv (Gfinity): https://www.gfinityesports.com/cs-go/nip-2012-2014-part-1-sovereigns-of-cs-go/",
+  "Still untouched in 2025 (Pley.gg): https://pley.gg/cs2/the-longest-winning-streaks-on-lan-in-cs-history/",
+  "A record that will never be broken (Dexerto): https://www.dexerto.com/csgo/nip-csgo-record-that-will-never-be-broken-1655444"
+ ],
+ "cast": {
+  "n1": {
+   "base": "man",
+   "c1": "#C9A23A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.1
+  },
+  "n2": {
+   "base": "man",
+   "c1": "#C9A23A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.04
+  },
+  "v1": {
+   "base": "man",
+   "c1": "#E07A2E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.1
+  },
+  "v2": {
+   "base": "man",
+   "c1": "#E07A2E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "fc": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "skin": 4,
+   "hairc": 0
+  },
+  "fb": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "87 WINS",
+    "yellow"
+   ],
+   [
+    "THEN...",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2A2F38",
+   "#0A0C10"
+  ],
+  "items": [
+   [
+    "n1",
+    {
+     "x": -200,
+     "pose": "cross",
+     "face": "smug"
+    }
+   ],
+   [
+    "n2",
+    {
+     "x": 200,
+     "pose": "hips",
+     "face": "smug",
+     "s": 1.0
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Ten wins in a row. Thirty. Sixty. Eighty-seven! They can't lose.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "eighty-seven",
+     "snd": [
+      [
+       "cc0:beep-short",
+       "ten",
+       0.9
+      ],
+      [
+       "cc0:beep-short",
+       "thirty",
+       0.9
+      ],
+      [
+       "cc0:beep-short",
+       "sixty",
+       0.9
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "eighty-seven",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -190,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "eighty-seven",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "eighty-seven",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "n2",
+       {
+        "x": 200,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "eighty-seven",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "eighty-seven",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "eighty-seven"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 : 0",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "to": "thirty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "30 : 0",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty",
+        "to": "sixty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "60 : 0",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "sixty",
+        "to": "eighty-seven"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "87 : 0",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "eighty-seven"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the best team in the world is called... Ninjas in Pyjamas. That's not a joke.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "ninjas",
+       1
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "pyjamas",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bed",
+       {
+        "x": 70,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "n1",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "ninjas",
+          "kick"
+         ],
+         [
+          "joke",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "ninjas",
+          "yell"
+         ],
+         [
+          "joke",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NINJAS!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "ninjas",
+        "to": "pyjamas"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IN PYJAMAS!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "pyjamas"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The new Counter-Strike has just come out. Five Swedes team up. First tournament? Won. Second? Won. Ten tournaments, and not one single map lost!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:success-1",
+       "won",
+       0.9
+      ],
+      [
+       "cc0:success-2",
+       "won#2",
+       0.9
+      ],
+      [
+       "cc0:stinger-fanfare-short",
+       "ten",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "flag",
+       {
+        "kind": "se",
+        "x": -430,
+        "y": -560,
+        "s": 0.62
+       }
+      ],
+      [
+       "n1",
+       {
+        "x": -30,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "won",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 290,
+        "y": 0,
+        "s": 0.9,
+        "at": "won",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BRAND-NEW",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "to": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WON!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "won",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 X WON!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "ten"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "SWEDEN, AUGUST 2012"
+  },
+  {
+   "type": "toon",
+   "narration": "Sometimes it's only by a hair. Sixteen to fourteen! They're far behind, everybody thinks: now! And they turn it around anyway.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "turn",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       "behind",
+       0.7
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "turn",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "turn",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "turn",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "v2",
+       {
+        "x": 230,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "turn",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "turn",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "16 : 14",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "sixteen",
+        "to": "now"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOW?!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "now",
+        "to": "turn"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOPE.",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "turn"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And then, number eighty-eight. Virtus.pro. Fourteen to sixteen! Silence. The ninjas have lost. They fight all the way back to the final. Against whom? The same guys! Lost again.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "sixteen",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "eighty-eight",
+       0.9
+      ],
+      [
+       "cc0:downlifter-2s",
+       "sixteen",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "v1",
+       {
+        "x": 230,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "sixteen",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "sixteen",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "n1",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "sixteen",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "sixteen",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO. 88",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "to": "fourteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "14 : 16",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "fourteen",
+        "to": "lost"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "87 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "lost"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "they",
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "fight",
+       0.8
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "same",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -210,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "against",
+          "point"
+         ],
+         [
+          "lost#2",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "lost#2",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "v1",
+       {
+        "x": 230,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "lost#2",
+          "wave"
+         ]
+        ],
+        "face": "smug",
+        "at": "guys",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FINAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "final",
+        "to": "same"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YOU AGAIN?!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "same"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "KYIV, APRIL 2013"
+  },
+  {
+   "type": "toon",
+   "narration": "To this day, nobody's beaten that streak. Eighty-seven wins! And what does everybody ask them about? Number eighty-eight.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-chime",
+       "beaten",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "ask",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "ask",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "ask",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "mic",
+       {
+        "x": 60,
+        "y": -560,
+        "s": 0.7,
+        "at": "ask",
+        "pop": 1
+       }
+      ],
+      [
+       "fb",
+       {
+        "x": 250,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "ask",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RECORD!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "beaten",
+        "to": "ask"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO... NO. 88?",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "ask"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "er-nip-s1.lastround.mp3",
+  "words": "er-nip-s1.lastround.words.json",
+  "tempo": 1.0
+ }
+}

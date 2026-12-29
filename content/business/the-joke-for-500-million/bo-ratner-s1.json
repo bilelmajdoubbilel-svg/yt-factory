@@ -1,0 +1,750 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-ratner-s1",
+ "title": "He Told ONE Joke. It Cost 500 Million. #shorts",
+ "summary": "On 23 April 1991 Gerald Ratner joked about his own jewelry in front of about 6,000 business people. Customers stayed away, and the group lost around 500 million pounds in value.",
+ "tags": [
+  "gerald ratner",
+  "jewelry",
+  "business fails",
+  "worst speech ever",
+  "business stories",
+  "funny business",
+  "true story"
+ ],
+ "sources": [
+  "The speech, 500 million pounds, the chairman, the new name, 'doing a Ratner' (Wikipedia): https://en.wikipedia.org/wiki/Gerald_Ratner",
+  "Royal Albert Hall, the 4.95 pound decanter set, 2,500 shops, half the market, 330 closed (Jeweller Magazine): https://www.jewellermagazine.com/Article/14998/35-Years-on-How-a-killer-punchline-sunk-a-jewellery-juggernaut"
+ ],
+ "cast": {
+  "gr": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#D8262E",
+   "hairc": 0,
+   "s": 1.12
+  },
+  "c1": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  },
+  "c2": {
+   "base": "man",
+   "c1": "#3A6A8A",
+   "skin": 0,
+   "hairc": 3
+  },
+  "ch": {
+   "base": "suit",
+   "c1": "#5A4A3A",
+   "tie": "#E8B93A",
+   "hairc": 5,
+   "glasses": 1,
+   "s": 1.08
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "1 JOKE:",
+    "white"
+   ],
+   [
+    "-500 MILLION",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#7A1F5A",
+   "#1E0616"
+  ],
+  "items": [
+   [
+    "gr",
+    {
+     "x": -190,
+     "pose": "arms",
+     "face": "happy"
+    }
+   ],
+   [
+    "ring",
+    {
+     "x": 210,
+     "y": -460,
+     "s": 1.5
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He tells one single joke. And his company loses five hundred million!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "five",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "joke",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "loses",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "loses",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "loses",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "mic",
+       {
+        "x": 190,
+        "y": -330,
+        "s": 0.7
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "joke",
+        "to": "loses"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-500 MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the joke wasn't about anybody else. It was about his own products!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A1F5A",
+       "#1E0616"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "own",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "own",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "own",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 210,
+        "y": -480,
+        "s": 1.7,
+        "at": "own",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIS OWN?!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "own"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Gerald Ratner sells cheap jewelry. Two thousand five hundred stores, half the market in Britain! And now six thousand business people want to hear his secret.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:coins-clink-sequence",
+       "two",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 140,
+        "y": -20,
+        "s": 0.95,
+        "label": "JEWELRY",
+        "col": "#7A1F5A"
+       }
+      ],
+      [
+       "gr",
+       {
+        "x": -300,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "half",
+          "arms"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2,500 STORES",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "two"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "now",
+     "bg": {
+      "place": "hall"
+     },
+     "snd": [
+      [
+       "crowd",
+       "six",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": 60,
+        "n": 7,
+        "size": 0.62,
+        "gap": 170
+       }
+      ],
+      [
+       "gr",
+       {
+        "x": 0,
+        "y": -330,
+        "s": 0.8,
+        "pose": "wave",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6,000 PEOPLE",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "LONDON, 1991"
+  },
+  {
+   "type": "toon",
+   "narration": "He talks about a carafe with six glasses and a silver tray. For under five pounds! How can you sell that so cheap, people ask. And he says: because it's total crap!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "total",
+     "snd": [
+      [
+       "cc0:coin-drop",
+       "under",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "total",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "carafe",
+       {
+        "x": 130,
+        "y": -20,
+        "s": 0.85
+       }
+      ],
+      [
+       "gr",
+       {
+        "x": -250,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "cheap",
+          "shrug"
+         ],
+         [
+          "because",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "because",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LESS THAN 5!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "under",
+        "to": "because"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT'S CRAP!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "total"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And one more: our earrings are cheaper than a shrimp sandwich. But the sandwich will probably last longer!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C98A1E",
+       "#2A1A04"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "earrings",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "sandwich",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": -240,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "longer",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "longer",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 200,
+        "y": -760,
+        "s": 1.1,
+        "at": "earrings",
+        "pop": 1
+       }
+      ],
+      [
+       "sandwich",
+       {
+        "x": 210,
+        "y": -330,
+        "s": 1.0,
+        "at": "sandwich",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LASTS LONGER!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "longer"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's in all the papers. And the customers think: wait, he's laughing at us! They stay away. Three hundred thirty stores close. And the boss has to go.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:paper-rip",
+       "papers",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "c1",
+       {
+        "x": -240,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "laughing",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "laughing",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 230,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "laughing",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "laughing",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AT US?!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "laughing"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "three",
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "close",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "store",
+       {
+        "x": 170,
+        "y": -20,
+        "s": 0.95,
+        "label": "CLOSED",
+        "col": "#4A4F5E",
+        "dark": 1
+       }
+      ],
+      [
+       "gr",
+       {
+        "x": -280,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "go",
+          "walk"
+         ]
+        ],
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "330 CLOSED",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In Britain, it even became a saying. If your own mouth ruins your company, you're doing a Ratner.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "ratner",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "ratner",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "ch",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "ratner",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "ratner",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "gr",
+       {
+        "x": 230,
+        "s": 1.06,
+        "flip": 1,
+        "pose": "shrug",
+        "face": "shy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RATNER!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "ratner"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-ratner-s1.boardroom.mp3",
+  "words": "bo-ratner-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,826 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-five-s1",
+ "title": "The QUEEN of Chess Lost in 5 Moves. On Purpose! #shorts",
+ "summary": "In February 2017 Hou Yifan, the best woman in chess, lost her last game in Gibraltar on purpose after five moves. She was protesting because she had been paired with seven women in ten rounds.",
+ "tags": [
+  "hou yifan",
+  "gibraltar chess",
+  "queen of chess",
+  "protest",
+  "chess drama",
+  "chess stories",
+  "true story"
+ ],
+ "sources": [
+  "The five moves, 25 minutes late, the smile, the opponent's quote, the record, the apology (ChessBase): https://en.chessbase.com/post/gibraltar-flash",
+  "Seven women in ten rounds, 'come out of machines', the commentator (NPR): https://www.npr.org/sections/thetwo-way/2017/02/03/513259703/in-just-5-moves-grandmaster-loses-and-leaves-chess-world-aghast"
+ ],
+ "cast": {
+  "hy": {
+   "base": "woman",
+   "c1": "#C2322B",
+   "skin": 1,
+   "hairc": 0,
+   "glasses": 1,
+   "long": 2,
+   "s": 1.08
+  },
+  "lb": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#E8B93A",
+   "hairc": 0,
+   "skin": 2,
+   "s": 1.08
+  },
+  "or": {
+   "base": "suit",
+   "c1": "#5A4A3A",
+   "tie": "#5CC8FF",
+   "hairc": 5,
+   "s": 1.06
+  },
+  "cm": {
+   "base": "suit",
+   "c1": "#3A3E4E",
+   "tie": "#3FC46B",
+   "hairc": 3,
+   "s": 1.1
+  },
+  "w1": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "LOST IN 5",
+    "white"
+   ],
+   [
+    "ON PURPOSE!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8A1C4E",
+   "#22040F"
+  ],
+  "items": [
+   [
+    "hy",
+    {
+     "x": -190,
+     "pose": "cross",
+     "face": "smug"
+    }
+   ],
+   [
+    "chessman",
+    {
+     "x": 210,
+     "y": -265,
+     "kind": "q",
+     "col": "#4A4358",
+     "s": 1.25
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "The best woman in chess loses her game after five moves. On purpose!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "purpose",
+     "snd": [
+      [
+       "cc0:question",
+       "five",
+       0.8
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "purpose",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "hy",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "purpose",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "purpose",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "lb",
+       {
+        "x": 230,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "purpose",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "purpose",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 MOVES?!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "five",
+        "to": "purpose"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ON PURPOSE!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "purpose"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Her opponent gets scared. He thinks this must be a trap!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#070A18"
+      ]
+     },
+     "hit": "trap",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "trap",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "lb",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "trap",
+          "shiver"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "trap",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A TRAP?!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "trap"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Hou Yifan wants to play against men, because at the very top, there are only men. But the draw gives her a woman. And another one. And another one. Seven out of ten!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "woman",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "another",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "another#2",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "hy",
+       {
+        "x": -240,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "seven",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "woman",
+          "flat"
+         ],
+         [
+          "seven",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "w1",
+       {
+        "x": 60,
+        "s": 0.94,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy",
+        "at": "woman",
+        "pop": 1
+       }
+      ],
+      [
+       "w1",
+       {
+        "x": 210,
+        "s": 0.94,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy",
+        "c1": "#5A9BD8",
+        "at": "another",
+        "pop": 1
+       }
+      ],
+      [
+       "w1",
+       {
+        "x": 360,
+        "s": 0.94,
+        "flip": 1,
+        "pose": "wave",
+        "face": "happy",
+        "c1": "#3FA05A",
+        "at": "another#2",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 OUT OF 10",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "seven"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "GIBRALTAR, 2017"
+  },
+  {
+   "type": "toon",
+   "narration": "The computer does that, says the organizer. It's unfair, says Hou Yifan.",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "unfair",
+     "snd": [
+      [
+       "cc0:beep-short",
+       "computer",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "unfair",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "or",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "unfair",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "unfair",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "hy",
+       {
+        "x": 220,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "unfair",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "unfair",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COMPUTER!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "computer",
+        "to": "unfair"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "UNFAIR!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "bad",
+        "pop": 1,
+        "at": "unfair"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Last round. She shows up twenty-five minutes late. And she pushes away the very pawns that protect her own king. Beginners learn: never do that! After move five, she gives up. And smiles.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "twenty-five",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "pushes",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "pawns",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "chessboard",
+       {
+        "x": 0,
+        "y": -620,
+        "w": 640,
+        "pos": {
+         "a2": "P",
+         "b2": "P",
+         "c2": "P",
+         "d2": "P",
+         "e2": "P",
+         "f2": "P",
+         "g2": "P",
+         "h2": "P",
+         "a7": "p",
+         "b7": "p",
+         "c7": "p",
+         "d7": "p",
+         "e7": "p",
+         "f7": "p",
+         "g7": "p",
+         "h7": "p",
+         "a1": "R",
+         "b1": "N",
+         "c1": "B",
+         "d1": "Q",
+         "e1": "K",
+         "f1": "B",
+         "g1": "N",
+         "h1": "R",
+         "a8": "r",
+         "b8": "n",
+         "c8": "b",
+         "d8": "q",
+         "e8": "k",
+         "f8": "b",
+         "g8": "n",
+         "h8": "r"
+        },
+        "move": [
+         [
+          "pushes",
+          "g2",
+          "g4"
+         ],
+         [
+          "pawns",
+          "f2",
+          "f3"
+         ]
+        ],
+        "hl": [
+         "e1"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "25 MIN. LATE",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty-five",
+        "to": "pushes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER DO THAT!",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "after",
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "gives",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "hy",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "smiles",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "smiles",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I GIVE UP.",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "gives"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "What is going on? asks the commentator, live. It's the fastest loss of any grandmaster, ever!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "what",
+       0.7
+      ],
+      [
+       "cc0:stinger-sax-short",
+       "fastest",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "cm",
+       {
+        "x": -100,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "fastest",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "fastest",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "mic",
+       {
+        "x": 170,
+        "y": -330,
+        "s": 0.8
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHAT?!",
+        "x": 0,
+        "y": -1110,
+        "px": 305,
+        "col": "cap",
+        "pop": 1,
+        "at": "what",
+        "to": "fastest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A RECORD!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "fastest"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "She apologizes to the fans. But after that, everybody is talking about the draw. The shortest game of the tournament was the loudest.",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "hit": "loudest",
+     "snd": [
+      [
+       "cc0:stinger-win-vibraphone",
+       "loudest",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "hy",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "loudest",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "loudest",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "chessman",
+       {
+        "kind": "q",
+        "x": 220,
+        "y": 0,
+        "s": 1.3,
+        "col": "#4A4358"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SORRY!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "apologizes",
+        "to": "shortest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "5 MOVES.",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "shortest"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-five-s1.gambit.mp3",
+  "words": "mr-five-s1.gambit.words.json",
+  "tempo": 1.0
+ }
+}

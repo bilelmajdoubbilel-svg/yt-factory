@@ -1,0 +1,738 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-bo-s1",
+ "title": "He's the BEST Player in Any Football Game. He's Never Played It! #shorts",
+ "summary": "Bo Jackson is unstoppable in Tecmo Super Bowl. In 2022 he said he has never played it, and that his own copy is still sealed, waiting for his grandson.",
+ "tags": [
+  "bo jackson",
+  "tecmo bowl",
+  "tecmo super bowl",
+  "retro gaming",
+  "nfl",
+  "football games",
+  "sports games"
+ ],
+ "sources": [
+  "Never played it, the copy still in its original packaging, the grandson, the price of sealed copies (Shacknews): https://shacknews.com/article/132788/bo-jackson-tecmo-bowl",
+  "The makers were not aiming for reality (The Ringer): https://www.theringer.com/2016/11/17/nfl/the-legend-of-tecmo-super-bowl-8824647ea94d"
+ ],
+ "cast": {
+  "bo": {
+   "base": "man",
+   "c1": "#2A2C38",
+   "leg": "#8E9BB2",
+   "skin": 4,
+   "hairc": 0,
+   "beard": 1,
+   "s": 1.14
+  },
+  "d1": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#F4F6FB",
+   "skin": 2,
+   "hairc": 1,
+   "s": 1.0
+  },
+  "d2": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.0
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "fb": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "UNSTOPPABLE",
+    "yellow"
+   ],
+   [
+    "NEVER PLAYED",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#7A1F2A",
+   "#1A0408"
+  ],
+  "items": [
+   [
+    "bo",
+    {
+     "x": -190,
+     "pose": "shrug",
+     "face": "smug"
+    }
+   ],
+   [
+    "gamebox",
+    {
+     "x": 205,
+     "y": -270,
+     "s": 0.95
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "In this game, nobody can stop him. And he's never played it. Not even once!",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron"
+     },
+     "hit": "once",
+     "snd": [
+      [
+       "crowd",
+       "nobody",
+       0.6
+      ],
+      [
+       "cc0:question",
+       "once",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": [
+         [
+          "start",
+          -260
+         ],
+         [
+          "him",
+          40
+         ],
+         [
+          "end",
+          60
+         ]
+        ],
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "never",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "never",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "d1",
+       {
+        "x": [
+         [
+          "start",
+          -520
+         ],
+         [
+          "him",
+          -330
+         ]
+        ],
+        "s": 1.0,
+        "pose": "run",
+        "face": "scream",
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOBODY!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "nobody",
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT ONCE?!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "once"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But he's got the game at home. In the box. Still sealed!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "sealed",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "box",
+       0.8
+      ],
+      [
+       "cc0:stinger-energetic-hit",
+       "sealed",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gamebox",
+       {
+        "x": 190,
+        "y": -330,
+        "s": 1.0
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "sealed",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "sealed",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SEALED!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "cap",
+        "pop": 1,
+        "at": "sealed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The game is Tecmo Super Bowl. The player: Bo Jackson. In real life, he's super fast. In the game, he's a cheat code!",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "fast",
+       0.8
+      ],
+      [
+       "cc0:success-3",
+       "cheat",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": [
+         [
+          "start",
+          -200
+         ],
+         [
+          "fast",
+          -40
+         ],
+         [
+          "end",
+          260
+         ]
+        ],
+        "s": 1.14,
+        "pose": "run",
+        "face": "focus"
+       }
+      ],
+      [
+       "d1",
+       {
+        "x": [
+         [
+          "start",
+          -520
+         ],
+         [
+          "fast",
+          -400
+         ],
+         [
+          "end",
+          -330
+         ]
+        ],
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "cheat",
+          "dive"
+         ]
+        ],
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BO!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "bo",
+        "to": "cheat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHEAT CODE!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "cheat"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "USA, 1991"
+  },
+  {
+   "type": "toon",
+   "narration": "Kids ran zigzag across the whole field with him, just to run down the clock. The makers never aimed for reality. It just had to be fun!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "clock",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "fa",
+       {
+        "x": -270,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "fun",
+          "arms"
+         ]
+        ],
+        "face": "scream"
+       }
+      ],
+      [
+       "fb",
+       {
+        "x": 270,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "fun",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "gamepad",
+       {
+        "x": -270,
+        "y": -400,
+        "s": 0.5,
+        "to": "fun"
+       }
+      ],
+      [
+       "gamepad",
+       {
+        "x": 270,
+        "y": -400,
+        "s": 0.5,
+        "to": "fun"
+       }
+      ],
+      [
+       "clock",
+       {
+        "x": 0,
+        "y": -480,
+        "s": 0.8,
+        "spin": 1,
+        "at": "clock"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ZIGZAG!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "zigzag",
+        "to": "reality"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FUN!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "fun"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Three decades later, he's on a talk show. I heard I was good in it, he says. But I've never played it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "never",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "never",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "never",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "never",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I WAS GOOD!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "good",
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER.",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Sealed copies of the game sell for thousands of dollars. And his copy, sealed by its own star? Try to put a price on that!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E5A3A",
+       "#04180C"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "thousands",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gamebox",
+       {
+        "x": 180,
+        "y": -330,
+        "s": 1.0
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "price",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "price",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000s",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "thousands",
+        "to": "price"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$ ??? ",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "price"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But he's not selling. He's saving it for his grandson. Imagine that: your grandpa is the final boss!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "boss",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "boss",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gamebox",
+       {
+        "x": 210,
+        "y": -330,
+        "s": 0.85
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": -150,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "boss",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "boss",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT FOR SALE",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "selling",
+        "to": "boss"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FINAL BOSS!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "boss"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-bo-s1.couch.mp3",
+  "words": "bc-bo-s1.couch.words.json",
+  "tempo": 1.0
+ }
+}

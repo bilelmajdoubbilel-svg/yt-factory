@@ -1,0 +1,852 @@
+{
+ "format": "short",
+ "channel": "lol",
+ "mood": "bright",
+ "id": "jd-ryu-s1",
+ "title": "He Had MORE Health. How Did He LOSE This Duel? #shorts",
+ "summary": "Summer 2013, the Korean final, game five: Ryu and a 17-year-old Faker play the same hero. Ryu has far more health left, and loses the most famous duel in League of Legends.",
+ "tags": [
+  "league of legends",
+  "faker",
+  "ryu",
+  "zed",
+  "faker vs ryu",
+  "kt rolster",
+  "lol stories"
+ ],
+ "sources": [
+  "The duel of 2013, Zed against Zed (Dot Esports): https://dotesports.com/league-of-legends/news/animator-recreates-fakers-famous-zed-outplay-from-2013",
+  "Ryu had the better cards, the backstory (esn.gg): https://esn.gg/league-of-legends/insec-unveils-the-backstory-of-the-legendary-faker-vs-ryu-outplay",
+  "The years after it, the losses to Faker (GosuGamers): https://www.gosugamers.net/lol/news/32735-ryu-the-shadow-of-faker",
+  "Semifinal at the World Championship 2016 with H2k (ESPN): https://africa.espn.com/esports/story/_/id/17854721/2016-league-legends-world-championship-semifinal-preview-h2k-ryu-samsung-galaxy-crown-mid-lane"
+ ],
+ "cast": {
+  "ry": {
+   "base": "man",
+   "c1": "#1C1C22",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "fk": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0,
+   "glasses": 1,
+   "s": 1.1
+  },
+  "n1": {
+   "base": "man",
+   "c1": "#1C1C22",
+   "leg": "#1C1C22",
+   "skin": 1,
+   "hairc": 1,
+   "mask": 1,
+   "s": 1.1
+  },
+  "n2": {
+   "base": "man",
+   "c1": "#8E1620",
+   "leg": "#26232F",
+   "skin": 1,
+   "hairc": 0,
+   "mask": 1,
+   "s": 1.1
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "MORE HEALTH",
+    "white"
+   ],
+   [
+    "HE LOST?!",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#3A2A6B",
+   "#0D0820"
+  ],
+  "items": [
+   [
+    "ry",
+    {
+     "x": -170,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "fk",
+    {
+     "x": 210,
+     "flip": 1,
+     "pose": "point",
+     "face": "smug",
+     "s": 1.0
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He has far more health. He can't lose this duel. And a few seconds later, he's famous forever. For losing!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "losing",
+     "snd": [
+      [
+       "cc0:success-1",
+       "more",
+       0.7
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "losing",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ry",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "losing",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "losing",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "fk",
+       {
+        "x": 210,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "losing",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "losing",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE CAN'T LOSE",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "to": "losing"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE LOST.",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "losing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The final. Two games each, the last one decides. And both stars pick the same hero: Zed, a ninja with a living shadow.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "final",
+       0.7
+      ],
+      [
+       "cc0:clock-tick",
+       "last",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "decides",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ry",
+       {
+        "x": -230,
+        "s": 1.06,
+        "pose": "cross",
+        "face": "angry"
+       }
+      ],
+      [
+       "fk",
+       {
+        "x": 230,
+        "s": 1.04,
+        "flip": 1,
+        "pose": "cross",
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 : 2",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "to": "both"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ZED vs. ZED",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "zed"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "KOREA, SUMMER 2013"
+  },
+  {
+   "type": "toon",
+   "narration": "In black: Ryu. In red: a boy of seventeen, in his first year as a pro. They call him Faker.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3A2A6B",
+       "#0D0820"
+      ]
+     },
+     "items": [
+      [
+       "ry",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RYU",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "boy",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#A61C24",
+       "#1E0406"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "boy",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "fk",
+       {
+        "x": 0,
+        "s": 1.16,
+        "pose": "stand",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE: 17",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Minute thirty-three. Ryu strikes first. Shadow, blade, hit! Faker's finished. Isn't he?",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "hit",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "strikes",
+       1
+      ],
+      [
+       "cc0:whoosh-reverse-1s",
+       "shadow",
+       0.7
+      ],
+      [
+       "cc0:dry-thud",
+       "hit",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": [
+         [
+          "start",
+          -420
+         ],
+         [
+          "strikes",
+          -60
+         ],
+         [
+          "end",
+          -60
+         ]
+        ],
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "strikes",
+          "slap"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "n2",
+       {
+        "x": 200,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hit",
+          "shiver"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "hit",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "33:00",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "to": "strikes"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOT HIM!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "hit"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "No! He's behind him. Slash. Dodge. Shadow. Slash. And Ryu falls over.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "behind",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "behind",
+       1
+      ],
+      [
+       "cc0:dry-thud",
+       "slash",
+       0.9
+      ],
+      [
+       "cc0:whoosh-soft",
+       "dodge",
+       1
+      ],
+      [
+       "cc0:dry-thud",
+       "slash#2",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "falls",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "n1",
+       {
+        "x": -120,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "slap"
+         ],
+         [
+          "behind",
+          "omg"
+         ],
+         [
+          "falls",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "behind",
+          "shock"
+         ],
+         [
+          "falls",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "n2",
+       {
+        "x": [
+         [
+          "start",
+          200
+         ],
+         [
+          "behind",
+          -330
+         ],
+         [
+          "dodge",
+          200
+         ],
+         [
+          "shadow",
+          -330
+         ],
+         [
+          "ryu",
+          240
+         ]
+        ],
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "behind",
+          "slap"
+         ],
+         [
+          "dodge",
+          "dive"
+         ],
+         [
+          "shadow",
+          "slap"
+         ],
+         [
+          "ryu",
+          "arms"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BEHIND YOU!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "behind",
+        "to": "ryu"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "K.O.",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "bad",
+        "pop": 1,
+        "at": "falls"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then the camera shows his face. He just stares. That picture goes around the world, for years.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "stares",
+       0.9
+      ],
+      [
+       "cc0:tick-soft",
+       "picture",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ry",
+       {
+        "x": 0,
+        "s": 1.35,
+        "pose": "stand",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO WORD.",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "to": "years"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOR YEARS",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "years"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nobody tells the rest. Ryu moves to Europe and keeps playing. Three years later, he's in the semifinal of the World Championship!",
+   "shots": [
+    {
+     "bg": {
+      "place": "road",
+      "time": "day",
+      "snow": 0
+     },
+     "items": [
+      [
+       "ry",
+       {
+        "x": -60,
+        "s": 1.12,
+        "pose": "walk",
+        "face": "focus"
+       }
+      ],
+      [
+       "suitcase",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.85
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OFF TO EUROPE",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    },
+    {
+     "at": "three",
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "semifinal",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "semifinal",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ry",
+       {
+        "x": 0,
+        "s": 1.16,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "SEMIFINAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "good",
+        "pop": 1,
+        "at": "semifinal"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In every great highlight, there's a second person. This one just got up again.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:success-chime",
+       "up",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ry",
+       {
+        "x": 0,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "up",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "up",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PERSON NO. 2",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "to": "up"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "RESPECT!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "up"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "jd-ryu-s1.shoutcast.mp3",
+  "words": "jd-ryu-s1.shoutcast.words.json",
+  "tempo": 1.0
+ }
+}

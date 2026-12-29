@@ -1,0 +1,849 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-subs-s1",
+ "title": "PEPSI Got 17 SUBMARINES. True or FALSE? #shorts",
+ "summary": "In 1989 PepsiCo took 17 old submarines and three warships as payment from the Soviet Union. They went to a scrapyard, so the famous story of the Pepsi navy is only half true.",
+ "tags": [
+  "pepsi",
+  "submarines",
+  "soviet union",
+  "myth or fact",
+  "business stories",
+  "funny business",
+  "true story"
+ ],
+ "sources": [
+  "The fair in 1959, vodka for syrup, 17 submarines at 150,000 dollars each, the scrapyard, the joke (History.com): https://www.history.com/articles/pepsi-navy-soviet-submarines"
+ ],
+ "cast": {
+  "kd": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#C2322B",
+   "hairc": 5,
+   "s": 1.1
+  },
+  "so": {
+   "base": "suit",
+   "c1": "#5A5A66",
+   "tie": "#7A1F2A",
+   "hairc": 5,
+   "s": 1.06
+  },
+  "ad": {
+   "base": "suit",
+   "c1": "#3A3E4E",
+   "tie": "#2F6FD0",
+   "hairc": 0,
+   "s": 1.06
+  },
+  "cu": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "A SODA NAVY?",
+    "yellow"
+   ],
+   [
+    "TRUE OR FALSE",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1F5FA8",
+   "#051A34"
+  ],
+  "items": [
+   [
+    "sub",
+    {
+     "x": 70,
+     "y": -420,
+     "s": 0.8,
+     "col": "#5B6B7E"
+    }
+   ],
+   [
+    "cu",
+    {
+     "x": -240,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "A soda company gets seventeen submarines. True or false?",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "hit": "seventeen",
+     "snd": [
+      [
+       "cc0:question",
+       "true",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "sub",
+       {
+        "x": [
+         [
+          "start",
+          -300
+         ],
+         [
+          "end",
+          120
+         ]
+        ],
+        "y": -60,
+        "s": 1.15,
+        "a": "SODA CO."
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "17?!",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "cap",
+        "pop": 1,
+        "at": "seventeen",
+        "to": "true"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRUE? FALSE?",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "true"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "True! And the reason is even crazier. The customer couldn't pay with money!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1F8A4A",
+       "#04240E"
+      ]
+     },
+     "hit": "true",
+     "snd": [
+      [
+       "cc0:success-1",
+       "true",
+       0.8
+      ],
+      [
+       "cc0:error-1",
+       "money",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "kd",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "customer",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "customer",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 280,
+        "y": 0,
+        "s": 0.8,
+        "at": "money",
+        "pop": 1
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 280,
+        "y": -160,
+        "size": 130,
+        "at": "money"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRUE!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "true",
+        "to": "customer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MONEY?!",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "couldn't"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "At a big fair, the leader of the Soviet Union tries a cup of Pepsi. Very refreshing, he says!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "refreshing",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "cup",
+       0.7
+      ],
+      [
+       "cc0:success-chime",
+       "refreshing",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "so",
+       {
+        "x": -170,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "refreshing",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "refreshing",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "kd",
+       {
+        "x": 240,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "soda",
+       {
+        "x": 0,
+        "y": -400,
+        "s": 0.6,
+        "at": "cup",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REFRESHING!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "refreshing"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "MOSCOW, 1959"
+  },
+  {
+   "type": "toon",
+   "narration": "The country wants more. But its money is no good outside. So Pepsi takes something else: vodka!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A1F2A",
+       "#1E0408"
+      ]
+     },
+     "hit": "vodka",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "no",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "vodka",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "so",
+       {
+        "x": -240,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "money",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "money",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "kd",
+       {
+        "x": 250,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "vodka",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "vodka",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bottle",
+       {
+        "x": 0,
+        "y": -20,
+        "s": 1.1,
+        "words": "VODKA",
+        "at": "vodka",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO GOOD!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "bad",
+        "pop": 1,
+        "at": "no",
+        "to": "something"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "VODKA?!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "vodka"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It works for years! Until they drink a billion Pepsis a year. That's more than vodka can pay for.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1F5FA8",
+       "#051A34"
+      ]
+     },
+     "hit": "billion",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       "works",
+       0.6
+      ],
+      [
+       "cc0:success-1",
+       "billion",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "chart",
+       {
+        "x": 0,
+        "y": -520,
+        "s": 1.0,
+        "pts": [
+         0.08,
+         0.14,
+         0.25,
+         0.4,
+         0.62,
+         1
+        ],
+        "from": "start",
+        "till": "billion"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 BILLION!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "billion",
+        "to": "more"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT ENOUGH!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "more"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So the Soviets look around: what else have we got? Old submarines! Seventeen of them, for a hundred and fifty thousand dollars each.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea"
+     },
+     "hit": "submarines",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "submarines",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "seventeen",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "hundred",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ship",
+       {
+        "x": [
+         [
+          "start",
+          -160
+         ],
+         [
+          "submarines",
+          160
+         ]
+        ],
+        "y": -90,
+        "s": 0.95,
+        "to": "submarines"
+       }
+      ],
+      [
+       "sub",
+       {
+        "x": -170,
+        "y": -400,
+        "s": 0.62,
+        "at": "submarines",
+        "pop": 1
+       }
+      ],
+      [
+       "sub",
+       {
+        "x": 190,
+        "y": -210,
+        "s": 0.68,
+        "seed": 2,
+        "at": "seventeen",
+        "pop": 1
+       }
+      ],
+      [
+       "sub",
+       {
+        "x": -150,
+        "y": -20,
+        "s": 0.74,
+        "seed": 4,
+        "at": "them",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HMM...",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "look",
+        "to": "submarines"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "17 SUBS!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "submarines",
+        "to": "hundred"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$150,000 EACH",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "hundred"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "1989"
+  },
+  {
+   "type": "toon",
+   "narration": "The internet says: that made Pepsi a naval superpower! False. The submarines went straight to the scrapyard.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#8A3A1E",
+       "#220A04"
+      ]
+     },
+     "hit": "false",
+     "snd": [
+      [
+       "cc0:error-1",
+       "false",
+       0.9
+      ],
+      [
+       "cc0:impact-wood-light",
+       "scrapyard",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "sub",
+       {
+        "x": 0,
+        "y": [
+         [
+          "start",
+          -300
+         ],
+         [
+          "false",
+          -300
+         ],
+         [
+          "scrapyard",
+          -10
+         ]
+        ],
+        "s": 1.05,
+        "r": [
+         [
+          "start",
+          0
+         ],
+         [
+          "false",
+          0
+         ],
+         [
+          "scrapyard",
+          9
+         ]
+        ],
+        "col": "#8A6A52"
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 0,
+        "y": -420,
+        "size": 190,
+        "at": "scrapyard"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SUPERPOWER!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "superpower",
+        "to": "false"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FALSE!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "false"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But Pepsi's boss gets the best line. He tells the White House: we're disarming the Soviet Union faster than you are!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "faster",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "faster",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "kd",
+       {
+        "x": -210,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "faster",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "faster",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ad",
+       {
+        "x": 240,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "faster",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "faster",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WE'RE FASTER!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "faster"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-subs-s1.boardroom.mp3",
+  "words": "bo-subs-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

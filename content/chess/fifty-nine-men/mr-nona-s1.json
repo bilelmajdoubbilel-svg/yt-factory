@@ -1,0 +1,760 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-nona-s1",
+ "title": "Netflix: She NEVER Faced Men. Reality: 59 of Them! #shorts",
+ "summary": "The Queen's Gambit said that Nona Gaprindashvili never faced men. By 1968 she had played at least 59 of them. She sued Netflix for 5 million dollars, and in 2022 the case was settled.",
+ "tags": [
+  "nona gaprindashvili",
+  "the queen's gambit",
+  "netflix",
+  "women in chess",
+  "lawsuit",
+  "chess stories",
+  "true story"
+ ],
+ "sources": [
+  "The line, at least 59 men by 1968, 28 at once, champion at 20 until 1978, 62 million households, the novel (NPR): https://www.npr.org/2021/09/18/1038442947/nona-gaprindashvili-netflix-lawsuit-chess-queens-gambit",
+  "The judge, the settlement of September 2022 (Chess.com): https://www.chess.com/news/view/netflix-settles-gaprindashvili-queens-gambit-lawsuit"
+ ],
+ "cast": {
+  "no": {
+   "base": "woman",
+   "c1": "#2E6A8A",
+   "skin": 0,
+   "hairc": 0,
+   "s": 1.1
+  },
+  "nn": {
+   "base": "woman",
+   "c1": "#2E6A8A",
+   "skin": 0,
+   "hairc": 5,
+   "s": 1.1
+  },
+  "nf": {
+   "base": "suit",
+   "c1": "#26232F",
+   "tie": "#D8262E",
+   "hairc": 1,
+   "s": 1.08
+  },
+  "ju": {
+   "base": "woman",
+   "c1": "#1C1A26",
+   "leg": "#1C1A26",
+   "skin": 3,
+   "hairc": 0,
+   "glasses": 1,
+   "s": 1.1
+  },
+  "m1": {
+   "base": "suit",
+   "c1": "#5A4A3A",
+   "tie": "#C2322B",
+   "hairc": 3
+  },
+  "m2": {
+   "base": "suit",
+   "c1": "#3A3E4E",
+   "tie": "#F2B632",
+   "hairc": 5,
+   "glasses": 1
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "NETFLIX: 0 MEN",
+    "white"
+   ],
+   [
+    "REALITY: 59",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#8A1C1C",
+   "#1E0404"
+  ],
+  "items": [
+   [
+    "nn",
+    {
+     "x": -180,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "tv",
+    {
+     "x": 230,
+     "y": -430,
+     "s": 0.42
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "Netflix says: this woman has never played against men. She'd already played fifty-nine of them!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "hit": "fifty-nine",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "never",
+       0.8
+      ],
+      [
+       "cc0:stinger-energetic-hit",
+       "fifty-nine",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "tv",
+       {
+        "x": 170,
+        "y": -560,
+        "s": 0.62,
+        "view": {
+         "bg": {
+          "place": "chesshall"
+         },
+         "items": [
+          [
+           "no",
+           {
+            "x": 0,
+            "s": 1.0,
+            "pose": "think",
+            "face": "focus"
+           }
+          ]
+         ]
+        }
+       }
+      ],
+      [
+       "nn",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "fifty-nine",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "fifty-nine",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 MEN?!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "never",
+        "to": "fifty-nine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "59!!!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "fifty-nine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And twenty-eight of those, at the same time!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "one": 1,
+     "hit": "same",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "twenty-eight",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "m1",
+       {
+        "x": -370,
+        "y": -60,
+        "s": 0.84,
+        "pose": "think",
+        "face": "worry"
+       }
+      ],
+      [
+       "m2",
+       {
+        "x": 370,
+        "y": -60,
+        "s": 0.84,
+        "flip": 1,
+        "pose": "think",
+        "face": "worry"
+       }
+      ],
+      [
+       "no",
+       {
+        "x": 0,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "same",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "same",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "28 AT ONCE!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "twenty-eight"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nona Gaprindashvili comes from Georgia. The country, not the state. At twenty, she's world champion. And she stays it for sixteen years!",
+   "shots": [
+    {
+     "bg": {
+      "place": "chesshall"
+     },
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       "world",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "no",
+       {
+        "x": -180,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "world",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "world",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 1.0,
+        "at": "world",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 20",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty",
+        "to": "sixteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "16 YEARS!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "sixteen"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "1962"
+  },
+  {
+   "type": "toon",
+   "narration": "Then comes The Queen's Gambit. Sixty-two million homes are watching. And in the last episode, somebody says: Nona has never faced men.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "never",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "sixty-two",
+       0.7
+      ],
+      [
+       "cc0:glitch-soft-1",
+       "never",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "sofa",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.2
+       }
+      ],
+      [
+       "nn",
+       {
+        "x": 0,
+        "y": -30,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "never",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "never",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "62 MILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "sixty-two",
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EXCUSE ME?!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Nona is eighty by now. But she's never been afraid of an opponent. She sues Netflix. For five million dollars!",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "hit": "five",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "sues",
+       0.9
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "five",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "nn",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "five",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "five",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "nf",
+       {
+        "x": 230,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "five",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "five",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGE 80",
+        "x": 0,
+        "y": -1110,
+        "px": 275,
+        "col": "cap",
+        "pop": 1,
+        "at": "eighty",
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$5,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "five"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Come on, it's just fiction, says Netflix. But the woman is real, says the judge. In the end, they settle. For how much? Secret!",
+   "shots": [
+    {
+     "bg": {
+      "place": "court"
+     },
+     "hit": "real",
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       "real",
+       1
+      ],
+      [
+       "cc0:question",
+       "secret",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "nf",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "real",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "real",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ju",
+       {
+        "x": 220,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "real",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "real",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHE'S REAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "real",
+        "to": "secret"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHHH!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "secret"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the best part: in the book behind the show, it's correct! Somebody changed that one line. Probably the most expensive line in the whole script.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-bell",
+       "correct",
+       0.8
+      ],
+      [
+       "cc0:coins-handful-1",
+       "expensive",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "book",
+       {
+        "x": 150,
+        "y": -430,
+        "s": 0.34
+       }
+      ],
+      [
+       "nn",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "expensive",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "expensive",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT WAS RIGHT!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "correct",
+        "to": "somebody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 LINE = $$$",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "expensive"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-nona-s1.gambit.mp3",
+  "words": "mr-nona-s1.gambit.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,58 @@
+name: stats
+
+# Weekly numbers for Claude's Monday run (which starts at 19:23 UTC). Public numbers are printed here;
+# private ones (watch time, retention) go only to the owner's Google Drive (config/stats.json).
+on:
+  schedule:
+    - cron: "47 17 * * 1"   # Mondays 17:47 UTC
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "a public key (PEM, base64): the private numbers come back in the log, locked for that key's owner"
+        default: ""
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests google-auth
+      - name: Pull channel and video numbers
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_1: ${{ secrets.YT_REFRESH_TOKEN_1 }}
+          YT_REFRESH_TOKEN_2: ${{ secrets.YT_REFRESH_TOKEN_2 }}
+          YT_REFRESH_TOKEN_3: ${{ secrets.YT_REFRESH_TOKEN_3 }}
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
+          SPORT_TOKEN_2: ${{ secrets.SPORT_TOKEN_2 }}
+          SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
+          SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
+          SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN6 }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN7 }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN8 }}
+          TOKEN_CHESS: ${{ secrets.TOKEN9 }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN10 }}
+          TOKEN_LOL: ${{ secrets.TOKEN11 }}
+          TOKEN_CS2: ${{ secrets.TOKEN12 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN13 }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN14 }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN15 }}
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}
+          KEY: ${{ inputs.key }}
+        run: |
+          if [ -z "$KEY" ]; then python pipeline/stats.py; exit; fi
+          python pipeline/stats.py --local "$RUNNER_TEMP/s"
+          cd "$RUNNER_TEMP" && echo "$KEY" | base64 -d > pub.pem && openssl rand -hex 32 > pass
+          echo "LOCKED-KEY $(openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in pass | base64 -w0)"
+          gzip -9c s/stats-network.json | openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:pass | base64 -w900 | sed 's/^/LOCKED-DATA /'
+          rm -rf s pass

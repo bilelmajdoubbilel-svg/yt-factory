@@ -1,0 +1,784 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-kodak-s1",
+ "title": "He Invented the DIGITAL CAMERA. His Boss Said: No! #shorts",
+ "summary": "In 1975 Kodak engineer Steve Sasson built the first digital camera out of spare parts. Kodak never sold it because it lived from film. The patent earned billions, and in 2012 the company went bankrupt.",
+ "tags": [
+  "kodak",
+  "digital camera",
+  "steve sasson",
+  "inventions",
+  "business fails",
+  "business stories",
+  "true story"
+ ],
+ "sources": [
+  "The size of a toaster, the used parts bin, the cassette, 100 by 100 pixels (PetaPixel): https://petapixel.com/how-steve-sasson-invented-the-digital-camera/",
+  "23 seconds, the television quote, the 1989 camera, billions until 2007, bankrupt in 2012 (New York Times via Yahoo Finance): https://finance.yahoo.com/news/man-invented-digital-camera-1975-210632789.html"
+ ],
+ "cast": {
+  "ss": {
+   "base": "man",
+   "c1": "#F4F6FB",
+   "leg": "#6B4A2E",
+   "skin": 0,
+   "hairc": 1,
+   "beard": 1,
+   "glasses": 1,
+   "s": 1.1
+  },
+  "bo": {
+   "base": "suit",
+   "c1": "#3A3E4E",
+   "tie": "#F2B632",
+   "hairc": 5,
+   "s": 1.1
+  },
+  "b2": {
+   "base": "suit",
+   "c1": "#6B4A2E",
+   "tie": "#C2322B",
+   "hairc": 0,
+   "s": 1.04
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "DIGITAL CAMERA",
+    "yellow"
+   ],
+   [
+    "BOSS: NO.",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#C98A1E",
+   "#2A1604"
+  ],
+  "items": [
+   [
+    "protocam",
+    {
+     "x": 190,
+     "y": -300,
+     "s": 0.85
+    }
+   ],
+   [
+    "ss",
+    {
+     "x": -190,
+     "pose": "point",
+     "face": "happy"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He invents the digital camera. And his bosses say: nobody wants that!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "nobody",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "digital",
+       0.7
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "nobody",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ss",
+       {
+        "x": -250,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "nobody",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "nobody",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "protocam",
+       {
+        "x": -10,
+        "y": -420,
+        "s": 0.55
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": 250,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "nobody",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "nobody",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WOW!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "digital",
+        "to": "nobody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO THANKS.",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "There's just one tiny problem. His company makes its money with film!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#C98A1E",
+       "#2A1604"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "money",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "film",
+          "arms"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.1,
+        "at": "money",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KODAK",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "company",
+        "to": "film"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "= FILM",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "film"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Steve Sasson is a young engineer. With a used lens and a cassette recorder, he builds a thing as big as a toaster. It takes pictures without film!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6E8A9A",
+      "floor": "#2E3E48"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:drop-item",
+       "used",
+       0.8
+      ],
+      [
+       "cc0:success-3",
+       "pictures",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 170,
+        "y": 0,
+        "w": 520,
+        "h": 230
+       }
+      ],
+      [
+       "bucket",
+       {
+        "x": 60,
+        "y": -250,
+        "s": 0.6,
+        "to": "builds"
+       }
+      ],
+      [
+       "protocam",
+       {
+        "x": 180,
+        "y": -252,
+        "s": 0.85,
+        "at": "builds",
+        "pop": 1
+       }
+      ],
+      [
+       "ss",
+       {
+        "x": -240,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "builds",
+          "point"
+         ],
+         [
+          "pictures",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "pictures",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SPARE PARTS",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "used",
+        "to": "toaster"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO FILM!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "without"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "NEW YORK STATE, 1975"
+  },
+  {
+   "type": "toon",
+   "narration": "One photo needs twenty-three seconds to save. In black and white. Your phone has almost five thousand times more pixels. But this was the first!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#070A18"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "twenty-three",
+       0.8
+      ],
+      [
+       "cc0:success-bell",
+       "first",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "protocam",
+       {
+        "x": -190,
+        "y": -120,
+        "s": 0.95
+       }
+      ],
+      [
+       "smart",
+       {
+        "x": 250,
+        "y": -360,
+        "z": 0.95,
+        "s": "",
+        "at": "phone",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "23 SECONDS",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty-three",
+        "to": "phone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "x 5,000",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "five",
+        "to": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "first"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The bosses ask: who wants to look at photos on a TV? Fourteen years later, he builds a real one, with a memory card. Again: no! That would hurt the film business.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "no",
+     "snd": [
+      [
+       "cc0:question",
+       "tv",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "no",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "b2",
+       {
+        "x": 300,
+        "s": 1.0,
+        "flip": 1,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "bo",
+       {
+        "x": 100,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "no",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "no",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "ss",
+       {
+        "x": -270,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "no",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ON A TV?!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "tv",
+        "to": "fourteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1989",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "fourteen",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO. AGAIN.",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The patent earns them billions. Until it runs out. Five years later, Kodak is bankrupt.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#7A1F2A",
+       "#1A0608"
+      ]
+     },
+     "hit": "bankrupt",
+     "snd": [
+      [
+       "cc0:coins-handful-1",
+       "billions",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "bankrupt",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "bankrupt",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "bankrupt",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 210,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          1.2
+         ],
+         [
+          "runs",
+          1.2
+         ],
+         [
+          "runs+.8",
+          0.35
+         ]
+        ],
+        "to": "bankrupt"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BILLIONS!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "billions",
+        "to": "bankrupt"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANKRUPT",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "bankrupt"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They had the future in their hands. And they put it in a drawer. That camera never saw the light of day, he says.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "drawer",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "ss",
+       {
+        "x": -180,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "drawer",
+          "shrug"
+         ]
+        ],
+        "face": "sad"
+       }
+      ],
+      [
+       "protocam",
+       {
+        "x": 165,
+        "y": -330,
+        "s": 0.75,
+        "to": "drawer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE FUTURE",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "future",
+        "to": "drawer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER SOLD",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-kodak-s1.boardroom.mp3",
+  "words": "bo-kodak-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,953 @@
+{
+ "format": "short",
+ "channel": "valorant",
+ "mood": "cold",
+ "id": "ot-toast-s1",
+ "title": "He Paid $1 Million for a Team. It Lost 11 in a ROW. #shorts",
+ "summary": "In January 2023 the streamer Disguised Toast put 500,000 dollars into his own Valorant team. It went on a run of eleven defeats, and his accountant told him he was on course for a million in costs.",
+ "tags": [
+  "valorant",
+  "disguised toast",
+  "dsg",
+  "esports team",
+  "esports money",
+  "streamer",
+  "valorant stories"
+ ],
+ "sources": [
+  "500,000 dollars, the 0-11 run, the empty revenue column, 'either broke or going broke' (PC Gamer): https://pcgamer.com/the-streamer-who-spent-dollar1m-on-an-esports-team-says-esports-is-a-terrible-business-everyone-is-losing-a-lot-of-money",
+  "Seven defeats and the doubts about his decision making (PC Gamer): https://pcgamer.com/streamer-whose-esports-team-just-ate-7-losses-in-a-row-i-have-been-having-a-lot-of-doubts-about-my-decision-making"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "$1,000,000",
+    "yellow"
+   ],
+   [
+    "0 : 11",
+    "red"
+   ]
+  ],
+  "colors": [
+   "#C2322B",
+   "#2A0608"
+  ],
+  "items": [
+   [
+    "to",
+    {
+     "x": -190,
+     "pose": "omg",
+     "face": "scream"
+    }
+   ],
+   [
+    "moneybag",
+    {
+     "x": 200,
+     "y": -265,
+     "s": 0.95
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "to": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0,
+   "glasses": 1,
+   "s": 1.12
+  },
+  "p1": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0
+  },
+  "p2": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1
+  },
+  "p3": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0
+  },
+  "ac": {
+   "base": "suit",
+   "c1": "#4A4F5E",
+   "tie": "#3FA05A",
+   "hairc": 3,
+   "glasses": 1,
+   "s": 1.1
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He spends a million dollars on a gaming team. And the team loses eleven games in a row!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "loses",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "million",
+       0.9
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "loses",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": -210,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "loses",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "loses",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "p1",
+       {
+        "x": 110,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "loses",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "loses",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 340,
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "loses",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "loses",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "to": "loses"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 11",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "bad",
+        "pop": 1,
+        "at": "loses"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then his accountant shows him everything he's earned with it. The page is empty!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:question",
+       "empty",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ac",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "empty",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "empty",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "to",
+       {
+        "x": 230,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "empty",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "empty",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 0.62,
+        "lines": 0
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "INCOME: ...",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "earned",
+        "to": "empty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$0",
+        "x": 0,
+        "y": -1110,
+        "px": 345,
+        "col": "bad",
+        "pop": 1,
+        "at": "empty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Disguised Toast is a famous streamer. And he thinks: I'll get my own team! In Valorant. That costs him half a million dollars.",
+   "when": "JANUARY 2023",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:coins-handful-1",
+       "half",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 0.9,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "aim"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "to",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "own",
+          "point"
+         ],
+         [
+          "costs",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "own",
+          "smug"
+         ],
+         [
+          "costs",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MY OWN TEAM!",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "cap",
+        "pop": 1,
+        "at": "own",
+        "to": "costs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-$500,000",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "half"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And then they start losing. Once. Twice. Seven times in a row! He admits: I have a lot of doubts about my decision making.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "once",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "twice",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "seven",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "p1",
+       {
+        "x": -330,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "losing",
+          "sad"
+         ]
+        ],
+        "face": "sad",
+        "to": "admits"
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 0,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "twice",
+          "cover"
+         ]
+        ],
+        "face": "sad",
+        "to": "admits"
+       }
+      ],
+      [
+       "p3",
+       {
+        "x": 330,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "seven",
+          "sad"
+         ]
+        ],
+        "face": "sad",
+        "to": "admits"
+       }
+      ],
+      [
+       "to",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "doubts",
+          "cover"
+         ]
+        ],
+        "face": "worry",
+        "at": "admits"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "once",
+        "to": "twice"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 2",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "twice",
+        "to": "seven"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 7",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "seven",
+        "to": "admits"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HMM...",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "doubts"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And what does he do now? He buys a second team. In a different game!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "second",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "second",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": -150,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "second",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "second",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "ac",
+       {
+        "x": 250,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "second",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "second",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOP?",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "now",
+        "to": "second"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONE MORE!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "second"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "By June, he's on course for a million. That's twice as much as planned! And the income? There's just nothing there, says the accountant.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:calculator-keys",
+       "course",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "nothing",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "ac",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "nothing",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "nothing",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "to",
+       {
+        "x": 200,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "twice",
+          "omg"
+         ],
+         [
+          "nothing",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "twice",
+          "shock"
+         ],
+         [
+          "nothing",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$1,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "million",
+        "to": "twice"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "X 2",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "bad",
+        "pop": 1,
+        "at": "twice",
+        "to": "income"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING.",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "nothing"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "His verdict: all the teams in North America are either broke, or going broke. Well. At least he isn't losing alone.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "snd": [
+      [
+       "cc0:coin-drop",
+       "broke",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": -150,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "least",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "least",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 230,
+        "y": 0,
+        "s": "BROKE",
+        "at": "broke"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKE.",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "cap",
+        "pop": 1,
+        "at": "broke",
+        "to": "going"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ALMOST BROKE.",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "going",
+        "to": "well"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHEERS!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "good",
+        "pop": 1,
+        "at": "alone"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "ot-toast-s1.sidearm.mp3",
+  "words": "ot-toast-s1.sidearm.words.json",
+  "tempo": 1.0
+ }
+}

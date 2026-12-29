@@ -1,0 +1,844 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-final-s1",
+ "title": "He Scored in the WORLD CUP FINAL. Then the Loser Dance! #shorts",
+ "summary": "In the 2018 World Cup final, Antoine Griezmann scored a penalty for France and celebrated with Take the L, a dance from Fortnite. Fans did not agree about it.",
+ "tags": [
+  "fortnite",
+  "griezmann",
+  "world cup 2018",
+  "take the l",
+  "france croatia",
+  "fortnite dance",
+  "soccer celebration",
+  "fortnite stories"
+ ],
+ "sources": [
+  "The penalty for 2-1, Take the L, the split reactions (CBS Sports): https://www.cbssports.com/soccer/news/fortnite-dance-meets-2018-world-cup-final-after-frances-antoine-griezmann-scores-penalty-kick-goal-vs-croatia",
+  "The same dance against Argentina (Kotaku): https://kotaku.com/world-cup-player-celebrates-goal-with-rude-fortnite-emo-1827611832",
+  "The video referee and the penalty (Sports Illustrated): https://www.si.com/soccer/2018/07/15/france-croatia-world-cup-final-penalty-kick-var-video"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "WORLD CUP",
+    "white"
+   ],
+   [
+    "LOSER DANCE!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2E9E4E",
+   "#06230E"
+  ],
+  "items": [
+   [
+    "gr",
+    {
+     "x": -170,
+     "pose": "cheer",
+     "face": "smug"
+    }
+   ],
+   [
+    "ball",
+    {
+     "x": 170,
+     "y": -300,
+     "s": 1.4,
+     "kind": "soccer"
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "gr": {
+   "base": "sc-blue",
+   "c1": "#22408F",
+   "leg": "#F4F6FB",
+   "sock": "#D8262B",
+   "sock2": "#22408F",
+   "num": "7",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.08
+  },
+  "cr": {
+   "base": "sc-red",
+   "c1": "#E23B3B",
+   "leg": "#F4F6FB",
+   "num": "10",
+   "numc": "#26305E",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.04
+  },
+  "ref": {
+   "base": "sc-ref",
+   "skin": 4,
+   "hairc": 1,
+   "s": 1.04
+  },
+  "ki": {
+   "base": "kid",
+   "c1": "#5B3FB0",
+   "skin": 1,
+   "hairc": 0
+  },
+  "da": {
+   "base": "man",
+   "c1": "#4A6A2E",
+   "skin": 0,
+   "hairc": 5,
+   "s": 1.06
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He scores in the World Cup final. And how does he celebrate? With the loser dance from Fortnite!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "hit": [
+      "scores",
+      "loser"
+     ],
+     "snd": [
+      [
+       "crowd",
+       "scores",
+       0.7
+      ],
+      [
+       "cc0:stinger-steel-drums-short",
+       "loser",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "celebrate",
+          "hips"
+         ],
+         [
+          "loser",
+          "phone"
+         ],
+         [
+          "dance",
+          "kick"
+         ],
+         [
+          "dance+.3",
+          "phone"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "celebrate",
+          "smug"
+         ],
+         [
+          "loser",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "scores",
+        "to": "loser"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOSER!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "bad",
+        "pop": 1,
+        "at": "loser"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And some people, are furious! France against Croatia, one to one. The referee watches the video. Penalty for France!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "hit": "penalty",
+     "snd": [
+      [
+       "cc0:question",
+       "video",
+       0.6
+      ],
+      [
+       "whistle",
+       "penalty",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "cr",
+       {
+        "x": -300,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "penalty",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "penalty",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "ref",
+       {
+        "x": 60,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "video",
+          "eyes"
+         ],
+         [
+          "penalty",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "video",
+          "focus"
+         ],
+         [
+          "penalty",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "penalty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PENALTY!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "penalty"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "JULY 2018"
+  },
+  {
+   "type": "toon",
+   "narration": "Antoine Griezmann takes the ball. The whole world holds its breath. He walks up, slowly, and shoots.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       "breath",
+       0.6
+      ],
+      [
+       "cc0:dry-thud",
+       "shoots",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": [
+         [
+          "start",
+          -240
+         ],
+         [
+          "walks",
+          -240
+         ],
+         [
+          "shoots",
+          -60
+         ],
+         [
+          "end",
+          -40
+         ]
+        ],
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "walks",
+          "walk"
+         ],
+         [
+          "shoots",
+          "kick"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "x": [
+         [
+          "start",
+          120
+         ],
+         [
+          "shoots",
+          120
+         ],
+         [
+          "shoots+.5",
+          620
+         ]
+        ],
+        "y": [
+         [
+          "start",
+          -46
+         ],
+         [
+          "shoots",
+          -46
+         ],
+         [
+          "shoots+.5",
+          -420
+         ]
+        ],
+        "s": 0.9,
+        "kind": "soccer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHHH...",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "breath",
+        "to": "shoots"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Goal! And then he puts an L on his forehead and kicks his legs. Gamers know this dance: take the L.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "l",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": 0,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "l",
+          "phone"
+         ],
+         [
+          "kicks",
+          "kick"
+         ],
+         [
+          "legs",
+          "phone"
+         ],
+         [
+          "gamers",
+          "kick"
+         ],
+         [
+          "know",
+          "phone"
+         ],
+         [
+          "dance",
+          "kick"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "l",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "to": "l"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "L",
+        "x": 300,
+        "y": -900,
+        "px": 420,
+        "col": "bad",
+        "pop": 1,
+        "at": "l",
+        "to": "gamers"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TAKE THE L",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "gamers"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "L like loser! In the game, you dance it over somebody you've just beaten. It's meant to hurt.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "time": "dusk"
+     },
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "loser",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 80,
+        "w": 640,
+        "h": 190,
+        "col": "#F2D38A"
+       }
+      ],
+      [
+       "patch",
+       {
+        "x": 0,
+        "y": 50,
+        "w": 590,
+        "h": 150,
+        "col": "#5DB04A"
+       }
+      ],
+      [
+       "ki",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "phone"
+         ],
+         [
+          "dance",
+          "kick"
+         ],
+         [
+          "over",
+          "phone"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "da",
+       {
+        "x": 230,
+        "s": 0.95,
+        "flip": 1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "L = LOSER",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "loser"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Some viewers are furious: so disrespectful! Others laugh: that's just the game. And France? World champion!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A5A3A",
+      "floor": "#3A2A18"
+     },
+     "to": "france",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "furious",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "da",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "furious",
+          "yell"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "ki",
+       {
+        "x": 240,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "laugh",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "laugh",
+          "happy"
+         ]
+        ],
+        "at": "others"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "disrespectful",
+        "to": "others"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "laugh"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "france",
+     "bg": {
+      "place": "pitch"
+     },
+     "hit": "champion",
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "france",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": 0,
+        "s": 1.14,
+        "pose": "lift",
+        "face": "scream"
+       }
+      ],
+      [
+       "wcup",
+       {
+        "x": 0,
+        "y": -900,
+        "s": 1.0
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "france"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And it wasn't even the first time. He'd already done it, against Argentina. Because that's just what he does:",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "done",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gr",
+       {
+        "x": -60,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "done",
+          "phone"
+         ],
+         [
+          "against",
+          "kick"
+         ],
+         [
+          "argentina",
+          "phone"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "flag",
+       {
+        "kind": "ar",
+        "x": 150,
+        "y": -560,
+        "s": 0.5,
+        "at": "argentina"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "done"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "because",
+     "bg": {
+      "place": "pitch"
+     },
+     "items": [
+      [
+       "gr",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": "run",
+        "face": "yell"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "sc-final-s1.dropin.mp3",
+  "words": "sc-final-s1.dropin.words.json",
+  "tempo": 1.0
+ }
+}

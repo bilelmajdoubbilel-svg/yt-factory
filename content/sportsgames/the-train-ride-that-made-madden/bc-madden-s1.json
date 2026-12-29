@@ -1,0 +1,775 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-madden-s1",
+ "title": "He Said NO to EA Stock. It Went Up NINE TIMES! #shorts",
+ "summary": "In 1984 EA's founder met John Madden on a train and offered him a football game with seven players a side. Madden insisted on eleven, waited four years, and turned down the company's stock.",
+ "tags": [
+  "john madden",
+  "madden nfl",
+  "ea sports",
+  "gaming history",
+  "trip hawkins",
+  "football games",
+  "sports games"
+ ],
+ "sources": [
+  "The train, the dining car, seven against seven, years of waiting (ESPN): https://africa.espn.com/nfl/story/_/id/31215567/coach-broadcaster-esports-icon-legacy-john-madden",
+  "The stock he turned down, 7.50 to 70 dollars (Sportskeeda): https://sportskeeda.com/nfl/john-madden-video-game-buying-stock"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "$7.50 TO $70",
+    "green"
+   ],
+   [
+    "HE SAID NO",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#1E3A7A",
+   "#040A1E"
+  ],
+  "items": [
+   [
+    "jm",
+    {
+     "x": -180,
+     "pose": "cover",
+     "face": "sad"
+    }
+   ],
+   [
+    "moneybag",
+    {
+     "x": 205,
+     "y": -270,
+     "s": 1.15
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "jm": {
+   "base": "man",
+   "c1": "#5A3A22",
+   "leg": "#26305E",
+   "skin": 0,
+   "hairc": 5,
+   "s": 1.16
+  },
+  "th": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#F2B632",
+   "hairc": 1,
+   "s": 1.08
+  },
+  "p1": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0,
+   "s": 0.8
+  },
+  "p2": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "leg": "#F4F6FB",
+   "skin": 1,
+   "hairc": 1,
+   "s": 0.8
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "They offer him stock in a video game company. He says no. And he laughs!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "no",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "stock",
+       0.8
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "no",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "th",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "no",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "no",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": 210,
+        "s": 1.14,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "no",
+          "cross"
+         ],
+         [
+          "laughs",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "no",
+          "smug"
+         ],
+         [
+          "laughs",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STOCK?",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "stock",
+        "to": "no"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOPE!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "no"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the game is named after him. To this day!",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron"
+     },
+     "hit": "named",
+     "snd": [
+      [
+       "crowd",
+       "named",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "jm",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "day",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "day",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MADDEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "good",
+        "pop": 1,
+        "at": "named"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "John Madden is a football legend. And he hates flying! So the boss of the game company has to meet him on a train.",
+   "when": "USA, 1984",
+   "shots": [
+    {
+     "bg": {
+      "place": "farm"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "train",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "train",
+       {
+        "x": [
+         [
+          "start",
+          -700
+         ],
+         [
+          "end",
+          60
+         ]
+        ],
+        "y": 0,
+        "s": 0.62
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": 0,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hates",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "hates",
+          "shock"
+         ]
+        ],
+        "to": "boss"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PLANES!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "hates",
+        "to": "train"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO: TRAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "train"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In the dining car, he shows him the plan. But the computer can only handle seven against seven players. Madden says: that's not real football!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#6A4A3A",
+      "floor": "#22160E"
+     },
+     "hit": "not",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "not",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 420,
+        "h": 230
+       }
+      ],
+      [
+       "th",
+       {
+        "x": -270,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "not",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "not",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": 270,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sit"
+         ],
+         [
+          "not",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "not",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "7 VS 7",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "seven",
+        "to": "not"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT FOOTBALL!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "bad",
+        "pop": 1,
+        "at": "not"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Eleven against eleven? That could take years. Then it'll take years, he says. It takes four!",
+   "shots": [
+    {
+     "bg": {
+      "place": "gridiron"
+     },
+     "hit": "four",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       "years",
+       0.9
+      ],
+      [
+       "cc0:clock-tick",
+       "years#2",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "jm",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "years#2",
+          "shrug"
+         ],
+         [
+          "four",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "years#2",
+          "smug"
+         ],
+         [
+          "four",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "11 VS 11",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "eleven",
+        "to": "years"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YEARS?",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "years",
+        "to": "four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4 YEARS!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "four"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "{1988|Nineteen eighty-eight}: the game comes out. Over the years, a hundred and thirty million copies! But the stock? You got my time, he says. You won't get my money, too.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#070A18"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:success-3",
+       "hundred",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "jm",
+       {
+        "x": -160,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "stock",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "stock",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "gamebox",
+       {
+        "x": 220,
+        "y": -330,
+        "s": 0.85,
+        "sealed": 0,
+        "at": "game"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "130 MILLION!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "hundred",
+        "to": "money"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MONEY!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "money"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then it climbed from seven fifty to seventy dollars. Ten thousand dollars would've turned into over ninety thousand! It's his biggest regret. Football genius. Stock market: benched.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "benched",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "seventy",
+       0.8
+      ],
+      [
+       "whistle",
+       "benched",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "chart",
+       {
+        "x": 170,
+        "y": -470,
+        "s": 0.95,
+        "pts": [
+         0.12,
+         0.2,
+         0.18,
+         0.35,
+         0.5,
+         0.95
+        ],
+        "col": "#3FC46B",
+        "till": "seventy"
+       }
+      ],
+      [
+       "jm",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "seventy",
+          "omg"
+         ],
+         [
+          "regret",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "seventy",
+          "shock"
+         ],
+         [
+          "regret",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$7.50",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "seven",
+        "to": "seventy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$70!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "seventy",
+        "to": "benched"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BENCHED!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "benched"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-madden-s1.couch.mp3",
+  "words": "bc-madden-s1.couch.words.json",
+  "tempo": 1.0
+ }
+}

@@ -1,0 +1,56 @@
+name: health
+
+# Looks every day whether YouTube took a video down, limited one or changed anything on a channel (pipeline/health.py).
+# A red run means something is wrong; GitHub then mails the owner. A channel with a video taken down is paused.
+on:
+  schedule:
+    - cron: "26 6 * * *"
+    - cron: "26 18 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: health
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests google-auth
+      - name: Look
+        env:
+          SPORT_CLIENT_ID: ${{ secrets.SPORT_CLIENT_ID }}
+          SPORT_CLIENT_SECRET: ${{ secrets.SPORT_CLIENT_SECRET }}
+          SPORT_TOKEN_1: ${{ secrets.SPORT_TOKEN_1 }}
+          SPORT_TOKEN_2: ${{ secrets.SPORT_TOKEN_2 }}
+          SPORT_TOKEN_3: ${{ secrets.SPORT_TOKEN_3 }}
+          SPORT_TOKEN_4: ${{ secrets.SPORT_TOKEN_4 }}
+          SPORT_TOKEN_5: ${{ secrets.SPORT_TOKEN_5 }}
+          TOKEN_CELEBRITY: ${{ secrets.TOKEN6 }}
+          TOKEN_POLITICS: ${{ secrets.TOKEN7 }}
+          TOKEN_BUSINESS: ${{ secrets.TOKEN8 }}
+          TOKEN_CHESS: ${{ secrets.TOKEN9 }}
+          TOKEN_FORTNITE: ${{ secrets.TOKEN10 }}
+          TOKEN_LOL: ${{ secrets.TOKEN11 }}
+          TOKEN_CS2: ${{ secrets.TOKEN12 }}
+          TOKEN_VALORANT: ${{ secrets.TOKEN13 }}
+          TOKEN_SPORTSGAMES: ${{ secrets.TOKEN14 }}
+          TOKEN_DOTA2: ${{ secrets.TOKEN15 }}
+        run: python pipeline/health.py --all
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "yt-factory bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/health.json state/paused.json
+          git diff --cached --quiet || git commit -m "Daily check of the channels"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && exit 0; sleep $((RANDOM % 20 + 5)); done
+          exit 1

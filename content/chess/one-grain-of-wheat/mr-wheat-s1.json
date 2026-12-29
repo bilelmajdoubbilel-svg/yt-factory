@@ -1,0 +1,761 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-wheat-s1",
+ "title": "He Asks for One Grain of WHEAT. The King Goes BROKE! #shorts",
+ "summary": "An old legend: the inventor of chess asks for one grain on the first square, two on the second, and so on. The whole board needs more than 1,400 world harvests.",
+ "tags": [
+  "chess legend",
+  "wheat and chessboard",
+  "math",
+  "exponential growth",
+  "chess",
+  "king",
+  "chess stories"
+ ],
+ "sources": [
+  "The legend, first written down in 1256, the totals, more than 1,400 world harvests, the two endings (Wikipedia): https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem"
+ ],
+ "cast": {
+  "ki": {
+   "base": "suit",
+   "c1": "#6A2A8A",
+   "tie": "#F2C23A",
+   "hairc": 5,
+   "beard": 1,
+   "hat": "crown",
+   "hatc": "#F2B632",
+   "skin": 3,
+   "s": 1.12
+  },
+  "iv": {
+   "base": "man",
+   "c1": "#E8A03A",
+   "skin": 3,
+   "hairc": 1,
+   "beard": 1,
+   "s": 1.04
+  },
+  "ac": {
+   "base": "man",
+   "c1": "#3A6A8A",
+   "skin": 3,
+   "hairc": 0,
+   "glasses": 1,
+   "s": 1.0
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "1 GRAIN...",
+    "white"
+   ],
+   [
+    "KING: BROKE!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#B8862A",
+   "#2E1C04"
+  ],
+  "items": [
+   [
+    "ki",
+    {
+     "x": -180,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "sack",
+    {
+     "x": 190,
+     "y": -280,
+     "s": 1.1
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "He asks the king for one single grain of wheat. And the king goes broke!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "broke",
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "one",
+       0.8
+      ],
+      [
+       "cc0:downlifter-2s",
+       "broke",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "iv",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "broke",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "broke",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ki",
+       {
+        "x": 220,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "broke",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "broke",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 GRAIN",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "broke"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKE!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "broke"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "How? With a chessboard. One grain on the first square. Two on the second. Four on the third. Always double!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#B8862A",
+       "#2E1C04"
+      ]
+     },
+     "hit": "double",
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "first",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "second",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "third",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "double",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "chessboard",
+       {
+        "x": 0,
+        "y": -540,
+        "w": 700,
+        "pos": {},
+        "hl": [
+         "a8",
+         "b8",
+         "c8"
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "x2",
+        "x": 0,
+        "y": -1110,
+        "px": 380,
+        "col": "good",
+        "pop": 1,
+        "at": "double"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1",
+        "x": -306,
+        "y": -825,
+        "px": 80,
+        "col": "cap",
+        "pop": 1,
+        "at": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2",
+        "x": -219,
+        "y": -825,
+        "px": 80,
+        "col": "cap",
+        "pop": 1,
+        "at": "second"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4",
+        "x": -131,
+        "y": -825,
+        "px": 80,
+        "col": "cap",
+        "pop": 1,
+        "at": "third"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The man has just invented chess, and the king wants to thank him. That's all you want? The king laughs out loud. Bring him a sack!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "laughs",
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "laughs",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "sack",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ki",
+       {
+        "x": 200,
+        "s": 1.16,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "laughs",
+          "cheer"
+         ],
+         [
+          "bring",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "iv",
+       {
+        "x": -230,
+        "s": 1.06,
+        "pose": "arms",
+        "face": "smug"
+       }
+      ],
+      [
+       "sack",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.8,
+        "at": "sack",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA HA!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "laughs"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "AN OLD LEGEND"
+  },
+  {
+   "type": "toon",
+   "narration": "Square ten: five hundred and twelve grains. A handful. Square twenty: half a million. That's his sack! And we've still got forty-four squares to go.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#B8862A",
+       "#2E1C04"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:calculator-keys",
+       "ten",
+       0.7
+      ],
+      [
+       "cc0:calculator-keys",
+       "twenty",
+       0.7
+      ],
+      [
+       "cc0:question",
+       "forty-four",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "sack",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.5,
+        "at": "sack",
+        "pop": 1
+       }
+      ],
+      [
+       "ac",
+       {
+        "x": -280,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "forty-four",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "forty-four",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "512",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "five",
+        "to": "twenty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "524,288",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "half",
+        "to": "forty-four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "44 TO GO",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty-four"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Half the board: about three hundred tons. The king stops laughing.",
+   "shots": [
+    {
+     "bg": {
+      "place": "farm"
+     },
+     "hit": "stops",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "three",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "sack",
+       {
+        "x": -240,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "sack",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "sack",
+       {
+        "x": 0,
+        "y": 20,
+        "s": 1.15
+       }
+      ],
+      [
+       "ki",
+       {
+        "x": 0,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "stops",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "stops",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "~300 TONS",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "bad",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the whole board? Eighteen quintillion grains. More than fourteen hundred times the harvest of the entire world!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#1E2A6A",
+       "#04061A"
+      ]
+     },
+     "hit": "fourteen",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       "whole",
+       0.6
+      ],
+      [
+       "cc0:success-2",
+       "fourteen",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "globe",
+       {
+        "x": 0,
+        "y": -420,
+        "s": 1.5
+       }
+      ],
+      [
+       "sack",
+       {
+        "x": -290,
+        "y": 0,
+        "s": 0.9,
+        "at": "harvest",
+        "pop": 1
+       }
+      ],
+      [
+       "sack",
+       {
+        "x": 290,
+        "y": 0,
+        "s": 0.9,
+        "at": "harvest",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "18 QUINTILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "at": "eighteen",
+        "to": "fourteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1,400 HARVESTS",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "good",
+        "pop": 1,
+        "at": "fourteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "What happens to the inventor? Some say he becomes the king's advisor. Others say: his last idea ever. So be careful when you beat your boss at math!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "others",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "advisor",
+       0.7
+      ],
+      [
+       "cc0:error-1",
+       "others",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "iv",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "others",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "others",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "ki",
+       {
+        "x": 220,
+        "s": 1.14,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "others",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "others",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ADVISOR?",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "advisor",
+        "to": "others"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OR... OOPS!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "others"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "mr-wheat-s1.gambit.mp3",
+  "words": "mr-wheat-s1.gambit.words.json",
+  "tempo": 1.0
+ }
+}

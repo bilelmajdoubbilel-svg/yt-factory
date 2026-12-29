@@ -1,0 +1,1103 @@
+{
+ "format": "short",
+ "channel": "cs2",
+ "mood": "drive",
+ "id": "er-dosia-s1",
+ "title": "He Lost the Round. So He Attacked Their WALLET. #shorts",
+ "summary": "In the final of the PGL Major Krakow 2017, Dosia's team was far behind and could not win the round anymore. He threw one grenade into the corner where the enemies hid from the bomb. Two of them lost their expensive guns. Gambit won the map 16-10 and the Major.",
+ "tags": [
+  "cs2",
+  "csgo",
+  "dosia",
+  "gambit",
+  "immortals",
+  "pgl major krakow",
+  "cs stories"
+ ],
+ "sources": [
+  "1-9 behind, the corner of the pit, the grenade, the bomb takes two players, 16-10, the graffiti (Fragster): https://www.fragster.de/en/csgo-all-about-dosias-200-iq-nade/",
+  "Two players, the goal was their money, the graffiti (Pley.gg): https://pley.gg/cs2/iconic-moments-dosias-grenade-gambits-title-win-pgl-major/"
+ ],
+ "thumbnail": {
+  "words": [
+   [
+    "ROUND LOST",
+    "red"
+   ],
+   [
+    "WALLET HIT!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#D8762E",
+   "#331404"
+  ],
+  "items": [
+   [
+    "do",
+    {
+     "x": -190,
+     "pose": "point",
+     "face": "smug"
+    }
+   ],
+   [
+    "moneybag",
+    {
+     "x": 200,
+     "y": -265,
+     "s": 0.95
+    }
+   ]
+  ]
+ },
+ "cast": {
+  "do": {
+   "base": "man",
+   "c1": "#C2322B",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "e1": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0
+  },
+  "e2": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hairc": 0
+  },
+  "e3": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "4",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 1
+  },
+  "ca": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#E0A92E",
+   "hairc": 2,
+   "s": 1.06
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "The round is lost. So he doesn't aim at the enemy anymore. He aims at their wallet!",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "hit": "wallet",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       0,
+       0.6
+      ],
+      [
+       "cc0:coins-clink-sequence",
+       "wallet",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "do",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "aims",
+          "think"
+         ],
+         [
+          "wallet",
+          "throw"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "aims",
+          "focus"
+         ],
+         [
+          "wallet",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.95,
+        "at": "wallet",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOST.",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "to": "aims"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WALLET!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "wallet"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And it's the final of a Major. They're nine to one behind. Nine to one!",
+   "when": "KRAKOW, 2017",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "nine",
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.6
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "nine",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "do",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": "omg",
+        "face": "worry"
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 200,
+        "s": 1.06,
+        "flip": 1,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 : 9",
+        "x": 0,
+        "y": -1110,
+        "px": 345,
+        "col": "bad",
+        "pop": 1,
+        "at": "nine"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "In this game, everybody buys their own guns. If you survive, you keep them. If you don't, you pay again!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F6FD0",
+       "#07193C"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:purchase-coins",
+       "buys",
+       0.8
+      ],
+      [
+       "cc0:coin-drop",
+       "pay",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": -190,
+        "y": -700,
+        "s": 0.72,
+        "to": "pay",
+        "items": [
+         [
+          "stage",
+          {
+           "x": -190,
+           "y": 10,
+           "w": 130,
+           "h": 74,
+           "col": "#6E7F4A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -20,
+           "y": -10,
+           "w": 260,
+           "h": 52,
+           "col": "#6E7F4A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 200,
+           "y": -26,
+           "w": 230,
+           "h": 20,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 325,
+           "y": -18,
+           "w": 34,
+           "h": 36,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -90,
+           "y": 56,
+           "w": 34,
+           "h": 70,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -10,
+           "y": -78,
+           "w": 170,
+           "h": 34,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -10,
+           "y": -58,
+           "w": 24,
+           "h": 22,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 80,
+           "y": -95,
+           "w": 22,
+           "h": 40,
+           "col": "#8FD8FF"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "x": 230,
+        "y": -520,
+        "s": 1.1,
+        "a": "$",
+        "at": "buys"
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 0,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "survive",
+          "arms"
+         ],
+         [
+          "don't",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "survive",
+          "happy"
+         ],
+         [
+          "don't",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KEEP IT!",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "good",
+        "pop": 1,
+        "at": "keep",
+        "to": "pay"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PAY AGAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "pay"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The bomb is ticking. The enemies only have to hide from the bang. And there's one safe corner. Everybody knows it.",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "ticking",
+       1
+      ],
+      [
+       "cc0:tick-soft",
+       "hide",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": -280,
+        "y": 10,
+        "s": 0.9,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 230,
+           "h": 120,
+           "col": "#8A6A3A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -24,
+           "w": 170,
+           "h": 74,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 60,
+           "y": -104,
+           "w": 26,
+           "h": 26,
+           "col": "#E0352F"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 250,
+        "y": 0,
+        "w": 420,
+        "h": 240,
+        "col": "#9A7440"
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": [
+         [
+          "start",
+          -60
+         ],
+         [
+          "hide",
+          150
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "hide+.4",
+          "crouch"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": [
+         [
+          "start",
+          60
+         ],
+         [
+          "hide",
+          270
+         ]
+        ],
+        "s": 0.98,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "hide+.4",
+          "crouch"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "e3",
+       {
+        "x": [
+         [
+          "start",
+          180
+         ],
+         [
+          "hide",
+          380
+         ]
+        ],
+        "s": 0.96,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "hide+.4",
+          "crouch"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TICK... TICK...",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1,
+        "to": "corner"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SAFE CORNER",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "corner"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So does Dosia! He can't stop the bomb. But he throws one single grenade into exactly that corner. He can't even see them.",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "hit": "corner",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "throws",
+       0.9
+      ],
+      [
+       "cc0:dry-thud",
+       "corner",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 60,
+        "y": 0,
+        "w": 130,
+        "h": 820,
+        "col": "#8A6A3A"
+       }
+      ],
+      [
+       "do",
+       {
+        "x": -250,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "throws",
+          "throw"
+         ],
+         [
+          "see",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "throws",
+          "focus"
+         ],
+         [
+          "see",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "puck",
+        "size": 44,
+        "at": "throws",
+        "trail": 1,
+        "fly": [
+         "throws",
+         "corner",
+         [
+          -200,
+          -700
+         ],
+         [
+          320,
+          -60
+         ],
+         420
+        ]
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 320,
+        "s": 0.94,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "corner",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "corner",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HI THERE!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "throws"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It only scratches them. But now the bang is too much. Two are out, and their expensive guns are gone. The crowd freaks out!",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "hit": "bang",
+     "snd": [
+      [
+       "boom",
+       "bang",
+       0.9
+      ],
+      [
+       "cc0:coin-drop",
+       "gone",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "firework",
+       {
+        "x": -120,
+        "y": -560,
+        "s": 1.2,
+        "at": "bang"
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 160,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "shiver"
+         ],
+         [
+          "out",
+          "lie"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 330,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "shiver"
+         ],
+         [
+          "out",
+          "lie"
+         ]
+        ],
+        "face": "shock"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 OUT!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "two",
+        "to": "gone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "-$$$",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "gone"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "crowd",
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "crowd",
+       "freaks",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "fa",
+       {
+        "x": 0,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "freaks",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "freaks",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WAIT... WHAT?!",
+        "x": 0,
+        "y": -1110,
+        "px": 150,
+        "col": "cap",
+        "pop": 1
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They win the map sixteen to ten, and the Major with it. Today, the grenade hangs on a wall in the game. As a perfume ad! Good math: lose a round, win a title.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "do",
+       {
+        "x": -60,
+        "s": 1.14,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "text",
+       {
+        "s": "16 : 10",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "sixteen"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "today",
+     "bg": {
+      "place": "desert"
+     },
+     "snd": [
+      [
+       "cc0:stinger-sax-short",
+       "perfume",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "stage",
+       {
+        "x": 80,
+        "y": 0,
+        "w": 640,
+        "h": 940,
+        "col": "#D9B98A"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 130,
+        "y": -300,
+        "s": 1.1,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 250,
+           "h": 270,
+           "col": "#F2C6D8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -20,
+           "w": 200,
+           "h": 130,
+           "col": "#E08AB0"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -270,
+           "w": 70,
+           "h": 40,
+           "col": "#D8B45A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -306,
+           "w": 120,
+           "h": 80,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -190,
+           "w": 90,
+           "h": 60,
+           "col": "#FFFFFF"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "fa",
+       {
+        "x": -270,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "math",
+          "think"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PERFUME?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "perfume",
+        "to": "math"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOOD MATH.",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "math"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "er-dosia-s1.lastround.mp3",
+  "words": "er-dosia-s1.lastround.words.json",
+  "tempo": 1.0
+ }
+}

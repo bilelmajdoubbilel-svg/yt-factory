@@ -1,0 +1,857 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-shanghai-s1",
+ "title": "He Fired the Host on REDDIT. Mid-Tournament! #shorts",
+ "summary": "The Shanghai Major of 2016 had a 3 million dollar prize pool and broke down so badly that the boss of Valve fired the host and the production company in a Reddit post.",
+ "tags": [
+  "dota 2",
+  "shanghai major",
+  "gabe newell",
+  "valve",
+  "esports fail",
+  "esports stories",
+  "dota",
+  "true story"
+ ],
+ "sources": [
+  "The Reddit post, the host, the production company (PC Gamer): https://pcgamer.com/dota-2-shanghai-major-host-let-go-after-the-first-day",
+  "The sound, the picture, the delays, the booths, the few days (PC Gamer): https://www.pcgamer.com/the-comedy-and-tragedy-of-the-dota-2-shanghai-major",
+  "3 million dollars, the 40 to 50 missing things from the hotel rooms, Team Secret 3-1 (Wikiwand): https://wikiwand.com/en/articles/Shanghai_Major"
+ ],
+ "cast": {
+  "gn": {
+   "base": "man",
+   "c1": "#26232F",
+   "leg": "#5A5F70",
+   "skin": 0,
+   "hairc": 5,
+   "beard": 1,
+   "glasses": 1,
+   "fat": 1,
+   "s": 1.1
+  },
+  "ho": {
+   "base": "suit",
+   "c1": "#7A2A8A",
+   "tie": "#FFD23A",
+   "hairc": 1,
+   "s": 1.06
+  },
+  "p1": {
+   "base": "man",
+   "c1": "#26232F",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "",
+   "numc": "#F4F6FB",
+   "hairc": 1
+  },
+  "p2": {
+   "base": "man",
+   "c1": "#D8262E",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "",
+   "numc": "#F4F6FB",
+   "hairc": 3
+  },
+  "cw": {
+   "base": "man",
+   "c1": "#4A5268",
+   "leg": "#26232F",
+   "skin": 0,
+   "hairc": 2,
+   "hat": "headset",
+   "s": 1.04
+  }
+ },
+ "thumbnail": {
+  "words": [
+   [
+    "FIRED!",
+    "red"
+   ],
+   [
+    "ON REDDIT?",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#7A1F2A",
+   "#1A0508"
+  ],
+  "items": [
+   [
+    "gn",
+    {
+     "x": -190,
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   [
+    "ho",
+    {
+     "x": 220,
+     "flip": 1,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
+ "scenes": [
+  {
+   "type": "toon",
+   "narration": "The boss fires the host. In the middle of the tournament. With a post on Reddit!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "hit": "fires",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "fires",
+       1
+      ],
+      [
+       "cc0:send-whoosh-up",
+       "post",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "gn",
+       {
+        "x": -260,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "post",
+          "hold"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "ho",
+       {
+        "x": 280,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "fires",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "fires",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "smart",
+       {
+        "x": 10,
+        "y": -300,
+        "z": 0.62,
+        "s": "YOU'RE|FIRED",
+        "at": "post"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FIRED!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "fires"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And then, he fires everybody else! The best Dota teams in the world play for three million dollars. What could go wrong?",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.4
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "three",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "wrong",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "p1",
+       {
+        "x": -200,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "three",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "three",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 200,
+        "s": 1.05,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "three",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "three",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$3,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "good",
+        "pop": 1,
+        "at": "three",
+        "to": "wrong"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOTHING?",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "wrong"
+       }
+      ]
+     ]
+    }
+   ],
+   "when": "SHANGHAI, 2016"
+  },
+  {
+   "type": "toon",
+   "narration": "Everything! The sound breaks. The picture breaks. The fans wait, and wait. And the players' booths aren't soundproof!",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": [
+      "sound",
+      "picture"
+     ],
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "sound",
+       0.9
+      ],
+      [
+       "cc0:glitch-soft-2",
+       "picture",
+       0.9
+      ],
+      [
+       "cc0:clock-tick",
+       "wait",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 1.0,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "off"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "cw",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "wait",
+          "phone"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "scream"
+         ],
+         [
+          "wait",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO SOUND",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "sound",
+        "to": "picture"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO PICTURE",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "picture",
+        "to": "wait"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLEASE WAIT",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "wait"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then Gabe Newell, the boss of Valve, starts typing. The host? A mistake, he writes. We won't work with him again!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office",
+      "time": "night"
+     },
+     "hit": "mistake",
+     "snd": [
+      [
+       "cc0:keyboard-typing-fast-4s",
+       "typing",
+       0.8
+      ],
+      [
+       "cc0:send-whoosh-up",
+       "mistake",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 180,
+        "y": 0,
+        "s": 1.0,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "chat"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "gn",
+       {
+        "x": -220,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "mistake",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "mistake",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A MISTAKE!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "mistake"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the production company? Fired, too! A new crew has just a few days to save everything.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "fired",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       "fired",
+       1
+      ],
+      [
+       "cc0:clock-tick",
+       "new",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cw",
+       {
+        "x": [
+         [
+          "start",
+          -240
+         ],
+         [
+          "new",
+          -240
+         ],
+         [
+          "end",
+          40
+         ]
+        ],
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "new",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "new",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FIRED, TOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "bad",
+        "pop": 1,
+        "at": "fired",
+        "to": "new"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HURRY!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "new"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Even at the hotel, more than forty things are gone from the rooms. Mice, keyboards, even car keys!",
+   "shots": [
+    {
+     "bg": {
+      "place": "hall"
+     },
+     "hit": "gone",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "mice",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "keyboards",
+       0.8
+      ],
+      [
+       "cc0:coin-drop",
+       "keys",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "p1",
+       {
+        "x": -230,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "gone",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "gone",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "suitcase",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 1.1,
+        "to": "gone"
+       }
+      ],
+      [
+       "keyboard",
+       {
+        "x": 200,
+        "y": -560,
+        "s": 0.8,
+        "at": "keyboards",
+        "pop": 1
+       }
+      ],
+      [
+       "pcmouse",
+       {
+        "x": 60,
+        "y": -820,
+        "s": 1.0,
+        "at": "mice",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "40+ GONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Somehow, there's still a final. Team Secret wins, three to one! So when your stream lags, relax. Nobody writes about you:",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "wins",
+     "snd": [
+      [
+       "crowd",
+       "wins",
+       0.7
+      ],
+      [
+       "cc0:success-1",
+       "wins",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "p1",
+       {
+        "x": -120,
+        "s": 1.12,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "award",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 1.1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "x": 0,
+        "y": 0,
+        "at": "wins"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "relax",
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#D83A3A",
+       "#5A0A14"
+      ]
+     },
+     "items": [
+      [
+       "gn",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": "hold",
+        "face": "angry"
+       }
+      ],
+      [
+       "smart",
+       {
+        "x": 210,
+        "y": -420,
+        "z": 1.0,
+        "s": "YOU'RE|FIRED"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bg-shanghai-s1.tavern.mp3",
+  "words": "bg-shanghai-s1.tavern.words.json",
+  "tempo": 1.0
+ }
+}
