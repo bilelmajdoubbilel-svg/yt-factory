@@ -57,7 +57,7 @@ def part(job):
                             "-vf", "scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                             "-g", str(fps * 2), "-threads", "2", out], stdin=subprocess.PIPE)
     for n in range(first, last):
-        jpg = page.evaluate("t => { HOOPS.draw(t); return document.getElementById('stage').toDataURL('image/jpeg', .95); }", n / fps)
+        jpg = page.evaluate("async t => { await HOOPS.prep(t); HOOPS.draw(t); return document.getElementById('stage').toDataURL('image/jpeg', .95); }", n / fps)
         enc.stdin.write(base64.b64decode(jpg[23:]))
     enc.stdin.close()
     if enc.wait():
@@ -94,6 +94,10 @@ def main():
     a.add_argument("--jobs", type=int, default=os.cpu_count() or 4)
     a = a.parse_args()
     build, t0 = Path(a.build), time.time()
+    if (build / "fly.json").exists():      # flying shots first: real 3D pictures (pipeline/fly)
+        sys.path.insert(0, str(Path(__file__).resolve().parent / "fly"))
+        import fly
+        fly.render(build, a.jobs)
     with tempfile.TemporaryDirectory(dir=build) as tmp:
         tmp = Path(tmp).resolve()
         total, size = mix(build, tmp / "sound.wav")

@@ -40,6 +40,10 @@ Do not change the words of a file while it is being recorded; after that, delete
 **Proof**: keep every script, source list and drawing in this repo. They show how a video was made if YouTube ever asks. Never delete a published video to look cleaner.
 If ads are refused or removed, answer within 7 days (the warning) or 21 days (the decision) with a short unlisted video that shows the process.
 
+Since the owner's yes to the sample (see NEW_CHANNELS.md, "Flying shots"): stories open scenes in the stadium itself, so the 3D flight can start there; every
+number the viewer should feel becomes something one sees (three Super Bowls of people, not "200,000"); a cut about every two seconds; the last line may stop in the middle
+of a sentence that the first line finishes.
+
 ## The channels
 
 | id | Channel | Short, US Eastern | Owner's time (UTC+1) | id prefix | mood | Calendar colour |
@@ -188,6 +192,21 @@ script format as a Short (below), with these differences:
   coach, worker, prisoner, guard, cop, doctor, man, man2, woman, kid. Skin 0 to 5, hairc 0 to 5, or a colour.
 - **Sounds**: crack kick puck whistle ring skate boom crowd, and `cc0:<file name>` from `assets/sfx-cc0`.
 - Copy the layout of a finished one: `content/hockey/six-overtimes`, `content/football/heidi-game`, `content/soccer/149-own-goals`.
+
+## The new look (on for all 15 channels since 29 December 2026)
+
+Switched on per channel in `channels/<id>.json` under `toon`; the same fields in a script's own `draw` win for that one video.
+
+- `fly`: short flights through a real 3D scene (`pipeline/fly`; when they fail, the same video is made without them). `kit`: the sounds in `assets/sfx-kit`.
+  `real`: recorded instruments for the music (`assets/banks.json`, our own copy in the release `sound-banks-v1`; without them the band plays simple sounds).
+- `draw`: `free` a real 3D camera that picks a new angle for every shot; `hs` size of the heads; `body`, `limb` size of bodies and limbs; `eyes` size of the eyes;
+  `cap` [words, letters, size] how many words a caption shows (Shorts only); `hard` straight cuts without a graphic; `nohook` no headline over the first shot.
+- The camera works by itself: closer when little is in the picture, further away when a board or a sign has to be read, never a face close-up while a board hangs.
+  A shot with `split` keeps the old flat camera.
+- **A shot can place the camera itself**: `"eye": [x, y, z, lookX, lookY, lookZ, lens, roll]` (y up, the cast stands at z 0), or keyed `[[0, A], [2.4, B]]`.
+  Use it on two or three shots of a story: from below for power, from above for "he is alone", low between the legs, over a shoulder. An item may have `"dz"`, its depth.
+- **Feelings**: a person takes `"fx"`: steam, red, purple, stars, sweat, shockline, gloom, joined with + or keyed. `"marks"`: stitches, plaster, nose.
+- New props: `gmask` (a goalie mask), `burst`. Example with all of it: `content/hockey/coward/ti-coward-s1.json`. How a story is told: `STORY.md`.
 
 ## Thumbnails
 

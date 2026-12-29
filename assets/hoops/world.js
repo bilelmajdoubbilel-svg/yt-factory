@@ -61,9 +61,9 @@ class Soup {
 }
 
 // ------------------------------------------------------------ paint and light
-const VERT = `precision highp float; attribute vec3 position, normal, color, hull; attribute vec4 edge; attribute float glow; uniform mat4 uVP, uSVP; uniform vec3 uCam; uniform float uInk, uF, uHull;
+const VERT = `precision highp float; attribute vec3 position, normal, color, hull; attribute vec4 edge; attribute float glow; uniform mat4 uVP, uSVP; uniform vec3 uCam, uFwd; uniform float uInk, uF, uHull;
 varying vec3 vN, vC, vP; varying vec4 vE; varying float vG, vD; varying vec4 vS;
-void main(){ vec3 p = position; float d = uCam.z - p.z; if (uHull > .5) p += hull * uInk * max(d, 60.) / uF; vP = p; vN = normal; vC = color; vE = edge; vG = glow; vD = d; vS = uSVP * vec4(p, 1.); gl_Position = uVP * vec4(p, 1.); }`;
+void main(){ vec3 p = position; float d = dot(p - uCam, uFwd); if (uHull > .5) p += hull * uInk * max(d, 60.) / uF; vP = p; vN = normal; vC = color; vE = edge; vG = glow; vD = d; vS = uSVP * vec4(p, 1.); gl_Position = uVP * vec4(p, 1.); }`;
 const FRAG = `precision highp float; varying vec3 vN, vC, vP; varying vec4 vE; varying float vG, vD; varying vec4 vS;
 uniform vec3 uSun, uLit, uDim, uInkC, uFog, uSplitA, uSplitB; uniform float uInk, uF, uHull, uFogN, uFogF, uFogA, uCrease, uSoft, uGrain, uHasS, uGobo, uSat, uSplit, uDots, uHatch, uPx, uFade; uniform vec4 uWin; uniform sampler2D uS;
 float h2(vec2 p){ return fract(sin(dot(p, vec2(41.3, 289.1))) * 43758.5453); }
@@ -83,10 +83,10 @@ void main(){
   }
   col = mix(col, uFog, haze * (1. - vG * .7)); float l = dot(col, vec3(.3, .59, .11)); col = mix(vec3(l), col, uSat); col = mix(col, mix(uSplitA, uSplitB, l), uSplit); gl_FragColor = vec4(col, 1.);
 }`;
-const TV = `precision highp float; attribute vec3 position; attribute vec2 uv; uniform mat4 uVP, uM; uniform vec3 uCam; varying vec2 vU; varying float vD; void main(){ vec4 p = uM * vec4(position, 1.); vU = uv; vD = uCam.z - p.z; gl_Position = uVP * p; }`;
+const TV = `precision highp float; attribute vec3 position; attribute vec2 uv; uniform mat4 uVP, uM; uniform vec3 uCam, uFwd; varying vec2 vU; varying float vD; void main(){ vec4 p = uM * vec4(position, 1.); vU = uv; vD = dot(p.xyz - uCam, uFwd); gl_Position = uVP * p; }`;
 const TF = `precision highp float; varying vec2 vU; varying float vD; uniform sampler2D uT; uniform vec3 uFog, uTone, uSplitA, uSplitB; uniform float uFogN, uFogF, uFogA, uGlow, uSat, uSplit; void main(){ vec4 c = texture2D(uT, vU); if (c.a < .4) discard; vec3 col = c.rgb / max(c.a, .01) * mix(uTone, vec3(1.), uGlow); col = mix(col, uFog, uFogA * smoothstep(uFogN, uFogF, vD) * (1. - uGlow * .7)); float l = dot(col, vec3(.3, .59, .11)); col = mix(vec3(l), col, uSat); col = mix(col, mix(uSplitA, uSplitB, l), uSplit); gl_FragColor = vec4(col, 1.); }`;
 const GV = `precision highp float; attribute vec3 position; attribute vec4 color; uniform mat4 uVP; varying vec4 vC; void main(){ vC = color; gl_Position = uVP * vec4(position, 1.); }`, GF = `precision highp float; varying vec4 vC; uniform float uA; void main(){ gl_FragColor = vec4(vC.rgb * uA, 0.); }`;
-const FV = `precision highp float; attribute vec3 position; attribute vec2 uv; attribute vec4 iA; attribute vec4 iB; attribute float iP; uniform mat4 uVP; uniform vec3 uCam; uniform float uK, uJump; varying vec2 vU; varying vec3 vC; varying float vD; void main(){ float j = max(0., sin(uK * (5.2 + iP * 2.4) + iP * 40.)) * uJump * step(.35, iP); vec3 p = vec3(iA.x + position.x * iA.w, iA.y + position.y * iA.w * (1. + j * .06) + j * iA.w * .16, iA.z); vU = vec2((uv.x + iB.x) / 8., uv.y); vC = iB.yzw; vD = uCam.z - p.z; gl_Position = uVP * vec4(p, 1.); }`;
+const FV = `precision highp float; attribute vec3 position; attribute vec2 uv; attribute vec4 iA; attribute vec4 iB; attribute float iP; uniform mat4 uVP; uniform vec3 uCam, uFwd, uSide; uniform float uK, uJump; varying vec2 vU; varying vec3 vC; varying float vD; void main(){ float j = max(0., sin(uK * (5.2 + iP * 2.4) + iP * 40.)) * uJump * step(.35, iP); vec3 p = iA.xyz + uSide * position.x * iA.w + vec3(0., position.y * iA.w * (1. + j * .06) + j * iA.w * .16, 0.); vU = vec2((uv.x + iB.x) / 8., uv.y); vC = iB.yzw; vD = dot(p.xyz - uCam, uFwd); gl_Position = uVP * vec4(p, 1.); }`;
 const FF = `precision highp float; varying vec2 vU; varying vec3 vC; varying float vD; uniform sampler2D uT; uniform vec3 uFog, uTone, uSplitA, uSplitB, uInkC; uniform float uFogN, uFogF, uFogA, uSat, uSplit; void main(){ vec4 c = texture2D(uT, vU); if (c.a < .5) discard; vec3 col = c.rgb; float key = smoothstep(.03, .10, c.g - max(c.r, c.b)); col = mix(col, mix(uInkC, vC, clamp((c.g - .05) / .95, 0., 1.)), key) * uTone; col = mix(col, uFog, uFogA * smoothstep(uFogN, uFogF, vD)); float l = dot(col, vec3(.3, .59, .11)); col = mix(vec3(l), col, uSat); col = mix(col, mix(uSplitA, uSplitB, l), uSplit); gl_FragColor = vec4(col, 1.); }`;
 
 let R = null, U = null, mats = null, atlas = null, sun = null;
@@ -97,7 +97,7 @@ function start() {
   const c = document.createElement('canvas'); R = new T.WebGLRenderer({ canvas: c, alpha: true, antialias: false, premultipliedAlpha: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
   R.outputColorSpace = T.LinearSRGBColorSpace; R.autoClear = false; R.setClearColor(0, 0);
   const v = x => ({ value: x }), V3 = () => v(new T.Vector3());
-  U = { uVP: v(new T.Matrix4()), uSVP: v(new T.Matrix4()), uCam: V3(), uSun: V3(), uLit: V3(), uDim: V3(), uInkC: V3(), uFog: V3(), uTone: V3(), uSplitA: V3(), uSplitB: V3(), uInk: v(5), uF: v(FOCAL), uFogN: v(2e3), uFogF: v(9e3), uFogA: v(0), uCrease: v(1), uSoft: v(0), uGrain: v(.1), uHasS: v(0), uGobo: v(0), uSat: v(1), uSplit: v(0), uDots: v(0), uHatch: v(0), uPx: v(1), uWin: v(new T.Vector4()), uS: v(null), uK: v(0), uJump: v(1), uA: v(1) };
+  U = { uVP: v(new T.Matrix4()), uSVP: v(new T.Matrix4()), uCam: V3(), uFwd: v(new T.Vector3(0, 0, -1)), uSide: v(new T.Vector3(1, 0, 0)), uSun: V3(), uLit: V3(), uDim: V3(), uInkC: V3(), uFog: V3(), uTone: V3(), uSplitA: V3(), uSplitB: V3(), uInk: v(5), uF: v(FOCAL), uFogN: v(2e3), uFogF: v(9e3), uFogA: v(0), uCrease: v(1), uSoft: v(0), uGrain: v(.1), uHasS: v(0), uGobo: v(0), uSat: v(1), uSplit: v(0), uDots: v(0), uHatch: v(0), uPx: v(1), uWin: v(new T.Vector4()), uS: v(null), uK: v(0), uJump: v(1), uA: v(1) };
   const raw = (vs, fs, own, o = {}) => { const m = new T.ShaderMaterial({ vertexShader: vs.replace('precision highp float;', ''), fragmentShader: fs, uniforms: { ...U, ...own }, side: T.DoubleSide, ...o }); return m; };
   // three adds position/normal/uv itself for ShaderMaterial
   const cut = s => s.replace('attribute vec3 position, normal, color, hull;', 'attribute vec3 color, hull;').replace('attribute vec3 position; attribute vec2 uv;', '').replace('attribute vec3 position; attribute vec4 color;', 'attribute vec4 color;');
@@ -324,20 +324,61 @@ function lens(cam, F, f) {                                 // the flat camera [x
   const a = cam.yaw || 0, c = Math.cos(a), s = Math.sin(a); if (a) V.multiply(m4(c, 0, s, 0, 0, 1, 0, 0, -s, 0, c, 0, 0, 0, 0, 1));   // yaw: the place itself is turned under the cast, as if filmed from another corner
   return { vp: P.multiply(V), eye: [c * X - s * D, Y, s * X + c * D] };
 }
+// a free camera: it stands at eye, looks at a point, and may fly anywhere (y up). f: focal length in pixels of the frame
+function free(cam, F) {
+  const f = cam.f || 1500, W = F.w, H = F.h, n = 40, r = 30000, E = new T.Vector3(...cam.eye), A = new T.Vector3(...cam.at), z = E.clone().sub(A).normalize(); let x = new T.Vector3(0, 1, 0).cross(z).normalize(), y = z.clone().cross(x);
+  if (cam.r) { const c = Math.cos(cam.r), s = Math.sin(cam.r), X = x.clone().multiplyScalar(c).addScaledVector(y, s); y = y.multiplyScalar(c).addScaledVector(x, -s); x = X; }
+  const cx = cam.cx ?? W / 2, cy = cam.cy ?? H * .47, P = m4(2 * f / W, 0, 1 - 2 * cx / W, 0, 0, 2 * f / H, 2 * cy / H - 1, 0, 0, 0, (r + n) / (n - r), 2 * r * n / (n - r), 0, 0, -1, 0), V = m4(x.x, x.y, x.z, -x.dot(E), y.x, y.y, y.z, -y.dot(E), z.x, z.y, z.z, -z.dot(E), 0, 0, 0, 1);
+  const L = { vp: P.multiply(V), eye: cam.eye, fwd: [-z.x, -z.y, -z.z], x: [x.x, x.y, x.z], y: [y.x, y.y, y.z], f, cx, cy };
+  L.to = (px, py, pz) => { const q = [px - E.x, py - E.y, pz - E.z], d = -(q[0] * z.x + q[1] * z.y + q[2] * z.z); return [cx + f * (q[0] * x.x + q[1] * x.y + q[2] * x.z) / d, cy - f * (q[0] * y.x + q[1] * y.y + q[2] * y.z) / d, d]; };   // a point of the world on the screen
+  L.ray = (sx, sy) => { const a = (sx - cx) / f, b = (cy - sy) / f; return [x.x * a + y.x * b - z.x, x.y * a + y.y * b - z.y, x.z * a + y.z * b - z.z]; };
+  return L;
+}
+// the cast in the same space: flat sheets drawn by toon.js stand in the set, hidden by what is before them, with round light, a rim and a soft shadow on the floor
+const CV = `attribute float side; uniform mat4 uVP; uniform vec3 uCam, uFwd; varying vec2 vU; varying float vD; void main(){ vU = uv; vD = dot(position - uCam, uFwd); gl_Position = uVP * vec4(position, 1.); }`;
+const CF = `precision highp float; varying vec2 vU; varying float vD; uniform sampler2D uT, uB; uniform vec3 uLitC, uDimC, uRimC, uFog; uniform vec2 uDir, uTx; uniform float uFogN, uFogF, uFogA, uPuff, uRim, uGray;
+void main(){ vec4 c = texture2D(uT, vU); if (c.a < .015) discard; vec2 e = uTx * 26.;
+  float l = texture2D(uB, vU - vec2(e.x, 0.)).a, r = texture2D(uB, vU + vec2(e.x, 0.)).a, d = texture2D(uB, vU - vec2(0., e.y)).a, u = texture2D(uB, vU + vec2(0., e.y)).a;
+  vec3 N = normalize(vec3((l - r) * 1.5, (d - u) * 1.5, .75)), L = normalize(vec3(uDir, .62)); float n = dot(N, L), s = smoothstep(-.25, .75, n); vec3 col = c.rgb / c.a;
+  col *= mix(vec3(1.), mix(uDimC, uLitC, s), uPuff); float far = texture2D(uT, vU + uDir * uTx * 7.).a, rim = c.a * (1. - far) * uRim; col = mix(col, uRimC, rim);
+  float g = dot(col, vec3(.3, .59, .11)); col = mix(col, vec3(g), uGray); col = mix(col, uFog, uFogA * smoothstep(uFogN, uFogF, vD)); gl_FragColor = vec4(col * c.a, c.a); }`;
+const SF = `precision highp float; varying vec2 vU; varying float vD; uniform sampler2D uB; uniform vec3 uShade; uniform float uA; void main(){ float a = smoothstep(.12, .75, texture2D(uB, vU).a) * uA; gl_FragColor = vec4(uShade * a, a); }`;
+let KIT = null;
+function kit() {
+  if (KIT) return KIT; const v = x => ({ value: x }), V3 = () => v(new T.Vector3()), blend1 = { transparent: true, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: 205, blendSrcAlpha: T.OneFactor, blendDstAlpha: 205, side: T.DoubleSide };
+  const u = { uVP: U.uVP, uCam: U.uCam, uFwd: U.uFwd, uFog: U.uFog, uFogN: U.uFogN, uFogF: U.uFogF, uFogA: U.uFogA, uT: v(null), uB: v(null), uLitC: V3(), uDimC: V3(), uRimC: V3(), uDir: v([0, 0]), uTx: v([0, 0]), uPuff: v(1), uRim: v(0), uGray: v(0), uShade: V3(), uA: v(.34) };
+  const geo = () => { const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(new Float32Array(12), 3)); g.setAttribute('uv', new T.BufferAttribute(new Float32Array(8), 2)); g.setIndex([0, 1, 2, 0, 2, 3]); return g; };
+  const body = new T.Mesh(geo(), new T.ShaderMaterial({ vertexShader: CV.replace('attribute float side; ', ''), fragmentShader: CF, uniforms: u, depthWrite: false, ...blend1 })), floor = new T.Mesh(geo(), new T.ShaderMaterial({ vertexShader: CV.replace('attribute float side; ', ''), fragmentShader: SF, uniforms: u, depthWrite: false, depthTest: false, ...blend1 }));
+  body.frustumCulled = floor.frustumCulled = false; const a = new T.Scene(), b = new T.Scene(); a.add(body); b.add(floor); const hide = mats.depth.clone(); hide.uniforms = mats.depth.uniforms; hide.colorWrite = false; return KIT = { u, body, floor, a, b, hide, tex: [] };
+}
 window.WORLD = {
+  free,
+  // sheets: [{canvas, w, h (used part, pixels), soft (a small blurred copy), o [x, y, z] (world place of the sheet's upper left corner), r, d (its right and down directions, one unit long), px (pixels per unit), shadow, blur}] from far to near
+  cast(sheets, L, info, F) {
+    const Q = kit(), c = R.domElement, eye = new T.Camera(); eye.matrixAutoUpdate = false; if (c.width !== F.w || c.height !== F.h) R.setSize(F.w, F.h, false); R.setViewport(0, 0, F.w, F.h); R.clear(); const sc = U.scene;
+    const S = info.sun, x = S[0] * L.x[0] + S[1] * L.x[1] + S[2] * L.x[2], y = S[0] * L.y[0] + S[1] * L.y[1] + S[2] * L.y[2], m = Math.hypot(x, y) || 1; Q.u.uDir.value = [x / m, y / m]; const set = (n, h, g = 1) => Q.u[n].value.set(...hex(h).map(v => v * g)); set('uLitC', info.cast?.lit || blend(info.lit, '#FFFFFF', .45), 1.05); set('uDimC', info.cast?.dim || blend(info.dim, '#FFFFFF', .30)); set('uRimC', info.cast?.rim || blend(info.lit, '#FFFFFF', .4)); set('uShade', info.cast?.shade || '#1A1036'); Q.u.uRim.value = info.cast?.rimA ?? .55; Q.u.uPuff.value = info.cast?.puff ?? .9;
+    const put = (mesh, P, uv) => { const g = mesh.geometry; g.attributes.position.array.set(P.flat()); g.attributes.position.needsUpdate = true; g.attributes.uv.array.set(uv); g.attributes.uv.needsUpdate = true; };
+    const tex = (i, canvas) => { let t = Q.tex[i]; if (!t || t.image !== canvas) { t = Q.tex[i] = new T.CanvasTexture(canvas); t.colorSpace = T.NoColorSpace; t.generateMipmaps = false; t.minFilter = t.magFilter = 1006; t.premultiplyAlpha = true; } t.needsUpdate = true; return t; };
+    const all = sheets.map((s, i) => { const W = s.w / s.px, H = s.h / s.px, P = [[0, 0], [W, 0], [W, H], [0, H]].map(([a, b]) => s.o.map((v, j) => v + s.r[j] * a + s.d[j] * b)), u = s.w / s.canvas.width, v = 1 - s.h / s.canvas.height; return { s, P, uv: [0, 1, u, 1, u, v, 0, v], t: tex(i * 2, s.canvas), b: tex(i * 2 + 1, s.soft) }; });
+    const k = Math.max(.34, S[1]) , kx = Math.max(-1.1, Math.min(1.1, S[0] / k)), kz = Math.max(-1.1, Math.min(1.1, S[2] / k));
+    if (info.sky !== 'none') for (const e of all) { if (!e.s.shadow) continue; Q.u.uB.value = e.b; Q.u.uA.value = e.s.shadow; put(Q.floor, e.P.map(([a, b, d]) => [a - kx * b, 4, d - kz * b * .62]), e.uv); R.render(Q.b, eye); }
+    if (sc) { sc.cast.overrideMaterial = Q.hide; R.render(sc.cast, eye); sc.cast.overrideMaterial = null; }
+    for (const e of all) { Q.u.uT.value = e.t; Q.u.uB.value = e.b; Q.u.uTx.value = [1 / e.s.canvas.width, 1 / e.s.canvas.height]; Q.u.uGray.value = e.s.gray || 0; Q.body.material.depthTest = e.s.top !== 1; put(Q.body, e.P, e.uv); R.render(Q.a, eye); }
+    return c;
+  },
   sets: Object.keys(SETS), motifs: Object.keys(MOTIF), look(o) { Object.assign(LOOK, o); made.clear(); atlas = null; },
   // cam {x, y, z, r, sx, sy, f}; F the frame of engine.js; res: size of the picture against the frame
   draw(set, o, cam, k, F, res = LOOK.res) {
     if (!SETS[set]) return null; if (!R) start(); const wide = F.w > F.h, key = set + JSON.stringify(o) + wide; let sc = made.get(key);
     if (!sc) { sc = build(set, o, wide, LOOK); made.set(key, sc); keepOrder.push(key); if (keepOrder.length > 10) { const old = made.get(keepOrder[0]); made.delete(keepOrder.shift()); if (old) old.solid.traverse(m => { if (m.geometry) m.geometry.dispose(); }); } }
-    const w = Math.round(F.w * res), h = Math.round(F.h * res), I = sc.info, L = lens(cam, F, cam.f || FOCAL), set3 = (u, c, g = 1) => U[u].value.set(...hex(c).map(v => v * g)), c = R.domElement; if (c.width !== w || c.height !== h) R.setSize(w, h, false);
-    U.uVP.value.copy(L.vp); U.uCam.value.set(...L.eye); const sl = Math.hypot(...I.sun); U.uSun.value.set(...I.sun.map(v => v / sl)); set3('uLit', I.lit, LOOK.gain); set3('uDim', LOOK.dimMix ? blend(I.dim, LOOK.dim, LOOK.dimMix) : I.dim, LOOK.gain); set3('uInkC', LOOK.ink); set3('uFog', I.fog); set3('uSplitA', LOOK.splitA); set3('uSplitB', LOOK.splitB); U.uTone.value.set(...blend(I.lit, I.dim, .3));
+    const w = Math.round(F.w * res), h = Math.round(F.h * res), I = sc.info, L = cam.eye ? free(cam, F) : lens(cam, F, cam.f || FOCAL), set3 = (u, c, g = 1) => U[u].value.set(...hex(c).map(v => v * g)), c = R.domElement; if (c.width !== w || c.height !== h) R.setSize(w, h, false);
+    U.uVP.value.copy(L.vp); U.uCam.value.set(...L.eye); U.uFwd.value.set(...(L.fwd || [0, 0, -1])); U.uSide.value.set(...(L.x ? [L.x[0], 0, L.x[2]] : [1, 0, 0])); U.scene = sc; const sl = Math.hypot(...I.sun); U.uSun.value.set(...I.sun.map(v => v / sl)); set3('uLit', I.lit, LOOK.gain); set3('uDim', LOOK.dimMix ? blend(I.dim, LOOK.dim, LOOK.dimMix) : I.dim, LOOK.gain); set3('uInkC', LOOK.ink); set3('uFog', I.fog); set3('uSplitA', LOOK.splitA); set3('uSplitB', LOOK.splitB); U.uTone.value.set(...blend(I.lit, I.dim, .3));
     U.uF.value = cam.f || FOCAL; U.uInk.value = LOOK.inkW; U.uCrease.value = LOOK.inkW ? LOOK.crease : 0; U.uFogN.value = I.fogN || 2600; U.uFogF.value = I.fogF || 12000; U.uFogA.value = I.fogA; U.uSoft.value = LOOK.soft; U.uGrain.value = LOOK.grain; U.uSat.value = LOOK.sat; U.uSplit.value = LOOK.split; U.uDots.value = LOOK.dots; U.uHatch.value = LOOK.hatch; U.uPx.value = res; U.uK.value = k; U.uJump.value = o.empty ? 0 : 1;
     U.uGobo.value = I.gobo ? 1 : 0; if (I.gobo) U.uWin.value.set(...I.gobo); U.uHasS.value = I.shadow ? 1 : 0; if (sc.hull) sc.hull.visible = LOOK.inkW > 0;
     const eye = new T.Camera(); eye.matrixAutoUpdate = false;
     if (I.shadow) { if (!sc.svp) { const S = U.uSun.value.clone(), q = new T.Vector3(0, 0, -900), z = S, x = new T.Vector3(0, 1, 0).cross(z).normalize(), y = z.clone().cross(x), e = 3300, d = 9000, v = m4(x.x, x.y, x.z, -x.dot(q), y.x, y.y, y.z, -y.dot(q), z.x, z.y, z.z, -z.dot(q) - d / 2, 0, 0, 0, 1); sc.svp = m4(1 / e, 0, 0, 0, 0, 1 / e, 0, 0, 0, 0, -2 / d, -1, 0, 0, 0, 1).multiply(v); }
       U.uSVP.value.copy(sc.svp); if (U.owner !== sc) { const vp = U.uVP.value.clone(); U.uVP.value.copy(sc.svp); U.uS.value = null; R.setRenderTarget(sun); R.setClearColor(0, 1); R.clear(); R.render(sc.cast, eye); R.setRenderTarget(null); R.setClearColor(0, 0); U.uVP.value.copy(vp); U.uS.value = sun.depthTexture; U.owner = sc; } }
-    R.clear(); R.render(sc.solid, eye); if (sc.glow.children.length) { R.render(sc.glow, eye); } const a = cam.yaw || 0, [q0, q1, q2] = I.sun; return { canvas: c, info: a ? { ...I, sun: [Math.cos(a) * q0 + Math.sin(a) * q2, q1, Math.cos(a) * q2 - Math.sin(a) * q0] } : I };
+    R.setViewport(0, 0, w, h); R.clear(); R.render(sc.solid, eye); if (sc.glow.children.length) { R.render(sc.glow, eye); } const a = cam.yaw || 0, [q0, q1, q2] = I.sun; return { canvas: c, info: a ? { ...I, sun: [Math.cos(a) * q0 + Math.sin(a) * q2, q1, Math.cos(a) * q2 - Math.sin(a) * q0] } : I };
   }
 };
 })();

@@ -1,0 +1,25 @@
+name: keep-banks
+
+# Saves our own copy of the recorded instruments (assets/banks.json) in this repository's releases, so the music still sounds the
+# same if the original download pages ever disappear. Run by hand once, and again only when assets/banks.json changes.
+on:
+  workflow_dispatch:
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: sound-banks-v1
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch them and check every one
+        run: python3 pipeline/banks.py --keep keep
+      - name: Save them in our release
+        run: |
+          python3 -c "import json; print('Recorded instruments for our own music, all free to use:\n\n' + '\n'.join('- ' + n + ': ' + b['credit'] for n, b in json.load(open('assets/banks.json')).items()))" > notes.md
+          gh release view $TAG >/dev/null 2>&1 || gh release create $TAG --title "Recorded instruments (our own copy)" --notes-file notes.md --latest=false
+          gh release upload $TAG keep/* --clobber

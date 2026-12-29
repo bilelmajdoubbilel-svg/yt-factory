@@ -8,6 +8,7 @@ alone (how to write one: SPORTS.md); other scene types are listed at the top of 
 channels/<id>.json "toon" gives a channel its own colours, fonts, host and drawing style: {"theme", "display", "text", "host", "style"}.
 """
 import json
+import os
 import random
 import re
 import shutil
@@ -119,7 +120,63 @@ def when(v, words, s0, s1):
     return hits[int(n or 1) - 1]["start"] - .05 + off
 
 
-def shot_sounds(shots, sc):
+STEPS = {"papercut": 12, "clay": 15, "pixel": 12, "rubberhose": 12}   # styles that move in steps, like paper or clay moved by hand (fps in styles.js)
+
+
+def flights(script, tl, build, wide, style=None):
+    """Shots with "fly" (pipeline/fly): real 3D pictures that film.py has drawn before it films. Returns [{name, t0, t1, n}]."""
+    if os.environ.get("NO_FLY"):                             # second try after the flights could not be drawn (make_video.sh)
+        if any(s.get("fly") for spec in script["scenes"] for s in spec.get("shots", [])):
+            raise SystemExit("this script has flights written into it: without them it would be empty")
+        return []
+    out, jobs = [], []
+    for spec, sc in zip(script["scenes"], tl["scenes"]):
+        shots = spec.get("shots", [])
+        at = [0.0 if i == 0 else when(s["at"], sc["words"], 0, sc["duration"]) for i, s in enumerate(shots)] + [sc["duration"]]
+        for i, s in enumerate(shots):
+            if not s.get("fly"):
+                continue
+            sys.path.insert(0, str(ROOT / "pipeline" / "fly"))
+            import fly
+            f = {"name": f"{sc['id']}-{i}", "t0": round(sc["start"] + at[i], 3), "t1": round(sc["start"] + at[i + 1], 3)}
+            if style in STEPS:
+                f["fps"] = STEPS[style]
+            f["n"] = int((f["t1"] - f["t0"]) * f.get("fps", fly.FPS)) + 2
+            jobs.append({**f, **({"size": [384, 216] if wide else [216, 384]} if style == "pixel" else {}), "spec": fly.spec(s["fly"], at[i + 1] - at[i], lambda w, a=at[i], b=at[i + 1], sc=sc: when(w, sc["words"], a, b) - a)})
+            sc["data"]["shots"][i]["fly"] = f["name"]
+            out.append(f)
+        for i, s in enumerate(shots):                        # a cutaway inside a shot: the picture changes for a moment, the shot goes on underneath
+            o = s.get("over")
+            if not o:
+                continue
+            sys.path.insert(0, str(ROOT / "pipeline" / "fly"))
+            import fly
+            f = {"name": f"{sc['id']}-{i}o", "t0": round(sc["start"] + o["t0"], 3), "t1": round(sc["start"] + o["t1"], 3)}
+            if style in STEPS:
+                f["fps"] = STEPS[style]
+            f["n"] = int((f["t1"] - f["t0"]) * f.get("fps", fly.FPS)) + 2
+            jobs.append({**f, **({"size": [384, 216] if wide else [216, 384]} if style == "pixel" else {}), "spec": fly.spec(o["fly"], o["t1"] - o["t0"])})
+            sc["data"]["shots"][i]["over"] = {**o, "fly": f["name"]}
+            out.append(f)
+    if jobs:
+        (build / "fly.json").write_text(json.dumps({"size": [1920, 1080] if wide else [1080, 1920], "flights": jobs}, indent=1))
+    return out
+
+
+KIT = ROOT / "assets" / "sfx-kit"     # wyzowl/sfx-kit (CC0): every sound comes with the moment inside it that belongs on the picture
+WHOOSH = ["whoosh-medium-medium", "whoosh-medium-soft", "whoosh-fast-medium", "swipe-slow-firm"]
+
+
+def kit_sounds(script, tl, total):
+    """What the whole film adds: a rise into the turn and a hit on it, and air pulled back into the first picture at the end."""
+    out, turn = [(total, "reverse-whoosh-long-soft", .8)], script.get("turn")
+    if turn:
+        t = tl["scenes"][turn]["start"]
+        out += [(t, "riser-2s-soft", .8), (t, "boom-hit-medium", 1)]
+    return out
+
+
+def shot_sounds(shots, sc, kit=False):
     """Sounds that follow from the picture: a cut, a stamp, a thing that pops up or drops, plus each item's own "snd"."""
     out, words, d = [], sc["words"], sc["duration"]
     at = [0.0 if i == 0 else when(s["at"], words, 0, d) for i, s in enumerate(shots)]
@@ -128,6 +185,10 @@ def shot_sounds(shots, sc):
     for i, s in enumerate(shots):
         s0, s1 = at[i], at[i + 1] if i + 1 < len(shots) else d
         out.append(("cut", s0, 0))
+        if kit and s.get("fly") and s1 - s0 > 1.3:           # the camera flies: slow air, strongest in the middle of the way
+            out.append(("kit:whoosh-slow-soft", (s0 + s1) / 2, .8))
+        if s.get("over"):
+            out += [("cut", s["over"]["t0"], 0), ("cut", s["over"]["t1"], 0)] + ([("kit:whoosh-slow-soft", (s["over"]["t0"] + s["over"]["t1"]) / 2, .8)] if kit else [])
         for snd in s.get("snd", []):
             name, t, vol = (snd + [0, .4])[:3] if len(snd) < 3 else snd
             out.append((name, when(t, words, s0, s1), vol))
@@ -138,6 +199,9 @@ def shot_sounds(shots, sc):
                 out.append((snd[0], t + (snd[1] if len(snd) > 1 else 0), snd[2] if len(snd) > 2 else .4))
             elif kind == "stamp":
                 out.append(("cc0:stamp-thud", t + .02, .5))
+            elif kit and o.get("pop"):
+                big = kind == "text"
+                out.append(("kit:data-number-land" if big and any(c.isdigit() for c in str(o.get("s"))) else "kit:impact-medium-soft" if big else "kit:pop-large-in", t, 1))
             elif o.get("pop"):
                 out.append(("cc0:pop-1" if len(out) % 2 else "cc0:pop-2", t, .26))
             elif o.get("drop"):
@@ -227,16 +291,24 @@ def thumbnail(script_path, channel_path, out):
     print("thumbnail", out)
 
 
-def styled(style):
-    """The script tags of a drawing style: the 3D library, the places, the styles, and which one this channel uses."""
+def styled(style, add=None):
+    """The script tags of a drawing style: the 3D library, the places, the styles, and which one this channel uses (add: changes to it)."""
     if not style:
         return ""
-    return "".join(f'    <script src="assets/{f}"></script>\n' for f in ("three.min.js", "world.js", "styles.js")) + f'    <script>STYLES.use({json.dumps(style)});</script>\n'
+    return "".join(f'    <script src="assets/{f}"></script>\n' for f in ("three.min.js", "world.js", "styles.js")) + f'    <script>window.HOOPS_ADD = {json.dumps(add or {})}; STYLES.use({json.dumps(style)});</script>\n'
 
 
-def cutter(names, seed):
+def cutter(names, seed, kit=False):
     """The sound of a cut: one of the channel's own few, never the same twice in a row, all equally loud, loudest on the cut."""
     r, last, facts = random.Random(seed), None, {}
+    if kit:
+        k = 0
+
+        def air():
+            nonlocal k
+            k += 1
+            return f"kit:{WHOOSH[(k + r.randrange(2)) % len(WHOOSH)]}", 0, 1
+        return air
     for n in names:
         x, rate = sf.read(M.SFX / f"{n}.wav", always_2d=True)
         k = int(.05 * rate)
@@ -285,6 +357,13 @@ def main(script_path, build_dir, channel_path):
         shutil.copy(A / "toon.js" if story == "toon" else A / "stories" / f"{story}.js", assets / "story.js")
     make_sfx(assets / "sfx")
     total = round(tl["total"] + .15, 3)
+    if script.get("fly", look.get("fly")) and not os.environ.get("NO_FLY"):       # real 3D flights into the places of the story (pipeline/fly/auto.py)
+        sys.path.insert(0, str(ROOT / "pipeline" / "fly"))
+        import auto
+        for i, amount, side in auto.money(script, tl, wardrobe(script)):
+            print(f"  money in scene {i + 1}: {amount} as a pile of dollar bills, {side} m wide")
+        for i, sport, way, cut in auto.add(script, tl, wardrobe(script)):
+            print(f"  flight in scene {i + 1}: {sport}, {way}, {cut} s")
     for spec, sc in zip(script["scenes"], tl["scenes"]):
         sc["data"] = {"shots": [expand(x, wardrobe(script)) for x in spec["shots"]], **({"when": spec["when"]} if spec.get("when") else {})} if "shots" in spec else spec.get("data", {})
         sc["type"] = "toon" if "shots" in spec else sc.get("type", spec.get("type"))
@@ -292,8 +371,10 @@ def main(script_path, build_dir, channel_path):
     if not wide and words and "shots" in script["scenes"][0] and script.get("hook") != 0:   # "hook": 0 in a script opens without them
         tl["scenes"][0]["data"]["hook"] = [w if isinstance(w, list) else [w, "white"] for w in words]
     tl["scenes"][-1]["duration"] = round(total - tl["scenes"][-1]["start"], 3)
-    groups = C.caption_groups(tl, *((7, 40) if wide else (3, 15)))
+    few = {**look.get("draw", {}), **script.get("draw", {})}.get("cap")     # [words, letters, size]: fewer and bigger words at a time
+    groups = C.caption_groups(tl, *((7, 40) if wide else few[:2] if few else (3, 15)))
     data = {"scenes": tl["scenes"], "captions": groups, "total": total, "cast": wardrobe(script), "theme": look.get("theme", {}), "wide": wide, "id": script["id"]}
+    data["flights"] = flights(script, tl, build, wide, style)
     (build / "captions.srt").write_text(C.srt(C.caption_groups(tl, 8, 46)))
     music = own_piece(script, look.get("music") or {}, assets, total, tl)
     if music:
@@ -302,9 +383,19 @@ def main(script_path, build_dir, channel_path):
     else:
         M.MOODS.update(MOODS)
         about = M.build_music(dict(script, own_music=look.get("music")), assets, total, tl)
-    clips, stings, cut = [], [], cutter(look.get("cuts") or ["whoosh-soft", "whoosh-short"], script["id"])
+    kit = json.loads((KIT / "sounds.json").read_text()) if script.get("kit", look.get("kit")) else {}
+    clips, stings, cut = [], [], cutter(look.get("cuts") or ["whoosh-soft", "whoosh-short"], script["id"], kit)
+
+    def put(t, n, v):                    # a sound of the kit: its own moment lands on t, some way under the voice
+        f = kit[n]
+        shutil.copy(KIT / f"{n}.wav", assets / "sfx" / f"{n}.wav")
+        st = t - f["at"]
+        if st >= 0:
+            clips.append((round(st, 3), round(min(f["dur"], total - st - .02), 3), n, round(min(1, v * 10 ** ((f["under"] - 4) / 20)), 3)))
+    for t, n, v in kit_sounds(script, tl, total) if kit else []:
+        put(t, n, v)
     for spec, sc in zip(script["scenes"], tl["scenes"]):
-        cues = [(n, None, t, v) for n, t, v in shot_sounds(spec["shots"], sc)] if "shots" in spec else plan(spec)
+        cues = [(n, None, t, v) for n, t, v in shot_sounds(spec["shots"], sc, kit)] if "shots" in spec else plan(spec)
         for name, word, off, vol in cues:
             t0 = 0 if word is None else next((w["start"] for w in sc["words"] if norm(w["text"]) == norm(word)), None)
             if t0 is None:
@@ -314,6 +405,9 @@ def main(script_path, build_dir, channel_path):
                 off -= lead
             if music and score.STINGS.get(name):
                 stings.append((max(0, sc["start"] + t0 + off), name, vol))
+                continue
+            if name.startswith("kit:"):
+                put(sc["start"] + t0 + off, name[4:], vol)
                 continue
             if name.startswith("cc0:"):
                 name = name[4:]
@@ -335,7 +429,7 @@ def main(script_path, build_dir, channel_path):
     <meta charset="UTF-8" />
     <meta name="viewport" content="width={W}, height={H}" />
     <script src="assets/gsap.min.js"></script>
-{styled(style)}    <script src="assets/engine.js"></script>{chr(10) + '    <script src="assets/story.js"></script>' if story else ""}
+{styled(style, {**look.get('draw', {}), **(script.get('draw') or {})})}    <script src="assets/engine.js"></script>{chr(10) + '    <script src="assets/story.js"></script>' if story else ""}
     <style>
       @font-face {{ font-family:'HoopsDisplay'; src:url('assets/fonts/hoops-display.woff2') format('woff2'); }}
       @font-face {{ font-family:'HoopsText'; src:url('assets/fonts/hoops-text.woff2') format('woff2'); }}
