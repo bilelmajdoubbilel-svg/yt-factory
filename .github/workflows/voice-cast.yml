@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        key: [courtside, primetime, dugout, overtime, touchline]
+        key: [terrace2, sideline2, bleacher2, rinkside2, boardroom2, gambit2, couch2, redcarpet2, hotline2, dropin2, shoutcast2, lastround2, sidearm2, tavern2]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
