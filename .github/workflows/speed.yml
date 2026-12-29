@@ -1,0 +1,17 @@
+name: speed-lab
+on:
+  push:
+    branches: [speed-lab]
+permissions:
+  contents: read
+jobs:
+  time:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null 2>&1; ls ~/.cache/ms-playwright
+      - run: python lab.py now:4:30 noaccel:4:30 nogpu:4:30 nogpu_noaccel:4:30 inproc:4:30 now:1:20 nogpu_noaccel:1:20
