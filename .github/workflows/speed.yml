@@ -14,5 +14,6 @@ jobs:
         with: {python-version: "3.12"}
       - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
       - run: pip install -q playwright pillow && python -m playwright install --with-deps chromium >/dev/null 2>&1; ls ~/.cache/ms-playwright
-      - run: pip install -q pillow && python eq.py b
-      - run: python lab.py nogpu_sw:4:40 sw_inproc:4:40 nogpu_sw:5:32 nogpu_sw:3:40 noaccel:4:30
+      - run: pip install -q numpy && time python film.py b out.mp4 && ls -la out.mp4 && ps aux | grep -c "[c]hrome-headless" || true
+      - uses: actions/upload-artifact@v4
+        with: {name: speed, path: out.mp4, retention-days: 1}

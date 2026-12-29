@@ -349,7 +349,5 @@ function draw(t) {
   if (LK.post && !HOOPS.bare) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.save(); LK.post(KIT, t); ctx.restore(); }
   captions(t);
 }
-// flying shots (pipeline/fly): pictures drawn before the film; prep(t) loads the ones that moment t needs
-const FLY = KIT.fly = {}; async function prep(t) { for (const f of TL.flights || []) if (t > f.t0 - .2 && t < f.t1 + .2) { const n = Math.min(f.n - 1, Math.max(0, Math.floor((t - f.t0) * (f.fps || 30) + (f.fps ? .01 : .5)))); if (FLY[f.name] && FLY[f.name].n === n) continue; const im = new Image(); im.src = `fly/${f.name}/${String(n).padStart(4, '0')}.jpg`; try { await im.decode(); FLY[f.name] = { n, im }; } catch (e) { FLY[f.name] = FLY[f.name] || null; } } }
-window.HOOPS = { prep, story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; F = tl.wide ? WIDE : TALL; Object.assign(C, tl.theme || {}); build(); }, draw };
+window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; F = tl.wide ? WIDE : TALL; Object.assign(C, tl.theme || {}); build(); }, draw };
 })();
