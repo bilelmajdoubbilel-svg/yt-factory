@@ -21,4 +21,5 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt numpy soundfile playwright
       - run: python -m playwright install --with-deps chromium
+      - run: npm ci --silent
       - run: python lab/sweep.py lab/list.txt ${{ matrix.part }} 8

@@ -11,7 +11,7 @@ def one(f):
     try:
         for c in(['pipeline/voice.py',f,b],['pipeline/look_hoops.py',f,b,f"channels/{d['channel']}.json"]):
             r=subprocess.run([sys.executable,*c],capture_output=True,text=True,timeout=90)
-            if r.returncode: return f"{d['id']} BUILD {r.stderr[-300:]}"
+            if r.returncode: return f"{d['id']} BUILD {(r.stderr.strip().splitlines() or ['?'])[-1][:200]}"
         T=json.load(open(b+'/timeline.json'))['total']; wide=d['format']!='short'; size=(1920,1080) if wide else (1080,1920); bad=[]; N=40 if wide else 14
         with sync_playwright() as p:
             br=p.chromium.launch(args=["--allow-file-access-from-files","--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"]); pg=br.new_page(viewport={'width':size[0],'height':size[1]})
