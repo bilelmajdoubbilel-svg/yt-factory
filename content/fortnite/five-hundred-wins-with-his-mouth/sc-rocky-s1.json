@@ -1,0 +1,74 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-rocky-s1",
+ "title": "He Can't Move His HANDS. He Wins FORTNITE 509 Times! #shorts",
+ "summary": "Rocky Stoutenburgh has been paralyzed from the neck down since a fall in 2006. He plays Fortnite with a joystick in his mouth, has hundreds of wins and stands in the Guinness book.",
+ "tags": ["rockynohands", "guinness world records", "fortnite", "quadstick", "world record", "inspiration", "twitch", "fortnite stories"],
+ "sources": [
+  "The fall in 2006, the brother, the joystick, 509 wins by March 2019, 11 in one match, the quotes (Guinness World Records): https://www.guinnessworldrecords.com/news/2019/9/rockynohands-the-disabled-fortnite-gamer-who-uses-a-mouth-operated-joystick-to.html"
+ ],
+ "thumbnail": {"words": [["NO HANDS!", "white"], ["509 WINS!", "yellow"]], "colors": ["#7A2430", "#1C0408"], "items": [["ro", {"x": -140, "s": 0.94, "pose": "stand", "face": "smug"}], ["trophy", {"x": 215, "y": -255, "s": 0.62}]]},
+ "cast": {
+  "ro": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 0, "hv": 0, "beard": 1, "s": 1.1},
+  "br": {"base": "man", "c1": "#3A5BC2", "skin": 0, "hairc": 0, "hv": 0, "s": 1.06},
+  "e1": {"base": "man", "c1": "#8E5AD8", "leg": "#2A3350", "hat": "headset", "skin": 4, "hairc": 1, "hv": 0},
+  "e2": {"base": "man", "c1": "#E0A92E", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He can't move his hands. He can't move his arms. And he's just beaten you in Fortnite!", "shots": [
+    {"bg": {"place": "den"}, "hit": "beaten", "one": 1, "snd": [["cc0:question", "hands", 0.6], ["cc0:success-3", "beaten", 0.8]], "items": [
+     ["group", {"x": 230, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "win"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["gchair", {"x": -190, "y": 0, "s": 1.0}],
+     ["ro", {"x": -190, "y": -60, "s": 1.02, "pose": "stand", "face": [[0, "focus"], ["beaten", "smug"]]}],
+     ["text", {"s": "NO HANDS?!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "hands", "to": "beaten"}],
+     ["text", {"s": "BEATEN!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "beaten"}]]}]},
+  {"type": "toon", "narration": "Rocky plays hockey. He rides motorbikes. He's always moving. Then, in {2006|two thousand six}, he falls. And from the neck down, he can't feel a thing.", "when": "BEFORE 2006", "shots": [
+    {"at": 0, "bg": {"place": "rink"}, "to": "then", "one": 1, "snd": [["skate", "hockey", 0.6]], "items": [
+     ["ro", {"x": 0, "s": 1.18, "to": "then", "pose": "skate", "face": "happy"}],
+     ["text", {"s": "HOCKEY!", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "hockey", "to": "motorbikes"}],
+     ["text", {"s": "MOTORBIKES!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "motorbikes", "to": "then"}]]},
+    {"at": "then", "bg": {"place": "room", "wall": "#5A7A8A", "floor": "#26363E"}, "one": 1, "snd": [["cc0:stinger-serious-low", "falls", 0.8]], "items": [
+     ["bed", {"x": 0, "y": 0, "s": 1.1}],
+     ["text", {"s": "2006", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "falls", "to": "neck"}],
+     ["text", {"s": "PARALYZED", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "neck"}]]}]},
+  {"type": "toon", "narration": "He loses his job, and some friends, and almost everything that was fun. Then his little brother shows up with a strange thing: a joystick. For your mouth!", "shots": [
+    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:downlifter-2s", "loses", 0.5], ["cc0:pop-2", "joystick", 0.8]], "items": [
+     ["gchair", {"x": 170, "y": 0, "s": 1.0}],
+     ["ro", {"x": 170, "y": -60, "s": 1.0, "flip": 1, "pose": "stand", "face": [[0, "sad"], ["joystick", "shock"], ["mouth", "happy"]]}],
+     ["br", {"x": [["start", -700], ["brother", -200]], "s": 1.1, "pose": [[0, "walk"], ["strange", "hold"]], "face": "happy"}],
+     ["text", {"s": "EVERYTHING GONE", "x": 0, "y": -1110, "px": 145, "col": "bad", "pop": 1, "at": "everything", "to": "brother"}],
+     ["text", {"s": "A JOYSTICK?", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "joystick", "to": "mouth"}],
+     ["text", {"s": "FOR THE MOUTH!", "x": 0, "y": -1110, "px": 160, "col": "good", "pop": 1, "at": "mouth"}]]}]},
+  {"type": "toon", "narration": "Now he steers with his lips. He builds, he jumps, he aims. With one tiny stick! So he practices. And practices. And practices.", "shots": [
+    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:tick-soft", "builds", 0.8], ["cc0:tick-soft", "jumps", 0.8], ["cc0:tick-soft", "aims", 0.8]], "items": [
+     ["group", {"x": 230, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "island"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["gchair", {"x": -190, "y": 0, "s": 1.0}],
+     ["ro", {"x": -190, "y": -60, "s": 1.02, "pose": "stand", "face": [[0, "focus"], ["practices", "tired"], ["practices#3", "focus"]]}],
+     ["stage", {"x": -20, "y": -300, "w": 14, "h": 330, "col": "#26232F"}],
+     ["stage", {"x": -70, "y": -620, "w": 110, "h": 16, "col": "#26232F"}],
+     ["text", {"s": "BUILD.", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "builds", "to": "jumps"}],
+     ["text", {"s": "JUMP.", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "jumps", "to": "aims"}],
+     ["text", {"s": "AIM.", "x": 0, "y": -1110, "px": 340, "col": "cap", "pop": 1, "at": "aims", "to": "practices"}],
+     ["text", {"s": "AGAIN.", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "practices", "to": "practices#2"}],
+     ["text", {"s": "AGAIN..", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "practices#2", "to": "practices#3"}],
+     ["text", {"s": "AGAIN...", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "practices#3"}]]}]},
+  {"type": "toon", "narration": "And one day, he wins. Then again! By March {2019|twenty nineteen}, it's five hundred and nine wins. In his best match, he takes out eleven players, all by himself.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "five", "one": 1, "snd": [["crowd", "wins", 0.6], ["cc0:success-2", "five", 0.8]], "items": [
+     ["gchair", {"x": 0, "y": 0, "s": 1.05}],
+     ["ro", {"x": 0, "y": -60, "s": 1.08, "pose": "stand", "face": [[0, "focus"], ["wins", "scream"]]}],
+     ["confetti", {"at": "wins"}],
+     ["text", {"s": "WIN!", "x": 0, "y": -1110, "px": 350, "col": "good", "pop": 1, "at": "wins", "to": "five"}],
+     ["text", {"s": "509 WINS!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "five", "to": "eleven"}],
+     ["text", {"s": "11 PLAYERS!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "eleven"}]]}]},
+  {"type": "toon", "narration": "Now he's in the Guinness book. And his name online? Rocky No Hands. He's got more humor than most people with two of them. So. What's your excuse again?", "shots": [
+    {"bg": {"place": "plain", "cols": ["#A87A2A", "#2A1804"]}, "one": 1, "snd": [["cc0:stinger-win-brass", "guinness", 0.6], ["cc0:stinger-pizzicato-short", "excuse", 0.8]], "items": [
+     ["gchair", {"x": -190, "y": 0, "s": 1.0}],
+     ["ro", {"x": -190, "y": -60, "s": 1.04, "pose": "stand", "face": [[0, "happy"], ["excuse", "smug"]]}],
+     ["book", {"x": 215, "y": -420, "s": 0.4}],
+     ["text", {"s": "WORLD RECORD!", "x": 0, "y": -1110, "px": 160, "col": "good", "pop": 1, "at": "guinness", "to": "rocky"}],
+     ["text", {"s": "ROCKY NO HANDS", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "rocky", "to": "excuse"}],
+     ["text", {"s": "YOUR EXCUSE?", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "excuse"}]]}]}
+ ]
+}

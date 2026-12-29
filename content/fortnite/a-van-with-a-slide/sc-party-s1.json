@@ -1,0 +1,81 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-party-s1",
+ "title": "3,000 Kids at the FORTNITE Party. It's a VAN With a Slide! #shorts",
+ "summary": "Fortnite Live in Norwich, England, promised the ultimate battle royale in February 2019. There was one climbing tower, archery for four at a time and a van under a tarp. Then the real makers of Fortnite sued.",
+ "tags": ["fortnite live", "norwich", "festival fail", "fortnite", "epic games", "fyre festival", "event fail", "fortnite stories"],
+ "sources": [
+  "Almost 3,000 kids, four at the archery, three on the tower, the van, the burger (Kotaku): https://kotaku.com/fortnite-festival-ends-in-predictable-shambles-1832689879",
+  "Tickets up to 22 pounds, hours in line, the lawsuit, the end of the company (AFP via Yahoo): https://ca.news.yahoo.com/fortnite-makers-sue-organisers-absolutely-awful-uk-event-094509825.html"
+ ],
+ "thumbnail": {"words": [["THE BIG PARTY?", "white"], ["IT'S A VAN!", "yellow"]], "colors": ["#6A3FB0", "#160A2C"], "items": [["k1", {"x": -140, "s": 1.02, "pose": "shrug", "face": "sad"}], ["truck", {"x": 205, "y": -420, "s": 0.24, "col": "#8A94A8"}]]},
+ "cast": {
+  "k1": {"base": "kid", "c1": "#E05A3A", "skin": 0, "hairc": 2, "hv": 0, "s": 0.9},
+  "k2": {"base": "kid", "c1": "#2F9E6B", "skin": 4, "hairc": 1, "hv": 0, "s": 0.9},
+  "k3": {"base": "kid", "c1": "#8E5AD8", "skin": 1, "hairc": 0, "hv": 0, "s": 0.9, "long": 2},
+  "mo": {"base": "woman", "c1": "#3A5BC2", "skin": 0, "hairc": 3, "hv": 0, "long": 2, "s": 1.06},
+  "da": {"base": "man", "c1": "#C2622A", "skin": 0, "hairc": 0, "hv": 0, "s": 1.1},
+  "bo": {"base": "suit", "c1": "#6A4A8A", "tie": "#E0A92E", "hairc": 5, "s": 1.06},
+  "la": {"base": "suit", "c1": "#26304E", "tie": "#C2322B", "glasses": 1, "hairc": 3}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Three thousand kids can't wait for the ultimate Fortnite party. And what do they get? A van. With a slide!", "shots": [
+    {"bg": {"place": "farm"}, "hit": "van", "one": 1, "snd": [["crowd", "ultimate", 0.6], ["cc0:error-3", "van", 0.8]], "items": [
+     ["k1", {"x": -320, "s": 1.0, "pose": [[0, "cheer"], ["van", "sad"]], "face": [[0, "scream"], ["van", "sad"]]}],
+     ["k2", {"x": -120, "s": 1.0, "pose": [[0, "cheer"], ["van", "shrug"]], "face": [[0, "scream"], ["van", "shock"]]}],
+     ["group", {"x": 210, "y": 0, "s": 1.05, "at": "van", "pop": 1, "items": [["truck", {"x": 0, "y": 0, "s": 0.62, "col": "#8A94A8"}], ["stage", {"x": -40, "y": -96, "w": 330, "h": 190, "col": "#6A7A3A"}], ["stage", {"x": -40, "y": -270, "w": 330, "h": 22, "col": "#58682E"}], ["stage", {"x": -222, "y": 0, "w": 90, "h": 18, "col": "#E0A92E"}], ["stage", {"x": -190, "y": -14, "w": 80, "h": 120, "col": "#E0A92E"}]]}],
+     ["text", {"s": "PARTY!!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "ultimate", "to": "van"}],
+     ["text", {"s": "A VAN?!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "van"}]]}]},
+  {"type": "toon", "narration": "They're promised everything: dance battles, archery, climbing! The parents pay, and get in line. And then they wait. For hours!", "when": "NORWICH, ENGLAND, 2019", "shots": [
+    {"bg": {"place": "farm"}, "one": 1, "snd": [["cc0:pop-1", "dance", 0.7], ["cc0:pop-1", "archery", 0.7], ["cc0:pop-1", "climbing", 0.7], ["cc0:downlifter-2s", "wait", 0.7]], "items": [
+     ["k1", {"x": -330, "s": 0.95, "pose": [[0, "cheer"], ["wait", "sad"]], "face": [[0, "happy"], ["wait", "tired"]]}],
+     ["mo", {"x": -110, "s": 1.0, "pose": [[0, "arms"], ["wait", "hips"]], "face": [[0, "happy"], ["wait", "angry"]]}],
+     ["k3", {"x": 100, "s": 0.95, "pose": [[0, "cheer"], ["wait", "sad"]], "face": [[0, "happy"], ["wait", "sad"]]}],
+     ["da", {"x": 310, "s": 1.0, "pose": [[0, "arms"], ["wait", "cross"]], "face": [[0, "happy"], ["wait", "tired"]]}],
+     ["text", {"s": "DANCE BATTLES!", "x": 0, "y": -1110, "px": 150, "col": "cap", "pop": 1, "at": "dance", "to": "archery"}],
+     ["text", {"s": "ARCHERY!", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "archery", "to": "climbing"}],
+     ["text", {"s": "CLIMBING!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "climbing", "to": "parents"}],
+     ["text", {"s": "HOURS...", "x": 0, "y": -1110, "px": 260, "col": "bad", "pop": 1, "at": "hours"}]]}]},
+  {"type": "toon", "narration": "And inside? One climbing tower. For three kids at a time. Archery? Four kids. Quick math: when's it your turn, if you're number two thousand? Next Tuesday?", "shots": [
+    {"bg": {"place": "farm"}, "one": 1, "snd": [["cc0:tick-soft", "three", 0.8], ["cc0:tick-soft", "four", 0.8], ["cc0:question", "tuesday", 0.8]], "items": [
+     ["stage", {"x": 200, "y": 0, "w": 230, "h": 900, "col": "#8A6A4A"}],
+     ["stage", {"x": 150, "y": -700, "w": 40, "h": 34, "col": "#E0A92E"}],
+     ["stage", {"x": 240, "y": -520, "w": 40, "h": 34, "col": "#D8262E"}],
+     ["stage", {"x": 170, "y": -330, "w": 40, "h": 34, "col": "#3A8FD0"}],
+     ["k2", {"x": 200, "y": -420, "s": 0.62, "pose": "up", "face": "happy"}],
+     ["k1", {"x": -250, "s": 1.02, "pose": [[0, "stand"], ["math", "think"], ["tuesday", "omg"]], "face": [[0, "flat"], ["math", "worry"], ["tuesday", "shock"]]}],
+     ["text", {"s": "3 KIDS!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "three", "to": "archery"}],
+     ["text", {"s": "4 KIDS!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "archery", "to": "quick"}],
+     ["text", {"s": "2,000TH...", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "thousand", "to": "tuesday"}],
+     ["text", {"s": "TUESDAY?!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "tuesday"}]]}]},
+  {"type": "toon", "narration": "Then there's the cave experience. That's a tarp over a van, with a plastic slide. And you want to actually play Fortnite? Sure! That costs extra. The game's free!", "shots": [
+    {"at": 0, "bg": {"place": "farm"}, "to": "actually", "one": 1, "snd": [["cc0:stinger-serious-low", "cave", 0.6], ["cc0:error-1", "van", 0.8]], "items": [
+     ["group", {"x": 190, "y": 0, "s": 1.15, "items": [["truck", {"x": 0, "y": 0, "s": 0.62, "col": "#8A94A8"}], ["stage", {"x": -40, "y": -96, "w": 330, "h": 190, "col": "#6A7A3A"}], ["stage", {"x": -40, "y": -270, "w": 330, "h": 22, "col": "#58682E"}], ["stage", {"x": -222, "y": 0, "w": 90, "h": 18, "col": "#E0A92E"}], ["stage", {"x": -190, "y": -14, "w": 80, "h": 120, "col": "#E0A92E"}]]}],
+     ["k3", {"x": -260, "s": 1.04, "pose": [[0, "stand"], ["van", "shrug"]], "face": [[0, "happy"], ["van", "flat"]]}],
+     ["text", {"s": "THE CAVE", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "cave", "to": "tarp"}],
+     ["text", {"s": "THAT'S A VAN!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "van"}]]},
+    {"at": "actually", "bg": {"place": "den"}, "one": 1, "snd": [["cc0:cash-register-cha-ching", "costs", 0.8]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "PAY!"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["da", {"x": -210, "s": 1.12, "pose": [[0, "grab"], ["free", "yell"]], "face": [[0, "flat"], ["free", "yell"]]}],
+     ["text", {"s": "PLAY? PAY!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "costs", "to": "free"}],
+     ["text", {"s": "IT'S FREE!!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "free"}]]}]},
+  {"type": "toon", "narration": "One parent writes: the best thing about the event was the burger. And the real makers of Fortnite? Had nothing to do with it! They sue. And the company has to shut down.", "shots": [
+    {"at": 0, "bg": {"place": "plain", "cols": ["#6A3FB0", "#160A2C"]}, "to": "real", "one": 1, "snd": [["cc0:stinger-pizzicato-short", "burger", 0.8]], "items": [
+     ["mo", {"x": -190, "s": 1.12, "pose": [[0, "phone"], ["burger", "shrug"]], "face": [[0, "angry"], ["burger", "flat"]]}],
+     ["smart", {"x": 225, "y": -400, "z": 1.35, "s": "BURGER: 10/10", "px": 42, "at": "burger"}],
+     ["text", {"s": "THE BURGER!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "burger"}]]},
+    {"at": "real", "bg": {"place": "court"}, "hit": "shut", "one": 1, "snd": [["cc0:stamp-thud", "sue", 0.8], ["cc0:impact-wood-light", "shut", 0.9]], "items": [
+     ["la", {"x": -200, "s": 1.12, "pose": "point", "face": "angry"}],
+     ["bo", {"x": 210, "s": 1.06, "flip": 1, "pose": [[0, "shrug"], ["shut", "sad"]], "face": [[0, "worry"], ["shut", "sad"]]}],
+     ["text", {"s": "NOT OURS!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "nothing", "to": "shut"}],
+     ["text", {"s": "CLOSED.", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "shut"}]]}]},
+  {"type": "toon", "narration": "So before you buy a ticket: look who's really behind it. And always order the burger.", "shots": [
+    {"bg": {"place": "farm"}, "one": 1, "snd": [["cc0:success-1", "order", 0.7]], "items": [
+     ["k1", {"x": -200, "s": 1.05, "pose": "point", "face": "smug"}],
+     ["k2", {"x": 200, "s": 1.05, "flip": 1, "pose": [[0, "stand"], ["burger", "cheer"]], "face": "happy"}],
+     ["text", {"s": "WHO IS IT?", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "who's", "to": "order"}],
+     ["text", {"s": "BURGER, PLEASE!", "x": 0, "y": -1110, "px": 145, "col": "good", "pop": 1, "at": "order"}]]}]}
+ ]
+}

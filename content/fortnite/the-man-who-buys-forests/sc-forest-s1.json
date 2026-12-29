@@ -1,0 +1,65 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-forest-s1",
+ "title": "Fortnite Made Him BILLIONS. He Buys Forests. And Does NOTHING! #shorts",
+ "summary": "Tim Sweeney, the founder of the company behind Fortnite, owns about 50,000 acres of forest in North Carolina. He bought them so that nobody can ever build there.",
+ "tags": ["tim sweeney", "epic games", "north carolina", "forest", "nature", "billionaire", "conservation", "fortnite stories"],
+ "sources": [
+  "50,000 acres in 15 counties, more than 130 rare species, 7,500 acres given away, the quote (PC Gamer): https://www.pcgamer.com/gaming-industry/epic-ceo-and-billionaire-tim-sweeney-has-been-using-some-of-his-cash-to-buy-up-50-000-acres-of-forest-so-it-cant-be-flattened",
+  "The power line and the 15 million dollars (Inverse): https://www.inverse.com/amp/article/39989-tim-sweeney-saves-nc-wilderness"
+ ],
+ "thumbnail": {"words": [["50,000 ACRES!", "white"], ["AND HE DOES...?", "yellow"]], "colors": ["#1E6A3A", "#04200E"], "items": [["ti", {"x": -140, "s": 0.94, "pose": "arms", "face": "smug"}], ["tree", {"x": 215, "y": -270, "s": 0.55}]]},
+ "cast": {
+  "ti": {"base": "man", "c1": "#3A6A4A", "skin": 0, "hairc": 2, "hv": 0, "glasses": 1, "s": 1.1},
+  "de": {"base": "suit", "c1": "#5A6A7A", "tie": "#E0A92E", "hairc": 5, "s": 1.08},
+  "po": {"base": "suit", "c1": "#C2622A", "tie": "#26232F", "hairc": 0, "glasses": 1, "s": 1.08},
+  "ra": {"base": "man", "c1": "#6A7A3A", "skin": 3, "hairc": 1, "hv": 0, "hat": "cap", "s": 1.08}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Fortnite made this man a billionaire. And what does he buy? Forests! Entire mountains. And then he does nothing with them.", "shots": [
+    {"bg": {"place": "road", "time": "day", "snow": 0}, "hit": "forests", "one": 1, "snd": [["cc0:cash-register-cha-ching", "billionaire", 0.7], ["cc0:pop-2", "forests", 0.8], ["cc0:stinger-pizzicato-short", "nothing", 0.8]], "items": [
+     ["ti", {"x": -160, "s": 1.14, "pose": [[0, "stand"], ["forests", "arms"], ["nothing", "shrug"]], "face": [[0, "smug"], ["forests", "happy"], ["nothing", "flat"]]}],
+     ["tree", {"x": 260, "y": 0, "s": 1.1, "at": "forests", "pop": 1}],
+     ["text", {"s": "BILLIONAIRE", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "billionaire", "to": "forests"}],
+     ["text", {"s": "FORESTS?!", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "forests", "to": "nothing"}],
+     ["text", {"s": "NOTHING!", "x": 0, "y": -1110, "px": 255, "col": "cap", "pop": 1, "at": "nothing"}]]}]},
+  {"type": "toon", "narration": "Tim Sweeney is the founder of Epic, the company behind Fortnite. In {2008|two thousand eight}, the economy crashes. Everybody's selling land. And he goes shopping! Not for a mall, or a golf course.", "shots": [
+    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:downlifter-2s", "crashes", 0.7], ["cc0:success-1", "shopping", 0.7]], "items": [
+     ["de", {"x": 230, "s": 1.08, "flip": 1, "pose": [[0, "cover"], ["shopping", "hold"]], "face": [[0, "scream"], ["shopping", "shock"]]}],
+     ["ti", {"x": -200, "s": 1.12, "pose": [[0, "stand"], ["shopping", "point"], ["mall", "wave"]], "face": [[0, "flat"], ["shopping", "happy"]]}],
+     ["text", {"s": "CRASH!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "crashes", "to": "shopping"}],
+     ["text", {"s": "I'LL TAKE IT!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "shopping", "to": "mall"}],
+     ["text", {"s": "A MALL? NO.", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "mall"}]]}]},
+  {"type": "toon", "narration": "In one forest live more than one hundred and thirty rare kinds of animals and plants. Then a power company wants to run a line right through the middle!", "shots": [
+    {"bg": {"place": "river"}, "one": 1, "snd": [["cc0:success-chime", "rare", 0.5], ["cc0:error-3", "power", 0.7]], "items": [
+     ["tree", {"x": -330, "y": 0, "s": 1.0}],
+     ["tree", {"x": 330, "y": 0, "s": 1.05}],
+     ["po", {"x": 60, "s": 1.12, "at": "company", "pop": 1, "pose": [["company", "point"], ["middle", "hips"]], "face": "smug"}],
+     ["bird", {"x": -120, "y": -820, "s": 0.7}],
+     ["text", {"s": "130 RARE KINDS", "x": 0, "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "hundred", "to": "power"}],
+     ["text", {"s": "RIGHT THROUGH?!", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "right"}]]}]},
+  {"type": "toon", "narration": "Tim fights it. And in the end, he just buys the whole forest. Fifteen million dollars! Then he signs a contract: nobody can ever build here.", "shots": [
+    {"bg": {"place": "river"}, "hit": "buys", "one": 1, "snd": [["cc0:cash-register-cha-ching", "buys", 0.8], ["cc0:stamp-thud", "contract", 0.9]], "items": [
+     ["po", {"x": 230, "s": 1.08, "flip": 1, "to": "contract", "pose": [[0, "cross"], ["buys", "omg"]], "face": [[0, "angry"], ["buys", "shock"]]}],
+     ["ti", {"x": -200, "s": 1.12, "pose": [[0, "cross"], ["buys", "point"], ["contract", "arms"]], "face": [[0, "angry"], ["buys", "smug"], ["contract", "happy"]]}],
+     ["paper", {"x": 215, "y": -560, "z": 0.62, "head": "NEVER EVER", "at": "contract", "pop": 1}],
+     ["text", {"s": "NO!", "x": 0, "y": -1110, "px": 360, "col": "bad", "pop": 1, "at": "fights", "to": "buys"}],
+     ["text", {"s": "$15 MILLION", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "fifteen", "to": "contract"}],
+     ["text", {"s": "NOBODY. EVER.", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "nobody"}]]}]},
+  {"type": "toon", "narration": "Today it's about fifty thousand acres. He even gave seventy-five hundred away. As a gift! To nature protectors.", "shots": [
+    {"bg": {"place": "road", "time": "day", "snow": 0}, "one": 1, "snd": [["cc0:success-2", "fifty", 0.7], ["cc0:pop-1", "gift", 0.8]], "items": [
+     ["ti", {"x": -210, "s": 1.1, "pose": [[0, "arms"], ["gave", "hold"]], "face": "happy"}],
+     ["ra", {"x": 210, "s": 1.08, "flip": 1, "pose": [[0, "stand"], ["gift", "cheer"]], "face": [[0, "happy"], ["gift", "scream"]]}],
+     ["gift", {"x": 0, "y": 0, "s": 0.8, "at": "gift", "pop": 1}],
+     ["text", {"s": "50,000 ACRES", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "fifty", "to": "gave"}],
+     ["text", {"s": "A GIFT!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "gift"}]]}]},
+  {"type": "toon", "narration": "Tim says: if you protect land for good, it outlasts any one person. So every silly banana skin somebody bought... maybe saved a tree.", "shots": [
+    {"bg": {"place": "road", "time": "day", "snow": 0}, "one": 1, "snd": [["cc0:success-bell", "outlasts", 0.7], ["cc0:stinger-pizzicato-short", "banana", 0.7]], "items": [
+     ["tree", {"x": 220, "y": 0, "s": 1.15}],
+     ["ti", {"x": -200, "s": 1.12, "pose": [[0, "point"], ["saved", "arms"]], "face": "happy"}],
+     ["text", {"s": "FOREVER.", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "outlasts", "to": "banana"}],
+     ["text", {"s": "SKIN = TREE?", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "banana"}]]}]}
+ ]
+}

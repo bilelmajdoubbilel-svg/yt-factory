@@ -1,0 +1,69 @@
+{
+ "format": "short",
+ "channel": "fortnite",
+ "mood": "bright",
+ "id": "sc-galaxy-s1",
+ "title": "This Skin Costs a $1,000 Phone. So They Go to the STORE! #shorts",
+ "summary": "In August 2018 the Galaxy skin came only with a new Samsung phone. Players logged in on the display phones in stores, played three games and walked out with it. Then the stores put up signs.",
+ "tags": ["galaxy skin", "samsung", "fortnite", "rare skins", "phone store", "best buy", "2018", "fortnite stories"],
+ "sources": [
+  "The demo phones, three games, the prices, a less busy store, the story about the upgrade (Vice): https://vice.com/en/article/9km4z5/people-are-raiding-electronic-stories-and-lying-to-nab-a-fortnite-skin",
+  "The sign in the store, one skin per phone (Dexerto): https://www.dexerto.com/fortnite/samsung-stores-forced-to-create-warning-signs-due-to-fortnites-galaxy-skin-152353"
+ ],
+ "thumbnail": {"words": [["$1,000 SKIN?", "white"], ["PLAY IN STORE!", "yellow"]], "colors": ["#3A2A7A", "#0A0626"], "items": [["p1", {"x": -140, "s": 0.94, "pose": "arms", "face": "smug"}], ["smart", {"x": 215, "y": -330, "z": 0.62, "s": "$$$", "px": 100}]]},
+ "cast": {
+  "p1": {"base": "man", "c1": "#8E5AD8", "skin": 0, "hairc": 2, "hv": 0, "s": 1.08},
+  "p2": {"base": "kid", "c1": "#E05A3A", "skin": 2, "hairc": 1, "hv": 0, "s": 0.9},
+  "p3": {"base": "woman", "c1": "#3FA05A", "skin": 4, "hairc": 0, "hv": 0, "long": 2},
+  "se": {"base": "man", "c1": "#2F6FD0", "skin": 0, "hairc": 3, "hv": 0, "glasses": 1, "s": 1.1},
+  "ga": {"base": "man", "c1": "#3A2A7A", "leg": "#2A1A5A", "skin": 5, "hat": "bald", "hairc": 1, "hv": 0, "s": 1.12}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This Fortnite skin costs one thousand dollars. Because you have to buy the phone! So everybody runs to the store.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#5A3A7A", "#140820"]}, "hit": "thousand", "one": 1, "snd": [["cc0:cash-register-cha-ching", "thousand", 0.8], ["cc0:whoosh-short", "everybody", 0.8]], "items": [
+     ["ga", {"x": -200, "s": 1.14, "pose": "hips", "face": "smug"}],
+     ["smart", {"x": 215, "y": -400, "z": 1.35, "s": "$1,000", "px": 80, "at": "phone"}],
+     ["text", {"s": "$1,000 SKIN?!", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "thousand", "to": "everybody"}],
+     ["text", {"s": "TO THE STORE!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "everybody"}]]}]},
+  {"type": "toon", "narration": "It's the Galaxy skin. It looks like a night sky full of stars. You can't buy it. You only get it if you play three games on the brand-new Samsung phone.", "when": "AUGUST 2018", "shots": [
+    {"bg": {"place": "dark"}, "one": 1, "snd": [["cc0:success-chime", "stars", 0.6], ["cc0:error-1", "can't", 0.7]], "items": [
+     ["star", {"x": -330, "y": -900, "s": 0.35}],
+     ["star", {"x": 300, "y": -760, "s": 0.3}],
+     ["star", {"x": 260, "y": -1000, "s": 0.2}],
+     ["ga", {"x": 0, "s": 1.2, "pose": [[0, "stand"], ["stars", "arms"]], "face": "smug"}],
+     ["text", {"s": "SO PRETTY!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "stars", "to": "can't"}],
+     ["text", {"s": "NOT FOR SALE", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "can't", "to": "three"}],
+     ["text", {"s": "3 GAMES", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "Then the first player has an idea. Wait! There's one of those phones in every electronics store. On display. For everybody!", "shots": [
+    {"bg": {"place": "den"}, "hit": "display", "one": 1, "snd": [["cc0:question", "wait", 0.7], ["cc0:success-bell", "display", 0.8]], "items": [
+     ["p1", {"x": -190, "s": 1.14, "pose": [[0, "think"], ["display", "point"]], "face": [[0, "worry"], ["display", "smug"]]}],
+     ["smart", {"x": 220, "y": -400, "z": 1.35, "s": "TRY ME!", "px": 70, "at": "display"}],
+     ["text", {"s": "WAIT...", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "wait", "to": "display"}],
+     ["text", {"s": "IT'S FREE!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "display"}]]}]},
+  {"type": "toon", "narration": "So they walk in, all innocent. They log in, download the game, and play. One round. Two rounds. Three! One guy tells the salesman: I'm thinking about an upgrade.", "shots": [
+    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:click-mouse", "round", 0.8], ["cc0:click-mouse", "two", 0.8], ["cc0:success-1", "three", 0.8], ["cc0:stinger-pizzicato-short", "thinking", 0.7]], "items": [
+     ["table", {"x": 60, "y": 0, "w": 420, "h": 300}],
+     ["smart", {"x": 60, "y": -330, "z": 0.4, "s": "", "px": 20}],
+     ["p1", {"x": -220, "s": 1.1, "pose": [[0, "wave"], ["log", "grab"], ["thinking", "shrug"]], "face": [[0, "happy"], ["log", "focus"], ["thinking", "shy"]]}],
+     ["se", {"x": [["start", 640], ["salesman", 290]], "s": 1.08, "flip": 1, "pose": [[0, "walk"], ["salesman", "hips"]], "face": [[0, "flat"], ["salesman", "smug"]]}],
+     ["text", {"s": "1...", "x": 0, "y": -1110, "px": 360, "col": "cap", "pop": 1, "at": "round", "to": "two"}],
+     ["text", {"s": "2...", "x": 0, "y": -1110, "px": 360, "col": "cap", "pop": 1, "at": "two", "to": "three"}],
+     ["text", {"s": "3!", "x": 0, "y": -1110, "px": 360, "col": "good", "pop": 1, "at": "three", "to": "guy"}],
+     ["text", {"s": "JUST LOOKING!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "thinking"}]]}]},
+  {"type": "toon", "narration": "But every phone only gives you the skin once. So now it's a race! One player even picks a small store on purpose, where nobody goes.", "shots": [
+    {"bg": {"place": "street"}, "one": 1, "snd": [["cc0:error-buzz-soft", "once", 0.7], ["cc0:whoosh-medium-1s", "race", 0.8]], "items": [
+     ["store", {"x": 230, "y": 0, "s": 1.0}],
+     ["p1", {"x": [["start", -420], ["end", -40]], "s": 1.02, "pose": "run", "face": "scream"}],
+     ["p2", {"x": [["start", -600], ["end", -230]], "s": 1.05, "pose": "run", "face": "scream"}],
+     ["p3", {"x": [["start", -760], ["end", -400]], "s": 1.0, "pose": "run", "face": "scream"}],
+     ["text", {"s": "ONLY ONCE!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "once", "to": "race"}],
+     ["text", {"s": "RUN!!", "x": 0, "y": -1110, "px": 350, "col": "cap", "pop": 1, "at": "race", "to": "small"}],
+     ["text", {"s": "SECRET STORE", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "small"}]]}]},
+  {"type": "toon", "narration": "Until the stores hang up signs: these phones will not download Fortnite, or the skins! Poor salespeople. Best week ever for visitors. Not so great for sales.", "shots": [
+    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:stamp-thud", "signs", 0.9], ["cc0:downlifter-2s", "not", 0.6]], "items": [
+     ["se", {"x": -210, "s": 1.12, "pose": [[0, "point"], ["poor", "shrug"]], "face": [[0, "angry"], ["poor", "tired"]]}],
+     ["sign", {"x": 200, "y": -420, "s": "NO FORTNITE!", "px": 56, "w": 400, "h": 230, "post": 0, "at": "signs", "pop": 1}],
+     ["text", {"s": "THE END.", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "signs", "to": "best"}],
+     ["text", {"s": "SALES? MEH.", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "not"}]]}]}
+ ]
+}
