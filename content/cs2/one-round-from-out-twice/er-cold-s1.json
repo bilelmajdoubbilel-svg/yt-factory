@@ -5,86 +5,1330 @@
  "id": "er-cold-s1",
  "title": "ONE Round From Going Home. Then He JUMPS! #shorts",
  "summary": "In the semifinal of the 2016 Major in Columbus, Luminosity were one round from losing. Marcelo 'coldzera' David stopped four attackers alone, two of them with one jumping shot. They came back twice and won the title.",
- "tags": ["counter-strike", "cs2", "coldzera", "luminosity", "major", "csgo stories", "esports"],
+ "tags": [
+  "counter-strike",
+  "cs2",
+  "coldzera",
+  "luminosity",
+  "major",
+  "csgo stories",
+  "esports"
+ ],
  "sources": [
   "The four attackers, the jumping shot, the picture on the wall and the tattoo (PC Gamer): https://www.pcgamer.com/the-legendary-csgo-plays-that-got-immortalised-in-the-form-of-map-graffiti",
   "The two comebacks against Team Liquid, 9:15 and 6:15 (PCGamesN): https://www.pcgamesn.com/counter-strike-global-offensive/csgo-team-pulls-off-ludicrous-double-comeback-at-mlg-columbus"
  ],
- "thumbnail": {"words": [["1 BULLET.", "white"], ["2 DOWN!", "yellow"]], "colors": ["#2F9E4F", "#062410"], "items": [["wings", {"x": 0, "y": -470, "s": 0.9}], ["cz", {"x": 0, "s": 1.1, "pose": "arms", "face": "yell"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "1 BULLET.",
+    "white"
+   ],
+   [
+    "2 DOWN!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F9E4F",
+   "#062410"
+  ],
+  "items": [
+   [
+    "wings",
+    {
+     "x": 0,
+     "y": -470,
+     "s": 0.9
+    }
+   ],
+   [
+    "cz",
+    {
+     "x": 0,
+     "s": 1.1,
+     "pose": "arms",
+     "face": "yell"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "cz": {"base": "man", "c1": "#2F9E4F", "leg": "#26232F", "hat": "headset", "num": "9", "numc": "#F4F6FB", "skin": 1, "hairc": 1, "s": 1.12},
-  "b2": {"base": "man", "c1": "#2F9E4F", "leg": "#26232F", "hat": "headset", "num": "1", "numc": "#F4F6FB", "skin": 3, "hairc": 0, "s": 1.02},
-  "b3": {"base": "man", "c1": "#2F9E4F", "leg": "#26232F", "hat": "headset", "num": "5", "numc": "#F4F6FB", "skin": 1, "hairc": 0, "beard": 1, "s": 1.04},
-  "e1": {"base": "man", "c1": "#2F4FA8", "leg": "#26232F", "hat": "headset", "num": "2", "numc": "#F4F6FB", "skin": 0, "hairc": 2},
-  "e2": {"base": "man", "c1": "#2F4FA8", "leg": "#26232F", "hat": "headset", "num": "3", "numc": "#F4F6FB", "skin": 0, "hairc": 3},
-  "e3": {"base": "man", "c1": "#2F4FA8", "leg": "#26232F", "hat": "headset", "num": "6", "numc": "#F4F6FB", "skin": 2, "hairc": 0},
-  "e4": {"base": "man", "c1": "#2F4FA8", "leg": "#26232F", "hat": "headset", "num": "8", "numc": "#F4F6FB", "skin": 0, "hairc": 1},
-  "fa": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1},
-  "fb": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+  "cz": {
+   "base": "man",
+   "c1": "#2F9E4F",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "9",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 1,
+   "s": 1.12
+  },
+  "b2": {
+   "base": "man",
+   "c1": "#2F9E4F",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "1",
+   "numc": "#F4F6FB",
+   "skin": 3,
+   "hairc": 0,
+   "s": 1.02
+  },
+  "b3": {
+   "base": "man",
+   "c1": "#2F9E4F",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "5",
+   "numc": "#F4F6FB",
+   "skin": 1,
+   "hairc": 0,
+   "beard": 1,
+   "s": 1.04
+  },
+  "e1": {
+   "base": "man",
+   "c1": "#2F4FA8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "2",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 2
+  },
+  "e2": {
+   "base": "man",
+   "c1": "#2F4FA8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "3",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 3
+  },
+  "e3": {
+   "base": "man",
+   "c1": "#2F4FA8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "6",
+   "numc": "#F4F6FB",
+   "skin": 2,
+   "hairc": 0
+  },
+  "e4": {
+   "base": "man",
+   "c1": "#2F4FA8",
+   "leg": "#26232F",
+   "hat": "headset",
+   "num": "8",
+   "numc": "#F4F6FB",
+   "skin": 0,
+   "hairc": 1
+  },
+  "fa": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  },
+  "fb": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "One more lost round, and they're going home. Then this guy jumps. And shoots without aiming!", "shots": [
-    {"bg": {"place": "desert"}, "hit": "shoots", "snd": [["cc0:whoosh-short", "jumps", 0.9], ["cc0:impact-soft-3", "shoots", 0.9]], "items": [
-     ["cz", {"x": -190, "y": [["start", 0], ["jumps", 0], ["jumps+.25", -330], ["shoots", -300], ["aiming", 0]], "s": 1.1, "pose": [[0, "crouch"], ["jumps", "arms"], ["shoots", "point"]], "face": [[0, "worry"], ["jumps", "yell"], ["shoots", "scream"]]}],
-     ["e1", {"x": 230, "s": 0.92, "flip": 1, "pose": [[0, "run"], ["aiming", "dive"]], "face": [[0, "angry"], ["aiming", "shock"]]}],
-     ["e2", {"x": 390, "s": 0.86, "flip": 1, "pose": [[0, "run"], ["aiming", "dive"]], "face": [[0, "angry"], ["aiming", "shock"]]}],
-     ["text", {"s": "LAST CHANCE", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "lost", "to": "jumps"}],
-     ["text", {"s": "NO AIM?!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "without"}]]}]},
-  {"type": "toon", "narration": "One bullet. Two opponents. And the start of a comeback nobody believes.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F9E4F", "#062410"]}, "hit": "opponents", "snd": [["cc0:dry-thud", "bullet", 0.8], ["cc0:impact-wood-light", "opponents", 0.9]], "items": [
-     ["cz", {"x": 0, "s": 1.2, "pose": [[0, "point"], ["comeback", "cross"]], "face": [[0, "focus"], ["comeback", "smug"]]}],
-     ["text", {"s": "1 BULLET", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "bullet", "to": "opponents"}],
-     ["text", {"s": "2 DOWN!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "opponents"}]]}]},
-  {"type": "toon", "narration": "The semifinal of a Major, the biggest thing in Counter-Strike. Luminosity from Brazil against Team Liquid. Nine to fifteen! At sixteen, it's over.", "when": "COLUMBUS, 2016", "shots": [
-    {"bg": {"place": "esport"}, "hit": "fifteen", "snd": [["cc0:stinger-serious-low", "nine", 0.8], ["cc0:tick-soft", "sixteen", 0.9]], "items": [
-     ["cz", {"x": -250, "s": 1.06, "pose": [[0, "hold"], ["fifteen", "cover"]], "face": [[0, "focus"], ["fifteen", "worry"]]}],
-     ["e1", {"x": 170, "s": 1.02, "flip": 1, "pose": [[0, "cross"], ["fifteen", "cheer"]], "face": "smug"}],
-     ["e2", {"x": 370, "s": 0.96, "flip": 1, "pose": [[0, "hips"], ["fifteen", "cheer"]], "face": "happy"}],
-     ["text", {"s": "SEMIFINAL", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "semifinal", "to": "nine"}],
-     ["text", {"s": "9 : 15", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "nine", "to": "sixteen"}],
-     ["text", {"s": "16 = OUT", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "sixteen"}]]}]},
-  {"type": "toon", "narration": "Liquid comes running. And who's standing there, all alone? Marcelo David. They call him coldzera.", "shots": [
-    {"bg": {"place": "desert"}, "snd": [["cc0:whoosh-medium-1s", "running", 0.8], ["cc0:question", "alone", 0.7], ["cc0:success-bell", "coldzera", 0.7]], "items": [
-     ["e1", {"x": 60, "s": 0.8, "flip": 1, "pose": "run", "face": "angry"}],
-     ["e2", {"x": 200, "s": 0.8, "flip": 1, "pose": "run", "face": "angry"}],
-     ["e3", {"x": 320, "s": 0.8, "flip": 1, "pose": "run", "face": "yell"}],
-     ["e4", {"x": 430, "s": 0.8, "flip": 1, "pose": "run", "face": "angry"}],
-     ["cz", {"x": -250, "s": 1.12, "pose": [[0, "stand"], ["marcelo", "cross"]], "face": [[0, "worry"], ["marcelo", "focus"]]}],
-     ["text", {"s": "4 AGAINST 1", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "alone", "to": "coldzera"}],
-     ["text", {"s": "COLDZERA", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "coldzera"}]]}]},
-  {"type": "toon", "narration": "He stops all four! Two with a single shot, in the air. The last one without even looking through the scope.", "shots": [
-    {"bg": {"place": "desert"}, "hit": "single", "one": 1, "snd": [["cc0:dry-thud", "four", 0.8], ["cc0:impact-soft-3", "single", 0.9], ["cc0:dry-thud", "last", 0.8]], "items": [
-     ["e1", {"x": 60, "s": 0.8, "flip": 1, "pose": [[0, "run"], ["single", "dive"]], "face": [[0, "angry"], ["single", "shock"]]}],
-     ["e2", {"x": 200, "s": 0.8, "flip": 1, "pose": [[0, "run"], ["shot", "dive"]], "face": [[0, "angry"], ["shot", "shock"]]}],
-     ["e3", {"x": 320, "s": 0.8, "flip": 1, "pose": [[0, "run"], ["four", "dive"]], "face": [[0, "angry"], ["four", "shock"]]}],
-     ["e4", {"x": 430, "s": 0.8, "flip": 1, "pose": [[0, "run"], ["last", "dive"]], "face": [[0, "angry"], ["last", "shock"]]}],
-     ["cz", {"x": -250, "y": [["start", 0], ["two", 0], ["two+.3", -130], ["air", -120], ["the", 0]], "s": 1.1, "pose": [[0, "point"], ["two", "arms"], ["single", "point"], ["last", "point"]], "face": [[0, "yell"], ["last", "smug"]]}],
-     ["text", {"s": "4 OF 4!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "four", "to": "two"}],
-     ["text", {"s": "2 IN 1!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "two", "to": "last"}],
-     ["text", {"s": "NO SCOPE!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "last"}]]}]},
-  {"type": "toon", "narration": "Now nothing stops them. Ten rounds in a row! They grab the map in overtime. Next map: six to fifteen. And again, they come back! Then they win the whole tournament.", "shots": [
-    {"bg": {"place": "esport"}, "hit": "ten", "snd": [["cc0:stinger-energetic-hit", "ten", 0.8]], "items": [
-     ["cz", {"x": -220, "s": 1.08, "pose": [[0, "point"], ["row", "cheer"]], "face": [[0, "yell"], ["row", "scream"]]}],
-     ["b2", {"x": 60, "s": 1.0, "pose": [[0, "hold"], ["row", "cheer"]], "face": "happy"}],
-     ["b3", {"x": 300, "s": 1.0, "flip": 1, "pose": [[0, "hold"], ["row", "cheer"]], "face": "happy"}],
-     ["text", {"s": "10 IN A ROW!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "ten"}]]},
-    {"at": "next", "bg": {"place": "esport"}, "hit": "again", "snd": [["cc0:stinger-serious-low", "again", 0.8]], "items": [
-     ["e1", {"x": -200, "s": 1.06, "pose": [[0, "cheer"], ["again", "omg"]], "face": [[0, "happy"], ["again", "shock"]]}],
-     ["e3", {"x": 220, "s": 1.04, "flip": 1, "pose": [[0, "cheer"], ["again", "cover"]], "face": [[0, "happy"], ["again", "scream"]]}],
-     ["text", {"s": "6 : 15", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "six", "to": "again"}],
-     ["text", {"s": "NOT AGAIN!", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "again"}]]},
-    {"at": "then", "bg": {"place": "esport"}, "snd": [["cc0:stinger-win-brass", "whole", 0.8]], "items": [
-     ["confetti", {}],
-     ["cz", {"x": -120, "s": 1.12, "pose": "arms", "face": "scream"}],
-     ["trophy", {"x": 200, "y": 0, "s": 1.05}],
-     ["text", {"s": "CHAMPIONS!", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "whole"}]]}]},
-  {"type": "toon", "narration": "Today his rifle is painted on that wall, right in the game. With wings! He even got it as a tattoo. So you can lose a trophy. But not that one!", "shots": [
-    {"bg": {"place": "room", "wall": "#C9A25E", "floor": "#7A5A2E"}, "hit": "wings", "one": 1, "snd": [["cc0:pop-1", "rifle", 0.8], ["cc0:success-chime", "wings", 0.8], ["cc0:pencil-write", "tattoo", 0.8]], "items": [
-     ["wings", {"x": 20, "y": -700, "s": 0.95}],
-     ["group", {"x": 20, "y": -660, "s": 0.7, "at": "rifle", "pop": 1, "items": [["stage", {"x": -190, "y": 10, "w": 130, "h": 74, "col": "#6E7F4A"}], ["stage", {"x": -20, "y": -10, "w": 260, "h": 52, "col": "#6E7F4A"}], ["stage", {"x": 200, "y": -26, "w": 230, "h": 20, "col": "#2A2F38"}], ["stage", {"x": 325, "y": -18, "w": 34, "h": 36, "col": "#2A2F38"}], ["stage", {"x": -90, "y": 56, "w": 34, "h": 70, "col": "#2A2F38"}], ["stage", {"x": -10, "y": -78, "w": 170, "h": 34, "col": "#2A2F38"}], ["stage", {"x": -10, "y": -58, "w": 24, "h": 22, "col": "#2A2F38"}], ["patch", {"x": 80, "y": -95, "w": 22, "h": 40, "col": "#8FD8FF"}]]}],
-     ["cz", {"x": -300, "s": 0.8, "pose": [[0, "point"], ["tattoo", "hips"]], "face": [[0, "happy"], ["tattoo", "smug"]]}],
-     ["fa", {"x": 330, "s": 0.76, "flip": 1, "pose": [[0, "stand"], ["wings", "omg"]], "face": "happy"}],
-     ["text", {"s": "WITH WINGS!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "wings", "to": "tattoo"}],
-     ["text", {"s": "A TATTOO!", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "tattoo"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "One more lost round, and they're going home. Then this guy jumps. And shoots without aiming!",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "hit": "shoots",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "jumps",
+       0.9
+      ],
+      [
+       "cc0:impact-soft-3",
+       "shoots",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cz",
+       {
+        "x": -190,
+        "y": [
+         [
+          "start",
+          0
+         ],
+         [
+          "jumps",
+          0
+         ],
+         [
+          "jumps+.25",
+          -330
+         ],
+         [
+          "shoots",
+          -300
+         ],
+         [
+          "aiming",
+          0
+         ]
+        ],
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "crouch"
+         ],
+         [
+          "jumps",
+          "arms"
+         ],
+         [
+          "shoots",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "jumps",
+          "yell"
+         ],
+         [
+          "shoots",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 230,
+        "s": 0.92,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "aiming",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "aiming",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 390,
+        "s": 0.86,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "aiming",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "aiming",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LAST CHANCE",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "lost",
+        "to": "jumps"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO AIM?!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "without"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "One bullet. Two opponents. And the start of a comeback nobody believes.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F9E4F",
+       "#062410"
+      ]
+     },
+     "hit": "opponents",
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "bullet",
+       0.8
+      ],
+      [
+       "cc0:impact-wood-light",
+       "opponents",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cz",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "comeback",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "comeback",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1 BULLET",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "bullet",
+        "to": "opponents"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 DOWN!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "opponents"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The semifinal of a Major, the biggest thing in Counter-Strike. Luminosity from Brazil against Team Liquid. Nine to fifteen! At sixteen, it's over.",
+   "when": "COLUMBUS, 2016",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "fifteen",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "nine",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "sixteen",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cz",
+       {
+        "x": -250,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "fifteen",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "fifteen",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "e1",
+       {
+        "x": 170,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "fifteen",
+          "cheer"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 370,
+        "s": 0.96,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hips"
+         ],
+         [
+          "fifteen",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SEMIFINAL",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "semifinal",
+        "to": "nine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "9 : 15",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "nine",
+        "to": "sixteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "16 = OUT",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "sixteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Liquid comes running. And who's standing there, all alone? Marcelo David. They call him coldzera.",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       "running",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "alone",
+       0.7
+      ],
+      [
+       "cc0:success-bell",
+       "coldzera",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "e1",
+       {
+        "x": 60,
+        "s": 0.8,
+        "flip": 1,
+        "pose": "run",
+        "face": "angry"
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 200,
+        "s": 0.8,
+        "flip": 1,
+        "pose": "run",
+        "face": "angry"
+       }
+      ],
+      [
+       "e3",
+       {
+        "x": 320,
+        "s": 0.8,
+        "flip": 1,
+        "pose": "run",
+        "face": "yell"
+       }
+      ],
+      [
+       "e4",
+       {
+        "x": 430,
+        "s": 0.8,
+        "flip": 1,
+        "pose": "run",
+        "face": "angry"
+       }
+      ],
+      [
+       "cz",
+       {
+        "x": -250,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "marcelo",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "marcelo",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4 AGAINST 1",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "alone",
+        "to": "coldzera"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "COLDZERA",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "coldzera"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He stops all four! Two with a single shot, in the air. The last one without even looking through the scope.",
+   "shots": [
+    {
+     "bg": {
+      "place": "desert"
+     },
+     "hit": "single",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:dry-thud",
+       "four",
+       0.8
+      ],
+      [
+       "cc0:impact-soft-3",
+       "single",
+       0.9
+      ],
+      [
+       "cc0:dry-thud",
+       "last",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "e1",
+       {
+        "x": 60,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "single",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "single",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e2",
+       {
+        "x": 200,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "shot",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "shot",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e3",
+       {
+        "x": 320,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "four",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "four",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e4",
+       {
+        "x": 430,
+        "s": 0.8,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "last",
+          "dive"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "last",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "cz",
+       {
+        "x": -250,
+        "y": [
+         [
+          "start",
+          0
+         ],
+         [
+          "two",
+          0
+         ],
+         [
+          "two+.3",
+          -130
+         ],
+         [
+          "air",
+          -120
+         ],
+         [
+          "the",
+          0
+         ]
+        ],
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "two",
+          "arms"
+         ],
+         [
+          "single",
+          "point"
+         ],
+         [
+          "last",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "last",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4 OF 4!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "four",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 IN 1!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "two",
+        "to": "last"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO SCOPE!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "last"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now nothing stops them. Ten rounds in a row! They grab the map in overtime. Next map: six to fifteen. And again, they come back! Then they win the whole tournament.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "ten",
+     "snd": [
+      [
+       "cc0:stinger-energetic-hit",
+       "ten",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "cz",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "row",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "row",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": 60,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "row",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "b3",
+       {
+        "x": 300,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "row",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 IN A ROW!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "ten"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "next",
+     "bg": {
+      "place": "esport"
+     },
+     "hit": "again",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "again",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "e1",
+       {
+        "x": -200,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "again",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "again",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "e3",
+       {
+        "x": 220,
+        "s": 1.04,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "again",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "again",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "6 : 15",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "six",
+        "to": "again"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT AGAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "again"
+       }
+      ]
+     ]
+    },
+    {
+     "at": "then",
+     "bg": {
+      "place": "esport"
+     },
+     "snd": [
+      [
+       "cc0:stinger-win-brass",
+       "whole",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "confetti",
+       {}
+      ],
+      [
+       "cz",
+       {
+        "x": -120,
+        "s": 1.12,
+        "pose": "arms",
+        "face": "scream"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 200,
+        "y": 0,
+        "s": 1.05
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CHAMPIONS!",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "good",
+        "pop": 1,
+        "at": "whole"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today his rifle is painted on that wall, right in the game. With wings! He even got it as a tattoo. So you can lose a trophy. But not that one!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C9A25E",
+      "floor": "#7A5A2E"
+     },
+     "hit": "wings",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "rifle",
+       0.8
+      ],
+      [
+       "cc0:success-chime",
+       "wings",
+       0.8
+      ],
+      [
+       "cc0:pencil-write",
+       "tattoo",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "wings",
+       {
+        "x": 20,
+        "y": -700,
+        "s": 0.95
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 20,
+        "y": -660,
+        "s": 0.7,
+        "at": "rifle",
+        "pop": 1,
+        "items": [
+         [
+          "stage",
+          {
+           "x": -190,
+           "y": 10,
+           "w": 130,
+           "h": 74,
+           "col": "#6E7F4A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -20,
+           "y": -10,
+           "w": 260,
+           "h": 52,
+           "col": "#6E7F4A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 200,
+           "y": -26,
+           "w": 230,
+           "h": 20,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 325,
+           "y": -18,
+           "w": 34,
+           "h": 36,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -90,
+           "y": 56,
+           "w": 34,
+           "h": 70,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -10,
+           "y": -78,
+           "w": 170,
+           "h": 34,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -10,
+           "y": -58,
+           "w": 24,
+           "h": 22,
+           "col": "#2A2F38"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 80,
+           "y": -95,
+           "w": 22,
+           "h": 40,
+           "col": "#8FD8FF"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "cz",
+       {
+        "x": -300,
+        "s": 0.8,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "tattoo",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "tattoo",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "fa",
+       {
+        "x": 330,
+        "s": 0.76,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "wings",
+          "omg"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WITH WINGS!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "wings",
+        "to": "tattoo"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A TATTOO!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "tattoo"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "er-cold-s1.lastround.mp3",
+  "words": "er-cold-s1.lastround.words.json",
+  "tempo": 1.0
+ }
 }
