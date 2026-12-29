@@ -5,63 +5,791 @@
  "id": "bc-tonton-s1",
  "title": "He's a SUPERSTAR. But Only in a Video Game! #shorts",
  "summary": "In Championship Manager Tonton Zola Moukoko of Derby County was one of the best players in the world. In real life he never played for the first team: at 18 he lost the brother who had raised him, and went home.",
- "tags": ["tonton zola moukoko", "championship manager", "derby county", "football manager", "soccer games", "sports games", "true story"],
+ "tags": [
+  "tonton zola moukoko",
+  "championship manager",
+  "derby county",
+  "football manager",
+  "soccer games",
+  "sports games",
+  "true story"
+ ],
  "sources": [
   "Derby at 15, the teammate, the autographs, his brother, Kongo United, the meeting room (Planet Football): https://www.planetfootball.com/in-depth/tonton-zola-moukoko-tells-his-story-from-champ-man-legend-to-club-owner"
  ],
- "thumbnail": {"words": [["SUPERSTAR!", "white"], ["IN A GAME...", "yellow"]], "colors": ["#2F5FA8", "#061634"], "items": [["to", {"x": -140, "s": 0.94, "pose": "cheer", "face": "happy"}], ["gamepad", {"x": 205, "y": -420, "s": 0.95}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "SUPERSTAR!",
+    "white"
+   ],
+   [
+    "IN A GAME...",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F5FA8",
+   "#061634"
+  ],
+  "items": [
+   [
+    "to",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "cheer",
+     "face": "happy"
+    }
+   ],
+   [
+    "gamepad",
+    {
+     "x": 205,
+     "y": -420,
+     "s": 0.95
+    }
+   ]
+  ]
+ },
  "cast": {
-  "to": {"base": "sc-white", "num": "10", "skin": 4, "hairc": 1, "hv": 0, "s": 1.06},
-  "tm": {"base": "man", "c1": "#3A4A6A", "skin": 4, "hairc": 1, "hv": 0, "s": 1.08},
-  "te": {"base": "sc-white", "num": "5", "skin": 0, "hairc": 3, "s": 1.1},
-  "f1": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 2, "hv": 0, "hat": "cap", "s": 1.04},
-  "f2": {"base": "woman", "c1": "#3FA05A", "skin": 0, "hairc": 0, "hv": 0, "long": 2},
-  "br": {"base": "man", "c1": "#8A5A3A", "skin": 4, "hairc": 1, "hv": 0, "beard": 1, "s": 1.12}
+  "to": {
+   "base": "sc-white",
+   "num": "10",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.06
+  },
+  "tm": {
+   "base": "man",
+   "c1": "#3A4A6A",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.08
+  },
+  "te": {
+   "base": "sc-white",
+   "num": "5",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.1
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#C2322B",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "hat": "cap",
+   "s": 1.04
+  },
+  "f2": {
+   "base": "woman",
+   "c1": "#3FA05A",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "long": 2
+  },
+  "br": {
+   "base": "man",
+   "c1": "#8A5A3A",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 0,
+   "beard": 1,
+   "s": 1.12
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "In the video game, he's one of the best in the world. In real life, he never plays for his team. Not once!", "shots": [
-    {"bg": {"place": "pitch"}, "hit": "once", "one": 1, "snd": [["cc0:success-2", "best", 0.7], ["cc0:error-3", "once", 0.8]], "items": [
-     ["to", {"x": -160, "s": 1.18, "pose": [[0, "cheer"], ["real", "stand"], ["once", "sad"]], "face": [[0, "happy"], ["real", "flat"], ["once", "sad"]]}],
-     ["trophy", {"x": 230, "y": 0, "s": 1.0, "to": "real"}],
-     ["text", {"s": "WORLD CLASS!", "x": 0, "y": -1110, "px": 175, "col": "good", "pop": 1, "at": "best", "to": "real"}],
-     ["text", {"s": "0 GAMES!", "x": 0, "y": -1110, "px": 270, "col": "bad", "pop": 1, "at": "once"}]]}]},
-  {"type": "toon", "narration": "Tonton Moukoko was born in Congo. He lost his parents early, and his big brother raised him in Sweden. At fifteen, he joins an English club. He trains with the pros!", "when": "DERBY, ENGLAND", "shots": [
-    {"bg": {"place": "pitch"}, "one": 1, "snd": [["kick", "pros", 0.8]], "items": [
-     ["br", {"x": -250, "s": 1.1, "at": "brother", "pop": 1, "pose": "arms", "face": "happy"}],
-     ["to", {"x": 200, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["fifteen", "run"], ["pros", "kick"]], "face": [[0, "sad"], ["brother", "happy"]]}],
-     ["text", {"s": "BIG BROTHER", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "brother", "to": "fifteen"}],
-     ["text", {"s": "ONLY 15!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "fifteen", "to": "pros"}],
-     ["text", {"s": "WITH THE PROS!", "x": 0, "y": -1110, "px": 160, "col": "good", "pop": 1, "at": "pros"}]]}]},
-  {"type": "toon", "narration": "Then a teammate asks: do you know you're one of the biggest players in this game? In Championship Manager, everybody buys Tonton!", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:click-mouse", "buys", 0.8], ["cc0:success-bell", "tonton", 0.7]], "items": [
-     ["group", {"x": 230, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "20/20"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["te", {"x": -300, "s": 1.02, "pose": "point", "face": "happy"}],
-     ["to", {"x": -70, "s": 1.0, "pose": [[0, "stand"], ["biggest", "omg"]], "face": [[0, "flat"], ["biggest", "shock"]]}],
-     ["text", {"s": "WHO, ME?!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "biggest", "to": "everybody"}],
-     ["text", {"s": "BUY HIM!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "buys"}]]}]},
-  {"type": "toon", "narration": "After a friendly, people line up for his autograph. But he's never even played for the first team! They only know him from the computer.", "shots": [
-    {"bg": {"place": "street"}, "one": 1, "snd": [["crowd", "people", 0.5], ["cc0:beep-short", "computer", 0.7]], "items": [
-     ["to", {"x": 230, "s": 1.06, "flip": 1, "pose": [[0, "hold"], ["never", "shrug"]], "face": [[0, "happy"], ["never", "shock"]]}],
-     ["f1", {"x": -330, "s": 1.02, "pose": "cheer", "face": "scream"}],
-     ["f2", {"x": -130, "s": 1.04, "pose": "cheer", "face": "scream"}],
-     ["text", {"s": "TONTON!!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "autograph", "to": "never"}],
-     ["text", {"s": "0 GAMES!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "never", "to": "computer"}],
-     ["text", {"s": "FROM THE GAME!", "x": 0, "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "computer"}]]}]},
-  {"type": "toon", "narration": "Then his big brother dies. Tonton's eighteen. He goes home.", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "one": 1, "snd": [["cc0:stinger-serious-low", "dies", 0.6]], "items": [
-     ["to", {"x": [["start", 0], ["goes", 0], ["end", 330]], "s": 1.12, "pose": [[0, "stand"], ["dies", "sad"], ["goes", "walk"]], "face": [[0, "worry"], ["dies", "sad"]]}],
-     ["rain", {"at": "dies"}]]}]},
-  {"type": "toon", "narration": "Later, he tries again. But everywhere, people are waiting for the guy from the game.", "shots": [
-    {"bg": {"place": "pitch"}, "one": 1, "snd": [["kick", "tries", 0.7]], "items": [
-     ["to", {"x": 170, "s": 1.08, "flip": 1, "pose": [[0, "kick"], ["waiting", "shrug"]], "face": [[0, "focus"], ["waiting", "worry"]]}],
-     ["f1", {"x": -230, "s": 1.08, "at": "waiting", "pop": 1, "pose": "cross", "face": "flat"}],
-     ["text", {"s": "TRY AGAIN", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "tries", "to": "waiting"}],
-     ["text", {"s": "WHERE'S THE STAR?", "x": 0, "y": -1110, "px": 140, "col": "cap", "pop": 1, "at": "waiting"}]]}]},
-  {"type": "toon", "narration": "Today, he has his own club in Stockholm. The makers of the game named a room after him. And he says: I'm very happy that people haven't forgotten me.", "shots": [
-    {"bg": {"place": "pitch"}, "one": 1, "snd": [["cc0:success-1", "own", 0.6], ["cc0:success-chime", "happy", 0.7]], "items": [
-     ["tm", {"x": -190, "s": 1.12, "pose": [[0, "arms"], ["happy", "wave"]], "face": "happy"}],
-     ["sign", {"x": 190, "y": -560, "s": "TONTON ROOM", "px": 62, "w": 430, "h": 200, "post": 0, "at": "room", "pop": 1}],
-     ["text", {"s": "HIS OWN CLUB!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "own", "to": "room"}],
-     ["text", {"s": "NOT FORGOTTEN!", "x": 0, "y": -1110, "px": 155, "col": "good", "pop": 1, "at": "happy"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "In the video game, he's one of the best in the world. In real life, he never plays for his team. Not once!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "hit": "once",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-2",
+       "best",
+       0.7
+      ],
+      [
+       "cc0:error-3",
+       "once",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": -160,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "real",
+          "stand"
+         ],
+         [
+          "once",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "real",
+          "flat"
+         ],
+         [
+          "once",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.0,
+        "to": "real"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WORLD CLASS!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "good",
+        "pop": 1,
+        "at": "best",
+        "to": "real"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 GAMES!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "bad",
+        "pop": 1,
+        "at": "once"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Tonton Moukoko was born in Congo. He lost his parents early, and his big brother raised him in Sweden. At fifteen, he joins an English club. He trains with the pros!",
+   "when": "DERBY, ENGLAND",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "kick",
+       "pros",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "br",
+       {
+        "x": -250,
+        "s": 1.1,
+        "at": "brother",
+        "pop": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "to",
+       {
+        "x": 200,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "fifteen",
+          "run"
+         ],
+         [
+          "pros",
+          "kick"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "brother",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BIG BROTHER",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "brother",
+        "to": "fifteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLY 15!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "fifteen",
+        "to": "pros"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WITH THE PROS!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "good",
+        "pop": 1,
+        "at": "pros"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then a teammate asks: do you know you're one of the biggest players in this game? In Championship Manager, everybody buys Tonton!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:click-mouse",
+       "buys",
+       0.8
+      ],
+      [
+       "cc0:success-bell",
+       "tonton",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 0.98,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "20/20"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "te",
+       {
+        "x": -300,
+        "s": 1.02,
+        "pose": "point",
+        "face": "happy"
+       }
+      ],
+      [
+       "to",
+       {
+        "x": -70,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "biggest",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "biggest",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHO, ME?!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "biggest",
+        "to": "everybody"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BUY HIM!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "buys"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "After a friendly, people line up for his autograph. But he's never even played for the first team! They only know him from the computer.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "people",
+       0.5
+      ],
+      [
+       "cc0:beep-short",
+       "computer",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": 230,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "never",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "never",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -330,
+        "s": 1.02,
+        "pose": "cheer",
+        "face": "scream"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": -130,
+        "s": 1.04,
+        "pose": "cheer",
+        "face": "scream"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TONTON!!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "good",
+        "pop": 1,
+        "at": "autograph",
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 GAMES!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "never",
+        "to": "computer"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FROM THE GAME!",
+        "x": 0,
+        "y": -1110,
+        "px": 160,
+        "col": "cap",
+        "pop": 1,
+        "at": "computer"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then his big brother dies. Tonton's eighteen. He goes home.",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "dies",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": [
+         [
+          "start",
+          0
+         ],
+         [
+          "goes",
+          0
+         ],
+         [
+          "end",
+          330
+         ]
+        ],
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "dies",
+          "sad"
+         ],
+         [
+          "goes",
+          "walk"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "dies",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "rain",
+       {
+        "at": "dies"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Later, he tries again. But everywhere, people are waiting for the guy from the game.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "kick",
+       "tries",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "to",
+       {
+        "x": 170,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "waiting",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "waiting",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -230,
+        "s": 1.08,
+        "at": "waiting",
+        "pop": 1,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRY AGAIN",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "tries",
+        "to": "waiting"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHERE'S THE STAR?",
+        "x": 0,
+        "y": -1110,
+        "px": 140,
+        "col": "cap",
+        "pop": 1,
+        "at": "waiting"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, he has his own club in Stockholm. The makers of the game named a room after him. And he says: I'm very happy that people haven't forgotten me.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-1",
+       "own",
+       0.6
+      ],
+      [
+       "cc0:success-chime",
+       "happy",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "tm",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "happy",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "sign",
+       {
+        "x": 190,
+        "y": -560,
+        "s": "TONTON ROOM",
+        "px": 62,
+        "w": 430,
+        "h": 200,
+        "post": 0,
+        "at": "room",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIS OWN CLUB!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "own",
+        "to": "room"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT FORGOTTEN!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "good",
+        "pop": 1,
+        "at": "happy"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-tonton-s1.couch.mp3",
+  "words": "bc-tonton-s1.couch.words.json",
+  "tempo": 1.0
+ },
+ "shape": 7
 }

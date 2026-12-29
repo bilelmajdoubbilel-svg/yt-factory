@@ -5,61 +5,846 @@
  "id": "bc-messi-s1",
  "title": "A Video Game Found MESSI First. When He Was THIRTEEN! #shorts",
  "summary": "Lionel Messi was in Football Manager's database when he was 13. The son of Rangers manager Alex McLeish kept telling his father to sign him, and about three years later McLeish tried.",
- "tags": ["lionel messi", "football manager", "rangers", "barcelona", "soccer games", "sports games", "true story"],
+ "tags": [
+  "lionel messi",
+  "football manager",
+  "rangers",
+  "barcelona",
+  "soccer games",
+  "sports games",
+  "true story"
+ ],
  "sources": [
   "Messi in the game at 13, Jon and Alex McLeish, Chelsea's scout, Gomis and Dembele (Game Informer): https://gameinformer.com/b/features/archive/2016/11/07/the-sports-desk-how-football-manager-impacts-reallife-clubs-and-discovered-lionel-messi.aspx"
  ],
- "thumbnail": {"words": [["SIGN HIM!", "white"], ["HE'S 13!", "yellow"]], "colors": ["#2A5A3A", "#06180C"], "items": [["so", {"x": -140, "s": 0.92, "pose": "omg", "face": "shock"}], ["laptop", {"x": 205, "y": -330, "z": 0.78, "s": "MESSI", "px": 60}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "SIGN HIM!",
+    "white"
+   ],
+   [
+    "HE'S 13!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2A5A3A",
+   "#06180C"
+  ],
+  "items": [
+   [
+    "so",
+    {
+     "x": -140,
+     "s": 0.92,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "laptop",
+    {
+     "x": 205,
+     "y": -330,
+     "z": 0.78,
+     "s": "MESSI",
+     "px": 60
+    }
+   ]
+  ]
+ },
  "cast": {
-  "me": {"base": "kid", "c1": "#7A2F5A", "skin": 0, "hairc": 0, "hv": 0, "leg": "#2F4F9A", "num": "", "s": 0.8},
-  "so": {"base": "man", "c1": "#2F6FD0", "skin": 0, "hairc": 3, "hv": 0, "s": 1.02},
-  "da": {"base": "suit", "c1": "#26304E", "tie": "#C2322B", "hairc": 2, "hv": 0, "s": 1.1},
-  "sc": {"base": "man", "c1": "#3A5A3A", "skin": 0, "hairc": 0, "hv": 0, "hat": "cap", "glasses": 1},
-  "bo": {"base": "suit", "c1": "#5A6A7A", "tie": "#2F6FD0", "hairc": 5, "hv": 0, "fat": 1}
+  "me": {
+   "base": "kid",
+   "c1": "#7A2F5A",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "leg": "#2F4F9A",
+   "num": "",
+   "s": 0.8
+  },
+  "so": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "skin": 0,
+   "hairc": 3,
+   "hv": 0,
+   "s": 1.02
+  },
+  "da": {
+   "base": "suit",
+   "c1": "#26304E",
+   "tie": "#C2322B",
+   "hairc": 2,
+   "hv": 0,
+   "s": 1.1
+  },
+  "sc": {
+   "base": "man",
+   "c1": "#3A5A3A",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "hat": "cap",
+   "glasses": 1
+  },
+  "bo": {
+   "base": "suit",
+   "c1": "#5A6A7A",
+   "tie": "#2F6FD0",
+   "hairc": 5,
+   "hv": 0,
+   "fat": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Dad! You have to sign this kid! He's thirteen, and he's amazing! His dad's a real manager. And the kid's called Messi.", "shots": [
-    {"bg": {"place": "den"}, "hit": "messi", "one": 1, "snd": [["cc0:pop-1", "thirteen", 0.7], ["cc0:success-bell", "messi", 0.9]], "items": [
-     ["so", {"x": -250, "s": 1.08, "pose": [[0, "point"], ["messi", "omg"]], "face": [[0, "yell"], ["messi", "happy"]]}],
-     ["da", {"x": 250, "s": 1.08, "flip": 1, "pose": [[0, "read"], ["real", "arms"], ["messi", "shrug"]], "face": [[0, "flat"], ["messi", "flat"]]}],
-     ["text", {"s": "SIGN HIM!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "sign", "to": "thirteen"}],
-     ["text", {"s": "13!", "x": 0, "y": -1110, "px": 400, "col": "cap", "pop": 1, "at": "thirteen", "to": "real"}],
-     ["text", {"s": "REAL MANAGER", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "real", "to": "messi"}],
-     ["text", {"s": "MESSI!!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "messi"}]]}]},
-  {"type": "toon", "narration": "Jon loves a computer game where you're the manager of a soccer team. You buy players, and you lose your weekends. And his father, Alex McLeish, does that for real. For Glasgow Rangers!", "when": "SCOTLAND, AROUND 2001", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:click-mouse", "buy", 0.8], ["cc0:pop-2", "father", 0.7]], "items": [
-     ["group", {"x": 210, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "chart"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["so", {"x": -210, "s": 1.12, "pose": [[0, "grab"], ["weekends", "sad"], ["father", "point"]], "face": [[0, "focus"], ["weekends", "tired"], ["father", "happy"]], "to": "father"}],
-     ["da", {"x": -190, "s": 1.14, "at": "father", "pop": 1, "pose": "arms", "face": "smug"}],
-     ["text", {"s": "YOU'RE THE BOSS", "x": 0, "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "manager", "to": "weekends"}],
-     ["text", {"s": "BYE, WEEKEND", "x": 0, "y": -1110, "px": 170, "col": "bad", "pop": 1, "at": "weekends", "to": "father"}],
-     ["text", {"s": "REAL BOSS!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "father"}]]}]},
-  {"type": "toon", "narration": "Now, real scouts all over the world fill this game with real players. And in Barcelona, one of them writes down a tiny boy from Argentina.", "shots": [
-    {"bg": {"place": "pitch"}, "one": 1, "snd": [["kick", "players", 0.7], ["cc0:pencil-write", "writes", 0.8]], "items": [
-     ["me", {"x": 170, "s": 0.86, "pose": [[0, "kick"], ["tiny", "stand"]], "face": "happy"}],
-     ["ball", {"kind": "soccer", "size": 46, "x": [["start", 250], ["end", 330]], "y": -50}],
-     ["sc", {"x": -230, "s": 1.1, "pose": "read", "face": [[0, "flat"], ["tiny", "shock"]]}],
-     ["text", {"s": "REAL SCOUTS", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "scouts", "to": "tiny"}],
-     ["text", {"s": "SO TINY!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "tiny"}]]}]},
-  {"type": "toon", "narration": "So Jon knows Messi years before the rest of us. Dad, I'm serious! And Dad says... what dads say about video games.", "shots": [
-    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:error-1", "what", 0.6]], "items": [
-     ["so", {"x": -240, "s": 1.08, "pose": [[0, "point"], ["what", "shrug"]], "face": [[0, "yell"], ["what", "sad"]]}],
-     ["da", {"x": 240, "s": 1.08, "flip": 1, "pose": [[0, "read"], ["what", "shrug"]], "face": [[0, "flat"], ["what", "sleep"]]}],
-     ["text", {"s": "I'M SERIOUS!", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "serious", "to": "what"}],
-     ["text", {"s": "SURE, SON.", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "what"}]]}]},
-  {"type": "toon", "narration": "About three years later, Messi plays for Barcelona's first team. And now Dad calls: could we borrow him, please? Too late!", "shots": [
-    {"bg": {"place": "pitch", "time": "night"}, "hit": "late", "one": 1, "snd": [["crowd", "barcelona's", 0.6], ["cc0:alert-soft", "calls", 0.7], ["cc0:error-3", "late", 0.8]], "items": [
-     ["da", {"x": -230, "s": 1.1, "pose": [[0, "stand"], ["calls", "phone"], ["late", "sad"]], "face": [[0, "flat"], ["calls", "happy"], ["late", "sad"]]}],
-     ["me", {"x": 230, "s": 1.02, "flip": 1, "pose": [[0, "cheer"], ["late", "wave"]], "face": "happy"}],
-     ["text", {"s": "BARCELONA!", "x": 0, "y": -1110, "px": 210, "col": "good", "pop": 1, "at": "barcelona's", "to": "calls"}],
-     ["text", {"s": "BORROW HIM?", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "borrow", "to": "late"}],
-     ["text", {"s": "TOO LATE!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "late"}]]}]},
-  {"type": "toon", "narration": "Today, big clubs use that database for real. And Jon became a player agent. So if your kid says: Dad, look... look!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "one": 1, "snd": [["cc0:success-1", "agent", 0.7], ["cc0:pop-2", "look#2", 0.8]], "items": [
-     ["bo", {"x": 230, "s": 1.08, "flip": 1, "pose": "read", "face": [[0, "focus"], ["look", "shock"]]}],
-     ["so", {"x": -220, "s": 1.12, "pose": [[0, "arms"], ["look", "point"]], "face": [[0, "smug"], ["look", "yell"]]}],
-     ["text", {"s": "REAL CLUBS!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "clubs", "to": "agent"}],
-     ["text", {"s": "PLAYER AGENT!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "agent", "to": "dad"}],
-     ["text", {"s": "LOOK!!", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "look#2"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Dad! You have to sign this kid! He's thirteen, and he's amazing! His dad's a real manager. And the kid's called Messi.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "messi",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "thirteen",
+       0.7
+      ],
+      [
+       "cc0:success-bell",
+       "messi",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "so",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "messi",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "messi",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "da",
+       {
+        "x": 250,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "real",
+          "arms"
+         ],
+         [
+          "messi",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "messi",
+          "flat"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SIGN HIM!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "sign",
+        "to": "thirteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "13!",
+        "x": 0,
+        "y": -1110,
+        "px": 400,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirteen",
+        "to": "real"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REAL MANAGER",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "real",
+        "to": "messi"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MESSI!!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "messi"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Jon loves a computer game where you're the manager of a soccer team. You buy players, and you lose your weekends. And his father, Alex McLeish, does that for real. For Glasgow Rangers!",
+   "when": "SCOTLAND, AROUND 2001",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:click-mouse",
+       "buy",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "father",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 210,
+        "y": 0,
+        "s": 0.98,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "chart"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "so",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "weekends",
+          "sad"
+         ],
+         [
+          "father",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "weekends",
+          "tired"
+         ],
+         [
+          "father",
+          "happy"
+         ]
+        ],
+        "to": "father"
+       }
+      ],
+      [
+       "da",
+       {
+        "x": -190,
+        "s": 1.14,
+        "at": "father",
+        "pop": 1,
+        "pose": "arms",
+        "face": "smug"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YOU'RE THE BOSS",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "manager",
+        "to": "weekends"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BYE, WEEKEND",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "bad",
+        "pop": 1,
+        "at": "weekends",
+        "to": "father"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REAL BOSS!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "good",
+        "pop": 1,
+        "at": "father"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Now, real scouts all over the world fill this game with real players. And in Barcelona, one of them writes down a tiny boy from Argentina.",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "kick",
+       "players",
+       0.7
+      ],
+      [
+       "cc0:pencil-write",
+       "writes",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "me",
+       {
+        "x": 170,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "kick"
+         ],
+         [
+          "tiny",
+          "stand"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "soccer",
+        "size": 46,
+        "x": [
+         [
+          "start",
+          250
+         ],
+         [
+          "end",
+          330
+         ]
+        ],
+        "y": -50
+       }
+      ],
+      [
+       "sc",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": "read",
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "tiny",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REAL SCOUTS",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "scouts",
+        "to": "tiny"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO TINY!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "tiny"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So Jon knows Messi years before the rest of us. Dad, I'm serious! And Dad says... what dads say about video games.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#3A2618"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-1",
+       "what",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "so",
+       {
+        "x": -240,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "what",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "what",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "da",
+       {
+        "x": 240,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "what",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "what",
+          "sleep"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "I'M SERIOUS!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "serious",
+        "to": "what"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SURE, SON.",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "what"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "About three years later, Messi plays for Barcelona's first team. And now Dad calls: could we borrow him, please? Too late!",
+   "shots": [
+    {
+     "bg": {
+      "place": "pitch",
+      "time": "night"
+     },
+     "hit": "late",
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "barcelona's",
+       0.6
+      ],
+      [
+       "cc0:alert-soft",
+       "calls",
+       0.7
+      ],
+      [
+       "cc0:error-3",
+       "late",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "da",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "calls",
+          "phone"
+         ],
+         [
+          "late",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "calls",
+          "happy"
+         ],
+         [
+          "late",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "me",
+       {
+        "x": 230,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "late",
+          "wave"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BARCELONA!",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "good",
+        "pop": 1,
+        "at": "barcelona's",
+        "to": "calls"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BORROW HIM?",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "borrow",
+        "to": "late"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO LATE!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "late"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Today, big clubs use that database for real. And Jon became a player agent. So if your kid says: Dad, look... look!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A4A7A",
+       "#060E20"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-1",
+       "agent",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "look#2",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bo",
+       {
+        "x": 230,
+        "s": 1.08,
+        "flip": 1,
+        "pose": "read",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "look",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "so",
+       {
+        "x": -220,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "look",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "look",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REAL CLUBS!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "clubs",
+        "to": "agent"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLAYER AGENT!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "agent",
+        "to": "dad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOOK!!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "look#2"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-messi-s1.couch.mp3",
+  "words": "bc-messi-s1.couch.words.json",
+  "tempo": 1.0
+ },
+ "shape": 6
 }
