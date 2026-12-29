@@ -54,6 +54,8 @@ jobs:
         run: |
           git config user.name "yt-factory bot"
           git config user.email "actions@users.noreply.github.com"
+          # a script that has its recording now also gets its own shape (how many scenes), see pipeline/shape.py
+          python pipeline/shape.py ${{ matrix.channel }} --write || true
           git add content
           git diff --cached --quiet || git commit -m "Record new scripts"
           for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && exit 0; sleep $((RANDOM % 20 + 5)); done
