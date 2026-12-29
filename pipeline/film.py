@@ -10,6 +10,7 @@ import argparse
 import base64
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -70,18 +71,49 @@ def pcm(path):
     return np.frombuffer(raw, np.float32).reshape(-1, 2)
 
 
+VOICE = -17.9      # LUFS of the voice of hb-kobe-s1, the film the owner made the standard: every voice is brought to it, so effects and music sit under it as they do there
+EFFECTS = -18.0    # dB: the loudest third of a second all effects together may have, a little under the voice. 49 falling cans once made 49 thuds, 14 dB over it
+TWICE = 0.07       # seconds: the same effect again within this time is not heard as a second one, only as louder
+
+
+def loudness(path):
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, stdin=subprocess.DEVNULL).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", log)[-1])
+
+
+def held(x, most, block=480, span=33):
+    """The effects with their loudest moments turned down to `most` dB. The gain moves slowly (a third of a second), so nothing pumps."""
+    n = len(x) // block
+    if not n:
+        return x
+    power = np.convolve((x[:n * block] ** 2).reshape(n, -1).mean(1), np.ones(span) / span, "same")
+    gain = np.minimum(1, 10 ** (most / 20) / np.sqrt(power + 1e-12))
+    gain = np.array([gain[max(0, k - span // 2):k + span // 2 + 1].min() for k in range(n)])          # the whole hit is turned down, not only its middle
+    gain = np.convolve(np.pad(gain, span // 2, "edge"), np.ones(span) / span, "valid")
+    x[:] *= np.interp(np.arange(len(x)), np.arange(n) * block + block / 2, gain).astype(np.float32)[:, None]
+    return x
+
+
 def mix(build, out):
     """Voice, music and effects of sounds.json on one track."""
     s = json.loads((build / "sounds.json").read_text())
-    track, kept = np.zeros((int(s["total"] * SR) + SR, 2), np.float32), {}
-    for start, length, src, vol in s["clips"]:
+    size = int(s["total"] * SR) + SR
+    track, effects, kept, last = np.zeros((size, 2), np.float32), np.zeros((size, 2), np.float32), {}, {}
+    voice = next((src for _, _, src, _ in s["clips"] if src.endswith("/voice.wav")), None)
+    lift = 10 ** (min(6.0, max(-6.0, VOICE - loudness(build / voice))) / 20) if voice else 1
+    for start, length, src, vol in sorted(s["clips"], key=lambda c: c[0]):
+        main = src.endswith(("/voice.wav", "/music.wav"))        # the music is written to fit under the voice (score.py), so both move together
+        if not main:
+            if start - last.get(src, -9) < TWICE:
+                continue
+            last[src] = start
         if src not in kept:
             kept[src] = pcm(build / src)
         x = kept[src][:int(length * SR)]
         at = int(start * SR)
-        x = x[:len(track) - at]
-        track[at:at + len(x)] += x * vol
-    track = track[:int(s["total"] * SR)]
+        x = x[:size - at]
+        (track if main else effects)[at:at + len(x)] += x * (vol * lift if main else vol)
+    track = (track + held(effects, EFFECTS))[:int(s["total"] * SR)]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-", "-c:a", "pcm_f32le", str(out)], input=track.tobytes(), check=True)
     return s["total"], s["size"]
 

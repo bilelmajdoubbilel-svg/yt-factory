@@ -34,7 +34,11 @@ if [[ "${1:-}" == "--render" ]]; then
     fi
   else npx --prefix "$HERE" hyperframes render --quality looks --output "$HERE/out/$ID.raw.mp4" --quiet; fi
   # loudness to about -14 LUFS, true peak -1.5 dB (YouTube/Shorts friendly)
-  ffmpeg -y -loglevel error -i "$HERE/out/$ID.$RAW" -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.8:level=false -ar 48000 -c:a aac -b:a 320k -movflags +faststart "$HERE/out/$ID.mp4"
+  # loudness: -14 LUFS as on YouTube. A short film full of hard effects comes out of loudnorm up to 2 dB too quiet, so it is measured and lifted by what is missing (at most 3 dB)
+  LEVEL="loudnorm=I=-14:TP=-1.5:LRA=11"; LIMIT="alimiter=limit=0.8:level=false"
+  GOT=$(ffmpeg -hide_banner -nostats -i "$HERE/out/$ID.$RAW" -vn -af "$LEVEL,$LIMIT,ebur128" -f null - 2>&1 </dev/null | awk '/ I: /{v=$2} END{print v}')
+  LIFT=$(awk -v g="${GOT:--14}" 'BEGIN{l=-14-g; print (l>0.4 && l<20) ? (l>3 ? 3 : l) : 0}')
+  ffmpeg -y -loglevel error -i "$HERE/out/$ID.$RAW" -c:v copy -af "$LEVEL,volume=${LIFT}dB,$LIMIT" -ar 48000 -c:a aac -b:a 320k -movflags +faststart "$HERE/out/$ID.mp4"
   rm -f "$HERE/out/$ID.$RAW"
   cp captions.srt "$HERE/out/$ID.srt"
   echo "rendered $HERE/out/$ID.mp4"
