@@ -45,7 +45,7 @@ S.append([
  sh('and',BA,mv([-240,420,1000,0,380,0,1250,-3],[0,420,700,0,400,0,1250,1],2.8),[P('s2',0,[[0,'sit'],['they','shrug']],[[0,'shy'],['they','happy']],s=.85)]+[CM([[0,x*2.4],['alone',x]],-6,.52,*KS[i],dz=70+(i%2)*50,sway=1) for i,x in enumerate((-330,-215,215,330))],[['cc0:clock-tick','they',.7],['cc0:clock-tick',"won't",.7],['cc0:clock-tick','leave',.7]],hit="won't"),
 ])
 S.append([
- sh(None,{'place':'carpet'},mv([340,300,1500,0,620,0,1250,4],[0,300,1080,0,680,0,1250,-2],1.8),[P('ju',0,[[0,'stand'],['grandmaster','arms']],[[0,'smug'],['grandmaster','yell']]),['trophy',{'x':-330,'y':0,'s':1.4}],TX('15 YEARS OLD','fifteen',150,'cap')],[['cc0:stinger-fanfare-short','grandmaster',.8]],hit='fifteen'),
+ sh(None,{'place':'carpet'},mv([340,300,1500,0,620,0,1250,4],[0,300,1080,0,680,0,1250,-2],1.8),[P('ju',0,[[0,'stand'],['grandmaster','arms']],[[0,'smug'],['grandmaster','yell']]),['trophy',{'x':-330,'y':0,'s':1.4}],TX('15 YEARS OLD','fifteen',112,'cap')],[['cc0:stinger-fanfare-short','grandmaster',.8]],hit='fifteen'),
  sh('a#2',{'place':'carpet'},mv(c(-30,930,0,720,-10,0),c(0,955,0,430,0,0),.8),[P('ju',0,'cheer','yell'),['confetti',{}],TX('RECORD!','record',185,'good')],[['crowd','world',.8],['cc0:success-1','record',.7]],hit='record'),
  sh('but',HA,mv([0,200,1500,0,700,0,1250,-4],[0,220,1080,0,760,0,1250,1],1.5),[P('ka',0,[[0,'stand'],['kasparov','cross']],'smug')],[['cc0:stinger-serious-low','garry',.8]],hit='kasparov'),
  sh('women',HA,mv(c(30,930,0,700,12,0),c(0,955,0,400,0,0),1.2),[P('ka',0,'shrug','smug')],[['cc0:error-buzz-soft','not',.6]],hit='not'),
