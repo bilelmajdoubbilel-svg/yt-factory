@@ -30,13 +30,15 @@ const HEAD = { egg: 'M-56,-10 C-60,-66 -28,-88 8,-88 C46,-88 70,-60 68,-14 C68,4
 function maker(P) {
   return (K, o, t) => {
     const q = K.ctx, sk = o.skin, sd = o.skin2, hc = o.hairc || '#1B1018', kind = o.hair === 'afro' ? 'afro' : o.hair === 'kid' ? 'kid' : 'short', lk = o.look || [0, 0], blink = (t * .37 + .3 + (o.seed || 0) * .31) % 1 < .045 ? 1 : 0, lid = Math.max(o.lid ?? .12, blink), hair = { ...HAIR, ...(P.hair || {}) };
-    if (kind === 'afro') K.path('M-66,18 C-104,-6 -104,-60 -76,-88 C-66,-126 -18,-142 14,-134 C54,-138 88,-108 90,-72 C104,-48 92,-20 72,-10Z', hc, K.INK, 15);
+    const bare = o.hat === 'bald' || o.hat === 'tuft';      // no hair on top: the head of the style itself, with a little shine
+    if (kind === 'afro' && !bare) K.path('M-66,18 C-104,-6 -104,-60 -76,-88 C-66,-126 -18,-142 14,-134 C54,-138 88,-108 90,-72 C104,-48 92,-20 72,-10Z', hc, K.INK, 15);
     if (P.ear !== 0) K.path('M-50,6 C-74,-6 -78,38 -46,36Z', sk, K.INK, 9);
     K.path(P.head, sk, K.INK, 15); q.save(); q.clip(new Path2D(P.head));
     if (P.shade !== 0) { q.fillStyle = sd; q.globalAlpha = P.shadeA || 1; q.fill(new Path2D(P.shade || 'M-80,-90 L-22,-90 C-42,-20 -36,50 4,96 L-80,96Z')); q.globalAlpha = 1; }
     const bl = Math.max(o.blush || 0, P.cheeks || 0); if (bl) for (const x of P.cheekx || [-16, 56]) { if (P.dotcheek) oval(K, x, 28, 15, 12, `rgba(240,90,90,${.5 * bl})`); else { const g = q.createRadialGradient(x, 28, 0, x, 28, 30); g.addColorStop(0, `rgba(255,70,60,${.75 * bl})`); g.addColorStop(1, 'rgba(255,70,60,0)'); q.fillStyle = g; q.fillRect(x - 30, -2, 60, 60); } }
     if (P.inside) P.inside(K, o, t); q.restore();
-    if (kind !== 'afro' || P.afrofront !== 0) K.path(kind === 'afro' ? HAIR.afro.replace(/^.*/, 'M-60,8 C-72,-52 -44,-96 8,-96 C54,-96 74,-66 67,-36 C44,-58 -2,-62 -30,-50 C-40,-34 -38,-14 -42,6Z') : hair[kind], hc, kind === 'afro' ? undefined : K.INK, 9);
+    if (bare) K.path('M-24,-66 C-8,-78 18,-78 34,-70', null, 'rgba(255,255,255,.42)', 8);
+    else if (kind !== 'afro' || P.afrofront !== 0) K.path(kind === 'afro' ? HAIR.afro.replace(/^.*/, 'M-60,8 C-72,-52 -44,-96 8,-96 C54,-96 74,-66 67,-36 C44,-58 -2,-62 -30,-50 C-40,-34 -38,-14 -42,6Z') : hair[kind], hc, kind === 'afro' ? undefined : K.INK, 9);
     P.eyes(K, o, t, { lid, lk, blink, sk, sd, big: o.eye || 1 });
     if (P.brow) P.brow(K, o, t, hc);
     if (P.nose) K.path(P.nose, P.nosef ? (P.nosef === 1 ? sk : P.nosef) : null, P.nosef ? K.INK : P.nosec || sd, P.nosew || 7);
