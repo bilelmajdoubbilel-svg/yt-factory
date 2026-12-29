@@ -88,6 +88,7 @@ def check(d):
         order = [i for v in s["shots"] if (i := cue(v.get("at"), words, f"shot in scene {n}")) is not None]
         if order != sorted(order): bad.add(f"scene {n}: shots are not in the order of the words")
         for v in s["shots"]:
+            if isinstance(v.get("bg"), dict) and v["bg"].get("time", "day") not in ("day", "night", "dusk", "grey", "morning"): bad.add(f"time {v['bg']['time']}")
             walk(v["items"], words); cue(v.get("hit"), words, "hit")
             for q in v.get("snd") or []:
                 if q[0] not in SOUND: bad.add(f"sound {q[0]}")

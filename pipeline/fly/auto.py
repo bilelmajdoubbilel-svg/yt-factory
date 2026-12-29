@@ -260,6 +260,7 @@ def money(script, tl, cast):
         fly = {"sport": "cash", "amount": amount, "town": 900, "low": int(s < 100), "cars": 0, "full": 0, "shade": round(max(14, 3 * s + 16)), "sunaz": -38 * side, "sunel": 40, "cam": way,
                "man": [[round(mx * side, 2), round(mz, 2), yaw * side, c, up] for (mx, mz, yaw, up), c in zip(men, cols)]}
         o = {k: v for k, v in x.items() if k in ("s", "px", "col", "y", "x")}
+        if x.get("ui"): o.update(x=0, y=-1110)      # those were screen pixels
         y = o.get("y") if isinstance(o.get("y"), (int, float)) else -1110
         script["scenes"][i]["shots"][j]["over"] = {"t0": round(t0, 3), "t1": round(t1, 3), "fly": fly, "items": [["text", {**o, "pop": 1}], ["text", {"s": "IN $1 BILLS", "x": 0, "y": y + 175, "px": 92, "col": "cap"}]]}
         done.append((i, x["s"], round(s, 1)))

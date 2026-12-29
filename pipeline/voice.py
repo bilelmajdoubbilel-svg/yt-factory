@@ -157,6 +157,8 @@ def word_weights(tokens):
 
 REC_SR = 48000
 REC_GAP = {"word": 0.2, "sentence": 0.26, "scene": 0.24}   # longest silence kept in a recording
+PACE = 200                 # words a minute, pauses included: the pace of hb-kobe-s1 (1 January 2027), which the owner made the standard for every video on 29 December
+FASTEST = 1.3              # a recording is never sped up more than this
 REC_GAP_LONG = {"word": 0.24, "sentence": 0.38, "scene": 0.42}   # a long video may breathe
 NUM_WORDS = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), map(str, range(13))))
 
@@ -209,8 +211,19 @@ def silences(x, sr, thresh_db=-38, min_len=0.12):
 
 
 def from_recording(script, base, out_dir):
+    """Every recorded voice is played at the house pace (PACE), whatever its own speed is. `tempo` in the script is the least it is sped up;
+    `pace` in the script is another pace, for a trial only."""
     rec = script["recording"]
-    tempo = float(rec.get("tempo", 1.0))
+    pace, tempo = float(rec.get("pace", PACE)), float(rec.get("tempo", 1.0))
+    want = 60 * sum(len(said.split()) for s in script["scenes"] for _, said in tokenize(s["narration"])) / pace
+    for _ in range(2):                        # the pauses are not sped up, so one step lands a little too slow
+        tempo = min(max(tempo, FASTEST), max(tempo, tempo * lay(script, base, None, tempo) / want))
+    lay(script, base, out_dir, round(tempo, 3))
+
+
+def lay(script, base, out_dir, tempo):
+    """The recording at `tempo`, its long pauses cut, and when each word is heard. Without a folder it only returns the seconds."""
+    rec = script["recording"]
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(base / rec["audio"]), "-af", f"atempo={tempo}",
                           "-ac", "1", "-ar", str(REC_SR), "-f", "f32le", "-"], check=True, stdout=subprocess.PIPE).stdout
     x = np.frombuffer(raw, dtype=np.float32).copy()
@@ -315,6 +328,8 @@ def from_recording(script, base, out_dir):
         pos = max(a, b - 0.03)
     keep(pos, min(len(x) / REC_SR, end_speech + 0.05))
     hush(SCENE_GAP + float(script["scenes"][-1].get("hold", 0.3)))
+    if out_dir is None:
+        return t
     times = [out_time(v) for v in at]
     scenes_out, k = [], 0
     starts = []
@@ -335,7 +350,8 @@ def from_recording(script, base, out_dir):
         print(f"s{si + 1:02d} {script['scenes'][si]['type']:<10} {s1 - s0:6.2f}s", flush=True)
     sf.write(out_dir / "assets" / "voice.wav", np.concatenate(pieces), REC_SR, subtype="PCM_16")
     (out_dir / "timeline.json").write_text(json.dumps({"total": round(t, 3), "scenes": scenes_out}, indent=1))
-    print(f"total {t:.2f}s (recorded voice)")
+    print(f"total {t:.2f}s (recorded voice, tempo {tempo})")
+    return t
 
 
 def main(script_path, out_dir):

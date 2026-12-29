@@ -96,6 +96,7 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
   So the thumbnail's words are now also the first thing a viewer reads: they must be a hook, in two short lines, and must not repeat the first big word.
 - `"sil": true` belongs on the thing in the scene, not in the cast.
 - `paper` with no words and every thing that carries words is sized with `z`, not `s`.
+- **Pace**: every recording is played at 200 words a minute by `voice.py`, the pace of hb-kobe-s1, which the owner made the standard for every video (SPORTS.md, "The voices").
 - Own music (since 28 December): `pipeline/score.py` writes a new piece for every video, played by the free sound font FluidR3_GM (MIT licence).
   `toon.music.band` is the channel's band (BANDS in that file); keys, chords, grooves, tune and tempo come from the video's id. The piece knows the scenes:
   held breath under the hook, beat drops with scene 2, two beats of silence before the turn, whole band on the turn, last chord leads back to the start.

@@ -33,8 +33,11 @@ Places are 3D (`world.js`, three.js) and a director films every shot longer than
 `"one": 1` keeps one camera, `"flat": 1` no 3D, `"glide"` / `"dolly"` / `"yaw"` set the move, `"cam": 0` on a person keeps the camera away from the face.
 The camera stays back while big (`px` over 290) or low words are up, so they never lie on a face.
 
-**The voices**: `record.yml` runs on every push of a script and every four hours. `publish.py` holds a video back until it is recorded in its channel's own voice,
-and uses the free spare voice only when less than 26 hours are left. A Short takes minutes, a long video about 45 minutes.
+**The voices**: `record.yml` runs on every push of a script and every four hours. `publish.py` holds a video back until it is recorded in its channel's own voice.
+**The standard is hb-kobe-s1** (1 January 2027; the owner on 29 December: "the standard for all videos"): its look, its pace and its music. `voice.py` plays every
+recording at 200 words a minute, pauses included (`PACE`), whatever the speaker's own speed is; nothing has to be set in a script. Something new is a trial: a few
+flagged Shorts (`"test"` in the script, a line in `state/tests.json`), never all of them, and `"recording": {"pace": …}` is there for a trial of another pace only.
+`publish.py` uses the free spare voice only when less than 26 hours are left. A Short takes minutes, a long video about 45 minutes.
 Do not change the words of a file while it is being recorded; after that, delete its `recording` key so it is read again.
 
 **Proof**: keep every script, source list and drawing in this repo. They show how a video was made if YouTube ever asks. Never delete a published video to look cleaner.
