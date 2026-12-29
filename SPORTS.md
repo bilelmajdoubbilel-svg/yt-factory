@@ -113,7 +113,7 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
    10 minutes, free, no reminders, colour above. Update the planned events instead of adding second ones.
 9. **Tell the owner** in one short message: next week's titles by channel, what worked, anything only they can do.
 
-Uploads happen 2 days ahead (`publish.yml`, daily 12:17 UTC, private until the slot), so a video must be on main,
+Uploads happen 2 days ahead (`publish.yml`, five timers a day, the main one 12:17 UTC, private until the slot), so a video must be on main,
 recorded, before 12:17 UTC two days before its date. Aim to stay 14 days ahead. A channel posts only while `channels/<id>.json` says `"ready": true`.
 
 ## The News Short (every Monday, all five channels)

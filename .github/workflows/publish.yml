@@ -6,6 +6,8 @@ on:
                             # in the next 2 days, scheduled for its slot (channels/<id>.json "publish_local", Eastern time)
     - cron: "43 15 * * *"   # GitHub sometimes starts a timed run hours late or not at all: these two do whatever is still
     - cron: "9 20 * * *"    # missing, and stop within a minute when nothing is
+    - cron: "33 3 * * *"    # and two at quiet hours, because on 28 December 2026 GitHub skipped a whole day
+    - cron: "51 7 * * *"
   workflow_dispatch:
     inputs:
       only:
