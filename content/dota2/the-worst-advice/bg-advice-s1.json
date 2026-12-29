@@ -1,0 +1,63 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-advice-s1",
+ "title": "The Worst ADVICE Ever: They Lose in 15 MINUTES! #shorts",
+ "summary": "2013: before the biggest final of the year, Na'Vi ask N0tail how to beat Alliance. His plan leads to the fastest defeat of the tournament. Five years later he learns what practice games are really worth.",
+ "tags": ["dota 2", "n0tail", "natus vincere", "alliance", "og", "the international", "kuroky", "dota stories"],
+ "sources": [
+  "The plan against Alliance, 15 minutes, ten lost practice games, 'defeated, not broken' (Strafe): https://www.strafe.com/news/read/puppey-kuroky-and-n0tail-share-five-incredible-stories-about-themselves/",
+  "OG win in 2018 and 2019 (Wikipedia): https://en.wikipedia.org/wiki/Ana_(gamer)"
+ ],
+ "thumbnail": {"words": [["GREAT PLAN!", "white"], ["15 MINUTES...", "yellow"]], "colors": ["#2A5A8A", "#06101E"], "items": [["no", {"x": -140, "s": 0.94, "pose": "point", "face": "smug"}], ["pu", {"x": 205, "y": -260, "s": 0.5, "pose": "omg", "face": "scream"}]]},
+ "cast": {
+  "no": {"base": "man", "c1": "#2A4A8A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.12},
+  "pu": {"base": "man", "c1": "#E0A92E", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 0, "hv": 0, "beard": 1, "s": 1.14},
+  "ku": {"base": "man", "c1": "#E0A92E", "leg": "#2A3350", "hat": "headset", "skin": 2, "hairc": 1, "hv": 0, "s": 1.08},
+  "al": {"base": "man", "c1": "#3FA05A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "beard": 1, "s": 1.14},
+  "li": {"base": "man", "c1": "#4CA0E0", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 1, "hv": 0, "s": 1.1},
+  "o2": {"base": "man", "c1": "#2A4A8A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 0, "hv": 0, "s": 1.06}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He knows how to beat the best team in the world. He gives his friends the perfect plan. Fifteen minutes later, they've lost!", "shots": [
+    {"bg": {"place": "street"}, "hit": "fifteen", "one": 1, "snd": [["cc0:success-1", "perfect", 0.7], ["cc0:error-2", "fifteen", 0.8]], "items": [
+     ["no", {"x": -200, "s": 1.16, "pose": [[0, "arms"], ["gives", "point"], ["fifteen", "cover"]], "face": [[0, "smug"], ["gives", "happy"], ["fifteen", "shy"]]}],
+     ["pu", {"x": 220, "s": 1.12, "flip": 1, "pose": [[0, "stand"], ["gives", "up"], ["fifteen", "omg"]], "face": [[0, "focus"], ["gives", "happy"], ["fifteen", "scream"]]}],
+     ["text", {"s": "PERFECT PLAN!", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "perfect", "to": "fifteen"}],
+     ["text", {"s": "15 MINUTES!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "fifteen"}]]}]},
+  {"type": "toon", "narration": "Alliance are unbeatable. Fourteen games in the group: fourteen wins! In the final, they're up against {Na'Vi|Navi}. But one man's team keeps beating them in practice: Notail's. So {Na'Vi|Navi} call him.", "when": "THE INTERNATIONAL 2013", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:stamp-thud", "fourteen", 0.8], ["cc0:beep-short", "call", 0.8], ["cc0:beep-short", "call+.3", 0.8]], "items": [
+     ["al", {"x": 0, "s": 1.2, "to": "notail's", "pose": [[0, "cross"], ["fourteen", "arms"]], "face": "smug"}],
+     ["no", {"x": -200, "s": 1.14, "at": "notail's", "pop": 1, "pose": [["notail's", "wave"], ["call", "phone"]], "face": "happy"}],
+     ["pu", {"x": 220, "s": 1.12, "flip": 1, "at": "call", "pop": 1, "pose": "phone", "face": "worry"}],
+     ["text", {"s": "14 TO 0!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "fourteen", "to": "final"}],
+     ["text", {"s": "THE EXPERT!", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "notail's"}]]}]},
+  {"type": "toon", "narration": "And Notail says: you have to destroy Bulldog first. Leave Loda for later!", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "one": 1, "snd": [["cc0:pencil-write", "destroy", 0.7], ["cc0:pop-1", "bulldog", 0.7]], "items": [
+     ["paper", {"x": 215, "y": -520, "w": 320, "h": 400, "head": "PLAN"}],
+     ["no", {"x": -180, "s": 1.16, "pose": [[0, "point"], ["later", "shrug"]], "face": [[0, "focus"], ["later", "smug"]]}],
+     ["text", {"s": "BULLDOG FIRST!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "bulldog", "to": "later"}],
+     ["text", {"s": "LODA? LATER.", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "later"}]]}]},
+  {"type": "toon", "narration": "They do exactly that. And it's a disaster! Game one is over in fifteen minutes. The fastest defeat of the tournament!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "disaster", "one": 1, "snd": [["cc0:stinger-hit-short", "disaster", 0.9], ["cc0:tick-soft", "fifteen", 0.8]], "items": [
+     ["pu", {"x": -280, "s": 1.12, "pose": [[0, "point"], ["disaster", "omg"]], "face": [[0, "focus"], ["disaster", "scream"]]}],
+     ["ku", {"x": -50, "s": 1.06, "pose": [[0, "up"], ["disaster", "cover"]], "face": [[0, "focus"], ["disaster", "shock"]]}],
+     ["al", {"x": 270, "s": 1.16, "flip": 1, "pose": [[0, "cross"], ["disaster", "cheer"]], "face": [[0, "smug"], ["disaster", "scream"]]}],
+     ["text", {"s": "DISASTER!", "x": 0, "y": -1110, "px": 245, "col": "bad", "pop": 1, "at": "disaster", "to": "fastest"}],
+     ["text", {"s": "THE FASTEST!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "fastest"}]]}]},
+  {"type": "toon", "narration": "Now Notail himself gets ready for the World Championship. With his team OG. Ten practice games against Liquid. Zero wins! He says: defeated, not broken.", "when": "FIVE YEARS LATER", "shots": [
+    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:error-1", "ten", 0.6], ["cc0:error-2", "zero", 0.8]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 1.02, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "0 : 10"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["no", {"x": -190, "s": 1.16, "pose": [[0, "grab"], ["ten", "omg"], ["defeated", "sad"], ["broken", "up"]], "face": [[0, "focus"], ["ten", "shock"], ["defeated", "sad"], ["broken", "focus"]]}],
+     ["text", {"s": "0 TO 10!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "zero", "to": "defeated"}],
+     ["text", {"s": "NOT BROKEN!", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "broken"}]]}]},
+  {"type": "toon", "narration": "And then they win it all! He wins in practice: his friends lose. He loses in practice: World Champion. So don't be sad about a bad test run.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#A87A2A", "#2A1804"]}, "hit": "win", "one": 1, "snd": [["crowd", "win", 0.8], ["cc0:stinger-pizzicato-short", "test", 0.8]], "items": [
+     ["confetti", {"at": "win"}],
+     ["cup", {"x": 230, "y": 0, "s": 0.7, "at": "win", "pop": 1}],
+     ["no", {"x": -130, "s": 1.18, "pose": [[0, "cheer"], ["friends", "shrug"], ["champion", "arms"]], "face": [[0, "scream"], ["friends", "shy"], ["champion", "smug"]]}],
+     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "win", "to": "practice"}],
+     ["text", {"s": "PRACTICE = LIES", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "practice"}]]}]}
+ ]
+}

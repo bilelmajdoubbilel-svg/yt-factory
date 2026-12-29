@@ -1,0 +1,66 @@
+{
+ "format": "short",
+ "channel": "dota2",
+ "mood": "tension",
+ "id": "bg-fired-s1",
+ "title": "His Team Wins $6.6 MILLION. One Week Later: FIRED! #shorts",
+ "summary": "August 2015: Evil Geniuses win The International. One week later they throw out Aui_2000. He comes back as a coach and becomes the first person ever to win the tournament three times.",
+ "tags": ["dota 2", "aui_2000", "evil geniuses", "arteezy", "the international", "tundra", "team falcons", "dota stories"],
+ "sources": [
+  "Kicked one week after the win, his tweet (Inquirer Esports): https://esports.inquirer.net/?p=9234",
+  "$6,634,661 for first place (Wikipedia): https://en.wikipedia.org/wiki/The_International_2015",
+  "First person to win it three times: 2015, 2022, 2025 (Esports.net): https://www.esports.net/news/aui-2000-first-person-to-lift-aegis-of-champions",
+  "Player and coach (GosuGamers): https://www.gosugamers.net/dota2/features/69425-evil-geniuses-the-international-5-champions-where-are-they-now"
+ ],
+ "thumbnail": {"words": [["$6.6 MILLION!", "white"], ["YOU'RE OUT!", "yellow"]], "colors": ["#1E3A6A", "#050C1C"], "items": [["au", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["cup", {"x": 215, "y": -330, "s": 0.42}]]},
+ "cast": {
+  "au": {"base": "man", "c1": "#2A3A6A", "leg": "#2A3350", "hat": "headset", "skin": 1, "hairc": 1, "hv": 0, "s": 1.14},
+  "ac": {"base": "suit", "c1": "#2E3A34", "skin": 1, "hairc": 1, "s": 1.16},
+  "t1": {"base": "man", "c1": "#2A3A6A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 3, "hv": 0, "s": 1.08},
+  "t2": {"base": "man", "c1": "#2A3A6A", "leg": "#2A3350", "hat": "headset", "skin": 2, "hairc": 1, "hv": 0, "s": 1.04},
+  "bo": {"base": "suit", "hairc": 5, "s": 1.14},
+  "n1": {"base": "man", "c1": "#8E5AD8", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.06},
+  "n2": {"base": "man", "c1": "#3FA05A", "leg": "#2A3350", "hat": "headset", "skin": 2, "hairc": 1, "hv": 0, "s": 1.06}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He's just won the World Championship. Six point six million dollars for the team! One week later, his own team throws him out.", "shots": [
+    {"bg": {"place": "esport"}, "hit": "throws", "one": 1, "snd": [["crowd", "championship", 0.7], ["cc0:cash-register-cha-ching", "six", 0.8], ["cc0:whoosh-medium-1s", "throws", 0.9]], "items": [
+     ["confetti", {"to": "week"}],
+     ["t1", {"x": 260, "s": 1.06, "flip": 1, "pose": [[0, "cheer"], ["throws", "push"]], "face": [[0, "scream"], ["throws", "angry"]]}],
+     ["cup", {"x": 60, "y": 0, "s": 0.62, "to": "week"}],
+     ["au", {"x": [["start", -200], ["throws+.2", -200], ["throws+.9", -760]], "s": 1.16, "pose": [[0, "cheer"], ["week", "shrug"], ["throws", "omg"]], "face": [[0, "scream"], ["week", "happy"], ["throws", "shock"]]}],
+     ["text", {"s": "$6.6 MILLION!", "x": 0, "y": -1110, "px": 180, "col": "good", "pop": 1, "at": "six", "to": "week"}],
+     ["text", {"s": "OUT!!!", "x": 0, "y": -1110, "px": 340, "col": "bad", "pop": 1, "at": "throws"}]]}]},
+  {"type": "toon", "narration": "They call him Aui. He plays for Evil Geniuses. But the team wants its old star back: Arteezy. So somebody has to go. Aui writes to the whole world: I've been kicked after winning. I actually hate people.", "when": "AUGUST 2015", "shots": [
+    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:stinger-serious-low", "somebody", 0.7], ["cc0:keyboard-typing-1s", "writes", 0.7], ["cc0:error-2", "hate", 0.7]], "items": [
+     ["au", {"x": -190, "s": 1.16, "pose": [[0, "wave"], ["somebody", "omg"], ["writes", "cross"]], "face": [[0, "happy"], ["somebody", "shock"], ["writes", "angry"]]}],
+     ["bo", {"x": 220, "s": 1.12, "flip": 1, "pose": [[0, "think"], ["somebody", "point"]], "face": [[0, "focus"], ["somebody", "flat"]]}],
+     ["text", {"s": "OLD STAR BACK!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "old", "to": "somebody"}],
+     ["text", {"s": "YOU. GO.", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "somebody", "to": "hate"}],
+     ["text", {"s": "I HATE PEOPLE!", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "hate"}]]}]},
+  {"type": "toon", "narration": "So is that the end of the story? No. He puts on a suit, and becomes a coach. In {2022|twenty twenty-two}, he takes a team called Tundra to the World Championship. And they win it all!", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:pop-1", "suit", 0.7], ["crowd", "win", 0.8]], "items": [
+     ["confetti", {"at": "win"}],
+     ["au", {"x": -190, "s": 1.16, "to": "suit", "pose": "think", "face": "focus"}],
+     ["ac", {"x": -190, "s": 1.16, "at": "suit", "pop": 1, "pose": [["suit", "arms"], ["tundra", "point"], ["win", "cheer"]], "face": [["suit", "smug"], ["tundra", "yell"], ["win", "scream"]]}],
+     ["n1", {"x": 230, "s": 1.08, "flip": 1, "at": "tundra", "pop": 1, "pose": [["tundra", "stand"], ["win", "cheer"]], "face": [["tundra", "focus"], ["win", "scream"]]}],
+     ["text", {"s": "THE COACH!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "coach", "to": "win"}],
+     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "win"}]]}]},
+  {"type": "toon", "narration": "Then he goes to another team: Falcons. {2025|Twenty twenty-five}, the final. Three to two! He wins it again!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A5A3A", "#06180C"]}, "hit": "three", "one": 1, "snd": [["cc0:riser-short-2s", "final", 0.6], ["cc0:stinger-win-brass", "three", 0.7]], "items": [
+     ["confetti", {"at": "three"}],
+     ["cup", {"x": 30, "y": 0, "s": 0.62, "at": "three", "pop": 1}],
+     ["ac", {"x": -230, "s": 1.16, "pose": [[0, "walk"], ["three", "cheer"]], "face": [[0, "smug"], ["three", "scream"]]}],
+     ["n2", {"x": 290, "s": 1.06, "flip": 1, "at": "falcons", "pop": 1, "pose": [["falcons", "stand"], ["three", "up"]], "face": [["falcons", "focus"], ["three", "scream"]]}],
+     ["text", {"s": "NEW TEAM!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "another", "to": "three"}],
+     ["text", {"s": "3 TO 2!!!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "three"}]]}]},
+  {"type": "toon", "narration": "Once as a player, twice as a coach. He's the first person ever to win this thing three times! So if you get fired this week: maybe there are two trophies waiting for you.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#A87A2A", "#2A1804"]}, "one": 1, "snd": [["cc0:pop-1", "once", 0.7], ["cc0:pop-2", "twice", 0.7], ["cc0:pop-1", "coach", 0.7], ["cc0:stinger-pizzicato-short", "trophies", 0.8]], "items": [
+     ["cup", {"x": -320, "y": 0, "s": 0.52, "at": "once", "pop": 1}],
+     ["cup", {"x": 240, "y": 0, "s": 0.52, "at": "twice", "pop": 1}],
+     ["cup", {"x": 360, "y": 0, "s": 0.52, "at": "coach", "pop": 1}],
+     ["ac", {"x": -40, "s": 1.18, "pose": [[0, "arms"], ["first", "cheer"], ["fired", "point"]], "face": [[0, "smug"], ["first", "scream"], ["fired", "happy"]]}],
+     ["text", {"s": "THE FIRST EVER!", "x": 0, "y": -1110, "px": 160, "col": "good", "pop": 1, "at": "first", "to": "fired"}],
+     ["text", {"s": "FIRED? SMILE!", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "fired"}]]}]}
+ ]
+}
