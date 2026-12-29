@@ -1,0 +1,54 @@
+{
+ "format": "short",
+ "channel": "valorant",
+ "mood": "cold",
+ "id": "ot-morocco-s1",
+ "title": "He Starts in MOROCCO. No African Had Ever Won THIS! #shorts",
+ "summary": "Mouhamed Amine Ouarid studied engineering and played Counter-Strike in Morocco. As johnqt he leads Sentinels to the Masters title in Madrid in March 2024: the first champion from Africa.",
+ "tags": ["valorant", "johnqt", "sentinels", "morocco", "masters madrid", "tenz", "africa", "valorant stories"],
+ "sources": [
+  "Morocco, engineering, Canada, Ghost, M80, Sentinels (Sheep Esports): https://www.sheepesports.com/articles/sen-johnqt-representing-morocco-and-the-region-was-always-my-top-priority/en",
+  "The first African champion (bo3.gg): https://bo3.gg/valorant/news/sentinels-secure-victory-at-vct-2024-masters-madrid-johnqt-becomes-first-american-champion",
+  "Sentinels beat Gen.G 3-2 on March 24, 2024 (Wikipedia): https://en.wikipedia.org/wiki/2024_Valorant_Champions_Tour:_Madrid_Masters"
+ ],
+ "thumbnail": {"words": [["FROM MOROCCO!", "white"], ["FIRST EVER!", "yellow"]], "colors": ["#A02A2A", "#230505"], "items": [["jo", {"x": -140, "s": 0.94, "pose": "cheer", "face": "scream"}], ["cup", {"x": 215, "y": -330, "s": 0.42}]]},
+ "cast": {
+  "jo": {"base": "man", "c1": "#C2322B", "leg": "#2A3350", "hat": "headset", "skin": 2, "hairc": 1, "hv": 0, "tash": 1, "s": 1.14},
+  "jk": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1, "hv": 0, "tash": 1, "s": 1.12},
+  "te": {"base": "man", "c1": "#C2322B", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 0, "hv": 0, "s": 1.08},
+  "ko": {"base": "man", "c1": "#E0A92E", "leg": "#2A3350", "hat": "headset", "skin": 1, "hairc": 1, "hv": 0, "s": 1.08}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "No player from Africa had ever won one of the big trophies in this game. Then comes an engineering student from Morocco!", "shots": [
+    {"bg": {"place": "desert"}, "hit": "morocco", "one": 1, "snd": [["cc0:whoosh-medium-1s", "then", 0.6], ["cc0:stinger-hit-short", "morocco", 0.8]], "items": [
+     ["cup", {"x": 230, "y": 0, "s": 0.7}],
+     ["jk", {"x": [["start", -560], ["student", -150]], "s": 1.16, "pose": [[0, "walk"], ["student", "arms"]], "face": [[0, "focus"], ["student", "smug"]]}],
+     ["text", {"s": "NEVER BEFORE!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "ever", "to": "student"}],
+     ["text", {"s": "MOROCCO!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "morocco"}]]}]},
+  {"type": "toon", "narration": "His name is Amine. The gaming world calls him johnqt. In Morocco, he plays Counter-Strike, and he studies engineering. Then he goes to Canada. And there he tries out a brand-new game: Valorant. Soon, a pro team signs him!", "shots": [
+    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:keyboard-typing-1s", "plays", 0.7], ["cc0:pencil-write", "studies", 0.7], ["cc0:success-1", "signs", 0.8]], "items": [
+     ["group", {"x": 220, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["jk", {"x": -190, "s": 1.14, "to": "valorant", "pose": [[0, "wave"], ["plays", "grab"], ["studies", "read"], ["canada", "shiver"]], "face": [[0, "happy"], ["plays", "focus"], ["studies", "focus"], ["canada", "happy"]]}],
+     ["jo", {"x": -190, "s": 1.14, "at": "valorant", "pop": 1, "pose": [["valorant", "grab"], ["signs", "cheer"]], "face": [["valorant", "focus"], ["signs", "scream"]]}],
+     ["text", {"s": "ENGINEER?", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "engineering", "to": "canada"}],
+     ["text", {"s": "CANADA!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "canada", "to": "signs"}],
+     ["text", {"s": "SIGNED!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "signs"}]]}]},
+  {"type": "toon", "narration": "With his next team, he's one win away from the top league. And they lose! But then somebody calls. Sentinels. America's most famous team! With superstars like TenZ. And who becomes the boss in the game, the one who tells them all what to do? Him!", "shots": [
+    {"bg": {"place": "office", "time": "night"}, "one": 1, "snd": [["cc0:error-2", "lose", 0.7], ["cc0:beep-short", "calls", 0.8], ["cc0:beep-short", "calls+.3", 0.8], ["cc0:success-2", "him", 0.8]], "items": [
+     ["te", {"x": 250, "s": 1.08, "flip": 1, "at": "sentinels", "pop": 1, "pose": [["sentinels", "wave"], ["him", "grab"]], "face": [["sentinels", "happy"], ["him", "focus"]]}],
+     ["jo", {"x": -190, "s": 1.14, "pose": [[0, "stand"], ["lose", "sad"], ["calls", "phone"], ["sentinels", "omg"], ["him", "point"]], "face": [[0, "focus"], ["lose", "sad"], ["calls", "shock"], ["sentinels", "scream"], ["him", "yell"]]}],
+     ["text", {"s": "ONE WIN AWAY!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "one", "to": "lose"}],
+     ["text", {"s": "LOST...", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "lose", "to": "sentinels"}],
+     ["text", {"s": "SENTINELS?!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "sentinels", "to": "him"}],
+     ["text", {"s": "THE BOSS!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "him"}]]}]},
+  {"type": "toon", "narration": "The final goes all the way to the last game. Three to two! He's a champion. The first one from Africa! He says: representing Morocco was always my top priority. So what do you do with an engineering degree? Build a championship team.", "when": "MADRID, MARCH 2024", "shots": [
+    {"bg": {"place": "esport"}, "hit": "three", "one": 1, "snd": [["cc0:riser-short-2s", "all", 0.6], ["crowd", "three", 0.8], ["cc0:stinger-win-brass", "first", 0.6], ["cc0:stinger-pizzicato-short", "build", 0.7]], "items": [
+     ["confetti", {"at": "three"}],
+     ["cup", {"x": 230, "y": 0, "s": 0.62, "at": "champion", "pop": 1}],
+     ["jo", {"x": -130, "s": 1.16, "pose": [[0, "grab"], ["three", "cheer"], ["representing", "arms"], ["build", "point"]], "face": [[0, "focus"], ["three", "scream"], ["representing", "happy"], ["build", "smug"]]}],
+     ["text", {"s": "LAST GAME!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "last", "to": "three"}],
+     ["text", {"s": "3 TO 2!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "three", "to": "first"}],
+     ["text", {"s": "FIRST EVER!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "first", "to": "build"}],
+     ["text", {"s": "ENGINEERED!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "build"}]]}]}
+ ]
+}

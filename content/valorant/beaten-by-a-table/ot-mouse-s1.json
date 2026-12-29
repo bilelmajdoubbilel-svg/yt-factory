@@ -1,0 +1,67 @@
+{
+ "format": "short",
+ "channel": "valorant",
+ "mood": "cold",
+ "id": "ot-mouse-s1",
+ "title": "World Championship. He Clicks. His MOUSE Is Dead! #shorts",
+ "summary": "At the Valorant World Championship 2026 in Shanghai, mice keep dying in the middle of the action. The culprit is the furniture: metal in the stage desks messes with the wireless signal.",
+ "tags": ["valorant", "vct champions 2026", "shanghai", "xeus", "fut esports", "100 thieves", "mouse", "valorant stories"],
+ "sources": [
+  "The dead mouse in the duel, the round counts, 0-2 (Strafe): https://www.strafe.com/news/read/fut-lose-round-after-mouse-breaks-at-champions-2026-riot-decision-sparks-debate/",
+  "The metal desks, the advice to use wired mice, what Riot admitted (esports.gg): https://esports.gg/news/valorant/tech-issues-champions-2026-wired-mice/"
+ ],
+ "thumbnail": {"words": [["CLICK! CLICK!", "white"], ["MOUSE DEAD?!", "yellow"]], "colors": ["#7A1E3A", "#1C0512"], "items": [["xe", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["group", {"x": 205, "y": -300, "s": 0.62, "items": [["patch", {"x": 0, "y": 0, "w": 104, "h": 156, "col": "#1B1E2A"}], ["patch", {"x": 0, "y": 0, "w": 94, "h": 146, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -20, "w": 8, "h": 126, "col": "#1B1E2A"}], ["stage", {"x": 0, "y": -64, "w": 30, "h": 56, "col": "#FF5FA8"}]]}]]},
+ "cast": {
+  "xe": {"base": "man", "c1": "#E05A3A", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 1, "hv": 0, "beard": 1, "s": 1.12},
+  "en": {"base": "man", "c1": "#C2322B", "leg": "#2A3350", "hat": "headset", "skin": 0, "hairc": 2, "hv": 0, "s": 1.06},
+  "of": {"base": "man", "c1": "#2A2E3A", "skin": 0, "hairc": 5, "hv": 0, "glasses": 1, "s": 1.12},
+  "p2": {"base": "man", "c1": "#4CA0E0", "leg": "#2A3350", "hat": "headset", "skin": 1, "hairc": 1, "hv": 0, "s": 1.06},
+  "p3": {"base": "man", "c1": "#8E5AD8", "leg": "#2A3350", "hat": "headset", "skin": 4, "hairc": 1, "hv": 0, "s": 1.06}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "The World Championship. The enemy is right in front of him. He clicks. And nothing happens. His mouse is dead!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "dead", "one": 1, "snd": [["cc0:click-mouse", "clicks", 1], ["cc0:click-mouse", "nothing", 1], ["cc0:click-mouse", "nothing+.3", 1], ["cc0:error-3", "dead", 0.8]], "items": [
+     ["group", {"x": 215, "y": 0, "s": 1.02, "to": "dead", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "aim"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["group", {"x": 215, "y": 0, "s": 1.02, "at": "dead", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "lose"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["xe", {"x": -210, "s": 1.14, "pose": [[0, "grab"], ["nothing", "point"], ["dead", "omg"]], "face": [[0, "focus"], ["nothing", "worry"], ["dead", "shock"]]}],
+     ["text", {"s": "CLICK!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "clicks", "to": "nothing"}],
+     ["text", {"s": "CLICK?!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "nothing", "to": "dead"}],
+     ["text", {"s": "DEAD!", "x": 0, "y": -1110, "px": 360, "col": "bad", "pop": 1, "at": "dead"}]]}]},
+  {"type": "toon", "narration": "His name is xeus. He plays for FUT, a team from Turkey. He can't shoot, so he gets taken out. And his team loses the round.", "when": "SHANGHAI, SEPTEMBER 2026", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:error-1", "can't", 0.7], ["cc0:downlifter-2s", "loses", 0.7]], "items": [
+     ["xe", {"x": -100, "s": 1.18, "pose": [[0, "wave"], ["can't", "shrug"], ["loses", "sad"]], "face": [[0, "happy"], ["can't", "shock"], ["loses", "sad"]]}],
+     ["text", {"s": "CAN'T SHOOT!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "can't", "to": "loses"}],
+     ["text", {"s": "ROUND LOST!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "loses"}]]}]},
+  {"type": "toon", "narration": "There's a break. The officials check everything. And the answer is: sorry. The round counts!", "shots": [
+    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:tick-soft", "check", 0.8], ["cc0:stamp-thud", "counts", 0.9]], "items": [
+     ["of", {"x": -160, "s": 1.16, "pose": [[0, "think"], ["sorry", "shrug"]], "face": [[0, "focus"], ["sorry", "flat"]]}],
+     ["xe", {"x": 210, "s": 1.08, "flip": 1, "pose": [[0, "cross"], ["sorry", "omg"]], "face": [[0, "worry"], ["sorry", "scream"]]}],
+     ["text", {"s": "SORRY!", "x": 0, "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "sorry", "to": "counts"}],
+     ["text", {"s": "IT COUNTS!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "counts"}]]}]},
+  {"type": "toon", "narration": "But he's not alone. Day after day, mice go crazy in the middle of a match. And who's to blame? You'll never guess. The tables!", "shots": [
+    {"bg": {"place": "esport"}, "hit": "tables", "one": 1, "snd": [["cc0:glitch-soft-1", "crazy", 0.8], ["cc0:glitch-soft-2", "crazy+.5", 0.8], ["cc0:dry-thud", "tables", 0.9]], "items": [
+     ["p2", {"x": -280, "s": 1.06, "to": "tables", "pose": [[0, "grab"], ["crazy", "omg"]], "face": [[0, "focus"], ["crazy", "shock"]]}],
+     ["p3", {"x": 280, "s": 1.06, "flip": 1, "to": "tables", "pose": [[0, "grab"], ["crazy", "yell"]], "face": [[0, "focus"], ["crazy", "angry"]]}],
+     ["table", {"x": 0, "y": 0, "w": 620, "h": 300, "at": "tables", "pop": 1}],
+     ["group", {"x": 0, "y": [["crazy", -460], ["crazy+.25", -560], ["crazy+.5", -440], ["crazy+.75", -580], ["crazy+1", -460], ["tables", -420]], "s": 0.6, "at": "crazy", "pop": 1, "items": [["patch", {"x": 0, "y": 0, "w": 104, "h": 156, "col": "#1B1E2A"}], ["patch", {"x": 0, "y": 0, "w": 94, "h": 146, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -20, "w": 8, "h": 126, "col": "#1B1E2A"}], ["stage", {"x": 0, "y": -64, "w": 30, "h": 56, "col": "#FF5FA8"}]]}],
+     ["text", {"s": "MICE GO CRAZY!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "crazy", "to": "tables"}],
+     ["text", {"s": "THE TABLES?!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "tables"}]]}]},
+  {"type": "toon", "narration": "There's metal in those desks. And the metal messes with the wireless signal. The best players on earth, beaten by furniture!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7A1E3A", "#1C0512"]}, "one": 1, "snd": [["clank", "metal", 0.8], ["cc0:success-bell", "furniture", 0.7], ["cc0:error-1", "furniture+.5", 0.7]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 640, "h": 300}],
+     ["group", {"x": -150, "y": -420, "s": 0.5, "items": [["patch", {"x": 0, "y": 0, "w": 104, "h": 156, "col": "#1B1E2A"}], ["patch", {"x": 0, "y": 0, "w": 94, "h": 146, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -20, "w": 8, "h": 126, "col": "#1B1E2A"}], ["stage", {"x": 0, "y": -64, "w": 30, "h": 56, "col": "#FF5FA8"}]]}],
+     ["patch", {"x": 60, "y": -430, "w": 16, "h": 30, "col": "#FF5FA8", "to": "messes"}],
+     ["patch", {"x": 130, "y": -460, "w": 24, "h": 46, "col": "#FF5FA8", "to": "messes"}],
+     ["patch", {"x": 200, "y": -490, "w": 32, "h": 62, "col": "#FF5FA8", "to": "messes"}],
+     ["text", {"s": "METAL!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "metal", "to": "best"}],
+     ["text", {"s": "FURNITURE: 1", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "furniture"}],
+     ["text", {"s": "PROS: 0", "x": 0, "y": -890, "px": 230, "col": "bad", "pop": 1, "at": "furniture+.5"}]]}]},
+  {"type": "toon", "narration": "Later, the makers of the game admit that the round should've been replayed. But the result stays. And their advice to the pros? Use a mouse with a cable. Like in the good old days!", "shots": [
+    {"bg": {"place": "esport"}, "one": 1, "snd": [["cc0:alert-soft", "admit", 0.6], ["cc0:stinger-pizzicato-short", "cable", 0.8]], "items": [
+     ["of", {"x": -200, "s": 1.12, "pose": [[0, "shrug"], ["advice", "point"]], "face": [[0, "shy"], ["advice", "happy"]]}],
+     ["xe", {"x": 130, "s": 1.1, "flip": 1, "pose": [[0, "cross"], ["cable", "omg"]], "face": [[0, "angry"], ["cable", "shock"]]}],
+     ["group", {"x": 330, "y": -420, "s": 0.5, "at": "cable", "pop": 1, "items": [["stage", {"x": 0, "y": -140, "w": 14, "h": 260, "col": "#2A2E3A"}], ["patch", {"x": 0, "y": 0, "w": 104, "h": 156, "col": "#1B1E2A"}], ["patch", {"x": 0, "y": 0, "w": 94, "h": 146, "col": "#F4F6FB"}], ["stage", {"x": 0, "y": -20, "w": 8, "h": 126, "col": "#1B1E2A"}], ["stage", {"x": 0, "y": -64, "w": 30, "h": 56, "col": "#FF5FA8"}]]}],
+     ["text", {"s": "OUR MISTAKE...", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "admit", "to": "cable"}],
+     ["text", {"s": "USE A CABLE!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "cable"}]]}]}
+ ]
+}
