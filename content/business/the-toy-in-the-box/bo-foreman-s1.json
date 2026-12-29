@@ -1,0 +1,79 @@
+{
+ "format": "short",
+ "channel": "business",
+ "mood": "drive",
+ "id": "bo-foreman-s1",
+ "title": "He IGNORED This Little Grill. It Made Him $200 MILLION! #shorts",
+ "summary": "In 1994 heavyweight champion George Foreman was offered a small table grill. He thought it looked like a toy, until his wife made him try a burger. It earned him more than all his fights.",
+ "tags": ["george foreman", "foreman grill", "boxing", "endorsement", "business stories", "money", "true story"],
+ "sources": [
+  "He set it aside, it looked like a toy, his wife Joan insisted, more than 100 million sold (Mental Floss): https://www.mentalfloss.com/article/649756/george-foreman-grill-history",
+  "45 percent of the profit, 137.5 million dollars for the name (CNBC): https://www.cnbc.com/id/38657945",
+  "Up to 8 million dollars a month, 5 million for the biggest fight, 'much more' than 200 million (Business Insider): https://businessinsider.nl/george-foreman-made-way-more-money-from-his-grills-than-boxing",
+  "Champion again at 45, five sons all named George (The Week): https://theweek.com/sports/boxing/george-foreman-obituary-boxing-grills"
+ ],
+ "thumbnail": {"words": [["JUST A TOY?", "white"], ["$200,000,000!", "yellow"]], "colors": ["#E8622A", "#3A1206"], "items": [["ge", {"x": -140, "s": 0.9, "pose": "hips", "face": "shock"}], ["moneybag", {"x": 205, "y": -270, "s": 0.8}]]},
+ "cast": {
+  "ge": {"base": "man", "c1": "#D8453A", "leg": "#26232F", "skin": 5, "hat": "bald", "hairc": 1, "hv": 0, "fat": 1, "s": 1.12},
+  "jo": {"base": "woman", "c1": "#E0A92E", "skin": 4, "hairc": 1, "hv": 1, "long": 1, "s": 1.02},
+  "bu": {"base": "suit", "c1": "#3A3E4E", "tie": "#2F6FD0", "hairc": 3, "hv": 1},
+  "k1": {"base": "kid", "c1": "#2F6FD0", "skin": 5, "hairc": 1, "hv": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He's a giant. Heavyweight champion of the world! But this little grill, makes him richer than all his fights.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#8E2A2A", "#2A0808"]}, "hit": "richer", "one": 1, "snd": [["cc0:bell-ding", "champion", 0.9], ["cc0:cash-register-cha-ching", "richer", 0.9]], "items": [
+     ["ropes", {"x": 0, "y": 0, "to": "grill"}],
+     ["ge", {"x": -190, "s": 1.2, "pose": [[0, "cheer"], ["grill", "point"], ["richer", "omg"]], "face": [[0, "scream"], ["grill", "flat"], ["richer", "shock"]]}],
+     ["boxglove", {"x": -430, "y": -60, "s": 0.6, "to": "grill"}],
+     ["group", {"x": 230, "y": -20, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 70, "col": "#26232F"}], ["stage", {"x": 0, "y": -60, "w": 380, "h": 34, "col": "#8E95A8"}], ["stage", {"x": 0, "y": -94, "w": 360, "h": 46, "col": "#8A4A24"}], ["group", {"x": -10, "y": -150, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 400, "h": 100, "col": "#C9D3E2"}], ["stage", {"x": 150, "y": -20, "w": 90, "h": 40, "col": "#26232F"}]], "r": -9}]], "at": "grill", "pop": 1}],
+     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "champion", "to": "grill"}],
+     ["text", {"s": "RICHER!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "richer"}]]}]},
+  {"type": "toon", "narration": "George Foreman gets a box. Inside, there's a grill. Will he put his name on it? He looks at it. It's a toy! And he puts it away.", "when": "TEXAS, 1994", "shots": [
+    {"bg": {"place": "room", "wall": "#C99A6A", "floor": "#5A3A24"}, "one": 1, "snd": [["cc0:paper-handle-1", "box", 0.7], ["cc0:question", "name", 0.6], ["cc0:drop-item", "puts", 0.8]], "items": [
+     ["ge", {"x": -190, "s": 1.15, "pose": [[0, "stand"], ["looks", "think"], ["puts", "point"]], "face": [[0, "happy"], ["looks", "focus"], ["toy", "flat"]]}],
+     ["group", {"x": 220, "y": -10, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 300, "col": "#C99A5A"}], ["stage", {"x": -70, "y": 0, "w": 140, "h": 300, "col": "#B98A4A"}], ["stage", {"x": 0, "y": -250, "w": 420, "h": 50, "col": "#D9AE6E"}]], "to": "inside"}],
+     ["group", {"x": 220, "y": -20, "s": 1.0, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 70, "col": "#26232F"}], ["stage", {"x": 0, "y": -60, "w": 380, "h": 34, "col": "#8E95A8"}], ["stage", {"x": 0, "y": -94, "w": 360, "h": 46, "col": "#8A4A24"}], ["group", {"x": -10, "y": -150, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 400, "h": 100, "col": "#C9D3E2"}], ["stage", {"x": 150, "y": -20, "w": 90, "h": 40, "col": "#26232F"}]], "r": -9}]], "at": "inside", "to": "puts", "pop": 1}],
+     ["group", {"x": 220, "y": -10, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 300, "col": "#C99A5A"}], ["stage", {"x": -70, "y": 0, "w": 140, "h": 300, "col": "#B98A4A"}], ["stage", {"x": 0, "y": -250, "w": 420, "h": 50, "col": "#D9AE6E"}]], "at": "puts", "pop": 1}],
+     ["text", {"s": "YOUR NAME?", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "name", "to": "toy"}],
+     ["text", {"s": "A TOY!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "toy", "to": "puts"}],
+     ["text", {"s": "NO THANKS.", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "puts"}]]}]},
+  {"type": "toon", "narration": "But his wife, Joan, tries it out. She makes him a burger. Come on, one bite!", "shots": [
+    {"bg": {"place": "room", "wall": "#7FA8A0", "floor": "#2E4A46"}, "one": 1, "snd": [["cc0:pop-1", "burger", 0.8]], "items": [
+     ["table", {"x": 60, "y": 0, "w": 460, "h": 250}],
+     ["group", {"x": 60, "y": -250, "s": 0.8, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 70, "col": "#26232F"}], ["stage", {"x": 0, "y": -60, "w": 380, "h": 34, "col": "#8E95A8"}], ["stage", {"x": 0, "y": -94, "w": 360, "h": 46, "col": "#8A4A24"}], ["group", {"x": -10, "y": -150, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 400, "h": 100, "col": "#C9D3E2"}], ["stage", {"x": 150, "y": -20, "w": 90, "h": 40, "col": "#26232F"}]], "r": -9}]]}],
+     ["jo", {"x": -300, "s": 1.05, "pose": [[0, "point"], ["burger", "hold"]], "face": "happy"}],
+     ["sandwich", {"x": -90, "y": -540, "s": 0.6, "at": "burger", "pop": 1}],
+     ["ge", {"x": 370, "s": 1.1, "flip": 1, "pose": [[0, "cross"], ["bite", "grab"]], "face": [[0, "flat"], ["bite", "worry"]]}],
+     ["text", {"s": "BURGER!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "burger", "to": "bite"}],
+     ["text", {"s": "ONE BITE!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "bite"}]]}]},
+  {"type": "toon", "narration": "And it's good! Really good. Now he wants a deal. But not a fee. He wants nearly half of the profit. For every single grill!", "shots": [
+    {"bg": {"place": "office"}, "hit": "half", "one": 1, "snd": [["cc0:success-1", "good", 0.7], ["cc0:stamp-thud", "half", 0.9]], "items": [
+     ["ge", {"x": -210, "s": 1.18, "pose": [[0, "up"], ["deal", "point"], ["half", "cross"]], "face": [[0, "happy"], ["deal", "smug"]]}],
+     ["bu", {"x": 250, "s": 1.05, "flip": 1, "pose": [[0, "stand"], ["half", "omg"]], "face": [[0, "happy"], ["half", "shock"]]}],
+     ["text", {"s": "GOOD!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "good", "to": "deal"}],
+     ["text", {"s": "NOT A FEE", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "fee", "to": "half"}],
+     ["text", {"s": "HALF!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "half"}]]}]},
+  {"type": "toon", "narration": "Then he goes on TV. The man who knocked people out, now stands in the kitchen, and smiles. And America loves it!", "shots": [
+    {"bg": {"place": "room", "wall": "#C99A6A", "floor": "#5A3A24"}, "one": 1, "snd": [["cc0:impact-soft-3", "knocked", 0.9], ["cc0:success-chime", "smiles", 0.7]], "items": [
+     ["group", {"x": 0, "y": -470, "s": 1.05, "items": [["tv", {"x": 0, "y": 0, "w": 760, "h": 520}], ["stage", {"x": 0, "y": 260.0, "w": 760, "h": 520, "col": "#3A6A8A"}], ["ge", {"x": -140, "y": 250, "s": 0.62, "pose": [[0, "yell"], ["kitchen", "wave"]], "face": [[0, "angry"], ["kitchen", "happy"]]}], ["group", {"x": 160, "y": 250, "s": 0.75, "items": [["stage", {"x": 0, "y": 0, "w": 420, "h": 70, "col": "#26232F"}], ["stage", {"x": 0, "y": -60, "w": 380, "h": 34, "col": "#8E95A8"}], ["stage", {"x": 0, "y": -94, "w": 360, "h": 46, "col": "#8A4A24"}], ["group", {"x": -10, "y": -150, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 400, "h": 100, "col": "#C9D3E2"}], ["stage", {"x": 150, "y": -20, "w": 90, "h": 40, "col": "#26232F"}]], "r": -9}]], "at": "kitchen", "pop": 1}], ["boxglove", {"x": 170, "y": 140, "s": 0.7, "to": "kitchen"}]]}],
+     ["text", {"s": "KNOCKOUT!", "x": 0, "y": -1110, "px": 225, "col": "bad", "pop": 1, "at": "knocked", "to": "kitchen"}],
+     ["text", {"s": "HELLO!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "smiles"}]]}]},
+  {"type": "toon", "narration": "At one point, he gets eight million dollars a month! Then the company buys his name. Forever. For a hundred and thirty-seven million!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#E8A03A", "#4A2606"]}, "hit": "hundred", "one": 1, "snd": [["cc0:coins-handful-1", "eight", 0.8], ["cc0:cash-register-cha-ching", "hundred", 0.9]], "items": [
+     ["ge", {"x": 0, "s": 1.2, "pose": [[0, "omg"], ["name", "hold"], ["hundred", "cheer"]], "face": [[0, "shock"], ["name", "smug"], ["hundred", "scream"]]}],
+     ["moneybag", {"x": -330, "y": 0, "s": 0.8, "at": "eight", "pop": 1}],
+     ["moneybag", {"x": 330, "y": 0, "s": 0.8, "at": "hundred", "pop": 1}],
+     ["text", {"s": "$8M A MONTH", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "eight", "to": "name"}],
+     ["text", {"s": "$137 MILLION", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "hundred"}]]}]},
+  {"type": "toon", "narration": "Oh, and he has five sons. All of them are called George! So you see: he always knew, that his name was worth something.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2F9A8A", "#06302A"]}, "hit": "george", "one": 1, "snd": [["cc0:pop-1", "five", 0.7], ["cc0:success-bell", "george", 0.8]], "items": [
+     ["ge", {"x": 0, "y": -60, "s": 1.12, "pose": [[0, "hips"], ["george", "arms"]], "face": "happy"}],
+     ["k1", {"x": -430, "y": 20, "s": 0.8, "pose": [["five", "wave"], ["george", "cheer"]], "face": "happy", "at": "five+.0", "pop": 1}],
+     ["k1", {"x": -270, "y": 20, "s": 0.8, "pose": [["five", "wave"], ["george", "cheer"]], "face": "happy", "at": "five+.1", "pop": 1}],
+     ["k1", {"x": 170, "y": 20, "s": 0.8, "pose": [["five", "wave"], ["george", "cheer"]], "face": "happy", "at": "five+.2", "pop": 1}],
+     ["k1", {"x": 300, "y": 20, "s": 0.8, "pose": [["five", "wave"], ["george", "cheer"]], "face": "happy", "at": "five+.3", "pop": 1}],
+     ["k1", {"x": 440, "y": 20, "s": 0.8, "pose": [["five", "wave"], ["george", "cheer"]], "face": "happy", "at": "five+.4", "pop": 1}],
+     ["text", {"s": "5 SONS", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "five", "to": "george"}],
+     ["text", {"s": "ALL GEORGE!", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "george"}]]}]}
+ ]
+}
