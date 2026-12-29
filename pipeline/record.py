@@ -259,6 +259,9 @@ class Studio:
         stem = f"{script['id']}.{voice}"
         sf.write(path.parent / f"{stem}.mp3", y, sr, format="MP3")
         (path.parent / f"{stem}.words.json").write_text(json.dumps(words))
+        for old in path.parent.glob(f"{script['id']}.*"):   # the same script in an earlier voice: git keeps it, the folder need not
+            if old.name.endswith((".mp3", ".words.json")) and not old.name.startswith(stem + "."):
+                old.unlink()
         script["recording"] = {"audio": f"{stem}.mp3", "words": f"{stem}.words.json", "tempo": tempo}
         path.write_text(json.dumps(script, indent=1, ensure_ascii=False) + "\n")
         print(f"{path.name}: {t:.1f} s recorded in {time.time() - t0:.0f} s (worst scene {worst:.2f})", flush=True)
@@ -274,8 +277,9 @@ def main():
     ap.add_argument("--pending", action="store_true")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--channel", help="with --pending: only this channel")
-    ap.add_argument("--max", type=int, default=20, help="scripts per run")
-    ap.add_argument("--minutes", type=int, default=170, help="start no new script after this long")
+    ap.add_argument("--max", type=int, default=60, help="scripts per run")
+    ap.add_argument("--minutes", type=int, default=200, help="start no new script after this long")
+    ap.add_argument("--save", help="command that saves the finished recordings; runs after every few scripts, so a long list helps the publisher at once")
     a = ap.parse_args()
     jobs = pending(a.channel) if a.pending else [(Path(a.script), a.voice, a.tempo)]
     if a.check:
@@ -284,11 +288,15 @@ def main():
     if not jobs:
         return print("nothing to record")
     st, t0, done = Studio(), time.time(), []
+    saved = t0
     for n, (p, v, t) in enumerate(jobs[:a.max]):
         if n and time.time() - t0 > a.minutes * 60:   # the job is cut at 300 minutes and a long video takes about 90
             print(f"out of time: {len(jobs) - n} left for the next run")
             break
         done.append(st.record(p, v, t, a.seed))
+        if a.save and time.time() - saved > 1500:
+            subprocess.run(["bash", "-c", a.save], check=False)
+            saved = time.time()
     if not all(done):   # no red run for this: the next run tries again, and the publisher has a second voice
         print(f"::warning::{done.count(False)} script(s) could not be read correctly (see above)")
 

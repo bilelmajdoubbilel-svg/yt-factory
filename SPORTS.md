@@ -37,6 +37,8 @@ The camera stays back while big (`px` over 290) or low words are up, so they nev
 **The standard is hb-kobe-s1** (1 January 2027; the owner on 29 December: "the standard for all videos"): its look, its pace and its music. `voice.py` plays every
 recording at 200 words a minute, pauses included (`PACE`), whatever the speaker's own speed is; nothing has to be set in a script. Something new is a trial: a few
 flagged Shorts (`"test"` in the script, a line in `state/tests.json`), never all of them, and `"recording": {"pace": …}` is there for a trial of another pace only.
+Every channel has its own speaker (the owner's choice of 29 December), but all of one kind: deep, firm, serious and fast, like Airball Archives' `narrator`. The names ending in 2
+(`terrace2`, `sideline2`, `bleacher2`, `rinkside2` and so on) are that kind; `design.txt` beside each one says how it was described. A new voice must fit that description too.
 `publish.py` uses the free spare voice only when less than 26 hours are left. A Short takes minutes, a long video about 45 minutes.
 Do not change the words of a file while it is being recorded; after that, delete its `recording` key so it is read again.
 

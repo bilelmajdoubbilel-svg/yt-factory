@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths: ["content/**/*.json", "channels/*.json", "assets/voices/**", "pipeline/record.py"]
   schedule:
-    - cron: "7 3,7,11,15,19,23 * * *"   # for scripts the inbox brought in, and for the rest of a long list (a run reads up to 20 scripts per channel)
+    - cron: "7 3,7,11,15,19,23 * * *"   # for scripts the inbox brought in, and for the rest of a long list (a run reads for about 200 minutes per channel)
   workflow_dispatch:
 
 concurrency:
@@ -48,15 +48,7 @@ jobs:
           pip install -q qwen-tts==0.1.1 faster-whisper
       - name: Record
         if: steps.check.outputs.pending == 'true'
-        run: python pipeline/record.py --pending --channel ${{ matrix.channel }}
+        run: python pipeline/record.py --pending --channel ${{ matrix.channel }} --save "bash pipeline/save_recordings.sh ${{ matrix.channel }}"
       - name: Save
         if: always() && steps.check.outputs.pending == 'true'
-        run: |
-          git config user.name "yt-factory bot"
-          git config user.email "actions@users.noreply.github.com"
-          # a script that has its recording now also gets its own shape (how many scenes), see pipeline/shape.py
-          python pipeline/shape.py ${{ matrix.channel }} --write || true
-          git add content
-          git diff --cached --quiet || git commit -m "Record new scripts"
-          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && exit 0; sleep $((RANDOM % 20 + 5)); done
-          exit 1
+        run: bash pipeline/save_recordings.sh ${{ matrix.channel }}

@@ -10,7 +10,7 @@ IN=lambda x=0,face='focus',**k:P('ja',x-110,'sit',face,y=-56,s=.98,dz=-20,tweak=
 def WC(x=0,face='focus',**k): return [IN(x,face,**k),CAR(x)]
 MON=lambda x=330,s=1.0,**k:[['table',{'x':x,'y':0,'w':300,'h':330,'dz':-80}],['monitor',{'x':x,'y':-330,'s':s,'show':'race','dz':-70}]]
 RC=lambda x,y=60,s=1.1,col='#D8262E',num='1',**k:['racer',{'x':x,'y':y,'s':s,'col':col,'num':num,**k}]
-PR=lambda x,y=40,s=1.2,**k:['proto',{'x':x,'y':y,'s':s,'col':'#D8262E','num':'35',**k}]
+PR=lambda x,y=40,s=1.2,**k:['proto',{'x':x,'y':y,'s':s,'col':'#D8262E','num':'8',**k}]
 S=[]
 S.append([
  sh(None,RN,mv([460,520,1650,60,380,0,1250,6],[-60,460,1400,0,400,0,1250,-3],1.8),MON(420)+WC(0),[['cc0:impact-wood-light','wood',.9]],hit='wood'),
@@ -53,7 +53,7 @@ S.append([
  sh('third',DE,mv([-260,300,1300,0,640,0,1250,-4],[0,300,1080,0,680,0,1250,2],1.3),[P('jr',0,[[0,'stand'],[.25,'lift']],'yell'),['trophy',{'x':20,'y':-860,'s':.7,'at':.25,'pop':1}],['confetti',{}]],[['cc0:stinger-win-brass',.1,.6],['crowd',.1,.5]],hit='class'),
 ])
 S.append([
- sh(None,TN,mv([700,200,1300,200,340,0,1250,5],[-500,200,1300,-120,340,0,1250,-3],2.2),[PR([[0,700],[2.2,-500]],flip=1),['proto',{'x':[[0,1500],[2.2,200]],'y':20,'s':1,'col':'#2F6FD0','num':'8','dz':-160,'flip':1}],['rain',{}]],[['cc0:whoosh-long-2s',.02,.9]],hit='famous'),
+ sh(None,TN,mv([700,200,1300,200,340,0,1250,5],[-500,200,1300,-120,340,0,1250,-3],2.2),[PR([[0,700],[2.2,-500]],flip=1),['proto',{'x':[[0,1500],[2.2,200]],'y':20,'s':1,'col':'#2F6FD0','num':'0','dz':-160,'flip':1}],['rain',{}]],[['cc0:whoosh-long-2s',.02,.9]],hit='famous'),
  sh('third',TN,mv(c(-30,930,0,840,-14,0),c(0,960,0,500,0,0),1.6),[P('jr',0,[[0,'up'],['again','arms']],[[0,'happy'],['again','yell']]),TX('3RD','third',300)],[['crowd','again',.7]],hit='again'),
  sh('even',CA,mv([-360,300,1350,0,640,0,1250,-4],[60,300,1100,0,680,0,1250,2],2.2),[P('jr',-60,[[0,'wave'],['movie','cross']],'smug'),['clapper',{'x':300,'y':-20,'s':1.1,'s2':0}],['protocam',{}] if 0 else ['camera',{'x':-380,'y':-300,'s':.8}]],[['cc0:stamp-thud','movie',.8]],hit='movie'),
  sh('so',RN,mv([-420,480,1500,-20,360,0,1250,-4],[40,480,1300,0,400,0,1250,2],2),WC(0,[[0,'focus'],['much','smug']])+[P('mu',420,[[0,'hips'],['much','point']],'angry',flip=1,dz=-60)],[['cc0:question','much',.6]],hit='much'),
