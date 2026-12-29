@@ -20,7 +20,7 @@ study Shorts) with a close look at the animated story channels that grow fastest
 
 ## The pace
 
-- About 200 spoken words a minute; 45 to 60 seconds is 150 to 180 words. Short sentences, present tense.
+- About 230 spoken words a minute; 45 to 58 seconds is 170 to 220 words. Short sentences, present tense.
 - A new picture every 1.5 to 3 seconds. Change the angle, the distance or the place each time; never the same view twice in a row.
 - One emotion per picture, far too big: red face and steam, dizzy stars, sweat.
 - A sound on every cut that has a cause in the picture.

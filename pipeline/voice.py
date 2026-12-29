@@ -156,10 +156,10 @@ def word_weights(tokens):
 
 
 REC_SR = 48000
-REC_GAP = {"word": 0.2, "sentence": 0.26, "scene": 0.24}   # longest silence kept in a recording
-PACE = 200                 # words a minute, pauses included: the pace of hb-kobe-s1 (1 January 2027), which the owner made the standard for every video on 29 December
-FASTEST = 1.3              # a recording is never sped up more than this
-REC_GAP_LONG = {"word": 0.24, "sentence": 0.38, "scene": 0.42}   # a long video may breathe
+REC_GAP = {"word": 0.16, "sentence": 0.21, "scene": 0.2}   # longest silence kept in a recording
+PACE = 230                 # words a minute, pauses included. 200 was the pace of hb-kobe-s1; on 29 December 2026 the owner heard all 15 voices at 200 and wanted them faster
+FASTEST = 1.55             # a recording is never sped up more than this
+REC_GAP_LONG = {"word": 0.2, "sentence": 0.3, "scene": 0.36}   # a long video may breathe
 NUM_WORDS = dict(zip("zero one two three four five six seven eight nine ten eleven twelve".split(), map(str, range(13))))
 
 

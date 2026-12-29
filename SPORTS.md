@@ -35,7 +35,7 @@ The camera stays back while big (`px` over 290) or low words are up, so they nev
 
 **The voices**: `record.yml` runs on every push of a script and every four hours. `publish.py` holds a video back until it is recorded in its channel's own voice.
 **The standard is hb-kobe-s1** (1 January 2027; the owner on 29 December: "the standard for all videos"): its look, its pace and its music. `voice.py` plays every
-recording at 200 words a minute, pauses included (`PACE`), whatever the speaker's own speed is; nothing has to be set in a script. Something new is a trial: a few
+recording at 230 words a minute, pauses included (`PACE`; it was 200, the pace of the Kobe Short, until the owner heard all 15 voices on 29 December and wanted them faster), whatever the speaker's own speed is; nothing has to be set in a script. Something new is a trial: a few
 flagged Shorts (`"test"` in the script, a line in `state/tests.json`), never all of them, and `"recording": {"pace": …}` is there for a trial of another pace only.
 Every channel has its own speaker (the owner's choice of 29 December), but all of one kind: deep, firm, serious and fast, like Airball Archives' `narrator`. The names ending in 2
 (`terrace2`, `sideline2`, `bleacher2`, `rinkside2` and so on) are that kind; `design.txt` beside each one says how it was described. A new voice must fit that description too.
