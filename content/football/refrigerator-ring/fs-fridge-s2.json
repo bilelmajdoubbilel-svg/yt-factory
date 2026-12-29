@@ -4,7 +4,7 @@
  "mood": "drive",
  "id": "fs-fridge-s2",
  "title": "The Bears Gave the Ball to a REFRIGERATOR #shorts",
- "summary": "William 'The Refrigerator' Perry, a 335-pound defender, scored for Chicago in Super Bowl XX and is the heaviest player to score a Super Bowl touchdown. His ring is size 25; the average man's is 10 to 12. It sold for more than 200,000 dollars in 2015.",
+ "summary": "William 'The Refrigerator' Perry got his name in an elevator at Clemson. One of his own coaches in Chicago called him a wasted draft pick. Then he scored in Super Bowl XX, the heaviest player ever to do it, and got a size 25 ring.",
  "tags": [
   "william perry",
   "refrigerator perry",
@@ -58,14 +58,70 @@
    "skin": 0
   },
   "fan": {
-   "base": "man",
-   "c1": "#16213F"
+   "base": "fb-blue",
+   "c1": "#16213F",
+   "hatc": "#16213F",
+   "leg": "#F4F6FB",
+   "num": "9",
+   "skin": 0
+  },
+  "coa2": {
+   "base": "suit-brown",
+   "hairc": 5,
+   "glasses": 1,
+   "hat": "cap",
+   "hatc": "#16213F"
+  },
+  "pay": {
+   "base": "fb-blue",
+   "c1": "#16213F",
+   "hatc": "#16213F",
+   "hats": "#E0672A",
+   "leg": "#F4F6FB",
+   "sock": "#E0672A",
+   "numc": "#F4F6FB",
+   "num": "34",
+   "skin": 4,
+   "fat": 0
+  },
+  "ne2": {
+   "base": "fb-red",
+   "num": "56",
+   "skin": 3
+  },
+  "ne3": {
+   "base": "fb-red",
+   "num": "50",
+   "skin": 1
+  },
+  "kidf": {
+   "base": "kid",
+   "c1": "#E0672A",
+   "skin": 4,
+   "fat": 1,
+   "hairc": 1
+  },
+  "k1": {
+   "base": "kid",
+   "c1": "#3E8FD0",
+   "skin": 0
+  },
+  "k2": {
+   "base": "kid",
+   "c1": "#F2B632",
+   "skin": 3,
+   "hairc": 1
+  },
+  "k3": {
+   "base": "kid",
+   "c1": "#6CB07A",
+   "skin": 1
   }
  },
  "thumbnail": {
   "words": [
    [
-    "THE FRIDGE",
+    "A FRIDGE",
     "white"
    ],
    [
@@ -104,17 +160,197 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "room",
+      "wall": "#7A6A8A",
+      "floor": "#4A3E58"
      },
      "items": [
       [
-       "fri",
+       "elevator",
        {
-        "x": 0,
-        "s": 1
+        "x": 60,
+        "y": 0,
+        "n": "2",
+        "open": -1
+       }
+      ],
+      [
+       "fridge",
+       {
+        "x": 60,
+        "y": -30,
+        "s": 1.9,
+        "dz": 2,
+        "shake": [
+         "refrigerator",
+         10,
+         0.5
+        ]
+       }
+      ],
+      [
+       "pal",
+       {
+        "x": -400,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "this",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "this",
+          "shock"
+         ]
+        ],
+        "dz": 90
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        420,
+        1500,
+        -60,
+        540,
+        0,
+        1350,
+        -6
+       ]
+      ],
+      [
+       1.8,
+       [
+        -60,
+        560,
+        1400,
+        -30,
+        540,
+        0,
+        1350,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:bell-ding",
+       0.05,
+       0.7
+      ],
+      [
+       "cc0:dry-thud",
+       "refrigerator",
+       0.8
+      ],
+      [
+       "cc0:question",
+       "this",
+       0.5
+      ]
+     ],
+     "hit": "refrigerator"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A6A8A",
+      "floor": "#4A3E58"
+     },
+     "items": [
+      [
+       "elevator",
+       {
+        "x": 0,
+        "y": 0,
+        "n": "2",
+        "open": -1
+       }
+      ],
+      [
+       "fris",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "man",
+          "wave"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "man",
+          "happy"
+         ]
+        ],
+        "dz": 6
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        620,
+        1500,
+        0,
+        560,
+        0,
+        1450,
+        1
+       ]
+      ],
+      [
+       1.6,
+       [
+        60,
+        760,
+        1000,
+        0,
+        680,
+        0,
+        1450,
+        -3
+       ]
+      ]
+     ],
+     "at": "oh",
+     "snd": [
+      [
+       "cc0:disappear",
+       0.02,
+       0.6
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "that's",
+       0.6
+      ]
+     ],
+     "hit": "man"
     }
    ]
   },
@@ -124,17 +360,332 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "room",
+      "wall": "#7A6A8A",
+      "floor": "#4A3E58"
      },
      "items": [
       [
-       "fri",
+       "elevator",
        {
         "x": 0,
-        "s": 1
+        "y": 0,
+        "n": "4",
+        "open": -1
+       }
+      ],
+      [
+       "fris",
+       {
+        "x": 70,
+        "s": 1.24,
+        "pose": "hips",
+        "face": "smug",
+        "dz": 6
+       }
+      ],
+      [
+       "pal",
+       {
+        "x": -250,
+        "s": 0.86,
+        "pose": "omg",
+        "face": "hurt",
+        "dz": 20,
+        "fx": "sweat"
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        420,
+        1500,
+        900,
+        40,
+        520,
+        0,
+        1250,
+        7
+       ]
+      ],
+      [
+       1.9,
+       [
+        250,
+        1180,
+        980,
+        30,
+        560,
+        0,
+        1250,
+        -3
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:drag-item",
+       0.1,
+       0.5
+      ],
+      [
+       "cc0:dry-thud",
+       "corner",
+       0.6
+      ]
+     ],
+     "hit": "squeezed"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A6A8A",
+      "floor": "#4A3E58"
+     },
+     "items": [
+      [
+       "elevator",
+       {
+        "x": 0,
+        "y": 0,
+        "n": "5",
+        "open": -1
+       }
+      ],
+      [
+       "fris",
+       {
+        "x": 150,
+        "s": 1.24,
+        "pose": "stand",
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "refrigerator",
+          "shock"
+         ]
+        ],
+        "dz": -4
+       }
+      ],
+      [
+       "pal",
+       {
+        "x": -190,
+        "s": 0.86,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "big",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "refrigerator",
+          "happy"
+         ]
+        ],
+        "dz": 30
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        120,
+        200,
+        700,
+        -160,
+        640,
+        0,
+        1150,
+        -6
+       ]
+      ],
+      [
+       2.4,
+       [
+        40,
+        260,
+        560,
+        -170,
+        680,
+        0,
+        1150,
+        3
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "man",
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "big",
+       0.5
+      ]
+     ],
+     "hit": "refrigerator"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A6A8A",
+      "floor": "#4A3E58"
+     },
+     "items": [
+      [
+       "fris",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "name",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "name",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -307,
+        615,
+        845,
+        0,
+        568,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.5,
+       [
+        -49,
+        662,
+        467,
+        0,
+        662,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and#2",
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0,
+       0.4
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "fris",
+       {
+        "x": -190,
+        "s": 1.24,
+        "pose": "cross",
+        "face": "smug"
+       }
+      ],
+      [
+       "fridge",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 2.0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        351,
+        1485,
+        0,
+        560,
+        0,
+        1450,
+        -10
+       ]
+      ],
+      [
+       1.1,
+       [
+        0,
+        426,
+        1238,
+        0,
+        600,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "at": "the#2",
+     "snd": [
+      [
+       "boom",
+       "refrigerator#2",
+       0.8
+      ],
+      [
+       "cc0:success-bell",
+       "refrigerator#2",
+       0.5
+      ]
+     ],
+     "hit": "refrigerator#2"
     }
    ]
   },
@@ -144,15 +695,322 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "room",
+      "wall": "#7FA8A0",
+      "floor": "#8A6A4A"
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": -330,
+        "s": 0.6,
+        "pose": "eyes",
+        "face": "shock"
+       }
+      ],
+      [
+       "kidf",
+       {
+        "x": 0,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "two",
+          "hips"
+         ]
+        ],
+        "face": "happy",
+        "dz": -40
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 260,
+        "s": 0.6,
+        "flip": 1,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "k3",
+       {
+        "x": 450,
+        "s": 0.6,
+        "flip": 1,
+        "pose": "point",
+        "face": "happy",
+        "dz": -30
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -520,
+        150,
+        1000,
+        0,
+        520,
+        0,
+        1250,
+        5
+       ]
+      ],
+      [
+       2.6,
+       [
+        -160,
+        130,
+        950,
+        0,
+        560,
+        0,
+        1250,
+        -3
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:bell-ding",
+       0.05,
+       0.5
+      ],
+      [
+       "cc0:impact-soft-3",
+       "two",
+       0.7
+      ]
+     ],
+     "hit": "two"
+    },
+    {
+     "bg": {
+      "place": "hall"
      },
      "items": [
       [
        "fri",
        {
         "x": 0,
-        "s": 1
+        "s": 1.24,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "nfl",
+          "arms"
+         ]
+        ],
+        "face": "happy"
        }
+      ],
+      [
+       "camera",
+       {
+        "x": -420,
+        "y": -420,
+        "z": 0.8,
+        "dz": 120
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "nfl"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        700,
+        777,
+        1317,
+        0,
+        620,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.9,
+       [
+        208,
+        812,
+        977,
+        0,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "then",
+     "snd": [
+      [
+       "cc0:success-1",
+       "picks",
+       0.5
+      ],
+      [
+       "crowd",
+       "nfl",
+       0.5
+      ]
+     ],
+     "hit": "nfl"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "coa2",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "what",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "what",
+          "yell"
+         ]
+        ],
+        "fx": [
+         [
+          0,
+          ""
+         ],
+         [
+          "what",
+          "red+steam"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -373,
+        476,
+        924,
+        0,
+        563,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2.4,
+       [
+        -46,
+        656,
+        437,
+        0,
+        671,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "what",
+       0.6
+      ]
+     ],
+     "hit": "wasted"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": "sad",
+        "face": "sad",
+        "fx": "gloom"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        300,
+        1900,
+        900,
+        0,
+        420,
+        0,
+        1250,
+        8
+       ]
+      ],
+      [
+       0.9,
+       [
+        160,
+        1500,
+        950,
+        0,
+        480,
+        0,
+        1250,
+        0
+       ]
+      ]
+     ],
+     "at": "wasted",
+     "snd": [
+      [
+       "cc0:error-4",
+       0.05,
+       0.5
       ]
      ]
     }
@@ -164,17 +1022,435 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "gridiron",
+      "time": "day"
+     },
+     "items": [
+      [
+       "coa",
+       {
+        "x": -190,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "big",
+          "eyes"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ne2",
+       {
+        "x": 330,
+        "s": 1,
+        "pose": "crouch",
+        "face": "focus",
+        "flip": 1,
+        "dz": -300
+       }
+      ],
+      [
+       "ne3",
+       {
+        "x": 560,
+        "s": 0.9,
+        "pose": "crouch",
+        "face": "focus",
+        "flip": 1,
+        "dz": -300
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        500,
+        180,
+        1300,
+        -60,
+        560,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       2.2,
+       [
+        260,
+        150,
+        1100,
+        -20,
+        600,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "whistle",
+       "watches",
+       0.4
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "day"
+     },
+     "items": [
+      [
+       "fri",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          1,
+          420
+         ]
+        ],
+        "s": 1.24,
+        "pose": "run",
+        "face": "yell"
+       }
+      ],
+      [
+       "ne2",
+       {
+        "x": [
+         [
+          0,
+          -760
+         ],
+         [
+          1,
+          -160
+         ]
+        ],
+        "s": 0.95,
+        "pose": "run",
+        "face": "tired",
+        "dz": -160
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": [
+         [
+          0,
+          -560
+         ],
+         [
+          1,
+          280
+         ]
+        ],
+        "y": 0,
+        "h": 200,
+        "w": 260,
+        "size": 50,
+        "col": "#C9B48E"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -300,
+        240,
+        1250,
+        -200,
+        520,
+        0,
+        1250,
+        -6
+       ]
+      ],
+      [
+       0.9,
+       [
+        420,
+        240,
+        1250,
+        320,
+        520,
+        0,
+        1250,
+        3
+       ]
+      ]
+     ],
+     "at": "five",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.7
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "day"
+     },
+     "items": [
+      [
+       "coa",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "crazy",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "crazy",
+          "shock"
+         ],
+         [
+          "idea",
+          "smug"
+         ]
+        ],
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        321,
+        650,
+        794,
+        0,
+        575,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        37,
+        673,
+        428,
+        0,
+        673,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0,
+       0.4
+      ],
+      [
+       "cc0:bell-ding",
+       "idea",
+       0.7
+      ]
+     ],
+     "hit": "idea"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "day"
+     },
+     "items": [
+      [
+       "coa",
+       {
+        "x": -280,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "ball",
+          "stand"
+         ]
+        ],
+        "face": "happy",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 50,
+          "to": "ball"
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "fri",
+       {
+        "x": 190,
+        "s": 1.24,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "ball",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "ball",
+          "shock"
+         ]
+        ],
+        "flip": 1,
+        "fx": 0
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 50,
+        "x": 30,
+        "y": -560,
+        "at": "ball"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -526,
+        776,
+        1181,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.6,
+       [
+        -182,
+        773,
+        1032,
+        0,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "what",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "ball",
+       0.6
+      ]
+     ],
+     "hit": "ball"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "day"
      },
      "items": [
       [
        "fri",
        {
         "x": 0,
-        "s": 1
+        "s": 1.24,
+        "pose": "omg",
+        "face": "shock",
+        "fx": "shockline"
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        169,
+        626,
+        679,
+        0,
+        602,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        21,
+        678,
+        399,
+        0,
+        678,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "to",
+     "snd": [
+      [
+       "cc0:question",
+       "refrigerator",
+       0.6
+      ]
+     ],
+     "hit": "refrigerator"
     }
    ]
   },
@@ -184,17 +1460,511 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "gridiron",
+      "time": "night"
      },
      "items": [
       [
        "fri",
        {
         "x": 0,
-        "s": 1
+        "s": 1.24,
+        "pose": "run",
+        "face": "yell",
+        "shake": [
+         "three",
+         14,
+         2.6
+        ]
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 0,
+        "y": 0,
+        "h": 240,
+        "w": 600,
+        "size": 60,
+        "col": "#C9B48E",
+        "dz": -80
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        120,
+        110,
+        2600,
+        0,
+        640,
+        0,
+        1300,
+        -3
+       ]
+      ],
+      [
+       2.8,
+       [
+        40,
+        90,
+        760,
+        0,
+        720,
+        0,
+        1300,
+        3
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "boom",
+       0.1,
+       0.6
+      ],
+      [
+       "boom",
+       "thirty-five",
+       0.6
+      ],
+      [
+       "boom",
+       "coming",
+       0.7
+      ],
+      [
+       "cc0:riser-short-2s",
+       "pounds",
+       0.5
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ne",
+       {
+        "x": -260,
+        "s": 0.9,
+        "pose": "shiver",
+        "face": "worry",
+        "fx": "sweat"
+       }
+      ],
+      [
+       "ne2",
+       {
+        "x": 0,
+        "s": 0.9,
+        "pose": "shiver",
+        "face": "shock",
+        "fx": 0
+       }
+      ],
+      [
+       "ne3",
+       {
+        "x": 260,
+        "s": 0.9,
+        "pose": "shiver",
+        "face": "worry",
+        "flip": 1,
+        "fx": "sweat"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        900,
+        900,
+        0,
+        520,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.5,
+       [
+        -120,
+        760,
+        850,
+        0,
+        560,
+        0,
+        1250,
+        -3
+       ]
+      ]
+     ],
+     "at": "who",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.1,
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       0.6,
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ne",
+       {
+        "x": [
+         [
+          0,
+          -160
+         ],
+         [
+          0.6,
+          -520
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          0.3,
+          -560
+         ],
+         [
+          0.7,
+          -330
+         ]
+        ],
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          0.6,
+          -78
+         ]
+        ],
+        "s": 0.9,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "ne3",
+       {
+        "x": [
+         [
+          0,
+          160
+         ],
+         [
+          0.6,
+          520
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          0.3,
+          -700
+         ],
+         [
+          0.7,
+          -420
+         ]
+        ],
+        "r": [
+         [
+          0,
+          0
+         ],
+         [
+          0.6,
+          82
+         ]
+        ],
+        "s": 0.9,
+        "pose": "omg",
+        "face": "shock",
+        "flip": 1
+       }
+      ],
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": "run",
+        "face": "yell",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 50
+         },
+         "F"
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        1700,
+        1150,
+        0,
+        420,
+        0,
+        1250,
+        -8
+       ]
+      ],
+      [
+       0.8,
+       [
+        100,
+        1350,
+        1050,
+        0,
+        480,
+        0,
+        1250,
+        8
+       ]
+      ]
+     ],
+     "at": "exactly",
+     "snd": [
+      [
+       "cc0:impact-soft-2",
+       0.03,
+       0.9
+      ],
+      [
+       "cc0:dry-thud",
+       0.3,
+       0.7
+      ]
+     ],
+     "hit": "exactly"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -200,
+        90,
+        1000,
+        0,
+        680,
+        0,
+        1200,
+        -5
+       ]
+      ],
+      [
+       1.1,
+       [
+        80,
+        80,
+        860,
+        0,
+        760,
+        0,
+        1200,
+        4
+       ]
+      ]
+     ],
+     "at": "touchdown",
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.9
+      ],
+      [
+       "cc0:stinger-win-brass",
+       0.02,
+       0.5
+      ]
+     ],
+     "hit": "touchdown"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": [
+         [
+          0,
+          "eyes"
+         ],
+         [
+          "catches",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "catches",
+          "shock"
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "even",
+          -160
+         ],
+         [
+          "catches",
+          -120
+         ],
+         [
+          "it",
+          0
+         ]
+        ],
+        "fx": 0
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 50,
+        "trail": 1,
+        "spin": 9,
+        "fly": [
+         0.1,
+         "catches",
+         [
+          900,
+          -1500
+         ],
+         [
+          70,
+          -820
+         ],
+         160
+        ],
+        "to": "catches"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 50,
+        "x": 100,
+        "y": -700,
+        "at": "catches"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        700,
+        300,
+        1200,
+        60,
+        900,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.9,
+       [
+        420,
+        260,
+        1050,
+        40,
+        860,
+        0,
+        1250,
+        -3
+       ]
+      ]
+     ],
+     "at": "and#2",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.1,
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "catches",
+       0.7
+      ]
+     ],
+     "hit": "catches"
     }
    ]
   },
@@ -204,17 +1974,368 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "trophy",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.7
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -700,
+        900,
+        1500,
+        0,
+        560,
+        0,
+        1250,
+        8
+       ]
+      ],
+      [
+       1.5,
+       [
+        -120,
+        300,
+        1050,
+        0,
+        520,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.8
+      ],
+      [
+       "cc0:stinger-fanfare-short",
+       0,
+       0.5
+      ]
+     ],
+     "hit": "super"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ne",
+       {
+        "x": -300,
+        "s": 0.9,
+        "pose": "crouch",
+        "face": "angry",
+        "fx": 0
+       }
+      ],
+      [
+       "ne2",
+       {
+        "x": 0,
+        "s": 0.9,
+        "pose": "crouch",
+        "face": "angry",
+        "fx": 0
+       }
+      ],
+      [
+       "ne3",
+       {
+        "x": 300,
+        "s": 0.9,
+        "pose": "crouch",
+        "face": "angry",
+        "flip": 1,
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -60,
+        70,
+        760,
+        0,
+        440,
+        0,
+        1200,
+        -7
+       ]
+      ],
+      [
+       1.1,
+       [
+        60,
+        60,
+        640,
+        0,
+        480,
+        0,
+        1200,
+        2
+       ]
+      ]
+     ],
+     "at": "one",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "pay",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "walter",
+          "hips"
+         ]
+        ],
+        "face": "smug"
+       }
+      ],
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": 0,
+        "dz": -420,
+        "n": 7
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        610,
+        672,
+        1369,
+        0,
+        620,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        182,
+        760,
+        1034,
+        0,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "everybody",
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0,
+       0.5
+      ],
+      [
+       "crowd",
+       "walter",
+       0.6
+      ]
+     ],
+     "hit": "walter"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "coa",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "calls",
+          "point"
+         ]
+        ],
+        "face": "yell",
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -277,
+        505,
+        854,
+        0,
+        568,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        -32,
+        648,
+        459,
+        0,
+        664,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "whistle",
+       "coach",
+       0.4
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
      },
      "items": [
       [
        "fri",
        {
-        "x": 0,
-        "s": 1
+        "x": -230,
+        "s": 1.24,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "refrigerator",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "refrigerator",
+          "smug"
+         ]
+        ],
+        "fx": 0
+       }
+      ],
+      [
+       "pay",
+       {
+        "x": 230,
+        "s": 1,
+        "pose": "omg",
+        "face": "shock",
+        "flip": 1,
+        "dz": -40
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        165,
+        791,
+        1277,
+        -60,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.2,
+       [
+        3,
+        791,
+        897,
+        -60,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "the#4",
+     "snd": [
+      [
+       "boom",
+       "refrigerator",
+       0.8
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "refrigerator",
+       0.6
+      ]
+     ],
+     "hit": "refrigerator"
     }
    ]
   },
@@ -224,17 +2345,420 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "ne",
+       {
+        "x": -60,
+        "s": 0.95,
+        "pose": [
+         [
+          0,
+          "push"
+         ],
+         [
+          "over",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "over",
+          "hurt"
+         ]
+        ],
+        "dz": 60,
+        "fx": 0
+       }
+      ],
+      [
+       "fri",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "linebacker",
+          120
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "over",
+          -190
+         ],
+         [
+          "linebacker",
+          0
+         ]
+        ],
+        "s": 1.24,
+        "pose": "run",
+        "face": "yell",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 50
+         },
+         "F"
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        520,
+        150,
+        900,
+        0,
+        480,
+        0,
+        1200,
+        8
+       ]
+      ],
+      [
+       1.2,
+       [
+        260,
+        120,
+        820,
+        0,
+        560,
+        0,
+        1200,
+        -5
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:impact-soft-2",
+       "over",
+       0.9
+      ]
+     ],
+     "hit": "over"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
      },
      "items": [
       [
        "fri",
        {
         "x": 0,
-        "s": 1
+        "s": 1.24,
+        "pose": "down",
+        "face": "yell"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 56,
+        "spin": 8,
+        "fly": [
+         0,
+         0.35,
+         [
+          60,
+          -900
+         ],
+         [
+          130,
+          -40
+         ],
+         30
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        2300,
+        1000,
+        0,
+        300,
+        0,
+        1250,
+        -9
+       ]
+      ],
+      [
+       0.9,
+       [
+        80,
+        1900,
+        950,
+        0,
+        420,
+        0,
+        1250,
+        6
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       0.3,
+       0.9
+      ],
+      [
+       "crowd",
+       0.3,
+       0.9
+      ]
+     ],
+     "hit": "scores"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          0,
+          0
+         ],
+         [
+          "man",
+          335
+         ]
+        ],
+        "fmt": "# POUNDS",
+        "y": -1130,
+        "px": 170,
+        "col": "cap"
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        90,
+        900,
+        0,
+        560,
+        0,
+        1200,
+        4
+       ]
+      ],
+      [
+       1.8,
+       [
+        -160,
+        80,
+        900,
+        0,
+        680,
+        0,
+        1200,
+        -2
+       ]
+      ]
+     ],
+     "at": "the",
+     "snd": [
+      [
+       "cc0:calculator-keys",
+       0,
+       0.4
+      ],
+      [
+       "cc0:impact-soft-3",
+       "ever",
+       0.7
+      ]
+     ],
+     "hit": "ever"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
+     },
+     "items": [
+      [
+       "fri",
+       {
+        "x": 0,
+        "s": 1.24,
+        "pose": "arms",
+        "face": "yell",
+        "dz": -20
+       }
+      ],
+      [
+       "fan",
+       {
+        "x": -400,
+        "s": 0.95,
+        "pose": "cheer",
+        "face": "happy",
+        "dz": 40
+       }
+      ],
+      [
+       "pay",
+       {
+        "x": 400,
+        "s": 1,
+        "pose": "cheer",
+        "face": "happy",
+        "flip": 1,
+        "dz": 40
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -685,
+        757,
+        1538,
+        0,
+        520,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        -180,
+        713,
+        1282,
+        0,
+        600,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "the#2",
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.7
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "ring",
+       {
+        "x": 0,
+        "y": -620,
+        "s": 1.7,
+        "at": 0,
+        "pop": 1
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        640,
+        1500,
+        0,
+        640,
+        0,
+        1450,
+        -8
+       ]
+      ],
+      [
+       1.4,
+       [
+        0,
+        620,
+        760,
+        0,
+        620,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "at": "and#2",
+     "snd": [
+      [
+       "cc0:reverse-cymbal-2s",
+       0,
+       0.4
+      ],
+      [
+       "cc0:success-chime",
+       "ring",
+       0.6
+      ]
+     ],
+     "hit": "ring"
     }
    ]
   },
@@ -244,19 +2768,443 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "fan",
+       {
+        "x": -120,
+        "s": 1,
+        "pose": "hold",
+        "face": "smug"
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 20,
+        "y": -590,
+        "s": 0.5,
+        "at": "size",
+        "pop": 1,
+        "dz": 40
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        341,
+        890,
+        937,
+        0,
+        820,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.6,
+       [
+        111,
+        597,
+        792,
+        0,
+        569,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:pop-1",
+       "size",
+       0.6
+      ]
+     ],
+     "hit": "ten"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "fan",
+       {
+        "x": -330,
+        "s": 0.9,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 150,
+        "y": [
+         [
+          0,
+          -1700
+         ],
+         [
+          "twenty-five",
+          -560
+         ]
+        ],
+        "s": 2.6,
+        "dz": 40
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -353,
+        699,
+        1662,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.3,
+       [
+        -73,
+        640,
+        1047,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "his",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.5
+      ],
+      [
+       "boom",
+       "twenty-five",
+       0.9
+      ]
+     ],
+     "hit": "twenty-five"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "ring",
+       {
+        "x": 0,
+        "y": -560,
+        "s": 2.3
+       }
+      ],
+      [
+       "coin",
+       {
+        "x": 0,
+        "y": [
+         [
+          0,
+          -1500
+         ],
+         [
+          "coin",
+          -1150
+         ],
+         [
+          "right",
+          -1000
+         ],
+         [
+          "through",
+          -470
+         ],
+         [
+          "it",
+          -440
+         ],
+         [
+          "it+.35",
+          300
+         ]
+        ],
+        "size": 104,
+        "a": "50c",
+        "spin": 0,
+        "dz": 14
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        1250,
+        900,
+        0,
+        560,
+        0,
+        1250,
+        -6
+       ]
+      ],
+      [
+       2,
+       [
+        60,
+        760,
+        1000,
+        0,
+        480,
+        0,
+        1250,
+        3
+       ]
+      ]
+     ],
+     "at": "a#2",
+     "snd": [
+      [
+       "cc0:coin-drop",
+       "fits",
+       0.8
+      ],
+      [
+       "cc0:coin-clink",
+       "it",
+       0.8
+      ]
+     ],
+     "hit": "through"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#2F5F4A",
+      "floor": "#173026",
+      "lockers": "#3E8064"
+     },
+     "items": [
+      [
+       "coa2",
+       {
+        "x": -130,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "pick",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "pick",
+          "shy"
+         ]
+        ],
+        "dz": 60
+       }
+      ],
+      [
+       "fri",
+       {
+        "x": 250,
+        "s": 1.24,
+        "pose": "hips",
+        "face": "smug",
+        "flip": 1,
+        "dz": -120
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        263,
+        475,
+        1056,
+        -40,
+        533,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.6,
+       [
+        35,
+        598,
+        716,
+        -40,
+        611,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "so",
+     "snd": [
+      [
+       "cc0:stinger-sax-short",
+       "pick",
+       0.5
+      ]
+     ],
+     "hit": "pick"
+    },
+    {
+     "bg": {
+      "place": "gridiron",
+      "time": "night"
      },
      "items": [
       [
        "fri",
        {
         "x": 0,
-        "s": 1
+        "s": 1.24,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "biggest",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "ever",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "ring",
+       {
+        "x": 250,
+        "y": -820,
+        "s": 0.95,
+        "dz": 90,
+        "at": "biggest",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "ever"
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -260,
+        130,
+        1100,
+        0,
+        680,
+        0,
+        1250,
+        -5
+       ]
+      ],
+      [
+       2.6,
+       [
+        -40,
+        110,
+        700,
+        20,
+        860,
+        0,
+        1250,
+        1
+       ]
+      ]
+     ],
+     "at": "got",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       0,
+       0.5
+      ],
+      [
+       "boom",
+       "ever",
+       0.8
+      ],
+      [
+       "crowd",
+       "ever",
+       0.9
+      ]
+     ],
+     "hit": "ever"
     }
    ]
   }
- ]
+ ],
+ "test": "directed-january",
+ "shape": 8,
+ "keep_recording": true,
+ "recording": {
+  "audio": "fs-fridge-s2.sideline.mp3",
+  "words": "fs-fridge-s2.sideline.words.json",
+  "tempo": 1.15
+ },
+ "draw": {
+  "nohook": 1
+ }
 }

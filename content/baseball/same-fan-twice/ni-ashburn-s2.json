@@ -4,7 +4,7 @@
  "mood": "vintage",
  "id": "ni-ashburn-s2",
  "title": "He Hit the Same Fan TWICE. On Two Straight Pitches. #shorts",
- "summary": "On 17 August 1957 a foul ball by Philadelphia's Richie Ashburn broke Alice Roth's nose. While she was being treated he fouled off the next pitch, which hit her again and broke her leg. He visited her, they became friends and her son became a Phillies batboy.",
+ "summary": "On 17 August 1957 a foul ball by Philadelphia's Richie Ashburn broke Alice Roth's nose. She was on the stretcher when he fouled off the next pitch and hit her again. He visited her and they became friends.",
  "tags": [
   "richie ashburn",
   "philadelphia phillies",
@@ -37,7 +37,9 @@
    "base": "woman",
    "c1": "#3E8FA8",
    "skin": 0,
-   "hairc": 5
+   "hairc": 5,
+   "long": 0,
+   "hat": "bun"
   },
   "k1": {
    "base": "kid",
@@ -53,6 +55,51 @@
    "c1": "#F6F3EA",
    "hat": "cap",
    "hatc": "#C8262E"
+  },
+  "alin": {
+   "base": "woman",
+   "c1": "#3E8FA8",
+   "skin": 0,
+   "hairc": 5,
+   "hat": "bun",
+   "marks": "nose"
+  },
+  "alib": {
+   "base": "woman",
+   "c1": "#DDE8F4",
+   "skin": 0,
+   "hairc": 5,
+   "hat": "bun",
+   "marks": "plaster"
+  },
+  "ump": "umpire",
+  "pit": {
+   "base": "bb-grey",
+   "num": "27",
+   "skin": 0,
+   "hairc": 0
+  },
+  "nur": {
+   "base": "woman",
+   "c1": "#F4F6FB",
+   "leg": "#F4F6FB",
+   "hairc": 1
+  },
+  "p1": {
+   "base": "bb-white",
+   "num": "36",
+   "hatc": "#C8262E",
+   "cuff": "#C8262E",
+   "skin": 0,
+   "hairc": 1
+  },
+  "p2": {
+   "base": "bb-white",
+   "num": "14",
+   "hatc": "#C8262E",
+   "cuff": "#C8262E",
+   "skin": 3,
+   "hairc": 1
   }
  },
  "thumbnail": {
@@ -98,17 +145,283 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "alin",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "nose",
+          "grab"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "nose",
+          "hurt"
+         ]
+        ],
+        "fx": "stars"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -59,
+        678,
+        394,
+        10,
+        678,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.6,
+       [
+        65,
+        654,
+        616,
+        0,
+        632,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:impact-soft-1",
+       0,
+       0.9
+      ],
+      [
+       "cc0:bell-ding",
+       0.12,
+       0.4
+      ]
+     ],
+     "hit": "broken"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": -330,
+        "s": 0.66,
+        "pose": "omg",
+        "face": "shock",
+        "dz": 60
+       }
+      ],
+      [
+       "alin",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "cover",
+        "face": "hurt",
+        "fx": "stars"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 330,
+        "s": 0.7,
+        "pose": "eyes",
+        "face": "shock",
+        "flip": 1,
+        "dz": 60
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 60,
+        "trail": 1,
+        "spin": 9,
+        "fly": [
+         0,
+         "hit",
+         [
+          900,
+          -1500
+         ],
+         [
+          40,
+          -860
+         ],
+         30
+        ],
+        "to": "hit"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 46,
+        "spin": 6,
+        "fly": [
+         "hit",
+         "end",
+         [
+          40,
+          -860
+         ],
+         [
+          380,
+          -50
+         ],
+         220
+        ],
+        "at": "hit"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        604,
+        829,
+        1357,
+        0,
+        620,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.9,
+       [
+        199,
+        760,
+        1128,
+        0,
+        660,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "a#2",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.05,
+       0.6
+      ],
+      [
+       "cc0:impact-soft-2",
+       "hit",
+       0.9
+      ]
+     ],
+     "hit": "hit"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
      },
      "items": [
       [
        "ash",
        {
-        "x": 0,
-        "s": 1
+        "x": -60,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "worse",
+          "bat"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "worse",
+          "focus"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -500,
+        500,
+        1300,
+        60,
+        620,
+        0,
+        1250,
+        -5
+       ]
+      ],
+      [
+       1.8,
+       [
+        -120,
+        420,
+        1000,
+        40,
+        680,
+        0,
+        1250,
+        3
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       0,
+       0.7
+      ]
+     ],
+     "hit": "worse"
     }
    ]
   },
@@ -118,15 +431,234 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "street",
+      "time": "day"
      },
      "items": [
       [
-       "ash",
+       "roundcar",
+       {
+        "x": [
+         [
+          0,
+          -1100
+         ],
+         [
+          1.7,
+          80
+         ]
+        ],
+        "y": 0,
+        "s": 1.1
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        700,
+        420,
+        1700,
+        100,
+        420,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.8,
+       [
+        -200,
+        320,
+        1300,
+        0,
+        420,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ali",
        {
         "x": 0,
-        "s": 1
+        "s": 1,
+        "pose": "walk",
+        "face": "happy"
        }
+      ],
+      [
+       "k1",
+       {
+        "x": -280,
+        "s": 0.66,
+        "pose": "walk",
+        "face": "happy",
+        "dz": 50
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 270,
+        "s": 0.7,
+        "pose": "walk",
+        "face": "happy",
+        "dz": 50
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        300,
+        1100,
+        -60,
+        520,
+        0,
+        1250,
+        -3
+       ]
+      ],
+      [
+       1.7,
+       [
+        220,
+        320,
+        1050,
+        20,
+        520,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "alice",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "alice",
+       0.5
+      ]
+     ],
+     "hit": "alice"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": 0,
+        "dz": -260,
+        "n": 7
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": -290,
+        "s": 0.66,
+        "pose": "cheer",
+        "face": "happy",
+        "dz": 60
+       }
+      ],
+      [
+       "ali",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "grandsons",
+          "hold"
+         ]
+        ],
+        "face": "happy",
+        "hold": [
+         "hotdog",
+         {
+          "s": 0.42
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 290,
+        "s": 0.7,
+        "pose": "up",
+        "face": "happy",
+        "flip": 1,
+        "dz": 60
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -457,
+        828,
+        1256,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        -112,
+        774,
+        1070,
+        0,
+        680,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "day",
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.5
       ]
      ]
     }
@@ -138,17 +670,636 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "diamond",
+      "time": "day"
      },
      "items": [
       [
        "ash",
        {
         "x": 0,
-        "s": 1
+        "s": 1,
+        "pose": "bat",
+        "face": "smug",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        460,
+        70,
+        900,
+        60,
+        600,
+        0,
+        1200,
+        6
+       ]
+      ],
+      [
+       1.7,
+       [
+        240,
+        60,
+        800,
+        20,
+        680,
+        0,
+        1200,
+        -3
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:stinger-fanfare-short",
+       "richie",
+       0.4
+      ]
+     ],
+     "hit": "richie"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ash",
+       {
+        "x": -160,
+        "s": 1,
+        "pose": "swing",
+        "face": "focus",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 250,
+        "s": 1,
+        "pose": "cover",
+        "face": "worry",
+        "flip": 1,
+        "dz": -60
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "trail": 1,
+        "spin": 8,
+        "fly": [
+         0.1,
+         0.8,
+         [
+          -40,
+          -520
+         ],
+         [
+          1000,
+          -1500
+         ],
+         120
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "trail": 1,
+        "spin": 8,
+        "fly": [
+         0.5,
+         1.2000000000000002,
+         [
+          -40,
+          -520
+         ],
+         [
+          -1100,
+          -1300
+         ],
+         120
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "trail": 1,
+        "spin": 8,
+        "fly": [
+         0.9,
+         1.6,
+         [
+          -40,
+          -520
+         ],
+         [
+          300,
+          -2100
+         ],
+         120
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "trail": 1,
+        "spin": 8,
+        "fly": [
+         1.3000000000000003,
+         2.0,
+         [
+          -40,
+          -520
+         ],
+         [
+          1200,
+          -700
+         ],
+         120
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        1900,
+        1300,
+        0,
+        460,
+        -60,
+        1250,
+        -7
+       ]
+      ],
+      [
+       1.8,
+       [
+        80,
+        1500,
+        1300,
+        0,
+        520,
+        -60,
+        1250,
+        5
+       ]
+      ]
+     ],
+     "at": "he",
+     "snd": [
+      [
+       "crack",
+       0.1,
+       0.7
+      ],
+      [
+       "crack",
+       0.5,
+       0.7
+      ],
+      [
+       "crack",
+       0.9,
+       0.7
+      ],
+      [
+       "crack",
+       1.3,
+       0.7
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "pit",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "windup"
+         ],
+         [
+          0.35,
+          "throw"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "trail": 1,
+        "spin": 9,
+        "fly": [
+         0.4,
+         0.8,
+         [
+          80,
+          -760
+         ],
+         [
+          260,
+          -900
+         ],
+         0
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -508,
+        684,
+        1141,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       0.8,
+       [
+        -165,
+        717,
+        935,
+        0,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "pitch",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.35,
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ash",
+       {
+        "x": -60,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "crack",
+          "swing"
+         ]
+        ],
+        "face": "yell",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 44,
+        "trail": 1,
+        "spin": 9,
+        "fly": [
+         "crack",
+         "end",
+         [
+          90,
+          -520
+         ],
+         [
+          1300,
+          -1500
+         ],
+         60
+        ],
+        "at": "crack"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -300,
+        520,
+        760,
+        0,
+        560,
+        0,
+        1200,
+        -6
+       ]
+      ],
+      [
+       0.9,
+       [
+        120,
+        480,
+        720,
+        0,
+        560,
+        0,
+        1200,
+        6
+       ]
+      ]
+     ],
+     "at": "swing",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0,
+       0.6
+      ],
+      [
+       "crack",
+       "crack",
+       1
+      ]
+     ],
+     "hit": "crack"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 110,
+        "trail": 1,
+        "spin": 6,
+        "fly": [
+         0,
+         "end",
+         [
+          -300,
+          -900
+         ],
+         [
+          330,
+          -1900
+         ],
+         160
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -500,
+        300,
+        1500,
+        0,
+        1300,
+        -600,
+        1200,
+        -10
+       ]
+      ],
+      [
+       0.9,
+       [
+        100,
+        900,
+        1300,
+        160,
+        1500,
+        -600,
+        1200,
+        4
+       ]
+      ]
+     ],
+     "at": "foul#2",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": 0,
+        "dz": -260,
+        "n": 7,
+        "pose": [
+         [
+          0,
+          "cheer"
+         ],
+         [
+          "straight",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "straight",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": -290,
+        "s": 0.66,
+        "pose": "point",
+        "face": "shock",
+        "dz": 60
+       }
+      ],
+      [
+       "ali",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "straight",
+          "omg"
+         ],
+         [
+          "nose",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "straight",
+          "shock"
+         ],
+         [
+          "nose",
+          "hurt"
+         ]
+        ],
+        "fx": [
+         [
+          0,
+          ""
+         ],
+         [
+          "nose",
+          "stars"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 62,
+        "trail": 1,
+        "spin": 9,
+        "fly": [
+         "goes",
+         "nose",
+         [
+          -900,
+          -1700
+         ],
+         [
+          20,
+          -880
+         ],
+         20
+        ],
+        "to": "nose"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -427,
+        787,
+        1156,
+        40,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.9,
+       [
+        -67,
+        624,
+        636,
+        0,
+        613,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       0,
+       0.6
+      ],
+      [
+       "cc0:impact-soft-2",
+       "nose",
+       1
+      ]
+     ],
+     "hit": "nose"
     }
    ]
   },
@@ -158,17 +1309,397 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "diamond",
+      "time": "day"
      },
      "items": [
       [
        "ash",
        {
-        "x": 0,
-        "s": 1
+        "x": -160,
+        "s": 1,
+        "pose": "cover",
+        "face": "shock",
+        "fx": 0
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 230,
+        "s": 1,
+        "pose": "stand",
+        "face": "shock",
+        "flip": 1,
+        "dz": -60
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        300,
+        900,
+        1200,
+        0,
+        620,
+        0,
+        1250,
+        0
+       ]
+      ],
+      [
+       1.1,
+       [
+        260,
+        880,
+        1150,
+        0,
+        620,
+        0,
+        1250,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:disappear",
+       0,
+       0.7
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": 0,
+        "dz": -260,
+        "n": 9,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -700,
+        760,
+        900,
+        -260,
+        560,
+        -260,
+        1250,
+        4
+       ]
+      ],
+      [
+       1,
+       [
+        700,
+        760,
+        900,
+        260,
+        560,
+        -260,
+        1250,
+        -4
+       ]
+      ]
+     ],
+     "at": "everybody",
+     "snd": [
+      [
+       "cc0:whoosh-soft",
+       0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "doc",
+       {
+        "x": [
+         [
+          0,
+          -900
+         ],
+         [
+          1.5,
+          -150
+         ]
+        ],
+        "s": 1,
+        "pose": "run",
+        "face": "worry"
+       }
+      ],
+      [
+       "nur",
+       {
+        "x": [
+         [
+          0,
+          -500
+         ],
+         [
+          1.5,
+          340
+         ]
+        ],
+        "s": 1,
+        "pose": "run",
+        "face": "worry",
+        "dz": -20
+       }
+      ],
+      [
+       "stretcher",
+       {
+        "x": [
+         [
+          0,
+          -700
+         ],
+         [
+          1.5,
+          90
+         ]
+        ],
+        "y": -480,
+        "s": 0.62,
+        "dz": 30
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -600,
+        200,
+        1200,
+        -260,
+        460,
+        0,
+        1250,
+        -6
+       ]
+      ],
+      [
+       1.5,
+       [
+        320,
+        200,
+        1200,
+        160,
+        460,
+        0,
+        1250,
+        4
+       ]
+      ]
+     ],
+     "at": "helpers",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.5
+      ],
+      [
+       "cc0:alert-soft",
+       0.1,
+       0.5
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "doc",
+       {
+        "x": -440,
+        "s": 1,
+        "pose": "hold",
+        "face": "focus",
+        "dz": -20
+       }
+      ],
+      [
+       "nur",
+       {
+        "x": 440,
+        "s": 1,
+        "pose": "hold",
+        "face": "focus",
+        "flip": 1,
+        "dz": -20
+       }
+      ],
+      [
+       "stretcher",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 1,
+        "dz": 30
+       }
+      ],
+      [
+       "alin",
+       {
+        "x": -60,
+        "s": 0.8,
+        "pose": "lie",
+        "face": "tired",
+        "y": -490,
+        "dz": 36,
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        300,
+        1300,
+        -60,
+        480,
+        0,
+        1250,
+        -3
+       ]
+      ],
+      [
+       2,
+       [
+        260,
+        360,
+        1250,
+        20,
+        500,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "they",
+     "snd": [
+      [
+       "cc0:drag-item",
+       "lift",
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "stretcher",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 1,
+        "dz": 30
+       }
+      ],
+      [
+       "alin",
+       {
+        "x": -60,
+        "s": 0.8,
+        "pose": "lie",
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "safe",
+          "happy"
+         ]
+        ],
+        "y": -490,
+        "dz": 36,
+        "fx": 0
+       }
+      ],
+      [
+       "doc",
+       {
+        "x": -470,
+        "s": 1,
+        "pose": "hold",
+        "face": "happy",
+        "dz": -60
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        1500,
+        700,
+        -60,
+        560,
+        0,
+        1200,
+        -6
+       ]
+      ],
+      [
+       1.8,
+       [
+        -140,
+        1250,
+        560,
+        -180,
+        600,
+        0,
+        1200,
+        4
+       ]
+      ]
+     ],
+     "at": "okay",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "safe",
+       0.6
+      ]
+     ],
+     "hit": "safe"
     }
    ]
   },
@@ -178,17 +1709,550 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ump",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "play",
+          "yell"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "play",
+          "yell"
+         ]
+        ],
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        278,
+        521,
+        855,
+        0,
+        568,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.4,
+       [
+        45,
+        644,
+        518,
+        0,
+        653,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "whistle",
+       "play",
+       0.6
+      ]
+     ],
+     "hit": "play"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
      },
      "items": [
       [
        "ash",
        {
         "x": 0,
-        "s": 1
+        "s": 1,
+        "pose": "bat",
+        "face": "worry",
+        "fx": "sweat",
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -300,
+        1250,
+        1200,
+        0,
+        620,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1,
+       [
+        -160,
+        1000,
+        1100,
+        0,
+        640,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "next",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.05,
+       0.6
+      ],
+      [
+       "cc0:clock-tick",
+       0.5,
+       0.6
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ash",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "swings+.1",
+          "swing"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "foul",
+          "shock"
+         ]
+        ],
+        "hold": [
+         "bat",
+         {},
+         "F"
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 46,
+        "trail": 1,
+        "spin": 9,
+        "fly": [
+         "swings+.18",
+         "end",
+         [
+          120,
+          -540
+         ],
+         [
+          700,
+          -2100
+         ],
+         40
+        ],
+        "at": "swings+.18"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        420,
+        80,
+        700,
+        30,
+        620,
+        0,
+        1150,
+        8
+       ]
+      ],
+      [
+       1,
+       [
+        200,
+        70,
+        660,
+        20,
+        640,
+        0,
+        1150,
+        -6
+       ]
+      ]
+     ],
+     "at": "swings",
+     "snd": [
+      [
+       "crack",
+       "swings+.18",
+       1
+      ]
+     ],
+     "hit": "foul"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 80,
+        "trail": 1,
+        "spin": 5,
+        "fly": [
+         0,
+         "end",
+         [
+          -200,
+          -700
+         ],
+         [
+          120,
+          -2300
+         ],
+         40
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        200,
+        1500,
+        0,
+        900,
+        -600,
+        1200,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        60,
+        500,
+        1500,
+        60,
+        2000,
+        -600,
+        1200,
+        -8
+       ]
+      ]
+     ],
+     "at": "it",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "doc",
+       {
+        "x": -440,
+        "s": 1,
+        "pose": "up",
+        "face": "shock",
+        "dz": -20
+       }
+      ],
+      [
+       "nur",
+       {
+        "x": 440,
+        "s": 1,
+        "pose": "omg",
+        "face": "shock",
+        "flip": 1,
+        "dz": -20,
+        "fx": 0
+       }
+      ],
+      [
+       "stretcher",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 1,
+        "dz": 30
+       }
+      ],
+      [
+       "alin",
+       {
+        "x": -60,
+        "s": 0.8,
+        "pose": "lie",
+        "face": "shock",
+        "y": -490,
+        "dz": 36,
+        "fx": 0
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 90,
+        "spin": 5,
+        "dz": 300,
+        "y": [
+         [
+          0,
+          -1900
+         ],
+         [
+          1,
+          -900
+         ]
+        ],
+        "x": 100
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        2700,
+        700,
+        0,
+        300,
+        0,
+        1100,
+        10
+       ]
+      ],
+      [
+       1,
+       [
+        40,
+        2100,
+        650,
+        0,
+        420,
+        0,
+        1100,
+        -8
+       ]
+      ]
+     ],
+     "at": "it#2",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       0,
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "ash",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "omg",
+        "face": "shock",
+        "fx": "shockline"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -97,
+        658,
+        551,
+        0,
+        638,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        -20,
+        680,
+        389,
+        0,
+        680,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "oh",
+     "snd": [
+      [
+       "cc0:question",
+       0.02,
+       0.5
+      ]
+     ],
+     "hit": "no"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": -260,
+        "s": 0.66,
+        "pose": "arms",
+        "face": "yell",
+        "dz": 40
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 20,
+        "s": 0.7,
+        "pose": "omg",
+        "face": "yell",
+        "dz": 60,
+        "fx": 0
+       }
+      ],
+      [
+       "ump",
+       {
+        "x": 330,
+        "s": 1,
+        "pose": "eyes",
+        "face": "shock",
+        "flip": 1,
+        "dz": -60,
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -500,
+        200,
+        1100,
+        0,
+        460,
+        0,
+        1250,
+        -6
+       ]
+      ],
+      [
+       1.2,
+       [
+        300,
+        240,
+        1050,
+        40,
+        480,
+        0,
+        1250,
+        5
+       ]
+      ]
+     ],
+     "at": "no#2",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "no#3",
+       0.5
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "no#4",
+       0.6
+      ]
+     ],
+     "hit": "no#4"
     }
    ]
   },
@@ -198,17 +2262,434 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "diamond",
+      "time": "day"
      },
      "items": [
       [
-       "ash",
+       "crowd",
        {
         "x": 0,
-        "s": 1
+        "y": 0,
+        "dz": -500,
+        "n": 9,
+        "pose": "eyes",
+        "face": "worry"
+       }
+      ],
+      [
+       "crowd",
+       {
+        "x": 0,
+        "y": 0,
+        "dz": -200,
+        "n": 9,
+        "gap": 190,
+        "pose": "omg",
+        "face": "shock"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 70,
+        "spin": 4,
+        "x": [
+         [
+          0,
+          -300
+         ],
+         [
+          1.6,
+          -60
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -1700
+         ],
+         [
+          1.6,
+          -1250
+         ]
+        ],
+        "dz": 100
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -1300,
+        1500,
+        2300,
+        0,
+        640,
+        -700,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.6,
+       [
+        -300,
+        1250,
+        2000,
+        0,
+        640,
+        -700,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0,
+       0.6
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "doc",
+       {
+        "x": -440,
+        "s": 1,
+        "pose": "hold",
+        "face": "shock",
+        "dz": -20
+       }
+      ],
+      [
+       "nur",
+       {
+        "x": 440,
+        "s": 1,
+        "pose": "hold",
+        "face": "shock",
+        "flip": 1,
+        "dz": -20,
+        "fx": 0
+       }
+      ],
+      [
+       "stretcher",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 1,
+        "dz": 30
+       }
+      ],
+      [
+       "alin",
+       {
+        "x": -60,
+        "s": 0.8,
+        "pose": "lie",
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "finds",
+          "shock"
+         ],
+         [
+          "alice",
+          "hurt"
+         ]
+        ],
+        "y": -490,
+        "dz": 36,
+        "fx": 0
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 64,
+        "trail": 1,
+        "spin": 8,
+        "fly": [
+         0,
+         "alice",
+         [
+          700,
+          -1900
+         ],
+         [
+          230,
+          -620
+         ],
+         0
+        ],
+        "to": "alice",
+        "dz": 50
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 54,
+        "spin": 8,
+        "fly": [
+         "alice",
+         "end",
+         [
+          230,
+          -620
+         ],
+         [
+          700,
+          -1100
+         ],
+         200
+        ],
+        "at": "alice",
+        "dz": 50
+       }
+      ],
+      [
+       "burst",
+       {
+        "x": 230,
+        "y": -620,
+        "s": 0.8,
+        "at": "alice",
+        "to": "alice+.4",
+        "dz": 60
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -200,
+        1500,
+        1300,
+        -40,
+        560,
+        0,
+        1250,
+        -6
+       ]
+      ],
+      [
+       1.7,
+       [
+        60,
+        900,
+        1000,
+        0,
+        520,
+        0,
+        1250,
+        3
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       0,
+       0.6
+      ],
+      [
+       "cc0:impact-soft-2",
+       "alice",
+       1
+      ]
+     ],
+     "hit": "alice"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "stretcher",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 1,
+        "dz": 30
+       }
+      ],
+      [
+       "alin",
+       {
+        "x": -60,
+        "s": 0.8,
+        "pose": "lie",
+        "face": "angry",
+        "y": -490,
+        "dz": 36,
+        "fx": 0
+       }
+      ],
+      [
+       "nur",
+       {
+        "x": 470,
+        "s": 1,
+        "pose": "omg",
+        "face": "shock",
+        "flip": 1,
+        "dz": -60,
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        300,
+        460,
+        700,
+        -40,
+        520,
+        0,
+        1150,
+        6
+       ]
+      ],
+      [
+       1,
+       [
+        60,
+        520,
+        560,
+        -150,
+        540,
+        0,
+        1150,
+        -3
+       ]
+      ]
+     ],
+     "at": "on",
+     "snd": [
+      [
+       "cc0:stinger-hit-short",
+       "stretcher",
+       0.6
+      ]
+     ],
+     "hit": "stretcher"
+    },
+    {
+     "bg": {
+      "place": "diamond",
+      "time": "day"
+     },
+     "items": [
+      [
+       "doc",
+       {
+        "x": -440,
+        "s": 1,
+        "pose": "cover",
+        "face": "worry",
+        "dz": -20,
+        "fx": 0
+       }
+      ],
+      [
+       "nur",
+       {
+        "x": 440,
+        "s": 1,
+        "pose": "eyes",
+        "face": "worry",
+        "flip": 1,
+        "dz": -20,
+        "fx": 0
+       }
+      ],
+      [
+       "stretcher",
+       {
+        "x": 0,
+        "y": -430,
+        "s": 1,
+        "dz": 30
+       }
+      ],
+      [
+       "alin",
+       {
+        "x": -60,
+        "s": 0.8,
+        "pose": "lie",
+        "face": "hurt",
+        "y": -490,
+        "dz": 36,
+        "fx": "stars"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        1900,
+        900,
+        0,
+        420,
+        0,
+        1250,
+        -8
+       ]
+      ],
+      [
+       2.2,
+       [
+        0,
+        2500,
+        1000,
+        0,
+        360,
+        0,
+        1250,
+        8
+       ]
+      ]
+     ],
+     "at": "this",
+     "snd": [
+      [
+       "cc0:error-4",
+       "breaks",
+       0.6
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "leg",
+       0.5
+      ]
+     ],
+     "hit": "breaks"
     }
    ]
   },
@@ -218,17 +2699,375 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
      },
      "items": [
+      [
+       "door",
+       {
+        "x": -330,
+        "y": 0,
+        "dz": -120,
+        "open": 0.2,
+        "in": "#FFE7A8"
+       }
+      ],
+      [
+       "ashc",
+       {
+        "x": -330,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "visits",
+          "hold"
+         ]
+        ],
+        "face": "shy",
+        "dz": -60
+       }
+      ],
+      [
+       "bed",
+       {
+        "x": 250,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "alib",
+       {
+        "x": 300,
+        "s": 0.82,
+        "pose": "sit",
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "visits",
+          "angry"
+         ]
+        ],
+        "y": -170,
+        "flip": 1,
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -266,
+        714,
+        1307,
+        60,
+        620,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        -113,
+        735,
+        1046,
+        -40,
+        680,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:impact-wood-light",
+       0.1,
+       0.7
+      ]
+     ],
+     "hit": "visits"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
+     },
+     "items": [
+      [
+       "alib",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "cross",
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "somehow",
+          "smug"
+         ]
+        ],
+        "fx": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -129,
+        650,
+        606,
+        0,
+        628,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.4,
+       [
+        -23,
+        669,
+        429,
+        0,
+        669,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.05,
+       0.7
+      ],
+      [
+       "cc0:clock-tick",
+       0.55,
+       0.7
+      ]
+     ],
+     "hit": "somehow"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
+     },
+     "items": [
+      [
+       "ashc",
+       {
+        "x": -230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "wave"
+         ],
+         [
+          "friends",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "bed",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 0.8,
+        "dz": -30
+       }
+      ],
+      [
+       "alib",
+       {
+        "x": 270,
+        "s": 0.86,
+        "pose": "sit",
+        "face": "happy",
+        "y": -160,
+        "flip": 1
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        560,
+        1150,
+        -40,
+        620,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.5,
+       [
+        160,
+        620,
+        1000,
+        0,
+        640,
+        0,
+        1250,
+        3
+       ]
+      ]
+     ],
+     "at": "they",
+     "snd": [
+      [
+       "cc0:success-1",
+       "friends",
+       0.7
+      ]
+     ],
+     "hit": "friends"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A93B8",
+      "floor": "#6B5B6E",
+      "lockers": "#C8262E"
+     },
+     "items": [
+      [
+       "p1",
+       {
+        "x": -330,
+        "s": 1.1,
+        "pose": "hips",
+        "face": "happy",
+        "dz": -80
+       }
+      ],
       [
        "ash",
        {
         "x": 0,
-        "s": 1
+        "s": 1.1,
+        "pose": "wave",
+        "face": "happy",
+        "dz": -100
+       }
+      ],
+      [
+       "p2",
+       {
+        "x": 330,
+        "s": 1.1,
+        "pose": "hips",
+        "face": "happy",
+        "flip": 1,
+        "dz": -80
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": -160,
+        "s": 0.66,
+        "pose": "cheer",
+        "face": "happy",
+        "dz": 60
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 170,
+        "s": 0.7,
+        "pose": "hold",
+        "face": "happy",
+        "flip": 1,
+        "dz": 60,
+        "hold": [
+         "ball",
+         {
+          "kind": "baseball",
+          "size": 44
+         },
+         "F"
+        ]
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        110,
+        1050,
+        -40,
+        620,
+        0,
+        1200,
+        -5
+       ]
+      ],
+      [
+       2.6,
+       [
+        160,
+        90,
+        950,
+        0,
+        700,
+        0,
+        1200,
+        3
+       ]
+      ]
+     ],
+     "at": "and#2",
+     "snd": [
+      [
+       "crowd",
+       "team",
+       0.5
+      ],
+      [
+       "cc0:success-bell",
+       "whole",
+       0.5
+      ]
+     ],
+     "hit": "whole"
     }
    ]
   },
@@ -238,19 +3077,424 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
      },
      "items": [
       [
-       "ash",
+       "k1",
        {
-        "x": 0,
-        "s": 1
+        "x": -210,
+        "s": 0.74,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "says",
+          "stand"
+         ]
+        ],
+        "face": "flat",
+        "dz": 60
+       }
+      ],
+      [
+       "bed",
+       {
+        "x": 270,
+        "y": 0,
+        "s": 0.8,
+        "dz": -30
+       }
+      ],
+      [
+       "alib",
+       {
+        "x": 280,
+        "s": 0.86,
+        "pose": "sit",
+        "face": "happy",
+        "y": -160,
+        "flip": 1
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        300,
+        560,
+        1000,
+        20,
+        480,
+        0,
+        1250,
+        4
+       ]
+      ],
+      [
+       1.9,
+       [
+        60,
+        460,
+        820,
+        -40,
+        480,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0,
+       0.4
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": 0,
+        "s": 0.76,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "think",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shy"
+         ],
+         [
+          "think",
+          "happy"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -183,
+        587,
+        736,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        -54,
+        633,
+        516,
+        0,
+        660,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "grandma",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "grandma",
+       0.6
+      ]
+     ],
+     "hit": "grandma"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": 0,
+        "s": 0.76,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "eagles",
+          "hold"
+         ]
+        ],
+        "face": "happy",
+        "hold": [
+         "ball",
+         {
+          "kind": "football",
+          "size": 50,
+          "at": "eagles"
+         },
+         "F"
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        97,
+        611,
+        551,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.7,
+       [
+        49,
+        623,
+        697,
+        0,
+        660,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "go",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "eagles",
+       0.7
+      ]
+     ],
+     "hit": "eagles"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
+     },
+     "items": [
+      [
+       "alib",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "stand",
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "hit",
+          "shock"
+         ]
+        ],
+        "fx": [
+         [
+          0,
+          ""
+         ],
+         [
+          "face",
+          "shockline"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -132,
+        627,
+        748,
+        0,
+        600,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.7,
+       [
+        -14,
+        676,
+        390,
+        0,
+        676,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and#2",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.05,
+       0.6
+      ],
+      [
+       "cc0:disappear",
+       "hit",
+       0.5
+      ]
+     ],
+     "hit": "face"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FB8C4",
+      "floor": "#4E7E8A",
+      "window": 1
+     },
+     "items": [
+      [
+       "k1",
+       {
+        "x": -190,
+        "s": 0.76,
+        "pose": "throw",
+        "face": "happy",
+        "dz": 40
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 210,
+        "s": 0.76,
+        "pose": "cheer",
+        "face": "happy",
+        "flip": 1,
+        "dz": 20
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "football",
+        "size": 60,
+        "spin": 7,
+        "trail": 1,
+        "dz": 200,
+        "fly": [
+         0.15,
+         "end",
+         [
+          -100,
+          -640
+         ],
+         [
+          60,
+          -900
+         ],
+         160
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        200,
+        520,
+        1000,
+        0,
+        560,
+        0,
+        1250,
+        3
+       ]
+      ],
+      [
+       1.2,
+       [
+        60,
+        500,
+        900,
+        0,
+        560,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "with",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       0.15,
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "football",
+       0.8
+      ]
+     ],
+     "hit": "football"
     }
    ]
   }
- ]
+ ],
+ "test": "directed-january",
+ "shape": 8,
+ "keep_recording": true,
+ "recording": {
+  "audio": "ni-ashburn-s2.bleacher.mp3",
+  "words": "ni-ashburn-s2.bleacher.words.json",
+  "tempo": 1.0
+ },
+ "draw": {
+  "nohook": 1
+ }
 }

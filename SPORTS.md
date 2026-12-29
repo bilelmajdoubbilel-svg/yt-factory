@@ -94,7 +94,8 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
 1. **Health.** `python3 pipeline/story.py week <last Monday>` and `state/published.json`: did everything go out? Read failed
    `publish` and `record` runs (`gh api repos/bilelmajdoubbilel-svg/yt-factory/actions/runs`) and fix the cause first.
 2. **Learn.** `python3 pipeline/learn.py`. Write one dated line per channel in `content/<id>/LESSONS.md`: what beat that
-   channel's own median and why. Under 5 posts, say it is too early and change nothing.
+   channel's own median and why. Under 5 posts, say it is too early and change nothing. Tests that wait to be read: every `state/tests*.json`
+   whose `check` date is this week (`state/tests-directed.json`: Thursday 21 January).
 3. **Choose stories.** Fill every empty day of each channel up to the Tuesday 12 days after the run (Thursday runs cover Wednesday
    to Tuesday), and first any gap before that. The test: can you say the craziest true thing in under 10 words, and would a
    person who does not follow the sport still want to know why? Tie one or two to that week's real events (playoffs, drafts,
@@ -208,7 +209,9 @@ Switched on per channel in `channels/<id>.json` under `toon`; the same fields in
 - **Feelings**: a person takes `"fx"`: steam, red, purple, stars, sweat, shockline, gloom, joined with + or keyed. `"marks"`: stitches, plaster, nose.
   With `mood` in `draw` (every channel but politics) a new angry, shocked or worried face shows steam, lines or sweat for a moment by itself, on one person at a time;
   `"fx": 0` on a person switches it off. Pain and grief never get an effect.
-- New props: `gmask` (a goalie mask), `burst`. Example with all of it: `content/hockey/coward/ti-coward-s1.json`. How a story is told: `STORY.md`.
+- New props: `gmask` (a goalie mask), `burst`. `elevator` (`open`, `shut`, `n`), `stretcher`.
+  Examples with every shot placed by hand: `content/hockey/coward/ti-coward-s1.json` and the four `-s2.json` of 13 January (dunk, fridge, juve, ashburn);
+  how they were written: `pipeline/fly/sample/`. How a story is told: `STORY.md`.
 
 ## Thumbnails
 

@@ -1,0 +1,37 @@
+import re
+T={
+'hb-dunk-s2':["This is illegal. For nine years, in college basketball, nobody is allowed to dunk. And everybody blames one student.",
+"He is over seven feet tall. His team plays thirty games. And wins, thirty games.",
+"So two days after the final, the bosses sit down, and make a new rule. No more dunks! For anybody.",
+"They say it's dangerous. They say it takes no skill. But the newspapers? They name the rule after him.",
+"His coach says: it doesn't matter if this is about you. It is going to make you a better player. Better? They just took his best shot!",
+"But he has another one. He turns around. One arm. Way up there. And the ball falls out of the sky. The skyhook!",
+"Good luck blocking that. He wins college again. And again. Then he goes to the {NBA|N B A}, and scores more points than anyone. That record stands for almost forty years.",
+"Nine years later, the bosses give the dunk back. Too late! They took one shot away from Lew Alcindor. You know him as: Kareem Abdul-Jabbar."],
+'fs-fridge-s2':["Somebody put a refrigerator in this elevator. Oh. Wait. That's a man.",
+"His friend is squeezed into the corner, and says: man, you're about as big as a refrigerator! And that's his name now. The Refrigerator.",
+"In sixth grade, he weighs two hundred pounds. Then Chicago picks him for the {NFL|N F L}. And one of his own coaches says: what a wasted pick.",
+"But the head coach watches the big guys run sprints. Five yards. And he gets a crazy idea. What if we give the ball, to the refrigerator?",
+"Three hundred and thirty-five pounds, coming straight at you. Who wants to stop that? Exactly. Touchdown! And one time, he even catches it.",
+"Then comes the Super Bowl. One yard to go. Everybody waits for the big star, Walter Payton. And the coach calls: the refrigerator.",
+"He runs over a linebacker, and scores. The heaviest man who ever did that. The Bears win. And winners get a ring.",
+"A normal man wears size ten. His? Twenty-five. A coin fits right through it. So the wasted pick, got the biggest Super Bowl ring, ever."],
+'st-juve-s2':["This football team plays in pink. With a black tie. And today, half the world knows them. Just not like this.",
+"Italy, {1897|eighteen ninety-seven}. A few students start a club. They have no money, so somebody's mother sews the shirts.",
+"But the cloth is thin. They play. They wash. They play. They wash. And the pink? Gone.",
+"Their English player says: we look like a gang of war survivors! So he writes a letter home. Send us real shirts. And everybody dreams of red.",
+"One week. Nothing. Two weeks. Nothing. Almost a month! Then he walks in, with a box. They all run over. They open it. And...",
+"Black. And white. Stripes. It looks like a funeral! The players are shocked. Some of them swear at the English.",
+"But nobody sends them back. They put them on. And they start to win. Until no club in Italy, has more titles.",
+"So the shirt that nobody wanted, is now one of the most famous in the world. And you know it. It's: Juventus."],
+'ni-ashburn-s2':["This woman has a broken nose. A baseball just hit her in the face. And it is about to get worse.",
+"It's {1957|nineteen fifty-seven}, in Philadelphia. Alice Roth just wants a nice day at the game, with her grandsons.",
+"At the plate stands Richie Ashburn. He is famous for hitting foul balls. Pitch. Swing. Crack! Foul ball. And it goes straight, into her nose.",
+"The game stops. Everybody looks. Helpers run up with a stretcher. They lift her up, and carry her away. Okay. She's safe now.",
+"So the umpire says: play ball! Next pitch. Ashburn swings. Foul again. It goes up. It comes down. Oh no. No, no, no!",
+"Thousands of people in that stadium. And the ball finds Alice. On the stretcher! This time, it breaks a bone in her leg.",
+"The poor man visits her in the hospital. And somehow? They become friends. And her grandsons get to meet the whole team.",
+"So one of them looks at her, and says: Grandma? Do you think you could go to an Eagles game, and get hit in the face with a football?"]}
+if __name__=='__main__':
+    for k,v in T.items():
+        w=sum(len(re.sub(r'\{[^|]*\|([^}]*)\}',r'\1',s).split()) for s in v); print(k,w,len(v),round(w/200*60))

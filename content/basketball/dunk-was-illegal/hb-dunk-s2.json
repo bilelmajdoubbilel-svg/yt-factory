@@ -4,7 +4,7 @@
  "mood": "tension",
  "id": "hb-dunk-s2",
  "title": "The Dunk Was ILLEGAL for 9 Years #shorts",
- "summary": "College basketball banned the dunk after the 1966-67 season, when Lew Alcindor (Kareem Abdul-Jabbar) had just gone 30-0 with UCLA. The official reasons were injuries and broken equipment; critics called it the Alcindor Rule. It came back for 1976-77.",
+ "summary": "College basketball banned the dunk after the 1966-67 season, when Lew Alcindor had just gone 30-0 with UCLA. The bosses spoke of danger and of skill, the newspapers of the Lew Alcindor rule. It came back for 1976-77. By then he was Kareem Abdul-Jabbar.",
  "tags": [
   "kareem abdul jabbar",
   "skyhook",
@@ -38,7 +38,8 @@
    "numc": "#5A2D91",
    "skin": 4,
    "hairc": 1,
-   "s": 1.2
+   "s": 1.2,
+   "glasses": 1
   },
   "opp": {
    "base": "bk-red",
@@ -52,9 +53,56 @@
   },
   "boss": {
    "base": "suit",
-   "hairc": 5
+   "hairc": 5,
+   "c1": "#4A4F66",
+   "fat": 1,
+   "stache": 1
   },
-  "ref": "bk-ref"
+  "ref": "bk-ref",
+  "boss2": {
+   "base": "suit-brown",
+   "hairc": 0,
+   "glasses": 1,
+   "hat": "bald"
+  },
+  "boss3": {
+   "base": "suit",
+   "hairc": 3,
+   "c1": "#5A3F66"
+  },
+  "bosso": {
+   "base": "suit",
+   "hairc": 5,
+   "c1": "#4A4F66",
+   "fat": 1,
+   "stache": 1
+  },
+  "woo": {
+   "base": "suit",
+   "c1": "#2F4F7A",
+   "hairc": 5,
+   "glasses": 1
+  },
+  "kid": {
+   "base": "kid",
+   "c1": "#F2B632",
+   "skin": 3,
+   "hairc": 1
+  },
+  "fanm": {
+   "base": "man",
+   "c1": "#F2B632",
+   "skin": 3,
+   "hairc": 1
+  },
+  "fano": {
+   "base": "man2",
+   "c1": "#F2B632",
+   "skin": 3,
+   "hairc": 5,
+   "glasses": 1,
+   "hat": "tuft"
+  }
  },
  "thumbnail": {
   "words": [
@@ -101,17 +149,279 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "arena"
+     },
+     "items": [
+      [
+       "hoop",
+       {}
+      ],
+      [
+       "kar",
+       {
+        "x": 430,
+        "s": 1.22,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "illegal",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "yell"
+         ],
+         [
+          "illegal",
+          "shock"
+         ]
+        ],
+        "y": [
+         [
+          0,
+          -420
+         ],
+         [
+          "illegal",
+          -330
+         ],
+         [
+          "illegal+.25",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "x": 590,
+        "y": [
+         [
+          0,
+          -1240
+         ],
+         [
+          "illegal",
+          -1180
+         ],
+         [
+          "illegal+.2",
+          -700
+         ]
+        ],
+        "spin": 5
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        760,
+        1640,
+        620,
+        510,
+        1080,
+        0,
+        1150,
+        -8
+       ]
+      ],
+      [
+       1.5,
+       [
+        640,
+        1420,
+        560,
+        500,
+        980,
+        0,
+        1150,
+        5
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "boom",
+       "is",
+       0.5
+      ],
+      [
+       "whistle",
+       "illegal",
+       0.8
+      ]
+     ],
+     "hit": "illegal"
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "ref",
+       {
+        "x": -280,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "nobody",
+          "cross"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 190,
+        "x": 230,
+        "y": -330,
+        "spin": 0
+       }
+      ],
+      [
+       "bars",
+       {
+        "x": 230,
+        "y": 0
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -656,
+        665,
+        1345,
+        0,
+        560,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2.4,
+       [
+        -217,
+        604,
+        1230,
+        0,
+        560,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "for",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       0.05,
+       0.7
+      ],
+      [
+       "whistle",
+       "nobody",
+       0.5
+      ]
+     ],
+     "hit": "nobody"
+    },
+    {
+     "bg": {
+      "place": "arena"
      },
      "items": [
       [
        "kar",
        {
         "x": 0,
-        "s": 1
+        "s": 1.22,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "one",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "one",
+          "shy"
+         ]
+        ]
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        277,
+        631,
+        854,
+        0,
+        568,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.8,
+       [
+        36,
+        666,
+        519,
+        0,
+        657,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:whoosh-reverse-1s",
+       0,
+       0.5
+      ],
+      [
+       "cc0:question",
+       "one",
+       0.5
+      ]
+     ],
+     "hit": "one"
     }
    ]
   },
@@ -121,17 +431,269 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "arena"
+     },
+     "items": [
+      [
+       "kar",
+       {
+        "x": 70,
+        "s": 1.35,
+        "pose": "hips",
+        "face": "smug"
+       }
+      ],
+      [
+       "opp",
+       {
+        "x": -300,
+        "s": 0.72,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "seven",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "seven",
+          "shock"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        260,
+        120,
+        1050,
+        -40,
+        560,
+        0,
+        1150,
+        4
+       ]
+      ],
+      [
+       2,
+       [
+        120,
+        60,
+        900,
+        0,
+        860,
+        0,
+        1150,
+        -3
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0,
+       0.4
+      ],
+      [
+       "cc0:pop-1",
+       "seven",
+       0.5
+      ]
+     ],
+     "hit": "seven"
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "games"
+       }
+      ],
+      [
+       "kar",
+       {
+        "x": -120,
+        "s": 1.22,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "opp2",
+       {
+        "x": 200,
+        "s": 0.88,
+        "pose": "up",
+        "face": "yell",
+        "flip": 1,
+        "dz": -40
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "trail": 1,
+        "spin": 6,
+        "fly": [
+         "team",
+         "games",
+         [
+          -60,
+          -1250
+         ],
+         [
+          610,
+          -1100
+         ],
+         260
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        1500,
+        900,
+        1500,
+        250,
+        620,
+        0,
+        1250,
+        3
+       ]
+      ],
+      [
+       1.8,
+       [
+        1000,
+        760,
+        1300,
+        300,
+        640,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "his",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "team",
+       0.5
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "arena"
      },
      "items": [
       [
        "kar",
        {
         "x": 0,
-        "s": 1
+        "s": 1.22,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "opp",
+       {
+        "x": -430,
+        "s": 0.86,
+        "pose": "lie",
+        "face": "hurt",
+        "dz": 160,
+        "fx": 0
+       }
+      ],
+      [
+       "opp2",
+       {
+        "x": 470,
+        "s": 0.88,
+        "pose": "sad",
+        "face": "sad",
+        "flip": 1,
+        "dz": -60
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "thirty"
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        2200,
+        1100,
+        0,
+        350,
+        -60,
+        1250,
+        -8
+       ]
+      ],
+      [
+       1.8,
+       [
+        80,
+        1900,
+        1000,
+        0,
+        420,
+        -60,
+        1250,
+        6
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "crowd",
+       0,
+       0.6
+      ],
+      [
+       "cc0:stinger-win-brass",
+       "thirty",
+       0.4
+      ]
+     ],
+     "hit": "thirty"
     }
    ]
   },
@@ -141,15 +703,301 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "office",
+      "wall": "#6B7C94",
+      "floor": "#39435A"
      },
      "items": [
       [
-       "kar",
+       "boss",
+       {
+        "x": -350,
+        "s": 1,
+        "pose": "think",
+        "face": "worry",
+        "dz": -60
+       }
+      ],
+      [
+       "boss2",
        {
         "x": 0,
-        "s": 1
+        "s": 1,
+        "pose": "think",
+        "face": "worry",
+        "dz": -80
        }
+      ],
+      [
+       "boss3",
+       {
+        "x": 350,
+        "s": 1,
+        "pose": "think",
+        "face": "worry",
+        "dz": -60,
+        "flip": 1
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 1100,
+        "h": 300,
+        "dz": 110
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        280,
+        1250,
+        1000,
+        0,
+        540,
+        0,
+        1250,
+        5
+       ]
+      ],
+      [
+       2.4,
+       [
+        160,
+        980,
+        1150,
+        0,
+        600,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       0,
+       0.4
+      ],
+      [
+       "cc0:clock-tick",
+       "after",
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "office",
+      "wall": "#6B7C94",
+      "floor": "#39435A"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": -210,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "rule",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "rule",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 210,
+        "y": -640,
+        "w": 480,
+        "h": 480,
+        "top": "NEW RULE",
+        "head": "NO|DUNKS",
+        "px": 116,
+        "rows": 1,
+        "at": "rule",
+        "pop": 1
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -297,
+        880,
+        1110,
+        -20,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.7,
+       [
+        -104,
+        830,
+        992,
+        0,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:pencil-write",
+       0,
+       0.5
+      ],
+      [
+       "cc0:paper-handle-1",
+       "rule",
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "office",
+      "wall": "#6B7C94",
+      "floor": "#39435A"
+     },
+     "items": [
+      [
+       "boss2",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": "yell",
+        "face": "yell",
+        "fx": "red+steam"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -183,
+        513,
+        733,
+        0,
+        592,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        -30,
+        654,
+        429,
+        0,
+        669,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "no",
+     "snd": [
+      [
+       "cc0:stamp-thud",
+       0.02,
+       0.9
+      ]
+     ],
+     "hit": "dunks"
+    },
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "items": [
+      [
+       "kid",
+       {
+        "x": 0,
+        "s": 0.8,
+        "pose": "hold",
+        "face": "sad",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 54
+         },
+         "F"
+        ],
+        "fx": "gloom"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -300,
+        260,
+        900,
+        30,
+        420,
+        0,
+        1250,
+        -3
+       ]
+      ],
+      [
+       1.3,
+       [
+        -160,
+        300,
+        760,
+        20,
+        430,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "for",
+     "snd": [
+      [
+       "cc0:error-4",
+       0.05,
+       0.4
       ]
      ]
     }
@@ -161,17 +1009,391 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "arena"
+     },
+     "items": [
+      [
+       "hoop",
+       {
+        "broken": "dangerous"
+       }
+      ],
+      [
+       "boss",
+       {
+        "x": 60,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "dangerous",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "dangerous",
+          "shock"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -700,
+        500,
+        1500,
+        120,
+        700,
+        0,
+        1250,
+        -4
+       ]
+      ],
+      [
+       1.6,
+       [
+        -300,
+        760,
+        1300,
+        200,
+        760,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "dangerous",
+       0.6
+      ],
+      [
+       "cc0:impact-soft-3",
+       "dangerous",
+       0.6
+      ]
+     ],
+     "hit": "dangerous"
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "hoop",
+       {
+        "hit": "no"
+       }
+      ],
+      [
+       "opp",
+       {
+        "x": [
+         [
+          0,
+          300
+         ],
+         [
+          "no",
+          420
+         ],
+         [
+          "skill",
+          360
+         ]
+        ],
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "takes",
+          -260
+         ],
+         [
+          "no",
+          -240
+         ],
+         [
+          "skill",
+          0
+         ]
+        ],
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "run"
+         ],
+         [
+          "takes",
+          "up"
+         ],
+         [
+          "no",
+          "omg"
+         ],
+         [
+          "skill",
+          "lie"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "no",
+          "shock"
+         ],
+         [
+          "skill",
+          "hurt"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "x": 560,
+        "y": -1180,
+        "to": "no"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "spin": 9,
+        "trail": 1,
+        "fly": [
+         "no",
+         "skill",
+         [
+          560,
+          -1180
+         ],
+         [
+          -500,
+          -900
+         ],
+         300
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        1300,
+        260,
+        1200,
+        340,
+        640,
+        0,
+        1250,
+        5
+       ]
+      ],
+      [
+       1.7,
+       [
+        1100,
+        300,
+        1100,
+        380,
+        560,
+        0,
+        1250,
+        -4
+       ]
+      ]
+     ],
+     "at": "they#2",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.4
+      ],
+      [
+       "cc0:dry-thud",
+       "no",
+       0.7
+      ],
+      [
+       "cc0:impact-soft-1",
+       "skill",
+       0.8
+      ]
+     ],
+     "hit": "skill"
+    },
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "items": [
+      [
+       "rays",
+       {}
+      ],
+      [
+       "paper",
+       {
+        "x": 0,
+        "y": -640,
+        "w": 700,
+        "h": 760,
+        "top": "SPORTS NEWS",
+        "head": "BECAUSE|OF HIM?",
+        "px": 130,
+        "rows": 2,
+        "r": [
+         [
+          0,
+          -40
+         ],
+         [
+          0.5,
+          -3
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        640,
+        1500,
+        0,
+        640,
+        0,
+        1450,
+        -14
+       ]
+      ],
+      [
+       1.1,
+       [
+        0,
+        640,
+        900,
+        0,
+        640,
+        0,
+        1450,
+        2
+       ]
+      ]
+     ],
+     "at": "but",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       0,
+       0.5
+      ],
+      [
+       "cc0:page-turn",
+       "newspapers",
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#D0A060",
+      "floor": "#7A4E32",
+      "panels": 1
      },
      "items": [
       [
        "kar",
        {
         "x": 0,
-        "s": 1
+        "s": 1.22,
+        "pose": "read",
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "him",
+          "shock"
+         ]
+        ]
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        363,
+        945,
+        814,
+        0,
+        820,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.9,
+       [
+        86,
+        651,
+        612,
+        0,
+        608,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "they#3",
+     "snd": [
+      [
+       "cc0:paper-handle-2",
+       0.05,
+       0.5
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "him",
+       0.5
+      ]
+     ],
+     "hit": "him"
     }
    ]
   },
@@ -181,15 +1403,292 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#8A5A34"
+     },
+     "items": [
+      [
+       "kar",
+       {
+        "x": -190,
+        "s": 1.22,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "woo",
+       {
+        "x": 230,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "matter",
+          "shrug"
+         ]
+        ],
+        "face": "flat",
+        "flip": 1,
+        "dz": 40
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        520,
+        1180,
+        900,
+        -60,
+        720,
+        0,
+        1300,
+        -4
+       ]
+      ],
+      [
+       2.6,
+       [
+        380,
+        1040,
+        860,
+        -40,
+        760,
+        0,
+        1300,
+        2
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:stinger-calm-pad",
+       0,
+       0.4
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#8A5A34"
+     },
+     "items": [
+      [
+       "woo",
+       {
+        "x": 0,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "better",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "better",
+          "smug"
+         ]
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -364,
+        466,
+        818,
+        0,
+        560,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2,
+       [
+        -50,
+        643,
+        477,
+        0,
+        660,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "it#2",
+     "snd": [
+      [
+       "cc0:reverse-cymbal-2s",
+       "going",
+       0.4
+      ],
+      [
+       "cc0:bell-ding",
+       "better",
+       0.5
+      ]
+     ],
+     "hit": "better"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#C98A5A",
+      "floor": "#8A5A34"
      },
      "items": [
       [
        "kar",
        {
         "x": 0,
-        "s": 1
+        "s": 1.22,
+        "pose": "omg",
+        "face": "shock",
+        "fx": "shockline"
        }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        209,
+        631,
+        730,
+        0,
+        604,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       0.8,
+       [
+        28,
+        678,
+        399,
+        0,
+        678,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "better#2",
+     "snd": [
+      [
+       "cc0:question",
+       0.02,
+       0.6
+      ]
+     ],
+     "hit": "better#2"
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "boss",
+       {
+        "x": [
+         [
+          0,
+          -420
+         ],
+         [
+          "shot",
+          520
+         ]
+        ],
+        "s": 1,
+        "pose": "run",
+        "face": "smug",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 54
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "kar",
+       {
+        "x": -420,
+        "s": 1.22,
+        "pose": "grab",
+        "face": "yell",
+        "dz": -240
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -600,
+        180,
+        1300,
+        -40,
+        460,
+        0,
+        1250,
+        -5
+       ]
+      ],
+      [
+       1.6,
+       [
+        500,
+        260,
+        1200,
+        160,
+        460,
+        0,
+        1250,
+        4
+       ]
+      ]
+     ],
+     "at": "they",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.6
+      ],
+      [
+       "cc0:disappear",
+       "shot",
+       0.5
       ]
      ]
     }
@@ -201,17 +1700,396 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "arena"
      },
      "items": [
       [
        "kar",
        {
         "x": 0,
-        "s": 1
+        "s": 1.22,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "another",
+          "hips"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "another",
+          "smug"
+         ]
+        ]
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -497,
+        656,
+        861,
+        0,
+        551,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.3,
+       [
+        -82,
+        662,
+        463,
+        0,
+        662,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:swell-soft-3s",
+       0,
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "another",
+       0.6
+      ]
+     ],
+     "hit": "another"
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "kar",
+       {
+        "x": -60,
+        "s": 1.22,
+        "pose": "hold",
+        "face": "focus",
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 54
+         },
+         "F"
+        ]
+       }
+      ],
+      [
+       "opp2",
+       {
+        "x": 260,
+        "s": 0.88,
+        "pose": "arms",
+        "face": "angry",
+        "flip": 1,
+        "dz": -30
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        1000,
+        800,
+        700,
+        60,
+        760,
+        0,
+        1300,
+        6
+       ]
+      ],
+      [
+       1.1,
+       [
+        -500,
+        700,
+        1150,
+        60,
+        760,
+        0,
+        1300,
+        -3
+       ]
+      ]
+     ],
+     "at": "he#2",
+     "snd": [
+      [
+       "cc0:whoosh-long-2s",
+       0,
+       0.6
+      ],
+      [
+       "skate",
+       "around",
+       0.4
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "kar",
+       {
+        "x": 0,
+        "s": 1.22,
+        "pose": "up",
+        "face": "focus"
+       }
+      ],
+      [
+       "opp2",
+       {
+        "x": 330,
+        "s": 0.88,
+        "pose": "omg",
+        "face": "shock",
+        "flip": 1,
+        "dz": -80
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "x": 95,
+        "y": [
+         [
+          0,
+          -1150
+         ],
+         [
+          "there",
+          -1400
+         ]
+        ],
+        "spin": 3
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -330,
+        90,
+        700,
+        30,
+        900,
+        0,
+        1050,
+        -6
+       ]
+      ],
+      [
+       1.6,
+       [
+        -200,
+        50,
+        620,
+        40,
+        1150,
+        0,
+        1050,
+        4
+       ]
+      ]
+     ],
+     "at": "one#2",
+     "snd": [
+      [
+       "cc0:riser-short-2s",
+       0,
+       0.5
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "sky"
+       }
+      ],
+      [
+       "kar",
+       {
+        "x": -160,
+        "s": 1.22,
+        "pose": "follow",
+        "face": "smug"
+       }
+      ],
+      [
+       "opp2",
+       {
+        "x": 130,
+        "s": 0.88,
+        "pose": "up",
+        "face": "shock",
+        "flip": 1
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 60,
+        "trail": 1,
+        "spin": 5,
+        "fly": [
+         0,
+         "sky",
+         [
+          -120,
+          -1350
+         ],
+         [
+          612,
+          -1110
+         ],
+         420
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -500,
+        2100,
+        1100,
+        120,
+        1150,
+        0,
+        1200,
+        -10
+       ]
+      ],
+      [
+       1.9,
+       [
+        1100,
+        1700,
+        1000,
+        420,
+        1000,
+        0,
+        1200,
+        6
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       0,
+       0.4
+      ],
+      [
+       "cc0:whoosh-short",
+       "sky",
+       0.6
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "hoop",
+       {
+        "swish": "skyhook"
+       }
+      ],
+      [
+       "kar",
+       {
+        "x": 210,
+        "s": 1.22,
+        "pose": "arms",
+        "face": "yell",
+        "dz": 40
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        700,
+        330,
+        1050,
+        400,
+        900,
+        0,
+        1250,
+        -7
+       ]
+      ],
+      [
+       1.1,
+       [
+        480,
+        260,
+        900,
+        400,
+        900,
+        0,
+        1250,
+        4
+       ]
+      ]
+     ],
+     "at": "the#3",
+     "snd": [
+      [
+       "crowd",
+       0.02,
+       0.9
+      ],
+      [
+       "cc0:stinger-win-brass",
+       0.02,
+       0.5
+      ]
+     ],
+     "hit": "skyhook"
     }
    ]
   },
@@ -221,17 +2099,472 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "arena"
+     },
+     "items": [
+      [
+       "kar",
+       {
+        "x": -190,
+        "s": 1.22,
+        "pose": "up",
+        "face": "smug",
+        "y": -120
+       }
+      ],
+      [
+       "opp",
+       {
+        "x": 130,
+        "s": 0.86,
+        "pose": "up",
+        "face": "yell",
+        "flip": 1,
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "luck",
+          -220
+         ],
+         [
+          "that",
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "opp2",
+       {
+        "x": 340,
+        "s": 0.88,
+        "pose": "up",
+        "face": "angry",
+        "flip": 1,
+        "y": [
+         [
+          0,
+          0
+         ],
+         [
+          "blocking",
+          -260
+         ],
+         [
+          "that",
+          0
+         ]
+        ],
+        "dz": 60
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "x": -100,
+        "y": -1500,
+        "spin": 4
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -900,
+        500,
+        1300,
+        60,
+        820,
+        0,
+        1250,
+        5
+       ]
+      ],
+      [
+       1.2,
+       [
+        -500,
+        300,
+        1300,
+        60,
+        900,
+        0,
+        1250,
+        -3
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "luck",
+       0.5
+      ],
+      [
+       "cc0:whoosh-short",
+       "blocking",
+       0.5
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "kar",
+       {
+        "x": -60,
+        "s": 1.22,
+        "pose": "up",
+        "face": "happy"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 240,
+        "y": 0,
+        "s": 1.05,
+        "dz": 60
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -568,
+        609,
+        1166,
+        0,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       1.1,
+       [
+        -253,
+        687,
+        1016,
+        0,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "he",
+     "snd": [
+      [
+       "cc0:success-bell",
+       "wins",
+       0.6
+      ]
+     ],
+     "hit": "wins"
+    },
+    {
+     "bg": {
+      "place": "arena"
      },
      "items": [
       [
        "kar",
        {
         "x": 0,
-        "s": 1
+        "s": 1.22,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": -330,
+        "y": 0,
+        "s": 0.95,
+        "dz": 60
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 330,
+        "y": 0,
+        "s": 0.95,
+        "dz": 60
+       }
+      ],
+      [
+       "trophy",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.95,
+        "dz": 330,
+        "at": "again",
+        "pop": 1
+       }
+      ],
+      [
+       "confetti",
+       {}
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        0,
+        2000,
+        900,
+        0,
+        420,
+        0,
+        1250,
+        8
+       ]
+      ],
+      [
+       1,
+       [
+        60,
+        1800,
+        900,
+        0,
+        460,
+        0,
+        1250,
+        2
+       ]
+      ]
+     ],
+     "at": "and",
+     "snd": [
+      [
+       "cc0:success-bell",
+       0.02,
+       0.6
+      ],
+      [
+       "cc0:success-bell",
+       "again",
+       0.7
+      ]
+     ],
+     "hit": "again"
+    },
+    {
+     "bg": {
+      "place": "arena",
+      "time": "night"
+     },
+     "items": [
+      [
+       "karl",
+       {
+        "x": 0,
+        "s": 1.22,
+        "pose": [
+         [
+          0,
+          "shoot"
+         ],
+         [
+          "more",
+          "up"
+         ],
+         [
+          "than",
+          "arms"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "num",
+       {
+        "v": [
+         [
+          "then",
+          0
+         ],
+         [
+          "more",
+          9000
+         ],
+         [
+          "anyone",
+          38387
+         ]
+        ],
+        "fmt": "# POINTS",
+        "y": -1130,
+        "px": 150,
+        "col": "good",
+        "at": "scores"
        }
       ]
-     ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        749,
+        779,
+        1297,
+        0,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2.6,
+       [
+        249,
+        802,
+        1173,
+        0,
+        760,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "then",
+     "snd": [
+      [
+       "cc0:whoosh-medium-1s",
+       0,
+       0.5
+      ],
+      [
+       "crowd",
+       "anyone",
+       0.7
+      ]
+     ],
+     "hit": "anyone"
+    },
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#D0A060",
+      "floor": "#7A4E32",
+      "panels": 1
+     },
+     "items": [
+      [
+       "kid",
+       {
+        "x": 0,
+        "s": 0.95,
+        "pose": "cheer",
+        "face": "happy",
+        "to": "stands"
+       }
+      ],
+      [
+       "fanm",
+       {
+        "x": 0,
+        "s": 1,
+        "at": "stands",
+        "to": "forty",
+        "pop": 1,
+        "pose": "cross",
+        "face": "flat"
+       }
+      ],
+      [
+       "fano",
+       {
+        "x": 0,
+        "s": 1,
+        "at": "forty",
+        "pop": 1,
+        "pose": "shrug",
+        "face": "tired"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -316,
+        720,
+        1103,
+        0,
+        640,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2.4,
+       [
+        122,
+        746,
+        870,
+        0,
+        700,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "that#2",
+     "snd": [
+      [
+       "cc0:clock-tick",
+       0.05,
+       0.7
+      ],
+      [
+       "cc0:clock-tick",
+       "stands",
+       0.7
+      ],
+      [
+       "cc0:clock-tick",
+       "almost",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "stands",
+       0.5
+      ],
+      [
+       "cc0:pop-2",
+       "forty",
+       0.7
+      ]
+     ],
+     "hit": "forty"
     }
    ]
   },
@@ -241,19 +2574,327 @@
    "shots": [
     {
      "bg": {
-      "place": "plain"
+      "place": "office",
+      "wall": "#6B7C94",
+      "floor": "#39435A"
+     },
+     "items": [
+      [
+       "bosso",
+       {
+        "x": -60,
+        "s": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "give",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "tired"
+         ],
+         [
+          "give",
+          "happy"
+         ]
+        ],
+        "hold": [
+         "ball",
+         {
+          "kind": "hoops",
+          "size": 60
+         },
+         "F"
+        ]
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        240,
+        922,
+        963,
+        0,
+        800,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       2.2,
+       [
+        52,
+        859,
+        737,
+        0,
+        820,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "snd": [
+      [
+       "cc0:page-turn",
+       0.05,
+       0.5
+      ],
+      [
+       "cc0:appear",
+       "give",
+       0.5
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "arena"
+     },
+     "items": [
+      [
+       "karl",
+       {
+        "x": 0,
+        "s": 1.22,
+        "pose": "shrug",
+        "face": "smug"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -154,
+        658,
+        538,
+        0,
+        638,
+        0,
+        1450,
+        0
+       ]
+      ],
+      [
+       0.8,
+       [
+        -31,
+        667,
+        439,
+        0,
+        667,
+        0,
+        1450,
+        0
+       ]
+      ]
+     ],
+     "at": "too",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       0.02,
+       0.4
+      ]
+     ],
+     "hit": "late"
+    },
+    {
+     "bg": {
+      "place": "arena"
      },
      "items": [
       [
        "kar",
        {
         "x": 0,
-        "s": 1
+        "s": 1.22,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "away",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "away",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "hoops",
+        "size": 54,
+        "x": 175,
+        "y": -560,
+        "to": "away",
+        "at": 0
        }
       ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -420,
+        1250,
+        760,
+        0,
+        640,
+        0,
+        1250,
+        5
+       ]
+      ],
+      [
+       2.4,
+       [
+        -160,
+        930,
+        700,
+        0,
+        820,
+        0,
+        1250,
+        -2
+       ]
+      ]
+     ],
+     "at": "they",
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       0,
+       0.5
+      ],
+      [
+       "cc0:riser-short-2s",
+       "away",
+       0.4
+      ]
      ]
+    },
+    {
+     "bg": {
+      "place": "arena",
+      "time": "night"
+     },
+     "items": [
+      [
+       "karl",
+       {
+        "x": 0,
+        "s": 1.22,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "kareem",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "kareem",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "confetti",
+       {
+        "at": "kareem"
+       }
+      ]
+     ],
+     "eye": [
+      [
+       0,
+       [
+        -200,
+        120,
+        1200,
+        0,
+        700,
+        0,
+        1300,
+        -4
+       ]
+      ],
+      [
+       1.9,
+       [
+        -60,
+        110,
+        760,
+        0,
+        860,
+        0,
+        1300,
+        0
+       ]
+      ]
+     ],
+     "at": "you",
+     "snd": [
+      [
+       "cc0:reverse-cymbal-2s",
+       0,
+       0.5
+      ],
+      [
+       "boom",
+       "kareem",
+       0.8
+      ],
+      [
+       "crowd",
+       "kareem",
+       0.9
+      ]
+     ],
+     "hit": "kareem"
     }
    ]
   }
- ]
+ ],
+ "test": "directed-january",
+ "shape": 8,
+ "keep_recording": true,
+ "recording": {
+  "audio": "hb-dunk-s2.narrator.mp3",
+  "words": "hb-dunk-s2.narrator.words.json",
+  "tempo": 1.08
+ },
+ "draw": {
+  "nohook": 1
+ }
 }
