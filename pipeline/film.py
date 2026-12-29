@@ -20,7 +20,9 @@ from pathlib import Path
 import numpy as np
 
 SR = 48000
-ARGS = ["--allow-file-access-from-files", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
+# without a graphics card: the 2D canvas must be painted by the processor itself. With the GPU switched on, GitHub's machines imitated one for every stroke
+# and needed 3 seconds for a picture instead of half a second. SwiftShader stays for the 3D backdrops (WebGL). The pictures are the same to the last pixel.
+ARGS = ["--allow-file-access-from-files", "--disable-gpu", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
 
 
 def browser(p):
@@ -30,22 +32,33 @@ def browser(p):
         return p.chromium.launch(args=ARGS, executable_path="/opt/pw-browsers/chromium")
 
 
+PAGE = None      # every worker opens one browser and keeps it for all its parts
+
+
+def stage(build, size):
+    global PAGE
+    if PAGE is None:
+        from multiprocessing.util import Finalize
+        from playwright.sync_api import sync_playwright
+        p = sync_playwright().start()
+        b = browser(p)
+        PAGE = b.new_page(viewport={"width": size[0], "height": size[1]})
+        PAGE.goto("file://" + os.path.abspath(build) + "/index.html")
+        PAGE.evaluate("Promise.all([...document.fonts].map(f => f.load()).concat(document.getElementById('host').decode()))")
+        Finalize(None, lambda: (b.close(), p.stop()), exitpriority=10)
+    return PAGE
+
+
 def part(job):
     """Draw the frames [first, last) into one silent video file."""
     build, out, first, last, fps, size = job
-    from playwright.sync_api import sync_playwright
+    page = stage(build, size)
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "mjpeg", "-framerate", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
                             "-vf", "scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709,format=yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                             "-g", str(fps * 2), "-threads", "2", out], stdin=subprocess.PIPE)
-    with sync_playwright() as p:
-        b = browser(p)
-        page = b.new_page(viewport={"width": size[0], "height": size[1]})
-        page.goto("file://" + os.path.abspath(build) + "/index.html")
-        page.evaluate("Promise.all([...document.fonts].map(f => f.load()).concat(document.getElementById('host').decode()))")
-        for n in range(first, last):
-            jpg = page.evaluate("t => { HOOPS.draw(t); return document.getElementById('stage').toDataURL('image/jpeg', .95); }", n / fps)
-            enc.stdin.write(base64.b64decode(jpg[23:]))
-        b.close()
+    for n in range(first, last):
+        jpg = page.evaluate("t => { HOOPS.draw(t); return document.getElementById('stage').toDataURL('image/jpeg', .95); }", n / fps)
+        enc.stdin.write(base64.b64decode(jpg[23:]))
     enc.stdin.close()
     if enc.wait():
         raise SystemExit(f"encoder failed on frames {first}-{last}")
@@ -85,10 +98,13 @@ def main():
         tmp = Path(tmp).resolve()
         total, size = mix(build, tmp / "sound.wav")
         frames = round(total * a.fps)
-        cuts = [round(frames * i / a.jobs) for i in range(a.jobs + 1)]
+        pieces = max(a.jobs, min(a.jobs * 6, frames // 60))      # some scenes take three times as long as others: small parts keep every worker busy to the end
+        cuts = [round(frames * i / pieces) for i in range(pieces + 1)]
         jobs = [(a.build, str(tmp / f"{i}.mp4"), f, l, a.fps, size) for i, (f, l) in enumerate(zip(cuts, cuts[1:])) if l > f]
-        with get_context("spawn").Pool(len(jobs)) as pool:
+        with get_context("spawn").Pool(min(a.jobs, len(jobs))) as pool:
             files = pool.map(part, jobs, 1)
+            pool.close()
+            pool.join()
         (tmp / "list.txt").write_text("".join(f"file '{f}'\n" for f in files))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-i", str(tmp / "sound.wav"), "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", "-shortest", a.out], check=True)
     print(f"film: {frames} frames in {time.time() - t0:.0f} s")

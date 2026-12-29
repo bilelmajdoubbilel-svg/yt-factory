@@ -59,7 +59,7 @@ def draw(jobs):
     from playwright.sync_api import sync_playwright
     out = [None] * len(jobs)
     with sync_playwright() as p, tempfile.TemporaryDirectory() as tmp:
-        args = ["--allow-file-access-from-files", "--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
+        args = ["--allow-file-access-from-files", "--disable-gpu", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
         try:
             browser = p.chromium.launch(args=args)
         except Exception:   # Claude's cloud machines keep their own Chromium here

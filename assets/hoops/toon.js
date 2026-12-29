@@ -615,11 +615,19 @@ HOOPS.story(K => {
     if (WORDY[kind] && !o.ui && !o.slide && G.main) { let e = WORDY[kind](o).map(v => v * s * G.z); const A4 = K.F, [L, R, U, D] = A4.safe, big = Math.max(1, e[0] / A4.big); if (big > 1) { s /= big; e = e.map(v => v / big); } const [bw, up, dn] = e, sx = A4.cx + (x - G.cx) * G.z, sy = A4.cy + (y - G.cy) * G.z; x += (clamp(sx, Math.min(A4.cx, L + bw), Math.max(A4.cx, R - bw)) - sx) / G.z; y += (clamp(sy, U + up, Math.max(U + up, D - dn)) - sy) / G.z; } if (o.sh !== 0 && (kind === 'man' || o.sh) && !o.ui && !(G.lay && (kind === 'man' || LK.halo))) { q.fillStyle = G.cast ? '#000' : 'rgba(16,8,34,.34)'; q.beginPath(); q.ellipse(x, V(o.y, 0) + 6, (o.sh || 165) * s, 26 * s, 0, 0, 7); q.fill(); }
     q.translate(x, y); if (G.cast && kind === 'man') q.transform(1, 0, G.cast[0], G.cast[1], 0, 0); q.rotate(r * Math.PI / 180); q.scale(s, s); if (o.a != null) q.globalAlpha = V(o.a);
     if (o.cable) for (const e of [-1, 1]) path(`M${e * o.cable[0]},${o.cable[1]} L${e * o.cable[0]},-2600`, null, '#C9D3E2', 9);
-    if (kind === 'man') { if (LK.body) q.scale(LK.body, LK.body); if (o.flip) q.scale(-1, 1); if (o.sil) q.filter = o.sil > .3 && o.sil < 1 ? `brightness(${o.sil}) saturate(.6)` : 'brightness(0) invert(.17) sepia(.5) hue-rotate(195deg) saturate(2.4)'; guy(o, k); q.filter = 'none'; } else if (kind === 'group') (o.items || []).forEach(i => item(i, k)); else { if (o.flip) q.scale(-1, 1); prop(kind, o, k); }
+    if (kind === 'man') { if (LK.body) q.scale(LK.body, LK.body); if (o.flip) q.scale(-1, 1); (o.sil ? shade1 : guy)(o, k); } else if (kind === 'group') (o.items || []).forEach(i => item(i, k)); else { if (o.flip) q.scale(-1, 1); prop(kind, o, k); }
     q.restore();
   }
   // ------------------------------------------------------------ the world behind the cast (assets/hoops/world.js) and the light that ties them together
   const LK = K.LK, sheets = {}, sheetOf = (n, w, h) => { let e = sheets[n]; if (!e || e.width !== w || e.height !== h) { e = sheets[n] = document.createElement('canvas'); e.width = w; e.height = h; } return e; };
+  // a dark figure: drawn once on a sheet of its own and coloured in one go (a filter on every stroke took four seconds a picture)
+  const shade1 = (o, k) => {
+    const q = c(), w = q.canvas.width, h = q.canvas.height, half = o.sil > .3 && o.sil < 1, e = sheetOf('sil' + w, w, h), z = e.getContext('2d');
+    z.setTransform(1, 0, 0, 1, 0, 0); z.globalAlpha = 1; z.globalCompositeOperation = 'source-over'; z.filter = 'none'; z.clearRect(0, 0, w, h); z.lineCap = q.lineCap; z.lineJoin = q.lineJoin;
+    z.save(); z.setTransform(q.getTransform()); K.swap(z); guy(o, k); K.swap(q); z.restore();
+    if (!half) { z.globalCompositeOperation = 'source-in'; z.fillStyle = '#2D2F3F'; z.fillRect(0, 0, w, h); }
+    q.save(); q.setTransform(1, 0, 0, 1, 0, 0); if (half) q.filter = `brightness(${o.sil}) saturate(.6)`; q.drawImage(e, 0, 0); q.restore();
+  };
   const hash = t => { let h = 7; for (const x of String(t)) h = (h * 31 + x.charCodeAt(0)) % 9973; return h; };
   const in3d = v => { const p = typeof v.bg === 'string' ? v.bg : (v.bg || {}).place || 'plain'; return window.WORLD && !HOOPS.quick && LK.world !== 0 && v.flat !== 1 && WORLD.sets.includes(p); };
   function heaven(t, cam, k, sun) {                         // sky in screen space: far away, so it hardly moves
