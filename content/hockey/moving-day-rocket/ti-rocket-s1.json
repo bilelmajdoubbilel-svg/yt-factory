@@ -240,7 +240,7 @@
   },
   {
    "type": "toon",
-   "narration": "And that's not all! Maurice Richard. In Montreal, they call him the Rocket. And he's moving house!",
+   "narration": "And that's not all! Maurice Richard. In Montreal, they call him the Rocket. And he's moving house! He gets to bed very late. And the next day? Tables. Chairs. A sofa. And in the evening, there's a game.",
    "shots": [
     {
      "bg": {
@@ -314,14 +314,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "MONTREAL, 1944"
-  },
-  {
-   "type": "toon",
-   "narration": "He gets to bed very late. And the next day? Tables. Chairs. A sofa. And in the evening, there's a game.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -472,13 +465,15 @@
         "at": "game"
        }
       ]
-     ]
+     ],
+     "at": "he"
     }
-   ]
+   ],
+   "when": "MONTREAL, 1944"
   },
   {
    "type": "toon",
-   "narration": "When I got to the rink, I was tired, he says later. Why hide that?",
+   "narration": "When I got to the rink, I was tired, he says later. Why hide that? Then the game starts. Goal. Goal, goal! Two of them within eight seconds. Number four. And number five!",
    "shots": [
     {
      "bg": {
@@ -536,13 +531,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then the game starts. Goal. Goal, goal! Two of them within eight seconds. Number four. And number five!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink",
@@ -741,13 +730,14 @@
         "at": "four"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "And on top of that, three assists. Eight points in one night. A record! Montreal wins, nine to one.",
+   "narration": "And on top of that, three assists. Eight points in one night. A record! Montreal wins, nine to one. So if you need an excuse, why you're too tired today... don't ask the Rocket. Because...",
    "shots": [
     {
      "bg": {
@@ -849,13 +839,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "So if you need an excuse, why you're too tired today... don't ask the Rocket. Because...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -903,7 +887,8 @@
         "at": "rocket"
        }
       ]
-     ]
+     ],
+     "at": "so"
     }
    ]
   }
@@ -912,5 +897,6 @@
   "audio": "ti-rocket-s1.rinkside.mp3",
   "words": "ti-rocket-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

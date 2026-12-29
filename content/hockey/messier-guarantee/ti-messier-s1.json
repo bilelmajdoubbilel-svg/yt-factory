@@ -233,7 +233,7 @@
   },
   {
    "type": "toon",
-   "narration": "And it's in every newspaper! Mark Messier captains the Rangers. One more loss, and they're out.",
+   "narration": "And it's in every newspaper! Mark Messier captains the Rangers. One more loss, and they're out. But he tells the reporters: I know we're going to win. In New York, that goes straight into the newspaper. Then the game starts. New Jersey scores. One to zero. New Jersey scores again. Oh boy.",
    "shots": [
     {
      "bg": {
@@ -314,14 +314,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "NEW YORK, 1994"
-  },
-  {
-   "type": "toon",
-   "narration": "But he tells the reporters: I know we're going to win. In New York, that goes straight into the newspaper.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "room",
@@ -373,14 +366,9 @@
         "to": "straight"
        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then the game starts. New Jersey scores. One to zero. New Jersey scores again. Oh boy.",
-   "shots": [
+     ],
+     "at": "but"
+    },
     {
      "bg": {
       "place": "rink",
@@ -419,7 +407,7 @@
           "arms"
          ],
          [
-          "one",
+          "one#2",
           "skate"
          ],
          [
@@ -507,9 +495,11 @@
         "at": "scores#2"
        }
       ]
-     ]
+     ],
+     "at": "then"
     }
-   ]
+   ],
+   "when": "NEW YORK, 1994"
   },
   {
    "type": "toon",
@@ -677,7 +667,7 @@
   },
   {
    "type": "toon",
-   "narration": "And again. Three to two! And at the end, an empty net. His third goal. A hat trick! Four to two.",
+   "narration": "And again. Three to two! And at the end, an empty net. His third goal. A hat trick! Four to two. A few weeks later, the Rangers win the Stanley Cup. For the first time in fifty-four years. All because of one promise...",
    "shots": [
     {
      "bg": {
@@ -797,13 +787,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "A few weeks later, the Rangers win the Stanley Cup. For the first time in fifty-four years. All because of one promise...",
-   "shots": [
+    },
     {
      "bg": {
       "place": "rink",
@@ -895,7 +879,8 @@
         "at": "promise"
        }
       ]
-     ]
+     ],
+     "at": "a#2"
     }
    ]
   }
@@ -904,5 +889,6 @@
   "audio": "ti-messier-s1.rinkside.mp3",
   "words": "ti-messier-s1.rinkside.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }
