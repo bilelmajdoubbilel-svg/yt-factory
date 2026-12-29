@@ -1,0 +1,38 @@
+name: nudge
+
+# GitHub starts timed runs late and sometimes skips them for a whole day (28 December 2026). Whenever one of the other
+# runs ends, or at the times below, this looks when the last publish run started. More than 7 hours ago: start one.
+# A publish run that finds nothing due stops within a minute, so an extra one never posts anything twice.
+on:
+  workflow_run:
+    workflows: [health, stats, check-tokens, record]
+    types: [completed]
+  schedule:
+    - cron: "4 1 * * *"
+    - cron: "38 10 * * *"
+    - cron: "52 17 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: nudge
+
+permissions:
+  actions: write
+
+jobs:
+  nudge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Is a publish run missing?
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: repos/${{ github.repository }}/actions/workflows/publish.yml
+        run: |
+          last=$(gh api "$R/runs?per_page=1" -q '.workflow_runs[0].created_at // "2026-01-01T00:00:00Z"')
+          age=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 60 ))
+          echo "last publish run: $last, $age minutes ago"
+          if [ "$age" -ge 420 ]; then
+            gh api -X POST "$R/dispatches" -f ref=main -f 'inputs[channel]=all'
+            echo "started one"
+          fi

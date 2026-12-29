@@ -24,6 +24,8 @@ study Shorts) with a close look at the animated story channels that grow fastest
 - A new picture every 1.5 to 3 seconds. Change the angle, the distance or the place each time; never the same view twice in a row.
 - One emotion per picture, far too big: red face and steam, dizzy stars, sweat.
 - A sound on every cut that has a cause in the picture.
+- `python3 pipeline/lint.py <script>` before anything else: it names every pose, mood, sound, thing and cue word that does not exist.
+- Something stands still for ages: `cobweb` on the screen (`{"x":1080,"y":0,"s":1.5,"ui":1}`) says it without a word. Letters: `envelope`.
 
 ## Learning from the numbers
 

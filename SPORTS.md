@@ -104,7 +104,8 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
    copy the exact address into `sources` with what it proves. Never write an address from memory. If two sources
    disagree, say "about" or leave it out. No rumours, nothing about private life, no quote you did not read.
 5. **Write** `content/<id>/<slug>/<prefix><name>-s1.json` (format below), 90 to 130 spoken words, 35 to 55 seconds.
-6. **Look.** `python3 pipeline/story.py check <files>`, two scripts at a time, then open `build/sheets/<id>.png`. Fix faces hidden by bubbles,
+6. **Look.** First `python3 pipeline/lint.py <files>` (a few seconds: finds poses, sounds, things and cue words that do not exist; without a file it checks
+   every script, and the last line must say 0 with a problem). Then `python3 pipeline/story.py check <files>`, two scripts at a time, then open `build/sheets/<id>.png`. Fix faces hidden by bubbles,
    words running off paper, anything behind the captions, empty frames, a first frame that does not show the hook. Write the `thumbnail` and look at it too (see Thumbnails).
 7. **Queue** `python3 pipeline/story.py queue <id> <name>=<date> ...`, commit, push to main. The `record` workflow adds the
    voice (one job per channel, about 7 minutes per Short) and pushes "Record new scripts".
@@ -113,7 +114,7 @@ beats unknown name + unknown story. Compare the two groups in LESSONS.md after t
    10 minutes, free, no reminders, colour above. Update the planned events instead of adding second ones.
 9. **Tell the owner** in one short message: next week's titles by channel, what worked, anything only they can do.
 
-Uploads happen 2 days ahead (`publish.yml`, five timers a day, the main one 12:17 UTC, private until the slot), so a video must be on main,
+Uploads happen 2 days ahead (`publish.yml`, five timers a day, the main one 12:17 UTC; `nudge.yml` starts a run when none began for 7 hours, private until the slot), so a video must be on main,
 recorded, before 12:17 UTC two days before its date. Aim to stay 14 days ahead. A channel posts only while `channels/<id>.json` says `"ready": true`.
 
 ## The News Short (every Monday, all five channels)
