@@ -5,68 +5,882 @@
  "id": "bc-pong-s1",
  "title": "The First HIT Video Game Broke in Days. Too Full of MONEY! #shorts",
  "summary": "In 1972 Atari's first Pong machine stopped working in a bar in Sunnyvale after a few days, because its coin box was so full that no quarter fit in anymore.",
- "tags": ["pong", "atari", "al alcorn", "first video game", "sports games", "gaming history", "true story"],
+ "tags": [
+  "pong",
+  "atari",
+  "al alcorn",
+  "first video game",
+  "sports games",
+  "gaming history",
+  "true story"
+ ],
  "sources": [
   "The bar, the cheap TV, the full coin box, 200,000 for Christmas 1975, the quote (Computer History Museum): https://computerhistory.org/blog/50-years-of-fun-with-pong/"
  ],
- "thumbnail": {"words": [["TOO FULL", "white"], ["OF MONEY!", "yellow"]], "colors": ["#2F7F4A", "#08240F"], "items": [["pongbox", {"x": 120, "y": -265, "s": 0.95, "off": 1, "full": 1}], ["al", {"x": -200, "pose": "omg", "face": "shock"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "TOO FULL",
+    "white"
+   ],
+   [
+    "OF MONEY!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F7F4A",
+   "#08240F"
+  ],
+  "items": [
+   [
+    "pongbox",
+    {
+     "x": 120,
+     "y": -265,
+     "s": 0.95,
+     "off": 1,
+     "full": 1
+    }
+   ],
+   [
+    "al",
+    {
+     "x": -200,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "al": {"base": "man", "c1": "#3A7A5A", "skin": 0, "hairc": 0, "beard": 1, "s": 1.08},
-  "bar": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 5, "tash": 1, "s": 1.06},
-  "cu": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0},
-  "c2": {"base": "man", "c1": "#8E5AD8", "skin": 4, "hairc": 0}
+  "al": {
+   "base": "man",
+   "c1": "#3A7A5A",
+   "skin": 0,
+   "hairc": 0,
+   "beard": 1,
+   "s": 1.08
+  },
+  "bar": {
+   "base": "man",
+   "c1": "#C2322B",
+   "skin": 0,
+   "hairc": 5,
+   "tash": 1,
+   "s": 1.06
+  },
+  "cu": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  },
+  "c2": {
+   "base": "man",
+   "c1": "#8E5AD8",
+   "skin": 4,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This machine broke after just a few days. The reason? It was stuffed with money!", "shots": [
-    {"bg": {"place": "room", "wall": "#7A4A2A", "floor": "#3A2010"}, "hit": "stuffed", "snd": [["cc0:error-buzz-soft", "broke", 0.8], ["cc0:coins-handful-2", "stuffed", 0.9]], "items": [
-     ["pongbox", {"x": 130, "y": 0, "s": 1.1, "off": 1, "full": [["start", 0], ["stuffed", 0], ["end", 1]]}],
-     ["al", {"x": -230, "s": 1.12, "pose": [[0, "think"], ["stuffed", "omg"]], "face": [[0, "worry"], ["stuffed", "shock"]]}],
-     ["text", {"s": "BROKEN?!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "broke", "to": "stuffed"}],
-     ["text", {"s": "$$$!", "x": 0, "y": -1110, "px": 340, "col": "good", "pop": 1, "at": "stuffed"}]]}]},
-  {"type": "toon", "narration": "And it was only a test. For one of the very first video games in the world!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2F7F4A", "#08240F"]}, "snd": [["cc0:beep-short", "test", 0.7], ["cc0:beep-short", "first", 0.7]], "items": [
-     ["pongbox", {"x": 0, "y": 0, "s": 1.3}],
-     ["text", {"s": "JUST A TEST", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "test", "to": "first"}],
-     ["text", {"s": "ONE OF THE FIRST!", "x": 0, "y": -1110, "px": 125, "col": "good", "pop": 1, "at": "first"}]]}]},
-  {"type": "toon", "narration": "Al Alcorn builds a game with two lines and a dot. Table tennis! For the screen, he simply buys a cheap TV in a store. Plus two knobs, and a slot for quarters.", "when": "CALIFORNIA, 1972", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:tick-soft", "lines", 0.7], ["cc0:pop-1", "tv", 0.8], ["cc0:pop-2", "knobs", 0.8], ["cc0:coin-drop", "quarters", 0.9]], "items": [
-     ["al", {"x": -240, "s": 1.1, "pose": [[0, "hold"], ["knobs", "point"]], "face": "focus"}],
-     ["tv", {"x": 170, "y": -60, "s": 0.9, "at": "tv", "to": "knobs", "pop": 1}],
-     ["pongbox", {"x": 170, "y": 0, "s": 1.0, "at": "knobs", "pop": 1}],
-     ["text", {"s": "TABLE TENNIS!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "table", "to": "tv"}],
-     ["text", {"s": "A CHEAP TV", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "tv", "to": "knobs"}],
-     ["text", {"s": "25 CENTS", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "quarters"}]]}]},
-  {"type": "toon", "narration": "They put the box in a bar. And people love it! Everyone wants to hit the dot.", "shots": [
-    {"bg": {"place": "room", "wall": "#7A4A2A", "floor": "#3A2010"}, "snd": [["cc0:beep-short", "love", 0.7], ["cc0:beep-short", "dot", 0.7], ["crowd", "love", 0.4]], "items": [
-     ["pongbox", {"x": 0, "y": 0, "s": 1.05}],
-     ["cu", {"x": -260, "s": 1.06, "pose": [[0, "hold"], ["love", "cheer"]], "face": "happy"}],
-     ["c2", {"x": 260, "s": 1.06, "flip": 1, "pose": [[0, "hold"], ["love", "cheer"]], "face": "happy"}],
-     ["text", {"s": "AGAIN!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "love"}]]}]},
-  {"type": "toon", "narration": "A few days later: nothing works! Alcorn opens it up. And the quarters come rolling out. It was so full that not a single one more would fit!", "shots": [
-    {"bg": {"place": "room", "wall": "#7A4A2A", "floor": "#3A2010"}, "hit": "quarters", "snd": [["cc0:error-1", "nothing", 0.7], ["cc0:click-sharp", "opens", 0.8], ["cc0:coins-handful-2", "quarters", 1]], "items": [
-     ["pongbox", {"x": 130, "y": 0, "s": 1.1, "off": 1, "full": [["start", 0], ["quarters", 0], ["full", 1]]}],
-     ["al", {"x": -230, "s": 1.1, "pose": [[0, "think"], ["quarters", "omg"], ["full", "cheer"]], "face": [[0, "worry"], ["quarters", "shock"], ["full", "happy"]]}],
-     ["bar", {"x": 390, "s": 1.0, "flip": 1, "pose": [[0, "shrug"], ["full", "omg"]], "face": [[0, "worry"], ["full", "shock"]]}],
-     ["text", {"s": "GAME OVER?", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "nothing", "to": "quarters"}],
-     ["text", {"s": "KA-CHING!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "quarters"}]]}]},
-  {"type": "toon", "narration": "The game's name? Pong. And the company? Atari!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#6A3FB0", "#160A30"]}, "hit": ["pong", "atari"], "snd": [["cc0:beep-short", "pong", 0.8], ["cc0:success-2", "atari", 0.8]], "items": [
-     ["pongbox", {"x": 0, "y": 0, "s": 1.2, "to": "company"}],
-     ["al", {"x": 0, "s": 1.16, "at": "company", "pop": 1, "pose": "arms", "face": "happy"}],
-     ["text", {"s": "PONG!", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "pong", "to": "company"}],
-     ["text", {"s": "ATARI!", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "atari"}]]}]},
-  {"type": "toon", "narration": "Three years later, one single store chain orders two hundred thousand of them. For Christmas, for your living room!", "shots": [
-    {"bg": {"place": "room", "wall": "#D8B27A", "floor": "#5A3A1E"}, "hit": "two", "snd": [["cc0:cash-register-cha-ching", "two", 0.8], ["cc0:pop-1", "living", 0.7]], "items": [
-     ["tv", {"x": 0, "y": -60, "s": 1.0}],
-     ["cu", {"x": -270, "s": 1.0, "pose": [[0, "omg"], ["christmas", "cheer"]], "face": [[0, "shock"], ["christmas", "happy"]]}],
-     ["c2", {"x": 270, "s": 1.0, "flip": 1, "pose": [[0, "stand"], ["christmas", "cheer"]], "face": "happy"}],
-     ["text", {"s": "200,000!", "x": 0, "y": -1110, "px": 255, "col": "good", "pop": 1, "at": "two", "to": "living"}],
-     ["text", {"s": "AT HOME!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "living"}]]}]},
-  {"type": "toon", "narration": "And Alcorn's secret? Keep it simple, and fun to play. I'd add one more thing: empty the coin box!", "shots": [
-    {"bg": {"place": "room", "wall": "#7A4A2A", "floor": "#3A2010"}, "hit": "empty", "snd": [["cc0:coin-drop", "empty", 0.8]], "items": [
-     ["al", {"x": -200, "s": 1.14, "pose": [[0, "arms"], ["empty", "point"]], "face": [[0, "happy"], ["empty", "smug"]]}],
-     ["pongbox", {"x": 190, "y": 0, "s": 0.95, "full": [["start", 0], ["empty", 0], ["end", 1]]}],
-     ["text", {"s": "KEEP IT SIMPLE", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "simple", "to": "empty"}],
-     ["text", {"s": "EMPTY IT!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "empty"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This machine broke after just a few days. The reason? It was stuffed with money!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4A2A",
+      "floor": "#3A2010"
+     },
+     "hit": "stuffed",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "broke",
+       0.8
+      ],
+      [
+       "cc0:coins-handful-2",
+       "stuffed",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "pongbox",
+       {
+        "x": 130,
+        "y": 0,
+        "s": 1.1,
+        "off": 1,
+        "full": [
+         [
+          "start",
+          0
+         ],
+         [
+          "stuffed",
+          0
+         ],
+         [
+          "end",
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "al",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "stuffed",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "stuffed",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKEN?!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "broke",
+        "to": "stuffed"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$$$!",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "good",
+        "pop": 1,
+        "at": "stuffed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And it was only a test. For one of the very first video games in the world!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2F7F4A",
+       "#08240F"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:beep-short",
+       "test",
+       0.7
+      ],
+      [
+       "cc0:beep-short",
+       "first",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "pongbox",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.3
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "JUST A TEST",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "test",
+        "to": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONE OF THE FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 125,
+        "col": "good",
+        "pop": 1,
+        "at": "first"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Al Alcorn builds a game with two lines and a dot. Table tennis! For the screen, he simply buys a cheap TV in a store. Plus two knobs, and a slot for quarters.",
+   "when": "CALIFORNIA, 1972",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "lines",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "tv",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "knobs",
+       0.8
+      ],
+      [
+       "cc0:coin-drop",
+       "quarters",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "al",
+       {
+        "x": -240,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "knobs",
+          "point"
+         ]
+        ],
+        "face": "focus"
+       }
+      ],
+      [
+       "tv",
+       {
+        "x": 170,
+        "y": -60,
+        "s": 0.9,
+        "at": "tv",
+        "to": "knobs",
+        "pop": 1
+       }
+      ],
+      [
+       "pongbox",
+       {
+        "x": 170,
+        "y": 0,
+        "s": 1.0,
+        "at": "knobs",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TABLE TENNIS!",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "table",
+        "to": "tv"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A CHEAP TV",
+        "x": 0,
+        "y": -1110,
+        "px": 200,
+        "col": "cap",
+        "pop": 1,
+        "at": "tv",
+        "to": "knobs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "25 CENTS",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "quarters"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "They put the box in a bar. And people love it! Everyone wants to hit the dot.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4A2A",
+      "floor": "#3A2010"
+     },
+     "snd": [
+      [
+       "cc0:beep-short",
+       "love",
+       0.7
+      ],
+      [
+       "cc0:beep-short",
+       "dot",
+       0.7
+      ],
+      [
+       "crowd",
+       "love",
+       0.4
+      ]
+     ],
+     "items": [
+      [
+       "pongbox",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.05
+       }
+      ],
+      [
+       "cu",
+       {
+        "x": -260,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "love",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 260,
+        "s": 1.06,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "love",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AGAIN!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "good",
+        "pop": 1,
+        "at": "love"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A few days later: nothing works! Alcorn opens it up. And the quarters come rolling out. It was so full that not a single one more would fit!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4A2A",
+      "floor": "#3A2010"
+     },
+     "hit": "quarters",
+     "snd": [
+      [
+       "cc0:error-1",
+       "nothing",
+       0.7
+      ],
+      [
+       "cc0:click-sharp",
+       "opens",
+       0.8
+      ],
+      [
+       "cc0:coins-handful-2",
+       "quarters",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "pongbox",
+       {
+        "x": 130,
+        "y": 0,
+        "s": 1.1,
+        "off": 1,
+        "full": [
+         [
+          "start",
+          0
+         ],
+         [
+          "quarters",
+          0
+         ],
+         [
+          "full",
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "al",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "quarters",
+          "omg"
+         ],
+         [
+          "full",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "quarters",
+          "shock"
+         ],
+         [
+          "full",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "bar",
+       {
+        "x": 390,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "full",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "full",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GAME OVER?",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "bad",
+        "pop": 1,
+        "at": "nothing",
+        "to": "quarters"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KA-CHING!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "quarters"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The game's name? Pong. And the company? Atari!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#6A3FB0",
+       "#160A30"
+      ]
+     },
+     "hit": [
+      "pong",
+      "atari"
+     ],
+     "snd": [
+      [
+       "cc0:beep-short",
+       "pong",
+       0.8
+      ],
+      [
+       "cc0:success-2",
+       "atari",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "pongbox",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.2,
+        "to": "company"
+       }
+      ],
+      [
+       "al",
+       {
+        "x": 0,
+        "s": 1.16,
+        "at": "company",
+        "pop": 1,
+        "pose": "arms",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PONG!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "pong",
+        "to": "company"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ATARI!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "atari"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Three years later, one single store chain orders two hundred thousand of them. For Christmas, for your living room!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#D8B27A",
+      "floor": "#5A3A1E"
+     },
+     "hit": "two",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "two",
+       0.8
+      ],
+      [
+       "cc0:pop-1",
+       "living",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "tv",
+       {
+        "x": 0,
+        "y": -60,
+        "s": 1.0
+       }
+      ],
+      [
+       "cu",
+       {
+        "x": -270,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "christmas",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "christmas",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "c2",
+       {
+        "x": 270,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "christmas",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "200,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "good",
+        "pop": 1,
+        "at": "two",
+        "to": "living"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AT HOME!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "living"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And Alcorn's secret? Keep it simple, and fun to play. I'd add one more thing: empty the coin box!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7A4A2A",
+      "floor": "#3A2010"
+     },
+     "hit": "empty",
+     "snd": [
+      [
+       "cc0:coin-drop",
+       "empty",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "al",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "empty",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "empty",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "pongbox",
+       {
+        "x": 190,
+        "y": 0,
+        "s": 0.95,
+        "full": [
+         [
+          "start",
+          0
+         ],
+         [
+          "empty",
+          0
+         ],
+         [
+          "end",
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KEEP IT SIMPLE",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "simple",
+        "to": "empty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EMPTY IT!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "empty"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-pong-s1.couch.mp3",
+  "words": "bc-pong-s1.couch.words.json",
+  "tempo": 1.0
+ }
 }
