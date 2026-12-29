@@ -5,80 +5,986 @@
  "id": "bo-cereal-s1",
  "title": "They Sold CEREAL for $40 a Box. It Kept AIRBNB Alive! #shorts",
  "summary": "In 2008 the founders of Airbnb designed two election cereals, Obama O's and Cap'n McCains, and sold them for 40 dollars a box. About 30,000 dollars came in, and the box helped them win over an investor.",
- "tags": ["airbnb", "cereal", "startup story", "business stories", "funny business", "brian chesky", "true story"],
+ "tags": [
+  "airbnb",
+  "cereal",
+  "startup story",
+  "business stories",
+  "funny business",
+  "brian chesky",
+  "true story"
+ ],
  "sources": [
   "More than 1,000 boxes, 40 dollars, about 30,000 dollars (CNBC): https://www.cnbc.com/2023/04/18/airbnb-ceo-says-he-wooed-first-investors-with-boxes-of-cereal.html",
   "The pitch that went badly, the box, 20,000 dollars for six percent (Fortune): https://fortune.com/2023/04/19/airbnb-ceo-cereal-box-investors-changed-everything-billion-dollar-company/",
   "500 of each cereal, the names, about 75 billion dollars in April 2023 (Benzinga): https://benzinga.com/z/18700895"
  ],
- "thumbnail": {"words": [["$40 CEREAL", "yellow"], ["SAVED THEM!", "white"]], "colors": ["#2F6FD0", "#081C44"], "items": [["f1", {"x": -200, "pose": "hold", "face": "shock"}], ["cereal", {"x": 165, "y": -300, "s": 0.85, "a": "OBAMA|O'S"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "$40 CEREAL",
+    "yellow"
+   ],
+   [
+    "SAVED THEM!",
+    "white"
+   ]
+  ],
+  "colors": [
+   "#2F6FD0",
+   "#081C44"
+  ],
+  "items": [
+   [
+    "f1",
+    {
+     "x": -200,
+     "pose": "hold",
+     "face": "shock"
+    }
+   ],
+   [
+    "cereal",
+    {
+     "x": 165,
+     "y": -300,
+     "s": 0.85,
+     "a": "OBAMA|O'S"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "f1": {"base": "man", "c1": "#E46C55", "skin": 0, "hairc": 3, "s": 1.06},
-  "f2": {"base": "man", "c1": "#3A6A8A", "skin": 0, "hairc": 0, "glasses": 1, "s": 1.02},
-  "iv": {"base": "suit", "c1": "#3A3E4E", "tie": "#F2B632", "hairc": 5, "s": 1.08},
-  "cu": {"base": "woman", "c1": "#E0A92E", "skin": 1, "hairc": 0}
+  "f1": {
+   "base": "man",
+   "c1": "#E46C55",
+   "skin": 0,
+   "hairc": 3,
+   "s": 1.06
+  },
+  "f2": {
+   "base": "man",
+   "c1": "#3A6A8A",
+   "skin": 0,
+   "hairc": 0,
+   "glasses": 1,
+   "s": 1.02
+  },
+  "iv": {
+   "base": "suit",
+   "c1": "#3A3E4E",
+   "tie": "#F2B632",
+   "hairc": 5,
+   "s": 1.08
+  },
+  "cu": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 1,
+   "hairc": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Forty dollars for one box of cereal. And people really buy it!", "shots": [
-    {"bg": {"place": "street"}, "hit": "buy", "snd": [["cc0:cash-register-cha-ching", "buy", 0.9]], "items": [
-     ["cereal", {"x": -190, "y": -20, "s": 1.05, "a": "OBAMA|O'S", "col": "#2F6FD0"}],
-     ["cu", {"x": 220, "s": 1.12, "flip": 1, "pose": [[0, "omg"], ["buy", "cheer"]], "face": [[0, "shock"], ["buy", "happy"]]}],
-     ["text", {"s": "$40?!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "forty", "to": "buy"}],
-     ["text", {"s": "SOLD!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "buy"}]]}]},
-  {"type": "toon", "narration": "The sellers don't even have a cereal company. They have a website that nobody believes in!", "shots": [
-    {"bg": {"place": "den"}, "snd": [["cc0:pop-1", "website", 0.7], ["cc0:error-buzz-soft", "nobody", 0.8]], "items": [
-     ["f1", {"x": -240, "s": 1.08, "pose": [[0, "shrug"], ["nobody", "sad"]], "face": [[0, "smug"], ["nobody", "worry"]]}],
-     ["f2", {"x": 240, "s": 1.08, "flip": 1, "pose": [[0, "arms"], ["nobody", "think"]], "face": [[0, "flat"], ["nobody", "sad"]]}],
-     ["table", {"x": 0, "y": 0, "w": 300, "h": 200}],
-     ["laptop", {"x": 0, "y": -220, "s": 0.8, "words": "0 GUESTS", "px": 54, "at": "website", "pop": 1}],
-     ["text", {"s": "NO COMPANY!", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "don't", "to": "website"}],
-     ["text", {"s": "NOBODY CARES", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "nobody"}]]}]},
-  {"type": "toon", "narration": "Their idea: strangers pay to sleep in your home. Strangers? In my home? The investors shake their heads.", "when": "SAN FRANCISCO, 2008", "shots": [
-    {"bg": {"place": "office"}, "hit": "strangers#2", "snd": [["cc0:question", "strangers#2", 0.8]], "items": [
-     ["iv", {"x": 200, "s": 1.14, "flip": 1, "pose": [[0, "stand"], ["strangers#2", "omg"], ["shake", "cross"]], "face": [[0, "flat"], ["strangers#2", "shock"], ["shake", "angry"]]}],
-     ["f1", {"x": -240, "s": 1.06, "pose": [[0, "point"], ["shake", "sad"]], "face": [[0, "happy"], ["shake", "sad"]]}],
-     ["text", {"s": "STRANGERS?!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "strangers#2", "to": "shake"}],
-     ["text", {"s": "NO THANKS.", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "shake"}]]}]},
-  {"type": "toon", "narration": "But it's an election year. So they invent two cereals. Obama O's, and {Cap'n|Cappen} McCains. One for each side!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#6A4FB0", "#170E30"]}, "hit": "cap'n", "snd": [["cc0:pop-1", "obama", 0.8], ["cc0:pop-2", "cap'n", 0.8]], "items": [
-     ["f1", {"x": -200, "s": 1.1, "pose": "think", "face": "focus", "to": "obama"}],
-     ["f2", {"x": 200, "s": 1.1, "flip": 1, "pose": [[0, "think"], ["two", "up"]], "face": [[0, "focus"], ["two", "happy"]], "to": "obama"}],
-     ["ballot", {"x": 0, "y": 0, "s": 0.9, "to": "obama"}],
-     ["cereal", {"x": -170, "y": -10, "s": 1.12, "a": "OBAMA|O'S", "col": "#2F6FD0", "at": "obama", "pop": 1}],
-     ["cereal", {"x": 170, "y": -10, "s": 1.12, "a": "CAP'N|McCAINS", "col": "#C2322B", "at": "cap'n", "pop": 1}],
-     ["text", {"s": "2 CEREALS", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "two", "to": "obama"}],
-     ["text", {"s": "ONE EACH!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "one"}]]}]},
-  {"type": "toon", "narration": "More than a thousand boxes go out. Thirty thousand dollars come in. They can keep going!", "shots": [
-    {"bg": {"place": "room", "wall": "#7FA8A0", "floor": "#2E4A46"}, "hit": "thirty", "snd": [["cc0:slide-1", "thousand", 0.7], ["cc0:coins-handful-2", "thirty", 0.9]], "items": [
-     ["cereal", {"x": -330, "y": -10, "s": 0.62, "a": "OBAMA|O'S", "col": "#2F6FD0", "at": "more", "to": "thirty"}],
-     ["cereal", {"x": -120, "y": -10, "s": 0.62, "a": "CAP'N|McCAINS", "col": "#C2322B", "at": "thousand", "to": "thirty"}],
-     ["cereal", {"x": 110, "y": -10, "s": 0.62, "a": "OBAMA|O'S", "col": "#2F6FD0", "at": "boxes", "to": "thirty"}],
-     ["cereal", {"x": 320, "y": -10, "s": 0.62, "a": "CAP'N|McCAINS", "col": "#C2322B", "at": "go", "to": "thirty"}],
-     ["moneybag", {"x": 0, "y": 0, "s": 1.2, "at": "thirty", "pop": 1}],
-     ["f1", {"x": -260, "s": 1.08, "pose": "cheer", "face": "happy", "at": "thirty"}],
-     ["f2", {"x": 260, "s": 1.08, "flip": 1, "pose": "cheer", "face": "happy", "at": "thirty"}],
-     ["text", {"s": "1,000 BOXES", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "thousand", "to": "thirty"}],
-     ["text", {"s": "$30,000!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "thirty"}]]}]},
-  {"type": "toon", "narration": "Then they sit in front of a famous investor. He doesn't like the website at all. So they pull out the box!", "shots": [
-    {"bg": {"place": "office"}, "hit": "pull", "snd": [["cc0:whoosh-short", "pull", 0.8]], "items": [
-     ["iv", {"x": 210, "s": 1.14, "flip": 1, "pose": [[0, "cross"], ["box", "think"]], "face": [[0, "flat"], ["doesn't", "angry"], ["box", "shock"]]}],
-     ["f1", {"x": -250, "s": 1.08, "pose": [[0, "stand"], ["pull", "hold"]], "face": [[0, "worry"], ["pull", "smug"]]}],
-     ["cereal", {"x": -60, "y": -440, "s": 0.5, "a": "OBAMA|O'S", "col": "#2F6FD0", "at": "pull", "pop": 1}],
-     ["text", {"s": "BAD IDEA!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "doesn't", "to": "pull"}]]}]},
-  {"type": "toon", "narration": "And he starts to think. If you can sell four-dollar cereal for forty, maybe you can get strangers to share a house!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#E8A03A", "#4A2606"]}, "snd": [["cc0:pencil-write", "think", 0.6], ["cc0:coin-drop", "four-dollar", 0.8], ["cc0:cash-register-cha-ching", "forty", 0.8]], "items": [
-     ["iv", {"x": 0, "s": 1.2, "pose": [[0, "think"], ["maybe", "point"]], "face": [[0, "focus"], ["maybe", "happy"]]}],
-     ["coin", {"x": -290, "y": -560, "s": 1.2, "a": "$4", "at": "four-dollar", "pop": 1}],
-     ["coin", {"x": 290, "y": -560, "s": 1.7, "a": "$40", "at": "forty", "pop": 1}],
-     ["text", {"s": "10 TIMES!", "x": 0, "y": -1110, "px": 255, "col": "good", "pop": 1, "at": "forty", "to": "maybe"}],
-     ["text", {"s": "HMMM...", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "maybe"}]]}]},
-  {"type": "toon", "narration": "He puts in twenty thousand dollars. Fifteen years later, Airbnb is worth about seventy-five billion. Best breakfast ever!", "shots": [
-    {"bg": {"place": "street"}, "hit": "seventy-five", "snd": [["cc0:success-2", "seventy-five", 0.9], ["cc0:pop-2", "best", 0.7]], "items": [
-     ["house", {"x": 230, "y": 0, "s": 1.0, "at": "airbnb", "pop": 1}],
-     ["f1", {"x": -240, "s": 1.14, "pose": [[0, "arms"], ["best", "cheer"]], "face": "happy"}],
-     ["cereal", {"x": 20, "y": -20, "s": 0.55, "a": "OBAMA|O'S", "col": "#2F6FD0", "at": "best", "pop": 1}],
-     ["text", {"s": "$20,000", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "twenty", "to": "airbnb"}],
-     ["text", {"s": "$75 BILLION", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "seventy-five", "to": "best"}],
-     ["text", {"s": "YUMMY!", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "best"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Forty dollars for one box of cereal. And people really buy it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "hit": "buy",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "buy",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cereal",
+       {
+        "x": -190,
+        "y": -20,
+        "s": 1.05,
+        "a": "OBAMA|O'S",
+        "col": "#2F6FD0"
+       }
+      ],
+      [
+       "cu",
+       {
+        "x": 220,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "omg"
+         ],
+         [
+          "buy",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "shock"
+         ],
+         [
+          "buy",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$40?!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "forty",
+        "to": "buy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SOLD!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "buy"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The sellers don't even have a cereal company. They have a website that nobody believes in!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "snd": [
+      [
+       "cc0:pop-1",
+       "website",
+       0.7
+      ],
+      [
+       "cc0:error-buzz-soft",
+       "nobody",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "f1",
+       {
+        "x": -240,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "shrug"
+         ],
+         [
+          "nobody",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "nobody",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 240,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "nobody",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "nobody",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "table",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 300,
+        "h": 200
+       }
+      ],
+      [
+       "laptop",
+       {
+        "x": 0,
+        "y": -220,
+        "s": 0.8,
+        "words": "0 GUESTS",
+        "px": 54,
+        "at": "website",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO COMPANY!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "don't",
+        "to": "website"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOBODY CARES",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "bad",
+        "pop": 1,
+        "at": "nobody"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Their idea: strangers pay to sleep in your home. Strangers? In my home? The investors shake their heads.",
+   "when": "SAN FRANCISCO, 2008",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "strangers#2",
+     "snd": [
+      [
+       "cc0:question",
+       "strangers#2",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "iv",
+       {
+        "x": 200,
+        "s": 1.14,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "strangers#2",
+          "omg"
+         ],
+         [
+          "shake",
+          "cross"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "strangers#2",
+          "shock"
+         ],
+         [
+          "shake",
+          "angry"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -240,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "shake",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "shake",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STRANGERS?!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "strangers#2",
+        "to": "shake"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO THANKS.",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "shake"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But it's an election year. So they invent two cereals. Obama O's, and {Cap'n|Cappen} McCains. One for each side!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#6A4FB0",
+       "#170E30"
+      ]
+     },
+     "hit": "cap'n",
+     "snd": [
+      [
+       "cc0:pop-1",
+       "obama",
+       0.8
+      ],
+      [
+       "cc0:pop-2",
+       "cap'n",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "f1",
+       {
+        "x": -200,
+        "s": 1.1,
+        "pose": "think",
+        "face": "focus",
+        "to": "obama"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 200,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "two",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "happy"
+         ]
+        ],
+        "to": "obama"
+       }
+      ],
+      [
+       "ballot",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 0.9,
+        "to": "obama"
+       }
+      ],
+      [
+       "cereal",
+       {
+        "x": -170,
+        "y": -10,
+        "s": 1.12,
+        "a": "OBAMA|O'S",
+        "col": "#2F6FD0",
+        "at": "obama",
+        "pop": 1
+       }
+      ],
+      [
+       "cereal",
+       {
+        "x": 170,
+        "y": -10,
+        "s": 1.12,
+        "a": "CAP'N|McCAINS",
+        "col": "#C2322B",
+        "at": "cap'n",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 CEREALS",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "obama"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONE EACH!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "good",
+        "pop": 1,
+        "at": "one"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "More than a thousand boxes go out. Thirty thousand dollars come in. They can keep going!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FA8A0",
+      "floor": "#2E4A46"
+     },
+     "hit": "thirty",
+     "snd": [
+      [
+       "cc0:slide-1",
+       "thousand",
+       0.7
+      ],
+      [
+       "cc0:coins-handful-2",
+       "thirty",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "cereal",
+       {
+        "x": -330,
+        "y": -10,
+        "s": 0.62,
+        "a": "OBAMA|O'S",
+        "col": "#2F6FD0",
+        "at": "more",
+        "to": "thirty"
+       }
+      ],
+      [
+       "cereal",
+       {
+        "x": -120,
+        "y": -10,
+        "s": 0.62,
+        "a": "CAP'N|McCAINS",
+        "col": "#C2322B",
+        "at": "thousand",
+        "to": "thirty"
+       }
+      ],
+      [
+       "cereal",
+       {
+        "x": 110,
+        "y": -10,
+        "s": 0.62,
+        "a": "OBAMA|O'S",
+        "col": "#2F6FD0",
+        "at": "boxes",
+        "to": "thirty"
+       }
+      ],
+      [
+       "cereal",
+       {
+        "x": 320,
+        "y": -10,
+        "s": 0.62,
+        "a": "CAP'N|McCAINS",
+        "col": "#C2322B",
+        "at": "go",
+        "to": "thirty"
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.2,
+        "at": "thirty",
+        "pop": 1
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -260,
+        "s": 1.08,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "thirty"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 260,
+        "s": 1.08,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "happy",
+        "at": "thirty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1,000 BOXES",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "thousand",
+        "to": "thirty"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$30,000!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "thirty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then they sit in front of a famous investor. He doesn't like the website at all. So they pull out the box!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "pull",
+     "snd": [
+      [
+       "cc0:whoosh-short",
+       "pull",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "iv",
+       {
+        "x": 210,
+        "s": 1.14,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "box",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "doesn't",
+          "angry"
+         ],
+         [
+          "box",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -250,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "pull",
+          "hold"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "pull",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "cereal",
+       {
+        "x": -60,
+        "y": -440,
+        "s": 0.5,
+        "a": "OBAMA|O'S",
+        "col": "#2F6FD0",
+        "at": "pull",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BAD IDEA!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "doesn't",
+        "to": "pull"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And he starts to think. If you can sell four-dollar cereal for forty, maybe you can get strangers to share a house!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#E8A03A",
+       "#4A2606"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:pencil-write",
+       "think",
+       0.6
+      ],
+      [
+       "cc0:coin-drop",
+       "four-dollar",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "forty",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "iv",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "maybe",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "maybe",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "coin",
+       {
+        "x": -290,
+        "y": -560,
+        "s": 1.2,
+        "a": "$4",
+        "at": "four-dollar",
+        "pop": 1
+       }
+      ],
+      [
+       "coin",
+       {
+        "x": 290,
+        "y": -560,
+        "s": 1.7,
+        "a": "$40",
+        "at": "forty",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 TIMES!",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "good",
+        "pop": 1,
+        "at": "forty",
+        "to": "maybe"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HMMM...",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "maybe"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He puts in twenty thousand dollars. Fifteen years later, Airbnb is worth about seventy-five billion. Best breakfast ever!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "hit": "seventy-five",
+     "snd": [
+      [
+       "cc0:success-2",
+       "seventy-five",
+       0.9
+      ],
+      [
+       "cc0:pop-2",
+       "best",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "house",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.0,
+        "at": "airbnb",
+        "pop": 1
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": -240,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "best",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "cereal",
+       {
+        "x": 20,
+        "y": -20,
+        "s": 0.55,
+        "a": "OBAMA|O'S",
+        "col": "#2F6FD0",
+        "at": "best",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$20,000",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "cap",
+        "pop": 1,
+        "at": "twenty",
+        "to": "airbnb"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$75 BILLION",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "seventy-five",
+        "to": "best"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YUMMY!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "best"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-cereal-s1.boardroom.mp3",
+  "words": "bo-cereal-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
 }
