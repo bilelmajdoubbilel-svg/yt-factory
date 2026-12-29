@@ -1,0 +1,68 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-shelter-s1",
+ "title": "8 Years Old. No HOME. And a New York CHAMPION! #shorts",
+ "summary": "In 2019 an eight-year-old who lived with his family in a homeless shelter in New York won the state chess championship for his age, a year after learning the game. Then strangers gave the family almost $250,000, and they did something nobody expected.",
+ "tags": ["chess", "chess champion", "new york", "good news", "chess stories", "kids chess", "true story"],
+ "sources": [
+  "A year of chess, rating 105 to 1534, 5.5 out of 6, the donations, the apartment and what the family did (ChessBase): https://en.chessbase.com/newsroom/post/homeless-immigrant-family-finds-a-home-thanks-to-chess?page=0"
+ ],
+ "thumbnail": {"words": [["NO HOME.", "white"], ["CHAMPION!", "yellow"]], "colors": ["#2A5A3A", "#06180C"], "items": [["ki", {"x": -140, "y": 40, "s": 0.98, "pose": "cheer", "face": "scream"}], ["trophy", {"x": 215, "y": -330, "s": 1.0}]]},
+ "cast": {
+  "ki": {"base": "kid", "c1": "#C2322B", "skin": 4, "hairc": 1, "hv": 0, "s": 1.1},
+  "te": {"base": "man", "c1": "#3A5A7A", "skin": 1, "hairc": 3, "hv": 1, "glasses": 1},
+  "da": {"base": "man", "c1": "#3FA05A", "skin": 4, "hairc": 1, "hv": 0, "s": 1.08},
+  "mu": {"base": "woman", "c1": "#E0A92E", "skin": 4, "hairc": 1, "hv": 0, "long": 1}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "He's eight years old. His family has no home. And he's just become a New York State chess champion!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A5A3A", "#06180C"]}, "hit": "champion", "one": 1, "snd": [["cc0:downlifter-2s", "no", 0.5], ["cc0:stinger-win-brass", "champion", 0.8]], "items": [
+     ["trophy", {"x": 230, "y": 0, "s": 1.15, "at": "champion", "pop": 1}],
+     ["ki", {"x": -130, "s": 1.3, "pose": [[0, "stand"], ["champion", "cheer"]], "face": [[0, "sad"], ["champion", "scream"]]}],
+     ["text", {"s": "NO HOME", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "no", "to": "champion"}],
+     ["text", {"s": "CHAMPION!", "x": 0, "y": -1110, "px": 230, "col": "good", "pop": 1, "at": "champion"}]]}]},
+  {"type": "toon", "narration": "The family lives in a homeless shelter. And one day at school, a teacher puts a chessboard on the table.", "when": "NEW YORK, 2018", "shots": [
+    {"bg": {"place": "room", "wall": "#7A8A9A", "floor": "#3A424A"}, "one": 1, "snd": [["cc0:pop-2", "chessboard", 0.7]], "items": [
+     ["table", {"x": 60, "y": 0, "w": 360, "h": 230}],
+     ["chessman", {"kind": "k", "x": -50, "y": -245, "s": 0.45}],
+     ["chessman", {"kind": "n", "x": 50, "y": -245, "s": 0.45}],
+     ["chessman", {"kind": "k", "x": 150, "y": -245, "s": 0.45, "col": "b"}],
+     ["ki", {"x": -240, "s": 0.95, "pose": [[0, "down"], ["chessboard", "point"]], "face": [[0, "sad"], ["chessboard", "happy"]]}],
+     ["te", {"x": 330, "s": 1.08, "flip": 1, "pose": "push", "face": "happy", "at": "teacher", "pop": 1}],
+     ["text", {"s": "A SHELTER", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "shelter", "to": "teacher"}],
+     ["text", {"s": "CHESS?", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "chessboard"}]]}]},
+  {"type": "toon", "narration": "His first rating is one hundred and five. That's about as low as it gets! But he plays, and plays. Almost a tournament every week. A year later: over one thousand five hundred.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "one": 1, "snd": [["cc0:error-2", "hundred", 0.6], ["cc0:pop-1", "plays", 0.6], ["cc0:success-1", "thousand", 0.8]], "items": [
+     ["ki", {"x": -170, "s": 1.26, "pose": [[0, "down"], ["plays", "think"], ["year", "cheer"]], "face": [[0, "sad"], ["plays", "focus"], ["year", "happy"]]}],
+     ["stage", {"x": 140, "y": 0, "w": 90, "h": 120, "col": "#C2322B"}],
+     ["stage", {"x": 250, "y": 0, "w": 90, "h": 420, "col": "#F2B632", "at": "plays"}],
+     ["stage", {"x": 360, "y": 0, "w": 90, "h": 820, "col": "#3FA05A", "at": "thousand"}],
+     ["text", {"s": "RATING: 105", "x": 0, "y": -1110, "px": 185, "col": "bad", "pop": 1, "at": "hundred", "to": "plays"}],
+     ["text", {"s": "EVERY WEEK!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "every", "to": "thousand"}],
+     ["text", {"s": "OVER 1500!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "thousand"}]]}]},
+  {"type": "toon", "narration": "Then comes the state championship. Six games. He loses none of them! His trophy is almost as big as he is.", "shots": [
+    {"bg": {"place": "chesshall"}, "one": 1, "snd": [["cc0:success-2", "none", 0.7], ["cc0:stinger-win-brass", "trophy", 0.6]], "items": [
+     ["trophy", {"x": 210, "y": 0, "s": 1.6, "at": "trophy", "pop": 1}],
+     ["ki", {"x": -170, "s": 1.22, "pose": [[0, "think"], ["loses", "cheer"]], "face": [[0, "focus"], ["loses", "scream"]]}],
+     ["text", {"s": "6 GAMES", "x": 0, "y": -1110, "px": 280, "col": "cap", "pop": 1, "at": "six", "to": "loses"}],
+     ["text", {"s": "0 LOSSES!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "none", "to": "trophy"}],
+     ["text", {"s": "SO BIG!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "trophy"}]]}]},
+  {"type": "toon", "narration": "Strangers read his story, and send money. Almost two hundred and fifty thousand dollars! Somebody even lends them an apartment, for free. The family has a home.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#A87A2A", "#2A1804"]}, "hit": "fifty", "one": 1, "snd": [["cc0:pop-1", "money", 0.6], ["cc0:success-bell", "home", 0.8]], "items": [
+     ["moneybag", {"x": 280, "y": 0, "s": 1.2, "at": "money", "pop": 1}],
+     ["da", {"x": -320, "s": 1.06, "pose": [[0, "read"], ["money", "omg"], ["home", "cheer"]], "face": [[0, "flat"], ["money", "shock"], ["home", "happy"]]}],
+     ["mu", {"x": -80, "s": 1.0, "pose": [[0, "stand"], ["money", "omg"], ["home", "cheer"]], "face": [[0, "flat"], ["money", "shock"], ["home", "happy"]]}],
+     ["text", {"s": "$250,000!", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "fifty", "to": "home"}],
+     ["text", {"s": "A HOME!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "home"}]]}]},
+  {"type": "toon", "narration": "And the money? They say: we won't spend a cent on ourselves. It should help other families in need. And that's the best move in the whole story.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A5A3A", "#06180C"]}, "one": 1, "snd": [["cc0:pop-2", "cent", 0.6], ["cc0:success-1", "best", 0.8]], "items": [
+     ["da", {"x": -310, "s": 1.08, "pose": [[0, "push"], ["best", "arms"]], "face": "happy"}],
+     ["mu", {"x": 310, "s": 1.02, "flip": 1, "pose": "arms", "face": "happy"}],
+     ["ki", {"x": 0, "y": 40, "s": 0.9, "pose": [[0, "stand"], ["best", "cheer"]], "face": "happy"}],
+     ["text", {"s": "NOT A CENT!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "cent", "to": "other"}],
+     ["text", {"s": "FOR OTHERS", "x": 0, "y": -1110, "px": 200, "col": "good", "pop": 1, "at": "other", "to": "best"}],
+     ["text", {"s": "BEST MOVE!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "best"}]]}]}
+ ]
+}
