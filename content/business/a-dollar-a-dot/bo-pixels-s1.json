@@ -700,7 +700,7 @@
   },
   {
    "type": "toon",
-   "narration": "Alex is twenty-one. He's going to university, and he needs money for it. So he sells a web page. One dot at a time.",
+   "narration": "Alex is twenty-one. He's going to university, and he needs money for it. So he sells a web page. One dot at a time. A million dots. A dollar each. Buy some, and put your ad there. The first sale takes three days. Then family. Then friends.",
    "shots": [
     {
      "bg": {
@@ -823,14 +823,7 @@
        }
       ]
      ]
-    }
-   ],
-   "when": "ENGLAND, 2005"
-  },
-  {
-   "type": "toon",
-   "narration": "A million dots. A dollar each. Buy some, and put your ad there. The first sale takes three days. Then family. Then friends.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "plain",
@@ -1448,13 +1441,15 @@
         "at": "friends"
        }
       ]
-     ]
+     ],
+     "at": "a#3"
     }
-   ]
+   ],
+   "when": "ENGLAND, 2005"
   },
   {
    "type": "toon",
-   "narration": "And then it explodes. More people look, so more companies buy. More companies buy, so more people look!",
+   "narration": "And then it explodes. More people look, so more companies buy. More companies buy, so more people look! Then a message. From blackmailers! Pay five thousand dollars, or we take your page down. He doesn't pay. So they do it. Now they want fifty thousand!",
    "shots": [
     {
      "bg": {
@@ -1619,13 +1614,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "Then a message. From blackmailers! Pay five thousand dollars, or we take your page down. He doesn't pay. So they do it. Now they want fifty thousand!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "dark"
@@ -1740,13 +1729,14 @@
         "at": "fifty"
        }
       ]
-     ]
+     ],
+     "at": "then#2"
     }
    ]
   },
   {
    "type": "toon",
-   "narration": "Still no! Even the FBI looks for them. A week later, he's back. And the last thousand dots? Thirty-eight thousand dollars!",
+   "narration": "Still no! Even the FBI looks for them. A week later, he's back. And the last thousand dots? Thirty-eight thousand dollars! University? He quits after one term. Later he starts an app, that helps you sleep. Value: two billion. First he sold dots. Then he sold silence!",
    "shots": [
     {
      "bg": {
@@ -1893,13 +1883,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "University? He quits after one term. Later he starts an app, that helps you sleep. Value: two billion. First he sold dots. Then he sold silence!",
-   "shots": [
+    },
     {
      "bg": {
       "place": "street",
@@ -1939,7 +1923,7 @@
           "hold"
          ],
          [
-          "dots",
+          "dots#2",
           "up"
          ],
          [
@@ -1971,7 +1955,7 @@
         "z": 0.5,
         "s": "ZZZ",
         "at": "app",
-        "to": "dots",
+        "to": "dots#2",
         "pop": 1
        }
       ],
@@ -1998,7 +1982,7 @@
         "col": "good",
         "pop": 1,
         "at": "two",
-        "to": "dots"
+        "to": "dots#2"
        }
       ],
       [
@@ -2013,7 +1997,8 @@
         "at": "silence"
        }
       ]
-     ]
+     ],
+     "at": "university"
     }
    ]
   }
@@ -2022,5 +2007,6 @@
   "audio": "bo-pixels-s1.boardroom.mp3",
   "words": "bo-pixels-s1.boardroom.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 4
 }

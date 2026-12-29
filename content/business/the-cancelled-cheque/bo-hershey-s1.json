@@ -5,66 +5,1675 @@
  "id": "bo-hershey-s1",
  "title": "The CHOCOLATE King Paid for the TITANIC. He Never Boarded! #shorts",
  "summary": "In December 1911 Milton Hershey wrote a 300 dollar check to the Titanic's shipping line. Business called him home early and he took another ship. The check still exists, and so does what he built afterwards.",
- "tags": ["hershey", "titanic", "milton hershey", "chocolate", "history", "business stories", "true story"],
+ "tags": [
+  "hershey",
+  "titanic",
+  "milton hershey",
+  "chocolate",
+  "history",
+  "business stories",
+  "true story"
+ ],
  "sources": [
   "The 300 dollar check of 18 December 1911, the deposit, the liner Amerika and its iceberg warning, home on 7 April 1912, the hotel, the theater and the arena of the 1930s (Hershey Community Archives): https://hersheyarchives.org/?p=9032"
  ],
- "thumbnail": {"words": [["HE PAID FOR", "white"], ["THE TITANIC", "yellow"]], "colors": ["#1E3A5E", "#060E1E"], "items": [["mh", {"x": -140, "s": 0.92, "pose": "think", "face": "worry"}], ["ship", {"x": 250, "y": -430, "s": 0.8}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "HE PAID FOR",
+    "white"
+   ],
+   [
+    "THE TITANIC",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#1E3A5E",
+   "#060E1E"
+  ],
+  "items": [
+   [
+    "mh",
+    {
+     "x": -140,
+     "s": 0.92,
+     "pose": "think",
+     "face": "worry"
+    }
+   ],
+   [
+    "ship",
+    {
+     "x": 250,
+     "y": -430,
+     "s": 0.8
+    }
+   ]
+  ]
+ },
  "cast": {
-  "mh": {"base": "suit", "c1": "#6A3A22", "tie": "#F4E6C8", "skin": 0, "hairc": 5, "hv": 0, "tash": 1, "s": 1.1},
-  "wi": {"base": "woman", "c1": "#7A5AA8", "skin": 0, "hairc": 0, "hv": 0, "long": 0},
-  "se": {"base": "suit", "c1": "#26305E", "tie": "#F4F6FB", "skin": 0, "hairc": 0, "hv": 0}
+  "mh": {
+   "base": "suit",
+   "c1": "#6A3A22",
+   "tie": "#F4E6C8",
+   "skin": 0,
+   "hairc": 5,
+   "hv": 0,
+   "tash": 1,
+   "s": 1.1
+  },
+  "wi": {
+   "base": "woman",
+   "c1": "#7A5AA8",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "long": 0
+  },
+  "se": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#F4F6FB",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "The king of chocolate pays for a trip, on the Titanic. And he never gets on.", "shots": [
-    {"bg": {"place": "sea", "time": "dusk"}, "one": 1, "snd": [["cc0:pop-1", "chocolate", 0.7], ["cc0:stinger-serious-low", "never", 0.7]], "items": [
-     ["ship", {"x": 230, "y": -200, "s": 1.15}],
-     ["mh", {"x": -230, "y": 40, "s": 1.12, "pose": [[0, "stand"], ["never", "think"]], "face": [[0, "happy"], ["never", "worry"]]}],
-     ["choco", {"x": -40, "y": -420, "s": 0.6, "at": "chocolate", "to": "titanic", "pop": 1}],
-     ["text", {"s": "TITANIC", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "titanic", "to": "never"}],
-     ["text", {"s": "NEVER ON IT", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "never"}]]}]},
-  {"type": "toon", "narration": "Milton Hershey is spending the winter in France, with his wife. For the trip home, he wants something special: the biggest, newest ship in the world.", "when": "FRANCE, DECEMBER 1911", "shots": [
-    {"bg": {"place": "street", "time": "day"}, "one": 1, "snd": [["cc0:paper-shuffle", "ship", 0.7]], "items": [
-     ["mh", {"x": -190, "s": 1.12, "pose": [[0, "arms"], ["wants", "point"]], "face": "happy"}],
-     ["wi", {"x": 130, "s": 1.02, "flip": 1, "pose": [[0, "stand"], ["wants", "up"]], "face": "happy"}],
-     ["paper", {"x": 330, "y": -430, "z": 0.6, "head": "NEW SHIP", "at": "ship", "pop": 1}],
-     ["text", {"s": "MR. HERSHEY", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "hershey", "to": "biggest"}],
-     ["text", {"s": "THE BIGGEST!", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "biggest"}]]}]},
-  {"type": "toon", "narration": "So he writes a check. Three hundred dollars, to the shipping line. Probably the deposit, for a first class room.", "shots": [
-    {"bg": {"place": "office"}, "hit": "three", "one": 1, "snd": [["cc0:page-turn", "check", 0.7], ["cc0:stamp-thud", "three", 0.7]], "items": [
-     ["mh", {"x": -230, "s": 1.12, "pose": [[0, "read"], ["first", "up"]], "face": [[0, "focus"], ["first", "happy"]]}],
-     ["group", {"x": 170, "y": -430, "s": 1.0, "items": [["stage", {"x": 0, "y": 150, "w": 640, "h": 300, "col": "#F4EFD8"}], ["stage", {"x": 0, "y": 60, "w": 540, "h": 90, "col": "#DDE8C8"}], ["text", {"s": "DEC 18, 1911", "x": 0, "y": -85, "px": 56, "col": "#5A6470", "sw": 0, "pop": 0}], ["text", {"s": "$300", "x": 0, "y": 16, "px": 84, "col": "#1E6B34", "sw": 0, "pop": 0}], ["stage", {"x": -150, "y": 120, "w": 200, "h": 8, "col": "#5A6470"}], ["stage", {"x": 170, "y": 120, "w": 160, "h": 8, "col": "#5A6470"}]], "at": "check", "pop": 1}],
-     ["text", {"s": "$300", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "three", "to": "first"}],
-     ["text", {"s": "FIRST CLASS", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "first"}]]}]},
-  {"type": "toon", "narration": "But then, business! They need him back home. Earlier. So he takes another ship. And on the seventh of April, he's home.", "shots": [
-    {"bg": {"place": "sea", "time": "day"}, "one": 1, "snd": [["cc0:paper-shuffle", "back", 0.7], ["cc0:success-chime", "home#2", 0.7]], "items": [
-     ["ship", {"x": [["start", -500], ["another", -300], ["end", 420]], "y": -190, "s": 0.85}],
-     ["mh", {"x": -200, "y": 40, "s": 1.12, "pose": [[0, "think"], ["takes", "walk"], ["home#2", "cheer"]], "face": [[0, "worry"], ["home#2", "happy"]]}],
-     ["paper", {"x": 200, "y": -420, "z": 0.62, "head": "COME BACK!", "at": "back", "to": "another", "pop": 1}],
-     ["text", {"s": "EARLIER?!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "earlier", "to": "another"}],
-     ["text", {"s": "OTHER SHIP", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "another", "to": "home#2"}],
-     ["text", {"s": "HOME!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "home#2"}]]}]},
-  {"type": "toon", "narration": "Three days later, the Titanic leaves. And that other ship? It's the one that later sends a warning: two big icebergs.", "shots": [
-    {"bg": {"place": "sea", "time": "night", "empty": 1}, "one": 1, "snd": [["cc0:stinger-serious-low", "warning", 0.7]], "items": [
-     ["ship", {"x": [["start", -330], ["end", -130]], "y": -190, "s": 0.95}],
-     ["group", {"x": 330, "y": -185, "s": 1.25, "items": [["patch", {"x": 0, "y": 0, "w": 1, "h": 1, "col": "#DDF0FA"}], ["patch", {"x": -90, "y": 0, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -82, "y": -19, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -75, "y": -38, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -68, "y": -56, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -60, "y": -75, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -52, "y": -94, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -45, "y": -112, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -38, "y": -131, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -30, "y": -150, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -20, "y": -132, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -10, "y": -114, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": 0, "y": -96, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": 10, "y": -78, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": 20, "y": -60, "w": 56, "h": 56, "col": "#26232F"}], ["patch", {"x": -90, "y": 0, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -82, "y": -19, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -75, "y": -38, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -68, "y": -56, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -60, "y": -75, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -52, "y": -94, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -45, "y": -112, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -38, "y": -131, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -30, "y": -150, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -20, "y": -132, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": -10, "y": -114, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": 0, "y": -96, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": 10, "y": -78, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": 20, "y": -60, "w": 46, "h": 46, "col": "#DDF0FA"}], ["patch", {"x": 20, "y": 0, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 30, "y": -20, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 40, "y": -40, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 50, "y": -60, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 60, "y": -80, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 70, "y": -100, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 78, "y": -80, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 86, "y": -60, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 94, "y": -40, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 102, "y": -20, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 110, "y": 0, "w": 50, "h": 50, "col": "#26232F"}], ["patch", {"x": 20, "y": 0, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 30, "y": -20, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 40, "y": -40, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 50, "y": -60, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 60, "y": -80, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 70, "y": -100, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 78, "y": -80, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 86, "y": -60, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 94, "y": -40, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 102, "y": -20, "w": 40, "h": 40, "col": "#F4FBFF"}], ["patch", {"x": 110, "y": 0, "w": 40, "h": 40, "col": "#F4FBFF"}]], "at": "icebergs"}],
-     ["text", {"s": "APRIL 10", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "three", "to": "warning"}],
-     ["text", {"s": "WARNING!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "warning"}]]}]},
-  {"type": "toon", "narration": "The rest, the whole world knows. His check still exists. And with the years he got? He builds a hotel, a theater, a sports arena. And in the worst crisis, that gives six hundred people work.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#6A3A22", "#241008"]}, "one": 1, "snd": [["cc0:page-turn", "check", 0.6], ["cc0:pop-1", "hotel", 0.7], ["cc0:pop-2", "theater", 0.7], ["cc0:pop-1", "arena", 0.7]], "items": [
-     ["group", {"x": 0, "y": -560, "s": 1.25, "items": [["stage", {"x": 0, "y": 150, "w": 640, "h": 300, "col": "#F4EFD8"}], ["stage", {"x": 0, "y": 60, "w": 540, "h": 90, "col": "#DDE8C8"}], ["text", {"s": "DEC 18, 1911", "x": 0, "y": -85, "px": 56, "col": "#5A6470", "sw": 0, "pop": 0}], ["text", {"s": "$300", "x": 0, "y": 16, "px": 84, "col": "#1E6B34", "sw": 0, "pop": 0}], ["stage", {"x": -150, "y": 120, "w": 200, "h": 8, "col": "#5A6470"}], ["stage", {"x": 170, "y": 120, "w": 160, "h": 8, "col": "#5A6470"}]], "at": "check", "to": "years", "pop": 1}],
-     ["group", {"x": -290, "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 250, "h": 560, "col": "#C98A5A"}], ["stage", {"x": 0, "y": -560, "w": 280, "h": 34, "col": "#F4E6C8"}], ["stage", {"x": -66, "y": -90, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -90, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": -66, "y": -240, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -240, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": -66, "y": -390, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -390, "w": 56, "h": 86, "col": "#FFE9A8"}]], "at": "hotel", "pop": 1}],
-     ["group", {"x": 20, "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 250, "h": 420, "col": "#D8453A"}], ["stage", {"x": 0, "y": -420, "w": 280, "h": 34, "col": "#F4E6C8"}], ["stage", {"x": -66, "y": -90, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -90, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": -66, "y": -240, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -240, "w": 56, "h": 86, "col": "#FFE9A8"}]], "at": "theater", "pop": 1}],
-     ["group", {"x": 320, "y": 0, "s": 1, "items": [["stage", {"x": 0, "y": 0, "w": 250, "h": 480, "col": "#3A8AC8"}], ["stage", {"x": 0, "y": -480, "w": 280, "h": 34, "col": "#F4E6C8"}], ["stage", {"x": -66, "y": -90, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -90, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": -66, "y": -240, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -240, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": -66, "y": -390, "w": 56, "h": 86, "col": "#FFE9A8"}], ["stage", {"x": 66, "y": -390, "w": 56, "h": 86, "col": "#FFE9A8"}]], "at": "arena", "pop": 1}],
-     ["mh", {"x": 0, "y": 70, "s": 1.0, "pose": [[0, "stand"], ["hotel", "arms"], ["work", "cheer"]], "face": [[0, "flat"], ["hotel", "happy"]], "at": "years"}],
-     ["text", {"s": "STILL HERE!", "x": 0, "y": -1110, "px": 210, "col": "cap", "pop": 1, "at": "exists", "to": "years"}],
-     ["text", {"s": "HE BUILDS!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "builds", "to": "six"}],
-     ["text", {"s": "600 JOBS!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "six"}]]}]},
-  {"type": "toon", "narration": "A boring appointment can be the best luck of your life.", "shots": [
-    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:success-bell", "luck", 0.7]], "items": [
-     ["mh", {"x": -130, "s": 1.16, "pose": [[0, "think"], ["luck", "up"]], "face": [[0, "flat"], ["luck", "happy"]]}],
-     ["calendar", {"x": 260, "y": -420, "s": 0.8, "top": "APRIL", "big": "6"}],
-     ["text", {"s": "BORING?", "x": 0, "y": -1110, "px": 270, "col": "cap", "pop": 1, "at": "boring", "to": "luck"}],
-     ["text", {"s": "LUCKY!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "luck"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "The king of chocolate pays for a trip, on the Titanic. And he never gets on.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "time": "dusk"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "chocolate",
+       0.7
+      ],
+      [
+       "cc0:stinger-serious-low",
+       "never",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ship",
+       {
+        "x": 230,
+        "y": -200,
+        "s": 1.15
+       }
+      ],
+      [
+       "mh",
+       {
+        "x": -230,
+        "y": 40,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "never",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "never",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "choco",
+       {
+        "x": -40,
+        "y": -420,
+        "s": 0.6,
+        "at": "chocolate",
+        "to": "titanic",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TITANIC",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "titanic",
+        "to": "never"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER ON IT",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Milton Hershey is spending the winter in France, with his wife. For the trip home, he wants something special: the biggest, newest ship in the world.",
+   "when": "FRANCE, DECEMBER 1911",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "day"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:paper-shuffle",
+       "ship",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "mh",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "wants",
+          "point"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "wi",
+       {
+        "x": 130,
+        "s": 1.02,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "wants",
+          "up"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 330,
+        "y": -430,
+        "z": 0.6,
+        "head": "NEW SHIP",
+        "at": "ship",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MR. HERSHEY",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "hershey",
+        "to": "biggest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE BIGGEST!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "cap",
+        "pop": 1,
+        "at": "biggest"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So he writes a check. Three hundred dollars, to the shipping line. Probably the deposit, for a first class room. But then, business! They need him back home. Earlier. So he takes another ship. And on the seventh of April, he's home.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "three",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:page-turn",
+       "check",
+       0.7
+      ],
+      [
+       "cc0:stamp-thud",
+       "three",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "mh",
+       {
+        "x": -230,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "read"
+         ],
+         [
+          "first",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "first",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 170,
+        "y": -430,
+        "s": 1.0,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 150,
+           "w": 640,
+           "h": 300,
+           "col": "#F4EFD8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 60,
+           "w": 540,
+           "h": 90,
+           "col": "#DDE8C8"
+          }
+         ],
+         [
+          "text",
+          {
+           "s": "DEC 18, 1911",
+           "x": 0,
+           "y": -85,
+           "px": 56,
+           "col": "#5A6470",
+           "sw": 0,
+           "pop": 0
+          }
+         ],
+         [
+          "text",
+          {
+           "s": "$300",
+           "x": 0,
+           "y": 16,
+           "px": 84,
+           "col": "#1E6B34",
+           "sw": 0,
+           "pop": 0
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -150,
+           "y": 120,
+           "w": 200,
+           "h": 8,
+           "col": "#5A6470"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 170,
+           "y": 120,
+           "w": 160,
+           "h": 8,
+           "col": "#5A6470"
+          }
+         ]
+        ],
+        "at": "check",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$300",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "three",
+        "to": "first"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FIRST CLASS",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "first"
+       }
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "sea",
+      "time": "day"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:paper-shuffle",
+       "back",
+       0.7
+      ],
+      [
+       "cc0:success-chime",
+       "home#2",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ship",
+       {
+        "x": [
+         [
+          "start",
+          -500
+         ],
+         [
+          "another",
+          -300
+         ],
+         [
+          "end",
+          420
+         ]
+        ],
+        "y": -190,
+        "s": 0.85
+       }
+      ],
+      [
+       "mh",
+       {
+        "x": -200,
+        "y": 40,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "takes",
+          "walk"
+         ],
+         [
+          "home#2",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "home#2",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "paper",
+       {
+        "x": 200,
+        "y": -420,
+        "z": 0.62,
+        "head": "COME BACK!",
+        "at": "back",
+        "to": "another",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "EARLIER?!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "earlier",
+        "to": "another"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "OTHER SHIP",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "another",
+        "to": "home#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HOME!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "home#2"
+       }
+      ]
+     ],
+     "at": "but"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Three days later, the Titanic leaves. And that other ship? It's the one that later sends a warning: two big icebergs.",
+   "shots": [
+    {
+     "bg": {
+      "place": "sea",
+      "time": "night",
+      "empty": 1
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:stinger-serious-low",
+       "warning",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ship",
+       {
+        "x": [
+         [
+          "start",
+          -330
+         ],
+         [
+          "end",
+          -130
+         ]
+        ],
+        "y": -190,
+        "s": 0.95
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 330,
+        "y": -185,
+        "s": 1.25,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 1,
+           "h": 1,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -90,
+           "y": 0,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -82,
+           "y": -19,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -75,
+           "y": -38,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -68,
+           "y": -56,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -60,
+           "y": -75,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -52,
+           "y": -94,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -45,
+           "y": -112,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -38,
+           "y": -131,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -30,
+           "y": -150,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -20,
+           "y": -132,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -10,
+           "y": -114,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -96,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 10,
+           "y": -78,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 20,
+           "y": -60,
+           "w": 56,
+           "h": 56,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -90,
+           "y": 0,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -82,
+           "y": -19,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -75,
+           "y": -38,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -68,
+           "y": -56,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -60,
+           "y": -75,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -52,
+           "y": -94,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -45,
+           "y": -112,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -38,
+           "y": -131,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -30,
+           "y": -150,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -20,
+           "y": -132,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -10,
+           "y": -114,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -96,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 10,
+           "y": -78,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 20,
+           "y": -60,
+           "w": 46,
+           "h": 46,
+           "col": "#DDF0FA"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 20,
+           "y": 0,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 30,
+           "y": -20,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 40,
+           "y": -40,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 50,
+           "y": -60,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 60,
+           "y": -80,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 70,
+           "y": -100,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 78,
+           "y": -80,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 86,
+           "y": -60,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 94,
+           "y": -40,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 102,
+           "y": -20,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 110,
+           "y": 0,
+           "w": 50,
+           "h": 50,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 20,
+           "y": 0,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 30,
+           "y": -20,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 40,
+           "y": -40,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 50,
+           "y": -60,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 60,
+           "y": -80,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 70,
+           "y": -100,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 78,
+           "y": -80,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 86,
+           "y": -60,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 94,
+           "y": -40,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 102,
+           "y": -20,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 110,
+           "y": 0,
+           "w": 40,
+           "h": 40,
+           "col": "#F4FBFF"
+          }
+         ]
+        ],
+        "at": "icebergs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "APRIL 10",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "three",
+        "to": "warning"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WARNING!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "bad",
+        "pop": 1,
+        "at": "warning"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The rest, the whole world knows. His check still exists. And with the years he got? He builds a hotel, a theater, a sports arena. And in the worst crisis, that gives six hundred people work.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#6A3A22",
+       "#241008"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:page-turn",
+       "check",
+       0.6
+      ],
+      [
+       "cc0:pop-1",
+       "hotel",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "theater",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "arena",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 0,
+        "y": -560,
+        "s": 1.25,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 150,
+           "w": 640,
+           "h": 300,
+           "col": "#F4EFD8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 60,
+           "w": 540,
+           "h": 90,
+           "col": "#DDE8C8"
+          }
+         ],
+         [
+          "text",
+          {
+           "s": "DEC 18, 1911",
+           "x": 0,
+           "y": -85,
+           "px": 56,
+           "col": "#5A6470",
+           "sw": 0,
+           "pop": 0
+          }
+         ],
+         [
+          "text",
+          {
+           "s": "$300",
+           "x": 0,
+           "y": 16,
+           "px": 84,
+           "col": "#1E6B34",
+           "sw": 0,
+           "pop": 0
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -150,
+           "y": 120,
+           "w": 200,
+           "h": 8,
+           "col": "#5A6470"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 170,
+           "y": 120,
+           "w": 160,
+           "h": 8,
+           "col": "#5A6470"
+          }
+         ]
+        ],
+        "at": "check",
+        "to": "years",
+        "pop": 1
+       }
+      ],
+      [
+       "group",
+       {
+        "x": -290,
+        "y": 0,
+        "s": 1,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 250,
+           "h": 560,
+           "col": "#C98A5A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -560,
+           "w": 280,
+           "h": 34,
+           "col": "#F4E6C8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -90,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -90,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -240,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -240,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -390,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -390,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ]
+        ],
+        "at": "hotel",
+        "pop": 1
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 20,
+        "y": 0,
+        "s": 1,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 250,
+           "h": 420,
+           "col": "#D8453A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -420,
+           "w": 280,
+           "h": 34,
+           "col": "#F4E6C8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -90,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -90,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -240,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -240,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ]
+        ],
+        "at": "theater",
+        "pop": 1
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 320,
+        "y": 0,
+        "s": 1,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 250,
+           "h": 480,
+           "col": "#3A8AC8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -480,
+           "w": 280,
+           "h": 34,
+           "col": "#F4E6C8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -90,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -90,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -240,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -240,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": -66,
+           "y": -390,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 66,
+           "y": -390,
+           "w": 56,
+           "h": 86,
+           "col": "#FFE9A8"
+          }
+         ]
+        ],
+        "at": "arena",
+        "pop": 1
+       }
+      ],
+      [
+       "mh",
+       {
+        "x": 0,
+        "y": 70,
+        "s": 1.0,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hotel",
+          "arms"
+         ],
+         [
+          "work",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "hotel",
+          "happy"
+         ]
+        ],
+        "at": "years"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "STILL HERE!",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "cap",
+        "pop": 1,
+        "at": "exists",
+        "to": "years"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE BUILDS!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "cap",
+        "pop": 1,
+        "at": "builds",
+        "to": "six"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "600 JOBS!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "six"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A boring appointment can be the best luck of your life.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-bell",
+       "luck",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "mh",
+       {
+        "x": -130,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "luck",
+          "up"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "luck",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "calendar",
+       {
+        "x": 260,
+        "y": -420,
+        "s": 0.8,
+        "top": "APRIL",
+        "big": "6"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BORING?",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "cap",
+        "pop": 1,
+        "at": "boring",
+        "to": "luck"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LUCKY!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "luck"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-hershey-s1.boardroom.mp3",
+  "words": "bo-hershey-s1.boardroom.words.json",
+  "tempo": 1.0
+ },
+ "shape": 6
 }

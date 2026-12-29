@@ -513,7 +513,7 @@
   },
   {
    "type": "toon",
-   "narration": "The singer laughs, too. One of the two still plays on the album. So: I'll share mine with him!",
+   "narration": "The singer laughs, too. One of the two still plays on the album. So: I'll share mine with him! And then, in November, the album comes out. Oh, no.",
    "shots": [
     {
      "bg": {
@@ -621,13 +621,7 @@
        }
       ]
      ]
-    }
-   ]
-  },
-  {
-   "type": "toon",
-   "narration": "And then, in November, the album comes out. Oh, no.",
-   "shots": [
+    },
     {
      "bg": {
       "place": "office"
@@ -636,7 +630,7 @@
      "snd": [
       [
        "cc0:stinger-energetic-hit",
-       "album",
+       "album#2",
        0.7
       ],
       [
@@ -680,7 +674,7 @@
         "y": -560,
         "size": 150,
         "label": "#D8453A",
-        "at": "album",
+        "at": "album#2",
         "pop": 1
        }
       ],
@@ -709,7 +703,8 @@
         "at": "oh"
        }
       ]
-     ]
+     ],
+     "at": "and"
     }
    ]
   },
@@ -1038,5 +1033,6 @@
   "audio": "bo-pepper-s1.boardroom.mp3",
   "words": "bo-pepper-s1.boardroom.words.json",
   "tempo": 1.0
- }
+ },
+ "shape": 6
 }
