@@ -5,67 +5,843 @@
  "id": "bc-pablo-s1",
  "title": "The Smallest Kid Is SECRETLY the Best. They Built Him That Way! #shorts",
  "summary": "Backyard Baseball let you pick a team from 30 neighborhood kids. The makers had seen a movie in which a small boy with little English is never picked. So they made that kid, Pablo Sanchez, the best player and told nobody.",
- "tags": ["backyard baseball", "pablo sanchez", "retro games", "baseball games", "90s games", "sports games", "true story"],
+ "tags": [
+  "backyard baseball",
+  "pablo sanchez",
+  "retro games",
+  "baseball games",
+  "90s games",
+  "sports games",
+  "true story"
+ ],
  "sources": [
   "The movie, the kid who might not be picked, the little secret, more popular than Cal Ripken Jr. (Game Developer): https://gamedeveloper.com/design/life-of-pablo-charting-the-rise-of-i-backyard-baseball-s-i-best-player"
  ],
- "thumbnail": {"words": [["TOO SMALL?", "white"], ["HE'S THE BEST!", "yellow"]], "colors": ["#2A7A3A", "#06200C"], "items": [["b1", {"x": -140, "s": 0.98, "pose": "omg", "face": "shock"}], ["pa", {"x": 172, "y": -300, "s": 0.5, "pose": "cheer", "face": "happy"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "TOO SMALL?",
+    "white"
+   ],
+   [
+    "HE'S THE BEST!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2A7A3A",
+   "#06200C"
+  ],
+  "items": [
+   [
+    "b1",
+    {
+     "x": -140,
+     "s": 0.98,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "pa",
+    {
+     "x": 172,
+     "y": -300,
+     "s": 0.5,
+     "pose": "cheer",
+     "face": "happy"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "pa": {"base": "kid", "c1": "#C2622A", "skin": 2, "hairc": 1, "hv": 0, "leg": "#4A5A6A", "s": 0.72},
-  "b1": {"base": "kid", "c1": "#2F6FD0", "skin": 0, "hairc": 2, "hv": 0, "s": 0.98},
-  "b2": {"base": "kid", "c1": "#3FA05A", "skin": 4, "hairc": 1, "hv": 0, "s": 0.94},
-  "g1": {"base": "kid", "c1": "#8E5AD8", "skin": 1, "hairc": 0, "hv": 0, "long": 2, "s": 0.92},
-  "d1": {"base": "man", "c1": "#3A5A7A", "skin": 0, "hairc": 0, "hv": 0, "glasses": 1, "s": 1.1},
-  "d2": {"base": "man", "c1": "#7A4A8A", "skin": 1, "hairc": 3, "hv": 0, "beard": 1, "s": 1.08}
+  "pa": {
+   "base": "kid",
+   "c1": "#C2622A",
+   "skin": 2,
+   "hairc": 1,
+   "hv": 0,
+   "leg": "#4A5A6A",
+   "s": 0.72
+  },
+  "b1": {
+   "base": "kid",
+   "c1": "#2F6FD0",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "s": 0.98
+  },
+  "b2": {
+   "base": "kid",
+   "c1": "#3FA05A",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 0,
+   "s": 0.94
+  },
+  "g1": {
+   "base": "kid",
+   "c1": "#8E5AD8",
+   "skin": 1,
+   "hairc": 0,
+   "hv": 0,
+   "long": 2,
+   "s": 0.92
+  },
+  "d1": {
+   "base": "man",
+   "c1": "#3A5A7A",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "glasses": 1,
+   "s": 1.1
+  },
+  "d2": {
+   "base": "man",
+   "c1": "#7A4A8A",
+   "skin": 1,
+   "hairc": 3,
+   "hv": 0,
+   "beard": 1,
+   "s": 1.08
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "You're picking your baseball team. And nobody wants the smallest kid. Big mistake. Huge!", "shots": [
-    {"bg": {"place": "diamond"}, "hit": "mistake", "one": 1, "snd": [["cc0:error-1", "smallest", 0.6], ["crack", "mistake", 1]], "items": [
-     ["b1", {"x": -330, "s": 1.0, "pose": "arms", "face": "smug"}],
-     ["b2", {"x": -110, "s": 1.0, "pose": "arms", "face": "smug"}],
-     ["g1", {"x": 110, "s": 1.0, "pose": "arms", "face": "smug"}],
-     ["pa", {"x": 335, "s": 0.72, "flip": 1, "pose": [[0, "sad"], ["mistake", "bat"]], "face": [[0, "sad"], ["mistake", "focus"]]}],
-     ["text", {"s": "TOO SMALL...", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "smallest", "to": "mistake"}],
-     ["text", {"s": "BIG MISTAKE!", "x": 0, "y": -1110, "px": 180, "col": "bad", "pop": 1, "at": "mistake"}]]}]},
-  {"type": "toon", "narration": "The game's called Backyard Baseball. No pros, just thirty kids from the neighborhood. Big ones. Fast ones. And Pablo Sanchez. Tiny! And he only speaks Spanish.", "when": "THE 1990S", "shots": [
-    {"bg": {"place": "street"}, "one": 1, "snd": [["cc0:pop-1", "big", 0.7], ["cc0:pop-1", "fast", 0.7], ["cc0:pop-2", "pablo", 0.7]], "items": [
-     ["b1", {"x": -280, "s": 1.05, "at": "big", "pop": 1, "pose": "arms", "face": "smug"}],
-     ["g1", {"x": -60, "s": 1.05, "at": "fast", "pop": 1, "pose": "run", "face": "happy"}],
-     ["pa", {"x": 230, "s": 0.72, "flip": 1, "at": "pablo", "pop": 1, "pose": "wave", "face": "shy"}],
-     ["text", {"s": "30 KIDS!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "thirty", "to": "big"}],
-     ["text", {"s": "BIG!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "big", "to": "fast"}],
-     ["text", {"s": "FAST!", "x": 0, "y": -1110, "px": 310, "col": "cap", "pop": 1, "at": "fast", "to": "pablo"}],
-     ["text", {"s": "PABLO?", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "pablo", "to": "tiny"}],
-     ["text", {"s": "SO TINY!", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "tiny"}]]}]},
-  {"type": "toon", "narration": "So kids all over America think: him? No way! Until he comes up to bat. Gone! Next time: gone! He runs like the wind, too.", "shots": [
-    {"bg": {"place": "diamond"}, "hit": "gone", "one": 1, "snd": [["crack", "gone", 1], ["crack", "gone#2", 1], ["cc0:whoosh-short", "runs", 0.8]], "items": [
-     ["pa", {"x": -160, "s": 1.12, "pose": [[0, "bat"], ["gone", "follow"], ["next", "bat"], ["gone#2", "follow"], ["runs", "run"]], "face": [[0, "focus"], ["gone", "happy"]]}],
-     ["ball", {"kind": "baseball", "size": 36, "x": [["bat", 420], ["gone", 60], ["gone+.7", 420]], "y": [["bat", -420], ["gone", -430], ["gone+.7", -1250]], "at": "bat", "to": "next"}],
-     ["ball", {"kind": "baseball", "size": 36, "x": [["next", 420], ["gone#2", 60], ["gone#2+.7", 420]], "y": [["next", -420], ["gone#2", -430], ["gone#2+.7", -1250]], "at": "next", "to": "runs"}],
-     ["text", {"s": "HIM?!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "him", "to": "bat"}],
-     ["text", {"s": "GONE!", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "gone", "to": "next"}],
-     ["text", {"s": "GONE!!", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "gone#2", "to": "runs"}],
-     ["text", {"s": "AND FAST!", "x": 0, "y": -1110, "px": 240, "col": "good", "pop": 1, "at": "runs"}]]}]},
-  {"type": "toon", "narration": "And that's no accident! The makers had seen an old baseball movie, with a small boy who never gets picked. Maybe because he hardly speaks English.", "shots": [
-    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:switch-1", "movie", 0.7], ["cc0:error-1", "never", 0.6]], "items": [
-     ["d1", {"x": -270, "s": 1.08, "pose": [[0, "arms"], ["never", "sad"]], "face": [[0, "happy"], ["never", "sad"]]}],
-     ["screen", {"x": 150, "y": -700, "w": 420, "h": 280, "at": "movie", "pop": 1}],
-     ["pa", {"x": 150, "y": 0, "s": 0.75, "at": "small", "pop": 1, "pose": "sad", "face": "sad"}],
-     ["text", {"s": "NO ACCIDENT!", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "accident", "to": "movie"}],
-     ["text", {"s": "NEVER PICKED", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "never"}]]}]},
-  {"type": "toon", "narration": "So they say: in our game, he's the best of them all. And we won't tell anybody. That's our little secret!", "shots": [
-    {"bg": {"place": "office"}, "one": 1, "snd": [["cc0:success-bell", "best", 0.7], ["cc0:pop-2", "secret", 0.7]], "items": [
-     ["d1", {"x": -230, "s": 1.1, "pose": [[0, "point"], ["secret", "arms"]], "face": [[0, "happy"], ["secret", "smug"]]}],
-     ["d2", {"x": 230, "s": 1.08, "flip": 1, "pose": [[0, "think"], ["secret", "cheer"]], "face": "happy"}],
-     ["text", {"s": "HE'S THE BEST", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "best", "to": "secret"}],
-     ["text", {"s": "SHHH!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "secret"}]]}]},
-  {"type": "toon", "narration": "But try hiding something from kids! Later, there were real superstars in the game. And who did everybody talk about? Pablo! So the next time you pick a team: small one first.", "shots": [
-    {"bg": {"place": "diamond"}, "hit": "pablo", "one": 1, "snd": [["crowd", "pablo", 0.6], ["cc0:success-chime", "small", 0.7]], "items": [
-     ["b1", {"x": -310, "s": 1.05, "pose": "cheer", "face": "scream"}],
-     ["g1", {"x": 310, "s": 1.05, "flip": 1, "pose": "cheer", "face": "scream"}],
-     ["pa", {"x": 0, "s": 0.78, "at": "pablo", "pop": 1, "pose": "cheer", "face": "happy"}],
-     ["text", {"s": "REAL STARS?", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "superstars", "to": "pablo"}],
-     ["text", {"s": "PABLO!!", "x": 0, "y": -1110, "px": 290, "col": "good", "pop": 1, "at": "pablo", "to": "small"}],
-     ["text", {"s": "SMALL ONE FIRST!", "x": 0, "y": -1110, "px": 145, "col": "good", "pop": 1, "at": "small"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "You're picking your baseball team. And nobody wants the smallest kid. Big mistake. Huge!",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond"
+     },
+     "hit": "mistake",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-1",
+       "smallest",
+       0.6
+      ],
+      [
+       "crack",
+       "mistake",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "b1",
+       {
+        "x": -330,
+        "s": 1.0,
+        "pose": "arms",
+        "face": "smug"
+       }
+      ],
+      [
+       "b2",
+       {
+        "x": -110,
+        "s": 1.0,
+        "pose": "arms",
+        "face": "smug"
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": 110,
+        "s": 1.0,
+        "pose": "arms",
+        "face": "smug"
+       }
+      ],
+      [
+       "pa",
+       {
+        "x": 335,
+        "s": 0.72,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "mistake",
+          "bat"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "mistake",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TOO SMALL...",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "cap",
+        "pop": 1,
+        "at": "smallest",
+        "to": "mistake"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BIG MISTAKE!",
+        "x": 0,
+        "y": -1110,
+        "px": 180,
+        "col": "bad",
+        "pop": 1,
+        "at": "mistake"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The game's called Backyard Baseball. No pros, just thirty kids from the neighborhood. Big ones. Fast ones. And Pablo Sanchez. Tiny! And he only speaks Spanish.",
+   "when": "THE 1990S",
+   "shots": [
+    {
+     "bg": {
+      "place": "street"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "big",
+       0.7
+      ],
+      [
+       "cc0:pop-1",
+       "fast",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "pablo",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "b1",
+       {
+        "x": -280,
+        "s": 1.05,
+        "at": "big",
+        "pop": 1,
+        "pose": "arms",
+        "face": "smug"
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -60,
+        "s": 1.05,
+        "at": "fast",
+        "pop": 1,
+        "pose": "run",
+        "face": "happy"
+       }
+      ],
+      [
+       "pa",
+       {
+        "x": 230,
+        "s": 0.72,
+        "flip": 1,
+        "at": "pablo",
+        "pop": 1,
+        "pose": "wave",
+        "face": "shy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "30 KIDS!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "thirty",
+        "to": "big"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BIG!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "big",
+        "to": "fast"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FAST!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "cap",
+        "pop": 1,
+        "at": "fast",
+        "to": "pablo"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PABLO?",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "pablo",
+        "to": "tiny"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO TINY!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "cap",
+        "pop": 1,
+        "at": "tiny"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So kids all over America think: him? No way! Until he comes up to bat. Gone! Next time: gone! He runs like the wind, too.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond"
+     },
+     "hit": "gone",
+     "one": 1,
+     "snd": [
+      [
+       "crack",
+       "gone",
+       1
+      ],
+      [
+       "crack",
+       "gone#2",
+       1
+      ],
+      [
+       "cc0:whoosh-short",
+       "runs",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "pa",
+       {
+        "x": -160,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "bat"
+         ],
+         [
+          "gone",
+          "follow"
+         ],
+         [
+          "next",
+          "bat"
+         ],
+         [
+          "gone#2",
+          "follow"
+         ],
+         [
+          "runs",
+          "run"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "gone",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 36,
+        "x": [
+         [
+          "bat",
+          420
+         ],
+         [
+          "gone",
+          60
+         ],
+         [
+          "gone+.7",
+          420
+         ]
+        ],
+        "y": [
+         [
+          "bat",
+          -420
+         ],
+         [
+          "gone",
+          -430
+         ],
+         [
+          "gone+.7",
+          -1250
+         ]
+        ],
+        "at": "bat",
+        "to": "next"
+       }
+      ],
+      [
+       "ball",
+       {
+        "kind": "baseball",
+        "size": 36,
+        "x": [
+         [
+          "next",
+          420
+         ],
+         [
+          "gone#2",
+          60
+         ],
+         [
+          "gone#2+.7",
+          420
+         ]
+        ],
+        "y": [
+         [
+          "next",
+          -420
+         ],
+         [
+          "gone#2",
+          -430
+         ],
+         [
+          "gone#2+.7",
+          -1250
+         ]
+        ],
+        "at": "next",
+        "to": "runs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HIM?!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "him",
+        "to": "bat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "gone",
+        "to": "next"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GONE!!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "gone#2",
+        "to": "runs"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AND FAST!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "good",
+        "pop": 1,
+        "at": "runs"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And that's no accident! The makers had seen an old baseball movie, with a small boy who never gets picked. Maybe because he hardly speaks English.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#8A6A4A",
+      "floor": "#3A2618"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:switch-1",
+       "movie",
+       0.7
+      ],
+      [
+       "cc0:error-1",
+       "never",
+       0.6
+      ]
+     ],
+     "items": [
+      [
+       "d1",
+       {
+        "x": -270,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "never",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "never",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "screen",
+       {
+        "x": 150,
+        "y": -700,
+        "w": 420,
+        "h": 280,
+        "at": "movie",
+        "pop": 1
+       }
+      ],
+      [
+       "pa",
+       {
+        "x": 150,
+        "y": 0,
+        "s": 0.75,
+        "at": "small",
+        "pop": 1,
+        "pose": "sad",
+        "face": "sad"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO ACCIDENT!",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "cap",
+        "pop": 1,
+        "at": "accident",
+        "to": "movie"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NEVER PICKED",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "never"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So they say: in our game, he's the best of them all. And we won't tell anybody. That's our little secret!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-bell",
+       "best",
+       0.7
+      ],
+      [
+       "cc0:pop-2",
+       "secret",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "d1",
+       {
+        "x": -230,
+        "s": 1.1,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "secret",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "secret",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "d2",
+       {
+        "x": 230,
+        "s": 1.08,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "secret",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HE'S THE BEST",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "good",
+        "pop": 1,
+        "at": "best",
+        "to": "secret"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SHHH!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "secret"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But try hiding something from kids! Later, there were real superstars in the game. And who did everybody talk about? Pablo! So the next time you pick a team: small one first.",
+   "shots": [
+    {
+     "bg": {
+      "place": "diamond"
+     },
+     "hit": "pablo",
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "pablo",
+       0.6
+      ],
+      [
+       "cc0:success-chime",
+       "small",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "b1",
+       {
+        "x": -310,
+        "s": 1.05,
+        "pose": "cheer",
+        "face": "scream"
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": 310,
+        "s": 1.05,
+        "flip": 1,
+        "pose": "cheer",
+        "face": "scream"
+       }
+      ],
+      [
+       "pa",
+       {
+        "x": 0,
+        "s": 0.78,
+        "at": "pablo",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "REAL STARS?",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "superstars",
+        "to": "pablo"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PABLO!!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "good",
+        "pop": 1,
+        "at": "pablo",
+        "to": "small"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SMALL ONE FIRST!",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "good",
+        "pop": 1,
+        "at": "small"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-pablo-s1.couch.mp3",
+  "words": "bc-pablo-s1.couch.words.json",
+  "tempo": 1.0
+ },
+ "shape": 6
 }

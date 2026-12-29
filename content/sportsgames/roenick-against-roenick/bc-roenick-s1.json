@@ -5,60 +5,841 @@
  "id": "bc-roenick-s1",
  "title": "He's UNBEATABLE in This Game. His Own SON Beats Him! #shorts",
  "summary": "Jeremy Roenick is the most feared player in NHL 94, partly because of a coding mistake that made light players hit like heavy ones. Groups of friends banned him. When he plays as himself against his son, he loses.",
- "tags": ["jeremy roenick", "nhl 94", "sega genesis", "hockey games", "swingers", "sports games", "true story"],
+ "tags": [
+  "jeremy roenick",
+  "nhl 94",
+  "sega genesis",
+  "hockey games",
+  "swingers",
+  "sports games",
+  "true story"
+ ],
  "sources": [
   "The weight bug, the house rules, Swingers, his son: Oh, he does (Puck Junk): https://puckjunk.com/2018/10/25/interview-jeremy-roenick-on-nhl-94/",
   "Seemingly scored on every shot, my claim to fame (NHL.com): https://www.nhl.com/news/nhl-94-enduring-popularity-25-years-later-301326816"
  ],
- "thumbnail": {"words": [["UNBEATABLE?", "white"], ["ASK HIS SON!", "yellow"]], "colors": ["#2F5FA8", "#061634"], "items": [["jc", {"x": -140, "s": 0.9, "pose": "omg", "face": "shock"}], ["gamepad", {"x": 205, "y": -420, "s": 0.95}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "UNBEATABLE?",
+    "white"
+   ],
+   [
+    "ASK HIS SON!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#2F5FA8",
+   "#061634"
+  ],
+  "items": [
+   [
+    "jc",
+    {
+     "x": -140,
+     "s": 0.9,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "gamepad",
+    {
+     "x": 205,
+     "y": -420,
+     "s": 0.95
+    }
+   ]
+  ]
+ },
  "cast": {
-  "jr": {"base": "hk-red", "num": "27", "skin": 0, "hairc": 0, "s": 1.14},
-  "jc": {"base": "man", "c1": "#C2322B", "skin": 0, "hairc": 0, "hv": 0, "leg": "#3A3E4E", "s": 1.14},
-  "so": {"base": "man", "c1": "#2F6FD0", "skin": 0, "hairc": 3, "hv": 0, "s": 1.02},
-  "f1": {"base": "man", "c1": "#3FA05A", "skin": 0, "hairc": 1, "hv": 0, "s": 1.06},
-  "f2": {"base": "man", "c1": "#E0A92E", "skin": 4, "hairc": 1, "hv": 0},
-  "go": {"base": "goalie-blue", "s": 1.04},
-  "op": {"base": "hk-white", "num": "4", "s": 1.1}
+  "jr": {
+   "base": "hk-red",
+   "num": "27",
+   "skin": 0,
+   "hairc": 0,
+   "s": 1.14
+  },
+  "jc": {
+   "base": "man",
+   "c1": "#C2322B",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "leg": "#3A3E4E",
+   "s": 1.14
+  },
+  "so": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "skin": 0,
+   "hairc": 3,
+   "hv": 0,
+   "s": 1.02
+  },
+  "f1": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 0,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.06
+  },
+  "f2": {
+   "base": "man",
+   "c1": "#E0A92E",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 0
+  },
+  "go": {
+   "base": "goalie-blue",
+   "s": 1.04
+  },
+  "op": {
+   "base": "hk-white",
+   "num": "4",
+   "s": 1.1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "In this hockey game, nobody can stop him. So he plays as himself. And loses... to his own son!", "shots": [
-    {"bg": {"place": "den"}, "hit": "loses", "one": 1, "snd": [["cc0:beep-short", "himself", 0.6], ["cc0:error-3", "loses", 0.8]], "items": [
-     ["group", {"x": 260, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "win"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["jc", {"x": -290, "s": 1.04, "pose": [[0, "grab"], ["loses", "omg"]], "face": [[0, "smug"], ["loses", "shock"]]}],
-     ["so", {"x": -50, "s": 1.02, "pose": [[0, "grab"], ["son", "cheer"]], "face": [[0, "focus"], ["son", "happy"]]}],
-     ["text", {"s": "PLAYS HIMSELF", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "himself", "to": "loses"}],
-     ["text", {"s": "LOST?!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "loses"}]]}]},
-  {"type": "toon", "narration": "Every kid in the nineties knows the trick. Take Jeremy Roenick, shoot, goal! Shoot, goal! It's so unfair that friends make a rule: nobody's allowed to pick Roenick.", "when": "NHL 94", "shots": [
-    {"bg": {"place": "rink"}, "hit": "goal#2", "one": 1, "snd": [["puck", "shoot", 1], ["puck", "shoot#2", 1], ["crowd", "goal#2", 0.6], ["whistle", "rule", 0.7]], "items": [
-     ["jr", {"x": -190, "s": 1.12, "pose": [[0, "skate"], ["shoot", "slap"], ["shoot#2", "slap"], ["rule", "shrug"]], "face": [[0, "focus"], ["rule", "shock"]]}],
-     ["go", {"x": 270, "s": 1.0, "flip": 1, "pose": [[0, "goalie"], ["goal#2", "sad"]]}],
-     ["text", {"s": "GOAL!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "goal", "to": "shoot#2"}],
-     ["text", {"s": "GOAL!!", "x": 0, "y": -1110, "px": 320, "col": "good", "pop": 1, "at": "goal#2", "to": "rule"}],
-     ["text", {"s": "BANNED!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "allowed"}]]}]},
-  {"type": "toon", "narration": "But why's he so good in there? On paper, ten players are better than him! It's a mistake in the code. Light players are hard to knock over, and heavy ones fly. And Roenick's light. And fast. So he turns into a wrecking ball!", "shots": [
-    {"bg": {"place": "rink"}, "hit": "wrecking+.4", "one": 1, "snd": [["cc0:question", "why's", 0.6], ["cc0:error-2", "mistake", 0.7], ["cc0:dry-thud", "wrecking+.4", 1]], "items": [
-     ["jr", {"x": [["start", -300], ["wrecking", -300], ["wrecking+.4", 20]], "s": 1.08, "pose": [[0, "arms"], ["wrecking", "skate"]], "face": [[0, "smug"], ["wrecking", "focus"]]}],
-     ["op", {"x": 230, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["wrecking+.4", "lie"]]}],
-     ["text", {"s": "WHY?", "x": 0, "y": -1110, "px": 340, "col": "cap", "pop": 1, "at": "why's", "to": "ten"}],
-     ["text", {"s": "10 ARE BETTER?!", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "ten", "to": "mistake"}],
-     ["text", {"s": "A MISTAKE!", "x": 0, "y": -1110, "px": 215, "col": "bad", "pop": 1, "at": "mistake", "to": "light"}],
-     ["text", {"s": "LIGHT = STRONG", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "light", "to": "wrecking"}],
-     ["text", {"s": "BOOM!", "x": 0, "y": -1110, "px": 330, "col": "bad", "pop": 1, "at": "wrecking"}]]}]},
-  {"type": "toon", "narration": "A few years later, he's watching a movie. And suddenly, the guys on the screen are playing the game, and raving about him. He had no idea!", "when": "1996", "shots": [
-    {"bg": {"place": "dark"}, "one": 1, "snd": [["cc0:pop-2", "suddenly", 0.7], ["cc0:success-1", "raving", 0.7]], "items": [
-     ["screen", {"x": 170, "y": -690, "w": 480, "h": 330}],
-     ["f1", {"x": 80, "y": -540, "s": 0.34, "at": "guys", "pop": 1, "pose": "grab", "face": "happy"}],
-     ["f2", {"x": 250, "y": -540, "s": 0.34, "at": "guys", "pop": 1, "pose": "cheer", "face": "happy"}],
-     ["jc", {"x": -220, "s": 1.08, "pose": [[0, "stand"], ["raving", "omg"]], "face": [[0, "flat"], ["raving", "shock"]]}],
-     ["text", {"s": "HEY, THAT'S ME!", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "raving"}]]}]},
-  {"type": "toon", "narration": "He scored more than five hundred goals in real life. But what do fans talk to him about the most? The video game! And at home? He picks Roenick. And who wins? He says: oh, he does.", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["crowd", "goals", 0.5], ["cc0:question", "wins", 0.6], ["cc0:stinger-pizzicato-short", "does", 0.8]], "items": [
-     ["group", {"x": 260, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "GOAL!"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["jc", {"x": -290, "s": 1.04, "pose": [[0, "arms"], ["fans", "shrug"], ["picks", "grab"], ["does", "sad"]], "face": [[0, "smug"], ["fans", "flat"], ["picks", "focus"], ["does", "tired"]]}],
-     ["so", {"x": -50, "s": 1.02, "at": "home", "pop": 1, "pose": [["home", "grab"], ["does", "cheer"]], "face": [["home", "focus"], ["does", "smug"]]}],
-     ["text", {"s": "500+ GOALS!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "five", "to": "fans"}],
-     ["text", {"s": "THE GAME!", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "video", "to": "home"}],
-     ["text", {"s": "AND WHO WINS?", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "wins", "to": "does"}],
-     ["text", {"s": "THE KID!", "x": 0, "y": -1110, "px": 270, "col": "good", "pop": 1, "at": "does"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "In this hockey game, nobody can stop him. So he plays as himself. And loses... to his own son!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "loses",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:beep-short",
+       "himself",
+       0.6
+      ],
+      [
+       "cc0:error-3",
+       "loses",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 0.98,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "s": 0.86,
+           "show": "win"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "jc",
+       {
+        "x": -290,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "loses",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "loses",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "so",
+       {
+        "x": -50,
+        "s": 1.02,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "son",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "son",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLAYS HIMSELF",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "himself",
+        "to": "loses"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LOST?!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "bad",
+        "pop": 1,
+        "at": "loses"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Every kid in the nineties knows the trick. Take Jeremy Roenick, shoot, goal! Shoot, goal! It's so unfair that friends make a rule: nobody's allowed to pick Roenick.",
+   "when": "NHL 94",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "hit": "goal#2",
+     "one": 1,
+     "snd": [
+      [
+       "puck",
+       "shoot",
+       1
+      ],
+      [
+       "puck",
+       "shoot#2",
+       1
+      ],
+      [
+       "crowd",
+       "goal#2",
+       0.6
+      ],
+      [
+       "whistle",
+       "rule",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "jr",
+       {
+        "x": -190,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "skate"
+         ],
+         [
+          "shoot",
+          "slap"
+         ],
+         [
+          "shoot#2",
+          "slap"
+         ],
+         [
+          "rule",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "rule",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "go",
+       {
+        "x": 270,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "goalie"
+         ],
+         [
+          "goal#2",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "goal",
+        "to": "shoot#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "GOAL!!",
+        "x": 0,
+        "y": -1110,
+        "px": 320,
+        "col": "good",
+        "pop": 1,
+        "at": "goal#2",
+        "to": "rule"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BANNED!",
+        "x": 0,
+        "y": -1110,
+        "px": 280,
+        "col": "bad",
+        "pop": 1,
+        "at": "allowed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But why's he so good in there? On paper, ten players are better than him! It's a mistake in the code. Light players are hard to knock over, and heavy ones fly. And Roenick's light. And fast. So he turns into a wrecking ball!",
+   "shots": [
+    {
+     "bg": {
+      "place": "rink"
+     },
+     "hit": "wrecking+.4",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:question",
+       "why's",
+       0.6
+      ],
+      [
+       "cc0:error-2",
+       "mistake",
+       0.7
+      ],
+      [
+       "cc0:dry-thud",
+       "wrecking+.4",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "jr",
+       {
+        "x": [
+         [
+          "start",
+          -300
+         ],
+         [
+          "wrecking",
+          -300
+         ],
+         [
+          "wrecking+.4",
+          20
+         ]
+        ],
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "wrecking",
+          "skate"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "wrecking",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "op",
+       {
+        "x": 230,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "wrecking+.4",
+          "lie"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WHY?",
+        "x": 0,
+        "y": -1110,
+        "px": 340,
+        "col": "cap",
+        "pop": 1,
+        "at": "why's",
+        "to": "ten"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "10 ARE BETTER?!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "ten",
+        "to": "mistake"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "A MISTAKE!",
+        "x": 0,
+        "y": -1110,
+        "px": 215,
+        "col": "bad",
+        "pop": 1,
+        "at": "mistake",
+        "to": "light"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LIGHT = STRONG",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "light",
+        "to": "wrecking"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BOOM!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "bad",
+        "pop": 1,
+        "at": "wrecking"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A few years later, he's watching a movie. And suddenly, the guys on the screen are playing the game, and raving about him. He had no idea!",
+   "when": "1996",
+   "shots": [
+    {
+     "bg": {
+      "place": "dark"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-2",
+       "suddenly",
+       0.7
+      ],
+      [
+       "cc0:success-1",
+       "raving",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "screen",
+       {
+        "x": 170,
+        "y": -690,
+        "w": 480,
+        "h": 330
+       }
+      ],
+      [
+       "f1",
+       {
+        "x": 80,
+        "y": -540,
+        "s": 0.34,
+        "at": "guys",
+        "pop": 1,
+        "pose": "grab",
+        "face": "happy"
+       }
+      ],
+      [
+       "f2",
+       {
+        "x": 250,
+        "y": -540,
+        "s": 0.34,
+        "at": "guys",
+        "pop": 1,
+        "pose": "cheer",
+        "face": "happy"
+       }
+      ],
+      [
+       "jc",
+       {
+        "x": -220,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "raving",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "raving",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HEY, THAT'S ME!",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "raving"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "He scored more than five hundred goals in real life. But what do fans talk to him about the most? The video game! And at home? He picks Roenick. And who wins? He says: oh, he does.",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "crowd",
+       "goals",
+       0.5
+      ],
+      [
+       "cc0:question",
+       "wins",
+       0.6
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "does",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 260,
+        "y": 0,
+        "s": 0.98,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "GOAL!"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "jc",
+       {
+        "x": -290,
+        "s": 1.04,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "fans",
+          "shrug"
+         ],
+         [
+          "picks",
+          "grab"
+         ],
+         [
+          "does",
+          "sad"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "fans",
+          "flat"
+         ],
+         [
+          "picks",
+          "focus"
+         ],
+         [
+          "does",
+          "tired"
+         ]
+        ]
+       }
+      ],
+      [
+       "so",
+       {
+        "x": -50,
+        "s": 1.02,
+        "at": "home",
+        "pop": 1,
+        "pose": [
+         [
+          "home",
+          "grab"
+         ],
+         [
+          "does",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          "home",
+          "focus"
+         ],
+         [
+          "does",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "500+ GOALS!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "cap",
+        "pop": 1,
+        "at": "five",
+        "to": "fans"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE GAME!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "video",
+        "to": "home"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "AND WHO WINS?",
+        "x": 0,
+        "y": -1110,
+        "px": 165,
+        "col": "cap",
+        "pop": 1,
+        "at": "wins",
+        "to": "does"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "THE KID!",
+        "x": 0,
+        "y": -1110,
+        "px": 270,
+        "col": "good",
+        "pop": 1,
+        "at": "does"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-roenick-s1.couch.mp3",
+  "words": "bc-roenick-s1.couch.words.json",
+  "tempo": 1.0
+ },
+ "shape": 5
 }
