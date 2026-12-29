@@ -1,0 +1,71 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-code-s1",
+ "title": "Chess Players RUSH Home. To Crack a SECRET Code! #shorts",
+ "summary": "When war began in September 1939, three of England's best chess players left the Olympiad in Buenos Aires unfinished. Soon they worked at Bletchley Park, and one of them carried a letter to Winston Churchill himself.",
+ "tags": ["bletchley park", "enigma", "alan turing", "hugh alexander", "stuart milner-barry", "chess", "chess stories", "true story"],
+ "sources": [
+  "The unfinished Olympiad, Hut 6, the letter of 21 October 1941 and Churchill's answer (Wikipedia, Stuart Milner-Barry): https://en.wikipedia.org/wiki/Stuart_Milner-Barry",
+  "Two-time British champion, Naval Enigma with Turing, then head of the codebreakers (GCHQ): https://www.gchq.gov.uk/information/hugh-alexander",
+  "The journey home and the chess club of the codebreakers (Bletchley Chess Club history): https://www.chess.com/blog/simaginfan/bletchley-chess-club-more-than-just-chess-history"
+ ],
+ "thumbnail": {"words": [["CHESS TEAM", "white"], ["CRACKS CODE!", "yellow"]], "colors": ["#3A4A3A", "#0A140A"], "items": [["mi", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["chessman", {"kind": "n", "x": 205, "y": -330, "s": 1.5}]]},
+ "cast": {
+  "al": {"base": "suit", "c1": "#5A6A7A", "tie": "#C2322B", "hairc": 0, "hv": 0, "s": 1.1},
+  "mi": {"base": "suit", "c1": "#7A5A3A", "tie": "#3A5A6A", "hairc": 3, "hv": 0, "glasses": 1, "s": 1.06},
+  "go": {"base": "suit", "c1": "#3A4A3A", "tie": "#E0A92E", "hairc": 1, "hv": 0, "tash": 1},
+  "ch": {"base": "suit", "c1": "#26232F", "tie": "#3A5A8A", "hairc": 5, "hv": 0, "fat": 1, "s": 1.02}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Three chess players race home. They've got to crack the most secret code in the world!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A5A3A", "#06180C"]}, "hit": "secret", "one": 1, "snd": [["cc0:whoosh-reverse-1s", "race", 0.6], ["cc0:alert-soft", "secret", 0.7]], "items": [
+     ["al", {"x": -290, "s": 1.04, "pose": "run", "face": "focus"}],
+     ["mi", {"x": 0, "s": 1.04, "pose": "run", "face": [[0, "focus"], ["secret", "shock"]]}],
+     ["go", {"x": 290, "s": 1.04, "pose": "run", "face": "focus"}],
+     ["text", {"s": "RUN!", "x": 0, "y": -1110, "px": 350, "col": "bad", "pop": 1, "at": "race", "to": "secret"}],
+     ["text", {"s": "SECRET CODE!", "x": 0, "y": -1110, "px": 180, "col": "cap", "pop": 1, "at": "secret"}]]}]},
+  {"type": "toon", "narration": "At the Chess Olympiad in Argentina, the news arrives: war in Europe! The English team leaves in the middle of the tournament, and takes a ship home.", "when": "BUENOS AIRES, SEPTEMBER 1939", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "war", "one": 1, "snd": [["cc0:stinger-serious-low", "war", 0.7], ["cc0:pop-1", "ship", 0.7]], "items": [
+     ["table", {"x": 0, "y": 0, "w": 340, "h": 235, "to": "ship"}],
+     ["chessman", {"kind": "k", "x": -60, "y": -250, "s": 0.5, "to": "ship"}],
+     ["chessman", {"kind": "k", "x": 60, "y": -250, "s": 0.5, "col": "b", "to": "ship"}],
+     ["al", {"x": -290, "s": 1.08, "pose": [[0, "think"], ["news", "omg"]], "face": [[0, "focus"], ["news", "shock"]]}],
+     ["mi", {"x": 290, "s": 1.06, "flip": 1, "pose": [[0, "arms"], ["news", "omg"]], "face": [[0, "happy"], ["news", "worry"]]}],
+     ["ship", {"x": 0, "y": 0, "s": 0.62, "at": "ship", "pop": 1}],
+     ["text", {"s": "WAR!", "x": 0, "y": -1110, "px": 340, "col": "bad", "pop": 1, "at": "war", "to": "leaves"}],
+     ["text", {"s": "WE'RE LEAVING!", "x": 0, "y": -1110, "px": 160, "col": "cap", "pop": 1, "at": "leaves"}]]}]},
+  {"type": "toon", "narration": "There's a secret house in England: Bletchley Park. The Germans use a code machine called Enigma. And who's good at puzzles with millions of moves? Chess players!", "shots": [
+    {"bg": {"place": "room", "wall": "#7A5A3A", "floor": "#2E1E10"}, "one": 1, "snd": [["cc0:question", "enigma", 0.6], ["cc0:success-1", "chess", 0.7]], "items": [
+     ["manor", {"x": 0, "y": 0, "s": 0.8, "to": "germans"}],
+     ["table", {"x": 170, "y": 0, "w": 320, "h": 235, "at": "germans"}],
+     ["keyboard", {"x": 170, "y": -250, "s": 0.8, "at": "germans", "pop": 1}],
+     ["al", {"x": -230, "s": 1.12, "pose": [["germans", "read"], ["chess", "arms"]], "face": [["germans", "focus"], ["chess", "smug"]], "at": "germans"}],
+     ["text", {"s": "TOP SECRET!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "secret", "to": "enigma"}],
+     ["text", {"s": "ENIGMA", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "enigma", "to": "chess"}],
+     ["text", {"s": "THAT'S US!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "chess"}]]}]},
+  {"type": "toon", "narration": "They crack message after message, together with Alan Turing. But they need more people, and nobody's listening! So they write a letter. Straight to Winston Churchill!", "when": "OCTOBER 1941", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "hit": "churchill", "one": 1, "snd": [["cc0:success-1", "crack", 0.7], ["cc0:pencil-write", "write", 0.7], ["cc0:stinger-serious-low", "churchill", 0.5]], "items": [
+     ["paper", {"x": 190, "y": -430, "z": 0.8, "head": "DEAR PM...", "at": "letter", "pop": 1}],
+     ["mi", {"x": -200, "s": 1.14, "pose": [[0, "cheer"], ["nobody's", "shrug"], ["letter", "point"]], "face": [[0, "happy"], ["nobody's", "worry"], ["letter", "smug"]]}],
+     ["text", {"s": "CRACKED!", "x": 0, "y": -1110, "px": 255, "col": "good", "pop": 1, "at": "crack", "to": "nobody's"}],
+     ["text", {"s": "HELP US!", "x": 0, "y": -1110, "px": 280, "col": "bad", "pop": 1, "at": "nobody's", "to": "churchill"}],
+     ["text", {"s": "CHURCHILL!", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "churchill"}]]}]},
+  {"type": "toon", "narration": "And who takes it to his door? One of the chess players! The very next day, Churchill writes: action this day. Give them all they want!", "shots": [
+    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "hit": "action", "one": 1, "snd": [["cc0:impact-wood-light", "door", 0.9], ["cc0:impact-wood-light", "door+.25", 0.9], ["cc0:stinger-win-brass", "action", 0.7]], "items": [
+     ["mi", {"x": -230, "s": 1.1, "pose": [[0, "push"], ["action", "cheer"]], "face": [[0, "worry"], ["action", "scream"]]}],
+     ["ch", {"x": 220, "s": 1.12, "flip": 1, "pose": [["churchill", "read"], ["action", "point"]], "face": [["churchill", "focus"], ["action", "yell"]], "at": "churchill", "pop": 1}],
+     ["text", {"s": "KNOCK KNOCK!", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "door", "to": "action"}],
+     ["text", {"s": "ACTION!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "action"}]]}]},
+  {"type": "toon", "narration": "After the war, one of them ran Britain's whole codebreaking division. So if a chess player says it's just a game: maybe he's not allowed to talk about it.", "shots": [
+    {"bg": {"place": "chesshall"}, "one": 1, "snd": [["cc0:question", "game", 0.6], ["cc0:stinger-pizzicato-short", "allowed", 0.7]], "items": [
+     ["al", {"x": -170, "s": 1.14, "pose": [[0, "arms"], ["allowed", "cover"]], "face": [[0, "smug"], ["allowed", "shy"]]}],
+     ["table", {"x": 200, "y": 0, "w": 320, "h": 235}],
+     ["chessman", {"kind": "k", "x": 150, "y": -250, "s": 0.5}],
+     ["chessman", {"kind": "n", "x": 260, "y": -250, "s": 0.5, "col": "b"}],
+     ["text", {"s": "THE BOSS!", "x": 0, "y": -1110, "px": 250, "col": "good", "pop": 1, "at": "ran", "to": "game"}],
+     ["text", {"s": "JUST A GAME?", "x": 0, "y": -1110, "px": 185, "col": "cap", "pop": 1, "at": "game", "to": "allowed"}],
+     ["text", {"s": "SHHH!", "x": 0, "y": -1110, "px": 320, "col": "bad", "pop": 1, "at": "allowed"}]]}]}
+ ]
+}

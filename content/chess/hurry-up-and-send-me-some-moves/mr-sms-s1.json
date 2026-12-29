@@ -1,0 +1,70 @@
+{
+ "format": "short",
+ "channel": "chess",
+ "mood": "vintage",
+ "id": "mr-sms-s1",
+ "title": "The Secret Code Was a PHONE Number! At the Chess OLYMPICS! #shorts",
+ "summary": "At the 2010 Chess Olympiad a helper sent computer moves disguised as phone numbers, and the captain passed them on by standing behind certain tables, a disciplinary committee found. The three members of the French team denied it.",
+ "tags": ["chess cheating", "chess olympiad", "chess", "secret code", "chess stories", "true story"],
+ "sources": [
+  "The verdict and the penalties (Chess.com): https://www.chess.com/news/view/french-cheating-disciplinary-committee-says-guilty",
+  "The text that gave it away, more than 150 messages, the denial (Phys.org/AFP): https://phys.org/news/2011-04-french-chess-team-text.html",
+  "How moves became phone numbers and tables became squares (IEEE Spectrum): https://spectrum.ieee.org/amp/electronic-cheating-scandal-hits-french-chess-federation-2650254647"
+ ],
+ "thumbnail": {"words": [["06 52 12 52...", "white"], ["CAUGHT!", "yellow"]], "colors": ["#2A4A7A", "#060E20"], "items": [["ca", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["smart", {"x": 205, "y": -330, "z": 1.0, "s": "MOVES?", "px": 56}]]},
+ "cast": {
+  "he": {"base": "man", "c1": "#3A5A7A", "skin": 1, "hairc": 0, "hv": 1, "glasses": 1},
+  "ca": {"base": "man", "c1": "#26407A", "skin": 0, "hairc": 3, "hv": 0, "beard": 1, "s": 1.08},
+  "pl": {"base": "man", "c1": "#26407A", "skin": 1, "hairc": 2, "hv": 0},
+  "bo": {"base": "woman", "c1": "#7A2F3E", "skin": 0, "hairc": 0, "hv": 0, "glasses": 1},
+  "ju": {"base": "suit", "c1": "#3A3F4A", "tie": "#C2322B", "hairc": 5, "hv": 0}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This looks like a phone number. But if you call it, nobody answers. Because it's a chess move!", "shots": [
+    {"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "hit": "chess", "one": 1, "snd": [["cc0:alert-soft", "call", 0.7], ["cc0:success-bell", "chess", 0.7]], "items": [
+     ["smart", {"x": 200, "y": -400, "z": 1.35, "s": "06 52", "px": 74}],
+     ["ca", {"x": -210, "s": 1.12, "pose": [[0, "stand"], ["nobody", "phone"], ["chess", "omg"]], "face": [[0, "flat"], ["nobody", "worry"], ["chess", "smug"]]}],
+     ["text", {"s": "RING RING?", "x": 0, "y": -1110, "px": 215, "col": "cap", "pop": 1, "at": "call", "to": "chess"}],
+     ["text", {"s": "E2 TO E4!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "chess"}]]}]},
+  {"type": "toon", "narration": "The Chess Olympiad. And far away, a helper's sitting at a computer, watching the games live. The computer finds the perfect move. And he types it into a text.", "when": "RUSSIA, 2010", "shots": [
+    {"bg": {"place": "room", "wall": "#3A4A5A", "floor": "#161E28"}, "one": 1, "snd": [["cc0:success-1", "perfect", 0.6], ["cc0:pop-2", "text", 0.8]], "items": [
+     ["table", {"x": 180, "y": 0, "w": 340, "h": 300}],
+     ["laptop", {"x": 180, "y": -325, "z": 1.2, "s": "BEST: e4", "px": 48}],
+     ["he", {"x": -220, "s": 1.12, "pose": [[0, "think"], ["types", "phone"]], "face": [[0, "focus"], ["types", "smug"]]}],
+     ["text", {"s": "LIVE!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "live", "to": "perfect"}],
+     ["text", {"s": "PERFECT!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "perfect", "to": "types"}],
+     ["text", {"s": "SENT!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "types"}]]}]},
+  {"type": "toon", "narration": "It starts with zero six, like every cell phone in France. The rest is the move. The captain in the hall reads it. But how does he tell his player? He can't say a word!", "shots": [
+    {"bg": {"place": "chesshall"}, "one": 1, "snd": [["cc0:alert-soft", "six", 0.6], ["cc0:question", "word", 0.7]], "items": [
+     ["ca", {"x": -170, "s": 1.14, "pose": [[0, "read"], ["word", "cover"]], "face": [[0, "focus"], ["word", "shy"]]}],
+     ["smart", {"x": 220, "y": -400, "z": 1.3, "s": "06...", "px": 80}],
+     ["text", {"s": "06 = PHONE?", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "six", "to": "rest"}],
+     ["text", {"s": "THE MOVE!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "rest", "to": "word"}],
+     ["text", {"s": "SHHH!", "x": 0, "y": -1110, "px": 310, "col": "bad", "pop": 1, "at": "word"}]]}]},
+  {"type": "toon", "narration": "So he goes for a walk. And stops behind a table. And every table means a square! Here... and there. To everybody else, he's just a nervous captain.", "shots": [
+    {"bg": {"place": "chesshall"}, "hit": "square", "one": 1, "snd": [["cc0:impact-wood-light", "stops", 0.7], ["cc0:impact-wood-light", "there", 0.7]], "items": [
+     ["table", {"x": -320, "y": 0, "w": 220, "h": 235}],
+     ["table", {"x": 0, "y": 0, "w": 220, "h": 235}],
+     ["table", {"x": 320, "y": 0, "w": 220, "h": 235}],
+     ["chessman", {"kind": "k", "x": -320, "y": -250, "s": 0.45}],
+     ["chessman", {"kind": "n", "x": 0, "y": -250, "s": 0.45}],
+     ["chessman", {"kind": "r", "x": 320, "y": -250, "s": 0.45}],
+     ["ca", {"x": [["start", -420], ["walk", -420], ["stops", -120], ["there", -120], ["there+.5", 190]], "y": -30, "s": 1.06, "pose": [[0, "walk"], ["stops", "stand"], ["there", "walk"], ["there+.5", "stand"]], "face": [[0, "focus"], ["nervous", "shy"]]}],
+     ["text", {"s": "A WALK...", "x": 0, "y": -1110, "px": 260, "col": "cap", "pop": 1, "at": "walk", "to": "square"}],
+     ["text", {"s": "TABLE = SQUARE", "x": 0, "y": -1110, "px": 145, "col": "bad", "pop": 1, "at": "square", "to": "nervous"}],
+     ["text", {"s": "JUST NERVOUS", "x": 0, "y": -1110, "px": 170, "col": "cap", "pop": 1, "at": "nervous"}]]}]},
+  {"type": "toon", "narration": "Then somebody from their own federation sees a message: hurry up, and send me some moves! They find more than one hundred and fifty texts.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#7A2430", "#1C0408"]}, "hit": "hurry", "one": 1, "snd": [["cc0:alert-soft", "message", 0.7], ["cc0:stinger-hit-short", "hurry", 0.8]], "items": [
+     ["smart", {"x": 215, "y": -400, "z": 1.35, "s": "MOVES!!", "px": 52}],
+     ["bo", {"x": -210, "s": 1.12, "pose": [[0, "read"], ["hurry", "omg"]], "face": [[0, "flat"], ["hurry", "shock"]]}],
+     ["text", {"s": "HURRY UP!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "hurry", "to": "hundred"}],
+     ["text", {"s": "150+ TEXTS!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "hundred"}]]}]},
+  {"type": "toon", "narration": "All three deny it. But the committee says: guilty. Years without chess! And what I don't get: they're all so good. Why not just play?", "shots": [
+    {"bg": {"place": "room", "wall": "#5A4A3A", "floor": "#241A12"}, "one": 1, "snd": [["cc0:error-3", "guilty", 0.7], ["cc0:question", "why", 0.6]], "items": [
+     ["ju", {"x": -240, "s": 1.1, "pose": [[0, "arms"], ["guilty", "point"], ["why", "shrug"]], "face": [[0, "flat"], ["guilty", "angry"], ["why", "worry"]]}],
+     ["ca", {"x": 250, "s": 1.08, "flip": 1, "pose": [[0, "shrug"], ["guilty", "sad"]], "face": [[0, "shock"], ["guilty", "sad"]]}],
+     ["text", {"s": "NOT US!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "deny", "to": "guilty"}],
+     ["text", {"s": "GUILTY!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "guilty", "to": "why"}],
+     ["text", {"s": "WHY?!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "why"}]]}]}
+ ]
+}
