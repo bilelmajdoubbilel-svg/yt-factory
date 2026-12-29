@@ -5,70 +5,1139 @@
  "id": "bo-doh-s1",
  "title": "PLAY-DOH Was Made to CLEAN Dirty WALLS! #shorts",
  "summary": "Play-Doh began as a dough for wiping soot off wallpaper. When people stopped heating with coal, the company nearly failed, until a nursery school teacher gave the dough to children.",
- "tags": ["play-doh", "toys", "inventions", "cincinnati", "business stories", "kids toys history", "true story"],
+ "tags": [
+  "play-doh",
+  "toys",
+  "inventions",
+  "cincinnati",
+  "business stories",
+  "kids toys history",
+  "true story"
+ ],
  "sources": [
   "Kutol in Cincinnati, soot on wallpaper, the nursery school teacher Kay Zufall, the name, 1956, more than 3 billion cans (Smithsonian): https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/"
  ],
- "thumbnail": {"words": [["MADE FOR", "white"], ["DIRTY WALLS?!", "yellow"]], "colors": ["#3FA08A", "#06302A"], "items": [["ka", {"x": -140, "s": 0.92, "pose": "hold", "face": "shock"}], ["group", {"x": 205, "y": -470, "s": 1.05, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 210, "col": "#F2B632"}], ["stage", {"x": 0, "y": -200, "w": 214, "h": 52, "col": "#F4F6FB"}]]}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "MADE FOR",
+    "white"
+   ],
+   [
+    "DIRTY WALLS?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#3FA08A",
+   "#06302A"
+  ],
+  "items": [
+   [
+    "ka",
+    {
+     "x": -140,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "shock"
+    }
+   ],
+   [
+    "group",
+    {
+     "x": 205,
+     "y": -470,
+     "s": 1.05,
+     "items": [
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": 0,
+        "w": 190,
+        "h": 210,
+        "col": "#F2B632"
+       }
+      ],
+      [
+       "stage",
+       {
+        "x": 0,
+        "y": -200,
+        "w": 214,
+        "h": 52,
+        "col": "#F4F6FB"
+       }
+      ]
+     ]
+    }
+   ]
+  ]
+ },
  "cast": {
-  "jo": {"base": "suit", "c1": "#4A5E9A", "tie": "#F2B632", "skin": 0, "hairc": 0, "hv": 0, "s": 1.08},
-  "ka": {"base": "woman", "c1": "#3FA08A", "skin": 0, "hairc": 3, "hv": 0, "glasses": 1, "s": 1.04},
-  "cl": {"base": "man2", "c1": "#8E95A8", "skin": 0, "hairc": 5, "hv": 0, "hat": "cap"},
-  "k1": {"base": "kid", "c1": "#D8453A", "skin": 0, "hairc": 2, "hv": 0},
-  "k2": {"base": "kid", "c1": "#F2B632", "skin": 4, "hairc": 1, "hv": 1},
-  "k3": {"base": "kid", "c1": "#8E5AD8", "skin": 2, "hairc": 0, "hv": 2}
+  "jo": {
+   "base": "suit",
+   "c1": "#4A5E9A",
+   "tie": "#F2B632",
+   "skin": 0,
+   "hairc": 0,
+   "hv": 0,
+   "s": 1.08
+  },
+  "ka": {
+   "base": "woman",
+   "c1": "#3FA08A",
+   "skin": 0,
+   "hairc": 3,
+   "hv": 0,
+   "glasses": 1,
+   "s": 1.04
+  },
+  "cl": {
+   "base": "man2",
+   "c1": "#8E95A8",
+   "skin": 0,
+   "hairc": 5,
+   "hv": 0,
+   "hat": "cap"
+  },
+  "k1": {
+   "base": "kid",
+   "c1": "#D8453A",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0
+  },
+  "k2": {
+   "base": "kid",
+   "c1": "#F2B632",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 1
+  },
+  "k3": {
+   "base": "kid",
+   "c1": "#8E5AD8",
+   "skin": 2,
+   "hairc": 0,
+   "hv": 2
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Every kid knows this stuff. But it was made for something else: to clean dirty walls!", "shots": [
-    {"bg": {"place": "room", "wall": "#9AD0B0", "floor": "#3A6A5A"}, "hit": "walls", "one": 1, "snd": [["cc0:pop-1", "kid", 0.7], ["cc0:stinger-hit-short", "walls", 0.8]], "items": [
-     ["group", {"x": 0, "y": -20, "s": 1.6, "items": [["patch", {"x": 0, "y": -60, "w": 121.2, "h": 77.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -60, "w": 110, "h": 66, "col": "#E86AA6"}], ["patch", {"x": -30, "y": -90, "w": 40, "h": 20, "col": "#F6A8CC"}]], "to": "walls"}],
-     ["k1", {"x": -300, "s": 1.0, "pose": "hold", "face": "happy", "to": "walls"}],
-     ["k2", {"x": 300, "s": 1.0, "flip": 1, "pose": "hold", "face": "happy", "to": "walls"}],
-     ["cl", {"x": 0, "s": 1.15, "pose": "scrub", "face": "focus", "at": "walls", "pop": 1}],
-     ["text", {"s": "KIDS LOVE IT", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "kid", "to": "walls"}],
-     ["text", {"s": "FOR WALLS?!", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "walls"}]]}]},
-  {"type": "toon", "narration": "People heat with coal. And coal turns the wallpaper black. So a company sells a soft dough. You wipe it over the wall, and the dirt's gone!", "when": "CINCINNATI, 1950s", "shots": [
-    {"bg": {"place": "room", "wall": "#5A5650", "floor": "#3A2E28"}, "one": 1, "snd": [["cc0:pop-1", "dough", 0.7], ["cc0:success-chime", "gone", 0.8]], "items": [
-     ["coal", {"x": 300, "y": 0, "s": 0.9}],
-     ["smoke", {"x": 300, "y": -200, "s": 0.8, "to": "dough"}],
-     ["cl", {"x": -160, "s": 1.12, "pose": [[0, "sad"], ["dough", "hold"], ["wipe", "scrub"]], "face": [[0, "sad"], ["dough", "happy"], ["wipe", "focus"]]}],
-     ["group", {"x": 40, "y": -470, "s": 0.6, "items": [["patch", {"x": 0, "y": -60, "w": 121.2, "h": 77.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -60, "w": 110, "h": 66, "col": "#E86AA6"}], ["patch", {"x": -30, "y": -90, "w": 40, "h": 20, "col": "#F6A8CC"}]], "at": "dough", "pop": 1}],
-     ["text", {"s": "BLACK WALLS", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "black", "to": "dough"}],
-     ["text", {"s": "DOUGH!", "x": 0, "y": -1110, "px": 290, "col": "cap", "pop": 1, "at": "dough", "to": "gone"}],
-     ["text", {"s": "CLEAN!", "x": 0, "y": -1110, "px": 300, "col": "good", "pop": 1, "at": "gone"}]]}]},
-  {"type": "toon", "narration": "Then everybody switches to gas and oil. No more dirt! Nice for the walls. Terrible for the company. It's almost finished.", "shots": [
-    {"bg": {"place": "office"}, "hit": "terrible", "one": 1, "snd": [["cc0:success-1", "dirt", 0.6], ["cc0:downlifter-2s", "terrible", 0.8]], "items": [
-     ["jo", {"x": 0, "s": 1.18, "pose": [[0, "stand"], ["terrible", "omg"], ["finished", "down"]], "face": [[0, "happy"], ["terrible", "shock"], ["finished", "sad"]]}],
-     ["group", {"x": -300, "y": 0, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 210, "col": "#F2B632"}], ["stage", {"x": 0, "y": -200, "w": 214, "h": 52, "col": "#F4F6FB"}]]}],
-     ["group", {"x": 300, "y": 0, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 210, "col": "#F2B632"}], ["stage", {"x": 0, "y": -200, "w": 214, "h": 52, "col": "#F4F6FB"}]]}],
-     ["group", {"x": -300, "y": -240, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 210, "col": "#F2B632"}], ["stage", {"x": 0, "y": -200, "w": 214, "h": 52, "col": "#F4F6FB"}]]}],
-     ["text", {"s": "NO DIRT!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "dirt", "to": "terrible"}],
-     ["text", {"s": "NO MONEY!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "terrible"}]]}]},
-  {"type": "toon", "narration": "But there's a woman in the family, Kay. She's a nursery school teacher. She gives the dough to her children. And they don't want to stop!", "shots": [
-    {"bg": {"place": "room", "wall": "#9AD0B0", "floor": "#3A6A5A"}, "hit": "stop", "one": 1, "snd": [["cc0:pop-2", "gives", 0.7], ["cc0:success-bell", "stop", 0.8]], "items": [
-     ["ka", {"x": 0, "y": -60, "s": 1.06, "pose": [[0, "stand"], ["gives", "hold"], ["stop", "cheer"]], "face": "happy"}],
-     ["k1", {"x": -330, "s": 1.0, "pose": [["children", "hold"], ["stop", "cheer"]], "face": "happy", "at": "children"}],
-     ["k2", {"x": 330, "s": 1.0, "flip": 1, "pose": [["children", "hold"], ["stop", "cheer"]], "face": "happy", "at": "children"}],
-     ["k3", {"x": -150, "y": 60, "s": 0.95, "pose": [["children", "hold"], ["stop", "cheer"]], "face": "happy", "at": "children+.2"}],
-     ["group", {"x": -250, "y": -360, "s": 0.42, "items": [["patch", {"x": 0, "y": -60, "w": 121.2, "h": 77.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -60, "w": 110, "h": 66, "col": "#5AC8F0"}], ["patch", {"x": -30, "y": -90, "w": 40, "h": 20, "col": "#FFFFFF"}]], "at": "children"}],
-     ["group", {"x": 240, "y": -360, "s": 0.42, "items": [["patch", {"x": 0, "y": -60, "w": 121.2, "h": 77.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -60, "w": 110, "h": 66, "col": "#F2B632"}], ["patch", {"x": -30, "y": -90, "w": 40, "h": 20, "col": "#FFFFFF"}]], "at": "children"}],
-     ["text", {"s": "KAY!", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "kay", "to": "gives"}],
-     ["text", {"s": "TRY THIS!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "gives", "to": "stop"}],
-     ["text", {"s": "MORE!!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "stop"}]]}]},
-  {"type": "toon", "narration": "She and her husband even find a name. Play-Doh! Same dough. Just in little cans, for children. And since then? Three billion cans!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#3FA08A", "#06302A"]}, "hit": "three", "one": 1, "snd": [["cc0:stinger-pizzicato-short", "play-doh", 0.8], ["cc0:cash-register-cha-ching", "three", 0.8]], "items": [
-     ["ka", {"x": -240, "s": 1.08, "pose": [[0, "up"], ["three", "omg"]], "face": [[0, "happy"], ["three", "shock"]]}],
-     ["group", {"x": 150, "y": -20, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 210, "col": "#F2B632"}], ["stage", {"x": 0, "y": -200, "w": 214, "h": 52, "col": "#F4F6FB"}]], "at": "cans", "pop": 1}],
-     ["group", {"x": 330, "y": -20, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 210, "col": "#D8453A"}], ["stage", {"x": 0, "y": -200, "w": 214, "h": 52, "col": "#F4F6FB"}]], "at": "cans+.2", "pop": 1}],
-     ["group", {"x": 240, "y": -260, "s": 0.9, "items": [["stage", {"x": 0, "y": 0, "w": 190, "h": 210, "col": "#5AC8F0"}], ["stage", {"x": 0, "y": -200, "w": 214, "h": 52, "col": "#F4F6FB"}]], "at": "cans+.4", "pop": 1}],
-     ["text", {"s": "PLAY-DOH!", "x": 0, "y": -1110, "px": 230, "col": "cap", "pop": 1, "at": "play-doh", "to": "three"}],
-     ["text", {"s": "3 BILLION!", "x": 0, "y": -1110, "px": 225, "col": "good", "pop": 1, "at": "three"}]]}]},
-  {"type": "toon", "narration": "It was never a bad product. It was just in the wrong room!", "shots": [
-    {"bg": {"place": "room", "wall": "#9AD0B0", "floor": "#3A6A5A"}, "hit": "wrong", "one": 1, "snd": [["cc0:success-bell", "wrong", 0.8]], "items": [
-     ["group", {"x": 0, "y": -20, "s": 1.6, "items": [["patch", {"x": 0, "y": -60, "w": 121.2, "h": 77.2, "col": "#26232F"}], ["patch", {"x": 0, "y": -60, "w": 110, "h": 66, "col": "#E86AA6"}], ["patch", {"x": -30, "y": -90, "w": 40, "h": 20, "col": "#F6A8CC"}]]}],
-     ["jo", {"x": -280, "s": 1.05, "pose": [[0, "think"], ["wrong", "arms"]], "face": [[0, "flat"], ["wrong", "happy"]]}],
-     ["k3", {"x": 290, "s": 1.0, "flip": 1, "pose": [[0, "hold"], ["wrong", "cheer"]], "face": "happy"}],
-     ["text", {"s": "NOT BAD!", "x": 0, "y": -1110, "px": 265, "col": "cap", "pop": 1, "at": "bad", "to": "wrong"}],
-     ["text", {"s": "WRONG ROOM!", "x": 0, "y": -1110, "px": 185, "col": "good", "pop": 1, "at": "wrong"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Every kid knows this stuff. But it was made for something else: to clean dirty walls!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#9AD0B0",
+      "floor": "#3A6A5A"
+     },
+     "hit": "walls",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "kid",
+       0.7
+      ],
+      [
+       "cc0:stinger-hit-short",
+       "walls",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 0,
+        "y": -20,
+        "s": 1.6,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 121.2,
+           "h": 77.2,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 110,
+           "h": 66,
+           "col": "#E86AA6"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -30,
+           "y": -90,
+           "w": 40,
+           "h": 20,
+           "col": "#F6A8CC"
+          }
+         ]
+        ],
+        "to": "walls"
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": -300,
+        "s": 1.0,
+        "pose": "hold",
+        "face": "happy",
+        "to": "walls"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 300,
+        "s": 1.0,
+        "flip": 1,
+        "pose": "hold",
+        "face": "happy",
+        "to": "walls"
+       }
+      ],
+      [
+       "cl",
+       {
+        "x": 0,
+        "s": 1.15,
+        "pose": "scrub",
+        "face": "focus",
+        "at": "walls",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KIDS LOVE IT",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "kid",
+        "to": "walls"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FOR WALLS?!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "bad",
+        "pop": 1,
+        "at": "walls"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "People heat with coal. And coal turns the wallpaper black. So a company sells a soft dough. You wipe it over the wall, and the dirt's gone!",
+   "when": "CINCINNATI, 1950s",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#5A5650",
+      "floor": "#3A2E28"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-1",
+       "dough",
+       0.7
+      ],
+      [
+       "cc0:success-chime",
+       "gone",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "coal",
+       {
+        "x": 300,
+        "y": 0,
+        "s": 0.9
+       }
+      ],
+      [
+       "smoke",
+       {
+        "x": 300,
+        "y": -200,
+        "s": 0.8,
+        "to": "dough"
+       }
+      ],
+      [
+       "cl",
+       {
+        "x": -160,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "dough",
+          "hold"
+         ],
+         [
+          "wipe",
+          "scrub"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "sad"
+         ],
+         [
+          "dough",
+          "happy"
+         ],
+         [
+          "wipe",
+          "focus"
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 40,
+        "y": -470,
+        "s": 0.6,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 121.2,
+           "h": 77.2,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 110,
+           "h": 66,
+           "col": "#E86AA6"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -30,
+           "y": -90,
+           "w": 40,
+           "h": 20,
+           "col": "#F6A8CC"
+          }
+         ]
+        ],
+        "at": "dough",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BLACK WALLS",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "black",
+        "to": "dough"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DOUGH!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "cap",
+        "pop": 1,
+        "at": "dough",
+        "to": "gone"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CLEAN!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "good",
+        "pop": 1,
+        "at": "gone"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then everybody switches to gas and oil. No more dirt! Nice for the walls. Terrible for the company. It's almost finished.",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "terrible",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-1",
+       "dirt",
+       0.6
+      ],
+      [
+       "cc0:downlifter-2s",
+       "terrible",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "jo",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "terrible",
+          "omg"
+         ],
+         [
+          "finished",
+          "down"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "terrible",
+          "shock"
+         ],
+         [
+          "finished",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": -300,
+        "y": 0,
+        "s": 0.9,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 190,
+           "h": 210,
+           "col": "#F2B632"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -200,
+           "w": 214,
+           "h": 52,
+           "col": "#F4F6FB"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 300,
+        "y": 0,
+        "s": 0.9,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 190,
+           "h": 210,
+           "col": "#F2B632"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -200,
+           "w": 214,
+           "h": 52,
+           "col": "#F4F6FB"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": -300,
+        "y": -240,
+        "s": 0.9,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 190,
+           "h": 210,
+           "col": "#F2B632"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -200,
+           "w": 214,
+           "h": 52,
+           "col": "#F4F6FB"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO DIRT!",
+        "x": 0,
+        "y": -1110,
+        "px": 260,
+        "col": "good",
+        "pop": 1,
+        "at": "dirt",
+        "to": "terrible"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO MONEY!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "terrible"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "But there's a woman in the family, Kay. She's a nursery school teacher. She gives the dough to her children. And they don't want to stop!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#9AD0B0",
+      "floor": "#3A6A5A"
+     },
+     "hit": "stop",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:pop-2",
+       "gives",
+       0.7
+      ],
+      [
+       "cc0:success-bell",
+       "stop",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ka",
+       {
+        "x": 0,
+        "y": -60,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "gives",
+          "hold"
+         ],
+         [
+          "stop",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "k1",
+       {
+        "x": -330,
+        "s": 1.0,
+        "pose": [
+         [
+          "children",
+          "hold"
+         ],
+         [
+          "stop",
+          "cheer"
+         ]
+        ],
+        "face": "happy",
+        "at": "children"
+       }
+      ],
+      [
+       "k2",
+       {
+        "x": 330,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          "children",
+          "hold"
+         ],
+         [
+          "stop",
+          "cheer"
+         ]
+        ],
+        "face": "happy",
+        "at": "children"
+       }
+      ],
+      [
+       "k3",
+       {
+        "x": -150,
+        "y": 60,
+        "s": 0.95,
+        "pose": [
+         [
+          "children",
+          "hold"
+         ],
+         [
+          "stop",
+          "cheer"
+         ]
+        ],
+        "face": "happy",
+        "at": "children+.2"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": -250,
+        "y": -360,
+        "s": 0.42,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 121.2,
+           "h": 77.2,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 110,
+           "h": 66,
+           "col": "#5AC8F0"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -30,
+           "y": -90,
+           "w": 40,
+           "h": 20,
+           "col": "#FFFFFF"
+          }
+         ]
+        ],
+        "at": "children"
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 240,
+        "y": -360,
+        "s": 0.42,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 121.2,
+           "h": 77.2,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 110,
+           "h": 66,
+           "col": "#F2B632"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -30,
+           "y": -90,
+           "w": 40,
+           "h": 20,
+           "col": "#FFFFFF"
+          }
+         ]
+        ],
+        "at": "children"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "KAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "kay",
+        "to": "gives"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "TRY THIS!",
+        "x": 0,
+        "y": -1110,
+        "px": 240,
+        "col": "cap",
+        "pop": 1,
+        "at": "gives",
+        "to": "stop"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "MORE!!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "stop"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "She and her husband even find a name. Play-Doh! Same dough. Just in little cans, for children. And since then? Three billion cans!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3FA08A",
+       "#06302A"
+      ]
+     },
+     "hit": "three",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:stinger-pizzicato-short",
+       "play-doh",
+       0.8
+      ],
+      [
+       "cc0:cash-register-cha-ching",
+       "three",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "ka",
+       {
+        "x": -240,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "up"
+         ],
+         [
+          "three",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "three",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 150,
+        "y": -20,
+        "s": 0.9,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 190,
+           "h": 210,
+           "col": "#F2B632"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -200,
+           "w": 214,
+           "h": 52,
+           "col": "#F4F6FB"
+          }
+         ]
+        ],
+        "at": "cans",
+        "pop": 1
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 330,
+        "y": -20,
+        "s": 0.9,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 190,
+           "h": 210,
+           "col": "#D8453A"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -200,
+           "w": 214,
+           "h": 52,
+           "col": "#F4F6FB"
+          }
+         ]
+        ],
+        "at": "cans+.2",
+        "pop": 1
+       }
+      ],
+      [
+       "group",
+       {
+        "x": 240,
+        "y": -260,
+        "s": 0.9,
+        "items": [
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 190,
+           "h": 210,
+           "col": "#5AC8F0"
+          }
+         ],
+         [
+          "stage",
+          {
+           "x": 0,
+           "y": -200,
+           "w": 214,
+           "h": 52,
+           "col": "#F4F6FB"
+          }
+         ]
+        ],
+        "at": "cans+.4",
+        "pop": 1
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "PLAY-DOH!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "cap",
+        "pop": 1,
+        "at": "play-doh",
+        "to": "three"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3 BILLION!",
+        "x": 0,
+        "y": -1110,
+        "px": 225,
+        "col": "good",
+        "pop": 1,
+        "at": "three"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It was never a bad product. It was just in the wrong room!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#9AD0B0",
+      "floor": "#3A6A5A"
+     },
+     "hit": "wrong",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:success-bell",
+       "wrong",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 0,
+        "y": -20,
+        "s": 1.6,
+        "items": [
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 121.2,
+           "h": 77.2,
+           "col": "#26232F"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": 0,
+           "y": -60,
+           "w": 110,
+           "h": 66,
+           "col": "#E86AA6"
+          }
+         ],
+         [
+          "patch",
+          {
+           "x": -30,
+           "y": -90,
+           "w": 40,
+           "h": 20,
+           "col": "#F6A8CC"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "jo",
+       {
+        "x": -280,
+        "s": 1.05,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "wrong",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "wrong",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "k3",
+       {
+        "x": 290,
+        "s": 1.0,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "wrong",
+          "cheer"
+         ]
+        ],
+        "face": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NOT BAD!",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "cap",
+        "pop": 1,
+        "at": "bad",
+        "to": "wrong"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WRONG ROOM!",
+        "x": 0,
+        "y": -1110,
+        "px": 185,
+        "col": "good",
+        "pop": 1,
+        "at": "wrong"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-doh-s1.boardroom.mp3",
+  "words": "bo-doh-s1.boardroom.words.json",
+  "tempo": 1.0
+ }
 }
