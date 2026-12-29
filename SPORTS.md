@@ -40,6 +40,10 @@ Do not change the words of a file while it is being recorded; after that, delete
 **Proof**: keep every script, source list and drawing in this repo. They show how a video was made if YouTube ever asks. Never delete a published video to look cleaner.
 If ads are refused or removed, answer within 7 days (the warning) or 21 days (the decision) with a short unlisted video that shows the process.
 
+Since the owner's yes to the sample (see NEW_CHANNELS.md, "Flying shots"): stories open scenes in the stadium itself, so the 3D flight can start there; every
+number the viewer should feel becomes something one sees (three Super Bowls of people, not "200,000"); a cut about every two seconds; the last line may stop in the middle
+of a sentence that the first line finishes.
+
 ## The channels
 
 | id | Channel | Short, US Eastern | Owner's time (UTC+1) | id prefix | mood | Calendar colour |

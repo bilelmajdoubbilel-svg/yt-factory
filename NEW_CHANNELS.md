@@ -102,6 +102,28 @@ Words go in `s`, the size then goes in `z`. y 0 is the ground unless "middle" is
   `"turn": 4` in a script names the scene of the turn (counted from 0); without it about two thirds in. `tracks` is only the fallback without the font.
   Musical cues (`cc0:success-*`, `cc0:stinger-*`) are played by the same instruments in the right key. Try one: `python3 pipeline/score.py ragtime /tmp/x.wav`.
 - Own cuts: `toon.cuts`, three or four sounds of `assets/sfx-cc0` per channel. Music sits 17 dB under the speech, 9 dB in the pauses.
+- Recorded instruments (`"real": 1` in `toon`): double bass, finger bass, piano, nylon guitar, plucked strings, harp, steel drum, world percussion and a big drum kit
+  take the place of the simple sounds, as loud as those (RECORDED in score.py). Files and credits: `assets/banks.json`; `pipeline/banks.py <channel>` fetches them
+  (own copy in the release `sound-banks-v1`). A missing file never stops a video, the simple sound plays.
+- Sound kit (`"kit": 1` in `toon`): 43 sounds of wyzowl/sfx-kit (CC0) in `assets/sfx-kit`. `sounds.json` says which moment inside a sound belongs on the picture.
+  It adds soft whooshes to cuts and flights, a rise and a boom at the turn, landings for big words and numbers, and air pulled back into the first picture at the end.
+
+## Flying shots (real 3D, `pipeline/fly`)
+
+- `"fly": 1` in `toon`: every story gets two or three flights by itself (`auto.py`): a scene that opens in a stadium, a rink, an arena, a games hall, on a street, in an
+  office or among chess boards starts with about a second and a half in the air, then the shot as written begins. Teams wear the colours of the scene's first two people,
+  stories before 1955 get old stands and flat caps. Which way through the air follows from the video's id. A script with `"fly": 0` gets none.
+- Write scenes for it: open a scene in the place itself (`"bg": "pitch"`), give the first two seconds to words that work over a wide view, and let the first
+  thing that pops up come after that. Best: the scene with the `when` tag and the turn.
+- An own flight, when the story has a crowd, a field or a city as its star: `"fly": {...}` instead of `"bg"` in a shot. All settings: top of `pipeline/fly/fly.py`.
+  Every big number may become a thing one sees: people streaming on the field (`flood`), a free circle in a crowd (`clear`), empty stands (`full`), a real chess
+  position (`fen`). Look first: `python3 -c "..."` with `fly.draw(fly.spec({...}, 1), folder, [270, 480], 0, 1)` makes one small picture in a second.
+- Money: when a sum of 250,000 dollars or more pops up as a `text` or ends a `num` counter ("$5,900,000", "$12 BILLION"), the picture cuts for about 1.7 seconds to
+  that sum as a true-to-size pile of $1 bills with people beside it (`auto.money`), once in a Short, twice in a long video, never in the first scene and never in
+  stories before 1955. Let the sum appear at least 1.3 seconds before the next shot. A script with `"pile": 0` gets none (other currencies, sums that hurt people).
+- Cost: about one second per picture on GitHub's machine, so two or three flights add two to three minutes. No more than about 12 seconds of flight in a Short.
+- Places: soccer, football, baseball, basketball, hockey, stage (games hall), city, city with `"low": 1` (a town of houses and gardens), chess. The towers appear only
+  when the `when` tag names a city that has them or no place at all; every other place gets the town. `pitch` outside the soccer and games channels is just a green field: no flight. No real club's stadium, badge or colours on purpose.
 - Games: monitor (show aim win lose grid chart chat off, or words in `s`) keyboard pcmouse gamepad (buzz; middle) gchair chest (open) stormring hole racer (num, roll). Hat `headset`.
 
 ## The runs

@@ -12,6 +12,7 @@ Needs fluidsynth and FluidR3_GM.sf2 (MIT licence; Ubuntu packages fluidsynth and
 CC0 track of music/shared when they are missing.
 """
 import argparse
+import os
 import random
 import shutil
 import struct
@@ -26,6 +27,7 @@ LEVEL = -25      # loudness of the piece in dB; with a voice it plays PAUSE dB u
 PAUSE, UNDER = 9, 17
 STING = -18      # the loudest moment of the stings
 FONTS = ("/usr/share/sounds/sf2/FluidR3_GM.sf2", "/usr/share/soundfonts/FluidR3_GM.sf2")
+REAL = Path(os.environ.get("BANKS") or Path(__file__).resolve().parent.parent / "models" / "banks")      # recorded instruments (see BANDS "real")
 SCALES = {"major": (0, 2, 4, 5, 7, 9, 11), "mixo": (0, 2, 4, 5, 7, 9, 10), "minor": (0, 2, 3, 5, 7, 8, 10), "dorian": (0, 2, 3, 5, 7, 9, 10),
           "harmonic": (0, 2, 3, 5, 7, 8, 10), "phrygian": (0, 1, 3, 5, 7, 8, 10)}
 KICK, STICK, SNARE, CLAP, HAT, PEDAL, OPEN, CRASH, RIDE, TAMB, SPLASH, COWBELL, CABASA, SHAKER, CLAVES, BLOCK, LOWBLOCK, TRIANGLE = (
@@ -64,7 +66,11 @@ BANDS = {
     "arena-funk": dict(bpm=(94, 104), scales=["dorian", "minor"], keys=[38, 40, 43], chords=["1-1-4-1", "1-4-1-5", "1-7-4-1", "1-6-4-5"], grooves=["boombap", "funk"], bass=[33, 36], bassline=["funk", "sync"],
                        comp=[7, 4], comping=["off", "stab", "back"], arp=[28, 11], arps=["skip", "answer"], lead=[61, 56, 65], pad=48, kit=0, swing=.12, tick=HAT),
     "street-samba": dict(bpm=(108, 118), scales=["major", "mixo"], keys=[43, 45, 40], chords=["1-5-6-4", "1-4-5-1", "1-6-4-5", "1-7-4-1"], grooves=["samba", "stomp"], bass=[32], bassline=["two", "sync"],
-                         comp=[24, 25], comping=["push", "off"], arp=[12, 45], arps=["roll", "skip"], lead=[73, 21, 22], pad=49, kit=0, swing=0, tick=SHAKER),
+                         comp=[24, 25], comping=["push", "off"], arp=[12, 45], arps=["roll", "skip"], lead=[73, 21, 22], pad=49, kit=0, swing=0, tick=SHAKER,
+                         # surdo and hand drums, shaker, claps, agogo bells and congas, a nylon guitar and a finger bass: all recorded, all CC0 or free
+                         real=dict(play={32: ("bass.sf2", 0, 0, 0), 24: ("guitar.sf3", 0, 24, 8), 25: ("guitar.sf3", 0, 24, 8), 45: ("world.sf3", 0, 46, 8.5)}, kit=("world.sf3", 128, 25), level=127,
+                                   drums={KICK: 35, STICK: 37, SHAKER: 70, CLAP: 39, TAMB: 71},
+                                   extra={67: "X..x....X..x....", 68: "......x.....x.x.", 63: "..x...X...x...X.", 64: "...x.......x...x", 62: "x...x...x...x..."})),
     "marching-band": dict(bpm=(98, 108), scales=["minor", "dorian"], keys=[41, 43, 38], chords=["1-6-7-1", "1-4-1-5", "1-7-6-7", "1-1-6-7"], grooves=["march", "stomp"], bass=[58, 58], bassline=["march", "pump"],
                           comp=[61, 60], comping=["stab", "charleston"], arp=[13, 45], arps=["gallop", "answer"], lead=[56, 60, 61], pad=48, kit=16, swing=0, tick=STICK),
     "ragtime": dict(bpm=(112, 126), scales=["major"], keys=[41, 43, 36], chords=["1-6-2-5", "1-4-1-5", "1-1-2-5", "1-3-4-5"], grooves=["swing", "brush"], bass=[32, 58], bassline=["two", "walk"],
@@ -94,6 +100,22 @@ BANDS = {
 }
 VOL = {"X": 1.0, "x": .78, "o": .5}
 
+# Recorded instruments that take the place of a General MIDI one: program -> (file in models/banks, bank, program, dB louder, so that it is as loud as
+# the one before: measured with the same notes). All CC0 or free for any use, credits in models/BANKS.md. Slow bowed and blown recordings are left out:
+# in quick tunes they come too late. A band may have its own ("real": {"play": ...}) and a recorded drum kit ("real": {"kit": ...}).
+RECORDED = {32: ("iowa_strings.sf3", 2, 43, 4), 33: ("bass.sf2", 0, 0, 0), 0: ("piano_osiris.sf3", 0, 0, 8), 24: ("guitar.sf3", 0, 24, 6), 45: ("iowa_strings.sf3", 2, 41, 8),
+            46: ("world.sf3", 0, 46, 0), 114: ("steel_drum.sf3", 0, 114, 6)}
+ROCK = dict(kit=("rusty.sf3", 0, 0), level=127, drums={d: d for d in (KICK, STICK, SNARE, HAT, PEDAL, OPEN, RIDE, CRASH, 41, 43, 45, 47, 48, 50)})      # a big old drum kit
+for _band in ("arena-funk", "marching-band", "rink-organ", "red-carpet"):
+    BANDS[_band]["real"] = ROCK
+
+
+def files(band):
+    """The files of models/banks a band can use (pipeline/banks.py fetches them)."""
+    own = band.get("real") or {}
+    play = {**RECORDED, **own.get("play", {})}
+    return {play[p][0] for part in ("bass", "comp", "arp", "lead") for p in band[part] if p in play} | ({own["kit"][0]} if own.get("kit") else set())
+
 
 class Tape:
     """MIDI events in seconds; one tick of the file is one millisecond."""
@@ -111,6 +133,11 @@ class Tape:
 
     def setup(self, ch, program, volume, pan, room, bank=None):
         for control, value in ((7, volume), (10, pan), (91, room), (93, 10)):
+            self.msg(0, 0xB0 | ch, control, value)
+        self.msg(0, 0xC0 | ch, program)
+
+    def choose(self, ch, bank, program):
+        for control, value in ((0, bank >> 7), (32, bank & 127)):
             self.msg(0, 0xB0 | ch, control, value)
         self.msg(0, 0xC0 | ch, program)
 
@@ -150,6 +177,25 @@ class Piece:
         t.setup(4, b["pad"], 62, 64, 70)
         t.setup(5, 47, 100, 64, 60)                          # timpani for the hits
         t.setup(9, b["kit"], 96, 64, 25)
+        # recorded instruments: each file of its own gets a row of banks of its own (256, 512 ...), so nothing hides anything else
+        self.real, own = [], b.get("real") or {}
+
+        def bank(file):
+            if file not in self.real:
+                self.real.append(file)
+            return 256 * (self.real.index(file) + 1)
+        play = {**RECORDED, **own.get("play", {})}
+        for ch, (program, volume) in enumerate(((self.sound["bass"], 104), (self.sound["comp"], 78), (self.sound["arp"], 76), (self.sound["lead"], 80), (b["pad"], 62))):
+            file, row, new, louder = play.get(program, ("", 0, 0, 0))
+            if file and (REAL / file).exists():
+                t.choose(ch, bank(file) + row, new)
+                t.msg(0, 0xB0 | ch, 7, min(127, round(volume * 10 ** (louder / 40))))
+        self.skins, self.extra = {}, {}                      # drum of a groove -> the recorded one, on a channel of its own
+        if own.get("kit") and (REAL / own["kit"][0]).exists():
+            file, row, kit = own["kit"]
+            self.skins, self.extra = own["drums"], own.get("extra", {})
+            t.setup(10, kit, own.get("level", 110), 70 if self.extra else 64, 30)
+            t.choose(10, bank(file) + row, kit)
         self.last, self.heard = None, []                     # heard: which chord sounds when, for the stings
 
     def motif(self):
@@ -241,7 +287,12 @@ class Piece:
                     continue                                  # the backbeat comes in half way
                 for k in range(n):
                     if row[k] != ".":
-                        tape.note(9, when(at + k), .1, drum, 96 * VOL[row[k]] * (.8 + .07 * level) + r.randint(-6, 5))
+                        ch, key = (10, self.skins[drum]) if drum in self.skins else (9, drum)
+                        tape.note(ch, when(at + k), .1, key, (96 if ch == 9 else 118) * VOL[row[k]] * (.8 + .07 * level) + r.randint(-6, 5))
+            for drum, row in (self.extra.items() if level > 1 else ()):
+                for k in range(n):
+                    if row[k] != ".":
+                        tape.note(10, when(at + k), .1, drum, 112 * VOL[row[k]] * (.78 + .07 * level) + r.randint(-8, 6))
             if level == 3 or (level == 2 and bar % 4 >= 2):
                 for part, k, length, up in self.tune:
                     if part == bar % 2 and k < n:
@@ -264,7 +315,7 @@ class Piece:
         for p in notes[:3]:
             t.note(4, when(at), n * step, p, 44 + 26 * grow)
         for k in range(0, n, 2):
-            t.note(9, when(at + k), .08, self.b["tick"], (74 if k % 4 == 0 else 50) + 14 * grow)
+            t.note(*((10, when(at + k), .08, self.skins[self.b["tick"]]) if self.b["tick"] in self.skins else (9, when(at + k), .08, self.b["tick"])), (74 if k % 4 == 0 else 50) + 14 * grow)
         for k in range(0, n, 4):
             t.note(2, when(at + k + 2), step * 1.4, notes[(k // 4) % len(notes)] + 12, 52 + 14 * grow)
         if grow == 1:
@@ -344,8 +395,9 @@ def stings(piece, events, total, out):
     sf.write(str(out), np.clip(x * 10 ** (STING / 20) / max(1e-6, loudest), -.98, .98), rate)
 
 
-def perform(midi, tmp):
-    subprocess.run(["fluidsynth", "-ni", "-q", "-g", "0.7", "-r", "44100", "-F", f"{tmp}/raw.wav", font(), midi], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+def perform(midi, tmp, real=()):
+    Path(f"{tmp}/fonts.cfg").write_text("".join(f'load "{REAL / f}" 1 {256 * (i + 1)}\n' for i, f in enumerate(real)))
+    subprocess.run(["fluidsynth", "-ni", "-q", "-g", "0.7", "-r", "44100", "-o", "synth.midi-bank-select=mma", "-f", f"{tmp}/fonts.cfg", "-F", f"{tmp}/raw.wav", font(), midi], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return sf.read(f"{tmp}/raw.wav", always_2d=True)
 
 
@@ -406,7 +458,7 @@ def write(band, name, starts, total, out, long=False, turn=None, voice=None):
         piece.play(a, z, level, piece.roads[road], **how)
     with tempfile.TemporaryDirectory() as tmp:
         piece.tape.save(f"{tmp}/piece.mid")
-        perform(f"{tmp}/piece.mid", tmp)
+        perform(f"{tmp}/piece.mid", tmp, piece.real)
         # room for the voice: less between 1 and 4 kHz, nothing under 35 Hz
         shape = (f"highpass=f=35,equalizer=f=2200:t=q:w=0.8:g=-4,acompressor=threshold=0.12:ratio=2.5:attack=15:release=180,apad,atrim=0:{total:.3f},"
                  f"afade=t=out:st={total - .12:.3f}:d=0.12")

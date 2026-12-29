@@ -347,9 +347,11 @@ function draw(t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none'; ctx.lineCap = 'round'; ctx.clearRect(0, 0, F.w, F.h);
   S[s.type](k, d, cue, s.data || {}, s);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; if (!NOVIG.includes(s.type)) { ctx.globalAlpha = LK.name ? LK.vig ?? .5 : 1; ctx.drawImage(G.vig, 0, 0, F.w, F.h); ctx.globalAlpha = 1; }
-  const cut = i > 0 ? k : 9; if (LK.cut) { if (cut < .3 && s.type === 'toon') { ctx.save(); LK.cut(KIT, cut, i * 3 + 1); ctx.restore(); } } else if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, F.w, F.h); }   // a flash on the cut
+  const cut = i > 0 && !LK.hard ? k : 9; if (LK.cut) { if (cut < .3 && s.type === 'toon') { ctx.save(); LK.cut(KIT, cut, i * 3 + 1); ctx.restore(); } } else if (cut < .12) { ctx.fillStyle = `rgba(255,236,205,${.55 * (1 - cut / .12)})`; ctx.fillRect(0, 0, F.w, F.h); }   // a flash on the cut
   if (LK.post && !HOOPS.bare) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.save(); LK.post(KIT, t); ctx.restore(); }
   captions(t);
 }
-window.HOOPS = { story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; F = tl.wide ? WIDE : TALL; Object.assign(C, tl.theme || {}); build(); }, draw };
+// flying shots (pipeline/fly): pictures drawn before the film; prep(t) loads the ones that moment t needs
+const FLY = KIT.fly = {}; async function prep(t) { for (const f of TL.flights || []) if (t > f.t0 - .2 && t < f.t1 + .2) { const n = Math.min(f.n - 1, Math.max(0, Math.floor((t - f.t0) * (f.fps || 30) + (f.fps ? .01 : .5)))); if (FLY[f.name] && FLY[f.name].n === n) continue; const im = new Image(); im.src = `fly/${f.name}/${String(n).padStart(4, '0')}.jpg`; try { await im.decode(); FLY[f.name] = { n, im }; } catch (e) { FLY[f.name] = FLY[f.name] || null; } } }
+window.HOOPS = { prep, story(fn) { const o = fn(KIT); Object.assign(S, o.scenes); NOVIG.push(...(o.noVig || [])); }, init(canvas, tl, host) { ctx = canvas.getContext('2d'); TL = tl; HOST = host; F = tl.wide ? WIDE : TALL; Object.assign(C, tl.theme || {}); build(); }, draw };
 })();
