@@ -51,13 +51,13 @@ function burst(q, w, h, x, y, c0, c1, place) {             // where the eye goes
 }
 function headline(q, lines, x, y, w, h, cols, turn) {      // each line as wide as the box, the whole block inside h
   const m = lines.map(([s]) => { q.font = '100px HoopsDisplay'; const a = q.measureText(s); return { w: a.width, up: a.actualBoundingBoxAscent, dn: a.actualBoundingBoxDescent > 8 ? a.actualBoundingBoxDescent : 0 }; });
-  let px = m.map((a, i) => Math.min((lines[i][2] || 1) * w / a.w * 100, h * (lines.length < 2 ? 1.2 : .62))), gap = .2, tall = () => px.reduce((t, p, i) => t + p * m[i].up / 100, 0) + gap * Math.min(...px) * (px.length - 1), f = Math.min(1, h / tall()); px = px.map(p => p * f);
+  let px = m.map((a, i) => Math.min((lines[i][2] || 1) * w / a.w * 100, h * (lines.length < 2 ? 1.2 : .62))), gap = .2, foot = i => i < px.length - 1 ? px[i] * m[i].dn / 100 * .8 : 0, tall = () => px.reduce((t, p, i) => t + p * m[i].up / 100 + foot(i), 0) + gap * Math.min(...px) * (px.length - 1), f = Math.min(1, h / tall()); px = px.map(p => p * f);
   q.save(); q.translate(x + w / 2, y + h / 2); q.rotate((turn ?? { comic: -5, geometric: 0, newspaper: -2, woodcut: 0, tactical: 0, pixel: 0, angular: -6, storybook: 2, clay: 3, sticker: 4, papercut: -2, tapestry: 0 }[(window.HOOPS_LOOK || {}).name] ?? -3) * Math.PI / 180); let at = -tall() / 2; q.textAlign = 'center'; q.lineJoin = 'round';
-  lines.forEach(([s, c], i) => {
-    const p = px[i], base = at + p * m[i].up / 100, fill = cols[c] || c || '#fff', e = Math.max(10, p * .075); q.font = `${p}px HoopsDisplay`; q.strokeStyle = INK; q.lineWidth = p * .24 + 8;
-    for (let d = e; d >= 0; d -= 3) q.strokeText(s, d * .5, base + d); q.fillStyle = mixc(fill, INK, .45); for (let d = e * .62; d > 0; d -= 2) q.fillText(s, 0, base + d); q.fillStyle = fill; q.fillText(s, 0, base);
-    at = base + gap * Math.min(...px);
-  });
+  const row = lines.map(([s, c], i) => { const p = px[i], base = at + p * m[i].up / 100; at = base + gap * Math.min(...px) + foot(i); return { s, p, base, fill: cols[c] || c || '#fff', e: Math.max(10, p * .075) }; });
+  for (const { s, p, base, e } of row) { q.font = `${p}px HoopsDisplay`; q.strokeStyle = INK; q.lineWidth = p * .24 + 8; for (let d = e; d >= 0; d -= 3) q.strokeText(s, d * .5, base + d); }
+  for (const { s, p, base, e, fill } of row) {               // letters after all the outlines, so no outline covers the foot of an L
+    q.font = `${p}px HoopsDisplay`; q.fillStyle = mixc(fill, INK, .45); for (let d = e * .62; d > 0; d -= 2) q.fillText(s, 0, base + d); q.fillStyle = fill; q.fillText(s, 0, base);
+  }
   q.restore();
 }
 window.THUMB = function (canvas, data, host) {
