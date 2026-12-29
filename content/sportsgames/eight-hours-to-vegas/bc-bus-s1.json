@@ -1,0 +1,72 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-bus-s1",
+ "title": "The Most BORING Video Game Ever Made $12 Million. For Kids! #shorts",
+ "summary": "In Desert Bus you drive an empty road from Tucson to Las Vegas in real time: eight hours for one point. Since 2007 a group from Canada has played it for charity, and passed 12 million dollars in 2025.",
+ "tags": ["desert bus", "penn and teller", "desert bus for hope", "child's play charity", "worst video game", "sports games", "true story"],
+ "sources": [
+  "Eight hours, one point, the bus pulls right, no pause (NPR): https://www.npr.org/sections/alltechconsidered/2014/11/22/365753387/terrible-video-game-great-fundraiser-meet-desert-bus-for-hope",
+  "Made in 1995 to be as boring as possible, towed back to Tucson, 108 hours in 2007 (Smithsonian): https://www.smithsonianmag.com/smart-news/gamers-raise-hundreds-thousands-dollars-year-playing-worst-video-game-ever-made-180957311/",
+  "$1,052,000.01 in 2025, $12,980,929.20 in all (Big Red Nerd): https://bigrednerd.com/2025/11/25/desert-bus-for-hope-raises-1-052-million-for-childs-play-charity"
+ ],
+ "thumbnail": {"words": [["8 HOURS", "white"], ["FOR 1 POINT", "yellow"]], "colors": ["#A87A2A", "#2A1804"], "items": [["g1", {"x": -140, "s": 0.94, "pose": "sad", "face": "tired"}], ["bus", {"x": 330, "y": -330, "s": 0.42}]]},
+ "cast": {
+  "g1": {"base": "man", "c1": "#8E5AD8", "skin": 0, "hairc": 0, "hv": 0, "glasses": 1, "s": 1.1},
+  "g2": {"base": "woman", "c1": "#E0A92E", "skin": 0, "hairc": 2, "hv": 0, "long": 2, "s": 1.04},
+  "m1": {"base": "suit", "c1": "#26232F", "tie": "#C2322B", "hairc": 0, "hv": 0, "s": 1.16},
+  "m2": {"base": "suit", "c1": "#26232F", "tie": "#C2322B", "hairc": 4, "hv": 0, "s": 0.98},
+  "kd": {"base": "kid", "c1": "#7FC8E8", "skin": 0, "hairc": 3, "hv": 0, "leg": "#7FC8E8", "s": 0.84}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "This is the most boring video game of all time. And it's made twelve million dollars!", "shots": [
+    {"bg": {"place": "desert"}, "hit": "twelve", "one": 1, "snd": [["cc0:downlifter-2s", "boring", 0.6], ["cc0:cash-register-cha-ching", "twelve", 0.9]], "items": [
+     ["bus", {"x": [["start", -160], ["end", 120]], "y": 0, "s": 0.8, "col": "#F2B632"}],
+     ["text", {"s": "SO BORING...", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "boring", "to": "twelve"}],
+     ["text", {"s": "$12,000,000!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "twelve"}]]}]},
+  {"type": "toon", "narration": "The magicians Penn and Teller have it made, as a joke. You drive a bus from Tucson to Las Vegas. In real time. Eight hours! Straight ahead.", "when": "1995", "shots": [
+    {"bg": {"place": "desert"}, "one": 1, "snd": [["cc0:pop-1", "joke", 0.6], ["cc0:error-1", "eight", 0.8]], "items": [
+     ["m1", {"x": -210, "s": 1.1, "to": "tucson", "pose": [[0, "arms"], ["joke", "point"]], "face": "smug"}],
+     ["m2", {"x": 220, "s": 1.08, "to": "tucson", "flip": 1, "pose": "shrug", "face": "flat"}],
+     ["bus", {"x": [["tucson", -260], ["end", 260]], "y": 0, "s": 0.8, "col": "#F2B632", "at": "tucson"}],
+     ["text", {"s": "JUST A JOKE", "x": 0, "y": -1110, "px": 200, "col": "cap", "pop": 1, "at": "joke", "to": "tucson"}],
+     ["text", {"s": "REAL TIME!", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "real", "to": "eight"}],
+     ["text", {"s": "8 HOURS!", "x": 0, "y": -1110, "px": 265, "col": "bad", "pop": 1, "at": "eight", "to": "straight"}],
+     ["text", {"s": "STRAIGHT ON", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "straight"}]]}]},
+  {"type": "toon", "narration": "There's no pause. And the bus keeps pulling to the right, so you have to keep steering. Fall asleep? It breaks down, and they tow you all the way back! But if you make it to Vegas, you get... one point.", "shots": [
+    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:error-buzz-soft", "pause", 0.7], ["cc0:dry-thud", "breaks", 0.8], ["cc0:success-bell", "one", 0.7]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.98, "at": "one", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "1 PT"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["group", {"x": 210, "y": 0, "s": 0.98, "to": "one", "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "..."}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["g1", {"x": -200, "s": 1.12, "pose": [[0, "grab"], ["asleep", "sad"], ["tow", "omg"], ["one", "shrug"]], "face": [[0, "flat"], ["right", "worry"], ["asleep", "sleep"], ["tow", "scream"], ["one", "tired"]]}],
+     ["text", {"s": "NO PAUSE!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "pause", "to": "right"}],
+     ["text", {"s": "KEEP STEERING!", "x": 0, "y": -1110, "px": 165, "col": "cap", "pop": 1, "at": "right", "to": "asleep"}],
+     ["text", {"s": "ZZZ...", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "asleep", "to": "back"}],
+     ["text", {"s": "BACK TO START", "x": 0, "y": -1110, "px": 165, "col": "bad", "pop": 1, "at": "back", "to": "vegas"}],
+     ["text", {"s": "1 POINT!", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "one"}]]}]},
+  {"type": "toon", "narration": "Then a few comedians from Canada say: let's play that. Nonstop, for days! And whoever watches can donate, for kids in hospitals.", "when": "CANADA, 2007", "shots": [
+    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:pop-2", "days", 0.7], ["cc0:coins-handful-1", "donate", 0.8]], "items": [
+     ["group", {"x": 230, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "LIVE"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["g1", {"x": -290, "s": 1.06, "pose": [[0, "point"], ["watches", "sad"], ["kids", "cheer"]], "face": [[0, "happy"], ["watches", "tired"], ["kids", "happy"]]}],
+     ["g2", {"x": -60, "s": 1.0, "pose": [[0, "think"], ["watches", "cover"], ["kids", "cheer"]], "face": [[0, "smug"], ["watches", "tired"], ["kids", "happy"]]}],
+     ["text", {"s": "NONSTOP!", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "days", "to": "donate"}],
+     ["text", {"s": "PLEASE DONATE", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "donate"}]]}]},
+  {"type": "toon", "narration": "The first time, they last one hundred and eight hours. Five points! And twenty-two thousand dollars.", "shots": [
+    {"bg": {"place": "desert"}, "one": 1, "snd": [["cc0:success-1", "five", 0.6], ["cc0:coins-handful-2", "twenty-two", 0.8]], "items": [
+     ["bus", {"x": [["start", -420], ["end", 60]], "y": 0, "s": 0.62, "col": "#F2B632"}],
+     ["moneybag", {"x": 310, "y": 0, "s": 1.0, "at": "twenty-two", "pop": 1}],
+     ["text", {"s": "108 HOURS", "x": 0, "y": -1110, "px": 225, "col": "cap", "pop": 1, "at": "hundred", "to": "five"}],
+     ["text", {"s": "5 POINTS!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "five", "to": "twenty-two"}],
+     ["text", {"s": "$22,000!", "x": 0, "y": -1110, "px": 260, "col": "good", "pop": 1, "at": "twenty-two"}]]}]},
+  {"type": "toon", "narration": "They still do it every November, with eyes that won't stay open. More than a million in 2025 alone! The dumbest game in the world. And I can't think of a better one.", "shots": [
+    {"bg": {"place": "plain", "cols": ["#5A3A7A", "#140820"]}, "hit": "million", "one": 1, "snd": [["cc0:stinger-win-vibraphone", "million", 0.7], ["cc0:success-chime", "better", 0.6]], "items": [
+     ["g1", {"x": -280, "s": 1.06, "pose": [[0, "cheer"], ["eyes", "sad"], ["million", "cheer"]], "face": [[0, "happy"], ["eyes", "sleep"], ["million", "happy"]]}],
+     ["g2", {"x": 280, "s": 1.04, "flip": 1, "pose": [[0, "wave"], ["eyes", "sad"], ["million", "cheer"]], "face": [[0, "happy"], ["eyes", "sleep"], ["million", "happy"]]}],
+     ["kd", {"x": 0, "s": 1.0, "at": "better", "pop": 1, "pose": "cheer", "face": "happy"}],
+     ["confetti", {"at": "million"}],
+     ["text", {"s": "EVERY YEAR!", "x": 0, "y": -1110, "px": 195, "col": "cap", "pop": 1, "at": "every", "to": "eyes"}],
+     ["text", {"s": "SO TIRED...", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "eyes", "to": "million"}],
+     ["text", {"s": "$1 MILLION+", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "million", "to": "better"}],
+     ["text", {"s": "BEST GAME!", "x": 0, "y": -1110, "px": 215, "col": "good", "pop": 1, "at": "better"}]]}]}
+ ]
+}

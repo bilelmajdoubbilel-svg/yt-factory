@@ -1,0 +1,76 @@
+{
+ "format": "short",
+ "channel": "sportsgames",
+ "mood": "drive",
+ "id": "bc-wall-s1",
+ "title": "He Drove Into the WALL on Purpose. It Was a Video Game Trick! #shorts",
+ "summary": "Martinsville, October 2022. Ross Chastain needed two more points on the last lap, so he let go of the wheel and rode the wall, like he did as a kid in a NASCAR game on the GameCube. Tenth to fifth, and into the final.",
+ "tags": ["ross chastain", "nascar", "martinsville", "video game move", "gamecube", "sports games", "true story"],
+ "sources": [
+  "Two points short, fifth gear, let go of the wheel, NASCAR 2005 on the GameCube with his brother, the reactions (Autosport): https://autosport.com/all/news/chastain-martinsville-wallride-inspired-by-nascar-2005/10393362/",
+  "Tenth to fifth on the final two turns, the fastest lap (PC Gamer): https://www.pcgamer.com/nascar-driver-makes-history-by-rocketing-ahead-with-a-videogame-move"
+ ],
+ "thumbnail": {"words": [["INTO THE WALL", "white"], ["ON PURPOSE!", "yellow"]], "colors": ["#C2322B", "#2A0608"], "items": [["ro", {"x": -140, "s": 0.92, "pose": "omg", "face": "shock"}], ["wheel", {"x": 205, "y": -420, "s": 0.95}]]},
+ "cast": {
+  "ro": {"base": "man", "c1": "#D8262E", "skin": 0, "hairc": 0, "hv": 0, "leg": "#D8262E", "s": 1.1},
+  "k1": {"base": "kid", "c1": "#D8262E", "skin": 0, "hairc": 0, "hv": 0, "s": 0.86},
+  "k2": {"base": "kid", "c1": "#3A6A8A", "skin": 0, "hairc": 2, "hv": 0, "s": 0.74},
+  "ri": {"base": "man", "c1": "#2F5FA8", "skin": 0, "hairc": 3, "hv": 0, "leg": "#2F5FA8", "s": 1.08},
+  "mo": {"base": "woman", "c1": "#E0A92E", "skin": 0, "hairc": 5, "hv": 0, "long": 2}
+ },
+ "scenes": [
+  {"type": "toon", "narration": "Last lap. And he drives right into the wall. On purpose!", "shots": [
+    {"bg": {"place": "track"}, "hit": "wall", "one": 1, "snd": [["cc0:whoosh-medium-1s", "drives", 0.9], ["cc0:impact-soft-1", "wall", 1]], "items": [
+     ["rays", {"x": 130, "y": -330, "s": 0.5, "at": "wall", "to": "purpose"}],
+     ["stock", {"x": [["start", -700], ["drives", -300], ["wall+.3", 60], ["end", 420]], "y": [["start", 0], ["drives", 0], ["wall+.3", -235]], "s": 0.95, "num": "1", "col": "#D8262E"}],
+     ["text", {"s": "LAST LAP!", "x": 0, "y": -1110, "px": 250, "col": "cap", "pop": 1, "at": "last", "to": "wall"}],
+     ["text", {"s": "INTO THE WALL?!", "x": 0, "y": -1110, "px": 150, "col": "bad", "pop": 1, "at": "wall", "to": "purpose"}],
+     ["text", {"s": "ON PURPOSE!", "x": 0, "y": -1110, "px": 195, "col": "bad", "pop": 1, "at": "purpose"}]]}]},
+  {"type": "toon", "narration": "Ross Chastain wants to go to the final. But he's in tenth place, two points short. And there's only half a lap left!", "when": "MARTINSVILLE, 2022", "shots": [
+    {"bg": {"place": "track"}, "one": 1, "snd": [["cc0:downlifter-2s", "tenth", 0.6]], "items": [
+     ["stock", {"x": -120, "y": 0, "s": 0.98, "num": "1", "col": "#D8262E"}],
+     ["stock", {"x": 300, "y": -150, "s": 0.7, "num": "7", "col": "#2F5FA8"}],
+     ["stock", {"x": -330, "y": -150, "s": 0.66, "num": "4", "col": "#3FA05A"}],
+     ["ro", {"x": 0, "s": 1.16, "at": "short", "pop": 1, "pose": "omg", "face": "worry"}],
+     ["text", {"s": "10TH PLACE", "x": 0, "y": -1110, "px": 205, "col": "bad", "pop": 1, "at": "tenth", "to": "short"}],
+     ["text", {"s": "2 POINTS!", "x": 0, "y": -1110, "px": 240, "col": "bad", "pop": 1, "at": "short"}]]}]},
+  {"type": "toon", "narration": "Then something comes back to him. When he was eight, he used to play a racing game with his brother. On a GameCube! And there was this one cheat: don't brake. Just lean on the wall!", "shots": [
+    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:beep-short", "play", 0.6], ["cc0:success-1", "lean", 0.7]], "items": [
+     ["group", {"x": 210, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "s": 0.86, "show": "race"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
+     ["k1", {"x": -270, "s": 1.0, "pose": [[0, "grab"], ["lean", "omg"]], "face": [[0, "focus"], ["lean", "happy"]]}],
+     ["k2", {"x": -50, "s": 1.0, "pose": [[0, "cheer"], ["lean", "omg"]], "face": [[0, "happy"], ["lean", "shock"]]}],
+     ["text", {"s": "8 YEARS OLD", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "eight", "to": "brake"}],
+     ["text", {"s": "DON'T BRAKE!", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "brake", "to": "lean"}],
+     ["text", {"s": "LEAN ON IT!", "x": 0, "y": -1110, "px": 205, "col": "good", "pop": 1, "at": "lean"}]]}]},
+  {"type": "toon", "narration": "It worked in the game. But with a real car? He has no idea! So he shifts up, steps on it, and lets go of the wheel.", "shots": [
+    {"bg": {"place": "room", "wall": "#5A7A8A", "floor": "#26363E"}, "hit": "lets", "one": 1, "snd": [["cc0:question", "real", 0.6], ["cc0:switch-1", "shifts", 0.8], ["cc0:whoosh-long-2s", "lets", 0.9]], "items": [
+     ["wheel", {"x": 180, "y": -420, "s": 1.25}],
+     ["ro", {"x": -210, "s": 1.14, "pose": [[0, "grab"], ["lets", "up"]], "face": [[0, "focus"], ["idea", "worry"], ["lets", "scream"]]}],
+     ["text", {"s": "REAL CAR?", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "real", "to": "shifts"}],
+     ["text", {"s": "5TH GEAR!", "x": 0, "y": -1110, "px": 240, "col": "cap", "pop": 1, "at": "shifts", "to": "lets"}],
+     ["text", {"s": "HANDS OFF!!", "x": 0, "y": -1110, "px": 200, "col": "bad", "pop": 1, "at": "lets"}]]}]},
+  {"type": "toon", "narration": "Sparks everywhere! The others brake for the turn. He doesn't. One. Two. Three. Four. Five cars! He crosses the line in fifth. He's in the final!", "shots": [
+    {"bg": {"place": "track"}, "hit": "five", "one": 1, "snd": [["cc0:impact-soft-2", "sparks", 1], ["cc0:pop-1", "one", 0.7], ["cc0:pop-1", "two", 0.7], ["cc0:pop-1", "three", 0.7], ["cc0:pop-1", "four", 0.7], ["cc0:success-2", "five", 0.9]], "items": [
+     ["stock", {"x": [["start", -600], ["five", 120], ["end", 500]], "y": -240, "s": 0.84, "num": "1", "col": "#D8262E"}],
+     ["stock", {"x": [["start", 60], ["one", -200], ["end", -900]], "y": 20, "s": 0.95, "num": "7", "col": "#2F5FA8"}],
+     ["stock", {"x": [["start", 420], ["three", -100], ["end", -700]], "y": 20, "s": 0.95, "num": "4", "col": "#3FA05A"}],
+     ["text", {"s": "SPARKS!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "sparks", "to": "one"}],
+     ["text", {"s": "1", "x": 0, "y": -1110, "px": 420, "col": "cap", "pop": 1, "at": "one", "to": "two"}],
+     ["text", {"s": "2", "x": 0, "y": -1110, "px": 420, "col": "cap", "pop": 1, "at": "two", "to": "three"}],
+     ["text", {"s": "3", "x": 0, "y": -1110, "px": 420, "col": "cap", "pop": 1, "at": "three", "to": "four"}],
+     ["text", {"s": "4", "x": 0, "y": -1110, "px": 420, "col": "cap", "pop": 1, "at": "four", "to": "five"}],
+     ["text", {"s": "5 CARS!!", "x": 0, "y": -1110, "px": 280, "col": "good", "pop": 1, "at": "five", "to": "crosses"}],
+     ["text", {"s": "5TH PLACE!", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "crosses"}]]}]},
+  {"type": "toon", "narration": "It's the fastest lap anybody has ever driven there. Some drivers hate it. Kyle Larson calls it embarrassing!", "shots": [
+    {"bg": {"place": "track"}, "one": 1, "snd": [["crowd", "fastest", 0.5], ["cc0:error-3", "embarrassing", 0.6]], "items": [
+     ["ri", {"x": -210, "s": 1.12, "pose": "cross", "face": "angry"}],
+     ["ro", {"x": 220, "s": 1.1, "flip": 1, "pose": [[0, "cheer"], ["embarrassing", "shrug"]], "face": [[0, "happy"], ["embarrassing", "smug"]]}],
+     ["text", {"s": "FASTEST EVER!", "x": 0, "y": -1110, "px": 165, "col": "good", "pop": 1, "at": "fastest", "to": "hate"}],
+     ["text", {"s": "EMBARRASSING?", "x": 0, "y": -1110, "px": 155, "col": "bad", "pop": 1, "at": "embarrassing"}]]}]},
+  {"type": "toon", "narration": "And my mom said I'd never learn anything from that console.", "shots": [
+    {"bg": {"place": "room", "wall": "#8A6A4A", "floor": "#3A2618"}, "one": 1, "snd": [["cc0:stinger-pizzicato-short", "learn", 0.7]], "items": [
+     ["mo", {"x": -190, "s": 1.1, "pose": [[0, "cross"], ["learn", "omg"]], "face": [[0, "flat"], ["learn", "shock"]]}],
+     ["k1", {"x": 200, "s": 1.05, "flip": 1, "pose": "arms", "face": "smug"}],
+     ["text", {"s": "NEVER LEARN?", "x": 0, "y": -1110, "px": 175, "col": "cap", "pop": 1, "at": "learn"}]]}]}
+ ]
+}
