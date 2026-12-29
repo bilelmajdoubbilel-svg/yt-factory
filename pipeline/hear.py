@@ -8,7 +8,9 @@ S = R.Studio.__new__(R.Studio); from faster_whisper import WhisperModel
 S.ears = R.load(lambda m: WhisperModel(m, device="cpu", compute_type="int8"), R.EARS, "whisper-small-en")
 i, n = int(sys.argv[1]), int(sys.argv[2])
 def hear(wav):
-    segs, _ = S.ears.transcribe(str(wav), language="en", word_timestamps=True, condition_on_previous_text=False)
+    import numpy as np
+    x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], check=True, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE).stdout, dtype=np.float32)
+    segs, _ = S.ears.transcribe(x, language="en", word_timestamps=True, condition_on_previous_text=False)
     return [(w.start, w.word) for s in segs for w in s.words]
 own = {Path(c).stem: (json.load(open(c)).get("own_voice") or {}).get("name") for c in glob.glob("channels/*.json")}
 own = sorted((c, v) for c, v in own.items() if v)[i::n]
@@ -21,9 +23,9 @@ for c, v in own:
             if (d.get("recording") or {}).get("audio") != Path(p).name: continue
             d["recording"]["pace"] = int(mode); V.FASTEST = 1.8 if int(mode) > 230 else 1.55
             with tempfile.TemporaryDirectory() as t, contextlib.redirect_stdout(io.StringIO()):
-                keep = V.lay; V.lay = lambda s, b, o, k: (tempi.append(k) if o else None, keep(s, b, o, k))[1]
+                (Path(t) / "assets").mkdir(); keep = V.lay; V.lay = lambda s, b, o, k: (tempi.append(k) if o else None, keep(s, b, o, k))[1]
                 V.from_recording(d, f.parent, Path(t)); V.lay = keep
-                w = [x for x in Path(t).iterdir() if x.suffix == ".wav"][0]; h = hear(w)
+                h = hear(Path(t) / "assets" / "voice.wav")
             got.append(R.score([tok for s in d["scenes"] for tok in V.tokenize(s["narration"])], h))
         if got: rows[mode] = (round(st.mean(got), 3), round(min(got), 3), round(max(tempi), 2))
     ref = Path("assets/voices") / v
