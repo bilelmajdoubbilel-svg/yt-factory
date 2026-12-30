@@ -168,14 +168,89 @@ def _key(w):
     return NUM_WORDS.get(k, k)
 
 
+ONES = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen "
+        "nineteen").split()
+TENS = "- - twenty thirty forty fifty sixty seventy eighty ninety".split()
+NTH = {"one": "first", "two": "second", "three": "third", "five": "fifth", "eight": "eighth", "nine": "ninth", "twelve": "twelfth"}
+
+
+def _count(n, link=""):
+    """894 -> "eight hundred ninety-four"; `link` is "and " for "eight hundred and ninety-four"."""
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + ("-" + ONES[n % 10] if n % 10 else "")
+    for size, name in ((10 ** 9, "billion"), (10 ** 6, "million"), (1000, "thousand"), (100, "hundred")):
+        if n >= size:
+            rest = n % size
+            return f"{_count(n // size, link)} {name}" + (f" {link if rest < 100 else ''}{_count(rest, link)}" if rest else "")
+
+
+def _readings(word):
+    """Every way a voice may say a number that the speech recogniser wrote in digits, most usual first."""
+    m = re.fullmatch(r"([$£€]?)(\d[\d,]*)(?:\.(\d+))?(st|nd|rd|th|s|%)?(-[a-z-]+)?", word.lower().strip(".,;:!?\"'()"))
+    if not m or len(m[2].replace(",", "")) > 12:
+        return []
+    digits = m[2].replace(",", ""); n = int(digits)
+    out = [_count(n), _count(n, "and ")]
+    if len(digits) == 4 and digits[0] != "0":           # 1963: nineteen sixty-three, 1905: nineteen oh five, 1900: nineteen hundred
+        x, y = int(digits[:2]), int(digits[2:])
+        out += [f"{_count(x)} {_count(y)}" if y > 9 else f"{_count(x)} oh {ONES[y]}" if y else f"{_count(x)} hundred"]
+        out += [f"{_count(x)} hundred {_count(y)}", f"{_count(x)} hundred and {_count(y)}"] if y else []
+    if len(digits) == 3 and digits[0] != "0" and int(digits[1:]) > 9:
+        out.append(f"{ONES[int(digits[0])]} {_count(int(digits[1:]))}")
+    if len(digits) > 1:
+        out.append(" ".join(ONES[int(c)] for c in digits))
+    out += [w.replace("one ", "a ", 1) for w in out if w.startswith(("one hundred", "one thousand", "one million"))]
+    if m[3]:
+        out = [f"{w} point {' '.join(ONES[int(c)] for c in m[3])}" for w in out] + [f"{w} {_count(int(m[3]))}" for w in out]
+    if m[4] in ("st", "nd", "rd", "th"):
+        end = lambda w: NTH.get(w) or (w[:-1] + "ieth" if w.endswith("y") else w + "th")
+        out = [re.sub(r"[a-z]+$", lambda k: end(k[0]), w) for w in out]
+    elif m[4] == "s":
+        out = [w[:-1] + "ies" if w.endswith("y") else w + "s" for w in out]
+    if m[4] == "%":
+        out = [w + " percent" for w in out]
+    if m[1]:
+        out = [w + {"$": " dollars", "£": " pounds", "€": " euros"}[m[1]] for w in out] + out
+    if m[5]:
+        out = [w + m[5] for w in out]
+    return out + [w.replace("-", " ") for w in out if "-" in w]
+
+
+def spelled(heard, script):
+    """The heard words with their numbers in the script's own words. `script` = the keys of the script's words."""
+    parts = []
+    for t, w in heard:                        # the recogniser cuts "30,000" and "beat-up" in two
+        w = w.strip()
+        if parts and ((re.match(r",\d{3}", w) and parts[-1][1][-1:].isdigit()) or re.match(r"-[a-zA-Z]", w) or re.match(r"\.\d", w)):
+            parts[-1][1] += w
+        else:
+            parts.append([t, w])
+    known, text, out = set(script), " " + " ".join(script) + " ", []
+    for k, (t, w) in enumerate(parts):
+        end = parts[k + 1][0] if k + 1 < len(parts) else t + 0.4 * max(1, len(w) / 2)
+        said = [] if _key(w) in known else [r.split() for r in _readings(w)]
+        said = [r for r in said if f" {' '.join(_key(x) for x in r)} " in text]
+        if not said:
+            out.append((t, w)); continue
+        r = max(said, key=len); size = sum(len(x) + 1 for x in r); gone = 0
+        for x in r:                           # a long word takes longer
+            out.append((t + (end - t) * gone / size, x)); gone += len(x) + 1
+    return out
+
+
 def match_words(tokens, heard):
     """Start time in the recording for every script word, by lining the script up with what was heard."""
     a = [_key(d) for d, _ in tokens]
-    b = [_key(w) for _, w in heard]
     at = [None] * len(a)
-    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
-        for i in range(blk.size):
-            at[blk.a + i] = float(heard[blk.b + i][0])
+    for line in (heard, spelled(heard, a)):   # as it was written down, then with "894" read as "eight hundred ninety-four"
+        now = [None] * len(a)
+        for blk in difflib.SequenceMatcher(None, a, [_key(w) for _, w in line], autojunk=False).get_matching_blocks():
+            for i in range(blk.size):
+                now[blk.a + i] = float(line[blk.b + i][0])
+        if now.count(None) < at.count(None):
+            at = now
     missing = [tokens[i][0] for i, v in enumerate(at) if v is None]
     if len(missing) > 0.15 * len(a):
         sys.exit(f"recording does not match the script; not heard: {missing}")
