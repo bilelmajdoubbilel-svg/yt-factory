@@ -5,64 +5,819 @@
  "id": "bo-juice-s1",
  "title": "This $400 Machine LOSES to Two Bare Hands #shorts",
  "summary": "Juicero raised about 120 million dollars for a Wi-Fi juice press. In April 2017 a reporter squeezed the bags by hand and was faster than the machine. The company closed after 16 months.",
- "tags": ["juicero", "silicon valley", "startup fails", "business stories", "funny business", "tech fails", "true story"],
+ "tags": [
+  "juicero",
+  "silicon valley",
+  "startup fails",
+  "business stories",
+  "funny business",
+  "tech fails",
+  "true story"
+ ],
  "sources": [
   "The hand test, four tons, two Teslas, 'hacking', 8 dollars a pack, 120 million, 699 and 399 dollars, 16 months (The Takeout): https://thetakeout.com/1849849098",
   "The end on 1 September 2017, 4 million a month (TechCrunch): https://techcrunch.com/2017/09/01/rip-juicero-the-400-venture-backed-juice-machine"
  ],
- "thumbnail": {"words": [["$400 MACHINE", "white"], ["VS. HANDS", "yellow"]], "colors": ["#3F9A4A", "#08240C"], "items": [["juicer", {"x": -215, "y": -265, "s": 0.95}], ["rp", {"x": 190, "flip": 1, "pose": "hold", "face": "smug"}], ["juicepack", {"x": 120, "y": -300, "s": 0.62}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "$400 MACHINE",
+    "white"
+   ],
+   [
+    "VS. HANDS",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#3F9A4A",
+   "#08240C"
+  ],
+  "items": [
+   [
+    "juicer",
+    {
+     "x": -215,
+     "y": -265,
+     "s": 0.95
+    }
+   ],
+   [
+    "rp",
+    {
+     "x": 190,
+     "flip": 1,
+     "pose": "hold",
+     "face": "smug"
+    }
+   ],
+   [
+    "juicepack",
+    {
+     "x": 120,
+     "y": -300,
+     "s": 0.62
+    }
+   ]
+  ]
+ },
  "cast": {
-  "bs": {"base": "suit", "c1": "#26305E", "tie": "#5DB04A", "hairc": 1, "glasses": 1, "s": 1.08},
-  "rp": {"base": "woman", "c1": "#C2322B", "skin": 0, "hairc": 2, "s": 1.06},
-  "iv": {"base": "suit", "c1": "#3A3E4E", "tie": "#F2B632", "hairc": 5, "s": 1.05},
-  "cu": {"base": "man", "c1": "#3FA05A", "skin": 2, "hairc": 1}
+  "bs": {
+   "base": "suit",
+   "c1": "#26305E",
+   "tie": "#5DB04A",
+   "hairc": 1,
+   "glasses": 1,
+   "s": 1.08
+  },
+  "rp": {
+   "base": "woman",
+   "c1": "#C2322B",
+   "skin": 0,
+   "hairc": 2,
+   "s": 1.06
+  },
+  "iv": {
+   "base": "suit",
+   "c1": "#3A3E4E",
+   "tie": "#F2B632",
+   "hairc": 5,
+   "s": 1.05
+  },
+  "cu": {
+   "base": "man",
+   "c1": "#3FA05A",
+   "skin": 2,
+   "hairc": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "This juice machine costs four hundred dollars. And two bare hands beat it!", "shots": [
-    {"bg": {"place": "room", "wall": "#7FA8A0", "floor": "#2E4A46"}, "hit": "beat", "snd": [["cc0:cash-register-cha-ching", "four", 0.7], ["cc0:success-2", "beat", 0.8]], "items": [
-     ["table", {"x": -230, "y": 0, "w": 440, "h": 230}],
-     ["juicer", {"x": -230, "y": -252, "s": 0.95, "on": 1, "fill": [["start", 0], ["beat", 0.35]]}],
-     ["rp", {"x": 230, "s": 1.1, "flip": 1, "pose": [[0, "stand"], ["hands", "hold"], ["beat", "arms"]], "face": [[0, "flat"], ["hands", "focus"], ["beat", "smug"]]}],
-     ["juicepack", {"x": 215, "y": -470, "s": 0.55, "squeeze": [["hands", 0], ["beat", 1]], "at": "hands", "to": "beat"}],
-     ["text", {"s": "$400", "x": 0, "y": -1110, "px": 330, "col": "cap", "pop": 1, "at": "four", "to": "two"}],
-     ["text", {"s": "0 : 1", "x": 0, "y": -1110, "px": 330, "col": "good", "pop": 1, "at": "beat"}]]}]},
-  {"type": "toon", "narration": "The boss of the company is furious. Squeezing by hand? That's hacking!", "shots": [
-    {"bg": {"place": "office"}, "hit": "hacking", "snd": [["cc0:error-buzz-soft", "hacking", 0.8]], "items": [
-     ["bs", {"x": 0, "s": 1.18, "pose": [[0, "cross"], ["hacking", "point"]], "face": [[0, "angry"], ["hacking", "yell"]]}],
-     ["text", {"s": "HACKING?!", "x": 0, "y": -1110, "px": 230, "col": "bad", "pop": 1, "at": "hacking"}]]}]},
-  {"type": "toon", "narration": "The machine has Wi-Fi. It only takes the company's own juice bags, eight dollars each. And it presses with four tons of force. Enough to lift two Teslas, they say!", "when": "SILICON VALLEY, 2017", "shots": [
-    {"bg": {"place": "plain", "cols": ["#3F9A4A", "#08240C"]}, "snd": [["cc0:notification-1", "wi-fi", 0.7], ["cc0:coin-drop", "eight", 0.8], ["cc0:dry-thud", "four", 0.9]], "items": [
-     ["juicer", {"x": 0, "y": 0, "s": 1.35, "on": 1, "fill": 0.6}],
-     ["text", {"s": "WI-FI JUICE", "x": 0, "y": -1110, "px": 190, "col": "cap", "pop": 1, "at": "wi-fi", "to": "eight"}],
-     ["text", {"s": "$8 A BAG", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "eight", "to": "four"}],
-     ["text", {"s": "4 TONS!", "x": 0, "y": -1110, "px": 290, "col": "bad", "pop": 1, "at": "four"}]]}]},
-  {"type": "toon", "narration": "Google's investors love it. A hundred and twenty million dollars goes into this company. Do the math: that's fifteen million bags of juice!", "shots": [
-    {"bg": {"place": "office"}, "snd": [["cc0:coins-handful-2", "hundred", 0.9], ["cc0:calculator-keys", "math", 0.8]], "items": [
-     ["iv", {"x": -250, "s": 1.06, "pose": [[0, "hold"], ["math", "think"]], "face": [[0, "happy"], ["math", "worry"]]}],
-     ["moneybag", {"x": 20, "y": 0, "s": [["start", 0.5], ["hundred", 0.5], ["hundred+.5", 1.15]], "to": "math"}],
-     ["juicepack", {"x": 90, "y": -30, "s": 0.85, "at": "math"}],
-     ["bs", {"x": 270, "s": 1.04, "flip": 1, "pose": "arms", "face": "yell"}],
-     ["text", {"s": "$120,000,000", "x": 0, "y": -1110, "px": 170, "col": "good", "pop": 1, "at": "hundred", "to": "fifteen"}],
-     ["text", {"s": "15,000,000 BAGS", "x": 0, "y": -1110, "px": 145, "col": "cap", "pop": 1, "at": "fifteen"}]]}]},
-  {"type": "toon", "narration": "Then a reporter takes a bag, puts it between her hands, and squeezes. Done! The machine needs thirty seconds longer.", "shots": [
-    {"bg": {"place": "room", "wall": "#7FA8A0", "floor": "#2E4A46"}, "hit": "done", "snd": [["cc0:pop-2", "squeezes", 0.8], ["cc0:success-bell", "done", 0.8], ["cc0:clock-tick", "thirty", 0.8]], "items": [
-     ["table", {"x": -230, "y": 0, "w": 440, "h": 230}],
-     ["juicer", {"x": -230, "y": -252, "s": 0.95, "on": 1, "fill": [["start", 0], ["thirty", 0.4], ["end", 0.9]]}],
-     ["rp", {"x": 230, "s": 1.12, "flip": 1, "pose": [[0, "hold"], ["done", "arms"]], "face": [[0, "focus"], ["done", "happy"]]}],
-     ["juicepack", {"x": 215, "y": -480, "s": 0.6, "squeeze": [["start", 0], ["squeezes", 0], ["done", 1]], "to": "done"}],
-     ["text", {"s": "DONE!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "done", "to": "machine"}],
-     ["text", {"s": "+30 SECONDS", "x": 0, "y": -1110, "px": 175, "col": "bad", "pop": 1, "at": "thirty"}]]}]},
-  {"type": "toon", "narration": "The whole internet laughs. Five months later, it's over. Sixteen months after the start!", "shots": [
-    {"bg": {"place": "plain", "cols": ["#26305E", "#070A18"]}, "hit": "over", "snd": [["cc0:downlifter-2s", "over", 0.8]], "items": [
-     ["bs", {"x": -200, "s": 1.12, "pose": [[0, "cover"], ["over", "shrug"]], "face": [[0, "worry"], ["over", "sad"]]}],
-     ["juicer", {"x": 230, "y": 0, "s": 1.0}],
-     ["cross", {"x": 230, "y": -300, "size": 170, "at": "over"}],
-     ["text", {"s": "HA HA HA!", "x": 0, "y": -1110, "px": 220, "col": "cap", "pop": 1, "at": "laughs", "to": "five"}],
-     ["text", {"s": "16 MONTHS", "x": 0, "y": -1110, "px": 210, "col": "bad", "pop": 1, "at": "sixteen"}]]}]},
-  {"type": "toon", "narration": "And the best juicer in the world? You've got two of them. They're free, and they don't need Wi-Fi.", "shots": [
-    {"bg": {"place": "room", "wall": "#7FA8A0", "floor": "#2E4A46"}, "hit": "two", "snd": [["cc0:success-chime", "two", 0.8], ["cc0:stinger-pizzicato-short", "wi-fi", 0.7]], "items": [
-     ["cu", {"x": 0, "s": 1.2, "pose": [[0, "think"], ["two", "up"], ["wi-fi", "arms"]], "face": [[0, "focus"], ["two", "happy"], ["wi-fi", "smug"]]}],
-     ["text", {"s": "2 HANDS", "x": 0, "y": -1110, "px": 265, "col": "good", "pop": 1, "at": "two", "to": "wi-fi"}],
-     ["text", {"s": "NO WI-FI.", "x": 0, "y": -1110, "px": 245, "col": "cap", "pop": 1, "at": "wi-fi"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "This juice machine costs four hundred dollars. And two bare hands beat it!",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FA8A0",
+      "floor": "#2E4A46"
+     },
+     "hit": "beat",
+     "snd": [
+      [
+       "cc0:cash-register-cha-ching",
+       "four",
+       0.7
+      ],
+      [
+       "cc0:success-2",
+       "beat",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": -230,
+        "y": 0,
+        "w": 440,
+        "h": 230
+       }
+      ],
+      [
+       "juicer",
+       {
+        "x": -230,
+        "y": -252,
+        "s": 0.95,
+        "on": 1,
+        "fill": [
+         [
+          "start",
+          0
+         ],
+         [
+          "beat",
+          0.35
+         ]
+        ]
+       }
+      ],
+      [
+       "rp",
+       {
+        "x": 230,
+        "s": 1.1,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "stand"
+         ],
+         [
+          "hands",
+          "hold"
+         ],
+         [
+          "beat",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "hands",
+          "focus"
+         ],
+         [
+          "beat",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "juicepack",
+       {
+        "x": 215,
+        "y": -470,
+        "s": 0.55,
+        "squeeze": [
+         [
+          "hands",
+          0
+         ],
+         [
+          "beat",
+          1
+         ]
+        ],
+        "at": "hands",
+        "to": "beat"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$400",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "cap",
+        "pop": 1,
+        "at": "four",
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "0 : 1",
+        "x": 0,
+        "y": -1110,
+        "px": 330,
+        "col": "good",
+        "pop": 1,
+        "at": "beat"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The boss of the company is furious. Squeezing by hand? That's hacking!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "hit": "hacking",
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "hacking",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": 0,
+        "s": 1.18,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "hacking",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "angry"
+         ],
+         [
+          "hacking",
+          "yell"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HACKING?!",
+        "x": 0,
+        "y": -1110,
+        "px": 230,
+        "col": "bad",
+        "pop": 1,
+        "at": "hacking"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The machine has Wi-Fi. It only takes the company's own juice bags, eight dollars each. And it presses with four tons of force. Enough to lift two Teslas, they say!",
+   "when": "SILICON VALLEY, 2017",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#3F9A4A",
+       "#08240C"
+      ]
+     },
+     "snd": [
+      [
+       "cc0:notification-1",
+       "wi-fi",
+       0.7
+      ],
+      [
+       "cc0:coin-drop",
+       "eight",
+       0.8
+      ],
+      [
+       "cc0:dry-thud",
+       "four",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "juicer",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1.35,
+        "on": 1,
+        "fill": 0.6
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WI-FI JUICE",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "cap",
+        "pop": 1,
+        "at": "wi-fi",
+        "to": "eight"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$8 A BAG",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "eight",
+        "to": "four"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "4 TONS!",
+        "x": 0,
+        "y": -1110,
+        "px": 290,
+        "col": "bad",
+        "pop": 1,
+        "at": "four"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Google's investors love it. A hundred and twenty million dollars goes into this company. Do the math: that's fifteen million bags of juice!",
+   "shots": [
+    {
+     "bg": {
+      "place": "office"
+     },
+     "snd": [
+      [
+       "cc0:coins-handful-2",
+       "hundred",
+       0.9
+      ],
+      [
+       "cc0:calculator-keys",
+       "math",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "iv",
+       {
+        "x": -250,
+        "s": 1.06,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "math",
+          "think"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "math",
+          "worry"
+         ]
+        ]
+       }
+      ],
+      [
+       "moneybag",
+       {
+        "x": 20,
+        "y": 0,
+        "s": [
+         [
+          "start",
+          0.5
+         ],
+         [
+          "hundred",
+          0.5
+         ],
+         [
+          "hundred+.5",
+          1.15
+         ]
+        ],
+        "to": "math"
+       }
+      ],
+      [
+       "juicepack",
+       {
+        "x": 90,
+        "y": -30,
+        "s": 0.85,
+        "at": "math"
+       }
+      ],
+      [
+       "bs",
+       {
+        "x": 270,
+        "s": 1.04,
+        "flip": 1,
+        "pose": "arms",
+        "face": "yell"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "$120,000,000",
+        "x": 0,
+        "y": -1110,
+        "px": 170,
+        "col": "good",
+        "pop": 1,
+        "at": "hundred",
+        "to": "fifteen"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "15,000,000 BAGS",
+        "x": 0,
+        "y": -1110,
+        "px": 145,
+        "col": "cap",
+        "pop": 1,
+        "at": "fifteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Then a reporter takes a bag, puts it between her hands, and squeezes. Done! The machine needs thirty seconds longer.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FA8A0",
+      "floor": "#2E4A46"
+     },
+     "hit": "done",
+     "snd": [
+      [
+       "cc0:pop-2",
+       "squeezes",
+       0.8
+      ],
+      [
+       "cc0:success-bell",
+       "done",
+       0.8
+      ],
+      [
+       "cc0:clock-tick",
+       "thirty",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "table",
+       {
+        "x": -230,
+        "y": 0,
+        "w": 440,
+        "h": 230
+       }
+      ],
+      [
+       "juicer",
+       {
+        "x": -230,
+        "y": -252,
+        "s": 0.95,
+        "on": 1,
+        "fill": [
+         [
+          "start",
+          0
+         ],
+         [
+          "thirty",
+          0.4
+         ],
+         [
+          "end",
+          0.9
+         ]
+        ]
+       }
+      ],
+      [
+       "rp",
+       {
+        "x": 230,
+        "s": 1.12,
+        "flip": 1,
+        "pose": [
+         [
+          0,
+          "hold"
+         ],
+         [
+          "done",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "done",
+          "happy"
+         ]
+        ]
+       }
+      ],
+      [
+       "juicepack",
+       {
+        "x": 215,
+        "y": -480,
+        "s": 0.6,
+        "squeeze": [
+         [
+          "start",
+          0
+         ],
+         [
+          "squeezes",
+          0
+         ],
+         [
+          "done",
+          1
+         ]
+        ],
+        "to": "done"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "DONE!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "done",
+        "to": "machine"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "+30 SECONDS",
+        "x": 0,
+        "y": -1110,
+        "px": 175,
+        "col": "bad",
+        "pop": 1,
+        "at": "thirty"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "The whole internet laughs. Five months later, it's over. Sixteen months after the start!",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#26305E",
+       "#070A18"
+      ]
+     },
+     "hit": "over",
+     "snd": [
+      [
+       "cc0:downlifter-2s",
+       "over",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "bs",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "cover"
+         ],
+         [
+          "over",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "worry"
+         ],
+         [
+          "over",
+          "sad"
+         ]
+        ]
+       }
+      ],
+      [
+       "juicer",
+       {
+        "x": 230,
+        "y": 0,
+        "s": 1.0
+       }
+      ],
+      [
+       "cross",
+       {
+        "x": 230,
+        "y": -300,
+        "size": 170,
+        "at": "over"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HA HA HA!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "cap",
+        "pop": 1,
+        "at": "laughs",
+        "to": "five"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "16 MONTHS",
+        "x": 0,
+        "y": -1110,
+        "px": 210,
+        "col": "bad",
+        "pop": 1,
+        "at": "sixteen"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And the best juicer in the world? You've got two of them. They're free, and they don't need Wi-Fi.",
+   "shots": [
+    {
+     "bg": {
+      "place": "room",
+      "wall": "#7FA8A0",
+      "floor": "#2E4A46"
+     },
+     "hit": "two",
+     "snd": [
+      [
+       "cc0:success-chime",
+       "two",
+       0.8
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "wi-fi",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "cu",
+       {
+        "x": 0,
+        "s": 1.2,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "two",
+          "up"
+         ],
+         [
+          "wi-fi",
+          "arms"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "two",
+          "happy"
+         ],
+         [
+          "wi-fi",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2 HANDS",
+        "x": 0,
+        "y": -1110,
+        "px": 265,
+        "col": "good",
+        "pop": 1,
+        "at": "two",
+        "to": "wi-fi"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "NO WI-FI.",
+        "x": 0,
+        "y": -1110,
+        "px": 245,
+        "col": "cap",
+        "pop": 1,
+        "at": "wi-fi"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bo-juice-s1.boardroom2.mp3",
+  "words": "bo-juice-s1.boardroom2.words.json",
+  "tempo": 1.0
+ },
+ "shape": 7
 }
