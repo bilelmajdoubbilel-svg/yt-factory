@@ -5,69 +5,916 @@
  "id": "bc-date-s1",
  "title": "At Midnight This Game BROKE. It Didn't Want 2020! #shorts",
  "summary": "On 1 January 2020 the wrestling game WWE 2K20 crashed in almost every mode. A fan found the trick: set your console back by one day. The company fixed it the same day.",
- "tags": ["wwe 2k20", "y2k20", "new year", "video game glitch", "wrestling games", "sports games", "true story"],
+ "tags": [
+  "wwe 2k20",
+  "y2k20",
+  "new year",
+  "video game glitch",
+  "wrestling games",
+  "sports games",
+  "true story"
+ ],
  "sources": [
   "The crash, the fan's trick, fixed the same day (Kotaku): https://kotaku.com/due-to-a-y2k-like-bug-wwe-2k20-is-almost-unplayable-in-1840760479",
   "Worse than ever in the new year (PC Gamer): https://pcgamer.com/wwe-2k20-started-the-year-even-more-broken-than-usual"
  ],
- "thumbnail": {"words": [["GAME BROKEN!", "white"], ["WRONG YEAR?!", "yellow"]], "colors": ["#5A3A7A", "#140820"], "items": [["g1", {"x": -140, "s": 0.94, "pose": "omg", "face": "shock"}], ["calendar", {"x": 205, "y": -520, "s": 0.8, "top": "JAN", "big": "1"}]]},
+ "thumbnail": {
+  "words": [
+   [
+    "GAME BROKEN!",
+    "white"
+   ],
+   [
+    "WRONG YEAR?!",
+    "yellow"
+   ]
+  ],
+  "colors": [
+   "#5A3A7A",
+   "#140820"
+  ],
+  "items": [
+   [
+    "g1",
+    {
+     "x": -140,
+     "s": 0.94,
+     "pose": "omg",
+     "face": "shock"
+    }
+   ],
+   [
+    "calendar",
+    {
+     "x": 205,
+     "y": -520,
+     "s": 0.8,
+     "top": "JAN",
+     "big": "1"
+    }
+   ]
+  ]
+ },
  "cast": {
-  "g1": {"base": "man", "c1": "#D8262E", "skin": 1, "hairc": 1, "hv": 0, "s": 1.1},
-  "g2": {"base": "man", "c1": "#2F6FD0", "skin": 4, "hairc": 1, "hv": 0},
-  "g3": {"base": "woman", "c1": "#E0A92E", "skin": 0, "hairc": 2, "hv": 0, "long": 2},
-  "wr": {"base": "man", "c1": "#26232F", "skin": 1, "hairc": 1, "hv": 0, "leg": "#8E5AD8", "beard": 1, "fat": 1, "s": 1.2},
-  "dv": {"base": "man", "c1": "#3A3E4E", "skin": 0, "hairc": 3, "hv": 0, "glasses": 1}
+  "g1": {
+   "base": "man",
+   "c1": "#D8262E",
+   "skin": 1,
+   "hairc": 1,
+   "hv": 0,
+   "s": 1.1
+  },
+  "g2": {
+   "base": "man",
+   "c1": "#2F6FD0",
+   "skin": 4,
+   "hairc": 1,
+   "hv": 0
+  },
+  "g3": {
+   "base": "woman",
+   "c1": "#E0A92E",
+   "skin": 0,
+   "hairc": 2,
+   "hv": 0,
+   "long": 2
+  },
+  "wr": {
+   "base": "man",
+   "c1": "#26232F",
+   "skin": 1,
+   "hairc": 1,
+   "hv": 0,
+   "leg": "#8E5AD8",
+   "beard": 1,
+   "fat": 1,
+   "s": 1.2
+  },
+  "dv": {
+   "base": "man",
+   "c1": "#3A3E4E",
+   "skin": 0,
+   "hairc": 3,
+   "hv": 0,
+   "glasses": 1
+  }
  },
  "scenes": [
-  {"type": "toon", "narration": "Three, two, one... Happy New Year! And a video game breaks. All over the world!", "shots": [
-    {"bg": {"place": "street", "time": "night"}, "hit": "breaks", "one": 1, "snd": [["cc0:tick-soft", "two", 0.8], ["cc0:tick-soft", "one", 0.8], ["cc0:success-bell", "happy", 0.8], ["cc0:glitch-soft-1", "breaks", 1]], "items": [
-     ["firework", {"x": 200, "y": -900, "s": 1.0, "at": "happy", "to": "breaks"}],
-     ["g1", {"x": -150, "s": 1.16, "pose": [[0, "point"], ["happy", "cheer"], ["breaks", "omg"]], "face": [[0, "happy"], ["breaks", "shock"]]}],
-     ["text", {"s": "3", "x": 0, "y": -1110, "px": 440, "col": "cap", "pop": 1, "at": 0.05, "to": "two"}],
-     ["text", {"s": "2", "x": 0, "y": -1110, "px": 440, "col": "cap", "pop": 1, "at": "two", "to": "one"}],
-     ["text", {"s": "1", "x": 0, "y": -1110, "px": 440, "col": "cap", "pop": 1, "at": "one", "to": "happy"}],
-     ["text", {"s": "HAPPY 2020!", "x": 0, "y": -1110, "px": 190, "col": "good", "pop": 1, "at": "happy", "to": "breaks"}],
-     ["text", {"s": "BROKEN?!", "x": 0, "y": -1110, "px": 250, "col": "bad", "pop": 1, "at": "breaks"}]]}]},
-  {"type": "toon", "narration": "It's a wrestling game. You pick your guy, you press start. Crash! Online? Crash. Career? Crash!", "when": "JANUARY 1, 2020", "shots": [
-    {"bg": {"place": "den"}, "hit": "crash#3", "one": 1, "snd": [["cc0:glitch-soft-1", "crash", 1], ["cc0:glitch-soft-2", "crash#2", 1], ["cc0:glitch-soft-1", "crash#3", 1]], "items": [
-     ["group", {"x": 220, "y": 0, "s": 0.98, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "ERROR"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["g2", {"x": -210, "s": 1.12, "pose": [[0, "grab"], ["crash", "omg"], ["online", "grab"], ["crash#3", "cover"]], "face": [[0, "happy"], ["crash", "shock"], ["online", "worry"], ["crash#3", "scream"]]}],
-     ["text", {"s": "CRASH!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "crash", "to": "online"}],
-     ["text", {"s": "ONLINE?", "x": 0, "y": -1110, "px": 255, "col": "cap", "pop": 1, "at": "online", "to": "crash#2"}],
-     ["text", {"s": "CRASH!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "crash#2", "to": "career"}],
-     ["text", {"s": "CAREER?", "x": 0, "y": -1110, "px": 255, "col": "cap", "pop": 1, "at": "career", "to": "crash#3"}],
-     ["text", {"s": "CRASH!!", "x": 0, "y": -1110, "px": 300, "col": "bad", "pop": 1, "at": "crash#3"}]]}]},
-  {"type": "toon", "narration": "And what's this game called? {WWE 2K20|W W E two K twenty}. It has the year in its name!", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:question", "name", 0.8]], "items": [
-     ["group", {"x": 220, "y": 0, "s": 1.0, "items": [["table", {"x": 0, "y": 0, "w": 560, "h": 230}], ["monitor", {"x": 0, "y": -240, "z": 0.86, "show": "words", "s": "2K20"}], ["keyboard", {"x": -40, "y": -246, "s": 0.7}], ["pcmouse", {"x": 190, "y": -246, "s": 0.8}]]}],
-     ["g3", {"x": -200, "s": 1.12, "pose": [[0, "think"], ["name", "shrug"]], "face": [[0, "flat"], ["name", "shock"]]}],
-     ["text", {"s": "WWE 2K20", "x": 0, "y": -1110, "px": 235, "col": "cap", "pop": 1, "at": "called+.5", "to": "name"}],
-     ["text", {"s": "SERIOUSLY?!", "x": 0, "y": -1110, "px": 190, "col": "bad", "pop": 1, "at": "name"}]]}]},
-  {"type": "toon", "narration": "Everybody's guessing. Until one fan, known as TheShiningDown, tries something completely silly.", "shots": [
-    {"bg": {"place": "den"}, "one": 1, "snd": [["cc0:question", "guessing", 0.6], ["cc0:pop-2", "silly", 0.8]], "items": [
-     ["gconsole", {"x": 220, "y": -20, "s": 1.1}],
-     ["g1", {"x": -190, "s": 1.14, "pose": [[0, "think"], ["silly", "point"]], "face": [[0, "focus"], ["silly", "smug"]]}],
-     ["text", {"s": "HMM...", "x": 0, "y": -1110, "px": 300, "col": "cap", "pop": 1, "at": "guessing", "to": "silly"}],
-     ["text", {"s": "SILLY IDEA!", "x": 0, "y": -1110, "px": 195, "col": "good", "pop": 1, "at": "silly"}]]}]},
-  {"type": "toon", "narration": "He tells his console that it's yesterday. December thirty-first! He presses start. And the game runs. Perfectly!", "shots": [
-    {"bg": {"place": "den"}, "hit": "runs", "one": 1, "snd": [["cc0:whoosh-reverse-1s", "yesterday", 0.9], ["cc0:success-2", "runs", 0.9]], "items": [
-     ["calendar", {"x": 220, "y": -470, "s": 1.15, "top": "JAN", "big": "1", "to": "december"}],
-     ["calendar", {"x": 220, "y": -470, "s": 1.15, "top": "DEC", "big": "31", "at": "december", "pop": 1}],
-     ["g1", {"x": -200, "s": 1.14, "pose": [[0, "point"], ["runs", "cheer"]], "face": [[0, "smug"], ["runs", "scream"]]}],
-     ["text", {"s": "YESTERDAY!", "x": 0, "y": -1110, "px": 205, "col": "cap", "pop": 1, "at": "yesterday", "to": "presses"}],
-     ["text", {"s": "IT WORKS!!", "x": 0, "y": -1110, "px": 220, "col": "good", "pop": 1, "at": "runs"}]]}]},
-  {"type": "toon", "narration": "So for one day, if you wanted to wrestle, you had to live in last year. Then the company fixed it.", "shots": [
-    {"bg": {"place": "esport"}, "one": 1, "snd": [["ring", "wrestle", 0.7], ["cc0:success-1", "fixed", 0.7]], "items": [
-     ["ropes", {"x": 0, "y": 0, "s": 1}],
-     ["wr", {"x": -190, "s": 1.08, "pose": [[0, "arms"], ["fixed", "cheer"]], "face": "angry"}],
-     ["dv", {"x": 240, "s": 1.04, "flip": 1, "at": "company", "pop": 1, "pose": "shrug", "face": "shy"}],
-     ["text", {"s": "LAST YEAR ONLY", "x": 0, "y": -1110, "px": 155, "col": "cap", "pop": 1, "at": "last", "to": "fixed"}],
-     ["text", {"s": "FIXED!", "x": 0, "y": -1110, "px": 310, "col": "good", "pop": 1, "at": "fixed"}]]}]},
-  {"type": "toon", "narration": "A game that refused to enter 2020. And looking back? It was the smartest one of us all.", "shots": [
-    {"bg": {"place": "plain", "cols": ["#2A4A7A", "#060E20"]}, "one": 1, "snd": [["cc0:error-buzz-soft", "refused", 0.7], ["cc0:stinger-pizzicato-short", "smartest", 0.8]], "items": [
-     ["calendar", {"x": 210, "y": -400, "s": 1.3, "top": "YEAR", "big": "2020"}],
-     ["g1", {"x": -200, "s": 1.14, "pose": [[0, "cross"], ["smartest", "point"]], "face": [[0, "flat"], ["smartest", "smug"]]}],
-     ["text", {"s": "2020? NO!", "x": 0, "y": -1110, "px": 235, "col": "bad", "pop": 1, "at": "refused", "to": "smartest"}],
-     ["text", {"s": "SO SMART!", "x": 0, "y": -1110, "px": 235, "col": "good", "pop": 1, "at": "smartest"}]]}]}
- ]
+  {
+   "type": "toon",
+   "narration": "Three, two, one... Happy New Year! And a video game breaks. All over the world!",
+   "shots": [
+    {
+     "bg": {
+      "place": "street",
+      "time": "night"
+     },
+     "hit": "breaks",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:tick-soft",
+       "two",
+       0.8
+      ],
+      [
+       "cc0:tick-soft",
+       "one",
+       0.8
+      ],
+      [
+       "cc0:success-bell",
+       "happy",
+       0.8
+      ],
+      [
+       "cc0:glitch-soft-1",
+       "breaks",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "firework",
+       {
+        "x": 200,
+        "y": -900,
+        "s": 1.0,
+        "at": "happy",
+        "to": "breaks"
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -150,
+        "s": 1.16,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "happy",
+          "cheer"
+         ],
+         [
+          "breaks",
+          "omg"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "breaks",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "3",
+        "x": 0,
+        "y": -1110,
+        "px": 440,
+        "col": "cap",
+        "pop": 1,
+        "at": 0.05,
+        "to": "two"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2",
+        "x": 0,
+        "y": -1110,
+        "px": 440,
+        "col": "cap",
+        "pop": 1,
+        "at": "two",
+        "to": "one"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "1",
+        "x": 0,
+        "y": -1110,
+        "px": 440,
+        "col": "cap",
+        "pop": 1,
+        "at": "one",
+        "to": "happy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HAPPY 2020!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "good",
+        "pop": 1,
+        "at": "happy",
+        "to": "breaks"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "BROKEN?!",
+        "x": 0,
+        "y": -1110,
+        "px": 250,
+        "col": "bad",
+        "pop": 1,
+        "at": "breaks"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "It's a wrestling game. You pick your guy, you press start. Crash! Online? Crash. Career? Crash!",
+   "when": "JANUARY 1, 2020",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "crash#3",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:glitch-soft-1",
+       "crash",
+       1
+      ],
+      [
+       "cc0:glitch-soft-2",
+       "crash#2",
+       1
+      ],
+      [
+       "cc0:glitch-soft-1",
+       "crash#3",
+       1
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 0.98,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "ERROR"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "g2",
+       {
+        "x": -210,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "grab"
+         ],
+         [
+          "crash",
+          "omg"
+         ],
+         [
+          "online",
+          "grab"
+         ],
+         [
+          "crash#3",
+          "cover"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "happy"
+         ],
+         [
+          "crash",
+          "shock"
+         ],
+         [
+          "online",
+          "worry"
+         ],
+         [
+          "crash#3",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CRASH!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "crash",
+        "to": "online"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "ONLINE?",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "cap",
+        "pop": 1,
+        "at": "online",
+        "to": "crash#2"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CRASH!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "crash#2",
+        "to": "career"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CAREER?",
+        "x": 0,
+        "y": -1110,
+        "px": 255,
+        "col": "cap",
+        "pop": 1,
+        "at": "career",
+        "to": "crash#3"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "CRASH!!",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "bad",
+        "pop": 1,
+        "at": "crash#3"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "And what's this game called? {WWE 2K20|W W E two K twenty}. It has the year in its name!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:question",
+       "name",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "group",
+       {
+        "x": 220,
+        "y": 0,
+        "s": 1.0,
+        "items": [
+         [
+          "table",
+          {
+           "x": 0,
+           "y": 0,
+           "w": 560,
+           "h": 230
+          }
+         ],
+         [
+          "monitor",
+          {
+           "x": 0,
+           "y": -240,
+           "z": 0.86,
+           "show": "words",
+           "s": "2K20"
+          }
+         ],
+         [
+          "keyboard",
+          {
+           "x": -40,
+           "y": -246,
+           "s": 0.7
+          }
+         ],
+         [
+          "pcmouse",
+          {
+           "x": 190,
+           "y": -246,
+           "s": 0.8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "g3",
+       {
+        "x": -200,
+        "s": 1.12,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "name",
+          "shrug"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "name",
+          "shock"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "WWE 2K20",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "cap",
+        "pop": 1,
+        "at": "called+.5",
+        "to": "name"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SERIOUSLY?!",
+        "x": 0,
+        "y": -1110,
+        "px": 190,
+        "col": "bad",
+        "pop": 1,
+        "at": "name"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "Everybody's guessing. Until one fan, known as TheShiningDown, tries something completely silly. He tells his console that it's yesterday. December thirty-first! He presses start. And the game runs. Perfectly!",
+   "shots": [
+    {
+     "bg": {
+      "place": "den"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:question",
+       "guessing",
+       0.6
+      ],
+      [
+       "cc0:pop-2",
+       "silly",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "gconsole",
+       {
+        "x": 220,
+        "y": -20,
+        "s": 1.1
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -190,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "think"
+         ],
+         [
+          "silly",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "focus"
+         ],
+         [
+          "silly",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "HMM...",
+        "x": 0,
+        "y": -1110,
+        "px": 300,
+        "col": "cap",
+        "pop": 1,
+        "at": "guessing",
+        "to": "silly"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SILLY IDEA!",
+        "x": 0,
+        "y": -1110,
+        "px": 195,
+        "col": "good",
+        "pop": 1,
+        "at": "silly"
+       }
+      ]
+     ]
+    },
+    {
+     "bg": {
+      "place": "den"
+     },
+     "hit": "runs",
+     "one": 1,
+     "snd": [
+      [
+       "cc0:whoosh-reverse-1s",
+       "yesterday",
+       0.9
+      ],
+      [
+       "cc0:success-2",
+       "runs",
+       0.9
+      ]
+     ],
+     "items": [
+      [
+       "calendar",
+       {
+        "x": 220,
+        "y": -470,
+        "s": 1.15,
+        "top": "JAN",
+        "big": "1",
+        "to": "december"
+       }
+      ],
+      [
+       "calendar",
+       {
+        "x": 220,
+        "y": -470,
+        "s": 1.15,
+        "top": "DEC",
+        "big": "31",
+        "at": "december",
+        "pop": 1
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "point"
+         ],
+         [
+          "runs",
+          "cheer"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "smug"
+         ],
+         [
+          "runs",
+          "scream"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "YESTERDAY!",
+        "x": 0,
+        "y": -1110,
+        "px": 205,
+        "col": "cap",
+        "pop": 1,
+        "at": "yesterday",
+        "to": "presses"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "IT WORKS!!",
+        "x": 0,
+        "y": -1110,
+        "px": 220,
+        "col": "good",
+        "pop": 1,
+        "at": "runs"
+       }
+      ]
+     ],
+     "at": "he"
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "So for one day, if you wanted to wrestle, you had to live in last year. Then the company fixed it.",
+   "shots": [
+    {
+     "bg": {
+      "place": "esport"
+     },
+     "one": 1,
+     "snd": [
+      [
+       "ring",
+       "wrestle",
+       0.7
+      ],
+      [
+       "cc0:success-1",
+       "fixed",
+       0.7
+      ]
+     ],
+     "items": [
+      [
+       "ropes",
+       {
+        "x": 0,
+        "y": 0,
+        "s": 1
+       }
+      ],
+      [
+       "wr",
+       {
+        "x": -190,
+        "s": 1.08,
+        "pose": [
+         [
+          0,
+          "arms"
+         ],
+         [
+          "fixed",
+          "cheer"
+         ]
+        ],
+        "face": "angry"
+       }
+      ],
+      [
+       "dv",
+       {
+        "x": 240,
+        "s": 1.04,
+        "flip": 1,
+        "at": "company",
+        "pop": 1,
+        "pose": "shrug",
+        "face": "shy"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "LAST YEAR ONLY",
+        "x": 0,
+        "y": -1110,
+        "px": 155,
+        "col": "cap",
+        "pop": 1,
+        "at": "last",
+        "to": "fixed"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "FIXED!",
+        "x": 0,
+        "y": -1110,
+        "px": 310,
+        "col": "good",
+        "pop": 1,
+        "at": "fixed"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "toon",
+   "narration": "A game that refused to enter 2020. And looking back? It was the smartest one of us all.",
+   "shots": [
+    {
+     "bg": {
+      "place": "plain",
+      "cols": [
+       "#2A4A7A",
+       "#060E20"
+      ]
+     },
+     "one": 1,
+     "snd": [
+      [
+       "cc0:error-buzz-soft",
+       "refused",
+       0.7
+      ],
+      [
+       "cc0:stinger-pizzicato-short",
+       "smartest",
+       0.8
+      ]
+     ],
+     "items": [
+      [
+       "calendar",
+       {
+        "x": 210,
+        "y": -400,
+        "s": 1.3,
+        "top": "YEAR",
+        "big": "2020"
+       }
+      ],
+      [
+       "g1",
+       {
+        "x": -200,
+        "s": 1.14,
+        "pose": [
+         [
+          0,
+          "cross"
+         ],
+         [
+          "smartest",
+          "point"
+         ]
+        ],
+        "face": [
+         [
+          0,
+          "flat"
+         ],
+         [
+          "smartest",
+          "smug"
+         ]
+        ]
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "2020? NO!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "bad",
+        "pop": 1,
+        "at": "refused",
+        "to": "smartest"
+       }
+      ],
+      [
+       "text",
+       {
+        "s": "SO SMART!",
+        "x": 0,
+        "y": -1110,
+        "px": 235,
+        "col": "good",
+        "pop": 1,
+        "at": "smartest"
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "recording": {
+  "audio": "bc-date-s1.couch2.mp3",
+  "words": "bc-date-s1.couch2.words.json",
+  "tempo": 1.0
+ },
+ "shape": 6
 }
