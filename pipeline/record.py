@@ -78,6 +78,7 @@ def tidy(text):
     t = re.sub(r"(\d)\s*'\s*(\d)", r"\1 foot \2", t)              # 7'7
     t = re.sub(r"(\d+(?:\.\d+)?)\s+(hundred|thousand|million|billion)\b",
                lambda m: str(round(float(m[1]) * SCALES[m[2]])), t)
+    t = re.sub(r"[$£€](\d[\d.]*\d|\d)", r"\1 dollars", t)          # "$400 and two hands": the sum ends here, as in "four hundred dollars. And two hands"
     t = " ".join(SHORT.get(w.strip(",.!?;:"), w) for w in t.split())
     words = re.sub(r"[-\u2013\u2014]", " ", t).split()
     out, k = [], 0
@@ -143,7 +144,11 @@ def plain(text):
 def score(tokens, heard):
     """0..1: how much of the scene was heard back in the right order. A name the ear spells its own way ("Brunetto")
     counts as heard when it is close enough."""
-    said, got = plain(" ".join(s for _, s in tokens)), plain(" ".join(w for _, w in heard))
+    got = plain(" ".join(w for _, w in heard))
+    return max(alike(plain(" ".join(t[k] for t in tokens)), got) for k in (1, 0))   # "2K20" may be written as it is said or as it is shown
+
+
+def alike(said, got):
     hit = 0
     for op, a0, a1, b0, b1 in difflib.SequenceMatcher(None, said, got, autojunk=False).get_opcodes():
         a, b = "".join(said[a0:a1]), "".join(got[b0:b1])
