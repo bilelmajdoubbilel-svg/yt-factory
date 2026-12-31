@@ -43,3 +43,11 @@ draws single large stills of a finished story. What these six taught:
 - When `s` is the words of a thing (`pcards`, `monitor` with `show:'words'`, `text`), its size is `z`.
 - Millions fit at `px` 165 (7 digits), 150 (8 digits), 118 (9 digits). Seven cars stand two by two behind each other, not side by side.
 - Napoleon, a champion or a boss needs no name on the picture: a hat, a trophy or a tie says it.
+
+`sixth/` holds the two spares of 31 December 2026 (`sc-butter-s1`, `bg-teacher-s1`). Its files expect to lie in `/tmp/w/d9`. What these two taught:
+
+- `hold` stays in the hands for the whole shot, `to` does not end it: leave it out of shots where the hands go to the face.
+- `podium` is a speaker's desk. Winners' steps are three `stage` boxes (they draw upwards from `y`, a person stands on one at minus its height).
+- Cue words like "a", "the", "they" often come earlier in the scene: use `the#2`.
+- In the Dota 2 letters 16 characters fit at `px` 104, 8 or 9 at 160.
+- `sportscar` (`col`, `go`) is a low car for prizes and rich owners.

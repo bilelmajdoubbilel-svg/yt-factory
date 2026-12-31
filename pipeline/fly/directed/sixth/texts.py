@@ -1,0 +1,17 @@
+T={
+'sc-butter-s1':["He's only here to test the computers. And suddenly, he's playing against the best in the world. For half a million dollars!",
+"{2019|Twenty nineteen}. The makers of Fortnite need a few people from around here, to try out the equipment. One of them is called Butter. Yes. Butter! He's twenty, and he's only played for a few months.",
+"For four days, he acts like a pro. Free food. A free hotel! And in the middle of a match, he even pretends to fall asleep.",
+"Then, one of the real pros can't play. One chair is empty! And everybody remembers this guy. What was his name again? Butter!",
+"So they write him an email. And Butter doesn't read it. Not until the middle of the night!",
+"At eleven in the morning, his phone rings. Do you want to play? What a question!",
+"Now he's sitting between the stars. One of them came in a yellow Lamborghini! And in his very first game, Butter takes out a real pro.",
+"On the big day, he gets one point. One! That's place forty-six. But more than a third of the others? Zero. The guy who tested the computers, just beat them."],
+'bg-teacher-s1':["The students beat their own teacher. In front of the whole world! And in the pot: eighteen million dollars.",
+"{2014|Twenty fourteen}. {LGD|L G D} is a giant of Chinese Dota. And {CDEC|C deck}? That's their youth team. The kids' table! But six months later, the young ones move out.",
+"{2015|Twenty fifteen}. The world championship. The teacher gets an invitation. And the students? Nothing!",
+"So they have to qualify. They win all six group games. Six! And they still don't get a ticket.",
+"Now, only the back door is left. The wild card. Four teams, two spots. And they squeeze through!",
+"And suddenly, nobody can stop them. Cloud Nine? Beaten. And who's standing there now? The teacher! Two to nothing. Thirty-five minutes a game, and it's over.",
+"Next, the Americans, Evil Geniuses. Two to nothing! No wild card team has ever been in a final before.",
+"There, the Americans get their revenge. Three to one. But the students go home with two point eight million dollars. And the teacher? Third place. One step below his students."]}
