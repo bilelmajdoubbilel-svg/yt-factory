@@ -466,6 +466,14 @@ HOOPS.story(K => {
       for (const [x, y] of [[-30, 26], [26, 30], [0, 50]]) circ(x, y, 26, '#6B4226', 11);
       q.restore();
     },
+    sportscar(o, k) {      // a low, flat, very fast car, drives to the right; go=1 turns the wheels (0,0 = the middle, on the ground)
+      const f = o.col || '#F2C230', d = shade(f, .72), r = o.go ? k * 11 : 0;
+      path('M-372,-196 L-372,-226 L-250,-226 L-250,-196', d, INK, 13);
+      path('M-352,-70 L-360,-176 L-236,-206 L-96,-284 L40,-284 L196,-190 L356,-126 L372,-70Z', f, INK, 19);
+      path('M-86,-264 L-150,-206 L-6,-198 L-6,-264Z', '#2B3550', INK, 12); path('M18,-264 L18,-198 L150,-190 L46,-264Z', '#2B3550', INK, 12); path('M40,-256 L112,-200', null, '#8FA6D8', 9);
+      path('M-232,-176 L-150,-152 L-232,-118Z', d, INK, 11); path('M-352,-92 L370,-92', null, d, 12); path('M286,-146 L344,-122 L284,-118Z', '#FFF3C4', INK, 9); box(-362, -160, 34, 26, 5, '#D8262E', 8);
+      for (const x of [-222, 226]) { path(`M${x - 92},-72 C${x - 88},-176 ${x + 88},-176 ${x + 92},-72Z`, d, INK, 14); circ(x, -66, 66, '#26232F', 15); circ(x, -66, 38, '#C9D3E2', 9); for (let j = 0; j < 5; j++) { const g = r + j * 1.257; path(`M${x},-66 L${x + Math.cos(g) * 34},${-66 + S(g) * 34}`, null, '#5B6478', 8); } }
+    },
     trailer(o, k) {      // an open farm trailer full of steaming manure (0,0 = the middle, on the ground)
       path('M-250,-250 C-220,-330 -170,-350 -120,-352 C-90,-430 20,-450 60,-380 C130,-400 200,-330 250,-250Z', '#6B4524', INK, 17);
       for (const [x, y, r] of [[-130, -300, 22], [-20, -370, 26], [110, -320, 20], [40, -290, 24], [180, -282, 16]]) circ(x, y, r, '#855A33', 0);

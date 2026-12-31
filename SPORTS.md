@@ -215,7 +215,7 @@ Switched on per channel in `channels/<id>.json` under `toon`; the same fields in
 - **Feelings**: a person takes `"fx"`: steam, red, purple, stars, sweat, shockline, gloom, joined with + or keyed. `"marks"`: stitches, plaster, nose.
   With `mood` in `draw` (every channel but politics) a new angry, shocked or worried face shows steam, lines or sweat for a moment by itself, on one person at a time;
   `"fx": 0` on a person switches it off. Pain and grief never get an effect.
-- New props: `gmask` (a goalie mask), `burst`. `elevator` (`open`, `shut`, `n`), `stretcher`.
+- New props: `gmask` (a goalie mask), `burst`, `sportscar` (`col`, `go`). `elevator` (`open`, `shut`, `n`), `stretcher`.
   Examples with every shot placed by hand: `content/hockey/coward/ti-coward-s1.json` and the four `-s2.json` of 13 January (dunk, fridge, juve, ashburn);
   how they were written: `pipeline/fly/sample/`. How a story is told: `STORY.md`.
 
