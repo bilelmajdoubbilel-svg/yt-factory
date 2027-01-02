@@ -51,3 +51,11 @@ draws single large stills of a finished story. What these six taught:
 - Cue words like "a", "the", "they" often come earlier in the scene: use `the#2`.
 - In the Dota 2 letters 16 characters fit at `px` 104, 8 or 9 at 160.
 - `sportscar` (`col`, `go`) is a low car for prizes and rich owners.
+
+`seventh/` holds Monday's newest stories of 4 January 2027 (`bo-pluto-s1`, `mr-sitter-s1`, `bc-gta-s1`). Its files expect to lie in `/tmp/w/d10`. What these three taught:
+
+- A scoreboard (`board`) takes `v` for the number and `label` for the words above it, never `s`; `hang:0` leaves the ropes out.
+- The `dog` looks to the right with its head at the right end: put its `x` left of the middle in close shots and thumbnails.
+- Grey hair `hv:3` looks like a crown, take `hv:1`.
+- A sign beside a face in a close shot fits at `px` 112 for four characters ("2:28").
+- "he", "and", "so" come back many times in one scene: count them (`he#3`) or lint says the shots are out of order.
